@@ -11,7 +11,8 @@ block delimited by '---'. Only simple scalars, quoted strings and inline lists
 are supported, which is all the corpus uses.
 
 The check also fails when a bibliography entry is never cited or when the
-published counts in README.md, docs/index.html or docs/corpus.html disagree
+published counts in README.md, docs/index.html, docs/corpus.html, index.md,
+corpus/reference/bibliography.md or corpus/reference/verification.md disagree
 with the generated corpus.
 """
 
@@ -271,6 +272,24 @@ def validate_count_claims(document_count, chunk_count, bibliography_count):
             "docs/corpus.html",
             "bibliography row count",
             r"The (\d+) bibliography entries, all cited in the corpus",
+            (bibliography_count,),
+        ),
+        (
+            "index.md",
+            "index bibliography count",
+            r"the (\d+) cited sources",
+            (bibliography_count,),
+        ),
+        (
+            "corpus/reference/bibliography.md",
+            "bibliography note count",
+            r"The bibliography has (\d+) entries, all cited in the corpus\.",
+            (bibliography_count,),
+        ),
+        (
+            "corpus/reference/verification.md",
+            "verification bibliography count",
+            r"The bibliography now has (\d+) entries, all cited\.",
             (bibliography_count,),
         ),
     ]
