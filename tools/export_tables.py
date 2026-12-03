@@ -258,6 +258,19 @@ SECTOR_ESTIMATE_SOURCES = {
 YEAR_BASES = {"data", "target", "rule", "default"}
 TARGET_YEARS = {"2030", "2035", "2040", "2050"}
 
+# Rows whose data year is stated outside the table's item/value cells. A source
+# publication year in the note must not be mistaken for the data year.
+YEAR_OVERRIDES = {
+    (
+        "4.1",
+        "37% renewable electricity; 54 TWh; 16 MtCO2e avoided; 12 operators at 100%",
+    ): "2023",
+    (
+        "4.1",
+        "France 29.5 MtCO2e; 50% devices / 46% data centres / 4% networks",
+    ): "2022",
+}
+
 # Rows whose year is not a data year even when a number appears in the cell, or
 # whose explicit year is a target rather than a reported year.
 YEAR_BASIS_OVERRIDES = {
@@ -267,7 +280,6 @@ YEAR_BASIS_OVERRIDES = {
     ("3.5", "Sup57 Category 11"): "rule",
     ("3.5", "Sup57 Category 12"): "rule",
     ("3.5", "Sup64 allocation"): "rule",
-    ("3.5", "E-waste legislation"): "rule",
     ("3.5", "TPT principles"): "rule",
     ("3.5", "IFRS S2 transition plan"): "rule",
     ("3.5", "CK Hutchison tower treatment"): "rule",
@@ -442,15 +454,18 @@ def year_from_text(item: str, value: str, note: str, default: str) -> str:
 
 
 def year_basis_for(
-    section: str, item: str, value: str, note: str, config: dict[str, object]
+    section: str,
+    item: str,
+    config: dict[str, object],
+    year: str,
 ) -> str:
-    """Classify how the row's year was obtained."""
+    """Classify how the row's effective year was obtained."""
     override = YEAR_BASIS_OVERRIDES.get((section, item))
     if override:
         return override
     if config["year_basis"] == "rule":
         return "rule"
-    if year_from_text(item, value, note, str(config["year"])) != config["year"]:
+    if year != str(config["year"]):
         return "data"
     return str(config["year_basis"])
 
@@ -764,6 +779,7 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
     csv_rows = []
     total_rows = 0
     used_year_basis_overrides: set[tuple[str, str]] = set()
+    used_year_overrides: set[tuple[str, str]] = set()
 
     for section, config in TABLES.items():
         if section not in parsed:
@@ -820,10 +836,13 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
                 year = config["year"]
             else:
                 year = year_from_text(item, value, note, config["year"])
+            if (section, item) in YEAR_OVERRIDES:
+                year = YEAR_OVERRIDES[(section, item)]
+                used_year_overrides.add((section, item))
 
             if (section, item) in YEAR_BASIS_OVERRIDES:
                 used_year_basis_overrides.add((section, item))
-            year_basis = year_basis_for(section, item, value, note, config)
+            year_basis = year_basis_for(section, item, config, year)
             if year_basis not in YEAR_BASES:
                 raise ExportError(
                     f"section {section} row {row_number} has invalid year_basis "
@@ -888,6 +907,14 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
         raise ExportError(
             "year_basis override(s) did not match any row: "
             + ", ".join(f"{section}:{item}" for section, item in sorted(unused_overrides))
+        )
+    unused_year_overrides = set(YEAR_OVERRIDES) - used_year_overrides
+    if unused_year_overrides:
+        raise ExportError(
+            "year override(s) did not match any row: "
+            + ", ".join(
+                f"{section}:{item}" for section, item in sorted(unused_year_overrides)
+            )
         )
 
     company_table, company_rows = build_company_table(
