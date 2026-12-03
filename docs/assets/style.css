@@ -100,6 +100,7 @@ h1 {
   font-weight: normal;
   letter-spacing: -0.01em;
   margin: 0 0 1rem;
+  overflow-wrap: break-word;
 }
 
 h2 {
@@ -168,6 +169,10 @@ table {
 
 .table-scroll table {
   margin: 0;
+}
+
+.table-hint {
+  display: none;
 }
 
 th,
@@ -254,7 +259,7 @@ footer p {
   }
 
   h1 {
-    font-size: 1.8rem;
+    font-size: 1.7rem;
   }
 
   h2 {
@@ -300,6 +305,14 @@ footer p {
 
   .table-scroll table {
     min-width: 560px;
+  }
+
+  .table-hint {
+    display: block;
+    margin: 0.8rem 0 0.4rem;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 0.8rem;
+    color: var(--muted);
   }
 
   table.two-col,
