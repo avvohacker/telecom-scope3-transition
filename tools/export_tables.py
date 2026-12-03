@@ -761,6 +761,7 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
     tables = []
     csv_rows = []
     total_rows = 0
+    used_year_basis_overrides: set[tuple[str, str]] = set()
 
     for section, config in TABLES.items():
         if section not in parsed:
@@ -818,6 +819,8 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
             else:
                 year = year_from_text(item, value, note, config["year"])
 
+            if (section, item) in YEAR_BASIS_OVERRIDES:
+                used_year_basis_overrides.add((section, item))
             year_basis = year_basis_for(section, item, value, note, config)
             if year_basis not in YEAR_BASES:
                 raise ExportError(
@@ -872,6 +875,13 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
             }
         )
         csv_rows.extend(table_rows)
+
+    unused_overrides = set(YEAR_BASIS_OVERRIDES) - used_year_basis_overrides
+    if unused_overrides:
+        raise ExportError(
+            "year_basis override(s) did not match any row: "
+            + ", ".join(f"{section}:{item}" for section, item in sorted(unused_overrides))
+        )
 
     company_table, company_rows = build_company_table(
         entries, known_keys, company_text
