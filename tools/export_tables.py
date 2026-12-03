@@ -426,6 +426,8 @@ def parse_bibliography(text: str) -> dict[str, dict[str, str]]:
     entries: dict[str, dict[str, str]] = {}
     for match in BIB_ENTRY_PATTERN.finditer(text):
         key = match.group(1)
+        if key in entries:
+            raise ExportError(f"duplicate bibliography entry {key!r}")
         body = match.group(2).strip()
         published = PUBLISHED_PATTERN.findall(body)
         if not published:

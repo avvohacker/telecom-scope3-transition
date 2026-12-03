@@ -347,16 +347,9 @@
           "$ref": "#/$defs/nullableCount"
         },
         "scope3_share_pct": {
-          "oneOf": [
-            {
-              "type": "number",
-              "minimum": 0,
-              "maximum": 100
-            },
-            {
-              "type": "null"
-            }
-          ]
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 100
         },
         "scope1_2_tco2e": {
           "$ref": "#/$defs/nullableCount"
@@ -398,7 +391,7 @@
         "source_year": {
           "type": "string",
           "pattern": "^$|^(19|20)[0-9]{2}(-(19|20)[0-9]{2})?$",
-          "description": "Publication year of the cited edition, distinct from the row's data year; empty for derived and illustrative rows."
+          "description": "Publication year of the cited edition, distinct from the row's data year; empty for derived and illustrative rows. When a row cites several sources, it is the year of the first key."
         },
         "source_title": {
           "type": "string"
@@ -426,15 +419,8 @@
       }
     },
     "nullableCount": {
-      "oneOf": [
-        {
-          "type": "integer",
-          "minimum": 0
-        },
-        {
-          "type": "null"
-        }
-      ]
+      "type": ["integer", "null"],
+      "minimum": 0
     }
   }
 }

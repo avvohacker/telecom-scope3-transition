@@ -40,6 +40,11 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Stage machine-readable exports in the site
+        run: |
+          mkdir -p docs/dist
+          cp dist/corpus.jsonl dist/manifest.json dist/tables.csv dist/tables.json dist/tables.schema.json dist/tables.sha256 docs/dist/
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
 

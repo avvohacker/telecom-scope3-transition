@@ -15,9 +15,8 @@ and dist/tables.csv, one row per value. This check keeps them honest.
 
 The validator below implements the subset of JSON Schema this repository uses
 (type, const, enum, pattern, minimum, maximum, minLength, minItems, minProperties,
-required, properties, additionalProperties, items, oneOf, anyOf, allOf and local
-$ref), so the check needs no third-party package and continuous integration (CI)
-installs nothing. Every schema node is also checked against the keyword list the
+required, properties, additionalProperties, items and local $ref), so the check
+needs no third-party package and continuous integration (CI) installs nothing. Every schema node is also checked against the keyword list the
 validator understands: an unknown keyword fails the run, so a misspelt rule such
 as "requried" cannot sit in the schema doing nothing. It prints one line per
 error and exits 1 on failure; exit 0 prints a one-line OK.
@@ -60,9 +59,6 @@ ENFORCED_KEYWORDS = {
     "required",
     "properties",
     "additionalProperties",
-    "oneOf",
-    "anyOf",
-    "allOf",
 }
 
 # Annotations and identifiers that carry no assertion and may be ignored safely.
@@ -82,8 +78,8 @@ ANNOTATION_KEYWORDS = {
 KNOWN_KEYWORDS = ENFORCED_KEYWORDS | ANNOTATION_KEYWORDS
 SCHEMA_MAP_KEYWORDS = ("$defs", "properties")
 SCHEMA_SINGLE_KEYWORDS = ("items", "additionalProperties")
-SCHEMA_LIST_KEYWORDS = ("oneOf", "anyOf", "allOf")
 TYPE_NAMES = {"object", "array", "string", "integer", "number", "boolean", "null"}
+DIALECT = "https://json-schema.org/draft/2020-12/schema"
 
 
 class SchemaError(Exception):
@@ -162,6 +158,13 @@ def is_number(value: object) -> bool:
     return isinstance(value, (int, float)) and not isinstance(value, bool)
 
 
+def same_json_value(left: object, right: object) -> bool:
+    """Compare JSON values without Python's True == 1 shortcut."""
+    if isinstance(left, bool) or isinstance(right, bool):
+        return isinstance(left, bool) and isinstance(right, bool) and left is right
+    return left == right
+
+
 def check_schema(schema: object, root: dict, pointer: str = "#") -> list[str]:
     """Check that a schema node and everything below it can be enforced.
 
@@ -179,6 +182,11 @@ def check_schema(schema: object, root: dict, pointer: str = "#") -> list[str]:
                 f"{pointer}: unknown keyword {key!r}; the validator would ignore "
                 "it, so a misspelt rule would pass unnoticed"
             )
+
+    if "$schema" in schema and schema["$schema"] != DIALECT:
+        errors.append(
+            f"{pointer}/$schema: expected {DIALECT!r}, found {schema['$schema']!r}"
+        )
 
     if "$ref" in schema:
         reference = schema["$ref"]
@@ -249,16 +257,6 @@ def check_schema(schema: object, root: dict, pointer: str = "#") -> list[str]:
             continue
         errors.extend(check_schema(child, root, f"{pointer}/{key}"))
 
-    for key in SCHEMA_LIST_KEYWORDS:
-        if key not in schema:
-            continue
-        children = schema[key]
-        if not isinstance(children, list) or not children:
-            errors.append(f"{pointer}/{key}: must be a non-empty list of schemas")
-            continue
-        for index, child in enumerate(children):
-            errors.extend(check_schema(child, root, f"{pointer}/{key}/{index}"))
-
     return errors
 
 
@@ -280,10 +278,12 @@ def validate(instance: object, schema: dict, root: dict, path: str = "$") -> lis
                 f"{path}: expected {' or '.join(names)}, found {describe(instance)}"
             ]
 
-    if "const" in schema and instance != schema["const"]:
+    if "const" in schema and not same_json_value(instance, schema["const"]):
         errors.append(f"{path}: expected {schema['const']!r}, found {instance!r}")
 
-    if "enum" in schema and instance not in schema["enum"]:
+    if "enum" in schema and not any(
+        same_json_value(instance, value) for value in schema["enum"]
+    ):
         errors.append(
             f"{path}: {instance!r} is not one of {', '.join(map(repr, schema['enum']))}"
         )
@@ -337,25 +337,6 @@ def validate(instance: object, schema: dict, root: dict, path: str = "$") -> lis
                     errors.extend(
                         validate(instance[name], additional, root, f"{path}.{name}")
                     )
-
-    for name in ("allOf", "anyOf", "oneOf"):
-        subschemas = schema.get(name)
-        if subschemas is None:
-            continue
-        results = [
-            validate(instance, subschema, root, path) for subschema in subschemas
-        ]
-        valid = sum(1 for result in results if not result)
-        if name == "allOf":
-            for result in results:
-                errors.extend(result)
-        elif name == "anyOf" and valid == 0:
-            errors.append(f"{path}: matches none of the {len(subschemas)} allowed forms")
-        elif name == "oneOf" and valid != 1:
-            errors.append(
-                f"{path}: matches {valid} of the {len(subschemas)} allowed forms, "
-                "expected exactly one"
-            )
 
     return errors
 

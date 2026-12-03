@@ -13,7 +13,9 @@ are supported, which is all the corpus uses.
 The check also fails when a bibliography entry is never cited or when the
 published counts in README.md, docs/index.html, docs/corpus.html, index.md,
 corpus/reference/bibliography.md or corpus/reference/verification.md disagree
-with the generated corpus.
+with the generated corpus. It compares dist/corpus.jsonl and dist/manifest.json
+with what a build would write, so a stale build fails; the manifest's
+generated_at records the build time and is not compared.
 """
 
 from __future__ import annotations
@@ -94,7 +96,11 @@ def split_frontmatter(text: str):
 def bibliography_keys() -> set[str]:
     if not BIBLIOGRAPHY.exists():
         return set()
-    return set(BIB_KEY_PATTERN.findall(BIBLIOGRAPHY.read_text(encoding="utf-8")))
+    keys = BIB_KEY_PATTERN.findall(BIBLIOGRAPHY.read_text(encoding="utf-8"))
+    duplicates = sorted({key for key in keys if keys.count(key) > 1})
+    if duplicates:
+        raise ValueError("duplicate bibliography entries: " + ", ".join(duplicates))
+    return set(keys)
 
 
 def iter_documents():
@@ -313,13 +319,59 @@ def validate_count_claims(document_count, chunk_count, bibliography_count):
     return errors
 
 
+def display(path: Path) -> str:
+    """Return a path relative to the repository root when it is inside it."""
+    try:
+        return str(path.relative_to(ROOT))
+    except ValueError:
+        return str(path)
+
+
+def compare_outputs(out_dir: Path, corpus_bytes: bytes, manifest: dict) -> list[str]:
+    """Compare the committed build outputs with what a build would write."""
+    errors: list[str] = []
+    rebuild = "run python3 tools/build_corpus.py"
+    corpus_path = out_dir / "corpus.jsonl"
+    manifest_path = out_dir / "manifest.json"
+
+    if not corpus_path.exists():
+        errors.append(f"{display(corpus_path)}: missing; {rebuild}")
+    elif corpus_path.read_bytes() != corpus_bytes:
+        errors.append(f"{display(corpus_path)}: stale; {rebuild}")
+
+    if not manifest_path.exists():
+        errors.append(f"{display(manifest_path)}: missing; {rebuild}")
+        return errors
+    try:
+        committed = json.loads(manifest_path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        errors.append(f"{display(manifest_path)}: invalid JSON: {exc}; {rebuild}")
+        return errors
+    if not isinstance(committed, dict):
+        errors.append(f"{display(manifest_path)}: not a JSON object; {rebuild}")
+        return errors
+
+    expected = dict(manifest)
+    expected["generated_at"] = committed.get("generated_at", manifest["generated_at"])
+    expected_bytes = (
+        json.dumps(expected, ensure_ascii=False, indent=2) + "\n"
+    ).encode("utf-8")
+    if manifest_path.read_bytes() != expected_bytes:
+        errors.append(f"{display(manifest_path)}: stale; {rebuild}")
+    return errors
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="validate without writing")
     parser.add_argument("--out", default=str(DEFAULT_OUT), help="output directory")
     args = parser.parse_args(argv)
 
-    known_sources = bibliography_keys()
+    try:
+        known_sources = bibliography_keys()
+    except ValueError as exc:
+        print(f"ERROR: {exc}", file=sys.stderr)
+        return 1
     if not known_sources:
         print("ERROR: bibliography has no parseable '### KEY' entries", file=sys.stderr)
         return 1
@@ -374,22 +426,10 @@ def main(argv=None) -> int:
         )
         return 1
 
-    if args.check:
-        print(
-            f"OK: {len(docs)} documents, {len(all_chunks)} chunks, "
-            f"{len(known_sources)} bibliography keys, all cited."
-        )
-        return 0
-
     out_dir = Path(args.out)
-    out_dir.mkdir(parents=True, exist_ok=True)
-    jsonl_path = out_dir / "corpus.jsonl"
-    manifest_path = out_dir / "manifest.json"
-
-    with jsonl_path.open("w", encoding="utf-8") as handle:
-        for chunk in all_chunks:
-            handle.write(json.dumps(chunk, ensure_ascii=False) + "\n")
-
+    corpus_bytes = "".join(
+        json.dumps(chunk, ensure_ascii=False) + "\n" for chunk in all_chunks
+    ).encode("utf-8")
     manifest = {
         "corpus_version": "0.2",
         "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
@@ -398,13 +438,33 @@ def main(argv=None) -> int:
         "bibliography_keys": len(known_sources),
         "documents": doc_rows,
     }
+
+    if args.check:
+        errors = compare_outputs(out_dir, corpus_bytes, manifest)
+        if errors:
+            for error in errors:
+                print(f"ERROR: {error}", file=sys.stderr)
+            print(f"\nValidation failed with {len(errors)} error(s).", file=sys.stderr)
+            return 1
+        print(
+            f"OK: {len(docs)} documents, {len(all_chunks)} chunks, "
+            f"{len(known_sources)} bibliography keys, all cited; "
+            f"{display(out_dir / 'corpus.jsonl')} and "
+            f"{display(out_dir / 'manifest.json')} are current."
+        )
+        return 0
+
+    out_dir.mkdir(parents=True, exist_ok=True)
+    jsonl_path = out_dir / "corpus.jsonl"
+    manifest_path = out_dir / "manifest.json"
+    jsonl_path.write_bytes(corpus_bytes)
     manifest_path.write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 
     print(
-        f"Wrote {jsonl_path.relative_to(ROOT)} ({len(all_chunks)} chunks) and "
-        f"{manifest_path.relative_to(ROOT)} ({len(docs)} documents)."
+        f"Wrote {display(jsonl_path)} ({len(all_chunks)} chunks) and "
+        f"{display(manifest_path)} ({len(docs)} documents)."
     )
     return 0
 
