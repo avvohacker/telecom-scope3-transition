@@ -12,7 +12,7 @@ status: v0.2
 
 # Bibliography
 
-Every citation key used in the corpus resolves to an entry below. Access date is 2026-12-03 unless stated. Prefer the publisher's landing page over a file link, because file links change.
+Every citation key used in the corpus resolves to an entry below. The bibliography has 42 entries, all cited in the corpus. Access date is 2026-12-03 unless stated. Prefer the publisher's landing page over a file link, because file links change.
 
 ## Standards and protocol guidance
 
@@ -129,8 +129,8 @@ ITU-T. *Recommendation L.1470: GHG emissions trajectories for the ICT sector com
 
 ### ITU-L1420
 
-ITU-T. *Recommendation L.1420: Methodology for energy consumption and greenhouse gas emissions impact assessment of ICT in organizations*, 2021.
-<https://www.itu.int/rec/T-REC-L.1420>
+ITU-T. *Recommendation L.1420: Methodology for energy consumption and greenhouse gas emissions impact assessment of information and communication technologies in organizations*, ITU-T L.1420 (02/2012), approved 6 February 2012.
+<https://www.itu.int/rec/T-REC-L.1420-201202-I/en>
 
 ### ITU-SUP57
 

@@ -28,7 +28,7 @@
     <section>
       <h2>1. Sector and industry estimates</h2>
       <p>These are the source's own estimates, usually built from voluntary disclosures and modelling. They are the best available orientation for the sector, but they are not measurements of any one operator.</p>
-      <table>
+      <table class="two-col">
         <thead>
           <tr><th>Number</th><th>Why it remains an estimate</th></tr>
         </thead>
@@ -38,6 +38,7 @@
           <tr><td>300 TWh; 1% of global electricity; 15%/yr intensity improvement; 0.13 kWh/GB; 87% RAN share</td><td>GSMA and GSMA Intelligence estimates from operator disclosures and selected benchmarks. The 300 TWh covers mobile network operators, not tower companies or fixed-only operators. The 0.13 kWh/GB and 87% come from a benchmark of participating operators, not a census.</td></tr>
           <tr><td>37% renewable electricity; 54 TWh; 16 MtCO2e avoided; 12 operators at 100%</td><td>GSMA 2025 estimate from CDP disclosures. The 16 MtCO2e is a counterfactual: it is what emissions would have been without the purchases, not an observed reduction.</td></tr>
           <tr><td>57% devices / 26% networks / 16% data centres; France 79/16/5</td><td>OECD literature synthesis. The split depends on the system boundary and the country; the France case is not a global default.</td></tr>
+          <tr><td>France 29.5 MtCO2e; 50% devices / 46% data centres / 4% networks</td><td>The 2025 ADEME–Arcep update includes French use hosted in data centres abroad. The boundary differs from the 2022 French split above, so the two are not a time series.</td></tr>
           <tr><td>80% of smartphone impact from manufacturing; 4% of electricity and 1.4% of GHG for ICT</td><td>UNCTAD synthesis of external studies. The underlying studies use different boundaries and years; the figures are indicative.</td></tr>
           <tr><td>74/19/6/1 lifecycle profile</td><td>Eco Rating statistics aggregate manufacturer declarations under a common method. They are model results, not measurements of a specific device.</td></tr>
           <tr><td>77.2 kgCO2e per smartphone; 76% materials and manufacturing; 11% use</td><td>A life-cycle model for a representative smartphone over 4.5 years. The result depends on the device configuration, grid mix and use assumptions.</td></tr>
@@ -51,7 +52,7 @@
     <section>
       <h2>2. Derived arithmetic</h2>
       <p>These numbers are exact arithmetic on verified inputs. They are not independent estimates, but they inherit the uncertainty of the inputs.</p>
-      <table>
+      <table class="two-col">
         <thead>
           <tr><th>Derivation</th><th>Result</th></tr>
         </thead>
@@ -70,7 +71,7 @@
     <section>
       <h2>3. Illustrative inputs</h2>
       <p>These numbers are invented to show the arithmetic. They are labelled “illustrative” in the text and must not be used as benchmarks or default factors.</p>
-      <table>
+      <table class="two-col">
         <thead>
           <tr><th>Illustrative input</th><th>Where it appears</th></tr>
         </thead>
@@ -90,6 +91,7 @@
     <section>
       <h2>4. Rules and thresholds</h2>
       <p>These are criteria, not measurements. They are listed because readers often mistake them for empirical findings.</p>
+      <div class="table-scroll">
       <table>
         <thead>
           <tr><th>Rule</th><th>Value</th><th>Source</th></tr>
@@ -106,10 +108,12 @@
           <tr><td>Paris-aligned global reduction</td><td>at least 90% by 2050</td><td>SBTi V1.3.1, p. 18</td></tr>
         </tbody>
       </table>
+      </div>
     </section>
 
     <section>
       <h2>5. Known evidence limitations</h2>
+      <div class="table-scroll">
       <table>
         <thead>
           <tr><th>Figure</th><th>Limitation</th><th>Treatment</th></tr>
@@ -118,10 +122,11 @@
           <tr><td>GSMA Intelligence 87% RAN share and 0.13 kWh/GB</td><td>The full report was not downloaded; the figures come from a public excerpt of p. 11.</td><td>Retained as a benchmark with the page locator, flagged as a secondary excerpt.</td></tr>
           <tr><td>GSMA 2025 printed pagination</td><td>The PDF used for verification has no reliable printed page numbers.</td><td>Citations use the “Executive summary” section.</td></tr>
           <tr><td>ITU L.1390, L.1470 and L.1480 page numbers</td><td>Page numbers vary by edition and language.</td><td>Citations use section names or numbers.</td></tr>
-          <tr><td>JRC report Table 30</td><td>The JRC PDF returned HTTP 403.</td><td>The smartphone figures are cited to the open-access Cordella et al. article.</td></tr>
+          <tr><td>JRC report Table 30</td><td>The JRC repository PDF returned HTTP 403.</td><td>The smartphone figures remain cited to the open-access article; Document 10 also cites the JRC baseline and Table 30.</td></tr>
           <tr><td>UNCTAD 1.4% and 4%</td><td>The chapter PDF is image-heavy in places.</td><td>Verified through the official chapter text; retained with chapter and page locator.</td></tr>
         </tbody>
       </table>
+      </div>
     </section>
 
     <section>

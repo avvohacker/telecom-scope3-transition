@@ -237,5 +237,5 @@ Categories: outside the inventory.
 ## Reference
 
 - [Glossary](corpus/reference/glossary.md) — terms and acronyms.
-- [Bibliography](corpus/reference/bibliography.md) — every cited source, with identifiers and links.
+- [Bibliography](corpus/reference/bibliography.md) — the 42 cited sources, with identifiers and links.
 - [Verification register](corpus/reference/verification.md) — corrections, verified figures and the estimate inventory.

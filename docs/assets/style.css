@@ -130,13 +130,14 @@ p {
 
 .cite {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  font-size: 0.76rem;
+  font-size: 0.82rem;
+  line-height: 1.55;
   color: var(--muted);
   white-space: normal;
 }
 
 .small {
-  font-size: 0.86rem;
+  font-size: 0.9rem;
   color: var(--muted);
 }
 
@@ -155,8 +156,18 @@ table {
   width: 100%;
   border-collapse: collapse;
   margin: 1.1rem 0 1.5rem;
-  font-size: 0.88rem;
-  line-height: 1.45;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table-scroll table {
+  margin: 0;
 }
 
 th,
@@ -169,7 +180,7 @@ td {
 
 th {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -217,7 +228,7 @@ li {
 
 .card a {
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  font-size: 0.74rem;
+  font-size: 0.78rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   text-decoration: none;
@@ -228,7 +239,7 @@ footer {
   margin-top: 3rem;
   padding-top: 1.2rem;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  font-size: 0.74rem;
+  font-size: 0.8rem;
   line-height: 1.6;
   color: var(--muted);
 }
@@ -243,29 +254,84 @@ footer p {
   }
 
   h1 {
-    font-size: 1.85rem;
+    font-size: 1.8rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+    margin-top: 2.4rem;
+    padding-top: 1rem;
   }
 
   main {
-    padding-top: 2.2rem;
+    padding-top: 2rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
   }
 
   .site-header {
     padding: 0.9rem 1rem;
   }
 
-  main {
-    padding-left: 1rem;
-    padding-right: 1rem;
+  nav a {
+    font-size: 0.76rem;
+  }
+
+  .cite {
+    font-size: 0.84rem;
+  }
+
+  footer {
+    font-size: 0.82rem;
   }
 
   table {
-    font-size: 0.82rem;
+    font-size: 0.9rem;
   }
 
   th,
   td {
-    padding: 0.45rem 0.4rem;
+    padding: 0.55rem 0.5rem;
+  }
+
+  .table-scroll {
+    margin: 1rem 0 1.5rem;
+  }
+
+  .table-scroll table {
+    min-width: 560px;
+  }
+
+  table.two-col,
+  table.two-col tbody,
+  table.two-col tr,
+  table.two-col td {
+    display: block;
+    width: 100%;
+  }
+
+  table.two-col thead {
+    display: none;
+  }
+
+  table.two-col tr {
+    border-bottom: 1px solid var(--rule);
+    padding: 0.9rem 0;
+  }
+
+  table.two-col tr:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  table.two-col td {
+    border-bottom: none;
+    padding: 0.1rem 0;
+  }
+
+  table.two-col td:first-child {
+    font-weight: 600;
+    margin-bottom: 0.25rem;
   }
 }
 

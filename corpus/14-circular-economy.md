@@ -67,7 +67,7 @@ Eco Rating data show that raw materials and manufacturing account for about 74% 
 
 The International Telecommunication Union reports that 81 countries have adopted e-waste legislation and 67 include extended producer responsibility (EPR) provisions. Countries with well-enforced rules report collection rates of up to 25%, against negligible rates where no legislation exists. `[ITU-EWASTE-2025, p. 2]`
 
-EPR shifts responsibility to producers for collection and treatment. Operators and OEMs should map their obligations by country, including take-back targets, reporting and controlled recycling.
+EPR shifts responsibility to producers for collection and treatment. Operators and OEMs should map their obligations by country, including take-back targets, reporting and controlled recycling. ITU-T L.1037 sets requirements for collection, transport, storage, dismantling, valorisation and final disposal, including transboundary movements and environmentally sound management. `[ITU-L1037, §8]`
 
 ## Metrics
 

@@ -74,6 +74,8 @@ Use a RACI matrix (responsible, accountable, consulted, informed) for each categ
 
 ## Calculating
 
+ITU-T L.1420 provides an organizational ICT methodology that supplements ISO 14064-1 and the GHG Protocol; it covers Scope 1, Scope 2 and, where assessed, Scope 3, and specifies base-year, recalculation and reporting requirements. `[ITU-L1420, §8]`
+
 - Use one calculation model with category modules.
 - Keep factor and activity data separate so a factor update can be tested.
 - Calculate location-based and market-based Scope 2 separately.

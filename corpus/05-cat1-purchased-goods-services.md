@@ -106,6 +106,8 @@ Ask suppliers for:
 
 Reject or flag footprints that omit upstream mining, use a different functional unit or do not state the GWP set.
 
+The GHG Protocol ICT Sector Guidance complements the Product Standard with a method for telecommunications network services, including a functional unit and a boundary for the service. `[GHGP-ICT, ch. 2, §2.3]`
+
 ## Data collection in practice
 
 - Build a **spend cube** from accounts payable, tagged by category, supplier, country and business unit.

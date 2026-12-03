@@ -52,7 +52,7 @@ For GitHub Pages, set **Settings → Pages → Source** to **Deploy from a branc
 | [Calculation recipes](corpus/20-calculation-recipes.md) | Step-by-step formulas with worked, clearly labelled examples | 1-7, 11, 15 |
 | [Enablement and avoided emissions](corpus/21-enablement-avoided-emissions.md) | Enabling effects, baselines, rebound and separate reporting | Outside the inventory |
 | [Glossary](corpus/reference/glossary.md) | Terms and acronyms | - |
-| [Bibliography](corpus/reference/bibliography.md) | All cited sources with identifiers and links | - |
+| [Bibliography](corpus/reference/bibliography.md) | All 42 cited sources with identifiers and links | - |
 | [Verification register](corpus/reference/verification.md) | Corrections, verified figures and the estimate inventory | - |
 
 ## Verification
@@ -63,7 +63,7 @@ Version 0.2 checks the corpus's quantitative claims against primary sources and 
 - the verified figures, with the locator used in the text;
 - the numbers that remain modelled, derived, illustrative or rule-based, and why.
 
-Every citation now carries a page, section, table, box or criterion locator. The build script rejects a citation that has only a key.
+Every citation now carries a page, section, table, box or criterion locator. The build script rejects a citation that has only a key. The bibliography contains 42 entries, and every entry is cited in the corpus.
 
 ## How to use this corpus with an LLM
 

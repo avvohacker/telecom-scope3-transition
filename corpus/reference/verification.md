@@ -54,6 +54,11 @@ The corpus review date is 2026-12-03. Sources published after that date are outs
 | E-waste policy | 81 countries / 67 EPR / 25% collection cited to ITU-T L.1037 | Reattributed to the ITU-D policy report, second edition 2025. | ITU-EWASTE-2025, p. 2 |
 | JRC smartphone footprint | 77.2 kgCO2e, 76% materials and manufacturing, 11% use, cited to the JRC report | The JRC PDF returned HTTP 403. The figures are confirmed in the open-access article by the same authors; the citation now points to the article. | CORDELLA-2021, §3.1.1, Figure 2 |
 
+### 2.1 Bibliographic corrections
+
+- `ITU-L1420` was dated 2021 in the bibliography. The current edition is ITU-T L.1420 (02/2012), approved on 6 February 2012; the entry and the citation in Document 19 now use that edition.
+- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 42 entries, all cited.
+
 ## 3. Verified figures
 
 ### 3.1 GSMA Mobile Net Zero 2026
@@ -140,6 +145,7 @@ The corpus review date is 2026-12-03. Sources published after that date are outs
 | TPT principles | five principles and 19 sub-elements | TPT, pp. 15-16, 21 | R |
 | IFRS S2 transition plan | paragraph 14(a)(iv) | IFRS-S2, para. 14(a)(iv), p. 11 | R |
 | OECD network footprint | 57% devices, 26% networks, 16% data centres; France 79/16/5 | OECD-NETWORKS, p. 17 | M |
+| France digital footprint, 2022 | 29.5 MtCO2e, 4.4% of the national carbon footprint; 50% devices, 46% data centres, 4% networks | ADEME-ARCEP, p. 4 | M |
 | Connect Europe Scope 3 share | around 80%; 80-90% of it upstream | CONNECT-EUROPE-2026, p. 69 | V |
 | World Bank refurbished equipment | basebands, radio modules, batteries, rectifiers, power equipment | WORLD-BANK-GREENTEL, p. 17 | V |
 | CK Hutchison tower treatment | operational control; TowerCo passive assets in Scope 1-2 where controlled | CKH-GHG, pp. 1-2 | V |
@@ -178,6 +184,7 @@ These are the source's own estimates, usually built from voluntary disclosures a
 | 300 TWh; 1% of global electricity; 15%/yr intensity improvement; 0.13 kWh/GB; 87% RAN share | Doc 12 | GSMA and GSMA Intelligence estimates from operator disclosures and selected benchmarks. The 300 TWh covers mobile network operators, not tower companies or fixed-only operators. The 0.13 kWh/GB and 87% come from a benchmark of participating operators, not a census. |
 | 37% renewable electricity; 54 TWh; 16 MtCO2e avoided; 12 operators at 100% | Doc 13 | GSMA 2025 estimate from CDP disclosures. The 16 MtCO2e is a counterfactual: it is what emissions would have been without the purchases, not an observed reduction. |
 | 57% devices / 26% networks / 16% data centres; France 79/16/5 | Doc 00 | OECD literature synthesis. The split depends on the system boundary and the country; the France case is not a global default. |
+| France 29.5 MtCO2e; 50% devices / 46% data centres / 4% networks | Doc 00 | ADEME–Arcep 2025 update. It includes French use hosted in data centres abroad, so it is not comparable with the 2022 French 79/16/5 split. |
 | 80% of smartphone impact from manufacturing; 4% of electricity and 1.4% of GHG for ICT | Doc 10 | UNCTAD synthesis of external studies. The underlying studies use different boundaries and years; the figures are indicative. |
 | 74/19/6/1 lifecycle profile | Doc 14 | Eco Rating statistics aggregate manufacturer declarations under a common method. They are model results, not measurements of a specific device. |
 | 77.2 kgCO2e per smartphone; 76% materials and manufacturing; 11% use | Doc 10 | Life-cycle model for a representative smartphone over 4.5 years. The result depends on the device configuration, grid mix and use assumptions. |
@@ -237,7 +244,7 @@ These are criteria, not measurements. They are included here because readers oft
 | GSMA Intelligence 87% RAN share and 0.13 kWh/GB | The full GSMA Intelligence report was not downloaded; the figures come from a public excerpt of p. 11. | Retained as a benchmark with the page locator, but flagged as a secondary excerpt in this register. |
 | GSMA 2025 printed pagination | The PDF used for verification has no reliable printed page numbers. | Citations use the "Executive summary" section rather than a page. |
 | ITU L.1390, L.1470 and L.1480 page numbers | The recommendations were checked by section structure; page numbers vary by edition and language. | Citations use section names or numbers. |
-| JRC report Table 30 | The JRC PDF returned HTTP 403. | The smartphone figures are cited to the open-access Cordella et al. article, which reports the same model. |
+| JRC report Table 30 | The JRC repository PDF returned HTTP 403. | The smartphone figures remain cited to the open-access Cordella et al. article; Document 10 also cites the JRC baseline and Table 30, located in the publisher's indexed PDF text. |
 | UNCTAD 1.4% and 4% | Verified through the official chapter PDF text; the PDF is image-heavy in places. | Retained with chapter and page locator. |
 
 ## 5. What was not verified

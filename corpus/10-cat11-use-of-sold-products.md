@@ -30,7 +30,7 @@ The category is about products the company sells, not about the company's own op
 | Connectivity service (voice, data) | Generally no | The network energy is the operator's Scope 2; the customer's use of the service is not a product use phase |
 | Cloud and hosting service | Generally no in Category 11 | Data-centre energy is the provider's Scope 1-2; the customer reports purchased cloud in Category 1 |
 
-ITU-T Supplement 57 describes Category 11 for telecom operators as the operation of products and services, including support equipment for power supply and cooling. It should be read together with the GHG Protocol: the operator's own network remains Scope 2. `[ITU-SUP57, Category 11, p. 58]` `[GHGP-S3, §5.5, Category 11]`
+ITU-T Supplement 57 describes Category 11 for telecom operators as the operation of products and services, including support equipment for power supply and cooling. It should be read together with the GHG Protocol: the operator's own network remains Scope 2. `[ITU-SUP57, Category 11, p. 58]` `[GHGP-S3, §5.5, Category 11]` The GHG Protocol ICT Sector Guidance treats a telecommunications network service as a product system with a functional unit and a defined boundary, which is the right frame when equipment is sold to another operator. `[GHGP-ICT, ch. 2, §2.3]`
 
 ## Methods
 
@@ -78,7 +78,7 @@ The inputs are invented. A real calculation would use the field power profile, i
 
 ## Why device use is often smaller than manufacturing
 
-For smartphones, manufacturing dominates the lifecycle footprint. The Joint Research Centre's baseline found 77.2 kgCO2e per device over 4.5 years, with materials and manufacturing at about 76% and use at about 11%. `[CORDELLA-2021, §3.1.1, Figure 2]` Eco Rating's 2025 statistics report a lifecycle profile of roughly 74% raw materials and manufacturing, 19% use and maintenance, 6% transport and 1% end-of-life. `[ECO-RATING, p. 21]` UNCTAD similarly notes that around 80% of a smartphone's lifecycle impact comes from manufacturing. `[UNCTAD-DER-2024, ch. III, p. 72]`
+For smartphones, manufacturing dominates the lifecycle footprint. The Joint Research Centre's baseline found 77.2 kgCO2e per device over 4.5 years, with materials and manufacturing at about 76% and use at about 11%. `[CORDELLA-2021, §3.1.1, Figure 2]` The underlying JRC assessment reports the same baseline and gives the stage contributions in Table 30; the peer-reviewed article is cited for the figures because it is openly accessible. `[JRC-2020, §5.4.1.1, Table 30]` Eco Rating's 2025 statistics report a lifecycle profile of roughly 74% raw materials and manufacturing, 19% use and maintenance, 6% transport and 1% end-of-life. `[ECO-RATING, p. 21]` UNCTAD similarly notes that around 80% of a smartphone's lifecycle impact comes from manufacturing. `[UNCTAD-DER-2024, ch. III, p. 72]`
 
 For always-on CPE, the balance shifts: a router that runs for years can consume more energy than was embodied in its manufacture. This is why Category 11 matters more for CPE than for handsets.
 

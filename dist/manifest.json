@@ -1,8 +1,8 @@
 {
   "corpus_version": "0.2",
-  "generated_at": "2026-12-03T12:35:57+00:00",
+  "generated_at": "2026-12-03T13:29:40+00:00",
   "document_count": 24,
-  "chunk_count": 271,
+  "chunk_count": 272,
   "bibliography_keys": 42,
   "documents": [
     {
@@ -20,7 +20,7 @@
         15
       ],
       "chunks": 8,
-      "words": 1125
+      "words": 1255
     },
     {
       "id": "S3-TEL-01",
@@ -106,7 +106,7 @@
         1
       ],
       "chunks": 15,
-      "words": 1131
+      "words": 1162
     },
     {
       "id": "S3-TEL-06",
@@ -169,7 +169,7 @@
         11
       ],
       "chunks": 13,
-      "words": 978
+      "words": 1050
     },
     {
       "id": "S3-TEL-11",
@@ -220,7 +220,7 @@
         12
       ],
       "chunks": 11,
-      "words": 1044
+      "words": 1066
     },
     {
       "id": "S3-TEL-15",
@@ -302,7 +302,7 @@
         15
       ],
       "chunks": 12,
-      "words": 1093
+      "words": 1128
     },
     {
       "id": "S3-TEL-20",
@@ -349,8 +349,8 @@
       "level": "reference",
       "path": "corpus/reference/verification.md",
       "scope3_categories": [],
-      "chunks": 18,
-      "words": 3827
+      "chunks": 19,
+      "words": 3992
     }
   ]
 }

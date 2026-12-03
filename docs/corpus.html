@@ -28,7 +28,7 @@
     <section>
       <h2>How the documents are structured</h2>
       <p>Each document begins with machine-readable frontmatter: a stable identifier, title, level, Scope 3 categories, telecom segments, methods, key sources, review date and status. The body is self-contained and uses the citation form <code>[KEY, locator]</code>. The bibliography resolves every key; the verification register records the locator and status of each quantitative claim.</p>
-      <p>The corpus contains 24 documents and 271 sections. The build script validates the frontmatter, the citation keys and the presence of a locator on every citation, then writes a retrieval corpus in JSON Lines for use with language models.</p>
+      <p>The corpus contains 24 documents, 272 sections and 42 sources; all 42 are cited in the text. The build script validates the frontmatter, the citation keys and the presence of a locator on every citation, then writes a retrieval corpus in JSON Lines for use with language models.</p>
     </section>
 
     <section>
@@ -105,7 +105,7 @@
           <tr><td><a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/20-calculation-recipes.md">20. Calculation recipes</a></td><td>Step-by-step formulas with worked, labelled examples.</td><td>1–7, 11, 15</td></tr>
           <tr><td><a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/21-enablement-avoided-emissions.md">21. Enablement and avoided emissions</a></td><td>Enabling effects, baselines, rebound and separate reporting.</td><td>Outside the inventory</td></tr>
           <tr><td><a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/glossary.md">Glossary</a></td><td>Terms and acronyms used in the corpus.</td><td>—</td></tr>
-          <tr><td><a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/bibliography.md">Bibliography</a></td><td>All 42 cited sources with identifiers and links.</td><td>—</td></tr>
+          <tr><td><a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/bibliography.md">Bibliography</a></td><td>The 42 bibliography entries, all cited in the corpus, with identifiers and links.</td><td>—</td></tr>
           <tr><td><a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/verification.md">Verification register</a></td><td>Corrections, verified figures and the estimate inventory.</td><td>—</td></tr>
         </tbody>
       </table>
