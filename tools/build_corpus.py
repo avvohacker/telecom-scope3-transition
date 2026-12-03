@@ -1,0 +1,295 @@
+#!/usr/bin/env python3
+"""Validate the corpus and build retrieval-ready JSONL chunks.
+
+Usage:
+    python3 tools/build_corpus.py --check    # validate only
+    python3 tools/build_corpus.py            # validate and write dist/
+
+The script uses only the Python standard library. It expects one Markdown
+document per topic under corpus/, each starting with a YAML-style frontmatter
+block delimited by '---'. Only simple scalars, quoted strings and inline lists
+are supported, which is all the corpus uses.
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CORPUS_DIR = ROOT / "corpus"
+BIBLIOGRAPHY = CORPUS_DIR / "reference" / "bibliography.md"
+DEFAULT_OUT = ROOT / "dist"
+
+REQUIRED_FIELDS = [
+    "id",
+    "title",
+    "level",
+    "scope3_categories",
+    "telecom_segments",
+    "methods",
+    "key_sources",
+    "last_reviewed",
+    "status",
+]
+ALLOWED_LEVELS = {"foundational", "applied", "reference"}
+ID_PATTERN = re.compile(r"^S3-TEL-[A-Z0-9-]+$")
+HEADING_PATTERN = re.compile(r"^(#{2,3})\s+(.*)$")
+CITATION_PATTERN = re.compile(r"\[([A-Z][A-Z0-9-]{1,30})\]")
+BIB_KEY_PATTERN = re.compile(r"^###\s+([A-Z][A-Z0-9-]+)\s*$", re.MULTILINE)
+
+
+def parse_scalar(raw: str):
+    raw = raw.strip()
+    if raw.startswith("[") and raw.endswith("]"):
+        inner = raw[1:-1].strip()
+        if not inner:
+            return []
+        items = []
+        for part in inner.split(","):
+            part = part.strip().strip('"').strip("'")
+            if part.isdigit():
+                items.append(int(part))
+            else:
+                items.append(part)
+        return items
+    if (raw.startswith('"') and raw.endswith('"')) or (
+        raw.startswith("'") and raw.endswith("'")
+    ):
+        return raw[1:-1]
+    return raw
+
+
+def split_frontmatter(text: str):
+    """Return (metadata, body). Metadata is empty when no frontmatter exists."""
+    text = text.replace("\r\n", "\n")
+    if not text.startswith("---\n"):
+        return {}, text
+    end = text.find("\n---\n", 4)
+    if end == -1:
+        raise ValueError("frontmatter opened but never closed")
+    block = text[4:end]
+    body = text[end + 5 :]
+    meta = {}
+    for line in block.splitlines():
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        if ":" not in line:
+            raise ValueError(f"invalid frontmatter line: {line!r}")
+        key, value = line.split(":", 1)
+        meta[key.strip()] = parse_scalar(value)
+    return meta, body
+
+
+def bibliography_keys() -> set[str]:
+    if not BIBLIOGRAPHY.exists():
+        return set()
+    return set(BIB_KEY_PATTERN.findall(BIBLIOGRAPHY.read_text(encoding="utf-8")))
+
+
+def iter_documents():
+    for path in sorted(CORPUS_DIR.rglob("*.md")):
+        if path.name == BIBLIOGRAPHY.name and path.parent == BIBLIOGRAPHY.parent:
+            continue
+        yield path, path.read_text(encoding="utf-8")
+
+
+def chunk_document(doc_id: str, meta: dict, body: str):
+    """Split a document into chunks at H2 and H3 boundaries."""
+    lines = body.splitlines()
+    h1 = ""
+    h2 = ""
+    h3 = ""
+    chunks = []
+    buffer: list[str] = []
+
+    def heading_path():
+        path = [h1] if h1 else []
+        if h2:
+            path.append(h2)
+        if h3:
+            path.append(h3)
+        return path
+
+    def flush(heading_path: list[str]):
+        text = "\n".join(buffer).strip()
+        if not text:
+            return
+        text = re.sub(r"\n{3,}", "\n\n", text)
+        tokens = max(1, round(len(text.split()) * 1.33))
+        chunks.append(
+            {
+                "doc_id": doc_id,
+                "doc_title": meta.get("title", ""),
+                "level": meta.get("level", ""),
+                "scope3_categories": meta.get("scope3_categories", []),
+                "telecom_segments": meta.get("telecom_segments", []),
+                "methods": meta.get("methods", []),
+                "key_sources": meta.get("key_sources", []),
+                "last_reviewed": meta.get("last_reviewed", ""),
+                "chunk_id": f"{doc_id}#{len(chunks) + 1:02d}",
+                "heading_path": heading_path,
+                "text": text,
+                "word_count": len(text.split()),
+                "tokens_est": tokens,
+                "sources_in_text": sorted(set(CITATION_PATTERN.findall(text))),
+            }
+        )
+
+    for line in lines:
+        match = HEADING_PATTERN.match(line)
+        if match:
+            level, heading = len(match.group(1)), match.group(2).strip()
+            if level == 2:
+                flush(heading_path())
+                buffer = []
+                h2 = heading
+                h3 = ""
+                buffer.append(line)
+            elif level == 3:
+                flush(heading_path())
+                buffer = []
+                h3 = heading
+                buffer.append(line)
+            else:
+                buffer.append(line)
+            continue
+        if line.startswith("# "):
+            h1 = line[2:].strip()
+            buffer.append(line)
+            continue
+        buffer.append(line)
+    flush(heading_path())
+    return chunks
+
+
+def validate(docs, known_sources):
+    errors = []
+    warnings = []
+    seen_ids = {}
+
+    for path, meta, body in docs:
+        rel = path.relative_to(ROOT)
+        if not meta:
+            errors.append(f"{rel}: missing frontmatter")
+            continue
+        for field in REQUIRED_FIELDS:
+            if field not in meta:
+                errors.append(f"{rel}: missing required field '{field}'")
+        doc_id = meta.get("id", "")
+        if not ID_PATTERN.match(str(doc_id)):
+            errors.append(f"{rel}: invalid id {doc_id!r}")
+        if doc_id in seen_ids:
+            errors.append(f"{rel}: duplicate id {doc_id!r} also used by {seen_ids[doc_id]}")
+        seen_ids[doc_id] = rel
+        if meta.get("level") not in ALLOWED_LEVELS:
+            errors.append(f"{rel}: invalid level {meta.get('level')!r}")
+        reviewed = str(meta.get("last_reviewed", ""))
+        try:
+            dt.date.fromisoformat(reviewed)
+        except ValueError:
+            errors.append(f"{rel}: last_reviewed is not an ISO date: {reviewed!r}")
+        for source in meta.get("key_sources", []):
+            if source not in known_sources:
+                errors.append(f"{rel}: unknown key_sources entry {source!r}")
+        if "TODO" in body or "TBD" in body:
+            warnings.append(f"{rel}: contains TODO/TBD")
+        if not re.search(r"^## ", body, re.MULTILINE):
+            warnings.append(f"{rel}: no H2 sections")
+        for key in set(CITATION_PATTERN.findall(body)):
+            if key not in known_sources:
+                errors.append(f"{rel}: citation key {key!r} not in bibliography")
+
+    return errors, warnings
+
+
+def main(argv=None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="validate without writing")
+    parser.add_argument("--out", default=str(DEFAULT_OUT), help="output directory")
+    args = parser.parse_args(argv)
+
+    known_sources = bibliography_keys()
+    if not known_sources:
+        print("ERROR: bibliography has no parseable '### KEY' entries", file=sys.stderr)
+        return 1
+
+    docs = []
+    for path, text in iter_documents():
+        try:
+            meta, body = split_frontmatter(text)
+        except ValueError as exc:
+            print(f"ERROR: {path.relative_to(ROOT)}: {exc}", file=sys.stderr)
+            return 1
+        docs.append((path, meta, body))
+
+    errors, warnings = validate(docs, known_sources)
+    for warning in warnings:
+        print(f"WARNING: {warning}", file=sys.stderr)
+    if errors:
+        for error in errors:
+            print(f"ERROR: {error}", file=sys.stderr)
+        print(f"\nValidation failed with {len(errors)} error(s).", file=sys.stderr)
+        return 1
+
+    all_chunks = []
+    doc_rows = []
+    for path, meta, body in docs:
+        chunks = chunk_document(meta["id"], meta, body)
+        all_chunks.extend(chunks)
+        doc_rows.append(
+            {
+                "id": meta["id"],
+                "title": meta["title"],
+                "level": meta["level"],
+                "path": str(path.relative_to(ROOT)),
+                "scope3_categories": meta.get("scope3_categories", []),
+                "chunks": len(chunks),
+                "words": sum(c["word_count"] for c in chunks),
+            }
+        )
+
+    doc_rows.sort(key=lambda row: row["id"])
+    all_chunks.sort(key=lambda chunk: (chunk["doc_id"], chunk["chunk_id"]))
+
+    if args.check:
+        print(
+            f"OK: {len(docs)} documents, {len(all_chunks)} chunks, "
+            f"{len(known_sources)} bibliography keys."
+        )
+        return 0
+
+    out_dir = Path(args.out)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    jsonl_path = out_dir / "corpus.jsonl"
+    manifest_path = out_dir / "manifest.json"
+
+    with jsonl_path.open("w", encoding="utf-8") as handle:
+        for chunk in all_chunks:
+            handle.write(json.dumps(chunk, ensure_ascii=False) + "\n")
+
+    manifest = {
+        "corpus_version": "0.1",
+        "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "document_count": len(docs),
+        "chunk_count": len(all_chunks),
+        "bibliography_keys": len(known_sources),
+        "documents": doc_rows,
+    }
+    manifest_path.write_text(
+        json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+
+    print(
+        f"Wrote {jsonl_path.relative_to(ROOT)} ({len(all_chunks)} chunks) and "
+        f"{manifest_path.relative_to(ROOT)} ({len(docs)} documents)."
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,2 +1,111 @@
 # telecom-scope3-transition
+
 LLM-ready research corpus for Scope 3 measurement methods and transition plans to decarbonize telecom value chains. Covers upstream and downstream emissions, purchased goods and services, capital goods and equipment, asset energy efficiency, renewables (including self-generation), and circular practices to cut waste and recover resources.
+
+## Purpose
+
+This repository is a structured knowledge base, not a report. It is written to be read by people and retrieved by large language models (LLMs): every document is self-contained, uses one citation scheme, and carries machine-readable frontmatter.
+
+It answers three practical questions:
+
+1. How are telecom value-chain emissions measured, category by category?
+2. Which methods and data sources are defensible, and where do they fail?
+3. How does a measurement baseline become a transition plan with targets, levers, financing and governance?
+
+## Who this is for
+
+- Sustainability and climate teams at mobile, fixed and converged operators.
+- Tower companies, equipment vendors, device OEMs, distributors and recyclers in the telecom value chain.
+- Analysts, investors, auditors and regulators reviewing telecom climate claims.
+- LLM and RAG (retrieval-augmented generation) builders who need clean, cited source material.
+
+## Corpus map
+
+| Document | Topic | Main Scope 3 categories |
+|---|---|---|
+| [Telecom value chain](corpus/00-telecom-value-chain.md) | Actors, emission hotspots and materiality profile | All |
+| [Scopes, boundaries and consolidation](corpus/01-scopes-boundaries-consolidation.md) | Organizational and operational boundaries; towers, sharing, leases | All |
+| [Scope 3 categories](corpus/02-scope3-categories.md) | The 15 categories, minimum boundaries and telecom relevance | 1-15 |
+| [Data quality and uncertainty](corpus/03-data-quality-uncertainty.md) | Data quality indicators, primary vs secondary data, uncertainty | All |
+| [Emission factors](corpus/04-emission-factors.md) | Factor hierarchies, sources, matching rules and common errors | 1-3, 11 |
+| [Category 1: purchased goods and services](corpus/05-cat1-purchased-goods-services.md) | Network equipment, CPE, devices, services and outsourcing | 1 |
+| [Category 2: capital goods](corpus/06-cat2-capital-goods.md) | Network rollout, fibre, data centres and infrastructure | 2 |
+| [Category 3: fuel- and energy-related activities](corpus/07-cat3-fuel-energy-related.md) | Well-to-tank, transmission and distribution losses | 3 |
+| [Other upstream categories](corpus/08-other-upstream.md) | Transport, waste, business travel, commuting, leased assets | 4-8 |
+| [Downstream categories other than use](corpus/09-downstream-non-use.md) | Downstream transport, processing, end-of-life, leased assets, franchises | 9, 10, 12-14 |
+| [Category 11: use of sold products](corpus/10-cat11-use-of-sold-products.md) | Devices, customer premises equipment and services | 11 |
+| [Category 15: investments](corpus/11-cat15-investments.md) | Joint ventures, associates, infrastructure funds and financed emissions | 15 |
+| [Network energy efficiency](corpus/12-network-energy-efficiency.md) | RAN, data centres, energy intensity metrics and levers | 2, 3, 11 |
+| [Renewables and self-generation](corpus/13-renewables-self-generation.md) | PPAs, certificates, on-site generation and Scope 2 accounting | 1-3 |
+| [Circular economy](corpus/14-circular-economy.md) | Take-back, refurbishment, reuse, recycling and lifetime extension | 1, 5, 12 |
+| [Supplier engagement](corpus/15-supplier-engagement.md) | Data requests, product carbon footprints and engagement targets | 1-2 |
+| [Target setting with the SBTi](corpus/16-target-setting-sbti.md) | SBTi criteria V1.3.1 and V2.0, coverage and pathways | All |
+| [Transition plan frameworks](corpus/17-transition-plan-frameworks.md) | TPT, IFRS S2 and disclosure expectations | All |
+| [Transition plan components](corpus/18-transition-plan-components.md) | Levers, capex, governance, engagement and adaptation | All |
+| [Measurement workflow](corpus/19-measurement-workflow.md) | Annual inventory cycle, roles, controls and assurance | All |
+| [Calculation recipes](corpus/20-calculation-recipes.md) | Step-by-step formulas with worked, clearly labelled examples | 1-7, 11, 15 |
+| [Enablement and avoided emissions](corpus/21-enablement-avoided-emissions.md) | Enabling effects, baselines, rebound and separate reporting | Outside the inventory |
+| [Glossary](corpus/reference/glossary.md) | Terms and acronyms | - |
+| [Bibliography](corpus/reference/bibliography.md) | All cited sources with identifiers and links | - |
+
+## How to use this corpus with an LLM
+
+The corpus is designed for retrieval-augmented generation (RAG). Three entry points work well:
+
+1. **Whole-corpus ingest.** Load `dist/corpus.jsonl`, one JSON object per section, with stable `chunk_id`, document metadata, heading path and estimated token count.
+2. **Document routing.** Give the model `index.md` first and let it select documents by question, then load only those files.
+3. **Question answering.** Retrieve the top chunks by embedding similarity, then require the model to cite source keys exactly as written (for example `[GHGP-S3]`). The bibliography resolves every key.
+
+Recommended prompt constraint:
+
+> Answer only from the retrieved sections. Keep the distinction between Scope 1, 2 and 3. State the method tier used (supplier-specific, average-data, spend-based or hybrid). If the corpus does not establish a number, say so instead of estimating.
+
+## Conventions
+
+- **Units.** Emissions are in metric tonnes of carbon dioxide equivalent (`tCO2e`) unless a section states otherwise; intensities use `kgCO2e` per functional unit. Energy is in `kWh`, `MWh`, `GWh` or `TWh`; data volumes in `GB`, `TB` or `PB`.
+- **GWP basis.** Figures are quoted as published. When building an inventory, use one consistent IPCC Assessment Report set (AR5 or AR6) and disclose it; do not mix sets across years.
+- **Scope terminology.** Scope 1 covers direct emissions from owned or controlled sources; Scope 2 covers purchased electricity, heat, steam and cooling; Scope 3 covers all other value-chain emissions, split into the 15 GHG Protocol categories.
+- **Citations.** Square-bracket keys such as `[GHGP-S3]` refer to entries in the [bibliography](corpus/reference/bibliography.md). Sources are primary standards, sector guidance, peer-reviewed studies or company disclosures, in that order of preference.
+- **Illustrative numbers.** Worked examples use round, explicitly labelled illustrative inputs. They show the arithmetic, not a benchmark.
+- **Dates.** "Current" means the state of the source on the corpus review date, 2026-12-03.
+
+## Machine-readable frontmatter
+
+Every document starts with a block like:
+
+```yaml
+---
+id: S3-TEL-05
+title: "Scope 3 Category 1: purchased goods and services"
+level: applied
+scope3_categories: [1]
+telecom_segments: [mobile network operator, fixed network operator, equipment vendor]
+methods: [supplier-specific, average-data, spend-based, hybrid]
+key_sources: [GHGP-S3, ITU-SUP57, GSMA-MNZ-2026]
+last_reviewed: 2026-12-03
+status: v0.1
+---
+```
+
+`id` is unique and stable. `level` is one of `foundational`, `applied` or `reference`. `status` is `v0.1` for this first release. The build script validates these fields and the citation keys.
+
+## Build and validate
+
+The corpus is plain Markdown, so no build is required to read it. To regenerate the retrieval artefacts:
+
+```bash
+python3 tools/build_corpus.py
+```
+
+This validates frontmatter and citation keys, then writes `dist/corpus.jsonl` (one JSON object per section) and `dist/manifest.json` (document inventory). Use `--check` in continuous integration (CI) to validate without writing.
+
+## Status and limitations
+
+- Version `v0.1`, first assembled on 2026-12-03.
+- The corpus synthesises public standards and guidance. It is not audited, not legal advice and not a substitute for a verifier's opinion.
+- Sector data changes every year. Figures from the GSMA, DESNZ and SBTi are dated in the text; refresh them before using a number in a filing.
+- Coverage is global, with European and United Kingdom examples where disclosure rules are most developed.
+
+## Rights and reuse
+
+No licence is granted. All rights reserved.

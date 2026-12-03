@@ -1,0 +1,159 @@
+---
+id: S3-TEL-19
+title: "The annual Scope 3 measurement workflow"
+level: applied
+scope3_categories: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor]
+methods: [supplier-specific, average-data, spend-based, hybrid]
+key_sources: [GHGP-S3, GHGP-S2, ITU-SUP57, SBTI-CNZS, TPT]
+last_reviewed: 2026-12-03
+status: v0.1
+---
+
+# The annual Scope 3 measurement workflow
+
+## The cycle in ten steps
+
+| Step | Output | Typical timing |
+|---|---|---|
+| 1. Confirm boundary | Boundary statement, entity list, consolidation approach | Month 1 |
+| 2. Refresh materiality | Ranked categories, screening estimates | Month 1-2 |
+| 3. Select methods | Method statement per category | Month 2 |
+| 4. Collect activity data | Data pack with owners and evidence | Month 3-6 |
+| 5. Collect supplier data | PCFs, allocations, CDP data | Month 3-7 |
+| 6. Calculate | Inventory model with version control | Month 7-8 |
+| 7. Quality review | Data quality scores, reconciliations | Month 8-9 |
+| 8. Internal review | Sign-off by finance, legal and operations | Month 9 |
+| 9. Report and assure | Disclosure, assurance statement | Month 10-11 |
+| 10. Improve | Improvement plan and next-year targets | Month 12 |
+
+The calendar shifts with the financial year. The important discipline is that measurement starts early enough to feed the annual report, not after it.
+
+## Roles
+
+| Role | Responsibility |
+|---|---|
+| Chief sustainability officer | Owns the inventory and the plan |
+| Sustainability team | Runs the process, maintains the model, prepares disclosure |
+| Finance | Provides spend data, reconciles the boundary, signs off |
+| Procurement | Owns supplier data and contracts |
+| Network and operations | Provides energy, fuel, site and asset data |
+| Human resources | Provides headcount, commuting and travel data |
+| Legal | Reviews claims, boundaries and disclosure |
+| Internal audit | Tests controls and data lineage |
+| External assurance provider | Reviews the inventory and the report |
+
+Use a RACI matrix (responsible, accountable, consulted, informed) for each category. Ambiguity about who owns a number is the most common cause of late data.
+
+## Controls that prevent error
+
+1. **Segregation of duties**: the person who prepares a number is not the only person who reviews it.
+2. **Reconciliations**: energy invoices versus meter data; spend cube versus general ledger; device sales versus procurement quantities.
+3. **Version control**: one model, dated versions, change log.
+4. **Change control**: every methodology change is approved, documented and tested for materiality.
+5. **Evidence retention**: invoices, contracts, PCFs, calculations and correspondence retained for the assurance period.
+6. **Access control**: edit rights limited; read-only copies for reviewers.
+7. **Unit tests**: automated checks for unit consistency and outliers.
+8. **Restatement log**: prior-year changes explained.
+
+## Data collection calendar
+
+| Data | Source | Owner | Frequency |
+|---|---|---|---|
+| Electricity by site | Utility bills, meters, landlord statements | Facilities | Monthly |
+| Fuel by site and fleet | Fuel cards, generator logs | Operations | Monthly |
+| Network equipment purchases | Procurement, fixed asset register | Procurement, finance | Quarterly |
+| Device and CPE sales | Sales systems | Commercial | Quarterly |
+| Supplier PCFs | Supplier portal | Procurement | Annual |
+| Spend by category | General ledger | Finance | Monthly |
+| Freight | Logistics invoices | Supply chain | Quarterly |
+| Waste | Waste contractors | Facilities | Quarterly |
+| Business travel | Travel management company | HR, finance | Quarterly |
+| Commuting | Employee survey | HR | Every 2-3 years |
+| Investments | Treasury, legal | Finance | Annual |
+
+## Calculating
+
+- Use one calculation model with category modules.
+- Keep factor and activity data separate so a factor update can be tested.
+- Calculate location-based and market-based Scope 2 separately.
+- Calculate each Scope 3 category independently, then reconcile totals.
+- Store the calculation at the most granular level available (site, supplier, product, country) so it can be reaggregated.
+- Never overwrite a prior year; create a new version.
+
+## Quality review
+
+For each category, check:
+
+1. **Completeness**: does the activity data cover the full reporting period and all entities?
+2. **Consistency**: is the same method used across sites and years?
+3. **Accuracy**: do the units and factors match?
+4. **Cut-off**: are purchases and sales recorded in the correct year?
+5. **Allocation**: are shared costs and shared sites allocated on a stated basis?
+6. **Documentation**: can a reviewer reproduce the number from the evidence?
+
+Score each category with the five data quality indicators. See [Data quality](03-data-quality-uncertainty.md).
+
+## Reporting
+
+A complete disclosure includes:
+
+- Scope 1, Scope 2 location-based and market-based, and Scope 3 by category.
+- The consolidation approach and boundary.
+- The methods and data sources per category.
+- Data quality and the share of primary data.
+- Exclusions and their justification.
+- Base year, GWP set and any restatements.
+- Targets and progress.
+- A statement on assurance.
+
+The GHG Protocol requires reporting by category, not only a total. `[GHGP-S3]`
+
+## Assurance
+
+Assurance levels range from internal review to limited assurance to reasonable assurance. For a first cycle, limited assurance on Scope 1, Scope 2 and the largest Scope 3 categories is a common starting point.
+
+Prepare an evidence pack:
+
+- Boundary and methodology description.
+- Data extract with source references.
+- Calculation workbook.
+- Factor register.
+- Supplier documentation.
+- Reconciliations and variance analysis.
+- Management representations.
+
+Expect the assurer to test samples, re-perform calculations and challenge assumptions. The most common findings are boundary inconsistencies, unit errors, double counting and undocumented estimates.
+
+## Improvement plan
+
+Rank improvements by materiality and feasibility:
+
+| Improvement | Effort | Effect |
+|---|---|---|
+| Replace spend-based Category 1 with supplier PCFs for top suppliers | Medium | High |
+| Sub-meter shared sites | High | High |
+| Add country-specific electricity factors | Low | Medium |
+| Survey commuting | Medium | Low |
+| Automate device sales data | Low | Medium |
+| Add cradle-to-gate data for leased towers | High | Medium |
+
+Set one or two priorities per year. A plan that tries to fix everything at once fixes nothing.
+
+## Common assurance findings
+
+1. A category is described as "not material" without a screening estimate.
+2. Scope 2 market-based is reported without location-based.
+3. T&D losses are double counted.
+4. Capital goods are depreciated over useful life.
+5. Devices sold by third parties are included in the operator's Category 11.
+6. Supplier PCFs use different functional units.
+7. Base year is not recalculated after a divestment.
+8. Renewable certificates are counted without evidence of retirement.
+
+## Related documents
+
+- [Data quality](03-data-quality-uncertainty.md)
+- [Emission factors](04-emission-factors.md)
+- [Calculation recipes](20-calculation-recipes.md)
+- [Transition plan frameworks](17-transition-plan-frameworks.md)
