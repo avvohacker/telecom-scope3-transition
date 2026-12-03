@@ -237,5 +237,6 @@ Categories: outside the inventory.
 ## Reference
 
 - [Glossary](corpus/reference/glossary.md) — terms and acronyms.
-- [Bibliography](corpus/reference/bibliography.md) — the 42 cited sources, with identifiers and links.
+- [Bibliography](corpus/reference/bibliography.md) — the 56 cited sources, with identifiers and links.
 - [Verification register](corpus/reference/verification.md) — corrections, verified figures and the estimate inventory.
+- [Company data cards](corpus/reference/company-data-cards.md) — Deutsche Telekom, Vodafone, Telefónica, Orange and BT: 2023-2025 Scope 3, perimeter, method, sources and GSMA comparison.

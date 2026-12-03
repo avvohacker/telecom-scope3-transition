@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "source": {
     "path": "corpus/reference/verification.md",
-    "sha256": "6466ede7db556be9361276f5287d300659c1093707c53971b1ed50e6f8b47099"
+    "sha256": "ecc37e46797431ae6ee984241f467abf67eb366daddaca41a284ff34f63a41b5"
   },
   "bibliography": {
     "path": "corpus/reference/bibliography.md",
-    "sha256": "fbf833e11e72b92169b230e26d413cce8f643fd1f87179b01f7a4a703e18b636"
+    "sha256": "fc6774c5fbcf92a84946ad09f71e07ee3f78b9b6c2b0a26942d71ff1b1f0a319"
   },
   "csv": {
     "path": "dist/tables.csv",

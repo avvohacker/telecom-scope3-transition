@@ -4,7 +4,7 @@ LLM-ready research corpus for Scope 3 measurement methods and transition plans t
 
 ## Purpose
 
-This repository is a structured knowledge base of 24 documents, not a report. It is written to be read by people and retrieved by large language models (LLMs): every document is self-contained, uses one citation scheme, and carries machine-readable frontmatter.
+This repository is a structured knowledge base of 25 documents, not a report. It is written to be read by people and retrieved by large language models (LLMs): every document is self-contained, uses one citation scheme, and carries machine-readable frontmatter.
 
 It answers three practical questions:
 
@@ -52,8 +52,9 @@ For GitHub Pages, set **Settings → Pages → Source** to **Deploy from a branc
 | [Calculation recipes](corpus/20-calculation-recipes.md) | Step-by-step formulas with worked, clearly labelled examples | 1-7, 11, 15 |
 | [Enablement and avoided emissions](corpus/21-enablement-avoided-emissions.md) | Enabling effects, baselines, rebound and separate reporting | Outside the inventory |
 | [Glossary](corpus/reference/glossary.md) | Terms and acronyms | - |
-| [Bibliography](corpus/reference/bibliography.md) | All 42 cited sources with identifiers and links | - |
+| [Bibliography](corpus/reference/bibliography.md) | All 56 cited sources with identifiers and links | - |
 | [Verification register](corpus/reference/verification.md) | Corrections, verified figures and the estimate inventory | - |
+| [Company data cards](corpus/reference/company-data-cards.md) | Deutsche Telekom, Vodafone, Telefónica, Orange and BT: Scope 3 2023-2025, perimeter, method, sources and GSMA comparison | All |
 
 ## Verification
 
@@ -63,7 +64,7 @@ Version 0.2 checks the corpus's quantitative claims against primary sources and 
 - the verified figures, with the locator used in the text;
 - the numbers that remain modelled, derived, illustrative or rule-based, and why.
 
-Every citation now carries a page, section, table, box or criterion locator. The build script rejects a citation that has only a key. The bibliography contains 42 entries, and every entry is cited in the corpus.
+Every citation now carries a page, section, table, box or criterion locator. The build script rejects a citation that has only a key. The bibliography contains 56 entries, and every entry is cited in the corpus.
 
 ## How to use this corpus with an LLM
 

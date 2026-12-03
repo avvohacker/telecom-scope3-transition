@@ -12,7 +12,7 @@ status: v0.2
 
 # Bibliography
 
-Every citation key used in the corpus resolves to an entry below. The bibliography has 42 entries, all cited in the corpus. Access date is 2026-12-03 unless stated. Prefer the publisher's landing page over a file link, because file links change.
+Every citation key used in the corpus resolves to an entry below. The bibliography has 56 entries, all cited in the corpus. Access date is 2026-12-03 unless stated. Prefer the publisher's landing page over a file link, because file links change.
 
 ## Standards and protocol guidance
 
@@ -91,6 +91,76 @@ Connect Europe. *State of Digital Communications 2026*, February 2026.
 
 Deutsche Telekom. *Corporate Responsibility Report 2025: Circular Economy*, 2025.
 <https://report.telekom.com/cr-report/2025/environment/circular-economy.html>
+
+### DT-AR-2024
+
+Deutsche Telekom. *Annual Report 2024: The 2024 financial year*, 2025. Consolidated Group; the Scope 1-3 table is on p. 135.
+<https://report.telekom.com/annual-report-2024/_assets/downloads/entire-dtag-ar24.pdf>
+
+### DT-AR-2025
+
+Deutsche Telekom. *Annual Report 2025: The 2025 financial year*, 2026. Consolidated Group; the gross Scope 1-3 table is on p. 133 and the Scope 3 category table follows it.
+<https://report.telekom.com/annual-report-2025/_assets/downloads/entire-dtag-ar25.pdf>
+
+### VODAFONE-AR-2025
+
+Vodafone Group Plc. *Annual Report 2025* (Form 20-F), 2025. Fiscal year ended 31 March 2025; the three-year Scope 3 table is on p. 7 and the FY25 narrative on p. 36.
+<https://www.vodafone.com/~/media/Files/V/vodafone/corp/documents/performance/financial-results/2025/form-20-f-2025.pdf>
+
+### VODAFONE-ESG-2025
+
+Vodafone Group Plc. *ESG Addendum 2025 and 2025 ESG Methodology*, 3 June 2025. Emissions across the value chain and the Scope 3 category method.
+<https://reports.investors.vodafone.com/view/997622618>
+
+### TELEFONICA-AR-2023
+
+Telefónica. *Consolidated Annual Report 2023: Management and Sustainability Report*, 2024. Operational-control boundary; the Scope 3 table and category footnotes are on p. 113.
+<https://www.telefonica.com/en/wp-content/uploads/sites/5/2024/03/management-sustainability-report-2023.pdf>
+
+### TELEFONICA-AR-2025
+
+Telefónica. *Consolidated Annual Report 2025: Management and Sustainability Report*, 2026. Financial-control boundary; the 2025 and restated 2024 GHG table is on p. 103 and the category analysis on pp. 100-104.
+<https://www.telefonica.com/en/wp-content/uploads/sites/5/2025/03/consolidated-management-report.pdf>
+
+### TELEFONICA-AENOR-2025
+
+AENOR Confía, SAU. *Verification Statement: Telefónica 2025 GHG Inventory*, 4 March 2026. Financial-control boundary on p. 2; gross Scope 3 and category totals on p. 9.
+<https://www.telefonica.com/en/wp-content/uploads/sites/5/2026/03/AENOR-verification-statement-2025.pdf>
+
+### ORANGE-URD-2025
+
+Orange. *Universal Registration Document 2025*, filed 2 April 2026. The E1-6 gross emissions table is on pp. 381-382; the Scope 3 method and boundary text is at pp. 388-392.
+<https://assets.orange.com/medias/domain12751/media101746/523989-ffp7njes6v-75.pdf>
+
+### BT-AR-2025
+
+BT Group plc. *Annual Report 2025*, 9 June 2025. Fiscal year ended 31 March 2025; the Scope 1-3 table is on p. 71.
+<https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/annual-reports/2025/2025-bt-group-plc-annual-report.pdf>
+
+### BT-ESG-2025
+
+BT Group plc. *ESG Addendum to the BT Group plc Annual Report 2025*, 5 June 2025. Environmental data on p. 10; location-based and market-based Scope 2 definitions on p. 11.
+<https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-bt-group-plc-esg-addendum.pdf>
+
+### BT-AR-2026
+
+BT Group plc. *Annual Report 2026*, 4 June 2026. The FY26 report restates FY25; the Scope 1-3 table and the restatement footnote are on p. 71.
+<https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/annual-reports/2026/2026-bt-group-annual-report.pdf>
+
+### BT-CRP-2025
+
+BT Group plc. *Carbon Reduction Plan 2025*, June 2025. The baseline and current-year Scope 3 category table is on pp. 7-8; the publisher's current URL opens the 2026 edition, so the 2025 locator is the archived edition described here.
+<https://www.bt.com/carbonreductionplan>
+
+### BT-SCOPE3-2025
+
+BT Group plc. *Value Chain Scope 3: Greenhouse Gas Protocol Accounting and Reporting*, June 2025. Scope 3 share, category coverage and method; the 81% statement is on p. 2 and the excluded categories on p. 5.
+<https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-bt-group-value-chain-scope3.pdf>
+
+### BT-METHOD-2025
+
+BT Group plc. *Our Social and Environmental Reporting Methodology 2025*, 23 May 2025. Reporting perimeter, Scope 3 standards and restatement policy.
+<https://www.bt.com/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-our-social-and-environmental-reporting-methodology.pdf>
 
 ### GSMA-MNZ-2026
 

@@ -12,7 +12,7 @@ status: v0.2
 
 # Verification register
 
-This register records the check of every quantitative claim in the corpus against a primary source. It has four parts:
+This register records the check of the quantitative claims in the methodological documents against a primary source. The five [company data cards](company-data-cards.md) have their own source table and comparability notes. The register has four parts:
 
 1. the method and the status codes;
 2. the corrections applied to the corpus;
@@ -57,7 +57,7 @@ The corpus review date is 2026-12-03. Sources published after that date are outs
 ### 2.1 Bibliographic corrections
 
 - `ITU-L1420` was dated 2021 in the bibliography. The current edition is ITU-T L.1420 (02/2012), approved on 6 February 2012; the entry and the citation in Document 19 now use that edition.
-- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 42 entries, all cited.
+- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 56 entries, all cited.
 
 ## 3. Verified figures
 
@@ -249,7 +249,7 @@ These are criteria, not measurements. They are included here because readers oft
 
 ## 5. What was not verified
 
-- Company-specific inventories, assured emissions and target progress: the corpus uses public summaries, not company data rooms.
+- Company-specific inventories: the five data cards in [`company-data-cards.md`](company-data-cards.md) verify reported totals, category shares and their locators against company reports, but do not audit the underlying models or assurance. Target progress is not covered.
 - Supplier product carbon footprints: no supplier PCF was audited for this register.
 - Country-level grid factors other than the United Kingdom: the corpus cites the IEA database and national sources but does not reproduce every factor.
 - The future effect of SBTi V2.0: the standard is in transition; the register records the text as published, not later interpretations.

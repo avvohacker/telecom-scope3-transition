@@ -1,9 +1,9 @@
 {
   "corpus_version": "0.2",
-  "generated_at": "2026-12-03T13:29:40+00:00",
-  "document_count": 24,
-  "chunk_count": 272,
-  "bibliography_keys": 42,
+  "generated_at": "2026-12-03T15:02:24+00:00",
+  "document_count": 25,
+  "chunk_count": 282,
+  "bibliography_keys": 56,
   "documents": [
     {
       "id": "S3-TEL-00",
@@ -350,7 +350,27 @@
       "path": "corpus/reference/verification.md",
       "scope3_categories": [],
       "chunks": 19,
-      "words": 3992
+      "words": 4024
+    },
+    {
+      "id": "S3-TEL-REF-04",
+      "title": "Company data cards: five telecom operators, 2023-2025",
+      "level": "reference",
+      "path": "corpus/reference/company-data-cards.md",
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        11,
+        13,
+        15
+      ],
+      "chunks": 10,
+      "words": 3168
     }
   ]
 }
