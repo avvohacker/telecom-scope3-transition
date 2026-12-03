@@ -7,14 +7,14 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [supplier-specific, product carbon footprint, engagement targets]
 key_sources: [GHGP-S3, GHGP-S3-GUIDE, SBTI-CNZS, ITU-SUP57, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # Supplier engagement and procurement
 
 ## Why engagement is the main lever
 
-Categories 1 and 2 are usually more than half of a telecom operator's Scope 3. `[GSMA-MNZ-2026]` The company does not own the factories or the mines, so it reduces these emissions by changing what it buys and by working with suppliers that decarbonise. Engagement is therefore both a measurement strategy and a reduction strategy.
+Categories 1 and 2 are usually more than half of a telecom operator's Scope 3: in the GSMA 2026 analysis they account for about 37% and 15% respectively, or 52% together. `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]` The company does not own the factories or the mines, so it reduces these emissions by changing what it buys and by working with suppliers that decarbonise. Engagement is therefore both a measurement strategy and a reduction strategy.
 
 ## Segmentation
 
@@ -94,9 +94,9 @@ Use the answers to rank suppliers, not to replace the emissions data.
 
 ## Targets
 
-The SBTi allows supplier engagement targets as a way to cover Scope 3 emissions, alongside absolute reduction targets. The applicable coverage threshold and timeframe depend on the criteria version in force; check the current SBTi criteria and the transition arrangements between V1.3.1 and V2.0. `[SBTI-CNZS]` `[SBTI-CNZS-V2]`
+Under V1.3.1, the SBTi accepts supplier engagement targets as a route to cover Scope 3 emissions, provided the target meets the applicable coverage threshold and timeframe. `[SBTI-CNZS, C17-C20]` V2.0 replaces fixed percentage coverage with a significance-based boundary: every category representing at least 5% of Categories 1-14 must be covered. It also expands supplier engagement into broader supplier or customer alignment pathways, measured as the share of in-transition or net-zero-aligned suppliers or customers. `[SBTI-CNZS-V2, §3.4, p. 10]` A pathway is a target-setting option; it does not waive the requirement to cover material categories.
 
-Under V2.0, Scope 3 target boundaries are based on relevance: categories representing at least 5% of Categories 1-14 must be covered. `[SBTI-CNZS-V2]` For a telecom operator, this usually means Categories 1, 2, 3 and 11.
+For a telecom operator, the 5% test usually brings in Categories 1, 2, 3 and 11: Categories 1 and 2 alone are 52% of Scope 3, and the four together exceed 70%. `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]` Categories 8 and 15 may also cross the threshold, depending on the business model.
 
 Engagement targets should specify:
 

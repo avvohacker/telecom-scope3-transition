@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: []
 key_sources: [TPT, IFRS-S2, SBTI-CNZS, GSMA-MNZ-2026, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # Building the transition plan: levers, capex, governance and adaptation
@@ -47,7 +47,7 @@ A transition plan has ten parts. Each should be traceable to the inventory and t
 | Building efficiency | Scope 2 | Lighting, HVAC, controls | Site leases, capex |
 | Customer solutions | Outside the inventory | Enable customers to reduce emissions | Separate enablement accounting |
 
-`[GSMA-MNZ-2026]` `[ITU-SUP57]`
+`[GSMA-MNZ-2026, ch. 4]` `[ITU-SUP57, §6]`
 
 ## Prioritisation
 

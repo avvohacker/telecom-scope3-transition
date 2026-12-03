@@ -5,9 +5,9 @@ level: applied
 scope3_categories: [1, 2, 5, 12]
 telecom_segments: [mobile network operator, fixed network operator, device OEM, equipment vendor]
 methods: [activity-based, take-back metrics, lifetime extension]
-key_sources: [GSMA-CIRC, ITU-L1024, ITU-L1037, WORLD-BANK-GREENTEL, ECO-RATING]
+key_sources: [GSMA-CIRC, ITU-L1024, ITU-EWASTE-2025, WORLD-BANK-GREENTEL, ECO-RATING]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # Circular economy: reducing waste and recovering resources
@@ -40,15 +40,15 @@ The first two are demand-side reductions inside the company's inventory. The thi
 GSMA's circularity commitment, signed by 17 leading operators as of December 2025, sets two targets for 2030:
 
 - Collected used mobile devices must amount to at least **20%** of new mobile devices distributed directly to customers.
-- **100%** of devices collected through take-back schemes must be repaired, reused or transferred to controlled recycling organisations. `[GSMA-CIRC]`
+- **100%** of devices collected through take-back schemes must be repaired, reused or transferred to controlled recycling organisations. `[GSMA-CIRC, "Targets"]`
 
 These targets define the metrics. The emissions benefit comes from the devices that are refurbished and resold rather than newly manufactured.
 
-Deutsche Telekom reports 2,451,124 fixed-line devices refurbished and 224,077 mobile devices refurbished in 2025, and operates an internal marketplace, the Telekom Equipment Exchange, for reusable network technology across the group. `[DT-CR-2025]`
+Deutsche Telekom reports 2,451,124 fixed-line devices refurbished and 224,077 mobile devices refurbished in 2025, and operates an internal marketplace, the Telekom Equipment Exchange, for reusable network technology across the group. `[DT-CR-2025, "Circular economy"]`
 
 ## Network equipment
 
-Refurbished network equipment is a growing secondary market. Operators procure used or remanufactured basebands, radio modules, batteries, rectifiers and power equipment. `[WORLD-BANK-GREENTEL]` The emissions logic is straightforward: a refurbished radio unit avoids the embodied emissions of a new one, provided it delivers the required performance and reliability.
+Refurbished network equipment is a growing secondary market. Operators procure used or remanufactured basebands, radio modules, batteries, rectifiers and power equipment. `[WORLD-BANK-GREENTEL, p. 17]` The emissions logic is straightforward: a refurbished radio unit avoids the embodied emissions of a new one, provided it delivers the required performance and reliability.
 
 Practical requirements:
 
@@ -59,13 +59,13 @@ Practical requirements:
 
 ## Lifetime extension
 
-ITU-T L.1024 estimates that extending the lifetime of desktops, laptops and Wi-Fi modems by five years could avoid 80–160 MtCO2e globally, and that reusing all Wi-Fi modems produced could avoid around 10–20 MtCO2e per year. `[ITU-L1024]` The numbers are global estimates, not operator-specific, but the direction is robust: for energy-efficient devices, manufacturing dominates the lifecycle, so lifetime is the main lever.
+ITU-T L.1024 estimates that extending the lifetime of desktops, laptops and Wi-Fi modems by five years could avoid 80–160 MtCO2e globally, and that reusing all Wi-Fi modems produced could avoid around 10–20 MtCO2e per year. `[ITU-L1024, Tables 29-30]` The numbers are global estimates, not operator-specific, but the direction is robust: for energy-efficient devices, manufacturing dominates the lifecycle, so lifetime is the main lever.
 
-Eco Rating data show that raw materials and manufacturing account for about 74% of a smartphone's global warming potential, with use and maintenance at about 19%, transport at 6% and end-of-life at 1%. `[ECO-RATING]` Longer life therefore reduces annualised emissions even if the device becomes slightly less efficient with age.
+Eco Rating data show that raw materials and manufacturing account for about 74% of a smartphone's global warming potential, with use and maintenance at about 19%, transport at 6% and end-of-life at 1%. `[ECO-RATING, p. 21]` Longer life therefore reduces annualised emissions even if the device becomes slightly less efficient with age.
 
 ## E-waste and regulation
 
-The International Telecommunication Union reports that 81 countries have adopted e-waste legislation and 67 include extended producer responsibility (EPR) provisions. Countries with well-enforced rules report collection rates of up to 25%, against negligible rates where no legislation exists. `[ITU-L1037]`
+The International Telecommunication Union reports that 81 countries have adopted e-waste legislation and 67 include extended producer responsibility (EPR) provisions. Countries with well-enforced rules report collection rates of up to 25%, against negligible rates where no legislation exists. `[ITU-EWASTE-2025, p. 2]`
 
 EPR shifts responsibility to producers for collection and treatment. Operators and OEMs should map their obligations by country, including take-back targets, reporting and controlled recycling.
 

@@ -7,7 +7,7 @@ telecom_segments: [all]
 methods: []
 key_sources: []
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # Bibliography
@@ -33,7 +33,7 @@ GHG Protocol. *Technical Guidance for Calculating Scope 3 Emissions* (Scope 3 ca
 
 ### GHGP-S2
 
-GHG Protocol. *Scope 2 Guidance: An amendment to the Corporate GHG Protocol*. WRI, 2015. A revision process ran from October 2025 to January 2026; a market-based method update was published in October 2026.
+GHG Protocol. *Scope 2 Guidance: An amendment to the Corporate GHG Protocol*. WRI, 2015. The 2015 edition remains the current text. A public consultation on the guidance ran from 20 October 2025 to 31 January 2026; no replacement edition had been published at the corpus review date.
 <https://ghgprotocol.org/scope-2-guidance>
 
 ### GHGP-PRODUCT
@@ -157,6 +157,11 @@ ITU-T. *Recommendation L.1024: The potential impact of selling services instead 
 ITU-T. *Recommendation L.1037: Requirements for the collection, transportation, storage, dismantling, valorization and final disposal of waste electrical and electronic equipment (WEEE)*, September 2025.
 <https://www.itu.int/rec/T-REC-L.1037>
 
+### ITU-EWASTE-2025
+
+International Telecommunication Union (ITU), Telecommunication Development Bureau, with the Communications, Space and Technology Commission of Saudi Arabia. *Policy Practices for E-Waste Management*, second edition, 2025.
+<https://www.itu.int/dms_pub/itu-d/opb/gen/D-GEN-E_WASTE.06-2025-PDF-E.pdf>
+
 ### NGMN-ESR
 
 Next Generation Mobile Networks (NGMN) Alliance. *Environmental Sustainability and Reporting*, version 1.0, May 2025.
@@ -191,8 +196,13 @@ International Energy Agency (IEA). *Emissions Factors 2025* database and country
 
 ### JRC-2020
 
-Joint Research Centre (JRC), European Commission. *Guidance for the Assessment of Material Efficiency: Application to Smartphones*, JRC116106, 2020; see also Cordella et al., *Journal of Industrial Ecology*, 2021.
+Joint Research Centre (JRC), European Commission. *Guidance for the Assessment of Material Efficiency: Application to Smartphones*, JRC116106, 2020.
 <https://publications.jrc.ec.europa.eu/repository/handle/JRC116106>
+
+### CORDELLA-2021
+
+Cordella, M., Alfieri, F. and Sanfelix, J. "Reducing the carbon footprint of ICT products through material efficiency strategies: A life cycle analysis of smartphones", *Journal of Industrial Ecology*, 25(2), 2021, pp. 448-464. DOI: 10.1111/jiec.13119.
+<https://doi.org/10.1111/jiec.13119>
 
 ### ADEME-ARCEP
 
@@ -216,7 +226,7 @@ OECD. *The Environmental Sustainability of Communication Networks*, OECD Digital
 
 ### PCAF
 
-Partnership for Carbon Accounting Financials (PCAF). *The Global GHG Accounting and Reporting Standard for the Financial Industry*, 2020 and subsequent updates.
+Partnership for Carbon Accounting Financials (PCAF). *The Global GHG Accounting and Reporting Standard for the Financial Industry*, Part A: Financed Emissions, third edition, 2025 (updated January 2026).
 <https://carbonaccountingfinancials.com/standard>
 
 ### BIESER-2024

@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [counterfactual baseline, ITU-T L.1480, project accounting]
 key_sources: [ITU-L1480, GHGP-PRODUCT, GHGP-FAQ, BIESER-2024, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # Enablement and avoided emissions: counting effects outside the inventory
@@ -20,13 +20,13 @@ Three terms are often confused:
 
 - **First-order effect**: the emissions caused by the ICT solution itself over its life cycle (manufacturing, use, end-of-life).
 - **Second-order effect**: the emissions changed in the system where the solution is used, compared with a baseline.
-- **Higher-order effect**: longer-term system changes, including rebound, structural shifts and economies of scale. `[ITU-L1480]`
+- **Higher-order effect**: longer-term system changes, including rebound, structural shifts and economies of scale. `[ITU-L1480, §3.2]`
 
-**Avoided emissions** and **enablement** both describe reductions outside the solution's life cycle or value chain. ITU-T L.1480 defines avoided emissions as reductions resulting from the use of a solution but occurring outside that solution's life cycle or value chain, and treats enablement as a parallel concept. `[ITU-L1480]`
+**Avoided emissions** and **enablement** both describe reductions outside the solution's life cycle or value chain. ITU-T L.1480 defines avoided emissions as reductions resulting from the use of a solution but occurring outside that solution's life cycle or value chain, and treats enablement as a parallel concept. `[ITU-L1480, §3.2]`
 
 ## Accounting rule
 
-Avoided emissions are **not deducted** from Scope 1, 2 or 3. They are reported separately, using a project or counterfactual methodology. The GHG Protocol Product Standard is explicit that avoided emissions shall not be deducted from a product's inventory but may be reported separately, and the Scope 3 FAQ says the same for corporate inventories. `[GHGP-PRODUCT]` `[GHGP-FAQ]`
+Avoided emissions are **not deducted** from Scope 1, 2 or 3. They are reported separately, using a project or counterfactual methodology. The GHG Protocol Product Standard is explicit that avoided emissions shall not be deducted from a product's inventory but may be reported separately, and the Scope 3 FAQ says the same for corporate inventories. `[GHGP-PRODUCT, §11.2-11.3.2]` `[GHGP-FAQ, Q12, pp. 19-20]`
 
 This matters for targets: a company cannot meet a science-based target by claiming enablement. The target applies to its own inventory.
 
@@ -44,7 +44,7 @@ ITU-T L.1480 provides a structured approach:
 8. **Attribute and aggregate carefully.** Multiple actors may claim the same reduction; state the attribution rule.
 9. **Verify and disclose.** Use a third party where the claim is material.
 
-`[ITU-L1480]`
+`[ITU-L1480, §3.2]`
 
 ## Worked example (illustrative)
 
@@ -86,7 +86,7 @@ Guardrails:
 
 ## Critique
 
-A 2024 review of telecommunication operators' enablement assessments found inconsistency in denominators, scope coverage and methods, which limits comparability. Some operators excluded Scope 3 from the footprint used to calculate the enablement factor, which mechanically raises the ratio. `[BIESER-2024]`
+A 2024 review of telecommunication operators' enablement assessments found inconsistency in denominators, scope coverage and methods, which limits comparability. Some operators excluded Scope 3 from the footprint used to calculate the enablement factor, which mechanically raises the ratio. `[BIESER-2024, abstract]`
 
 The lesson is not that enablement is invalid; it is that a claim needs a transparent method, a conservative baseline and third-party review.
 

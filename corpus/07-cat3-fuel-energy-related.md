@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [activity-based, supplier-specific]
 key_sources: [GHGP-S2, GHGP-S3, ITU-SUP57, DESNZ-2026, IEA]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # Scope 3 Category 3: fuel- and energy-related activities
@@ -19,7 +19,7 @@ Category 3 covers emissions related to the production of fuels and energy purcha
 1. Extraction, production and transportation of fuels consumed (well-to-tank, WTT).
 2. Extraction, production and transportation of fuels used to generate purchased electricity, heat, steam or cooling (electricity WTT).
 3. Transmission and distribution (T&D) losses of purchased electricity.
-4. Upstream emissions of electricity sold to tenants or customers, where the company resells electricity. `[GHGP-S3]` `[ITU-SUP57]`
+4. Upstream emissions of electricity sold to tenants or customers, where the company resells electricity. `[GHGP-S3, §5.5, Category 3]` `[ITU-SUP57, Category 3]`
 
 Category 3 is closely linked to Scope 1 and 2: every unit of energy has an upstream chain.
 
@@ -57,7 +57,7 @@ Diesel WTT:      20,000 L x 0.548 kgCO2e/L          = 10,960 kgCO2e
 Category 3 total                                    = 55,050 kgCO2e = 55.1 tCO2e
 ```
 
-The WTT factors above are illustrative; use the current DESNZ, IEA or national set for the reporting year. `[DESNZ-2026]` `[IEA]`
+The WTT factors above are illustrative; use the current DESNZ, IEA or national set for the reporting year. `[DESNZ-2026, "WTT- fuels"]` `[IEA, Emissions Factors 2025]`
 
 ## Interaction with Scope 2 methods
 
@@ -70,7 +70,7 @@ The WTT factors above are illustrative; use the current DESNZ, IEA or national s
 | On-site diesel generator | No Scope 2; combustion is Scope 1 | WTT of diesel |
 | Electricity resold to tenants | The tenant reports Scope 2 | The reseller reports upstream emissions and losses in Category 3 |
 
-`[GHGP-S2]` `[ITU-SUP57]`
+`[GHGP-S2, ch. 6]` `[ITU-SUP57, Category 3]`
 
 Two rules prevent double counting:
 
@@ -79,7 +79,7 @@ Two rules prevent double counting:
 
 ## Renewable electricity and Category 3
 
-Market-based instruments change the attribution of generation emissions, not the physical fact that electricity travels through the grid. T&D losses remain associated with delivered electricity. The GHG Protocol Scope 2 Guidance sets quality criteria for instruments; the upstream fuel chain and losses are handled in Category 3 regardless of the instrument. Disclose how the boundary of the instrument interacts with losses. `[GHGP-S2]`
+Market-based instruments change the attribution of generation emissions, not the physical fact that electricity travels through the grid. T&D losses remain associated with delivered electricity. The GHG Protocol Scope 2 Guidance sets quality criteria for instruments; the upstream fuel chain and losses are handled in Category 3 regardless of the instrument. Disclose how the boundary of the instrument interacts with losses. `[GHGP-S2, §7.5]`
 
 For on-site renewable generation, there is no purchased electricity and no combustion. The embodied emissions of the panels, inverters and batteries belong in Category 2 (capital goods) if capitalised, or Category 1 if expensed. Do not report them in Category 3.
 

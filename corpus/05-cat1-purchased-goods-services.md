@@ -7,16 +7,16 @@ telecom_segments: [mobile network operator, fixed network operator, MVNO, equipm
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, GHGP-S3-GUIDE, ITU-SUP57, GSMA-MNZ-2026, GHGP-ICT]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # Scope 3 Category 1: purchased goods and services
 
 ## Definition
 
-Category 1 covers the extraction, production and transportation of goods and services purchased or acquired by the reporting company in the reporting year, not already included in Categories 2–8. The minimum boundary is cradle-to-gate: everything up to the point where the good or service is delivered. `[GHGP-S3]`
+Category 1 covers the extraction, production and transportation of goods and services purchased or acquired by the reporting company in the reporting year, not already included in Categories 2–8. The minimum boundary is cradle-to-gate: everything up to the point where the good or service is delivered. `[GHGP-S3, §5.5, Category 1]`
 
-For a telecom operator, Category 1 is usually the largest single category, at about 37% of Scope 3 in the GSMA 2026 analysis. `[GSMA-MNZ-2026]`
+For a telecom operator, Category 1 is usually the largest single category, at about 37% of Scope 3 in the GSMA 2026 analysis. `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]`
 
 ## What belongs in Category 1 for telecom
 
@@ -73,7 +73,7 @@ Use an environmentally extended input-output (EEIO) factor per unit of expenditu
 emissions = spend in the reporting year x EEIO factor (kgCO2e per currency unit)
 ```
 
-Spend-based methods are quick and complete but insensitive to supplier choice and efficiency. Use them for screening and for small, heterogeneous spend. `[GHGP-S3-GUIDE]`
+Spend-based methods are quick and complete but insensitive to supplier choice and efficiency. Use them for screening and for small, heterogeneous spend. `[GHGP-S3-GUIDE, "Spend-based method"]`
 
 ### Hybrid
 

@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [activity-based, supplier-specific, average-data, spend-based]
 key_sources: [GHGP-S3, GHGP-S2, DESNZ-2026, ITU-SUP57, PCAF]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # Calculation recipes for telecom Scope 3
@@ -50,7 +50,7 @@ Example: 1,200,000 kWh, grid factor 0.13096 kgCO2e/kWh.
 1,200,000 x 0.13096 = 157,152 kgCO2e = 157.2 tCO2e
 ```
 
-Report both methods where instruments exist. `[GHGP-S2]`
+Report both methods where instruments exist. `[GHGP-S2, §7.4]`
 
 ## Recipe 2: diesel generator (Scope 1 and Category 3)
 
@@ -125,7 +125,7 @@ Fibre = 2,000 x 1.5 = 3,000 tCO2e
 Total = 9,000 tCO2e
 ```
 
-Capital goods are counted in the year of acquisition, not depreciated. `[GHGP-S3]`
+Capital goods are counted in the year of acquisition, not depreciated. `[GHGP-S3, §5.5, Category 2]`
 
 ## Recipe 7: inbound freight (Category 4)
 
@@ -196,7 +196,7 @@ Example: 1,500 sites x 12,000 kWh x 0.40 kgCO2e/kWh.
 1,500 x 12,000 x 0.40 = 7,200,000 kgCO2e = 7,200 tCO2e
 ```
 
-If the TowerCo reports this energy in its Scope 1-2, the operator reports it in Category 8 to avoid a gap; confirm the contract and disclose the treatment. `[ITU-SUP57]`
+If the TowerCo reports this energy in its Scope 1-2, the operator reports it in Category 8 to avoid a gap; confirm the contract and disclose the treatment. `[ITU-SUP57, Category 8]`
 
 ## Recipe 12: device or CPE use (Category 11)
 
@@ -244,7 +244,7 @@ Example: 30% share of a joint venture emitting 40,000 tCO2e.
 0.30 x 40,000 = 12,000 tCO2e
 ```
 
-For project finance, use outstanding project debt or equity divided by total project cost. `[PCAF]`
+For project finance, use outstanding project debt or equity divided by total project cost. `[PCAF, Part A, "Attribution of emissions", p. 41]`
 
 ## Quality checks before submission
 

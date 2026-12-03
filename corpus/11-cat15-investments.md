@@ -7,16 +7,16 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [PCAF attribution, equity share, project finance]
 key_sources: [GHGP-S3, PCAF, GSMA-MNZ-2026, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # Scope 3 Category 15: investments
 
 ## Definition
 
-Category 15 covers emissions associated with the reporting company's investments in the reporting year, not already included in Scope 1 or Scope 2. It is designed primarily for financial institutions but applies to any company with equity or debt investments that are not consolidated. `[GHGP-S3]`
+Category 15 covers emissions associated with the reporting company's investments in the reporting year, not already included in Scope 1 or Scope 2. It is designed primarily for financial institutions but applies to any company with equity or debt investments that are not consolidated. `[GHGP-S3, §5.5, Category 15]`
 
-For telecom, Category 15 can be material: the GSMA 2026 analysis found that Category 15 accounted for around 10% of Scope 3 where it applied. `[GSMA-MNZ-2026]` Typical sources are joint ventures, associates, infrastructure funds, fibre and data-centre special purpose vehicles, and tower company stakes.
+For telecom, Category 15 can be material: the GSMA 2026 analysis found that Category 15 accounted for around 10% of Scope 3 where it applied. `[GSMA-MNZ-2026, p. 33]` Typical sources are joint ventures, associates, infrastructure funds, fibre and data-centre special purpose vehicles, and tower company stakes.
 
 ## What belongs in Category 15
 
@@ -47,7 +47,7 @@ For project finance:
 attribution factor = outstanding project debt or equity / total project cost
 ```
 
-For listed equity, the outstanding amount is the market value of the shares held; for corporate bonds, the book value of the debt. `[PCAF]`
+For listed equity, the outstanding amount is the market value of the shares held; for corporate bonds, the book value of the debt. `[PCAF, Part A, "Attribution of emissions", p. 41]`
 
 ## Worked example (illustrative)
 

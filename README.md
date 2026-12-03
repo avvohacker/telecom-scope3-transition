@@ -4,13 +4,19 @@ LLM-ready research corpus for Scope 3 measurement methods and transition plans t
 
 ## Purpose
 
-This repository is a structured knowledge base, not a report. It is written to be read by people and retrieved by large language models (LLMs): every document is self-contained, uses one citation scheme, and carries machine-readable frontmatter.
+This repository is a structured knowledge base of 24 documents, not a report. It is written to be read by people and retrieved by large language models (LLMs): every document is self-contained, uses one citation scheme, and carries machine-readable frontmatter.
 
 It answers three practical questions:
 
 1. How are telecom value-chain emissions measured, category by category?
 2. Which methods and data sources are defensible, and where do they fail?
 3. How does a measurement baseline become a transition plan with targets, levers, financing and governance?
+
+## Human-readable site
+
+A static site is in [`docs/`](docs/index.html). It provides a summary of findings, the verification register, the estimate inventory, the method note and an index of the corpus. The site is plain HTML and CSS; no build step is required.
+
+For GitHub Pages, set **Settings → Pages → Source** to **Deploy from a branch**, branch `main`, folder `/docs`. A root [`index.html`](index.html) redirects to `docs/` if the repository root is used instead.
 
 ## Who this is for
 
@@ -47,6 +53,17 @@ It answers three practical questions:
 | [Enablement and avoided emissions](corpus/21-enablement-avoided-emissions.md) | Enabling effects, baselines, rebound and separate reporting | Outside the inventory |
 | [Glossary](corpus/reference/glossary.md) | Terms and acronyms | - |
 | [Bibliography](corpus/reference/bibliography.md) | All cited sources with identifiers and links | - |
+| [Verification register](corpus/reference/verification.md) | Corrections, verified figures and the estimate inventory | - |
+
+## Verification
+
+Version 0.2 checks the corpus's quantitative claims against primary sources and records the limits where a primary document could not be retrieved. The register is [`corpus/reference/verification.md`](corpus/reference/verification.md). It records:
+
+- thirteen corrections, each with the source and locator that justify it;
+- the verified figures, with the locator used in the text;
+- the numbers that remain modelled, derived, illustrative or rule-based, and why.
+
+Every citation now carries a page, section, table, box or criterion locator. The build script rejects a citation that has only a key.
 
 ## How to use this corpus with an LLM
 
@@ -54,7 +71,7 @@ The corpus is designed for retrieval-augmented generation (RAG). Three entry poi
 
 1. **Whole-corpus ingest.** Load `dist/corpus.jsonl`, one JSON object per section, with stable `chunk_id`, document metadata, heading path and estimated token count.
 2. **Document routing.** Give the model `index.md` first and let it select documents by question, then load only those files.
-3. **Question answering.** Retrieve the top chunks by embedding similarity, then require the model to cite source keys exactly as written (for example `[GHGP-S3]`). The bibliography resolves every key.
+3. **Question answering.** Retrieve the top chunks by embedding similarity, then require the model to cite source keys exactly as written, with a locator (for example `[GHGP-S3, §5.4]`). The bibliography resolves every key.
 
 Recommended prompt constraint:
 
@@ -65,7 +82,7 @@ Recommended prompt constraint:
 - **Units.** Emissions are in metric tonnes of carbon dioxide equivalent (`tCO2e`) unless a section states otherwise; intensities use `kgCO2e` per functional unit. Energy is in `kWh`, `MWh`, `GWh` or `TWh`; data volumes in `GB`, `TB` or `PB`.
 - **GWP basis.** Figures are quoted as published. When building an inventory, use one consistent IPCC Assessment Report set (AR5 or AR6) and disclose it; do not mix sets across years.
 - **Scope terminology.** Scope 1 covers direct emissions from owned or controlled sources; Scope 2 covers purchased electricity, heat, steam and cooling; Scope 3 covers all other value-chain emissions, split into the 15 GHG Protocol categories.
-- **Citations.** Square-bracket keys such as `[GHGP-S3]` refer to entries in the [bibliography](corpus/reference/bibliography.md). Sources are primary standards, sector guidance, peer-reviewed studies or company disclosures, in that order of preference.
+- **Citations.** Square-bracket keys with a locator, such as `[GHGP-S3, §5.4]`, refer to entries in the [bibliography](corpus/reference/bibliography.md). The locator is a printed page, section, table, box, criterion or worksheet. A citation without a locator fails the build. Sources are primary standards, sector guidance, peer-reviewed studies or company disclosures, in that order of preference.
 - **Illustrative numbers.** Worked examples use round, explicitly labelled illustrative inputs. They show the arithmetic, not a benchmark.
 - **Dates.** "Current" means the state of the source on the corpus review date, 2026-12-03.
 
@@ -83,11 +100,11 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, ITU-SUP57, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 ```
 
-`id` is unique and stable. `level` is one of `foundational`, `applied` or `reference`. `status` is `v0.1` for this first release. The build script validates these fields and the citation keys.
+`id` is unique and stable. `level` is one of `foundational`, `applied` or `reference`. `status` is `v0.2` for the verified release. The build script validates these fields and the citation keys.
 
 ## Build and validate
 
@@ -97,15 +114,15 @@ The corpus is plain Markdown, so no build is required to read it. To regenerate 
 python3 tools/build_corpus.py
 ```
 
-This validates frontmatter and citation keys, then writes `dist/corpus.jsonl` (one JSON object per section) and `dist/manifest.json` (document inventory). Use `--check` in continuous integration (CI) to validate without writing.
+This validates frontmatter, citation keys and locators, then writes `dist/corpus.jsonl` (one JSON object per section) and `dist/manifest.json` (document inventory). Use `--check` in continuous integration (CI) to validate without writing.
 
 ## Status and limitations
 
-- Version `v0.1`, first assembled on 2026-12-03.
+- Version `v0.2`, first assembled on 2026-12-03 and verified against primary sources on the same date.
 - The corpus synthesises public standards and guidance. It is not audited, not legal advice and not a substitute for a verifier's opinion.
 - Sector data changes every year. Figures from the GSMA, DESNZ and SBTi are dated in the text; refresh them before using a number in a filing.
 - Coverage is global, with European and United Kingdom examples where disclosure rules are most developed.
 
 ## Rights and reuse
 
-No licence is granted. All rights reserved.
+No licence is granted. All rights reserved. See [LICENSE](LICENSE).

@@ -7,16 +7,16 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: []
 key_sources: [GHGP-S3, GHGP-FAQ, ITU-SUP57, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # The 15 Scope 3 categories and their telecom relevance
 
 ## Structure
 
-The Scope 3 Standard divides value-chain emissions into 15 categories. Categories 1–8 are upstream (before the company's operations); categories 9–15 are downstream (after its goods and services leave its control). The categories are intended to be mutually exclusive for one reporting company, so the same emission is not counted twice within an inventory. `[GHGP-S3]`
+The Scope 3 Standard divides value-chain emissions into 15 categories. Categories 1–8 are upstream (before the company's operations); categories 9–15 are downstream (after its goods and services leave its control). The categories are intended to be mutually exclusive for one reporting company, so the same emission is not counted twice within an inventory. `[GHGP-S3, §5.4, Table 5.4]`
 
-The boundary between categories follows the financial transaction: a purchased service is upstream, a sold product is downstream. `[GHGP-FAQ]`
+The boundary between categories follows the financial transaction: a purchased service is upstream, a sold product is downstream. `[GHGP-FAQ, Q2, p. 7]`
 
 ## Upstream categories
 
@@ -45,9 +45,9 @@ The boundary between categories follows the financial transaction: a purchased s
 
 ## Relevance criteria
 
-The standard does not require every category to be quantified in detail, but it does require a relevance assessment and disclosure of exclusions. Criteria include size, influence, risk, stakeholder concern, outsourcing and sector guidance. `[GHGP-S3]`
+The standard does not require every category to be quantified in detail, but it does require a relevance assessment and disclosure of exclusions. Criteria include size, influence, risk, stakeholder concern, outsourcing and sector guidance. `[GHGP-S3, Table 6.1]`
 
-For telecom, sector guidance narrows the priority: ITU-T Supplement 57 prioritises Categories 1, 2, 11 and 3, and also addresses 8 and 13. `[ITU-SUP57]` GSMA data confirm that Categories 1, 2, 3 and 11 account for more than 70% of operator Scope 3, with 8 and 15 material where applicable. `[GSMA-MNZ-2026]`
+For telecom, sector guidance narrows the priority: ITU-T Supplement 57 identifies six most significant categories: 1, 2, 3, 8, 11 and 13. `[ITU-SUP57, §6, p. 8]` GSMA data confirm that Categories 1, 2, 3 and 11 account for more than 70% of operator Scope 3, with 8 and 15 material where applicable. `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]`
 
 ## A practical materiality band
 
@@ -63,11 +63,11 @@ The bands below are starting points for screening, not benchmarks. Every company
 
 ## Category rules that are often missed
 
-- **No double counting inside the inventory.** A service purchased from a supplier belongs in Category 1, not also in Category 4 or 5. The supplier reports its own operational emissions in its Scope 1-2. `[GHGP-S3]`
-- **Capital goods are counted once, in the year of acquisition.** The GHG Protocol does not allow depreciating capital goods emissions over their useful life. `[GHGP-S3]`
-- **Category 3 excludes the combustion emissions already in Scope 1 or 2.** It covers the upstream fuel chain and grid losses only. `[GHGP-S2]`
+- **No double counting inside the inventory.** A service purchased from a supplier belongs in Category 1, not also in Category 4 or 5. The supplier reports its own operational emissions in its Scope 1-2. `[GHGP-S3, §5.4]`
+- **Capital goods are counted once, in the year of acquisition.** The GHG Protocol does not allow depreciating capital goods emissions over their useful life. `[GHGP-S3, §5.5, Category 2, Box 5.4]`
+- **Category 3 excludes the combustion emissions already in Scope 1 or 2.** It covers the upstream fuel chain and grid losses only. `[GHGP-S2, ch. 6]`
 - **Category 11 covers use, not the operator's own network.** A network operator's own electricity is Scope 2; the use of devices and CPE it sells is Category 11. See [Category 11](10-cat11-use-of-sold-products.md).
-- **Category 15 follows the money.** Equity and debt in joint ventures and funds belong there, not in Category 1. `[PCAF]`
+- **Category 15 follows the money.** Equity and debt in joint ventures and funds belong there, not in Category 1. `[PCAF, Part A, "Attribution of emissions", p. 41]`
 
 ## What must be reported
 
@@ -77,7 +77,7 @@ For each category, the Scope 3 Standard requires:
 2. A description of the method, data sources and allocation assumptions.
 3. A description of data quality.
 4. Any categories or activities excluded, with justification.
-5. The percentage of emissions calculated using primary versus secondary data. `[GHGP-S3]`
+5. The percentage of emissions calculated using primary versus secondary data. `[GHGP-S3, ch. 11]`
 
 This is the minimum. Sector guidance and assurance providers usually ask for more: a method statement per category, a data lineage trail and a comparison with the prior year.
 

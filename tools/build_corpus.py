@@ -39,7 +39,8 @@ REQUIRED_FIELDS = [
 ALLOWED_LEVELS = {"foundational", "applied", "reference"}
 ID_PATTERN = re.compile(r"^S3-TEL-[A-Z0-9-]+$")
 HEADING_PATTERN = re.compile(r"^(#{2,3})\s+(.*)$")
-CITATION_PATTERN = re.compile(r"\[([A-Z][A-Z0-9-]{1,30})\]")
+CITATION_PATTERN = re.compile(r"\[([A-Z][A-Z0-9-]{1,30})(?:,[^\]]+)?\]")
+BARE_CITATION_PATTERN = re.compile(r"\[([A-Z][A-Z0-9-]{1,30})\]")
 BIB_KEY_PATTERN = re.compile(r"^###\s+([A-Z][A-Z0-9-]+)\s*$", re.MULTILINE)
 
 
@@ -203,6 +204,8 @@ def validate(docs, known_sources):
         for key in set(CITATION_PATTERN.findall(body)):
             if key not in known_sources:
                 errors.append(f"{rel}: citation key {key!r} not in bibliography")
+        for key in set(BARE_CITATION_PATTERN.findall(body)):
+            errors.append(f"{rel}: citation {key!r} has no page, section, table or criterion locator")
 
     return errors, warnings
 
@@ -273,7 +276,7 @@ def main(argv=None) -> int:
             handle.write(json.dumps(chunk, ensure_ascii=False) + "\n")
 
     manifest = {
-        "corpus_version": "0.1",
+        "corpus_version": "0.2",
         "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "document_count": len(docs),
         "chunk_count": len(all_chunks),

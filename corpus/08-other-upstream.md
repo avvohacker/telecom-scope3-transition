@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [activity-based, average-data, spend-based]
 key_sources: [GHGP-S3, ITU-SUP57, ITU-SUP64, NGMN-ESR, DESNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # Scope 3 Categories 4-8: other upstream categories
@@ -16,7 +16,7 @@ These categories are usually smaller than Categories 1, 2 and 11, but they are e
 
 ## Category 4: upstream transportation and distribution
 
-**Definition.** Transportation and distribution of products purchased by the reporting company between its tier-1 suppliers and its own operations, plus third-party transportation and distribution services purchased by the company, in vehicles and facilities not owned or controlled. Includes inbound logistics, outbound logistics paid by the company, and transport between own facilities. `[GHGP-S3]`
+**Definition.** Transportation and distribution of products purchased by the reporting company between its tier-1 suppliers and its own operations, plus third-party transportation and distribution services purchased by the company, in vehicles and facilities not owned or controlled. Includes inbound logistics, outbound logistics paid by the company, and transport between own facilities. `[GHGP-S3, §5.5, Categories 4-8]`
 
 **Telecom relevance.** Low to medium. Network equipment and devices are high-value and relatively light, so freight emissions per unit of spend are lower than for bulk commodities. Inbound freight from Asia to Europe, warehousing and reverse logistics still add up.
 
@@ -34,7 +34,7 @@ Include warehousing energy if the warehouse is operated by a third party. Exclud
 
 ## Category 5: waste generated in operations
 
-**Definition.** Disposal and treatment of waste generated in the reporting year in facilities not owned or controlled by the company. `[GHGP-S3]`
+**Definition.** Disposal and treatment of waste generated in the reporting year in facilities not owned or controlled by the company. `[GHGP-S3, §5.5, Categories 4-8]`
 
 **Telecom relevance.** Low, but visible and linked to circularity. Typical streams: packaging, cable offcuts, decommissioned network equipment, batteries, contaminated equipment, construction and demolition waste, office waste.
 
@@ -50,7 +50,7 @@ Treatment routes: recycling, composting, incineration with or without energy rec
 
 ## Category 6: business travel
 
-**Definition.** Transportation of employees for business-related activities in vehicles owned or operated by third parties, such as aircraft, trains, buses and cars. `[GHGP-S3]`
+**Definition.** Transportation of employees for business-related activities in vehicles owned or operated by third parties, such as aircraft, trains, buses and cars. `[GHGP-S3, §5.5, Categories 4-8]`
 
 **Telecom relevance.** Low. Air travel usually dominates. Company-owned or leased vehicles are Scope 1, not Category 6.
 
@@ -67,7 +67,7 @@ hotel:  room-nights x factor (optional but common)
 
 ## Category 7: employee commuting
 
-**Definition.** Transportation of employees between their homes and worksites in vehicles not owned or operated by the reporting company. Teleworking may be included. `[GHGP-S3]`
+**Definition.** Transportation of employees between their homes and worksites in vehicles not owned or operated by the reporting company. Teleworking may be included. `[GHGP-S3, §5.5, Categories 4-8]`
 
 **Telecom relevance.** Low to medium, depending on headcount and commuting patterns.
 
@@ -83,7 +83,7 @@ Use an annual survey for mode share and distance. Where no survey exists, use a 
 
 ## Category 8: upstream leased assets
 
-**Definition.** Emissions from the operation of assets leased by the reporting company in the reporting year and not included in Scope 1 or Scope 2. The minimum boundary is the operation of the asset; cradle-to-gate emissions may be included. `[GHGP-S3]`
+**Definition.** Emissions from the operation of assets leased by the reporting company in the reporting year and not included in Scope 1 or Scope 2. The minimum boundary is the operation of the asset; cradle-to-gate emissions may be included. `[GHGP-S3, §5.5, Categories 4-8]`
 
 **Telecom relevance.** Medium to high. Leased towers, leased IT equipment, leased offices, leased vehicles and leased data-centre capacity.
 
@@ -103,9 +103,9 @@ For a tower lease, the split matters:
 | Shared site, operator-operated | Operator, allocated share | Scope 1-2 for its share |
 | Shared site, TowerCo-operated | TowerCo | Category 8 for the leased share |
 
-ITU-T Supplement 64 sets out allocation by sharing mode and consolidation approach. Under equity or financial control, owners bear passive-infrastructure emissions; under operational control, emissions are shared proportionally, often by equipment electricity use. `[ITU-SUP64]`
+ITU-T Supplement 64 sets out allocation by sharing mode and consolidation approach. Under equity or financial control, owners bear passive-infrastructure emissions; under operational control, emissions are shared proportionally, often by equipment electricity use. `[ITU-SUP64, §10]`
 
-**Contract clause.** State in the lease who measures, who reports and how the share is calculated. Without it, emissions can disappear between lessor and lessee. `[NGMN-ESR]`
+**Contract clause.** State in the lease who measures, who reports and how the share is calculated. Without it, emissions can disappear between lessor and lessee. `[NGMN-ESR, §2.2, p. 15]`
 
 **Watch-outs.** Category 8 and Category 13 are mirror images. If the TowerCo reports the asset under Category 13 and the operator under Category 8, and neither reports Scope 1-2, the emissions vanish from the combined total. See [Downstream categories](09-downstream-non-use.md).
 

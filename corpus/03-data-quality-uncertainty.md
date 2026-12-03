@@ -7,14 +7,14 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, GHGP-S3-GUIDE, GHGP-FAQ, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # Data quality, uncertainty and screening
 
 ## The five data quality indicators
 
-The Scope 3 Standard defines five indicators. They are dimensions of representativeness, not a single score. `[GHGP-S3]`
+The Scope 3 Standard defines five indicators. They are dimensions of representativeness, not a single score. `[GHGP-S3, §7.3]`
 
 | Indicator | Question it answers |
 |---|---|
@@ -24,7 +24,7 @@ The Scope 3 Standard defines five indicators. They are dimensions of representat
 | Completeness | Does it cover all relevant sites and normal fluctuations? |
 | Reliability | Are the sources, collection methods and verification dependable? |
 
-The standard provides an example scoring rubric in Box 7.2: data from the same technology, less than three years old, from the same area, covering all relevant sites and verified by measurement scores best; data from a different technology, older than ten years or from a different area scores worst. `[GHGP-S3]` The scoring is judgemental and must be documented.
+The standard provides an example scoring rubric in Box 7.2: data from the same technology, less than three years old, from the same area, covering all relevant sites and verified by measurement scores best; data from a different technology, older than ten years or from a different area scores worst. `[GHGP-S3, §7.3]` The scoring is judgemental and must be documented.
 
 ## A practical scoring rubric
 
@@ -44,7 +44,7 @@ The rubric below is a working aid, not a replacement for the standard. Score eac
 
 **Secondary data** is not specific: industry averages, spend-based factors from environmentally extended input-output (EEIO) models, literature values.
 
-The GHG Protocol notes that more specific data is not automatically more accurate. A supplier-specific footprint with a truncated boundary can be worse than a well-matched industry average. `[GHGP-S3-GUIDE]` Judge specificity and accuracy separately.
+The GHG Protocol notes that more specific data is not automatically more accurate. A supplier-specific footprint with a truncated boundary can be worse than a well-matched industry average. `[GHGP-S3-GUIDE, "Data quality"]` Judge specificity and accuracy separately.
 
 A useful hierarchy for telecom procurement:
 
@@ -91,7 +91,7 @@ Define thresholds in a policy. A workable structure:
 | Category below 1% | Estimate and disclose; review annually |
 | Any excluded category | Written justification and estimated size |
 
-Thresholds are a management tool, not a GHG Protocol requirement. The requirement is to include all relevant emissions and justify exclusions. `[GHGP-S3]`
+Thresholds are a management tool, not a GHG Protocol requirement. The requirement is to include all relevant emissions and justify exclusions. `[GHGP-S3, §7.3]`
 
 ## Data quality documentation template
 

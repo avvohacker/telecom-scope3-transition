@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [location-based, market-based, contractual instruments]
 key_sources: [GHGP-S2, GHGP-S3, GSMA-MNZ-2026, SBTI-CNZS-V2, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # Renewables and self-generation: accounting for electricity
@@ -17,7 +17,7 @@ status: v0.1
 The GHG Protocol Scope 2 Guidance requires companies to report two results where contractual instruments exist:
 
 - **Location-based**: average emission intensity of the grid where the electricity is consumed.
-- **Market-based**: emissions attributed through contractual instruments chosen by the company, or a residual-mix factor where no instrument exists. `[GHGP-S2]`
+- **Market-based**: emissions attributed through contractual instruments chosen by the company, or a residual-mix factor where no instrument exists. `[GHGP-S2, §7.4]`
 
 Both results are reported. Neither replaces the other. A company can have a market-based result near zero and a location-based result that reflects a coal-heavy grid; that is not a contradiction, it is the point of dual reporting.
 
@@ -34,20 +34,22 @@ Both results are reported. Neither replaces the other. A company can have a mark
 
 ## Quality criteria
 
-The Scope 2 Guidance sets eight quality criteria for contractual instruments. The most important are:
+The Scope 2 Guidance sets eight quality criteria for contractual instruments:
 
-1. Convey the direct greenhouse gas emission rate attribute of the electricity produced.
-2. Be the only instrument carrying that claim for the same quantity of generation.
-3. Be tracked, redeemed, retired or cancelled by or on behalf of the reporting company.
-4. Be issued and redeemed as close as possible to the period of consumption.
-5. Be sourced from the same market in which the electricity is consumed.
-6. Supplier-specific factors must be based on delivered electricity, including certificates retired on behalf of customers. `[GHGP-S2]`
+1. **Convey the GHG emission rate claim.** The instrument must convey the greenhouse gas emission rate attribute of the electricity generated.
+2. **Unique claims.** It must be the only instrument carrying that claim for the same quantity of generation.
+3. **Retirement for claims.** It must be tracked and retired, redeemed or claimed by or on behalf of the reporting company.
+4. **Vintage.** It must be issued and redeemed as close as possible to the period of consumption.
+5. **Market boundaries.** It must be sourced from the market in which the electricity is consumed, following the applicable regulatory boundary.
+6. **Supplier or utility-specific emission factors.** The supplier must disclose whether and how certificates are used in the factor, unless a third party certifies the product.
+7. **Direct contracts or purchasing.** Where no certificate exists, a verified direct contract or purchase must convey a unique ownership right to the claim.
+8. **Residual mix.** Unclaimed electricity must be assigned a residual-mix factor, or the absence of one must be disclosed as a possible source of double counting. `[GHGP-S2, §7.5, pp. 63-65]`
 
 An instrument that fails these criteria cannot be used in the market-based result.
 
 ## Residual mix
 
-Where a company has no instrument for some of its consumption, the market-based method uses a residual-mix factor, which represents the untracked generation left in the market after certificates have been retired. Residual mix avoids double claiming: if one customer claims the renewable attributes, another cannot also claim them. If no residual mix is available, disclose the proxy used and the risk of double counting. `[GHGP-S2]`
+Where a company has no instrument for some of its consumption, the market-based method uses a residual-mix factor, which represents the untracked generation left in the market after certificates have been retired. Residual mix avoids double claiming: if one customer claims the renewable attributes, another cannot also claim them. If no residual mix is available, disclose the proxy used and the risk of double counting. `[GHGP-S2, §7.5, criterion 8]`
 
 ## Additionality
 
@@ -57,7 +59,7 @@ Additionality — the idea that a purchase causes new renewable generation that 
 
 ### Solar and wind
 
-On-site renewable generation consumed behind the meter is not purchased electricity, so it does not enter Scope 2. There are no direct combustion emissions, so Scope 1 is zero for the generation itself. The embodied emissions of panels, inverters, structures and batteries belong in Category 2 if capitalised, or Category 1 if expensed. `[GHGP-S2]`
+On-site renewable generation consumed behind the meter is not purchased electricity, so it does not enter Scope 2. There are no direct combustion emissions, so Scope 1 is zero for the generation itself. The embodied emissions of panels, inverters, structures and batteries belong in Category 2 if capitalised, or Category 1 if expensed. `[GHGP-S2, §7.4]`
 
 If the site also draws from the grid, only the purchased kWh enter Scope 2. If it exports to the grid, the export is not a negative Scope 2 entry; treat it under the applicable market rules and disclose.
 
@@ -71,11 +73,11 @@ Fuel cells using natural gas or hydrogen have Scope 1 combustion emissions (zero
 
 ## Telecom sector data
 
-In 2023, operators disclosing to CDP purchased 37% of their electricity from renewables, or 54 TWh, up from 14% in 2019. Without those purchases, operational emissions would have been an estimated 16 MtCO2e higher, about 32%. Twelve operators matched 100% of their electricity use with renewable purchases. `[GSMA-MNZ-2025]` The share is rising, but most electricity is still grid electricity, so location-based emissions remain the physical reality. `[GSMA-MNZ-2026]`
+In 2023, operators disclosing to CDP purchased 37% of their electricity from renewables, or 54 TWh, up from 14% in 2019. Without those purchases, operational emissions would have been an estimated 16 MtCO2e higher, about 32%. Twelve operators matched 100% of their electricity use with renewable purchases. `[GSMA-MNZ-2025, Executive summary]` The share is rising, but most electricity is still grid electricity, so location-based emissions remain the physical reality. `[GSMA-MNZ-2026, Executive summary, p. 3]`
 
 ## What changes under SBTi V2.0
 
-The SBTi Corporate Net-Zero Standard V2.0, in effect from 31 January 2027, bases Scope 2 targets only on the location-based inventory. Requirements for market instruments are addressed in the implementation hierarchy, not by treating certificates as an unlimited reduction. `[SBTI-CNZS-V2]`
+The SBTi Corporate Net-Zero Standard V2.0, in effect from 31 January 2027, bases Scope 2 targets only on the location-based inventory. Requirements for market instruments are addressed in the implementation hierarchy, not by treating certificates as an unlimited reduction. `[SBTI-CNZS-V2, §3.3, p. 10]`
 
 Practical consequence: a company cannot meet a Scope 2 target under V2.0 by purchasing certificates alone. It must reduce physical electricity consumption and the carbon intensity of the electricity it actually consumes, or use instruments in the way the implementation hierarchy allows.
 

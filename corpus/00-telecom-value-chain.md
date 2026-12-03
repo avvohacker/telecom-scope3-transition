@@ -7,14 +7,14 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: []
 key_sources: [GSMA-MNZ-2026, GSMA-MNZ-2025, ITU-SUP57, OECD-NETWORKS]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # The telecom value chain and where emissions sit
 
 ## Why the value chain dominates
 
-For a telecom operator, most emissions are outside its own walls. The GSMA estimates that operational emissions (Scope 1 and Scope 2) were about 27% of the mobile industry's carbon footprint in 2024, while about 73% came from the value chain (Scope 3). `[GSMA-MNZ-2026]` For European operators, Scope 3 is around 80% of total emissions, and 80–90% of that Scope 3 sits upstream in the supply chain, mainly purchased goods and services (Category 1) and capital goods (Category 2). `[CONNECT-EUROPE-2026]`
+For a telecom operator, most emissions are outside its own walls. The GSMA estimates that operational emissions (Scope 1 and Scope 2) were about 27% of the mobile industry's carbon footprint in 2024, while about 73% came from the value chain (Scope 3). `[GSMA-MNZ-2026, "Emissions from mobile operators", p. 14]` For European operators, Scope 3 is around 80% of total emissions, and 80–90% of that Scope 3 sits upstream in the supply chain, mainly purchased goods and services (Category 1) and capital goods (Category 2). `[CONNECT-EUROPE-2026, p. 69]`
 
 Two consequences follow:
 
@@ -46,11 +46,11 @@ raw materials -> component manufacturing -> equipment assembly
       -> take-back, refurbishment, recycling, disposal
 ```
 
-Each arrow is a boundary crossing and usually a Scope 3 category. The same tonne of CO2e can appear in several companies' inventories: a vendor's Scope 1 is an operator's Category 1; an operator's Scope 2 is a customer's Category 3; a device OEM's Category 11 is a customer's Scope 2. This is not an error. It reflects different reduction levers at each stage. `[GHGP-FAQ]`
+Each arrow is a boundary crossing and usually a Scope 3 category. The same tonne of CO2e can appear in several companies' inventories: a vendor's Scope 1 is an operator's Category 1; an operator's Scope 2 is a customer's Category 3; a device OEM's Category 11 is a customer's Scope 2. This is not an error. It reflects different reduction levers at each stage. `[GHGP-FAQ, Q13, p. 20]`
 
 ## The materiality profile
 
-GSMA's analysis of 116 operators in 2026 found that more than 70% of operators' Scope 3 emissions came from four categories:
+GSMA's 2026 analysis, covering 116 operators and 85% of mobile connections, found that four categories account for more than 70% of operator Scope 3 emissions. `[GSMA-MNZ-2026, Executive summary, p. 3]` `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]`
 
 | Category | Share of operator Scope 3 |
 |---|---|
@@ -59,7 +59,7 @@ GSMA's analysis of 116 operators in 2026 found that more than 70% of operators' 
 | 3. Fuel- and energy-related activities | material, varies with grid and fuel mix |
 | 11. Use of sold products | material, varies with device and CPE sales |
 
-Categories 8 (upstream leased assets) and 15 (investments) each accounted for around 10% of Scope 3 where they applied. `[GSMA-MNZ-2026]` The 2024 report found over 90% of Scope 3 in five categories, adding Category 15 to the four above. `[GSMA-MNZ-2024]`
+Categories 8 (upstream leased assets) and 15 (investments) each accounted for around 10% of Scope 3 where they applied. Six categories (1, 2, 3, 8, 11 and 15) account for about 92% of Scope 3, and around 60% of operators disclose at least ten categories. `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]`
 
 The profile shifts with the business model:
 
@@ -71,9 +71,9 @@ The profile shifts with the business model:
 
 ## Where the numbers come from
 
-Sector-level estimates combine operator disclosures to CDP (formerly the Carbon Disclosure Project), annual reports and GSMA modelling. They are useful for orientation, not for a company inventory. A single operator should use its own activity data and its own boundary. `[GSMA-MNZ-2026]` `[ITU-SUP57]`
+Sector-level estimates combine operator disclosures to CDP (formerly the Carbon Disclosure Project), annual reports and GSMA modelling. They are useful for orientation, not for a company inventory. A single operator should use its own activity data and its own boundary. `[GSMA-MNZ-2026, Executive summary, p. 3]` `[ITU-SUP57, §6]`
 
-ITU-T Supplement 57, the sector-specific Scope 3 guidance for telecom operators, prioritises Categories 1, 2, 11 and 3, and also addresses 8 and 13. It is intended to supplement, not replace, the GHG Protocol. `[ITU-SUP57]`
+ITU-T Supplement 57, the sector-specific Scope 3 guidance for telecom operators, prioritises six categories: 1 (purchased goods and services), 2 (capital goods), 3 (fuel- and energy-related activities), 8 (upstream leased assets), 11 (use of sold products) and 13 (downstream leased assets). It is intended to supplement, not replace, the GHG Protocol. `[ITU-SUP57, §6, p. 8]`
 
 ## Design implications
 

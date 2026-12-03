@@ -7,18 +7,18 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, ITU-SUP57, GSMA-MNZ-2026, WORLD-BANK-GREENTEL]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # Scope 3 Category 2: capital goods
 
 ## Definition
 
-Category 2 covers the extraction, production and transportation of capital goods purchased or acquired by the reporting company in the reporting year. The minimum boundary is cradle-to-gate. `[GHGP-S3]`
+Category 2 covers the extraction, production and transportation of capital goods purchased or acquired by the reporting company in the reporting year. The minimum boundary is cradle-to-gate. `[GHGP-S3, §5.5, Category 2]`
 
 Capital goods are final goods with a useful life of more than one year that the company uses to produce goods or provide services. For telecom: radio sites, antennas, baseband units, fibre and cable, ducts and civil works, data-centre equipment, buildings, vehicles and test equipment.
 
-Category 2 is about 15% of operator Scope 3 in the GSMA 2026 analysis, second only to Category 1. `[GSMA-MNZ-2026]`
+Category 2 is about 15% of operator Scope 3 in the GSMA 2026 analysis, second only to Category 1. `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]`
 
 ## Category 1 or Category 2?
 
@@ -29,7 +29,7 @@ Category 2 is about 15% of operator Scope 3 in the GSMA 2026 analysis, second on
 | Example | Spare parts, repairs, devices for resale | New radio site, fibre build, data-centre fit-out |
 | Counting rule | Year of purchase | Year of acquisition, once |
 
-The GHG Protocol does not permit depreciating capital goods emissions over their useful life. A fibre build is counted in the year it is acquired, even though it will operate for decades. `[GHGP-S3]`
+The GHG Protocol does not permit depreciating capital goods emissions over their useful life. A fibre build is counted in the year it is acquired, even though it will operate for decades. `[GHGP-S3, §5.5, Category 2, Box 5.4]`
 
 ## What belongs in Category 2 for telecom
 
@@ -43,7 +43,7 @@ The GHG Protocol does not permit depreciating capital goods emissions over their
 | Vehicles | Average factor per vehicle or per kg | Fleet electrification changes use-phase, not embodied much |
 | Network sharing contribution | Allocation of shared asset | Use the sharing agreement and ITU-T Supplement 64 |
 
-Spectrum licences are intangible assets and are not goods; they do not belong in Category 2. `[GHGP-S3]`
+Spectrum licences are intangible assets and are not goods; they do not belong in Category 2. `[GHGP-S3, §5.5, Category 2]`
 
 ## Methods
 
@@ -77,7 +77,7 @@ Supplier data for radio and data-centre equipment, average factors for civil wor
 
 ## Sharing, transfers and leases
 
-- **Shared sites.** Allocate the embodied emissions of shared infrastructure according to the sharing agreement. ITU-T Supplement 64 describes allocation by ownership and control: under equity or financial control, owners bear passive-infrastructure emissions; under operational control, emissions are shared proportionally. `[ITU-SUP64]`
+- **Shared sites.** Allocate the embodied emissions of shared infrastructure according to the sharing agreement. ITU-T Supplement 64 describes allocation by ownership and control: under equity or financial control, owners bear passive-infrastructure emissions; under operational control, emissions are shared proportionally. `[ITU-SUP64, §10]`
 - **Acquired assets.** A used asset bought from another operator is a capital good acquired in the year, even if another company counted its manufacture earlier. Double counting across companies is inherent in value-chain accounting.
 - **Finance leases.** If the company capitalises the asset, treat it as a capital good and disclose the treatment. If it is an operating lease, the asset is likely Category 8 for the lessee.
 - **Decommissioning and transfers out.** Removing an asset does not create a negative Category 2 entry. Report disposals in Category 5 or 12 as appropriate.
@@ -104,7 +104,7 @@ The factors are invented for illustration. A real assessment separates equipment
 5. **Right-size**: avoid over-provisioning capacity that is never used.
 6. **Refurbish instead of replace**: remanufactured radio units and power systems.
 
-The World Bank's telecom greening guide notes a growing secondary market for refurbished network equipment, including basebands, radio modules, batteries, rectifiers and power equipment. `[WORLD-BANK-GREENTEL]`
+The World Bank's telecom greening guide notes a growing secondary market for refurbished network equipment, including basebands, radio modules, batteries, rectifiers and power equipment. `[WORLD-BANK-GREENTEL, p. 17]`
 
 ## Pitfalls
 

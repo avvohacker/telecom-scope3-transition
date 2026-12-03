@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, GHGP-S2, ITU-SUP57, SBTI-CNZS, TPT]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # The annual Scope 3 measurement workflow
@@ -107,7 +107,7 @@ A complete disclosure includes:
 - Targets and progress.
 - A statement on assurance.
 
-The GHG Protocol requires reporting by category, not only a total. `[GHGP-S3]`
+The GHG Protocol requires reporting by category, not only a total. `[GHGP-S3, ch. 11]`
 
 ## Assurance
 

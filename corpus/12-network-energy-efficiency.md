@@ -7,16 +7,16 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [metering, benchmarking, energy intensity metrics]
 key_sources: [GSMA-MNZ-2026, GSMAI-EE, ERICSSON-RAN, NGMN-ESR, ITU-L1390]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # Network energy efficiency
 
 ## Scale
 
-Mobile operators consumed around 300 TWh of electricity in 2024, about 1% of global electricity use. For most operators, networks account for more than three-quarters of electricity use, mostly the mobile network. `[GSMA-MNZ-2026]` Data transmission energy intensity fell by an average of 15% per year between 2019 and 2025 across 18 operators, even as traffic grew. `[GSMA-MNZ-2026]`
+Mobile operators consumed around 300 TWh of electricity in 2024, about 1% of global electricity use. `[GSMA-MNZ-2026, "Emissions from mobile operators", p. 22]` For most operators, networks account for the majority of electricity use; on average, around three-quarters of operators' electricity use is consumed in fixed and mobile access networks. `[GSMA-MNZ-2026, "Emissions from mobile operators", p. 22]` Data transmission energy intensity fell by an average of 15% per year between 2019 and 2025 across 18 operators, even as traffic grew. `[GSMA-MNZ-2026, "Emissions from mobile operators", p. 25]`
 
-Efficiency is the main reason operational emissions have decoupled from traffic growth: between 2019 and 2024, mobile connections rose 10% and data traffic more than quadrupled, while operational emissions fell 13%. `[GSMA-MNZ-2026]`
+Efficiency is the main reason operational emissions have decoupled from traffic growth: between 2019 and 2024, mobile connections rose 10% and data traffic more than quadrupled, while operational emissions fell 13%. `[GSMA-MNZ-2026, Executive summary, p. 3]`
 
 ## Where the energy goes
 
@@ -24,11 +24,11 @@ Efficiency is the main reason operational emissions have decoupled from traffic 
 |---|---|---|
 | Radio access network (RAN) | About 80% | Radio units, baseband, antennas, site power |
 | Core network and data centres | Most of the remainder | Increasingly converged with IT |
-| Operations, offices, retail, logistics | Small | Usually under 5% of network energy |
+| Operations, offices, retail, logistics | Small | Disclose whether they sit inside the network boundary |
 
-Within the RAN, radio units and baseband dominate equipment consumption; radios account for about 92% of the combined radio and baseband energy in one field study. `[ERICSSON-RAN]` Cooling can account for up to 40% of RAN energy depending on climate and site design. `[NGMN-ESR]`
+RAN accounts for about 80% of mobile network energy. `[ERICSSON-RAN, "Breaking the energy curve in RAN"]` Within the RAN, radio units and baseband dominate equipment consumption; radios account for about 92% of the combined radio and baseband energy in one field study. `[ERICSSON-RAN, "Breaking the energy curve in RAN"]`
 
-A GSMA Intelligence benchmark found 87% of network energy in the RAN and an average of 0.13 kWh per GB transferred in the RAN in 2021. `[GSMAI-EE]`
+A GSMA Intelligence benchmark found 87% of network energy in the RAN and an average of 0.13 kWh per GB transferred in the RAN in 2021. `[GSMAI-EE, p. 11]`
 
 ## Metrics
 
@@ -41,7 +41,7 @@ A GSMA Intelligence benchmark found 87% of network energy in the RAN and an aver
 | Renewable electricity share | renewable MWh / total MWh | Procurement progress | Depends on instrument quality |
 | Scope 1+2 per subscriber | tCO2e / connection | Customer-facing intensity | Grid mix dominates |
 
-Choose one primary metric and keep the definition stable. The GSMA recommends measuring energy per unit of data and per connection, and warns that definitions vary across operators. `[GSMA-MNZ-2026]`
+Choose one primary metric and keep the definition stable. The GSMA recommends measuring energy per unit of data and per connection, and warns that definitions vary across operators. `[GSMA-MNZ-2026, "Emissions from mobile operators", p. 25]`
 
 ## Worked example (illustrative)
 
@@ -68,7 +68,7 @@ This matches the order of magnitude of the GSMA Intelligence benchmark, which is
 | Renewable electricity | Decarbonise the kWh that remains | Does not reduce energy use; instrument quality matters |
 | Decommissioning legacy | Remove 2G/3G equipment | Service migration and customer impact |
 
-ITU-T L.1390 describes 5G RAN energy-saving technologies, including dynamic scaling of resources to demand and AI-based control. `[ITU-L1390]`
+ITU-T L.1390 describes 5G RAN energy-saving technologies, including dynamic scaling of resources to demand and AI-based control. `[ITU-L1390, §6]`
 
 ## The efficiency paradox
 
@@ -84,7 +84,7 @@ Efficiency gains can be offset by growth in traffic, devices and services. This 
 - Define traffic: total bytes, busy-hour bytes, or downlink plus uplink.
 - Normalise weather and site mix when comparing years.
 - Reconcile energy invoices with meter data; bill variance is a common assurance finding.
-- Report Scope 2 both location-based and market-based. `[GHGP-S2]`
+- Report Scope 2 both location-based and market-based. `[GHGP-S2, §7.4]`
 
 ## Related documents
 

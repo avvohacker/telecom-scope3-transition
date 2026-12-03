@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [supplier-specific, average-data, spend-based]
 key_sources: [DESNZ-2026, IEA, GHGP-S2, GHGP-S3-GUIDE, GHGP-ICT]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # Emission factors: sources, matching and common errors
@@ -31,14 +31,14 @@ Prefer, in order:
 3. **Similar-market factor** with an explicit proxy justification.
 4. **Global average** as a last resort.
 
-This mirrors the calculation-method hierarchy in the Scope 3 guidance: more specific methods generally produce higher-quality data but cost more to apply. `[GHGP-S3-GUIDE]`
+This mirrors the calculation-method hierarchy in the Scope 3 guidance: more specific methods generally produce higher-quality data but cost more to apply. `[GHGP-S3-GUIDE, "Selecting calculation methods"]`
 
 ## Main sources
 
 | Source | Coverage | Use for | Update cadence |
 |---|---|---|---|
-| DESNZ conversion factors `[DESNZ-2026]` | United Kingdom | Electricity, fuels, travel, freight, waste, water, refrigerants | Annual, usually June |
-| IEA emissions factors `[IEA]` | International | Country electricity factors where no national source exists | Annual |
+| DESNZ conversion factors `[DESNZ-2026, conversion factors workbook]` | United Kingdom | Electricity, fuels, travel, freight, waste, water, refrigerants | Annual, usually June |
+| IEA emissions factors `[IEA, Emissions Factors 2025]` | International | Country electricity factors where no national source exists | Annual |
 | National grid operators and regulators | Country | Location-based electricity factors, residual mix | Annual or quarterly |
 | EPA eGRID | United States | US subnational grid factors | Annual |
 | Association of Issuing Bodies (AIB) residual mix | Europe | Market-based Scope 2 where no contractual instrument exists | Annual |
@@ -47,7 +47,7 @@ This mirrors the calculation-method hierarchy in the Scope 3 guidance: more spec
 | Supplier product carbon footprints | Product-specific | Category 1 and 2 where available | Per model or year |
 | Environmental Product Declarations (EPDs) | Product-specific | Construction materials, some equipment | Per product |
 
-The UK 2026 set illustrates the level of detail available: grid electricity generated 0.13096 kgCO2e per kWh, consumed 0.14396 kgCO2e per kWh including transmission and distribution losses of 0.01299, natural gas 0.18231 kgCO2e per kWh (gross calorific value), diesel 2.58354 kgCO2e per litre and an average car 0.16591 kgCO2e per vehicle-kilometre. `[DESNZ-2026]` These are UK factors; do not apply them globally.
+The UK 2026 set illustrates the level of detail available: grid electricity generated 0.13096 kgCO2e per kWh, consumed 0.14396 kgCO2e per kWh including transmission and distribution losses of 0.01299, natural gas 0.18231 kgCO2e per kWh (gross calorific value), diesel 2.58354 kgCO2e per litre and an average diesel car 0.17265 kgCO2e per vehicle-kilometre. `[DESNZ-2026, "UK electricity", "Fuels" and "Passenger vehicles" worksheets]` These are UK factors; do not apply them globally.
 
 ## Matching rules
 
@@ -83,7 +83,7 @@ Category 3 covers the upstream fuel chain and grid losses, not combustion:
 | Transmission and distribution (T&D) losses | Loss factor per kWh | Separate from the generation factor; DESNZ publishes both |
 | Electricity sold to tenants or customers | Upstream factor of the sold electricity | Report in Category 3 where the company resells electricity |
 
-`[GHGP-S2]` `[DESNZ-2026]`
+`[GHGP-S2, ch. 6]` `[DESNZ-2026, "WTT- fuels" and "Transmission and distribution" worksheets]`
 
 ## Worked conversion example
 
@@ -107,13 +107,13 @@ Do not report 172.8 tCO2e in Scope 2 and also 15.6 tCO2e in Category 3 for the s
 
 ## Common errors
 
-1. **Using a market-based factor for a location-based result.** The two methods answer different questions. Report both where the market offers instruments. `[GHGP-S2]`
+1. **Using a market-based factor for a location-based result.** The two methods answer different questions. Report both where the market offers instruments. `[GHGP-S2, §7.4]`
 2. **Adding T&D losses twice.** Once in the consumed electricity factor, once in Category 3.
 3. **Mixing GWP sets.** AR5 and AR6 values differ, especially for methane. The GHG Protocol requires the seven Kyoto gases, each with a global warming potential; use one IPCC Assessment Report set consistently and disclose it.
 4. **Applying a UK factor to another country.** Grid intensity varies by an order of magnitude.
 5. **Using a spend-based factor for capital goods without adjustment.** EEIO factors are sector averages and can misprice specialised equipment.
 6. **Forgetting refrigerants.** Refrigerant leakage is Scope 1 and can be material at data centres and cooling-heavy sites.
-7. **Treating renewable electricity as zero in the location-based result.** Market instruments affect the market-based result; the location-based result uses grid average. `[GHGP-S2]`
+7. **Treating renewable electricity as zero in the location-based result.** Market instruments affect the market-based result; the location-based result uses grid average. `[GHGP-S2, §7.4]`
 8. **Using a combustion factor for a life-cycle question.** Combustion factors exclude extraction and transport; add WTT where the question is life-cycle.
 
 ## Factor governance

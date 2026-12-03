@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: []
 key_sources: [TPT, IFRS-S2, SBTI-CNZS, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # Transition plan frameworks: TPT, IFRS S2 and what disclosure expects
@@ -25,7 +25,7 @@ A **target** is an endpoint. A **transition plan** is the route: actions, invest
 
 ## The Transition Plan Taskforce
 
-The Transition Plan Taskforce (TPT) was created by the United Kingdom government at COP 26 to develop a framework for credible transition plan disclosures. It published its Disclosure Framework in October 2023 and sector guidance in April 2024, then completed its work and disbanded in October 2024. The IFRS Foundation assumed responsibility for the TPT's disclosure-specific materials in 2024. `[TPT]`
+The Transition Plan Taskforce (TPT) was created by the United Kingdom government at COP 26 to develop a framework for credible transition plan disclosures. It published its Disclosure Framework in October 2023 and sector guidance in April 2024, then completed its work and disbanded in October 2024. The IFRS Foundation assumed responsibility for the TPT's disclosure-specific materials in 2024. `[TPT, p. 21]`
 
 The framework rests on three guiding principles:
 
@@ -43,13 +43,13 @@ It is organised into five elements and 19 sub-elements:
 | Metrics and targets | The metrics, targets and milestones used to track delivery |
 | Governance | Board oversight, management roles, incentives and controls |
 
-`[TPT]`
+`[TPT, p. 21]`
 
 ## IFRS S2
 
-IFRS S2 *Climate-related Disclosures* requires an entity to disclose information about its climate-related transition plan, including key assumptions and dependencies, in paragraph 14(a)(iv). The standard does not mandate that a company have a transition plan; it requires disclosure of any plan it has. `[IFRS-S2]`
+IFRS S2 *Climate-related Disclosures* requires an entity to disclose information about its climate-related transition plan, including key assumptions and dependencies, in paragraph 14(a)(iv). The standard does not mandate that a company have a transition plan; it requires disclosure of any plan it has. `[IFRS-S2, para. 14(a)(iv), p. 11]`
 
-In June 2025 the IFRS Foundation published guidance on disclosing information about an entity's climate-related transition, including transition plans, in accordance with IFRS S2. The guidance builds on the TPT disclosure materials and adapts them for global application. `[IFRS-S2]`
+In June 2025 the IFRS Foundation published guidance on disclosing information about an entity's climate-related transition, including transition plans, in accordance with IFRS S2. The guidance builds on the TPT disclosure materials and adapts them for global application. `[IFRS-S2, June 2025 guidance, p. 11]`
 
 The practical implication: if a telecom operator publishes a transition plan, IFRS S2 adopters will expect the TPT-style structure — ambition, actions, capex, engagement, metrics and governance — with assumptions and dependencies made explicit.
 

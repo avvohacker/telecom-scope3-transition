@@ -1,0 +1,253 @@
+---
+id: S3-TEL-REF-03
+title: "Verification register: figures, locators and residual estimates"
+level: reference
+scope3_categories: []
+telecom_segments: [all]
+methods: []
+key_sources: []
+last_reviewed: 2026-12-03
+status: v0.2
+---
+
+# Verification register
+
+This register records the check of every quantitative claim in the corpus against a primary source. It has four parts:
+
+1. the method and the status codes;
+2. the corrections applied to the corpus;
+3. the verified figures, with the locator used in the text;
+4. the numbers that remain estimated, modelled or illustrative, and why.
+
+The register is a working audit trail, not a third-party assurance opinion. A figure marked verified is consistent with the cited source at the stated locator; it is not a statement that the source itself is correct.
+
+## 1. Method and status codes
+
+Each number was traced to the publisher's document, not to a search snippet. Where the publisher provides printed page numbers, the locator uses them. Where pagination is unstable or absent, the locator uses a section, table, box or criterion number. For the GHG Protocol Scope 3 Standard, printed pages run two behind the PDF page (PDF page 33 is printed page 31); the text therefore uses section and table locators for that source.
+
+| Code | Meaning |
+|---|---|
+| V | Verified against the primary document at the stated locator |
+| D | Derived by arithmetic from verified values; the derivation is shown |
+| M | The source's own model or sector estimate, not a measurement |
+| I | Illustrative input invented to show arithmetic; not a benchmark |
+| R | A rule, threshold or definition, not an estimate of emissions |
+| X | Removed or corrected because the source did not support the claim |
+
+The corpus review date is 2026-12-03. Sources published after that date are outside the scope of this check.
+
+## 2. Corrections applied
+
+| Item | Original text | Correction | Source and locator |
+|---|---|---|---|
+| GSMA materiality | "The 2024 report found over 90% of Scope 3 in five categories, adding Category 15 to the four above." | Replaced with the 2026 finding: six categories (1, 2, 3, 8, 11, 15) account for about 92% of Scope 3; about 60% of operators disclose at least ten categories. | GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33 |
+| GSMA operational share | 27% operational / 73% value chain, cited to the whole report | Locator added: p. 14. The executive summary gives the same split as "around a quarter" and "three-quarters". | GSMA-MNZ-2026, "Emissions from mobile operators", p. 14; Executive summary, p. 3 |
+| GSMA network share | "For most operators, networks account for more than three-quarters of electricity use." | Corrected to: networks are the majority; on average, around three-quarters of operators' electricity use is consumed in fixed and mobile access networks. | GSMA-MNZ-2026, "Emissions from mobile operators", p. 22 |
+| ITU Sup57 priorities | "prioritises Categories 1, 2, 11 and 3, and also addresses 8 and 13" | Corrected to six most significant categories: 1, 2, 3, 8, 11 and 13. | ITU-SUP57, §6, p. 8 |
+| SBTi Scope 3 ambition | V1 table gave only the 4.2%/yr Scope 1+2 rate | Added the Scope 3 near-term minimum: well-below 2°C, at least 2.5% linear reduction per year; long-term 1.5°C and at least 90% by 2050. | SBTI-CNZS, p. 18 |
+| DESNZ average car | 0.16591 kgCO2e per vehicle-kilometre | Corrected to the 2026 workbook value, 0.17265 kgCO2e per vehicle-kilometre for an average diesel car. | DESNZ-2026, "Passenger vehicles" worksheet, "Average car" row |
+| Scope 2 criteria | Six criteria described as "the most important" | Replaced with the complete set of eight criteria in §7.5, with the correct scope of each. | GHGP-S2, §7.5, pp. 63-65 |
+| NGMN cooling | "Cooling can account for up to 40% of RAN energy depending on climate and site design." | Removed. The cited NGMN report contains no cooling share; its only 40% figure concerns supplier concentration. | NGMN-ESR, checked in full text; no supporting passage |
+| Scope 2 revision | Bibliography said a market-based method update was published in October 2026 | Removed. The 2015 edition remains the current text; the public consultation ran from 20 October 2025 to 31 January 2026. | GHG Protocol, Scope 2 Guidance page, accessed 2026-12-03 |
+| Connect Europe | European 80% Scope 3 figure implied to be GSMA | Reattributed to Connect Europe, p. 69. | CONNECT-EUROPE-2026, p. 69 |
+| Deutsche Telekom | Refurbishment volumes cited to GSMA circularity material | Reattributed to the Deutsche Telekom CR Report 2025. | DT-CR-2025, "Circular economy" |
+| E-waste policy | 81 countries / 67 EPR / 25% collection cited to ITU-T L.1037 | Reattributed to the ITU-D policy report, second edition 2025. | ITU-EWASTE-2025, p. 2 |
+| JRC smartphone footprint | 77.2 kgCO2e, 76% materials and manufacturing, 11% use, cited to the JRC report | The JRC PDF returned HTTP 403. The figures are confirmed in the open-access article by the same authors; the citation now points to the article. | CORDELLA-2021, §3.1.1, Figure 2 |
+
+## 3. Verified figures
+
+### 3.1 GSMA Mobile Net Zero 2026
+
+| Figure | Value | Locator | Status |
+|---|---|---|---|
+| Operators in the disclosure dataset | 116 operators, 85% of mobile connections | Executive summary, p. 3 | V |
+| Operational emissions, 2024 | 115 MtCO2e; 0.2% of global GHG emissions | Executive summary, p. 3 | V |
+| Operational vs value-chain share | 27% operational, 73% Scope 3 | "Emissions from mobile operators", p. 14 | V |
+| Scope 3 total | 310 MtCO2e | "Emissions from mobile operators", p. 14 | V |
+| Category 1 share | about 37% of Scope 3 | "Emissions from supply chains and customers", p. 33 | V |
+| Category 2 share | about 15% of Scope 3 | "Emissions from supply chains and customers", p. 33 | V |
+| Four-category concentration | Categories 1, 2, 3 and 11: more than 70% of Scope 3 | "Emissions from supply chains and customers", p. 33 | V |
+| Categories 8 and 15 | about 10% each where they apply | "Emissions from supply chains and customers", p. 33 | V |
+| Six-category concentration | Categories 1, 2, 3, 8, 11 and 15: about 92% of Scope 3 | "Emissions from supply chains and customers", p. 33 | V |
+| Disclosure depth | about 60% of operators disclose at least ten categories | "Emissions from supply chains and customers", p. 33 | V |
+| Electricity use, 2024 | about 300 TWh, about 1% of global electricity use | "Emissions from mobile operators", p. 22 | V |
+| Access-network share | on average, around three-quarters of operators' electricity use | "Emissions from mobile operators", p. 22 | V |
+| Decoupling, 2019-2024 | connections +10%, data traffic more than 4x, operational emissions -13% | Executive summary, p. 3 | V |
+| 2025 preliminary change | about -3% | Executive summary, p. 3 | V |
+| 2030 trajectory | -33% if trends continue, against -45% under the SBT pathway | Executive summary, p. 3 | V |
+| Required annual reduction | around 7% per year | Executive summary, p. 3 | V |
+| Near-term SBTs | 81 operators; 77 validated | Executive summary, p. 3 | V |
+| Net-zero targets | 50 submitted; 46 validated | Executive summary, p. 3 | V |
+| Energy intensity improvement | -15% per year, 2019-2025, 18 operators | "Emissions from mobile operators", p. 25 | V |
+
+### 3.2 GSMA Mobile Net Zero 2025
+
+| Figure | Value | Locator | Status |
+|---|---|---|---|
+| Renewable electricity share, 2023 | 37% (54 TWh), up from 14% in 2019 | Executive summary | V |
+| Emissions avoided by renewables | 16 MtCO2e, about 32% of operational emissions | Executive summary | V |
+| Operators with 100% renewable matching | 12 | Executive summary | V |
+| Electricity use, 2023 | about 290 TWh, about 1% of global electricity use | Executive summary | V |
+| Network share of electricity | more than three-quarters for most operators | Executive summary | V |
+
+### 3.3 GHG Protocol
+
+| Figure or rule | Value | Locator | Status |
+|---|---|---|---|
+| Scope 3 categories | 15, mutually exclusive for one reporting company | GHGP-S3, §5.4, Table 5.4 | R |
+| Relevance criteria | Size, influence, risk, stakeholder concern, outsourcing, sector guidance | GHGP-S3, Table 6.1 | R |
+| Category 2 accounting | Total cradle-to-gate emissions in the year of acquisition; no depreciation | GHGP-S3, §5.5, Category 2, Box 5.4 | R |
+| Category 11 boundary | Direct use-phase emissions of sold products over their expected lifetime | GHGP-S3, §5.5, Category 11 | R |
+| Data quality indicators | Five dimensions: technological, temporal, geographical representativeness, completeness, reliability | GHGP-S3, §7.3 | R |
+| Data quality rubric | Box 7.2 example scoring | GHGP-S3, Box 7.2 | R |
+| Dual Scope 2 reporting | Location-based and market-based results both reported | GHGP-S2, §7.4 | R |
+| Scope 2 quality criteria | Eight criteria, not six | GHGP-S2, §7.5, pp. 63-65 | R |
+| Consolidation disclosure | Approach disclosed with the inventory | GHGP-S3, ch. 11 | R |
+| Corporate boundaries | Operational control, financial control or equity share | GHGP-CORP, ch. 3 | R |
+
+### 3.4 SBTi Corporate Net-Zero Standard
+
+| Figure or rule | Value | Locator | Status |
+|---|---|---|---|
+| Scope 3 target trigger, V1 | 40% or more of total Scope 1+2+3 | SBTI-CNZS, C4, p. 24 | R |
+| Near-term Scope 3 coverage, V1 | at least 67% | SBTI-CNZS, C17, p. 25 | R |
+| Long-term Scope 3 coverage, V1 | at least 90% | SBTI-CNZS, C20, p. 24 | R |
+| Scope 1+2 minimum rate, V1 | 4.2% per year linear | SBTI-CNZS, p. 18 | R |
+| Scope 3 minimum rate, V1 | 2.5% per year linear, well-below 2°C | SBTI-CNZS, p. 18 | R |
+| Base year, V1 | no earlier than 2015 | SBTI-CNZS, C16, p. 21 | R |
+| Near-term timeframe, V1 | 5-10 years from submission | SBTI-CNZS, p. 28 | R |
+| V2 approval and effect | Technical Council 8 May 2026; Board 21 May 2026; effective 31 January 2027 | SBTI-CNZS-V2, p. 6 | R |
+| V2 company categories | Category A and Category B | SBTI-CNZS-V2, p. 8 | R |
+| V2 Scope 3 boundary | every category at least 5% of Categories 1-14 | SBTI-CNZS-V2, §3.4, p. 10 | R |
+| V2 Scope 2 basis | location-based inventory only for target accounting | SBTI-CNZS-V2, §3.3, p. 10 | R |
+| V2 long-term Scope 3 | optional for all companies | SBTI-CNZS-V2, §3.4, p. 10 | R |
+| V2 base year | most recent comprehensive data; earlier reference years if equivalence is validated | SBTI-CNZS-V2, §2.2, p. 9 | R |
+| V2 assurance | mandatory limited assurance for Category A, inventories and target-setting metrics | SBTI-CNZS-V2, §2.5, p. 9 | R |
+| V2 target cycle | all targets on a five-year basis; mandatory five-year review retired | SBTI-CNZS-V2, §3.5, p. 10 | R |
+
+### 3.5 ITU and other telecom sources
+
+| Figure | Value | Locator | Status |
+|---|---|---|---|
+| Sup57 priority categories | 1, 2, 3, 8, 11 and 13 | ITU-SUP57, §6, p. 8 | R |
+| Sup57 Category 11 | starts p. 58 | ITU-SUP57, Category 11, p. 58 | R |
+| Sup57 Category 12 | starts p. 64; method table on p. 66 | ITU-SUP57, Category 12, pp. 64-66 | R |
+| Sup64 allocation | operational boundaries and allocation methods for shared sites | ITU-SUP64, §8 and §10 | R |
+| L.1024 lifetime extension | 80-160 MtCO2e globally | ITU-L1024, Tables 29-30 | M |
+| L.1024 modem reuse | about 10-20 MtCO2e per year | ITU-L1024, Tables 29-30 | M |
+| E-waste legislation | 81 countries; 67 with EPR | ITU-EWASTE-2025, p. 2 | V |
+| E-waste collection | up to 25% where rules are enforced; negligible without legislation | ITU-EWASTE-2025, p. 2 | V |
+| TPT principles | five principles and 19 sub-elements | TPT, pp. 15-16, 21 | R |
+| IFRS S2 transition plan | paragraph 14(a)(iv) | IFRS-S2, para. 14(a)(iv), p. 11 | R |
+| OECD network footprint | 57% devices, 26% networks, 16% data centres; France 79/16/5 | OECD-NETWORKS, p. 17 | M |
+| Connect Europe Scope 3 share | around 80%; 80-90% of it upstream | CONNECT-EUROPE-2026, p. 69 | V |
+| World Bank refurbished equipment | basebands, radio modules, batteries, rectifiers, power equipment | WORLD-BANK-GREENTEL, p. 17 | V |
+| CK Hutchison tower treatment | operational control; TowerCo passive assets in Scope 1-2 where controlled | CKH-GHG, pp. 1-2 | V |
+| Eco Rating lifecycle profile | 74% materials/manufacturing, 19% use, 6% transport, 1% end-of-life | ECO-RATING, p. 21 | V |
+| JRC/Cordella smartphone footprint | 77.2 kgCO2e over 4.5 years; 76% materials and manufacturing; 11% use | CORDELLA-2021, §3.1.1, Figure 2 | V |
+| UNCTAD smartphone manufacturing share | around 80% | UNCTAD-DER-2024, ch. III, p. 72 | V |
+| UNCTAD ICT electricity share | about 4% of global electricity in the use stage, 2020 | UNCTAD-DER-2024, ch. III, p. 72 | V |
+| UNCTAD ICT GHG share | about 1.4% of global GHG emissions, 2020 | UNCTAD-DER-2024, ch. III, p. 72 | V |
+
+### 3.6 Emission factors and finance
+
+| Figure | Value | Locator | Status |
+|---|---|---|---|
+| UK grid electricity, generated | 0.13096 kgCO2e/kWh | DESNZ-2026, "UK electricity" worksheet | V |
+| UK grid electricity, consumed | 0.14396 kgCO2e/kWh | DESNZ-2026, "UK electricity" worksheet | V |
+| UK transmission and distribution losses | 0.01299 kgCO2e/kWh | DESNZ-2026, "Transmission and distribution" worksheet | V |
+| Natural gas | 0.18231 kgCO2e/kWh (gross CV) | DESNZ-2026, "Fuels" worksheet | V |
+| Diesel | 2.58354 kgCO2e/litre | DESNZ-2026, "Fuels" worksheet | V |
+| Petrol | 2.075 kgCO2e/litre | DESNZ-2026, "Fuels" worksheet | V |
+| Average diesel car | 0.17265 kgCO2e/km | DESNZ-2026, "Passenger vehicles" worksheet | V |
+| PCAF attribution factor | outstanding amount / company value; EVIC for listed companies | PCAF, Part A, "Attribution of emissions", p. 41 | R |
+| PCAF data quality score | five-point scale, 1 highest and 5 lowest | PCAF, Part A, Table 5.1-2, p. 46 | R |
+
+## 4. Numbers that remain estimated, modelled or illustrative
+
+The corpus distinguishes four kinds of non-measured number. None of them should be read as a company-specific result.
+
+### 4.1 Sector and industry estimates
+
+These are the source's own estimates, usually built from voluntary disclosures and modelling. They are the best available orientation for the sector, but they are not measurements of any one operator.
+
+| Number | Where it appears | Why it remains an estimate |
+|---|---|---|
+| 115 MtCO2e operational emissions; 310 MtCO2e Scope 3; 27%/73% split | Doc 00, 12 | GSMA models the sector from disclosures by 116 operators covering 85% of connections. The remaining 15% is not observed directly. |
+| 37% Category 1; 15% Category 2; 92% across six categories; 60% disclosure depth | Doc 00, 02, 05, 06, 11, 15 | Category shares depend on each operator's business model, boundary and disclosure completeness. The 92% is a modelled aggregate, not a sum of independently audited shares. |
+| 300 TWh; 1% of global electricity; 15%/yr intensity improvement; 0.13 kWh/GB; 87% RAN share | Doc 12 | GSMA and GSMA Intelligence estimates from operator disclosures and selected benchmarks. The 300 TWh covers mobile network operators, not tower companies or fixed-only operators. The 0.13 kWh/GB and 87% come from a benchmark of participating operators, not a census. |
+| 37% renewable electricity; 54 TWh; 16 MtCO2e avoided; 12 operators at 100% | Doc 13 | GSMA 2025 estimate from CDP disclosures. The 16 MtCO2e is a counterfactual: it is what emissions would have been without the purchases, not an observed reduction. |
+| 57% devices / 26% networks / 16% data centres; France 79/16/5 | Doc 00 | OECD literature synthesis. The split depends on the system boundary and the country; the France case is not a global default. |
+| 80% of smartphone impact from manufacturing; 4% of electricity and 1.4% of GHG for ICT | Doc 10 | UNCTAD synthesis of external studies. The underlying studies use different boundaries and years; the figures are indicative. |
+| 74/19/6/1 lifecycle profile | Doc 14 | Eco Rating statistics aggregate manufacturer declarations under a common method. They are model results, not measurements of a specific device. |
+| 77.2 kgCO2e per smartphone; 76% materials and manufacturing; 11% use | Doc 10 | Life-cycle model for a representative smartphone over 4.5 years. The result depends on the device configuration, grid mix and use assumptions. |
+| 80-160 MtCO2e and 10-20 MtCO2e from lifetime extension | Doc 14 | ITU global scenario estimates. They assume reuse at scale and a particular baseline; they are not operator-specific potentials. |
+| Up to 25% e-waste collection | Doc 14 | Reported rate for countries with well-enforced rules, not a global average. The global formal collection rate is much lower (22% in 2022, ITU e-waste monitor). |
+| -33% by 2030 vs -45% SBT pathway; around 7%/yr | Doc 12, 16 | Projection from current trends, not a forecast of any company. The 45% and 7% are pathway requirements, not observed outcomes. |
+
+### 4.2 Derived arithmetic
+
+These numbers are exact arithmetic on verified inputs. They are not independent estimates, but they inherit the uncertainty of the inputs.
+
+| Derivation | Result | Where |
+|---|---|---|
+| Category 1 + Category 2 | 37% + 15% = 52% of Scope 3 | Doc 15 |
+| Scope 2 location-based + T&D | 157.2 + 15.6 = 172.8 tCO2e, equal to 1,200,000 x 0.14396 | Doc 04 |
+| Set-top box lifetime energy | 0.008 kW x 8,760 h x 5 years x 0.25 kgCO2e/kWh = 87.6 kgCO2e/unit | Doc 10 |
+| Network intensity example | 260,000,000 kWh / 2,000,000,000 GB = 0.13 kWh/GB | Doc 12 |
+| Market-based example | 6,000,000 x 0 + 4,000,000 x 0.55 = 2,200 tCO2e | Doc 13 |
+| Category 1 example | 100,000 x 45 kg + 20,000,000 x 0.18 kg/EUR = 8,100 tCO2e | Doc 05 |
+| Category 2 example | 500 x 12 + 2,000 x 1.5 + 8,000 x 0.28 = 11,240 tCO2e | Doc 06 |
+
+### 4.3 Illustrative inputs
+
+These numbers are invented to show the arithmetic. They are labelled "illustrative" in the text and must not be used as benchmarks or default factors.
+
+| Illustrative input | Where |
+|---|---|
+| 45 kgCO2e per router; EUR 0.18/kgCO2e per euro of services; 100,000 routers; EUR 20 million services | Doc 05 |
+| 12 tCO2e per macro site; 1.5 tCO2e per km of fibre; 0.28 tCO2e per m3 of concrete; 500 sites; 2,000 km; 8,000 m3 | Doc 06 |
+| 0.548 kgCO2e/litre WTT diesel and the other WTT values in the table | Doc 07 |
+| 8 W set-top box; 24 hours/day; 5-year life; 0.25 kgCO2e/kWh; 100,000 units | Doc 10 |
+| 2,000 PB; 260 GWh | Doc 12 |
+| 10,000 MWh; 0.40 kgCO2e/kWh grid; 6,000 MWh PPA; 0.55 kgCO2e/kWh residual mix | Doc 13 |
+| 0.17 kgCO2e/km average car in the worked example; 0.15 tCO2e/t waste; 0.5 tCO2e/t e-waste; 1.5% refrigerant leakage | Doc 20 |
+| All other round inputs in the calculation recipes | Doc 20 |
+
+### 4.4 Rules and thresholds (not estimates)
+
+These are criteria, not measurements. They are included here because readers often mistake them for empirical findings.
+
+| Rule | Value | Source |
+|---|---|---|
+| SBTi Scope 3 trigger | 40% of total emissions | SBTI-CNZS, C4 |
+| SBTi near-term Scope 3 coverage, V1 | 67% | SBTI-CNZS, C17 |
+| SBTi long-term Scope 3 coverage, V1 | 90% | SBTI-CNZS, C20 |
+| SBTi minimum annual reduction, V1 | 4.2% Scope 1+2; 2.5% Scope 3 | SBTI-CNZS, p. 18 |
+| SBTi base year, V1 | no earlier than 2015 | SBTI-CNZS, C16 |
+| SBTi V2 materiality threshold | 5% of Categories 1-14 | SBTI-CNZS-V2, §3.4 |
+| GHG Protocol categories | 15 | GHGP-S3, Table 5.4 |
+| Scope 2 quality criteria | 8 | GHGP-S2, §7.5 |
+| Paris-aligned global reduction | at least 90% by 2050 | SBTI-CNZS, p. 18 |
+
+### 4.5 Figures with a known evidence limitation
+
+| Figure | Limitation | Treatment |
+|---|---|---|
+| GSMA Intelligence 87% RAN share and 0.13 kWh/GB | The full GSMA Intelligence report was not downloaded; the figures come from a public excerpt of p. 11. | Retained as a benchmark with the page locator, but flagged as a secondary excerpt in this register. |
+| GSMA 2025 printed pagination | The PDF used for verification has no reliable printed page numbers. | Citations use the "Executive summary" section rather than a page. |
+| ITU L.1390, L.1470 and L.1480 page numbers | The recommendations were checked by section structure; page numbers vary by edition and language. | Citations use section names or numbers. |
+| JRC report Table 30 | The JRC PDF returned HTTP 403. | The smartphone figures are cited to the open-access Cordella et al. article, which reports the same model. |
+| UNCTAD 1.4% and 4% | Verified through the official chapter PDF text; the PDF is image-heavy in places. | Retained with chapter and page locator. |
+
+## 5. What was not verified
+
+- Company-specific inventories, assured emissions and target progress: the corpus uses public summaries, not company data rooms.
+- Supplier product carbon footprints: no supplier PCF was audited for this register.
+- Country-level grid factors other than the United Kingdom: the corpus cites the IEA database and national sources but does not reproduce every factor.
+- The future effect of SBTi V2.0: the standard is in transition; the register records the text as published, not later interpretations.
+- Any figure whose only source is a search snippet and not a retrieved primary document is marked as a limitation in §4.5 rather than presented as verified.
+
+## 6. Reproduction
+
+The source PDFs, extracted text and checking scripts used for this register are working files and are not part of the repository. To reproduce a check, retrieve the document from the bibliography link and go to the locator in the table. Page numbers are printed pages unless the locator says "PDF".

@@ -7,14 +7,14 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [activity-based, average-data, spend-based]
 key_sources: [GHGP-S3, ITU-SUP57, ITU-SUP64, GSMA-CIRC, ITU-L1037]
 last_reviewed: 2026-12-03
-status: v0.1
+status: v0.2
 ---
 
 # Scope 3 Categories 9, 10, 12, 13 and 14: downstream emissions other than use
 
 ## Category 9: downstream transportation and distribution
 
-**Definition.** Transportation and distribution of products sold by the reporting company between its operations and the end consumer, in vehicles and facilities not owned or controlled by the company, plus third-party warehousing. It covers transport the reporting company does not pay for, and transport paid by the customer. `[GHGP-S3]`
+**Definition.** Transportation and distribution of products sold by the reporting company between its operations and the end consumer, in vehicles and facilities not owned or controlled by the company, plus third-party warehousing. It covers transport the reporting company does not pay for, and transport paid by the customer. `[GHGP-S3, §5.5, Categories 9-14]`
 
 **Telecom relevance.** Low. Devices and CPE are high-value and light. The category matters for retail networks, last-mile delivery and returns.
 
@@ -29,7 +29,7 @@ If the company sells through distributors, the transport from the distributor to
 
 ## Category 10: processing of sold products
 
-**Definition.** Emissions from the processing of intermediate products sold by the reporting company by third parties in the reporting year. `[GHGP-S3]`
+**Definition.** Emissions from the processing of intermediate products sold by the reporting company by third parties in the reporting year. `[GHGP-S3, §5.5, Categories 9-14]`
 
 **Telecom relevance.** Negligible for operators and device sellers. It can apply to a component vendor that sells sub-assemblies to an equipment manufacturer. If the company sells finished products, Category 10 does not apply.
 
@@ -37,7 +37,7 @@ If the company sells through distributors, the transport from the distributor to
 
 ## Category 12: end-of-life treatment of sold products
 
-**Definition.** Emissions from the waste disposal and treatment of products sold by the reporting company at the end of their life. `[GHGP-S3]`
+**Definition.** Emissions from the waste disposal and treatment of products sold by the reporting company at the end of their life. `[GHGP-S3, §5.5, Categories 9-14]`
 
 **Telecom relevance.** Low in absolute terms but important for circularity claims. Covers handsets, CPE, network equipment sold to other operators, packaging and batteries.
 
@@ -47,7 +47,7 @@ If the company sells through distributors, the transport from the distributor to
 emissions = units sold x average mass per unit (t) x treatment factor (kgCO2e per t)
 ```
 
-Treatment routes: reuse, recycling, incineration, landfill. Use the actual take-back route where the company collects devices, and the country's average waste handling where it does not. ITU-T Supplement 57 recommends using actual treatment for equipment taken back, and country, regional or global averages for the rest. `[ITU-SUP57]`
+Treatment routes: reuse, recycling, incineration, landfill. Use the actual take-back route where the company collects devices, and the country's average waste handling where it does not. ITU-T Supplement 57 recommends using actual treatment for equipment taken back, and country, regional or global averages for the rest. `[ITU-SUP57, Category 12, p. 64]`
 
 **Worked example (illustrative).**
 
@@ -62,7 +62,7 @@ The factor is illustrative. Use a treatment-specific factor: recycling has a dif
 
 ## Category 13: downstream leased assets
 
-**Definition.** Emissions from the operation of assets owned by the reporting company and leased to other entities in the reporting year, not included in Scope 1 or Scope 2. `[GHGP-S3]`
+**Definition.** Emissions from the operation of assets owned by the reporting company and leased to other entities in the reporting year, not included in Scope 1 or Scope 2. `[GHGP-S3, §5.5, Categories 9-14]`
 
 **Telecom relevance.** Low to medium. Examples:
 
@@ -79,11 +79,11 @@ Category 13 emissions = lessee energy consumption attributable to the leased ass
 
 Where the lessee's energy is not metered, allocate by floor area, rack capacity, power draw or a contractual share.
 
-**Double-counting rule.** Category 13 (lessor) and Category 8 (lessee) describe the same energy from two sides. At least one party must report it in Scope 1-2, otherwise the emissions disappear from the combined value chain. Write the reporting responsibility into the lease. `[NGMN-ESR]`
+**Double-counting rule.** Category 13 (lessor) and Category 8 (lessee) describe the same energy from two sides. At least one party must report it in Scope 1-2, otherwise the emissions disappear from the combined value chain. Write the reporting responsibility into the lease. `[NGMN-ESR, §2.2, p. 15]`
 
 ## Category 14: franchises
 
-**Definition.** Emissions from the operation of franchises in the reporting year, not included in Scope 1 or Scope 2. The minimum boundary is the franchisee's Scope 1 and 2 emissions. `[GHGP-S3]`
+**Definition.** Emissions from the operation of franchises in the reporting year, not included in Scope 1 or Scope 2. The minimum boundary is the franchisee's Scope 1 and 2 emissions. `[GHGP-S3, §5.5, Categories 9-14]`
 
 **Telecom relevance.** Low. Retail stores, service points and dealer networks operated as franchises. If the operator owns the stores, their energy is Scope 1-2 and their purchased goods are Category 1.
 

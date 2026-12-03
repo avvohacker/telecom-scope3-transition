@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Method · Scope 3 in Telecommunications</title>
+  <meta name="description" content="Source hierarchy, verification procedure, citation convention and limitations of the telecommunications Scope 3 corpus.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Scope 3 in Telecommunications</a>
+    <nav>
+      <a href="findings.html">Findings</a>
+      <a href="verification.html">Verification</a>
+      <a href="estimates.html">Estimates</a>
+      <a href="method.html" aria-current="page">Method</a>
+      <a href="corpus.html">Corpus</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="kicker">Method · Version 0.2</p>
+    <h1>Method and evidence standard</h1>
+    <p class="lede">The corpus is a synthesis of public standards, sector guidance, peer-reviewed studies and company disclosures. This note explains how sources are selected, how figures are checked and what the citation format means.</p>
+
+    <section>
+      <h2>1. Source hierarchy</h2>
+      <p>Sources are preferred in the following order:</p>
+      <ol>
+        <li><strong>Primary standards and official guidance.</strong> The GHG Protocol Corporate Standard, Scope 3 Standard and Scope 2 Guidance; the SBTi Corporate Net-Zero Standard; ITU-T recommendations and supplements; the IFRS S2 standard and the TPT Disclosure Framework.</li>
+        <li><strong>Sector guidance and official statistics.</strong> GSMA industry reports, OECD papers, national conversion factors, ITU policy reports and company reporting criteria.</li>
+        <li><strong>Peer-reviewed studies.</strong> Life-cycle assessments and review articles, used where a standard does not provide a number.</li>
+        <li><strong>Company disclosures.</strong> Annual and sustainability reports, used for company-specific examples and clearly attributed.</li>
+      </ol>
+      <p>A secondary summary is not used as the source of a number when the primary document is available. Where a primary document could not be retrieved, the limitation is recorded and an accessible equivalent is cited instead.</p>
+    </section>
+
+    <section>
+      <h2>2. Verification procedure</h2>
+      <p>Each quantitative claim was checked in four steps:</p>
+      <ol>
+        <li><strong>Retrieve the document from the publisher.</strong> Search snippets were not accepted as the basis of a verification.</li>
+        <li><strong>Locate the passage.</strong> The figure was read in context, including the table header, unit, year and boundary.</li>
+        <li><strong>Record a locator.</strong> The locator is a printed page where available; otherwise a section, table, box or criterion number.</li>
+        <li><strong>Assign a status.</strong> Verified, derived, modelled estimate, illustrative input or rule. The status is recorded in the verification register.</li>
+      </ol>
+      <p>Where the text and the source disagreed, the text was corrected. Where the source did not support a claim at all, the claim was removed or reattributed. The thirteen corrections are listed on the <a href="verification.html">verification page</a>.</p>
+    </section>
+
+    <section>
+      <h2>3. Page and section convention</h2>
+      <p>Citations use the form <code>[KEY, locator]</code>. The key resolves to an entry in the <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/bibliography.md">bibliography</a>. The locator may be:</p>
+      <ul>
+        <li>a printed page, for example <code>p. 14</code>;</li>
+        <li>a page range, for example <code>pp. 63–65</code>;</li>
+        <li>a section, for example <code>§7.5</code> or <code>ch. 6</code>;</li>
+        <li>a table, box or criterion, for example <code>Table 5.4</code>, <code>Box 7.2</code> or <code>C17</code>;</li>
+        <li>a worksheet, for a spreadsheet source, for example <code>“Fuels” worksheet</code>.</li>
+      </ul>
+      <p>Page numbers are printed pages unless the locator says “PDF”. The distinction matters for documents whose cover and front matter are not numbered. The GHG Protocol Scope 3 Standard, for example, runs two pages behind its PDF pagination: PDF page 33 is printed page 31. The corpus therefore prefers section and table locators for that source.</p>
+      <p>A citation without a locator is rejected by the build script. The check is deliberately strict: it prevents a key from standing in for a source that has not been located.</p>
+    </section>
+
+    <section>
+      <h2>4. Status codes</h2>
+      <table>
+        <thead>
+          <tr><th>Code</th><th>Meaning</th><th>Use</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>V</td><td>Verified against the primary document.</td><td>A figure or rule that can be quoted with its locator.</td></tr>
+          <tr><td>D</td><td>Derived by arithmetic from verified values.</td><td>Show the derivation; do not present the result as an independent source.</td></tr>
+          <tr><td>M</td><td>The source's own model or sector estimate.</td><td>Use for orientation and screening, not for a company inventory.</td></tr>
+          <tr><td>I</td><td>Illustrative input invented to show arithmetic.</td><td>Replace with company data before reporting.</td></tr>
+          <tr><td>R</td><td>A rule, threshold or definition.</td><td>Do not treat as an empirical measurement.</td></tr>
+          <tr><td>X</td><td>Removed or corrected.</td><td>Recorded in the corrections table.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>5. What “verified” does not mean</h2>
+      <p>Verification of a citation is not assurance of the underlying measurement. A figure may be exactly what the source says and still rest on a model, a voluntary disclosure, a sample of operators or an assumption that does not fit a particular company. The corpus therefore separates three questions:</p>
+      <ul>
+        <li><strong>Is the citation accurate?</strong> This is what the verification register checks.</li>
+        <li><strong>Is the source reliable for this purpose?</strong> A standard, a sector model and a company report have different standing.</li>
+        <li><strong>Is the number appropriate for a specific inventory?</strong> That requires the company's own boundary, activity data and factor matching.</li>
+      </ul>
+      <p>The corpus answers the first question and provides the material to judge the second. It does not answer the third.</p>
+    </section>
+
+    <section>
+      <h2>6. Limitations</h2>
+      <ul>
+        <li><strong>Public sources only.</strong> No company data room, supplier audit or confidential inventory was used.</li>
+        <li><strong>Annual data.</strong> GSMA, DESNZ, SBTi and ITU publications change. Figures are dated in the text and should be refreshed before use in a filing.</li>
+        <li><strong>Coverage.</strong> The corpus is global, with European and United Kingdom examples where disclosure rules are most developed. It does not reproduce every national factor or every sector pathway.</li>
+        <li><strong>Language.</strong> The corpus is written in English. Source quotations in other languages are reproduced in the original where they are quoted directly.</li>
+        <li><strong>No assurance.</strong> The corpus is not audited and is not a substitute for a verifier's opinion or legal advice.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Versioning and corrections</h2>
+      <p>Version 0.1 assembled the 23-document corpus. Version 0.2 added the verification register, corrected thirteen statements, added locators to every citation and created this site. Corrections are recorded with the source and locator that justify them; a correction is not made silently.</p>
+      <p>Proposed corrections can be raised through the repository's issue tracker. A correction should identify the document, the sentence, the current claim, the proposed claim and the primary source with a locator.</p>
+    </section>
+
+    <footer>
+      <p>Version 0.2 · 3 December 2026 · <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/LICENSE">All rights reserved</a>.</p>
+      <p><a href="verification.html">Verification register</a> · <a href="estimates.html">Estimated figures</a> · <a href="corpus.html">Corpus</a></p>
+    </footer>
+  </main>
+</body>
+</html>
