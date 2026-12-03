@@ -17,8 +17,10 @@ The validator below implements the subset of JSON Schema this repository uses
 (type, const, enum, pattern, minimum, maximum, minLength, minItems, minProperties,
 required, properties, additionalProperties, items, oneOf, anyOf, allOf and local
 $ref), so the check needs no third-party package and continuous integration (CI)
-installs nothing. It prints one line per error and exits 1 on failure; exit 0
-prints a one-line OK.
+installs nothing. Every schema node is also checked against the keyword list the
+validator understands: an unknown keyword fails the run, so a misspelt rule such
+as "requried" cannot sit in the schema doing nothing. It prints one line per
+error and exits 1 on failure; exit 0 prints a one-line OK.
 """
 
 from __future__ import annotations
@@ -37,6 +39,51 @@ SCHEMA_PATH = DIST / "tables.schema.json"
 JSON_PATH = DIST / "tables.json"
 CSV_PATH = DIST / "tables.csv"
 MAX_ERRORS_SHOWN = 25
+
+# Keywords the validator enforces. Anything a schema declares outside this set
+# and the annotation set below is an error: the validator would ignore it, and a
+# typo would therefore disable a rule without any sign.
+ENFORCED_KEYWORDS = {
+    "$ref",
+    "$defs",
+    "type",
+    "const",
+    "enum",
+    "pattern",
+    "minLength",
+    "minimum",
+    "maximum",
+    "minItems",
+    "maxItems",
+    "items",
+    "minProperties",
+    "required",
+    "properties",
+    "additionalProperties",
+    "oneOf",
+    "anyOf",
+    "allOf",
+}
+
+# Annotations and identifiers that carry no assertion and may be ignored safely.
+ANNOTATION_KEYWORDS = {
+    "$schema",
+    "$id",
+    "$comment",
+    "title",
+    "description",
+    "default",
+    "examples",
+    "deprecated",
+    "readOnly",
+    "writeOnly",
+}
+
+KNOWN_KEYWORDS = ENFORCED_KEYWORDS | ANNOTATION_KEYWORDS
+SCHEMA_MAP_KEYWORDS = ("$defs", "properties")
+SCHEMA_SINGLE_KEYWORDS = ("items", "additionalProperties")
+SCHEMA_LIST_KEYWORDS = ("oneOf", "anyOf", "allOf")
+TYPE_NAMES = {"object", "array", "string", "integer", "number", "boolean", "null"}
 
 
 class SchemaError(Exception):
@@ -107,6 +154,106 @@ def resolve(pointer: str, root: dict) -> dict:
 
 def is_number(value: object) -> bool:
     return isinstance(value, (int, float)) and not isinstance(value, bool)
+
+
+def check_schema(schema: object, root: dict, pointer: str = "#") -> list[str]:
+    """Check that a schema node and everything below it can be enforced.
+
+    Every key must be a keyword the validator implements or an annotation it may
+    ignore, so a misspelt keyword fails instead of disabling a rule silently. The
+    shape of each keyword is verified too, and every $ref must resolve.
+    """
+    if not isinstance(schema, dict):
+        return [f"{pointer}: a schema must be an object, found {describe(schema)}"]
+
+    errors: list[str] = []
+    for key in schema:
+        if key not in KNOWN_KEYWORDS:
+            errors.append(
+                f"{pointer}: unknown keyword {key!r}; the validator would ignore "
+                "it, so a misspelt rule would pass unnoticed"
+            )
+
+    if "$ref" in schema:
+        reference = schema["$ref"]
+        if not isinstance(reference, str):
+            errors.append(f"{pointer}/$ref: must be a string")
+        else:
+            try:
+                resolve(reference, root)
+            except SchemaError as exc:
+                errors.append(f"{pointer}/$ref: {exc}")
+        siblings = sorted((ENFORCED_KEYWORDS - {"$ref"}) & set(schema))
+        if siblings:
+            errors.append(
+                f"{pointer}: $ref next to {', '.join(siblings)}; this validator "
+                "applies the reference only, so the sibling rule would be ignored"
+            )
+
+    if "type" in schema:
+        names = schema["type"]
+        names = names if isinstance(names, list) else [names]
+        if not names:
+            errors.append(f"{pointer}/type: must name at least one type")
+        for name in names:
+            if not isinstance(name, str) or name not in TYPE_NAMES:
+                errors.append(f"{pointer}/type: unknown type {name!r}")
+
+    if "enum" in schema:
+        values = schema["enum"]
+        if not isinstance(values, list) or not values:
+            errors.append(f"{pointer}/enum: must be a non-empty list")
+
+    if "required" in schema:
+        names = schema["required"]
+        if not isinstance(names, list) or not all(
+            isinstance(name, str) for name in names
+        ):
+            errors.append(f"{pointer}/required: must be a list of property names")
+
+    if "pattern" in schema:
+        pattern = schema["pattern"]
+        if not isinstance(pattern, str):
+            errors.append(f"{pointer}/pattern: must be a string")
+        else:
+            try:
+                re.compile(pattern)
+            except re.error as exc:
+                errors.append(f"{pointer}/pattern: not a valid regular expression: {exc}")
+
+    for key in ("minimum", "maximum", "minLength", "minItems", "maxItems", "minProperties"):
+        if key in schema and not is_number(schema[key]):
+            errors.append(f"{pointer}/{key}: must be a number, found {describe(schema[key])}")
+
+    for key in SCHEMA_MAP_KEYWORDS:
+        if key not in schema:
+            continue
+        children = schema[key]
+        if not isinstance(children, dict):
+            errors.append(f"{pointer}/{key}: must be an object of schemas")
+            continue
+        for name, child in children.items():
+            errors.extend(check_schema(child, root, f"{pointer}/{key}/{name}"))
+
+    for key in SCHEMA_SINGLE_KEYWORDS:
+        if key not in schema:
+            continue
+        child = schema[key]
+        if isinstance(child, bool):
+            continue
+        errors.extend(check_schema(child, root, f"{pointer}/{key}"))
+
+    for key in SCHEMA_LIST_KEYWORDS:
+        if key not in schema:
+            continue
+        children = schema[key]
+        if not isinstance(children, list) or not children:
+            errors.append(f"{pointer}/{key}: must be a non-empty list of schemas")
+            continue
+        for index, child in enumerate(children):
+            errors.extend(check_schema(child, root, f"{pointer}/{key}/{index}"))
+
+    return errors
 
 
 def validate(instance: object, schema: dict, root: dict, path: str = "$") -> list[str]:
@@ -393,11 +540,14 @@ def main() -> int:
     if not isinstance(schema, dict):
         if schema is not None:
             errors.append(f"{relative(SCHEMA_PATH)}: the schema is not an object")
-    elif isinstance(payload, (dict, list)):
-        try:
-            errors.extend(validate(payload, schema, schema))
-        except SchemaError as exc:
-            errors.append(f"{relative(SCHEMA_PATH)}: {exc}")
+    else:
+        for error in check_schema(schema, schema):
+            errors.append(f"{relative(SCHEMA_PATH)}: {error}")
+        if isinstance(payload, (dict, list)) and not errors:
+            try:
+                errors.extend(validate(payload, schema, schema))
+            except SchemaError as exc:
+                errors.append(f"{relative(SCHEMA_PATH)}: {exc}")
 
     row_total = 0
     table_total = 0

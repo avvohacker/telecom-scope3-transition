@@ -276,7 +276,7 @@ Cordella, M., Alfieri, F. and Sanfelix, J. "Reducing the carbon footprint of ICT
 
 ### ADEME-ARCEP
 
-ADEME and Arcep. *Évaluation de l'impact environnemental du numérique en France*, 2022, with 2025 update.
+ADEME and Arcep. *Évaluation de l'impact environnemental du numérique en France*, 2022, with 2025 update; the 2025 update is the edition cited in this corpus.
 <https://www.arcep.fr/>
 
 ### ECO-RATING
