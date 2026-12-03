@@ -18,35 +18,49 @@ Every citation key used in the corpus resolves to an entry below. The bibliograp
 
 ### GHGP-CORP
 
+Published: 2004.
+
 GHG Protocol. *The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard*, revised edition. World Resources Institute (WRI) and World Business Council for Sustainable Development (WBCSD), 2004.
 <https://ghgprotocol.org/corporate-standard>
 
 ### GHGP-S3
+
+Published: 2011.
 
 GHG Protocol. *Corporate Value Chain (Scope 3) Accounting and Reporting Standard*. WRI and WBCSD, 2011 (e-reader edition 2013).
 <https://ghgprotocol.org/corporate-value-chain-scope-3-standard>
 
 ### GHGP-S3-GUIDE
 
+Published: 2025.
+
 GHG Protocol. *Technical Guidance for Calculating Scope 3 Emissions* (Scope 3 calculation guidance), including the updated chapter "Selecting calculation methods", October 2025.
 <https://ghgprotocol.org/scope-3-technical-calculation-guidance>
 
 ### GHGP-S2
+
+Published: 2015.
 
 GHG Protocol. *Scope 2 Guidance: An amendment to the Corporate GHG Protocol*. WRI, 2015. The 2015 edition remains the current text. A public consultation on the guidance ran from 20 October 2025 to 31 January 2026; no replacement edition had been published at the corpus review date.
 <https://ghgprotocol.org/scope-2-guidance>
 
 ### GHGP-PRODUCT
 
+Published: 2011.
+
 GHG Protocol. *Product Life Cycle Accounting and Reporting Standard*. WRI and WBCSD, 2011.
 <https://ghgprotocol.org/product-standard>
 
 ### GHGP-ICT
 
+Published: 2017.
+
 Carbon Trust and Global Enabling Sustainability Initiative (GeSI). *GHG Protocol ICT Sector Guidance*, built on the GHG Protocol Product Standard. Chapters cover telecommunications network services, desktop managed services, cloud and data-centre services, hardware and software, July 2017.
 <https://ghgprotocol.org/guidance-built-ghg-protocol>
 
 ### GHGP-FAQ
+
+Published: 2022.
 
 GHG Protocol. *Scope 3 Frequently Asked Questions*, June 2022.
 <https://ghgprotocol.org/sites/default/files/2022-12/Scope%203%20Detailed%20FAQ.pdf>
@@ -55,15 +69,21 @@ GHG Protocol. *Scope 3 Frequently Asked Questions*, June 2022.
 
 ### SBTI-CNZS
 
+Published: 2026.
+
 Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028.
 <https://sciencebasedtargets.org/corporate-net-zero>
 
 ### SBTI-CNZS-V2
 
+Published: 2026.
+
 SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028.
 <https://sciencebasedtargets.org/corporate-net-zero>
 
 ### SBTI-ICT
+
+Published: 2020.
 
 ITU, GeSI, GSMA and SBTi. *Guidance for ICT Companies Setting Science Based Targets*, 2020. Covers mobile network operators, fixed network operators and data-centre operators.
 <https://sciencebasedtargets.org/sectors/ict>
@@ -72,10 +92,14 @@ ITU, GeSI, GSMA and SBTi. *Guidance for ICT Companies Setting Science Based Targ
 
 ### TPT
 
+Published: 2023.
+
 Transition Plan Taskforce (TPT). *Disclosure Framework*, October 2023; sector guidance published April 2024. The TPT completed its work and disbanded in October 2024.
 <https://www.ifrs.org/sustainability/knowledge-hub/transition-plan-taskforce-resources>
 
 ### IFRS-S2
+
+Published: 2023.
 
 International Sustainability Standards Board (ISSB). *IFRS S2 Climate-related Disclosures*, June 2023; IFRS Foundation guidance *Disclosing information about an entity's climate-related transition, including information about transition plans, in accordance with IFRS S2*, June 2025.
 <https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate-related-disclosures/>
@@ -84,170 +108,238 @@ International Sustainability Standards Board (ISSB). *IFRS S2 Climate-related Di
 
 ### CONNECT-EUROPE-2026
 
+Published: 2026.
+
 Connect Europe. *State of Digital Communications 2026*, February 2026.
 <https://connecteurope.org/>
 
 ### DT-CR-2025
+
+Published: 2025.
 
 Deutsche Telekom. *Corporate Responsibility Report 2025: Circular Economy*, 2025.
 <https://report.telekom.com/cr-report/2025/environment/circular-economy.html>
 
 ### DT-AR-2024
 
+Published: 2025.
+
 Deutsche Telekom. *Annual Report 2024: The 2024 financial year*, 2025. Consolidated Group; the Scope 1-3 table is on p. 135.
 <https://report.telekom.com/annual-report-2024/_assets/downloads/entire-dtag-ar24.pdf>
 
 ### DT-AR-2025
+
+Published: 2026.
 
 Deutsche Telekom. *Annual Report 2025: The 2025 financial year*, 2026. Consolidated Group; the gross Scope 1-3 table is on p. 133 and the Scope 3 category table follows it.
 <https://report.telekom.com/annual-report-2025/_assets/downloads/entire-dtag-ar25.pdf>
 
 ### VODAFONE-AR-2025
 
+Published: 2025.
+
 Vodafone Group Plc. *Annual Report 2025* (Form 20-F), 2025. Fiscal year ended 31 March 2025; the three-year Scope 3 table is on p. 7 and the FY25 narrative on p. 36.
 <https://www.vodafone.com/~/media/Files/V/vodafone/corp/documents/performance/financial-results/2025/form-20-f-2025.pdf>
 
 ### VODAFONE-ESG-2025
+
+Published: 2025.
 
 Vodafone Group Plc. *ESG Addendum 2025 and 2025 ESG Methodology*, 3 June 2025. Emissions across the value chain and the Scope 3 category method.
 <https://reports.investors.vodafone.com/view/997622618>
 
 ### TELEFONICA-AR-2023
 
+Published: 2024.
+
 Telefónica. *Consolidated Annual Report 2023: Management and Sustainability Report*, 2024. Operational-control boundary; the Scope 3 table and category footnotes are on p. 113.
 <https://www.telefonica.com/en/wp-content/uploads/sites/5/2024/03/management-sustainability-report-2023.pdf>
 
 ### TELEFONICA-AR-2025
+
+Published: 2026.
 
 Telefónica. *Consolidated Annual Report 2025: Management and Sustainability Report*, 2026. Financial-control boundary; the 2025 and restated 2024 GHG table is on p. 103 and the category analysis on pp. 100-104.
 <https://www.telefonica.com/en/wp-content/uploads/sites/5/2025/03/consolidated-management-report.pdf>
 
 ### TELEFONICA-AENOR-2025
 
+Published: 2026.
+
 AENOR Confía, SAU. *Verification Statement: Telefónica 2025 GHG Inventory*, 4 March 2026. Financial-control boundary on p. 2; gross Scope 3 and category totals on p. 9.
 <https://www.telefonica.com/en/wp-content/uploads/sites/5/2026/03/AENOR-verification-statement-2025.pdf>
 
 ### ORANGE-URD-2025
+
+Published: 2026.
 
 Orange. *Universal Registration Document 2025*, filed 2 April 2026. The E1-6 gross emissions table is on pp. 381-382; the Scope 3 method and boundary text is at pp. 388-392.
 <https://assets.orange.com/medias/domain12751/media101746/523989-ffp7njes6v-75.pdf>
 
 ### BT-AR-2025
 
+Published: 2025.
+
 BT Group plc. *Annual Report 2025*, 9 June 2025. Fiscal year ended 31 March 2025; the Scope 1-3 table is on p. 71.
 <https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/annual-reports/2025/2025-bt-group-plc-annual-report.pdf>
 
 ### BT-ESG-2025
+
+Published: 2025.
 
 BT Group plc. *ESG Addendum to the BT Group plc Annual Report 2025*, 5 June 2025. Environmental data on p. 10; location-based and market-based Scope 2 definitions on p. 11.
 <https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-bt-group-plc-esg-addendum.pdf>
 
 ### BT-AR-2026
 
+Published: 2026.
+
 BT Group plc. *Annual Report 2026*, 4 June 2026. The FY26 report restates FY25; the Scope 1-3 table and the restatement footnote are on p. 71.
 <https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/annual-reports/2026/2026-bt-group-annual-report.pdf>
 
 ### BT-CRP-2025
+
+Published: 2025.
 
 BT Group plc. *Carbon Reduction Plan 2025*, June 2025. The baseline and current-year Scope 3 category table is on pp. 7-8; the publisher's current URL opens the 2026 edition, so the 2025 locator is the archived edition described here.
 <https://www.bt.com/carbonreductionplan>
 
 ### BT-SCOPE3-2025
 
+Published: 2025.
+
 BT Group plc. *Value Chain Scope 3: Greenhouse Gas Protocol Accounting and Reporting*, June 2025. Scope 3 share, category coverage and method; the 81% statement is on p. 2 and the excluded categories on p. 5.
 <https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-bt-group-value-chain-scope3.pdf>
 
 ### BT-METHOD-2025
+
+Published: 2025.
 
 BT Group plc. *Our Social and Environmental Reporting Methodology 2025*, 23 May 2025. Reporting perimeter, Scope 3 standards and restatement policy.
 <https://www.bt.com/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-our-social-and-environmental-reporting-methodology.pdf>
 
 ### GSMA-MNZ-2026
 
+Published: 2026.
+
 GSMA. *Mobile Net Zero 2026: State of the Industry on Climate Action*, July 2026. Analysis of climate disclosure from 116 operators representing 85% of mobile connections.
 <https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/gsma_resources/mobile-net-zero-2026>
 
 ### GSMA-MNZ-2025
+
+Published: 2025.
 
 GSMA. *Mobile Net Zero 2025: State of the Industry on Climate Action*, June 2025.
 <https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/climate-action/mobile-net-zero-2025>
 
 ### GSMA-MNZ-2024
 
+Published: 2024.
+
 GSMA. *Mobile Net Zero 2024: State of the Industry on Climate Action*, 2024.
 <https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/climate-action/mobile-net-zero-2024>
 
 ### GSMA-CIRC
+
+Published: 2025.
 
 GSMA. *Circularity Targets: Definitions and Terminology*, 2025, and the Reuse, Refurbish, Recycle operator commitment.
 <https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/reuse-refurbish-recycle>
 
 ### GSMAI-EE
 
+Published: 2022.
+
 GSMA Intelligence. *Going Green: Benchmarking the Energy Efficiency of Mobile Networks*, second edition, 2022.
 <https://www.gsmaintelligence.com/>
 
 ### ITU-L1390
+
+Published: 2022.
 
 ITU-T. *Recommendation L.1390: Energy saving technologies and best practices for 5G radio access network (RAN) equipment*, August 2022.
 <https://www.itu.int/rec/T-REC-L.1390>
 
 ### ITU-L1470
 
+Published: 2020.
+
 ITU-T. *Recommendation L.1470: GHG emissions trajectories for the ICT sector compatible with the UNFCCC Paris Agreement*, 2020.
 <https://www.itu.int/rec/T-REC-L.1470>
 
 ### ITU-L1420
+
+Published: 2012.
 
 ITU-T. *Recommendation L.1420: Methodology for energy consumption and greenhouse gas emissions impact assessment of information and communication technologies in organizations*, ITU-T L.1420 (02/2012), approved 6 February 2012.
 <https://www.itu.int/rec/T-REC-L.1420-201202-I/en>
 
 ### ITU-SUP57
 
+Published: 2023.
+
 ITU-T. *Supplement L Suppl. 57 to Recommendation L.1420: Scope 3 guidance for telecommunication operators*, approved June 2023.
 <https://www.itu.int/rec/T-REC-L.Sup57-202306-I>
 
 ### ITU-SUP64
+
+Published: 2026.
 
 ITU-T. *Supplement L Suppl. 64 to Recommendation L.1420: Carbon emission accounting and allocation methods for shared infrastructure base station sites*, June 2026.
 <https://www.itu.int/epublications/publication/itu-t-l-suppl-64-2026-06-itu-t-l-1420-supplement-on-carbon-emission-accounting-and-allocation-methods-for-shared-infrastructure-base-station-sites>
 
 ### ITU-L1480
 
+Published: 2022.
+
 ITU-T. *Recommendation L.1480: Enabling the Net Zero transition — Assessing how the use of ICT solutions impacts greenhouse gas emissions of other sectors*, December 2022, revised July 2025.
 <https://www.itu.int/rec/T-REC-L.1480>
 
 ### ITU-L1024
+
+Published: 2021.
 
 ITU-T. *Recommendation L.1024: The potential impact of selling services instead of equipment on waste creation and the environment — Effects on global ICT*, 2021.
 <https://www.itu.int/rec/T-REC-L.1024>
 
 ### ITU-L1037
 
+Published: 2025.
+
 ITU-T. *Recommendation L.1037: Requirements for the collection, transportation, storage, dismantling, valorization and final disposal of waste electrical and electronic equipment (WEEE)*, September 2025.
 <https://www.itu.int/rec/T-REC-L.1037>
 
 ### ITU-EWASTE-2025
+
+Published: 2025.
 
 International Telecommunication Union (ITU), Telecommunication Development Bureau, with the Communications, Space and Technology Commission of Saudi Arabia. *Policy Practices for E-Waste Management*, second edition, 2025.
 <https://www.itu.int/dms_pub/itu-d/opb/gen/D-GEN-E_WASTE.06-2025-PDF-E.pdf>
 
 ### NGMN-ESR
 
+Published: 2025.
+
 Next Generation Mobile Networks (NGMN) Alliance. *Environmental Sustainability and Reporting*, version 1.0, May 2025.
 <https://www.ngmn.org/publications/environmental-sustainability-and-reporting.html>
 
 ### CKH-GHG
+
+Published: 2025.
 
 CK Hutchison Group Telecom. *Greenhouse Gas Reporting Criteria*, 2025.
 <https://www.ckhutchisontelecom.com/en/sustainability/reports/>
 
 ### WORLD-BANK-GREENTEL
 
+Published: 2024.
+
 World Bank. *Greening Telecom: A Practitioner's Guide*, 2024.
 <https://documents.worldbank.org/>
 
 ### ERICSSON-RAN
+
+Published: 2026.
 
 Ericsson. "Breaking the Energy Curve in RAN", *Ericsson Technology Review*, June 2026.
 <https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/breaking-the-energy-curve-in-ran>
@@ -256,50 +348,70 @@ Ericsson. "Breaking the Energy Curve in RAN", *Ericsson Technology Review*, June
 
 ### DESNZ-2026
 
+Published: 2026.
+
 Department for Energy Security and Net Zero (DESNZ), United Kingdom. *Greenhouse Gas Reporting: Conversion Factors 2026*, published 11 June 2026, updated 31 July 2026.
 <https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026>
 
 ### IEA
+
+Published: 2025.
 
 International Energy Agency (IEA). *Emissions Factors 2025* database and country-level electricity data.
 <https://www.iea.org/data-and-statistics/data-product/emissions-factors-2025>
 
 ### JRC-2020
 
+Published: 2020.
+
 Joint Research Centre (JRC), European Commission. *Guidance for the Assessment of Material Efficiency: Application to Smartphones*, JRC116106, 2020.
 <https://publications.jrc.ec.europa.eu/repository/handle/JRC116106>
 
 ### CORDELLA-2021
+
+Published: 2021.
 
 Cordella, M., Alfieri, F. and Sanfelix, J. "Reducing the carbon footprint of ICT products through material efficiency strategies: A life cycle analysis of smartphones", *Journal of Industrial Ecology*, 25(2), 2021, pp. 448-464. DOI: 10.1111/jiec.13119.
 <https://doi.org/10.1111/jiec.13119>
 
 ### ADEME-ARCEP
 
+Published: 2025.
+
 ADEME and Arcep. *Évaluation de l'impact environnemental du numérique en France*, 2022, with 2025 update; the 2025 update is the edition cited in this corpus.
 <https://www.arcep.fr/>
 
 ### ECO-RATING
+
+Published: 2025.
 
 Eco Rating consortium (Deutsche Telekom, Orange, Telefónica, Telia, Vodafone). *Guidelines to Drive Environmental Improvements for Mobile Devices Based on Eco Rating Statistics*, 2025.
 <https://www.ecoratingdevices.com/>
 
 ### UNCTAD-DER-2024
 
+Published: 2024.
+
 United Nations Conference on Trade and Development (UNCTAD). *Digital Economy Report 2024*, Chapter III, 2024.
 <https://unctad.org/publication/digital-economy-report-2024>
 
 ### OECD-NETWORKS
+
+Published: 2025.
 
 OECD. *The Environmental Sustainability of Communication Networks*, OECD Digital Economy Papers, February 2025.
 <https://www.oecd.org/>
 
 ### PCAF
 
+Published: 2025.
+
 Partnership for Carbon Accounting Financials (PCAF). *The Global GHG Accounting and Reporting Standard for the Financial Industry*, Part A: Financed Emissions, third edition, 2025 (updated January 2026).
 <https://carbonaccountingfinancials.com/standard>
 
 ### BIESER-2024
+
+Published: 2024.
 
 Bieser, J. C. T. et al. "The greenhouse gas (GHG) reduction potential of ICT: A critical review of telecommunication companies' GHG enablement assessments", *Journal of Industrial Ecology*, 2024.
 <https://doi.org/10.1111/jiec.13524>

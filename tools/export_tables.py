@@ -11,9 +11,8 @@ Each row carries the table's year, perimeter and method, plus a source key and
 page parsed from the source where present. Every row also has a year_basis:
 data for an explicit data year, target for a target year, rule for a rule or
 standard year, and default when the table default is used. source_year is the
-publication year of the cited edition: the year stated outside the italic title,
-because an annual report's title carries its financial year, with a per-source
-override where one bibliography entry covers two editions.
+publication year stated in each bibliography entry's own "Published: YYYY."
+line, so it never depends on a reading of the entry text.
 
 Outputs, written to dist/ by default:
     tables.csv      one row per quantitative table or company-year row
@@ -58,8 +57,10 @@ BIB_ENTRY_PATTERN = re.compile(
     r"^###\s+([A-Z][A-Z0-9-]+)\s*$\n(.*?)(?=^###\s+|\Z)",
     re.MULTILINE | re.DOTALL,
 )
+PUBLISHED_PATTERN = re.compile(
+    r"^Published:\s+((?:19|20)\d{2})\.?$", re.MULTILINE
+)
 TOKEN_PATTERN = re.compile(r"[A-Z][A-Z0-9-]+")
-ITALIC_PATTERN = re.compile(r"\*[^*]*\*")
 COMPANY_HEADING = re.compile(r"^##\s+(.+?)\s*$")
 COMPANY_METADATA = re.compile(r"^\*\*(Perimeter|Method)\.\*\*\s+(.+?)\s*$", re.MULTILINE)
 COMPANY_TABLE_ID = "COMP-1"
@@ -265,14 +266,6 @@ SECTOR_ESTIMATE_SOURCES = {
 YEAR_BASES = {"data", "target", "rule", "default"}
 TARGET_YEARS = {"2030", "2035", "2040", "2050"}
 
-# Publication years that a bibliography entry cannot state in a single year,
-# because it covers two editions. ADEME-ARCEP is the 2022 study and its 2025
-# update; every exported row cites the update's p. 4 figure, so the publication
-# year of the cited edition is 2025 while the data year stays 2022.
-SOURCE_YEAR_OVERRIDES = {
-    "ADEME-ARCEP": "2025",
-}
-
 # Rows whose data year is stated outside the table's item/value cells. A source
 # publication year in the note must not be mistaken for the data year.
 YEAR_OVERRIDES = {
@@ -434,26 +427,26 @@ def parse_bibliography(text: str) -> dict[str, dict[str, str]]:
     for match in BIB_ENTRY_PATTERN.finditer(text):
         key = match.group(1)
         body = match.group(2).strip()
-        first_line = body.splitlines()[0].strip() if body else ""
-        url = re.search(r"<(https?://[^>]+)>", body)
-        # Prefer a year outside the italic title: "Annual Report 2024" is
-        # published in 2025, so its title year is the financial year, not the
-        # publication year. Fall back to the whole entry when the only year sits
-        # in the title.
-        outside_title = ITALIC_PATTERN.sub("", body)
-        year = YEAR_PATTERN.search(outside_title) or YEAR_PATTERN.search(body)
+        published = PUBLISHED_PATTERN.findall(body)
+        if not published:
+            raise ExportError(
+                f'bibliography entry {key!r} has no explicit "Published: YYYY." line'
+            )
+        if len(published) > 1:
+            raise ExportError(
+                f'bibliography entry {key!r} has {len(published)} "Published:" '
+                "lines, expected one"
+            )
+        citation = PUBLISHED_PATTERN.sub("", body).strip()
+        first_line = citation.splitlines()[0].strip() if citation else ""
+        if not first_line:
+            raise ExportError(f"bibliography entry {key!r} has no citation text")
+        url = re.search(r"<(https?://[^>]+)>", citation)
         entries[key] = {
             "title": first_line,
             "url": url.group(1) if url else "",
-            "year": SOURCE_YEAR_OVERRIDES.get(key, year.group(1) if year else ""),
+            "year": published[0],
         }
-
-    missing = set(SOURCE_YEAR_OVERRIDES) - set(entries)
-    if missing:
-        raise ExportError(
-            "source year override(s) name no bibliography entry: "
-            + ", ".join(sorted(missing))
-        )
     return entries
 
 
@@ -950,19 +943,6 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
     tables.append(company_table)
     csv_rows.extend(company_rows)
     total_rows += len(company_rows)
-
-    used_source_keys = {
-        key.strip()
-        for table in tables
-        for row in table["rows"]
-        for key in str(row["source"]).split(";")
-    }
-    unused_source_year_overrides = set(SOURCE_YEAR_OVERRIDES) - used_source_keys
-    if unused_source_year_overrides:
-        raise ExportError(
-            "source year override(s) match no exported row: "
-            + ", ".join(sorted(unused_source_year_overrides))
-        )
 
     csv_buffer = io.StringIO(newline="")
     writer = csv.DictWriter(csv_buffer, fieldnames=CSV_FIELDS, lineterminator="\n")
