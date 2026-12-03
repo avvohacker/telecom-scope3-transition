@@ -1,4 +1,4 @@
-name: Deploy site to GitHub Pages
+name: Validate and deploy site to GitHub Pages
 
 on:
   push:
@@ -15,7 +15,17 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Validate corpus and published counts
+        run: python3 tools/build_corpus.py --check
+
   deploy:
+    needs: validate
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

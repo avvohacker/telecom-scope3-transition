@@ -114,7 +114,7 @@ The corpus is plain Markdown, so no build is required to read it. To regenerate 
 python3 tools/build_corpus.py
 ```
 
-This validates frontmatter, citation keys and locators, then writes `dist/corpus.jsonl` (one JSON object per section) and `dist/manifest.json` (document inventory). Use `--check` in continuous integration (CI) to validate without writing.
+This validates frontmatter, citation keys, locators and bibliography coverage, then writes `dist/corpus.jsonl` (one JSON object per section) and `dist/manifest.json` (document inventory). It fails if a bibliography entry is never cited or if the document, section or bibliography counts in `README.md`, `docs/index.html` or `docs/corpus.html` disagree with the corpus. Use `--check` in continuous integration (CI) to validate without writing.
 
 ## Status and limitations
 

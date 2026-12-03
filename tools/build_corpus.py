@@ -9,6 +9,10 @@ The script uses only the Python standard library. It expects one Markdown
 document per topic under corpus/, each starting with a YAML-style frontmatter
 block delimited by '---'. Only simple scalars, quoted strings and inline lists
 are supported, which is all the corpus uses.
+
+The check also fails when a bibliography entry is never cited or when the
+published counts in README.md, docs/index.html or docs/corpus.html disagree
+with the generated corpus.
 """
 
 from __future__ import annotations
@@ -172,6 +176,7 @@ def validate(docs, known_sources):
     errors = []
     warnings = []
     seen_ids = {}
+    cited_sources = set()
 
     for path, meta, body in docs:
         rel = path.relative_to(ROOT)
@@ -206,8 +211,87 @@ def validate(docs, known_sources):
                 errors.append(f"{rel}: citation key {key!r} not in bibliography")
         for key in set(BARE_CITATION_PATTERN.findall(body)):
             errors.append(f"{rel}: citation {key!r} has no page, section, table or criterion locator")
+        cited_sources.update(CITATION_PATTERN.findall(body))
+
+    uncited = sorted(set(known_sources) - cited_sources)
+    if uncited:
+        errors.append(
+            "bibliography entries not cited in the corpus: " + ", ".join(uncited)
+        )
 
     return errors, warnings
+
+
+def validate_count_claims(document_count, chunk_count, bibliography_count):
+    """Check every published count against the generated corpus."""
+    claims = [
+        (
+            "README.md",
+            "document count",
+            r"structured knowledge base of (\d+) documents",
+            (document_count,),
+        ),
+        (
+            "README.md",
+            "bibliography table count",
+            r"All (\d+) cited sources with identifiers and links",
+            (bibliography_count,),
+        ),
+        (
+            "README.md",
+            "bibliography count",
+            r"The bibliography contains (\d+) entries, and every entry is cited in the corpus\.",
+            (bibliography_count,),
+        ),
+        (
+            "docs/index.html",
+            "home summary counts",
+            r"The corpus contains (\d+) documents and (\d+) sections; all (\d+) bibliography entries are cited in the text\.",
+            (document_count, chunk_count, bibliography_count),
+        ),
+        (
+            "docs/index.html",
+            "home contents count",
+            r"The (\d+) documents, the bibliography and the glossary",
+            (document_count,),
+        ),
+        (
+            "docs/corpus.html",
+            "corpus meta description",
+            r"Index of the (\d+) documents in the telecommunications Scope 3 corpus\.",
+            (document_count,),
+        ),
+        (
+            "docs/corpus.html",
+            "corpus summary counts",
+            r"The corpus contains (\d+) documents, (\d+) sections and (\d+) sources; all (\d+) are cited in the text\.",
+            (document_count, chunk_count, bibliography_count, bibliography_count),
+        ),
+        (
+            "docs/corpus.html",
+            "bibliography row count",
+            r"The (\d+) bibliography entries, all cited in the corpus",
+            (bibliography_count,),
+        ),
+    ]
+
+    errors = []
+    for rel_path, label, pattern, expected in claims:
+        path = ROOT / rel_path
+        try:
+            text = path.read_text(encoding="utf-8")
+        except FileNotFoundError:
+            errors.append(f"{rel_path}: file not found while checking {label}")
+            continue
+        match = re.search(pattern, text)
+        if not match:
+            errors.append(f"{rel_path}: count claim not found ({label})")
+            continue
+        actual = tuple(int(group) for group in match.groups())
+        if actual != expected:
+            errors.append(f"{rel_path}: {label} is {actual}, expected {expected}")
+
+    return errors
 
 
 def main(argv=None) -> int:
@@ -259,10 +343,22 @@ def main(argv=None) -> int:
     doc_rows.sort(key=lambda row: row["id"])
     all_chunks.sort(key=lambda chunk: (chunk["doc_id"], chunk["chunk_id"]))
 
+    count_errors = validate_count_claims(
+        len(docs), len(all_chunks), len(known_sources)
+    )
+    if count_errors:
+        for error in count_errors:
+            print(f"ERROR: {error}", file=sys.stderr)
+        print(
+            f"\nValidation failed with {len(count_errors)} error(s).",
+            file=sys.stderr,
+        )
+        return 1
+
     if args.check:
         print(
             f"OK: {len(docs)} documents, {len(all_chunks)} chunks, "
-            f"{len(known_sources)} bibliography keys."
+            f"{len(known_sources)} bibliography keys, all cited."
         )
         return 0
 
