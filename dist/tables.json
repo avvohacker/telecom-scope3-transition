@@ -14,7 +14,7 @@
   },
   "csv": {
     "path": "dist/tables.csv",
-    "sha256": "a7d27d0093cc450bbf0cf1cfbe8b477a02413bd72439dbb5221cd5898cd1ea89",
+    "sha256": "523b6e2ef6ef4b13826db2226159a178bdb8117991b0374ea36e9ae7900d4277",
     "row_count": 129
   },
   "table_count": 11,
@@ -4007,7 +4007,7 @@
           "total_tco2e": null,
           "scope2_basis": "",
           "year": "2050",
-          "year_basis": "rule",
+          "year_basis": "target",
           "perimeter": "Corporate target and accounting rules",
           "method": "Rule or threshold",
           "source": "SBTI-CNZS",

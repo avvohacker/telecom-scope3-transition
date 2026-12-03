@@ -273,6 +273,7 @@ YEAR_BASIS_OVERRIDES = {
     ("3.6", "PCAF attribution factor"): "rule",
     ("3.6", "PCAF data quality score"): "rule",
     ("4.1", "-33% by 2030 vs -45% SBT pathway; around 7%/yr"): "target",
+    ("4.4", "Paris-aligned global reduction"): "target",
 }
 
 EXCLUDED_TABLES = [
