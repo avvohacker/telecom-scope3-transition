@@ -24,6 +24,9 @@ jobs:
       - name: Validate corpus and published counts
         run: python3 tools/build_corpus.py --check
 
+      - name: Check quantitative table exports
+        run: python3 tools/export_tables.py --check
+
   deploy:
     needs: validate
     environment:

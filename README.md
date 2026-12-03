@@ -112,9 +112,18 @@ The corpus is plain Markdown, so no build is required to read it. To regenerate 
 
 ```bash
 python3 tools/build_corpus.py
+python3 tools/export_tables.py
 ```
 
-This validates frontmatter, citation keys, locators and bibliography coverage, then writes `dist/corpus.jsonl` (one JSON object per section) and `dist/manifest.json` (document inventory). It fails if a bibliography entry is never cited or if the document, section or bibliography counts in `README.md`, `docs/index.html`, `docs/corpus.html`, `index.md`, `corpus/reference/bibliography.md` or `corpus/reference/verification.md` disagree with the corpus. Use `--check` in continuous integration (CI) to validate without writing.
+This validates frontmatter, citation keys, locators and bibliography coverage, then writes `dist/corpus.jsonl` (one JSON object per section) and `dist/manifest.json` (document inventory). It fails if a bibliography entry is never cited or if the document, section or bibliography counts in `README.md`, `docs/index.html`, `docs/corpus.html`, `index.md`, `corpus/reference/bibliography.md` or `corpus/reference/verification.md` disagree with the corpus.
+
+The table exporter covers the quantitative tables in the verification register (sections 3.1-3.6 and 4.1-4.4). It writes `dist/tables.csv`, one row per value, and `dist/tables.json`, nested by table. Both carry the year, perimeter, method, source and page fields; the CSV also keeps the original row as JSON in `cells_json`. `year` is the year or period stated in the row, or the table default; `source_year` is the publication year of the source. `page` is blank when the source uses a section, table, box, criterion or worksheet instead of a printed page: the full reference remains in `locator`. For derived and illustrative rows, `source` is `derived` or `illustrative` and `locator` points to the corpus document. `dist/tables.sha256` contains the SHA-256 checksums of the CSV, the JSON and the two source files. Verify them from the repository root with:
+
+```bash
+sha256sum -c dist/tables.sha256
+```
+
+Use `--check` on both commands in continuous integration (CI) to validate without writing. `tables.sha256` is deterministic, so a stale export or a changed source file fails the check.
 
 ## Status and limitations
 
