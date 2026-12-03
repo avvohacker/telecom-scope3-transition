@@ -105,7 +105,13 @@ def type_matches(value: object, name: str) -> bool:
     if name == "string":
         return isinstance(value, str)
     if name == "integer":
-        return isinstance(value, int) and not isinstance(value, bool)
+        # JSON Schema counts a number with a zero fractional part as an integer,
+        # so 1.0 is valid here; the exporter writes plain integers.
+        if isinstance(value, bool):
+            return False
+        if isinstance(value, int):
+            return True
+        return isinstance(value, float) and value.is_integer()
     if name == "number":
         return isinstance(value, (int, float)) and not isinstance(value, bool)
     if name == "boolean":
