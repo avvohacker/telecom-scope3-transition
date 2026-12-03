@@ -1,5 +1,6 @@
 {
-  "schema_version": "1.1",
+  "$schema": "tables.schema.json",
+  "schema_version": "1.2",
   "source": {
     "path": "corpus/reference/verification.md",
     "sha256": "ecc37e46797431ae6ee984241f467abf67eb366daddaca41a284ff34f63a41b5"

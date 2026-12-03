@@ -27,6 +27,9 @@ jobs:
       - name: Check quantitative table exports
         run: python3 tools/export_tables.py --check
 
+      - name: Validate table export against its schema and the CSV
+        run: python3 tools/check_tables.py
+
   deploy:
     needs: validate
     environment:

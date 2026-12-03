@@ -17,6 +17,9 @@ Outputs, written to dist/ by default:
     tables.json     the same rows, nested by table, with source and scope metadata
     tables.sha256   SHA-256 checksums for the CSV, JSON and three source files
 
+The JSON names dist/tables.schema.json in its top-level $schema field;
+tools/check_tables.py validates it against that schema and cross-checks the CSV.
+
 The output is deterministic. Use --check to fail when the committed exports or
 their checksums are stale; use no flag to regenerate them.
 """
@@ -964,7 +967,8 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
     }
 
     payload = {
-        "schema_version": "1.1",
+        "$schema": "tables.schema.json",
+        "schema_version": "1.2",
         "source": {
             "path": "corpus/reference/verification.md",
             "sha256": sha256(verification_bytes),

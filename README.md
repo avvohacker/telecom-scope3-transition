@@ -124,7 +124,15 @@ The table exporter covers the 10 quantitative tables in the verification registe
 sha256sum -c dist/tables.sha256
 ```
 
-Use `--check` on both commands in continuous integration (CI) to validate without writing. `tables.sha256` is deterministic, so a stale export or a changed source file fails the check.
+`dist/tables.schema.json` is a JSON Schema (draft 2020-12) for the JSON export. `dist/tables.json` names it in its top-level `$schema` field and records the contract version in `schema_version` (currently `1.2`). Validate the fields and the match between the JSON and the CSV with:
+
+```bash
+python3 tools/check_tables.py
+```
+
+The check needs no third-party package. It validates every field against the schema, then confirms that the CSV header, row order, row counts, per-row values and recorded SHA-256 checksum agree with the JSON.
+
+Use `--check` on both generators in continuous integration (CI) to validate without writing, then run the table check. `tables.sha256` is deterministic, so a stale export or a changed source file fails the check.
 
 ## Status and limitations
 
