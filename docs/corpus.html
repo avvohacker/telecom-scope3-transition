@@ -115,7 +115,7 @@
     <section>
       <h2>Retrieval corpus</h2>
       <p>The build script writes two machine-readable files: <code>dist/corpus.jsonl</code>, one JSON object per section with a stable chunk identifier, heading path and token estimate; and <code>dist/manifest.json</code>, the document inventory. The Markdown remains the canonical text. The JSON Lines file is a derived artefact and should be regenerated after any edit.</p>
-      <p>The quantitative tables in the verification register are also exported to <code>dist/tables.csv</code> and <code>dist/tables.json</code>, with year, perimeter, method, source and page fields. <code>dist/tables.sha256</code> records their SHA-256 checksums and the checksums of the two source files.</p>
+      <p>The quantitative tables in the verification register and the five company data cards are also exported to <code>dist/tables.csv</code> and <code>dist/tables.json</code>, with year, perimeter, method, source and page fields. The cards become 15 rows, one per company and year, with Scope 3, share, Scope 2 basis and normalised values. Every row has a <code>year_basis</code> (<code>data</code>, <code>target</code>, <code>rule</code> or <code>default</code>), and the JSON has a <code>scope</code> block with the included and excluded tables. <code>dist/tables.sha256</code> records their SHA-256 checksums and the checksums of the three source files.</p>
     </section>
 
     <footer>

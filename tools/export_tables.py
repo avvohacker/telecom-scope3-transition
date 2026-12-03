@@ -1,15 +1,21 @@
 #!/usr/bin/env python3
-"""Export the quantitative tables in the verification register.
+"""Export the quantitative tables in the verification register and company cards.
 
-The source is corpus/reference/verification.md. The export covers sections
-3.1-3.6 and 4.1-4.4: verified figures, sector estimates, derived arithmetic,
-illustrative inputs and rules. Each row carries the table's year, perimeter
-and method, plus a source key and page parsed from the register where present.
+The verification source is corpus/reference/verification.md. Its export covers
+sections 3.1-3.6 and 4.1-4.4: verified figures, sector estimates, derived
+arithmetic, illustrative inputs and rules. The company source is
+corpus/reference/company-data-cards.md; its five three-year tables become one
+normalised table with one row per company and year.
+
+Each row carries the table's year, perimeter and method, plus a source key and
+page parsed from the source where present. Every row also has a year_basis:
+data for an explicit data year, target for a target year, rule for a rule or
+standard year, and default when the table default is used.
 
 Outputs, written to dist/ by default:
-    tables.csv      one row per quantitative table row
-    tables.json     the same rows, nested by table, with source metadata
-    tables.sha256   SHA-256 checksums for the CSV, JSON and two source files
+    tables.csv      one row per quantitative table or company-year row
+    tables.json     the same rows, nested by table, with source and scope metadata
+    tables.sha256   SHA-256 checksums for the CSV, JSON and three source files
 
 The output is deterministic. Use --check to fail when the committed exports or
 their checksums are stale; use no flag to regenerate them.
@@ -24,10 +30,12 @@ import io
 import json
 import re
 import sys
+from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 VERIFICATION = ROOT / "corpus/reference/verification.md"
+COMPANY_CARDS = ROOT / "corpus/reference/company-data-cards.md"
 BIBLIOGRAPHY = ROOT / "corpus/reference/bibliography.md"
 DIST = ROOT / "dist"
 
@@ -45,14 +53,47 @@ BIB_ENTRY_PATTERN = re.compile(
     re.MULTILINE | re.DOTALL,
 )
 TOKEN_PATTERN = re.compile(r"[A-Z][A-Z0-9-]+")
+COMPANY_HEADING = re.compile(r"^##\s+(.+?)\s*$")
+COMPANY_METADATA = re.compile(r"^\*\*(Perimeter|Method)\.\*\*\s+(.+?)\s*$", re.MULTILINE)
+COMPANY_TABLE_ID = "COMP-1"
+COMPANY_ORDER = [
+    "Deutsche Telekom",
+    "Vodafone",
+    "Telefónica",
+    "Orange",
+    "BT Group",
+]
+COMPANY_NOTES = {
+    "Deutsche Telekom": (
+        "2024 restated in the 2025 report; 2023 is the 2024-report value."
+    ),
+    "Vodafone": (
+        "Continuing operations; Spain and Italy are excluded; fiscal years end on "
+        "31 March."
+    ),
+    "Telefónica": (
+        "2023 uses operational control and five categories; 2025 uses financial "
+        "control and nine categories; the series is not like-for-like."
+    ),
+    "Orange": (
+        "2023 and 2024 restated for the deconsolidation of Orange Energia at the "
+        "end of June 2025."
+    ),
+    "BT Group": (
+        "FY25 report vintage; the FY26 report restates FY25 Scope 3 to "
+        "2,691,172 tCO2e. Scope 1+2 is location-based."
+    ),
+}
 
 # Table layout: which column is the item, value, locator and status. The
 # status for the non-3.x tables is implied by the section, not a column.
 TABLES = {
     "3.1": {
         "table_id": "VER-3.1",
+        "family": "verification",
         "row_type": "verified_figure",
         "year": "2024",
+        "year_basis": "data",
         "perimeter": "Mobile network operators; 116 operators representing 85% of mobile connections",
         "method": "Sector model from operator disclosures",
         "source": "GSMA-MNZ-2026",
@@ -60,8 +101,10 @@ TABLES = {
     },
     "3.2": {
         "table_id": "VER-3.2",
+        "family": "verification",
         "row_type": "verified_figure",
         "year": "2023",
+        "year_basis": "data",
         "perimeter": "Mobile network operators; 2023 data",
         "method": "Sector model from CDP disclosures",
         "source": "GSMA-MNZ-2025",
@@ -69,8 +112,10 @@ TABLES = {
     },
     "3.3": {
         "table_id": "VER-3.3",
+        "family": "verification",
         "row_type": "verified_figure",
         "year": "2011/2015",
+        "year_basis": "rule",
         "perimeter": "Corporate GHG inventory",
         "method": "Accounting rule or definition",
         "source": None,
@@ -78,8 +123,10 @@ TABLES = {
     },
     "3.4": {
         "table_id": "VER-3.4",
+        "family": "verification",
         "row_type": "verified_figure",
         "year": "2026",
+        "year_basis": "rule",
         "perimeter": "Corporate target setting",
         "method": "Target-setting rule",
         "source": None,
@@ -87,8 +134,10 @@ TABLES = {
     },
     "3.5": {
         "table_id": "VER-3.5",
+        "family": "verification",
         "row_type": "verified_figure",
         "year": "2022-2026",
+        "year_basis": "default",
         "perimeter": "ICT and telecom sector; source-specific",
         "method": "Mixed: verified data, sector model and rule",
         "source": None,
@@ -96,8 +145,10 @@ TABLES = {
     },
     "3.6": {
         "table_id": "VER-3.6",
+        "family": "verification",
         "row_type": "verified_figure",
         "year": "2025/2026",
+        "year_basis": "default",
         "perimeter": "UK emission factors and financed emissions",
         "method": "Emission factor or finance method",
         "source": None,
@@ -105,8 +156,10 @@ TABLES = {
     },
     "4.1": {
         "table_id": "VER-4.1",
+        "family": "verification",
         "row_type": "sector_estimate",
         "year": "2022-2026",
+        "year_basis": "default",
         "perimeter": "Sector and country estimates; source-specific",
         "method": "Source model or sector estimate",
         "source": "multiple",
@@ -114,8 +167,10 @@ TABLES = {
     },
     "4.2": {
         "table_id": "VER-4.2",
+        "family": "verification",
         "row_type": "derived_arithmetic",
         "year": "n/a",
+        "year_basis": "default",
         "perimeter": "Corporate Scope 3 inventory; derived arithmetic",
         "method": "Derived arithmetic",
         "source": "derived",
@@ -123,8 +178,10 @@ TABLES = {
     },
     "4.3": {
         "table_id": "VER-4.3",
+        "family": "verification",
         "row_type": "illustrative_input",
         "year": "n/a",
+        "year_basis": "default",
         "perimeter": "Illustrative calculation; not a company inventory",
         "method": "Illustrative input",
         "source": "illustrative",
@@ -132,8 +189,10 @@ TABLES = {
     },
     "4.4": {
         "table_id": "VER-4.4",
+        "family": "verification",
         "row_type": "rule",
         "year": "2026",
+        "year_basis": "rule",
         "perimeter": "Corporate target and accounting rules",
         "method": "Rule or threshold",
         "source": None,
@@ -196,14 +255,84 @@ SECTOR_ESTIMATE_SOURCES = {
     ),
 }
 
+YEAR_BASES = {"data", "target", "rule", "default"}
+
+# Rows whose year is not a data year even when a number appears in the cell, or
+# whose explicit year is a target rather than a reported year.
+YEAR_BASIS_OVERRIDES = {
+    ("3.1", "2030 trajectory"): "target",
+    ("3.1", "Required annual reduction"): "rule",
+    ("3.5", "Sup57 priority categories"): "rule",
+    ("3.5", "Sup57 Category 11"): "rule",
+    ("3.5", "Sup57 Category 12"): "rule",
+    ("3.5", "Sup64 allocation"): "rule",
+    ("3.5", "E-waste legislation"): "rule",
+    ("3.5", "TPT principles"): "rule",
+    ("3.5", "IFRS S2 transition plan"): "rule",
+    ("3.5", "CK Hutchison tower treatment"): "rule",
+    ("3.6", "PCAF attribution factor"): "rule",
+    ("3.6", "PCAF data quality score"): "rule",
+    ("4.1", "-33% by 2030 vs -45% SBT pathway; around 7%/yr"): "target",
+}
+
+EXCLUDED_TABLES = [
+    {
+        "source": "corpus/reference/verification.md",
+        "section": "1. Method and status codes",
+        "reason": "Status-code legend, not a quantitative observation.",
+    },
+    {
+        "source": "corpus/reference/verification.md",
+        "section": "2. Corrections applied",
+        "reason": "Correction log and audit trail, not a data table.",
+    },
+    {
+        "source": "corpus/reference/verification.md",
+        "section": "4.5 Figures with a known evidence limitation",
+        "reason": "Qualitative limitation register, not a row-level estimate.",
+    },
+    {
+        "source": "corpus/reference/company-data-cards.md",
+        "section": "Summary",
+        "reason": (
+            "Latest-year summary; duplicating it would create a second, rounded "
+            "row for the same company-year observations."
+        ),
+    },
+    {
+        "source": "corpus/reference/company-data-cards.md",
+        "section": "Comparison with the GSMA shares",
+        "reason": (
+            "Derived comparison view of the 15 company-year rows and the GSMA "
+            "aggregate, not independent observations."
+        ),
+    },
+    {
+        "source": "corpus/*.md",
+        "section": "All other Markdown tables",
+        "reason": (
+            "Teaching, category, recipe and qualitative tables outside the "
+            "quantitative register; they supply no independent company-year rows."
+        ),
+    },
+]
+
 CSV_FIELDS = [
     "table_id",
     "section",
     "row_type",
     "row_number",
+    "company",
     "item",
     "value",
+    "reported_scope3",
+    "scope3_tco2e",
+    "scope3_share_pct",
+    "scope1_2_tco2e",
+    "total_tco2e",
+    "scope2_basis",
     "year",
+    "year_basis",
     "perimeter",
     "method",
     "source",
@@ -310,6 +439,143 @@ def year_from_text(item: str, value: str, note: str, default: str) -> str:
     return default
 
 
+def year_basis_for(
+    section: str, item: str, value: str, note: str, config: dict[str, object]
+) -> str:
+    """Classify how the row's year was obtained."""
+    override = YEAR_BASIS_OVERRIDES.get((section, item))
+    if override:
+        return override
+    if config["year_basis"] == "rule":
+        return "rule"
+    if year_from_text(item, value, note, str(config["year"])) != config["year"]:
+        return "data"
+    return str(config["year_basis"])
+
+
+def company_sections(text: str) -> dict[str, str]:
+    """Return the Markdown section for each configured company heading."""
+    lines = text.splitlines()
+    headings: list[tuple[int, str]] = []
+    for index, line in enumerate(lines):
+        match = COMPANY_HEADING.match(line)
+        if match:
+            headings.append((index, match.group(1).strip()))
+
+    sections: dict[str, str] = {}
+    for position, (start, name) in enumerate(headings):
+        if name not in COMPANY_ORDER:
+            continue
+        end = headings[position + 1][0] if position + 1 < len(headings) else len(lines)
+        sections[name] = "\n".join(lines[start:end])
+
+    missing = [company for company in COMPANY_ORDER if company not in sections]
+    if missing:
+        raise ExportError(f"company section(s) not found: {', '.join(missing)}")
+    return sections
+
+
+def parse_company_tables(
+    text: str,
+) -> dict[str, tuple[list[str], list[list[str]]]]:
+    """Return the first Markdown table in each company section."""
+    sections = company_sections(text)
+    parsed: dict[str, tuple[list[str], list[list[str]]]] = {}
+
+    for company, section in sections.items():
+        lines = section.splitlines()
+        for index in range(len(lines) - 1):
+            line = lines[index]
+            if not line.strip().startswith("|"):
+                continue
+            if not TABLE_SEPARATOR.match(lines[index + 1]):
+                continue
+            header = split_row(line)
+            rows: list[list[str]] = []
+            row_index = index + 2
+            while row_index < len(lines) and lines[row_index].strip().startswith("|"):
+                rows.append(split_row(lines[row_index]))
+                row_index += 1
+            parsed[company] = (header, rows)
+            break
+        if company not in parsed:
+            raise ExportError(f"company table not found for {company}")
+
+    return parsed
+
+
+def company_metadata(company: str, section: str) -> tuple[str, str]:
+    """Extract the card's perimeter and method paragraphs without citations."""
+    values: dict[str, str] = {}
+    for match in COMPANY_METADATA.finditer(section):
+        text = re.sub(r"\s*\[[^\]]+\]", "", match.group(2))
+        text = re.sub(r"\s+", " ", text).strip()
+        if not text:
+            raise ExportError(f"{company} has an empty {match.group(1)} paragraph")
+        values[match.group(1).lower()] = text
+
+    for label in ("perimeter", "method"):
+        if label not in values:
+            raise ExportError(f"{company} has no {label} paragraph")
+    return values["perimeter"], values["method"]
+
+
+def company_table_config(company: str, header: list[str]) -> tuple[int, str, str]:
+    """Validate a company table header and return its scale and labels."""
+    if len(header) != 6:
+        raise ExportError(f"{company} table has {len(header)} columns, expected 6")
+    if header[0] not in {"Year", "Fiscal year"}:
+        raise ExportError(f"{company} has unexpected year column {header[0]!r}")
+    if not header[1].startswith("Scope 3 ("):
+        raise ExportError(f"{company} has unexpected Scope 3 column {header[1]!r}")
+    if not header[2].startswith("Scope 1+2 "):
+        raise ExportError(f"{company} has unexpected Scope 1+2 column {header[2]!r}")
+    if not header[3].startswith("Total"):
+        raise ExportError(f"{company} has unexpected total column {header[3]!r}")
+    if header[4] != "Scope 3 share" or header[5] != "Locator":
+        raise ExportError(f"{company} has unexpected share or locator column: {header!r}")
+
+    unit_match = re.search(r"\((M?tCO2e)\)", header[1])
+    if not unit_match:
+        raise ExportError(f"{company} has no recognised unit in {header[1]!r}")
+    unit = unit_match.group(1)
+    for column in header[1:4]:
+        if f"({unit})" not in column:
+            raise ExportError(
+                f"{company} mixes units: {column!r} does not contain ({unit})"
+            )
+
+    scope2 = header[2].lower()
+    if "market" in scope2:
+        scope2_basis = "market-based"
+    elif "location" in scope2:
+        scope2_basis = "location-based"
+    else:
+        raise ExportError(f"{company} has no Scope 2 basis in {header[2]!r}")
+
+    scale = 1_000_000 if unit == "MtCO2e" else 1
+    return scale, unit, scope2_basis
+
+
+def company_number(text: str, scale: int = 1) -> int:
+    """Parse a reported company value, removing commas and a derived marker."""
+    cleaned = re.sub(r"\s*\([A-Z]\)\s*$", "", text.strip()).replace(",", "")
+    try:
+        value = Decimal(cleaned)
+    except InvalidOperation as exc:
+        raise ExportError(f"cannot parse company value {text!r}") from exc
+    if value < 0:
+        raise ExportError(f"negative company value {text!r}")
+    return int(value * scale)
+
+
+def company_share(text: str) -> float:
+    match = re.fullmatch(r"\s*([0-9]+(?:\.[0-9]+)?)\s*%\s*", text)
+    if not match:
+        raise ExportError(f"cannot parse company share {text!r}")
+    return float(Decimal(match.group(1)))
+
+
 def row_source(
     section: str,
     item: str,
@@ -350,10 +616,142 @@ def row_source(
     return "; ".join(keys), page_from_locator(locator), locator
 
 
+def build_company_table(
+    entries: dict[str, dict[str, str]],
+    known_keys: set[str],
+    company_text: str,
+) -> tuple[dict[str, object], list[dict[str, object]]]:
+    """Build the normalised company-year table and its flat CSV rows."""
+    parsed = parse_company_tables(company_text)
+    sections = company_sections(company_text)
+    section_name = "Company data cards: five telecom operators, 2023-2025"
+    table_rows: list[dict[str, object]] = []
+    row_number = 0
+
+    for company in COMPANY_ORDER:
+        header, raw_rows = parsed[company]
+        if len(raw_rows) != 3:
+            raise ExportError(
+                f"{company} has {len(raw_rows)} year rows, expected three (2023-2025)"
+            )
+        scale, _unit, scope2_basis = company_table_config(company, header)
+        perimeter, method = company_metadata(company, sections[company])
+        seen_years: set[str] = set()
+
+        for cells in raw_rows:
+            if len(cells) != len(header):
+                raise ExportError(
+                    f"{company} row has {len(cells)} cells, expected {len(header)}"
+                )
+            year = cells[0].strip()
+            if not re.fullmatch(r"(?:19|20)\d{2}|FY\d{2}", year):
+                raise ExportError(f"{company} has unexpected year label {year!r}")
+            if year in seen_years:
+                raise ExportError(f"{company} repeats year label {year!r}")
+            seen_years.add(year)
+
+            reported_scope3 = cells[1].strip()
+            scope3 = company_number(reported_scope3, scale)
+            scope1_2 = company_number(cells[2], scale)
+            total = company_number(cells[3], scale)
+            share = company_share(cells[4])
+            if abs(scope3 + scope1_2 - total) > 2:
+                raise ExportError(
+                    f"{company} {year}: Scope 3 + Scope 1+2 does not equal total"
+                )
+            calculated_share = 100 * scope3 / total
+            if abs(calculated_share - share) > 0.1:
+                raise ExportError(
+                    f"{company} {year}: reported share {share}% does not match "
+                    f"calculated {calculated_share:.3f}%"
+                )
+
+            locator = cells[5].strip()
+            if locator.startswith("[") and locator.endswith("]"):
+                locator = locator[1:-1].strip()
+            keys = source_keys(locator, known_keys)
+            if not keys:
+                raise ExportError(
+                    f"{company} {year} has no resolvable source key: {locator!r}"
+                )
+            source = "; ".join(keys)
+            page = page_from_locator(locator)
+            if not page:
+                raise ExportError(f"{company} {year} has no printed page: {locator!r}")
+            entry = entries[keys[0]]
+
+            row_number += 1
+            note = (
+                COMPANY_NOTES[company]
+                + " Scope 3 share is arithmetic on the reported values."
+            )
+            record: dict[str, object] = {
+                "table_id": COMPANY_TABLE_ID,
+                "section": section_name,
+                "row_type": "company_year",
+                "row_number": row_number,
+                "company": company,
+                "item": f"{company} Scope 3, {year}",
+                "value": f"{scope3:,} tCO2e",
+                "reported_scope3": reported_scope3,
+                "scope3_tco2e": scope3,
+                "scope3_share_pct": share,
+                "scope1_2_tco2e": scope1_2,
+                "total_tco2e": total,
+                "scope2_basis": scope2_basis,
+                "year": year,
+                "year_basis": "data",
+                "perimeter": perimeter,
+                "method": method,
+                "source": source,
+                "page": page,
+                "status": "V",
+                "source_year": entry.get("year", ""),
+                "source_title": entry.get("title", ""),
+                "source_url": entry.get("url", ""),
+                "locator": locator,
+                "note": note,
+                "cells": dict(zip(header, cells)),
+            }
+            table_rows.append(record)
+
+    if len(table_rows) != 15:
+        raise ExportError(
+            f"company export has {len(table_rows)} rows, expected 15 (5 companies x 3 years)"
+        )
+
+    table: dict[str, object] = {
+        "table_id": COMPANY_TABLE_ID,
+        "section": section_name,
+        "family": "company_data_cards",
+        "row_type": "company_year",
+        "year": "2023-2025",
+        "year_basis_default": "data",
+        "perimeter": "Five telecom operators; company-specific perimeters (see row)",
+        "method": "Reported company inventories; company-specific methods (see row)",
+        "source": "multiple",
+        "columns": [
+            "Company",
+            "Year",
+            "Scope 3 (tCO2e, normalised)",
+            "Scope 1+2 (tCO2e, normalised)",
+            "Total (tCO2e, normalised)",
+            "Scope 2 basis",
+            "Scope 3 share (%)",
+            "Locator",
+        ],
+        "company_count": len(COMPANY_ORDER),
+        "rows": table_rows,
+    }
+    return table, table_rows
+
+
 def build_export() -> tuple[bytes, bytes, bytes, int, int]:
     verification_bytes = VERIFICATION.read_bytes()
+    company_bytes = COMPANY_CARDS.read_bytes()
     bibliography_bytes = BIBLIOGRAPHY.read_bytes()
     verification_text = verification_bytes.decode("utf-8")
+    company_text = company_bytes.decode("utf-8")
     bibliography_text = bibliography_bytes.decode("utf-8")
 
     entries = parse_bibliography(bibliography_text)
@@ -420,14 +818,29 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
             else:
                 year = year_from_text(item, value, note, config["year"])
 
+            year_basis = year_basis_for(section, item, value, note, config)
+            if year_basis not in YEAR_BASES:
+                raise ExportError(
+                    f"section {section} row {row_number} has invalid year_basis "
+                    f"{year_basis!r}"
+                )
+
             record = {
                 "table_id": config["table_id"],
                 "section": f"{section} {section_title}",
                 "row_type": row_type,
                 "row_number": row_number,
+                "company": "",
                 "item": item,
                 "value": value,
+                "reported_scope3": "",
+                "scope3_tco2e": None,
+                "scope3_share_pct": None,
+                "scope1_2_tco2e": None,
+                "total_tco2e": None,
+                "scope2_basis": "",
                 "year": year,
+                "year_basis": year_basis,
                 "perimeter": config["perimeter"],
                 "method": config["method"],
                 "source": source,
@@ -447,8 +860,10 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
             {
                 "table_id": config["table_id"],
                 "section": f"{section} {section_title}",
+                "family": config["family"],
                 "row_type": row_type,
                 "year": config["year"],
+                "year_basis_default": config["year_basis"],
                 "perimeter": config["perimeter"],
                 "method": config["method"],
                 "source": config["source"] or "multiple",
@@ -457,6 +872,13 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
             }
         )
         csv_rows.extend(table_rows)
+
+    company_table, company_rows = build_company_table(
+        entries, known_keys, company_text
+    )
+    tables.append(company_table)
+    csv_rows.extend(company_rows)
+    total_rows += len(company_rows)
 
     csv_buffer = io.StringIO(newline="")
     writer = csv.DictWriter(csv_buffer, fieldnames=CSV_FIELDS, lineterminator="\n")
@@ -477,11 +899,35 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
     csv_bytes = csv_buffer.getvalue().encode("utf-8")
     csv_hash = sha256(csv_bytes)
 
+    scope = {
+        "included": [
+            {
+                "table_id": table["table_id"],
+                "section": table["section"],
+                "family": table["family"],
+                "row_count": len(table["rows"]),
+            }
+            for table in tables
+        ],
+        "excluded": EXCLUDED_TABLES,
+        "notes": (
+            "Included tables supply independent quantitative rows. The five "
+            "company tables are merged into one normalised table because they "
+            "share a company-year schema; each row retains its company, year, "
+            "perimeter and method. Excluded tables are views, correction logs, "
+            "legends, limitation registers or teaching tables."
+        ),
+    }
+
     payload = {
-        "schema_version": "1.0",
+        "schema_version": "1.1",
         "source": {
             "path": "corpus/reference/verification.md",
             "sha256": sha256(verification_bytes),
+        },
+        "company_data_cards": {
+            "path": "corpus/reference/company-data-cards.md",
+            "sha256": sha256(company_bytes),
         },
         "bibliography": {
             "path": "corpus/reference/bibliography.md",
@@ -494,6 +940,7 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
         },
         "table_count": len(tables),
         "row_count": total_rows,
+        "scope": scope,
         "tables": tables,
     }
     json_bytes = (
@@ -505,6 +952,7 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
         f"{csv_hash}  dist/tables.csv",
         f"{json_hash}  dist/tables.json",
         f"{sha256(verification_bytes)}  corpus/reference/verification.md",
+        f"{sha256(company_bytes)}  corpus/reference/company-data-cards.md",
         f"{sha256(bibliography_bytes)}  corpus/reference/bibliography.md",
     ]
     hash_bytes = ("\n".join(hash_lines) + "\n").encode("utf-8")
