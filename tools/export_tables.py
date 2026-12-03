@@ -256,6 +256,7 @@ SECTOR_ESTIMATE_SOURCES = {
 }
 
 YEAR_BASES = {"data", "target", "rule", "default"}
+TARGET_YEARS = {"2030", "2035", "2040", "2050"}
 
 # Rows whose year is not a data year even when a number appears in the cell, or
 # whose explicit year is a target rather than a reported year.
@@ -827,6 +828,11 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
                 raise ExportError(
                     f"section {section} row {row_number} has invalid year_basis "
                     f"{year_basis!r}"
+                )
+            if year in TARGET_YEARS and year_basis != "target":
+                raise ExportError(
+                    f"section {section} row {row_number} uses target year {year} "
+                    f"with year_basis {year_basis!r}"
                 )
 
             record = {
