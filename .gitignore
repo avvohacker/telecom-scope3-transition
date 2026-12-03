@@ -1,2 +1,4 @@
 __pycache__/
-docs/dist/
+# Generated site exports; only the versioned snapshots are committed.
+docs/dist/*
+!docs/dist/v[0-9]*/

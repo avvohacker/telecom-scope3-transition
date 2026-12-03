@@ -30,6 +30,15 @@ jobs:
       - name: Validate table export against its schema and the CSV
         run: python3 tools/check_tables.py
 
+      - name: Check the versioned site exports
+        run: |
+          version=$(python3 -c 'import json; print("v" + json.load(open("dist/manifest.json"))["corpus_version"])')
+          for file in corpus.jsonl manifest.json tables.csv tables.json tables.schema.json tables.sha256; do
+            cmp "dist/$file" "docs/dist/$version/$file"
+            grep -q "dist/$version/$file" docs/corpus.html
+            grep -q "dist/$version/$file" docs/llms.txt
+          done
+
   deploy:
     needs: validate
     environment:
@@ -39,11 +48,6 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-
-      - name: Stage machine-readable exports in the site
-        run: |
-          mkdir -p docs/dist
-          cp dist/corpus.jsonl dist/manifest.json dist/tables.csv dist/tables.json dist/tables.schema.json dist/tables.sha256 docs/dist/
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

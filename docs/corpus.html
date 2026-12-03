@@ -34,42 +34,42 @@
           "name": "Retrieval corpus (JSON Lines)",
           "description": "One JSON object per section, with document metadata, chunk identifier, heading path, text, word count, token estimate and cited sources.",
           "encodingFormat": "application/x-ndjson",
-          "contentUrl": "https://avvohacker.github.io/telecom-scope3-transition/dist/corpus.jsonl"
+          "contentUrl": "https://avvohacker.github.io/telecom-scope3-transition/dist/v0.2/corpus.jsonl"
         },
         {
           "@type": "DataDownload",
           "name": "Document manifest",
           "description": "Inventory of the 25 documents with identifiers, titles, levels, paths, categories, chunk counts and word counts.",
           "encodingFormat": "application/json",
-          "contentUrl": "https://avvohacker.github.io/telecom-scope3-transition/dist/manifest.json"
+          "contentUrl": "https://avvohacker.github.io/telecom-scope3-transition/dist/v0.2/manifest.json"
         },
         {
           "@type": "DataDownload",
           "name": "Quantitative tables (CSV)",
           "description": "129 rows across 11 tables, one row per value or company-year observation, with year, perimeter, method, source, locator and page.",
           "encodingFormat": "text/csv",
-          "contentUrl": "https://avvohacker.github.io/telecom-scope3-transition/dist/tables.csv"
+          "contentUrl": "https://avvohacker.github.io/telecom-scope3-transition/dist/v0.2/tables.csv"
         },
         {
           "@type": "DataDownload",
           "name": "Quantitative tables (JSON)",
           "description": "The same rows nested by table, with a scope block listing included and excluded tables.",
           "encodingFormat": "application/json",
-          "contentUrl": "https://avvohacker.github.io/telecom-scope3-transition/dist/tables.json"
+          "contentUrl": "https://avvohacker.github.io/telecom-scope3-transition/dist/v0.2/tables.json"
         },
         {
           "@type": "DataDownload",
           "name": "Table schema",
           "description": "JSON Schema draft 2020-12 for the table export.",
           "encodingFormat": "application/schema+json",
-          "contentUrl": "https://avvohacker.github.io/telecom-scope3-transition/dist/tables.schema.json"
+          "contentUrl": "https://avvohacker.github.io/telecom-scope3-transition/dist/v0.2/tables.schema.json"
         },
         {
           "@type": "DataDownload",
           "name": "Checksums",
           "description": "SHA-256 checksums for tables.csv, tables.json and the three source documents.",
           "encodingFormat": "text/plain",
-          "contentUrl": "https://avvohacker.github.io/telecom-scope3-transition/dist/tables.sha256"
+          "contentUrl": "https://avvohacker.github.io/telecom-scope3-transition/dist/v0.2/tables.sha256"
         }
       ]
     }
@@ -183,9 +183,9 @@
 
     <section id="retrieval">
       <h2>Retrieval corpus</h2>
-      <p>The build script writes two machine-readable files: <a href="dist/corpus.jsonl"><code>dist/corpus.jsonl</code></a>, one JSON object per section with a stable chunk identifier, heading path and token estimate; and <a href="dist/manifest.json"><code>dist/manifest.json</code></a>, the document inventory. The Markdown remains the canonical text. The JSON Lines file is a derived artefact and should be regenerated after any edit.</p>
-      <p>The quantitative tables in the verification register and the five company data cards are also exported to <a href="dist/tables.csv"><code>dist/tables.csv</code></a> and <a href="dist/tables.json"><code>dist/tables.json</code></a>, with year, perimeter, method, source and page fields. The cards become 15 rows, one per company and year, with Scope 3, share, Scope 2 basis and normalised values. Every row has a <code>year_basis</code> (<code>data</code>, <code>target</code>, <code>rule</code> or <code>default</code>), and the JSON has a <code>scope</code> block with the included and excluded tables. <a href="dist/tables.sha256"><code>dist/tables.sha256</code></a> records their SHA-256 checksums and the checksums of the three source files. <a href="dist/tables.schema.json"><code>dist/tables.schema.json</code></a> is a JSON Schema (draft 2020-12) for the JSON export, and <code>python3 tools/check_tables.py</code> validates every field against it and checks that the CSV carries the same rows and values.</p>
-      <p class="small">These links download the generated copies served with this site, at the same relative paths used in the repository. The canonical sources remain the Markdown documents and the exporter.</p>
+      <p>The build script writes <code>dist/corpus.jsonl</code> and <code>dist/manifest.json</code>. The site publishes the v0.2 snapshots: <a href="dist/v0.2/corpus.jsonl"><code>dist/v0.2/corpus.jsonl</code></a>, one JSON object per section with a stable chunk identifier, heading path and token estimate; and <a href="dist/v0.2/manifest.json"><code>dist/v0.2/manifest.json</code></a>, the document inventory. A later corpus version gets its own directory, so these URLs keep working. The Markdown remains the canonical text. The JSON Lines file is a derived artefact and should be regenerated after any edit.</p>
+      <p>The quantitative tables in the verification register and the five company data cards are also exported. The site serves the v0.2 snapshots as <a href="dist/v0.2/tables.csv"><code>dist/v0.2/tables.csv</code></a> and <a href="dist/v0.2/tables.json"><code>dist/v0.2/tables.json</code></a>, with year, perimeter, method, source and page fields. The cards become 15 rows, one per company and year, with Scope 3, share, Scope 2 basis and normalised values. Every row has a <code>year_basis</code> (<code>data</code>, <code>target</code>, <code>rule</code> or <code>default</code>), and the JSON has a <code>scope</code> block with the included and excluded tables. <a href="dist/v0.2/tables.sha256"><code>dist/v0.2/tables.sha256</code></a> records their SHA-256 checksums and the checksums of the three source files. <a href="dist/v0.2/tables.schema.json"><code>dist/v0.2/tables.schema.json</code></a> is a JSON Schema (draft 2020-12) for the JSON export, and <code>python3 tools/check_tables.py</code> validates every field against it and checks that the CSV carries the same rows and values.</p>
+      <p class="small">These links point to the v0.2 snapshots. A later corpus version gets its own directory and leaves this one in place. <code>dist/tables.sha256</code> keeps the repository paths (<code>dist/...</code> and <code>corpus/reference/...</code>); the hashes cover the same bytes as the repository files. The canonical sources remain the Markdown documents and the exporter.</p>
     </section>
 
     <footer>

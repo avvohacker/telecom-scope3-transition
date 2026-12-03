@@ -1,0 +1,426 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:telecom-scope3-transition:tables",
+  "title": "Telecom Scope 3 quantitative table export",
+  "description": "JSON Schema for dist/tables.json, the nested export of the ten quantitative tables in corpus/reference/verification.md and the five company data cards in corpus/reference/company-data-cards.md. Each row is one table row or one company-year observation; dist/tables.csv carries the same rows in tabular form and is checked against this document by tools/check_tables.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schema_version",
+    "source",
+    "company_data_cards",
+    "bibliography",
+    "csv",
+    "table_count",
+    "row_count",
+    "scope",
+    "tables"
+  ],
+  "properties": {
+    "$schema": {
+      "const": "tables.schema.json",
+      "description": "Relative path of this schema, so a reader can find the contract next to dist/tables.json."
+    },
+    "schema_version": {
+      "const": "1.2",
+      "description": "Version of the exported document contract; it changes when a field is added, removed or retyped."
+    },
+    "source": {
+      "description": "Verification register the ten register tables are exported from.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256"],
+      "properties": {
+        "path": {
+          "const": "corpus/reference/verification.md"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "description": "SHA-256 checksum of the source file at export time."
+        }
+      }
+    },
+    "company_data_cards": {
+      "description": "Company data cards the 15 company-year rows are exported from.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256"],
+      "properties": {
+        "path": {
+          "const": "corpus/reference/company-data-cards.md"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "bibliography": {
+      "description": "Bibliography that resolves every source key used in a row.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256"],
+      "properties": {
+        "path": {
+          "const": "corpus/reference/bibliography.md"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "csv": {
+      "description": "Tabular companion file: one row per value, same order as the rows below.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "row_count"],
+      "properties": {
+        "path": {
+          "const": "dist/tables.csv"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "row_count": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "table_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "row_count": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Total rows across all tables; equals the CSV data row count."
+    },
+    "scope": {
+      "description": "Which source tables are exported and why the others are not.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["included", "excluded", "notes"],
+      "properties": {
+        "included": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/scopeEntry"
+          }
+        },
+        "excluded": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/exclusion"
+          }
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "tables": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/table"
+      }
+    }
+  },
+  "$defs": {
+    "scopeEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["table_id", "section", "family", "row_count"],
+      "properties": {
+        "table_id": {
+          "$ref": "#/$defs/tableId"
+        },
+        "section": {
+          "type": "string",
+          "minLength": 1
+        },
+        "family": {
+          "$ref": "#/$defs/family"
+        },
+        "row_count": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "exclusion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "section", "reason"],
+      "properties": {
+        "source": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Source file or glob the excluded table belongs to."
+        },
+        "section": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "tableId": {
+      "type": "string",
+      "pattern": "^(VER-[0-9]+\\.[0-9]+|COMP-[0-9]+)$",
+      "description": "VER-n.m for a verification register section, COMP-n for the normalised company card table."
+    },
+    "family": {
+      "type": "string",
+      "enum": ["verification", "company_data_cards"]
+    },
+    "rowType": {
+      "type": "string",
+      "enum": [
+        "verified_figure",
+        "sector_estimate",
+        "derived_arithmetic",
+        "illustrative_input",
+        "rule",
+        "company_year"
+      ]
+    },
+    "yearBasis": {
+      "type": "string",
+      "enum": ["data", "target", "rule", "default"],
+      "description": "How the row's year was obtained: an explicit data year, a target year, a rule or standard year, or the table default."
+    },
+    "status": {
+      "type": "string",
+      "enum": ["V", "M", "D", "I", "R"],
+      "description": "Verified, modelled, derived, illustrative or rule-based; see section 1 of the verification register."
+    },
+    "table": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "table_id",
+        "section",
+        "family",
+        "row_type",
+        "year",
+        "year_basis_default",
+        "perimeter",
+        "method",
+        "source",
+        "columns",
+        "rows"
+      ],
+      "properties": {
+        "table_id": {
+          "$ref": "#/$defs/tableId"
+        },
+        "section": {
+          "type": "string",
+          "minLength": 1
+        },
+        "family": {
+          "$ref": "#/$defs/family"
+        },
+        "row_type": {
+          "$ref": "#/$defs/rowType"
+        },
+        "year": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Table default year, used when a row states no year of its own."
+        },
+        "year_basis_default": {
+          "$ref": "#/$defs/yearBasis"
+        },
+        "perimeter": {
+          "type": "string",
+          "minLength": 1
+        },
+        "method": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Bibliography key, a semicolon-separated list of keys, or a marker such as multiple, derived or illustrative."
+        },
+        "company_count": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Number of companies in the normalised company-year table; present only on COMP-1."
+        },
+        "columns": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Header of the source table, in source order."
+        },
+        "rows": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/row"
+          }
+        }
+      }
+    },
+    "row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "table_id",
+        "section",
+        "row_type",
+        "row_number",
+        "company",
+        "item",
+        "value",
+        "reported_scope3",
+        "scope3_tco2e",
+        "scope3_share_pct",
+        "scope1_2_tco2e",
+        "total_tco2e",
+        "scope2_basis",
+        "year",
+        "year_basis",
+        "perimeter",
+        "method",
+        "source",
+        "page",
+        "status",
+        "source_year",
+        "source_title",
+        "source_url",
+        "locator",
+        "note",
+        "cells"
+      ],
+      "properties": {
+        "table_id": {
+          "$ref": "#/$defs/tableId"
+        },
+        "section": {
+          "type": "string",
+          "minLength": 1
+        },
+        "row_type": {
+          "$ref": "#/$defs/rowType"
+        },
+        "row_number": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "1-based position of the row within its table."
+        },
+        "company": {
+          "type": "string",
+          "description": "Company name for a company-year row, empty otherwise."
+        },
+        "item": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reported_scope3": {
+          "type": "string",
+          "description": "Scope 3 as printed in the source, in the source unit; empty unless the source reports MtCO2e."
+        },
+        "scope3_tco2e": {
+          "$ref": "#/$defs/nullableCount"
+        },
+        "scope3_share_pct": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "scope1_2_tco2e": {
+          "$ref": "#/$defs/nullableCount"
+        },
+        "total_tco2e": {
+          "$ref": "#/$defs/nullableCount"
+        },
+        "scope2_basis": {
+          "type": "string",
+          "enum": ["", "market-based", "location-based"]
+        },
+        "year": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Effective year of the row: data year, target year, rule year or table default; n/a when the row has no year."
+        },
+        "year_basis": {
+          "$ref": "#/$defs/yearBasis"
+        },
+        "perimeter": {
+          "type": "string",
+          "minLength": 1
+        },
+        "method": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "page": {
+          "type": "string",
+          "description": "Printed page, blank when the locator is a section, table, box, criterion or worksheet."
+        },
+        "status": {
+          "$ref": "#/$defs/status"
+        },
+        "source_year": {
+          "type": "string",
+          "pattern": "^$|^(19|20)[0-9]{2}(-(19|20)[0-9]{2})?$",
+          "description": "Publication year of the cited edition, distinct from the row's data year; empty for derived and illustrative rows. When a row cites several sources, it is the year of the first key."
+        },
+        "source_title": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string",
+          "pattern": "^(|https?://[^\\s]+)$"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Full locator as printed, including the source key and page, section, table or figure."
+        },
+        "note": {
+          "type": "string"
+        },
+        "cells": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "The source row as keyed cells, header to value."
+        }
+      }
+    },
+    "nullableCount": {
+      "type": ["integer", "null"],
+      "minimum": 0
+    }
+  }
+}
