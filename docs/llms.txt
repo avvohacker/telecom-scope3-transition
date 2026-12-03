@@ -17,7 +17,7 @@ Version 0.2, published 3 December 2026. All rights reserved. The canonical text 
 
 - [Home](https://avvohacker.github.io/telecom-scope3-transition/): overview and reading order.
 - [Summary of findings](https://avvohacker.github.io/telecom-scope3-transition/findings.html): twelve findings on where emissions sit, how they are measured and what the standards require.
-- [Verification register](https://avvohacker.github.io/telecom-scope3-transition/verification.html): thirteen corrections, verified figures and the locator for each one.
+- [Verification register](https://avvohacker.github.io/telecom-scope3-transition/verification.html): thirteen corrections, verified figures, the locator for each one and the 15-row company data table.
 - [Estimated figures](https://avvohacker.github.io/telecom-scope3-transition/estimates.html): numbers that remain modelled, derived, illustrative or rule-based, with the reason for each.
 - [Method](https://avvohacker.github.io/telecom-scope3-transition/method.html): source hierarchy, citation convention, status codes and limitations.
 - [Corpus index](https://avvohacker.github.io/telecom-scope3-transition/corpus.html): the 25 documents, company data cards, bibliography and glossary, linked to the canonical Markdown.
