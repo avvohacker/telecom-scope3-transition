@@ -33,7 +33,7 @@ For GitHub Pages, set **Settings → Pages → Source** to **Deploy from a branc
 | [Scopes, boundaries and consolidation](corpus/01-scopes-boundaries-consolidation.md) | Organizational and operational boundaries; towers, sharing, leases | All |
 | [Scope 3 categories](corpus/02-scope3-categories.md) | The 15 categories, minimum boundaries and telecom relevance | 1-15 |
 | [Data quality and uncertainty](corpus/03-data-quality-uncertainty.md) | Data quality indicators, primary vs secondary data, uncertainty | All |
-| [Emission factors](corpus/04-emission-factors.md) | Factor hierarchies, sources, matching rules and common errors | 1-3, 11 |
+| [Emission factors](corpus/04-emission-factors.md) | Factor hierarchies, sources, matching rules and common errors | 1-7, 11 |
 | [Category 1: purchased goods and services](corpus/05-cat1-purchased-goods-services.md) | Network equipment, CPE, devices, services and outsourcing | 1 |
 | [Category 2: capital goods](corpus/06-cat2-capital-goods.md) | Network rollout, fibre, data centres and infrastructure | 2 |
 | [Category 3: fuel- and energy-related activities](corpus/07-cat3-fuel-energy-related.md) | Well-to-tank, transmission and distribution losses | 3 |
@@ -43,13 +43,13 @@ For GitHub Pages, set **Settings → Pages → Source** to **Deploy from a branc
 | [Category 15: investments](corpus/11-cat15-investments.md) | Joint ventures, associates, infrastructure funds and financed emissions | 15 |
 | [Network energy efficiency](corpus/12-network-energy-efficiency.md) | RAN, data centres, energy intensity metrics and levers | 2, 3, 11 |
 | [Renewables and self-generation](corpus/13-renewables-self-generation.md) | PPAs, certificates, on-site generation and Scope 2 accounting | 1-3 |
-| [Circular economy](corpus/14-circular-economy.md) | Take-back, refurbishment, reuse, recycling and lifetime extension | 1, 5, 12 |
+| [Circular economy](corpus/14-circular-economy.md) | Take-back, refurbishment, reuse, recycling and lifetime extension | 1, 2, 5, 12 |
 | [Supplier engagement](corpus/15-supplier-engagement.md) | Data requests, product carbon footprints and engagement targets | 1-2 |
 | [Target setting with the SBTi](corpus/16-target-setting-sbti.md) | SBTi criteria V1.3.1 and V2.0, coverage and pathways | All |
 | [Transition plan frameworks](corpus/17-transition-plan-frameworks.md) | TPT, IFRS S2 and disclosure expectations | All |
 | [Transition plan components](corpus/18-transition-plan-components.md) | Levers, capex, governance, engagement and adaptation | All |
 | [Measurement workflow](corpus/19-measurement-workflow.md) | Annual inventory cycle, roles, controls and assurance | All |
-| [Calculation recipes](corpus/20-calculation-recipes.md) | Step-by-step formulas with worked, clearly labelled examples | 1-7, 11, 15 |
+| [Calculation recipes](corpus/20-calculation-recipes.md) | Step-by-step formulas with worked, clearly labelled examples | 1-8, 11, 12, 15 |
 | [Enablement and avoided emissions](corpus/21-enablement-avoided-emissions.md) | Enabling effects, baselines, rebound and separate reporting | Outside the inventory |
 | [CSRD/ESRS (2026)](corpus/22-csrd-esrs-2026.md) | E1-6 targets, E1-8 gross emissions, value-chain cap, assurance and phase-in | 1-3, 11, 15 |
 | [ESRS E1-1 transition plan](corpus/23-esrs-e1-1-transition-plan.md) | Transition plan disclosure: ambition, levers, capex, governance, locked-in emissions and progress | 1-3, 11, 15 |
@@ -73,7 +73,7 @@ Every citation now carries a page, section, table, box or criterion locator. The
 
 The corpus is designed for retrieval-augmented generation (RAG). Three entry points work well:
 
-1. **Whole-corpus ingest.** Load `dist/corpus.jsonl`, one JSON object per chunk. Each document begins with a summary chunk. Every chunk carries a stable `doc_id`, a stable `section_id`, a compatibility `chunk_id`, a `content_sha256`, a structured `citations` array and the document's `summary` and `questions`. The positional `chunk_id` (`DOC-ID#NN`) can change when a section is inserted or removed; to retrieve an excerpt later, record the corpus version, the `doc_id` and the `section_id`, and optionally the content hash.
+1. **Whole-corpus ingest.** Load `dist/corpus.jsonl`, one JSON object per chunk. Each document begins with a summary chunk. Every chunk carries a stable `doc_id`, a stable `section_id`, a compatibility `chunk_id`, a `content_sha256`, a structured `citations` array, a `has_source_heading` flag that is false on the synthetic summary chunk, and the document's `summary` and `questions`. The positional `chunk_id` (`DOC-ID#NN`) can change when a section is inserted or removed; to retrieve an excerpt later, record the corpus version, the `doc_id` and the `section_id`, and optionally the content hash.
 2. **Document routing.** Load `dist/routing.json` and select a document from its summary and questions before loading the document's chunks. `index.md` remains the human-readable version of the same routing map.
 3. **Question answering.** Retrieve the top chunks by embedding similarity, then require the model to cite source keys exactly as written, with a locator (for example `[GHGP-S3, §5.4]`). The chunk's `citations` array separates the key from the locator, so a client does not have to parse the bracket. `dist/bibliography.json` resolves every key to its reference, publication year, bibliography section and URL, so a consumer that loads only the corpus does not need the repository.
 4. **Correction-aware answers.** Load `dist/corrections.json` before answering a question about a changed figure. The export records the original text, the correction, the release and the source locator, and it lets a client avoid repeating a superseded number.

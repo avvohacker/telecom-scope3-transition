@@ -93,11 +93,18 @@ ALIASES = [
 ID_PATTERN = re.compile(r"^S3-TEL-[A-Z0-9-]+$")
 HEADING_PATTERN = re.compile(r"^(#{2,3})\s+(.*)$")
 CITATION_PATTERN = re.compile(r"\[([A-Z][A-Z0-9-]{1,30})(?:,[^\]]+)?\]")
-BARE_CITATION_PATTERN = re.compile(r"\[([A-Z][A-Z0-9-]{1,30})\]")
 BIB_ENTRY_PATTERN = re.compile(r"^###\s+([A-Z][A-Z0-9-]+)\s*$", re.MULTILINE)
 BIB_SECTION_PATTERN = re.compile(r"^##\s+(.+?)\s*$", re.MULTILINE)
 PUBLISHED_PATTERN = re.compile(r"^Published:\s+((?:19|20)\d{2})\.?$", re.MULTILINE)
 BIB_URL_PATTERN = re.compile(r"<(https?://[^>]+)>")
+
+
+def parse_citations(text: str):
+    """Yield (key, locator, raw) for each bracket citation in text."""
+    for match in CITATION_PATTERN.finditer(text):
+        raw = match.group(0)[1:-1]
+        key, separator, locator = raw.partition(",")
+        yield key.strip(), locator.strip() if separator else "", match.group(0)
 
 
 def split_inline_items(inner: str) -> list[str]:
@@ -272,7 +279,12 @@ def chunk_document(doc_id: str, meta: dict, body: str, path: Path | None = None)
         used_sections.add(candidate)
         return candidate
 
-    def add_chunk(text: str, heading_path_parts: list[str]):
+    def add_chunk(
+        text: str,
+        heading_path_parts: list[str],
+        *,
+        has_source_heading: bool = True,
+    ):
         text = "\n".join(text.splitlines()).strip()
         if not text:
             return
@@ -283,16 +295,8 @@ def chunk_document(doc_id: str, meta: dict, body: str, path: Path | None = None)
         if len(nonempty) == 1 and nonempty[0].startswith("# "):
             return
         citations = []
-        for match in CITATION_PATTERN.finditer(text):
-            raw = match.group(0)[1:-1]
-            key, separator, locator = raw.partition(",")
-            citations.append(
-                {
-                    "key": key.strip(),
-                    "locator": locator.strip() if separator else "",
-                    "raw": match.group(0),
-                }
-            )
+        for key, locator, raw in parse_citations(text):
+            citations.append({"key": key, "locator": locator, "raw": raw})
         tokens = max(1, round(len(text.split()) * 1.33))
         chunks.append(
             {
@@ -316,6 +320,7 @@ def chunk_document(doc_id: str, meta: dict, body: str, path: Path | None = None)
                 "section_id": next_section_id(heading_path_parts),
                 "chunk_id": f"{doc_id}#{len(chunks) + 1:02d}",
                 "heading_path": heading_path_parts,
+                "has_source_heading": has_source_heading,
                 "text": text,
                 "word_count": len(text.split()),
                 "tokens_est": tokens,
@@ -327,7 +332,11 @@ def chunk_document(doc_id: str, meta: dict, body: str, path: Path | None = None)
 
     summary = str(meta.get("summary", "")).strip()
     if summary:
-        add_chunk(f"## Summary\n\n{summary}", [meta.get("title", ""), "Summary"])
+        add_chunk(
+            f"## Summary\n\n{summary}",
+            [meta.get("title", ""), "Summary"],
+            has_source_heading=False,
+        )
 
     for line in lines:
         match = HEADING_PATTERN.match(line)
@@ -414,12 +423,20 @@ def validate(docs, known_sources):
             warnings.append(f"{rel}: contains TODO/TBD")
         if not re.search(r"^## ", body, re.MULTILINE):
             warnings.append(f"{rel}: no H2 sections")
-        for key in set(CITATION_PATTERN.findall(body)):
+        unknown_keys = set()
+        missing_locators = set()
+        for key, locator, _raw in parse_citations(body):
             if key not in known_sources:
-                errors.append(f"{rel}: citation key {key!r} not in bibliography")
-        for key in set(BARE_CITATION_PATTERN.findall(body)):
-            errors.append(f"{rel}: citation {key!r} has no page, section, table or criterion locator")
-        cited_sources.update(CITATION_PATTERN.findall(body))
+                unknown_keys.add(key)
+            if not locator:
+                missing_locators.add(key)
+            cited_sources.add(key)
+        for key in sorted(unknown_keys):
+            errors.append(f"{rel}: citation key {key!r} not in bibliography")
+        for key in sorted(missing_locators):
+            errors.append(
+                f"{rel}: citation {key!r} has no page, section, table or criterion locator"
+            )
 
     uncited = sorted(set(known_sources) - cited_sources)
     if uncited:

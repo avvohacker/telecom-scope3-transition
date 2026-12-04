@@ -54,7 +54,7 @@ Categories: all.
 - What are the most common factor errors?
 - How are well-to-tank and transmission and distribution losses handled?
 
-Categories: 1-4, 11.
+Categories: 1-7, 11.
 
 ## Upstream categories
 
@@ -158,7 +158,7 @@ Categories: 1-3.
 - How do circular practices appear in Scope 3 categories 1, 5 and 12?
 - What targets and reporting metrics exist?
 
-Categories: 1, 5, 12.
+Categories: 1, 2, 5, 12.
 
 ### S3-TEL-15 — Supplier engagement
 `corpus/15-supplier-engagement.md`
@@ -222,7 +222,7 @@ Categories: all.
 - Which unit conversions are needed?
 - What do worked examples look like?
 
-Categories: 1-7, 11, 15.
+Categories: 1-8, 11, 12, 15.
 
 ### S3-TEL-21 — Enablement and avoided emissions
 `corpus/21-enablement-avoided-emissions.md`

@@ -3,7 +3,7 @@
   "schema_version": "1.2",
   "source": {
     "path": "corpus/reference/verification.md",
-    "sha256": "56be37ad739370069ea08c15a9622c504caa2dc70f356403a4ffda2379b4e85e"
+    "sha256": "660c0ac394b4088a5e9ae19262675bfa7a8e3cff10951f9c6d3815b7ca1fded2"
   },
   "company_data_cards": {
     "path": "corpus/reference/company-data-cards.md",

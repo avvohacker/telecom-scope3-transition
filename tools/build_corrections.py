@@ -36,15 +36,20 @@ def parse_corrections(text: str) -> list[dict]:
     section = text[start:end]
     corrections = []
     version = "0.2"
+    saw_v06_marker = False
     for line in section.splitlines():
         if line.startswith("### 2.1"):
             version = "0.4/0.5"
+            continue
+        if line.strip().startswith("**v0.6 corrections.**"):
+            version = "0.6"
+            saw_v06_marker = True
             continue
         if not line.strip().startswith("|"):
             continue
         cells = split_row(line)
         if len(cells) != 4:
-            continue
+            raise ValueError(f"malformed correction row: {line.strip()!r}")
         if cells[0] == "Item" or all(set(cell) <= {"-", ":", " "} for cell in cells):
             continue
         corrections.append(
@@ -57,6 +62,8 @@ def parse_corrections(text: str) -> list[dict]:
                 "source_and_locator": cells[3],
             }
         )
+    if not saw_v06_marker:
+        raise ValueError("v0.6 correction marker is missing")
     if not corrections:
         raise ValueError("no correction rows found")
     return corrections

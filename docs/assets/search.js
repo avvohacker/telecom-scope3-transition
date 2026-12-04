@@ -154,7 +154,8 @@
     if (!chunk._path) {
       return REPO_BLOB;
     }
-    const anchor = anchorFor(heading);
+    const anchor =
+      chunk.has_source_heading === false ? '' : anchorFor(heading);
     return (
       REPO_BLOB +
       chunk._path +
