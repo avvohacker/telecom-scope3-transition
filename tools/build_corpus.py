@@ -580,7 +580,7 @@ def build_manifest(docs, doc_rows, all_chunks, bibliography) -> dict:
             "title": bib_meta.get("title", "Bibliography and source register"),
             "level": "reference",
             "part": bib_meta.get("part", "reference"),
-            "order": bib_meta.get("order", 2),
+            "order": int(bib_meta.get("order", 2)),
             "status": bib_meta.get("status", ""),
             "role": "bibliography",
             "indexed": False,

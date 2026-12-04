@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -55,6 +56,17 @@ class CitationValidationTest(unittest.TestCase):
     def test_locator_is_still_accepted(self) -> None:
         errors, _warnings = self.validate_body("## Section\n\n[GHGP-S3, §5.4]\n")
         self.assertEqual(errors, [])
+
+
+class ManifestTest(unittest.TestCase):
+    def test_auxiliary_order_is_an_integer(self) -> None:
+        manifest = json.loads(
+            (ROOT / "dist" / "manifest.json").read_text(encoding="utf-8")
+        )
+        auxiliary = manifest["auxiliary"]
+        self.assertEqual(len(auxiliary), 1)
+        self.assertIsInstance(auxiliary[0]["order"], int)
+        self.assertEqual(auxiliary[0]["order"], 2)
 
 
 class SummaryChunkTest(unittest.TestCase):

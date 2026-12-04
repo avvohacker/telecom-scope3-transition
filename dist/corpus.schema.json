@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://avvohacker.github.io/telecom-scope3-transition/dist/v0.5/corpus.schema.json",
+  "$id": "https://avvohacker.github.io/telecom-scope3-transition/dist/v0.6/corpus.schema.json",
   "title": "Telecom Scope 3 Transition corpus exports",
   "description": "Definitions for the JSON Lines chunk, the document manifest, the routing table and the bibliography. The Markdown corpus remains the authoritative source.",
   "version": "1.0",

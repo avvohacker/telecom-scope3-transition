@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "corpus_version": "0.6",
-  "generated_at": "2026-12-04T19:34:47+00:00",
+  "generated_at": "2026-12-04T19:39:40+00:00",
   "canonical_url": "https://avvohacker.github.io/telecom-scope3-transition/",
   "license": "All rights reserved.",
   "document_count": 28,
@@ -1290,7 +1290,7 @@
       "title": "Bibliography and source register",
       "level": "reference",
       "part": "reference",
-      "order": "2",
+      "order": 2,
       "status": "v0.6",
       "role": "bibliography",
       "indexed": false,
