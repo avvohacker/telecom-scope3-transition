@@ -7,7 +7,11 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [metering, benchmarking, energy intensity metrics]
 key_sources: [GSMA-MNZ-2026, GSMAI-EE, ERICSSON-RAN, NGMN-ESR, ITU-L1390]
 last_reviewed: 2026-12-03
-status: v0.4
+status: v0.5
+part: levers
+order: 1
+summary: "Explains where network energy goes and how to measure efficiency, traffic, intensity and the difference between total and per-unit energy."
+questions: ["Where does a telecom network use the most energy?", "Which intensity metric should be used?", "How can efficiency gains be separated from traffic growth?"]
 ---
 
 # Network energy efficiency

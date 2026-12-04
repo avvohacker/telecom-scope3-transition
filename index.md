@@ -234,18 +234,8 @@ Categories: 1-7, 11, 15.
 
 Categories: outside the inventory.
 
-### S3-TEL-22 — Data centres and AI demand
-`corpus/22-data-centres-ai-demand.md`
-
-- How are data centre and AI workloads assigned to Scope 1, 2 and 3?
-- How are PUE, embodied emissions and cloud allocation measured?
-- What changes with accelerated servers and AI demand?
-- How are data centres reported under EU rules and the GHG Protocol?
-
-Categories: 1-3, 11.
-
-### S3-TEL-23 — CSRD/ESRS (2026)
-`corpus/23-csrd-esrs-2026.md`
+### S3-TEL-22 — CSRD/ESRS (2026)
+`corpus/22-csrd-esrs-2026.md`
 
 - Which CSRD undertakings are in scope from FY2027, and what changes?
 - Why is E1-6 now about targets, and where are the gross Scope 1, 2 and 3 emissions?
@@ -253,6 +243,27 @@ Categories: 1-3, 11.
 - What does limited assurance cover, and which disclosures are phased in?
 
 Categories: 1-3, 11, 15.
+
+### S3-TEL-23 — ESRS E1-1: the climate transition plan disclosure
+`corpus/23-esrs-e1-1-transition-plan.md`
+
+- Does E1-1 require every reporting company to have a transition plan?
+- Which elements must an E1-1 disclosure contain?
+- How does E1-1 connect to the E1-6 targets and the E1-8 inventory?
+- What should a telecom disclose about capital expenditure in fossil-fuel activities?
+- How do the TPT framework and IFRS S2 relate to E1-1?
+
+Categories: 1-3, 11, 15.
+
+### S3-TEL-24 — Data centres and AI demand
+`corpus/24-data-centres-ai-demand.md`
+
+- How are data centre and AI workloads assigned to Scope 1, 2 and 3?
+- How are PUE, embodied emissions and cloud allocation measured?
+- What changes with accelerated servers and AI demand?
+- How are data centres reported under EU rules and the GHG Protocol?
+
+Categories: 1-3, 11.
 
 ## Reference
 

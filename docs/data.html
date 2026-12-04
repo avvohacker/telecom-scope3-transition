@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data and machine contract · Scope 3 in Telecommunications</title>
+  <meta name="description" content="Machine-readable exports, stable identifiers, schemas, checksums and validation commands for the telecommunications Scope 3 corpus.">
+  <link rel="canonical" href="https://avvohacker.github.io/telecom-scope3-transition/data.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Data and machine contract · Scope 3 in Telecommunications">
+  <meta property="og:description" content="Machine-readable exports, stable identifiers, schemas, checksums and validation commands for the telecommunications Scope 3 corpus.">
+  <meta property="og:url" content="https://avvohacker.github.io/telecom-scope3-transition/data.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="assets/style.css?v=20261204b">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Scope 3 in Telecommunications</a>
+    <nav>
+      <a href="findings.html">Findings</a>
+      <a href="verification.html">Verification</a>
+      <a href="estimates.html">Estimates</a>
+      <a href="method.html">Method</a>
+      <a href="corpus.html">Corpus</a>
+      <a href="data.html" aria-current="page">Data</a>
+      <a href="gaps.html">Gaps</a>
+      <a href="search.html">Search</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="kicker">Data · Version 0.5</p>
+    <h1>Data and machine contract</h1>
+    <p class="lede">The corpus is published twice: as canonical Markdown for people, and as versioned exports with stable identifiers, schemas and checksums for retrieval systems, auditors and other machines.</p>
+
+    <section>
+      <h2>What is in the v0.5 snapshot</h2>
+      <p>The snapshot is a directory, not a single file. Every URL below is versioned and remains in place after a later release. The files are generated from the Markdown and the bibliography; the Markdown remains the authoritative text.</p>
+      <table>
+        <thead>
+          <tr><th>File</th><th>What it contains</th><th>Format</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><a href="dist/v0.5/corpus.jsonl"><code>corpus.jsonl</code></a></td><td>332 retrieval chunks. One JSON object per line; each carries the document and section identifiers, heading path, text, citations, checksum and token estimate.</td><td>JSON Lines</td></tr>
+          <tr><td><a href="dist/v0.5/manifest.json"><code>manifest.json</code></a></td><td>The 28 indexed documents, their editorial order, summary, questions, categories, chunk counts, word counts and file checksums; the bibliography is listed as an auxiliary, non-indexed document.</td><td>JSON</td></tr>
+          <tr><td><a href="dist/v0.5/routing.json"><code>routing.json</code></a></td><td>A document-level routing table: one record per indexed document, in editorial order, with the summary and questions needed to choose a document before loading its chunks.</td><td>JSON</td></tr>
+          <tr><td><a href="dist/v0.5/bibliography.json"><code>bibliography.json</code></a></td><td>The 77 citation keys with reference text, publication year, bibliography section and URL.</td><td>JSON</td></tr>
+          <tr><td><a href="dist/v0.5/corrections.json"><code>corrections.json</code></a></td><td>The 25 corrections recorded in the verification register, with the original text, the correction, the version and the source locator.</td><td>JSON</td></tr>
+          <tr><td><a href="dist/v0.5/corpus.md"><code>corpus.md</code></a></td><td>The whole corpus in one Markdown file, with each document's frontmatter and source path preserved.</td><td>Markdown</td></tr>
+          <tr><td><a href="dist/v0.5/tables.csv"><code>tables.csv</code></a></td><td>162 quantitative rows across 13 tables, one row per value or company-year observation.</td><td>CSV</td></tr>
+          <tr><td><a href="dist/v0.5/tables.json"><code>tables.json</code></a></td><td>The same rows nested by table, with the inclusion and exclusion scope.</td><td>JSON</td></tr>
+          <tr><td><a href="dist/v0.5/tables.schema.json"><code>tables.schema.json</code></a></td><td>The JSON Schema for the table export.</td><td>JSON Schema</td></tr>
+          <tr><td><a href="dist/v0.5/corpus.schema.json"><code>corpus.schema.json</code></a></td><td>A JSON Schema with definitions for a corpus chunk, the manifest, routing and the bibliography.</td><td>JSON Schema</td></tr>
+          <tr><td><a href="dist/v0.5/tables.sha256"><code>tables.sha256</code></a></td><td>SHA-256 checksums for the table export and its three source files.</td><td>Text</td></tr>
+          <tr><td><a href="dist/v0.5/checksums.sha256"><code>checksums.sha256</code></a></td><td>SHA-256 checksums for every file in the snapshot except this checksum file.</td><td>Text</td></tr>
+        </tbody>
+      </table>
+      <p class="small">The human-readable full text is also served as <a href="llms-full.txt"><code>llms-full.txt</code></a> at the site root. It is a convenience copy of <code>corpus.md</code>; the snapshot file is the versioned artefact.</p>
+    </section>
+
+    <section>
+      <h2>Renumbering aliases</h2>
+      <p>The v0.5 editorial sequence moved two documents. The manifest records the old-to-new map under <code>aliases</code>, so a client that stored a v0.4 identifier can resolve it without guessing. The old identifiers are release-scoped: <code>S3-TEL-22</code> in v0.4 was data centres and is CSRD in v0.5, while <code>S3-TEL-23</code> in v0.4 was CSRD and is E1-1 in v0.5.</p>
+      <table>
+        <thead><tr><th>Old id</th><th>New id</th><th>Old path</th><th>New path</th></tr></thead>
+        <tbody>
+          <tr><td><code>S3-TEL-22</code></td><td><code>S3-TEL-24</code></td><td><code>corpus/22-data-centres-ai-demand.md</code></td><td><code>corpus/24-data-centres-ai-demand.md</code></td></tr>
+          <tr><td><code>S3-TEL-23</code></td><td><code>S3-TEL-22</code></td><td><code>corpus/23-csrd-esrs-2026.md</code></td><td><code>corpus/22-csrd-esrs-2026.md</code></td></tr>
+        </tbody>
+      </table>
+      <p>Use the version and the new identifier together. The alias is a migration aid, not a permanent identity: a citation should name the release it refers to.</p>
+    </section>
+
+    <section>
+      <h2>Identifiers</h2>
+      <p>The exports deliberately separate four identifiers. They answer different questions and have different stability guarantees.</p>
+      <table>
+        <thead>
+          <tr><th>Identifier</th><th>Scope</th><th>Stability</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>doc_id</code></td><td>The whole document, for example <code>S3-TEL-23</code>.</td><td>Stable. A renumbering changes it only through an explicit, documented release.</td></tr>
+          <tr><td><code>section_id</code></td><td>A heading path, slugged to ASCII, for example <code>esrs-e1-1-the-climate-transition-plan-disclosure/what-the-disclosure-must-contain</code>.</td><td>Stable while the heading text is unchanged. If a heading changes, the old identifier is not silently reused for a different section.</td></tr>
+          <tr><td><code>chunk_id</code></td><td>A positional identifier such as <code>S3-TEL-23#02</code>.</td><td>Compatibility only. It can change when a section is inserted or removed. Record the commit and the <code>section_id</code> with it.</td></tr>
+          <tr><td><code>content_sha256</code></td><td>The SHA-256 of the chunk text.</td><td>Content-addressed. A changed excerpt gets a new hash; the old hash remains a precise reference to the old text.</td></tr>
+        </tbody>
+      </table>
+      <p>A citation should therefore record the corpus version, the <code>doc_id</code> and the <code>section_id</code>, and optionally the <code>content_sha256</code>. The positional <code>chunk_id</code> is useful for compatibility with the v0.2-v0.4 clients, but it is not the primary key.</p>
+    </section>
+
+    <section>
+      <h2>Load it</h2>
+      <p>The JSON Lines format is one object per line. A reader can stream it without loading the whole file. The example reads the current snapshot from a local checkout.</p>
+      <pre><code>import json
+from pathlib import Path
+
+path = Path("docs/dist/v0.5/corpus.jsonl")
+chunks = [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
+
+by_section = {chunk["section_id"]: chunk for chunk in chunks}
+print(len(chunks), chunks[0]["doc_id"], chunks[0]["section_id"])</code></pre>
+      <p>Each chunk has this shape. Optional fields are present where the source has them.</p>
+      <pre><code>{
+  "schema_version": "1.0",
+  "corpus_version": "0.5",
+  "doc_id": "S3-TEL-23",
+  "doc_title": "ESRS E1-1: the climate transition plan disclosure",
+  "doc_path": "corpus/23-esrs-e1-1-transition-plan.md",
+  "canonical_url": "https://github.com/.../corpus/23-esrs-e1-1-transition-plan.md",
+  "level": "applied",
+  "part": "regulation",
+  "order": 2,
+  "status": "v0.5",
+  "summary": "ESRS E1-1 is the transition plan datapoint...",
+  "questions": ["Does ESRS E1-1 require every reporting company to have a transition plan?"],
+  "scope3_categories": [1, 2, 3, 11, 15],
+  "telecom_segments": ["mobile network operator"],
+  "methods": [],
+  "key_sources": ["ESRS-2026-1563"],
+  "last_reviewed": "2026-12-04",
+  "section_id": "esrs-e1-1-the-climate-transition-plan-disclosure/what-the-disclosure-must-contain",
+  "chunk_id": "S3-TEL-23#04",
+  "heading_path": ["ESRS E1-1: the climate transition plan disclosure", "What the disclosure must contain"],
+  "text": "## What the disclosure must contain\n\n...",
+  "word_count": 336,
+  "tokens_est": 447,
+  "content_sha256": "...",
+  "citations": [
+    {"key": "ESRS-2026-1563", "locator": "ESRS E1-1, para. 12", "raw": "[ESRS-2026-1563, ESRS E1-1, para. 12]"}
+  ],
+  "sources_in_text": ["ESRS-2026-1563"]
+}</code></pre>
+    </section>
+
+    <section>
+      <h2>Schemas and checks</h2>
+      <p>The corpus schema describes the chunk, manifest, routing and bibliography objects. The table schema is separate because the table export has its own history and validator. The schemas are descriptive contracts, not a substitute for the build checks.</p>
+      <pre><code>python3 tools/build_corpus.py --check
+python3 tools/build_corrections.py --check
+python3 tools/export_tables.py --check
+python3 tools/check_tables.py
+python3 tools/check_site_exports.py</code></pre>
+      <p>To verify the snapshot bytes independently, run the checksum file from the repository root. The paths are repository-relative, so the command works on a clean checkout.</p>
+      <pre><code>sha256sum -c docs/dist/v0.5/checksums.sha256</code></pre>
+    </section>
+
+    <section>
+      <h2>Rights and citation</h2>
+      <p>The exports are part of the corpus and are covered by the same notice: <strong>All rights reserved.</strong> Brief quotation with attribution is permitted; redistribution requires permission. Third-party sources cited in the corpus remain subject to their own rights. See <a href="cite.html">how to cite the work</a> and the <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/LICENSE">LICENSE</a>.</p>
+    </section>
+
+    <footer>
+      <p>Version 0.5 · 4 December 2026 · <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/LICENSE">All rights reserved</a>.</p>
+      <p><a href="verification.html">Verification register</a> · <a href="estimates.html">Estimated figures</a> · <a href="method.html">Method</a> · <a href="cite.html">Cite</a></p>
+    </footer>
+  </main>
+</body>
+</html>

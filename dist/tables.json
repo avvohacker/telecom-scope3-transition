@@ -3,19 +3,19 @@
   "schema_version": "1.2",
   "source": {
     "path": "corpus/reference/verification.md",
-    "sha256": "055d6cd5fbc7f45af3d840f7fc5fb355f401a8600e0e5e57e0d9a55db2f15b6a"
+    "sha256": "2f7351b1d2727c85880d7890215f67b1d7f7dea49cc395eaf668de7d598514eb"
   },
   "company_data_cards": {
     "path": "corpus/reference/company-data-cards.md",
-    "sha256": "17df565151806bf2e6fae22090318eca2be3432f87100d48131617bb0d4ca85f"
+    "sha256": "ef9d5fdc33caf4e442ac4bb99c5660bd759bfed988799bb73e07cb9cf607d66d"
   },
   "bibliography": {
     "path": "corpus/reference/bibliography.md",
-    "sha256": "3e4ebbdfb0963a53ed41ca3c4c78b61e0bc4e07efa80d5359aed191ef00ad376"
+    "sha256": "013b645b79507872adb3f3ddd4eca359fff96441fb168ae7175b2311badaa07e"
   },
   "csv": {
     "path": "dist/tables.csv",
-    "sha256": "a24e3337138d24bb07336f028c9b6e9ea3ace7e258bc5f9e4466534bd4e516bb",
+    "sha256": "2bdd9252c73583e8e0b8a8574a37b163d6aceb7785036a022549e22f4a44ab7f",
     "row_count": 162
   },
   "table_count": 13,
@@ -2116,8 +2116,8 @@
           "row_type": "verified_figure",
           "row_number": 9,
           "company": "",
-          "item": "TPT principles",
-          "value": "five principles and 19 sub-elements",
+          "item": "TPT framework",
+          "value": "three guiding principles, five elements and 19 sub-elements",
           "reported_scope3": "",
           "scope3_tco2e": null,
           "scope3_share_pct": null,
@@ -2137,8 +2137,8 @@
           "locator": "TPT, pp. 15-16, 21",
           "note": "",
           "cells": {
-            "Figure": "TPT principles",
-            "Value": "five principles and 19 sub-elements",
+            "Figure": "TPT framework",
+            "Value": "three guiding principles, five elements and 19 sub-elements",
             "Locator": "TPT, pp. 15-16, 21",
             "Status": "R"
           }

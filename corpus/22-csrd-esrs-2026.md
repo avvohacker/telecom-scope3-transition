@@ -1,5 +1,5 @@
 ---
-id: S3-TEL-23
+id: S3-TEL-22
 title: "CSRD/ESRS (2026): E1-6, E1-8, value-chain cap, assurance and phase-in"
 level: applied
 scope3_categories: [1, 2, 3, 11, 15]
@@ -7,7 +7,11 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [CSRD-2022-2464, CSRD-2026-470, ESRS-2023-2772, ESRS-2026-1563, ESRS-VC-2026-1560, GHGP-CORP, GHGP-S2, GHGP-S3]
 last_reviewed: 2026-12-04
-status: v0.4
+status: v0.5
+part: regulation
+order: 1
+summary: "Explains the 2026 CSRD/ESRS changes: scope, E1-6 targets, E1-8 inventory, value-chain cap, assurance and phase-in."
+questions: ["Who reports under the amended CSRD?", "What changed between E1-6 and E1-8 in 2026?", "How does the value-chain cap affect supplier requests?", "What assurance applies?"]
 ---
 
 # CSRD/ESRS (2026): E1-6, E1-8, value-chain cap, assurance and phase-in
@@ -192,6 +196,6 @@ The example also shows why a market-based reduction cannot be used as the whole 
 - [Transition plan components](18-transition-plan-components.md) for the levers that deliver an E1-6 target.
 - [Measurement workflow](19-measurement-workflow.md) for the annual inventory cycle and controls.
 - [Supplier engagement](15-supplier-engagement.md) for request design and supplier segmentation.
-- [Data centres and AI demand](22-data-centres-ai-demand.md) for the cloud and data-centre boundary.
+- [Data centres and AI demand](24-data-centres-ai-demand.md) for the cloud and data-centre boundary.
 - [Category 1: purchased goods and services](05-cat1-purchased-goods-services.md) and [Category 15: investments](11-cat15-investments.md) for the category methods.
 - [Scopes, boundaries and consolidation](01-scopes-boundaries-consolidation.md) for financial control, leases and network sharing.

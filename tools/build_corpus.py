@@ -22,15 +22,21 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import hashlib
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CORPUS_DIR = ROOT / "corpus"
 BIBLIOGRAPHY = CORPUS_DIR / "reference" / "bibliography.md"
 DEFAULT_OUT = ROOT / "dist"
+CORPUS_VERSION = "0.5"
+SCHEMA_VERSION = "1.0"
+SITE_URL = "https://avvohacker.github.io/telecom-scope3-transition"
+GITHUB_BLOB = "https://github.com/avvohacker/telecom-scope3-transition/blob/main"
 
 REQUIRED_FIELDS = [
     "id",
@@ -42,8 +48,48 @@ REQUIRED_FIELDS = [
     "key_sources",
     "last_reviewed",
     "status",
+    "part",
+    "order",
+    "summary",
+    "questions",
 ]
 ALLOWED_LEVELS = {"foundational", "applied", "reference"}
+ALLOWED_PARTS = {
+    "foundations",
+    "categories",
+    "levers",
+    "targets-plans",
+    "practice",
+    "regulation",
+    "deep-dives",
+    "reference",
+}
+PART_ORDER = {
+    "foundations": 1,
+    "categories": 2,
+    "levers": 3,
+    "targets-plans": 4,
+    "practice": 5,
+    "regulation": 6,
+    "deep-dives": 7,
+    "reference": 8,
+}
+ALIASES = [
+    {
+        "old_id": "S3-TEL-22",
+        "new_id": "S3-TEL-24",
+        "old_path": "corpus/22-data-centres-ai-demand.md",
+        "new_path": "corpus/24-data-centres-ai-demand.md",
+        "reason": "Data centres and AI demand moved to 24 in the v0.5 editorial sequence.",
+    },
+    {
+        "old_id": "S3-TEL-23",
+        "new_id": "S3-TEL-22",
+        "old_path": "corpus/23-csrd-esrs-2026.md",
+        "new_path": "corpus/22-csrd-esrs-2026.md",
+        "reason": "CSRD/ESRS moved to 22; the new ESRS E1-1 document is 23.",
+    },
+]
 ID_PATTERN = re.compile(r"^S3-TEL-[A-Z0-9-]+$")
 HEADING_PATTERN = re.compile(r"^(#{2,3})\s+(.*)$")
 CITATION_PATTERN = re.compile(r"\[([A-Z][A-Z0-9-]{1,30})(?:,[^\]]+)?\]")
@@ -54,6 +100,38 @@ PUBLISHED_PATTERN = re.compile(r"^Published:\s+((?:19|20)\d{2})\.?$", re.MULTILI
 BIB_URL_PATTERN = re.compile(r"<(https?://[^>]+)>")
 
 
+def split_inline_items(inner: str) -> list[str]:
+    """Split an inline list on commas that are outside quoted strings."""
+    items = []
+    buffer = []
+    quote = ""
+    escaped = False
+    for char in inner:
+        if escaped:
+            buffer.append(char)
+            escaped = False
+            continue
+        if quote and char == "\\":
+            escaped = True
+            continue
+        if char in {'"', "'"}:
+            if quote == char:
+                quote = ""
+            elif not quote:
+                quote = char
+            buffer.append(char)
+            continue
+        if char == "," and not quote:
+            items.append("".join(buffer).strip())
+            buffer = []
+            continue
+        buffer.append(char)
+    if quote:
+        raise ValueError(f"unterminated quote in inline list: {inner!r}")
+    items.append("".join(buffer).strip())
+    return [item for item in items if item]
+
+
 def parse_scalar(raw: str):
     raw = raw.strip()
     if raw.startswith("[") and raw.endswith("]"):
@@ -61,8 +139,9 @@ def parse_scalar(raw: str):
         if not inner:
             return []
         items = []
-        for part in inner.split(","):
-            part = part.strip().strip('"').strip("'")
+        for part in split_inline_items(inner):
+            if len(part) >= 2 and part[0] == part[-1] and part[0] in {'"', "'"}:
+                part = part[1:-1]
             if part.isdigit():
                 items.append(int(part))
             else:
@@ -147,60 +226,121 @@ def iter_documents():
         yield path, path.read_text(encoding="utf-8")
 
 
-def chunk_document(doc_id: str, meta: dict, body: str):
-    """Split a document into chunks at H2 and H3 boundaries."""
+def slugify(value: str) -> str:
+    """Return a stable ASCII slug for a heading or title."""
+    ascii_value = (
+        unicodedata.normalize("NFKD", value)
+        .encode("ascii", "ignore")
+        .decode("ascii")
+    )
+    slug = re.sub(r"[^a-zA-Z0-9]+", "-", ascii_value).strip("-").lower()
+    return slug or "section"
+
+
+def sha256_bytes(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def chunk_document(doc_id: str, meta: dict, body: str, path: Path | None = None):
+    """Split a document into summary and heading-aligned retrieval chunks."""
     lines = body.splitlines()
     h1 = ""
     h2 = ""
     h3 = ""
     chunks = []
     buffer: list[str] = []
+    used_sections: set[str] = set()
+    rel_path = str(path.relative_to(ROOT)) if path is not None else ""
+    canonical_url = f"{GITHUB_BLOB}/{rel_path}" if rel_path else ""
 
     def heading_path():
-        path = [h1] if h1 else []
+        path_parts = [h1] if h1 else []
         if h2:
-            path.append(h2)
+            path_parts.append(h2)
         if h3:
-            path.append(h3)
-        return path
+            path_parts.append(h3)
+        return path_parts
 
-    def flush(heading_path: list[str]):
-        text = "\n".join(buffer).strip()
+    def next_section_id(heading_path_parts: list[str]) -> str:
+        base = "/".join(slugify(part) for part in heading_path_parts if part)
+        base = base or slugify(str(meta.get("title", "")))
+        candidate = base
+        suffix = 2
+        while candidate in used_sections:
+            candidate = f"{base}-{suffix}"
+            suffix += 1
+        used_sections.add(candidate)
+        return candidate
+
+    def add_chunk(text: str, heading_path_parts: list[str]):
+        text = "\n".join(text.splitlines()).strip()
         if not text:
             return
         text = re.sub(r"\n{3,}", "\n\n", text)
+        nonempty = [line for line in text.splitlines() if line.strip()]
+        # A lone H1 is not a retrieval section. The summary chunk now carries
+        # the document-level orientation that the old H1 chunk used to hold.
+        if len(nonempty) == 1 and nonempty[0].startswith("# "):
+            return
+        citations = []
+        for match in CITATION_PATTERN.finditer(text):
+            raw = match.group(0)[1:-1]
+            key, separator, locator = raw.partition(",")
+            citations.append(
+                {
+                    "key": key.strip(),
+                    "locator": locator.strip() if separator else "",
+                    "raw": match.group(0),
+                }
+            )
         tokens = max(1, round(len(text.split()) * 1.33))
         chunks.append(
             {
+                "schema_version": SCHEMA_VERSION,
+                "corpus_version": CORPUS_VERSION,
                 "doc_id": doc_id,
                 "doc_title": meta.get("title", ""),
+                "doc_path": rel_path,
+                "canonical_url": canonical_url,
                 "level": meta.get("level", ""),
+                "part": meta.get("part", ""),
+                "order": int(meta.get("order", 0)),
+                "status": meta.get("status", ""),
+                "summary": meta.get("summary", ""),
+                "questions": meta.get("questions", []),
                 "scope3_categories": meta.get("scope3_categories", []),
                 "telecom_segments": meta.get("telecom_segments", []),
                 "methods": meta.get("methods", []),
                 "key_sources": meta.get("key_sources", []),
                 "last_reviewed": meta.get("last_reviewed", ""),
+                "section_id": next_section_id(heading_path_parts),
                 "chunk_id": f"{doc_id}#{len(chunks) + 1:02d}",
-                "heading_path": heading_path,
+                "heading_path": heading_path_parts,
                 "text": text,
                 "word_count": len(text.split()),
                 "tokens_est": tokens,
-                "sources_in_text": sorted(set(CITATION_PATTERN.findall(text))),
+                "content_sha256": sha256_bytes(text.encode("utf-8")),
+                "citations": citations,
+                "sources_in_text": sorted({item["key"] for item in citations}),
             }
         )
+
+    summary = str(meta.get("summary", "")).strip()
+    if summary:
+        add_chunk(f"## Summary\n\n{summary}", [meta.get("title", ""), "Summary"])
 
     for line in lines:
         match = HEADING_PATTERN.match(line)
         if match:
             level, heading = len(match.group(1)), match.group(2).strip()
             if level == 2:
-                flush(heading_path())
+                add_chunk("\n".join(buffer), heading_path())
                 buffer = []
                 h2 = heading
                 h3 = ""
                 buffer.append(line)
             elif level == 3:
-                flush(heading_path())
+                add_chunk("\n".join(buffer), heading_path())
                 buffer = []
                 h3 = heading
                 buffer.append(line)
@@ -212,7 +352,7 @@ def chunk_document(doc_id: str, meta: dict, body: str):
             buffer.append(line)
             continue
         buffer.append(line)
-    flush(heading_path())
+    add_chunk("\n".join(buffer), heading_path())
     return chunks
 
 
@@ -220,6 +360,7 @@ def validate(docs, known_sources):
     errors = []
     warnings = []
     seen_ids = {}
+    seen_order = {}
     cited_sources = set()
 
     for path, meta, body in docs:
@@ -243,6 +384,29 @@ def validate(docs, known_sources):
             dt.date.fromisoformat(reviewed)
         except ValueError:
             errors.append(f"{rel}: last_reviewed is not an ISO date: {reviewed!r}")
+        if meta.get("part") not in ALLOWED_PARTS:
+            errors.append(f"{rel}: invalid part {meta.get('part')!r}")
+        try:
+            order = int(meta.get("order", ""))
+        except (TypeError, ValueError):
+            errors.append(f"{rel}: order must be an integer, got {meta.get('order')!r}")
+        else:
+            if order < 1:
+                errors.append(f"{rel}: order must be positive")
+            order_key = (meta.get("part"), order)
+            if order_key in seen_order:
+                errors.append(
+                    f"{rel}: duplicate part/order {order_key!r} also used by {seen_order[order_key]}"
+                )
+            seen_order[order_key] = rel
+        summary = str(meta.get("summary", "")).strip()
+        if not summary:
+            errors.append(f"{rel}: summary must not be empty")
+        questions = meta.get("questions", [])
+        if not isinstance(questions, list) or not questions:
+            errors.append(f"{rel}: questions must be a non-empty list")
+        elif any(not str(question).strip() for question in questions):
+            errors.append(f"{rel}: questions must not contain empty entries")
         for source in meta.get("key_sources", []):
             if source not in known_sources:
                 errors.append(f"{rel}: unknown key_sources entry {source!r}")
@@ -272,7 +436,7 @@ def validate_count_claims(document_count, chunk_count, bibliography_count):
         (
             "README.md",
             "document count",
-            r"structured knowledge base of (\d+) documents",
+            r"structured knowledge base of (\d+) indexed documents",
             (document_count,),
         ),
         (
@@ -290,25 +454,25 @@ def validate_count_claims(document_count, chunk_count, bibliography_count):
         (
             "docs/index.html",
             "home summary counts",
-            r"The corpus contains (\d+) documents and (\d+) sections; all (\d+) bibliography entries are cited in the text\.",
+            r"The corpus contains (\d+) indexed documents and (\d+) retrieval chunks; all (\d+) bibliography entries are cited in the text\.",
             (document_count, chunk_count, bibliography_count),
         ),
         (
             "docs/index.html",
             "home contents count",
-            r"The (\d+) documents, the bibliography and the glossary",
+            r"The (\d+) indexed documents, the bibliography and the glossary",
             (document_count,),
         ),
         (
             "docs/corpus.html",
             "corpus meta description",
-            r"Index of the (\d+) documents in the telecommunications Scope 3 corpus\.",
+            r"Index of the (\d+) indexed documents in the telecommunications Scope 3 corpus\.",
             (document_count,),
         ),
         (
             "docs/corpus.html",
             "corpus summary counts",
-            r"The corpus contains (\d+) documents, (\d+) sections and (\d+) sources; all (\d+) are cited in the text\.",
+            r"The corpus contains (\d+) indexed documents, (\d+) retrieval chunks and (\d+) sources; all (\d+) are cited in the text\.",
             (document_count, chunk_count, bibliography_count, bibliography_count),
         ),
         (
@@ -364,26 +528,93 @@ def display(path: Path) -> str:
         return str(path)
 
 
+def doc_order(meta: dict):
+    return (PART_ORDER.get(str(meta.get("part", "")), 99), int(meta.get("order", 999)), meta.get("id", ""))
+
+
+def build_flat_corpus(ordered_docs) -> bytes:
+    """Return the whole corpus as one readable Markdown file."""
+    header = (
+        "# Telecom Scope 3 Transition corpus\n\n"
+        f"Version {CORPUS_VERSION}. Generated from the individual Markdown documents "
+        "in this repository. The frontmatter of each document is preserved so that "
+        "a reader can recover its identifiers, boundary and source list.\n\n"
+        "All rights reserved. See LICENSE and docs/cite.html.\n\n"
+        "The individual documents remain the authoritative source; this file is a "
+        "convenience export for reading and retrieval.\n"
+    )
+    sections = []
+    for path, meta, body in ordered_docs:
+        full_text = path.read_text(encoding="utf-8").strip()
+        rel = path.relative_to(ROOT)
+        sections.append(
+            f"\n\n---\n\n<!-- source: {rel}; id: {meta['id']} -->\n\n{full_text}\n"
+        )
+    return (header + "".join(sections)).encode("utf-8")
+
+
+def build_manifest(docs, doc_rows, all_chunks, bibliography) -> dict:
+    bib_text = BIBLIOGRAPHY.read_text(encoding="utf-8")
+    bib_meta, _ = split_frontmatter(bib_text)
+    bib_rel = str(BIBLIOGRAPHY.relative_to(ROOT))
+    auxiliary = [
+        {
+            "id": bib_meta.get("id", "S3-TEL-REF-02"),
+            "title": bib_meta.get("title", "Bibliography and source register"),
+            "level": "reference",
+            "part": bib_meta.get("part", "reference"),
+            "order": bib_meta.get("order", 2),
+            "status": bib_meta.get("status", ""),
+            "role": "bibliography",
+            "indexed": False,
+            "path": bib_rel,
+            "canonical_url": f"{GITHUB_BLOB}/{bib_rel}",
+            "summary": bib_meta.get("summary", ""),
+            "questions": bib_meta.get("questions", []),
+        }
+    ]
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "corpus_version": CORPUS_VERSION,
+        "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "canonical_url": SITE_URL + "/",
+        "license": "All rights reserved.",
+        "document_count": len(docs),
+        "indexed_document_count": len(docs),
+        "markdown_file_count": len(list(CORPUS_DIR.rglob("*.md"))),
+        "chunk_count": len(all_chunks),
+        "bibliography_keys": len(bibliography),
+        "documents": doc_rows,
+        "auxiliary": auxiliary,
+        "aliases": ALIASES,
+    }
+
+
 def compare_outputs(
-    out_dir: Path, corpus_bytes: bytes, bibliography_bytes: bytes, manifest: dict
+    out_dir: Path,
+    corpus_bytes: bytes,
+    bibliography_bytes: bytes,
+    manifest: dict,
+    routing_bytes: bytes,
+    flat_bytes: bytes,
 ) -> list[str]:
     """Compare the committed build outputs with what a build would write."""
     errors: list[str] = []
     rebuild = "run python3 tools/build_corpus.py"
-    corpus_path = out_dir / "corpus.jsonl"
-    bibliography_path = out_dir / "bibliography.json"
+    checks = [
+        ("corpus.jsonl", corpus_bytes),
+        ("bibliography.json", bibliography_bytes),
+        ("routing.json", routing_bytes),
+        ("corpus.md", flat_bytes),
+    ]
+    for name, expected in checks:
+        path = out_dir / name
+        if not path.exists():
+            errors.append(f"{display(path)}: missing; {rebuild}")
+        elif path.read_bytes() != expected:
+            errors.append(f"{display(path)}: stale; {rebuild}")
+
     manifest_path = out_dir / "manifest.json"
-
-    if not corpus_path.exists():
-        errors.append(f"{display(corpus_path)}: missing; {rebuild}")
-    elif corpus_path.read_bytes() != corpus_bytes:
-        errors.append(f"{display(corpus_path)}: stale; {rebuild}")
-
-    if not bibliography_path.exists():
-        errors.append(f"{display(bibliography_path)}: missing; {rebuild}")
-    elif bibliography_path.read_bytes() != bibliography_bytes:
-        errors.append(f"{display(bibliography_path)}: stale; {rebuild}")
-
     if not manifest_path.exists():
         errors.append(f"{display(manifest_path)}: missing; {rebuild}")
         return errors
@@ -440,25 +671,38 @@ def main(argv=None) -> int:
         print(f"\nValidation failed with {len(errors)} error(s).", file=sys.stderr)
         return 1
 
+    ordered_docs = sorted(docs, key=lambda item: doc_order(item[1]))
     all_chunks = []
     doc_rows = []
-    for path, meta, body in docs:
-        chunks = chunk_document(meta["id"], meta, body)
+    for path, meta, body in ordered_docs:
+        chunks = chunk_document(meta["id"], meta, body, path)
         all_chunks.extend(chunks)
         doc_rows.append(
             {
                 "id": meta["id"],
                 "title": meta["title"],
                 "level": meta["level"],
+                "part": meta.get("part", ""),
+                "order": int(meta.get("order", 0)),
+                "status": meta.get("status", ""),
                 "path": str(path.relative_to(ROOT)),
+                "canonical_url": f"{GITHUB_BLOB}/{path.relative_to(ROOT)}",
+                "summary": meta.get("summary", ""),
+                "questions": meta.get("questions", []),
                 "scope3_categories": meta.get("scope3_categories", []),
+                "telecom_segments": meta.get("telecom_segments", []),
+                "methods": meta.get("methods", []),
+                "key_sources": meta.get("key_sources", []),
+                "last_reviewed": meta.get("last_reviewed", ""),
                 "chunks": len(chunks),
                 "words": sum(c["word_count"] for c in chunks),
+                "tokens_est": sum(c["tokens_est"] for c in chunks),
+                "sha256": sha256_bytes(path.read_bytes()),
             }
         )
 
-    doc_rows.sort(key=lambda row: row["id"])
-    all_chunks.sort(key=lambda chunk: (chunk["doc_id"], chunk["chunk_id"]))
+    doc_rank = {row["id"]: index for index, row in enumerate(doc_rows)}
+    all_chunks.sort(key=lambda chunk: (doc_rank.get(chunk["doc_id"], 999), chunk["chunk_id"]))
 
     count_errors = validate_count_claims(
         len(docs), len(all_chunks), len(known_sources)
@@ -476,21 +720,32 @@ def main(argv=None) -> int:
     corpus_bytes = "".join(
         json.dumps(chunk, ensure_ascii=False) + "\n" for chunk in all_chunks
     ).encode("utf-8")
-    manifest = {
-        "corpus_version": "0.4",
-        "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-        "document_count": len(docs),
-        "chunk_count": len(all_chunks),
-        "bibliography_keys": len(known_sources),
-        "documents": doc_rows,
+    manifest = build_manifest(docs, doc_rows, all_chunks, bibliography)
+    routing = {
+        "schema_version": SCHEMA_VERSION,
+        "corpus_version": CORPUS_VERSION,
+        "canonical_url": SITE_URL + "/",
+        "license": "All rights reserved.",
+        "document_count": len(doc_rows),
+        "routes": doc_rows,
     }
+    routing_bytes = (
+        json.dumps(routing, ensure_ascii=False, indent=2) + "\n"
+    ).encode("utf-8")
+    flat_bytes = build_flat_corpus(ordered_docs)
+    bibliography_entries = {}
+    for key, entry in bibliography.items():
+        bibliography_entries[key] = {"key": key, **entry}
     bibliography_bytes = (
         json.dumps(
             {
-                "corpus_version": "0.4",
+                "schema_version": SCHEMA_VERSION,
+                "corpus_version": CORPUS_VERSION,
+                "canonical_url": SITE_URL + "/",
+                "license": "All rights reserved.",
                 "source": "corpus/reference/bibliography.md",
                 "entry_count": len(bibliography),
-                "entries": bibliography,
+                "entries": bibliography_entries,
             },
             ensure_ascii=False,
             indent=2,
@@ -499,7 +754,9 @@ def main(argv=None) -> int:
     ).encode("utf-8")
 
     if args.check:
-        errors = compare_outputs(out_dir, corpus_bytes, bibliography_bytes, manifest)
+        errors = compare_outputs(
+            out_dir, corpus_bytes, bibliography_bytes, manifest, routing_bytes, flat_bytes
+        )
         if errors:
             for error in errors:
                 print(f"ERROR: {error}", file=sys.stderr)
@@ -509,8 +766,10 @@ def main(argv=None) -> int:
             f"OK: {len(docs)} documents, {len(all_chunks)} chunks, "
             f"{len(known_sources)} bibliography keys, all cited; "
             f"{display(out_dir / 'corpus.jsonl')}, "
-            f"{display(out_dir / 'bibliography.json')} and "
-            f"{display(out_dir / 'manifest.json')} are current."
+            f"{display(out_dir / 'bibliography.json')}, "
+            f"{display(out_dir / 'manifest.json')}, "
+            f"{display(out_dir / 'routing.json')} and "
+            f"{display(out_dir / 'corpus.md')} are current."
         )
         return 0
 
@@ -518,16 +777,21 @@ def main(argv=None) -> int:
     jsonl_path = out_dir / "corpus.jsonl"
     bibliography_path = out_dir / "bibliography.json"
     manifest_path = out_dir / "manifest.json"
+    routing_path = out_dir / "routing.json"
+    flat_path = out_dir / "corpus.md"
     jsonl_path.write_bytes(corpus_bytes)
     bibliography_path.write_bytes(bibliography_bytes)
+    routing_path.write_bytes(routing_bytes)
+    flat_path.write_bytes(flat_bytes)
     manifest_path.write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 
     print(
         f"Wrote {display(jsonl_path)} ({len(all_chunks)} chunks), "
-        f"{display(bibliography_path)} ({len(bibliography)} entries) and "
-        f"{display(manifest_path)} ({len(docs)} documents)."
+        f"{display(bibliography_path)} ({len(bibliography)} entries), "
+        f"{display(manifest_path)} ({len(docs)} documents), "
+        f"{display(routing_path)} and {display(flat_path)}."
     )
     return 0
 

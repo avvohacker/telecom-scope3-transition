@@ -7,7 +7,11 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: []
 key_sources: [GSMA-MNZ-2026, GSMA-MNZ-2025, ITU-SUP57, OECD-NETWORKS]
 last_reviewed: 2026-12-03
-status: v0.4
+status: v0.5
+part: foundations
+order: 1
+summary: "Traces the telecom value chain from suppliers and network build to customers, showing where Scope 1, Scope 2 and each Scope 3 category sit."
+questions: ["Which parts of a telecom value chain generate the largest Scope 3 emissions?", "How do network operators, tower companies, equipment vendors and device makers differ?", "Why does the same activity appear in different categories for different companies?"]
 ---
 
 # The telecom value chain and where emissions sit

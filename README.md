@@ -4,7 +4,7 @@ LLM-ready research corpus for Scope 3 measurement methods and transition plans t
 
 ## Purpose
 
-This repository is a structured knowledge base of 27 documents, not a report. It is written to be read by people and retrieved by large language models (LLMs): every document is self-contained, uses one citation scheme, and carries machine-readable frontmatter.
+This repository is a structured knowledge base of 28 indexed documents and a supporting bibliography, not a report. It is written to be read by people and retrieved by large language models (LLMs): every document is self-contained, uses one citation scheme, and carries machine-readable frontmatter.
 
 It answers three practical questions:
 
@@ -14,7 +14,7 @@ It answers three practical questions:
 
 ## Human-readable site
 
-A static site is in [`docs/`](docs/index.html). It provides a summary of findings, the verification register, the estimate inventory, the method note, an index of the corpus and a client-side search by category, telecom segment and company with URL-addressable filters and a coverage matrix. The site is plain HTML, CSS and vanilla JavaScript; no build step is required.
+A static site is in [`docs/`](docs/index.html). It provides a summary of findings, the verification register, the estimate inventory, the method note, an index of the corpus, the machine-readable data contract, the gaps register, citation guidance, generated bibliography and glossary pages, and a client-side search by category, telecom segment and company with URL-addressable filters and a coverage matrix. The site is plain HTML, CSS and vanilla JavaScript; no build step is required.
 
 For GitHub Pages, set **Settings → Pages → Source** to **Deploy from a branch**, branch `main`, folder `/docs`. A root [`index.html`](index.html) redirects to `docs/` if the repository root is used instead.
 
@@ -51,8 +51,9 @@ For GitHub Pages, set **Settings → Pages → Source** to **Deploy from a branc
 | [Measurement workflow](corpus/19-measurement-workflow.md) | Annual inventory cycle, roles, controls and assurance | All |
 | [Calculation recipes](corpus/20-calculation-recipes.md) | Step-by-step formulas with worked, clearly labelled examples | 1-7, 11, 15 |
 | [Enablement and avoided emissions](corpus/21-enablement-avoided-emissions.md) | Enabling effects, baselines, rebound and separate reporting | Outside the inventory |
-| [Data centres and AI demand](corpus/22-data-centres-ai-demand.md) | Scope 3 boundary, PUE, embodied emissions, cloud allocation and AI reporting | 1-3, 11 |
-| [CSRD/ESRS (2026)](corpus/23-csrd-esrs-2026.md) | E1-6 targets, E1-8 gross emissions, value-chain cap, assurance and phase-in | 1-3, 11, 15 |
+| [CSRD/ESRS (2026)](corpus/22-csrd-esrs-2026.md) | E1-6 targets, E1-8 gross emissions, value-chain cap, assurance and phase-in | 1-3, 11, 15 |
+| [ESRS E1-1 transition plan](corpus/23-esrs-e1-1-transition-plan.md) | Transition plan disclosure: ambition, levers, capex, governance, locked-in emissions and progress | 1-3, 11, 15 |
+| [Data centres and AI demand](corpus/24-data-centres-ai-demand.md) | Scope 3 boundary, PUE, embodied emissions, cloud allocation and AI reporting | 1-3, 11 |
 | [Glossary](corpus/reference/glossary.md) | Terms and acronyms | - |
 | [Bibliography](corpus/reference/bibliography.md) | All 77 cited sources with identifiers and links | - |
 | [Verification register](corpus/reference/verification.md) | Corrections, verified figures and the estimate inventory | - |
@@ -60,9 +61,9 @@ For GitHub Pages, set **Settings → Pages → Source** to **Deploy from a branc
 
 ## Verification
 
-Version 0.4 checks the corpus's quantitative claims against primary sources and records the limits where a primary document could not be retrieved. The register is [`corpus/reference/verification.md`](corpus/reference/verification.md). It records:
+Version 0.5 checks the corpus's quantitative claims against primary sources and records the limits where a primary document could not be retrieved. The register is [`corpus/reference/verification.md`](corpus/reference/verification.md). It records:
 
-- thirteen corrections, each with the source and locator that justify it;
+- twenty-five corrections, each with the source and locator that justify it;
 - the verified figures, with the locator used in the text;
 - the numbers that remain modelled, derived, illustrative or rule-based, and why.
 
@@ -72,9 +73,10 @@ Every citation now carries a page, section, table, box or criterion locator. The
 
 The corpus is designed for retrieval-augmented generation (RAG). Three entry points work well:
 
-1. **Whole-corpus ingest.** Load `dist/corpus.jsonl`, one JSON object per section, with positional `chunk_id`, document metadata, heading path and estimated token count. Chunk ids are numbered in section order within each document (`DOC-ID#NN`). They are valid only for the commit that produced the export, because editing a document can renumber the sections after it. To retrieve an excerpt later, record the commit and the `chunk_id` together.
-2. **Document routing.** Give the model `index.md` first and let it select documents by question, then load only those files.
-3. **Question answering.** Retrieve the top chunks by embedding similarity, then require the model to cite source keys exactly as written, with a locator (for example `[GHGP-S3, §5.4]`). `dist/bibliography.json` resolves every key to its reference, publication year, bibliography section and URL, so a consumer that loads only the corpus does not need the repository.
+1. **Whole-corpus ingest.** Load `dist/corpus.jsonl`, one JSON object per chunk. Each document begins with a summary chunk. Every chunk carries a stable `doc_id`, a stable `section_id`, a compatibility `chunk_id`, a `content_sha256`, a structured `citations` array and the document's `summary` and `questions`. The positional `chunk_id` (`DOC-ID#NN`) can change when a section is inserted or removed; to retrieve an excerpt later, record the corpus version, the `doc_id` and the `section_id`, and optionally the content hash.
+2. **Document routing.** Load `dist/routing.json` and select a document from its summary and questions before loading the document's chunks. `index.md` remains the human-readable version of the same routing map.
+3. **Question answering.** Retrieve the top chunks by embedding similarity, then require the model to cite source keys exactly as written, with a locator (for example `[GHGP-S3, §5.4]`). The chunk's `citations` array separates the key from the locator, so a client does not have to parse the bracket. `dist/bibliography.json` resolves every key to its reference, publication year, bibliography section and URL, so a consumer that loads only the corpus does not need the repository.
+4. **Correction-aware answers.** Load `dist/corrections.json` before answering a question about a changed figure. The export records the original text, the correction, the release and the source locator, and it lets a client avoid repeating a superseded number.
 
 Recommended prompt constraint:
 
@@ -104,11 +106,15 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, ITU-SUP57, GSMA-MNZ-2026]
 last_reviewed: 2026-12-04
-status: v0.4
+status: v0.5
+part: categories
+order: 1
+summary: "Covers Category 1 purchased goods and services: network equipment, services, cloud, devices and the methods used to estimate their cradle-to-gate emissions."
+questions: ["What belongs in Category 1 for a telecom?", "How should purchased cloud and data-centre services be treated?", "When should a supplier-specific factor replace a spend-based estimate?"]
 ---
 ```
 
-`id` is unique and stable. `level` is one of `foundational`, `applied` or `reference`. `status` is `v0.4` for the verified release. The build script validates these fields and the citation keys.
+`id` is unique and stable within a release. `level` is one of `foundational`, `applied` or `reference`. `part` and `order` place the document in the editorial sequence. `summary` and `questions` give a retrieval system a document-level orientation before it loads any chunk. `status` is `v0.5` for this release. The build script validates these fields, the citation keys and the uniqueness of the editorial order. The v0.5 renumbering changed two identifiers; `dist/manifest.json` records the old-to-new map under `aliases` so a v0.4 client can migrate without guessing.
 
 ## Build and validate
 
@@ -119,7 +125,7 @@ python3 tools/build_corpus.py
 python3 tools/export_tables.py
 ```
 
-This validates frontmatter, citation keys, locators and bibliography coverage, then writes `dist/corpus.jsonl` (one JSON object per section), `dist/bibliography.json` (citation keys mapped to their references) and `dist/manifest.json` (document inventory). It fails if a bibliography entry is never cited or if the document, section or bibliography counts in `README.md`, `docs/index.html`, `docs/corpus.html`, `index.md`, `corpus/reference/bibliography.md` or `corpus/reference/verification.md` disagree with the corpus. In check mode it also compares `dist/corpus.jsonl`, `dist/bibliography.json` and `dist/manifest.json` with what a build would write, so a stale build fails; the manifest's `generated_at` timestamp records the build time and is not compared.
+This validates frontmatter, citation keys, locators, editorial order and bibliography coverage, then writes `dist/corpus.jsonl` (one JSON object per chunk), `dist/bibliography.json` (citation keys mapped to their references), `dist/manifest.json` (document inventory with checksums), `dist/routing.json` (document-level routing) and `dist/corpus.md` (the single-file corpus). It fails if a bibliography entry is never cited, if an editorial `part`/`order` pair is duplicated, or if the document, chunk or bibliography counts in `README.md`, `docs/index.html`, `docs/corpus.html`, `index.md`, `corpus/reference/bibliography.md` or `corpus/reference/verification.md` disagree with the corpus. In check mode it compares all five outputs with what a build would write, so a stale build fails; the manifest's `generated_at` timestamp records the build time and is not compared.
 
 The table exporter covers the 12 quantitative tables in the verification register (sections 3.1-3.8 and 4.1-4.4) and the eleven company data cards. The card tables are normalised into one 33-row table, one row per company and year, with `company`, `scope3_tco2e`, `scope3_share_pct`, `scope1_2_tco2e`, `total_tco2e`, `scope2_basis`, perimeter, method, source and page. Vodafone's values are converted from MtCO2e to tCO2e; the reported value remains in `reported_scope3`. The export contains 162 rows across 13 tables. It writes `dist/tables.csv`, one row per value or company-year observation, and `dist/tables.json`, nested by table. Both carry the year, perimeter, method, source and page fields; the CSV also keeps the original row as JSON in `cells_json`. `year` is the data year or target year stated in or for the row, or the table default; `year_basis` records whether that year is a data year (`data`), a target year (`target`), a rule or standard year (`rule`) or the table default (`default`). `source_year` is the publication year stated in the entry's `Published: YYYY.` line. When a row cites more than one source, it is the year of the first key, the primary reference for that row. `page` is blank when the source uses a section, table, box, criterion or worksheet instead of a printed page: the full reference remains in `locator`. For derived and illustrative rows, `source` is `derived` or `illustrative` and `locator` points to the corpus document. `tables.json` also has a top-level `scope` block listing the included tables and the excluded tables with the reason for each exclusion. `dist/tables.sha256` contains the SHA-256 checksums of the CSV, the JSON and the three source files. Verify them from the repository root with:
 
@@ -135,18 +141,24 @@ python3 tools/check_tables.py
 
 The check needs no third-party package. It validates every field against the schema, rejects any schema keyword the validator does not enforce, so a misspelt keyword cannot disable a rule silently, and then confirms that the CSV header, row order, row counts, per-row values and recorded SHA-256 checksum agree with the JSON.
 
-The site publishes a versioned snapshot of the seven export files under `docs/dist/v0.4/`, so a cited URL keeps working after a later corpus release. The snapshot is committed; a new version adds a new `docs/dist/vX.Y/` directory and leaves the old one in place. The Pages workflow checks that the current snapshot matches `dist/` byte for byte before deploying. It also extracts the export URLs from the JSON-LD block in `docs/corpus.html` and from `docs/llms.txt` and requires each list to equal the snapshot's file set, so a removed JSON-LD entry cannot hide behind a visible link. To refresh the v0.4 snapshot locally:
+The site publishes a versioned snapshot of twelve export files under `docs/dist/v0.5/`, so a cited URL keeps working after a later corpus release. The snapshot is committed; a new version adds a new `docs/dist/vX.Y/` directory and leaves the old one in place. The Pages workflow checks that the current snapshot's generated files match `dist/` byte for byte before deploying. It also extracts the export URLs from the JSON-LD block in `docs/corpus.html` and from `docs/llms.txt` and requires each list to equal the snapshot's file set, so a removed JSON-LD entry cannot hide behind a visible link. To refresh the v0.5 snapshot locally:
 
 ```bash
-mkdir -p docs/dist/v0.4
-cp dist/corpus.jsonl dist/bibliography.json dist/manifest.json dist/tables.csv dist/tables.json dist/tables.schema.json dist/tables.sha256 docs/dist/v0.4/
+python3 tools/build_corpus.py
+python3 tools/build_corrections.py
+python3 tools/export_tables.py
+python3 tools/build_reference_pages.py
+mkdir -p docs/dist/v0.5
+cp dist/corpus.jsonl dist/manifest.json dist/routing.json dist/bibliography.json dist/corrections.json dist/corpus.md dist/tables.csv dist/tables.json dist/tables.schema.json dist/tables.sha256 dist/corpus.schema.json docs/dist/v0.5/
+cp dist/corpus.md docs/llms-full.txt
+cd docs/dist/v0.5 && find . -maxdepth 1 -type f ! -name checksums.sha256 -printf '%f\n' | sort | xargs sha256sum | sed 's#  #  docs/dist/v0.5/#' > checksums.sha256
 ```
 
-Use `--check` on both generators in continuous integration (CI) to validate without writing, then run the table check and the site export check. `tables.sha256` is deterministic, so a stale export or a changed source file fails the check. The workflow also compares the seven versioned files with `dist/`, so a snapshot that diverges from the build fails the run. `python3 tools/check_site_exports.py` parses the JSON-LD block and the Markdown links in `llms.txt`, compares each list with the files in `docs/dist/<version>/`, and fails on a missing, extra or duplicate entry.
+Use `--check` on the generators in continuous integration (CI) to validate without writing, then run the table check and the site export check. `tables.sha256` and `checksums.sha256` are deterministic, so a stale export or a changed source file fails the check. The workflow compares the eleven generated files with `dist/` byte for byte, checks `docs/llms-full.txt` against `dist/corpus.md`, and verifies the snapshot's own `checksums.sha256`; a snapshot that diverges from the build fails the run. `python3 tools/check_site_exports.py` parses the JSON-LD block and the Markdown links in `llms.txt`, compares each list with the files in `docs/dist/<version>/`, and fails on a missing, extra or duplicate entry.
 
 ## Status and limitations
 
-- Version `v0.4`, first assembled on 2026-12-03 and expanded on 2026-12-04; quantitative claims were verified against primary sources on both dates. v0.4 adds the CSRD/ESRS (2026) document, the E1-6/E1-8 crosswalk and the value-chain cap, assurance and phase-in guidance, and five company data cards for AT&T, Verizon, T-Mobile US, Cellnex and Equinix.
+- Version `v0.5`, first assembled on 2026-12-03 and expanded on 2026-12-04; quantitative claims were verified against primary sources on both dates. v0.4 added the CSRD/ESRS (2026) document, the E1-6/E1-8 crosswalk, the value-chain cap, assurance and phase-in guidance, and five company data cards. v0.5 adds the ESRS E1-1 transition plan document, the editorial renumbering (22 CSRD, 23 E1-1, 24 data centres), summaries and questions in every document, stable section identifiers and content hashes, structured citations, a routing table, a structured correction log, the Data/Gaps/Cite pages, generated bibliography and glossary pages, and a checksummed snapshot.
 - The corpus synthesises public standards and guidance. It is not audited, not legal advice and not a substitute for a verifier's opinion.
 - Sector data changes every year. Figures from the GSMA, DESNZ and SBTi are dated in the text; refresh them before using a number in a filing.
 - Coverage is global, with European and United Kingdom examples where disclosure rules are most developed.

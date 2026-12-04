@@ -7,7 +7,11 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [absolute contraction approach, sector pathway, supplier engagement]
 key_sources: [SBTI-CNZS, SBTI-CNZS-V2, SBTI-ICT, ITU-L1470, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.4
+status: v0.5
+part: targets-plans
+order: 1
+summary: "Explains the SBTi Corporate Net-Zero Standard, near-term and long-term targets, Scope 3 coverage and the changes introduced by V2."
+questions: ["When does a telecom need a Scope 3 target?", "How much of Scope 3 must a target cover?", "What changes under SBTi V2?"]
 ---
 
 # Target setting with the Science Based Targets initiative
@@ -60,6 +64,8 @@ For almost every telecom operator, Scope 3 is far above 40% of the total, so a S
 `[SBTI-CNZS-V2, pp. 9-10]`
 
 The 5% relevance threshold matters: a telecom operator will normally cover Categories 1, 2, 3 and 11. Categories 1 and 2 alone are 52% of Scope 3, and the four together exceed 70%. `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]` `[SBTI-CNZS-V2, §3.4, p. 10]` Categories 8 and 15 may also cross the threshold, depending on the business model.
+
+V2 also permits optional exclusions in specified Scope 3 categories, including Categories 3, 7, 8, 9, 10 and 14, but an exclusion is not automatic and is not a substitute for the 5% test. The company must disclose which categories it excluded and justify each exclusion; a category that is material under the 5% test still has to be covered. `[SBTI-CNZS-V2, §3.4, p. 10]`
 
 Do not assume that V2.0 is easier because long-term Scope 3 targets are optional. The relevance test can pull in categories that a company previously excluded, and the location-based Scope 2 rule removes the certificate shortcut.
 

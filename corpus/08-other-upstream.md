@@ -7,7 +7,11 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [activity-based, average-data, spend-based]
 key_sources: [GHGP-S3, ITU-SUP57, ITU-SUP64, NGMN-ESR, DESNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.4
+status: v0.5
+part: categories
+order: 4
+summary: "Covers Categories 4-8: upstream transport, waste, business travel, employee commuting and upstream leased assets, with telecom-specific boundary questions."
+questions: ["Which activities belong in Categories 4-8?", "How should network-sharing and leased sites be treated?", "When is a Category 8 emission also in Category 1 or 2?"]
 ---
 
 # Scope 3 Categories 4-8: other upstream categories

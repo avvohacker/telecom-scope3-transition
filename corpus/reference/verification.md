@@ -7,7 +7,11 @@ telecom_segments: [all]
 methods: []
 key_sources: []
 last_reviewed: 2026-12-04
-status: v0.4
+status: v0.5
+part: reference
+order: 3
+summary: "Records the verification status of figures, locators, corrections and residual estimates."
+questions: ["Which figures are verified?", "What remains estimated?", "What corrections have been applied?"]
 ---
 
 # Verification register
@@ -54,7 +58,26 @@ The corpus review date is 2026-12-04. Sources published after that date are outs
 | E-waste policy | 81 countries / 67 EPR / 25% collection cited to ITU-T L.1037 | Reattributed to the ITU-D policy report, second edition 2025. | ITU-EWASTE-2025, p. 2 |
 | JRC smartphone footprint | 77.2 kgCO2e, 76% materials and manufacturing, 11% use, cited to the JRC report | The JRC PDF returned HTTP 403. The figures are confirmed in the open-access article by the same authors; the citation now points to the article. | CORDELLA-2021, §3.1.1, Figure 2 |
 
-### 2.1 Bibliographic corrections
+### 2.1 Later corrections
+
+The table above records the v0.2 verification pass. The table below records the corrections made in v0.4 and v0.5, when the 2026 CSRD/ESRS package, the TPT framework wording and the SBTi V2 boundary were checked again.
+
+| Item | Original text | Correction | Source and locator |
+|---|---|---|---|
+| CSRD scope | Earlier company-size thresholds and start dates were presented as the current test | Omnibus I applies a cumulative test of more than EUR 450 million net turnover and more than 1,000 employees, for financial years beginning on or after 1 January 2027; Member States transpose by 19 March 2027 | CSRD-2026-470, Art. 2(4)(a), Art. 5(1)-(2), Art. 19a(1) |
+| ESRS numbering | E1-6 treated as the gross Scope 1, 2 and 3 inventory | In the 2026 ESRS, E1-6 is climate targets and E1-8 is the gross inventory; old templates need a crosswalk, not a find-and-replace | ESRS-2026-1563, ESRS E1-6, para. 23; ESRS E1-8, para. 29 |
+| E1-6 intensity targets | Absolute targets described as the only permitted form | Absolute gross targets are required; an intensity target must disclose the associated absolute values, except for qualifying financial-institution Category 15 targets | ESRS-2026-1563, ESRS E1-6, para. 24(a); AR 13 |
+| E1-6 target coverage | Target boundary assumed to equal the inventory boundary | Where the target boundary differs, the undertaking discloses the percentage of Scopes 1, 2 and 3 covered and the GHGs covered | ESRS-2026-1563, ESRS E1-6, para. 24(b); AR 16 |
+| E1-8 Scope 3 screening | The 15 GHG Protocol categories described as the only permitted screen | The screen may use the 15 GHG Protocol categories or the categories in EN ISO 14064-1; the criteria and data sources are documented | ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d) |
+| E1-8 global warming potentials | Only the latest IPCC factors described as permitted | The most recent IPCC 100-year values are the default; older factors may be used where more suitable, with the basis explained | ESRS-2026-1563, ESRS E1-8, AR 20 |
+| E1-8 disaggregation | Consolidated and excluded emissions not separated | Scope 1 and Scope 2 are disaggregated between the consolidated accounting group and emissions excluded from it | ESRS-2026-1563, ESRS E1-8, para. 30(c) |
+| Value-chain cap | A reporter could send the full ESRS questionnaire to any supplier | A protected undertaking may be asked only for the Annex II datapoints; the full voluntary standard is broader than the cap | ESRS-VC-2026-1560, Art. 1(1), Art. 3(2), Annex II |
+| Assurance | A path to reasonable assurance was still described as available | The statutory level is limited assurance only; the Commission's standards are due by 1 July 2027 | CSRD-2026-470, Art. 2(12)(a), Art. 34(1)(aa); recitals 4-5 |
+| FY2026 routes | The 2026 ESRS described as available for all earlier reports | A FY2026 reporter within the 2023 ESRS scope chooses one of three Article 2 routes and states which one; the 2026 set is mandatory from FY2027 | ESRS-2026-1563, Art. 1, Art. 2(1)-(2) |
+| TPT principles | Five principles and 19 sub-elements | Three guiding principles (ambition, action, accountability), five elements and 19 sub-elements | TPT, pp. 15-16, 21 |
+| SBTi V2 exclusions | The 5% test presented as the only boundary rule | V2 also permits optional exclusions in specified categories, including 3, 7, 8, 9, 10 and 14, with disclosure and justification; an exclusion is not automatic | SBTI-CNZS-V2, §3.4, p. 10 |
+
+### 2.2 Bibliographic corrections
 
 - `ITU-L1420` was dated 2021 in the bibliography. The current edition is ITU-T L.1420 (02/2012), approved on 6 February 2012; the entry and the citation in Document 19 now use that edition.
 - Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 77 entries, all cited.
@@ -142,7 +165,7 @@ The corpus review date is 2026-12-04. Sources published after that date are outs
 | L.1024 modem reuse | about 10-20 MtCO2e per year | ITU-L1024, Tables 29-30 | M |
 | E-waste legislation | 81 countries; 67 with EPR | ITU-EWASTE-2025, p. 2 | V |
 | E-waste collection | up to 25% where rules are enforced; negligible without legislation | ITU-EWASTE-2025, p. 2 | V |
-| TPT principles | five principles and 19 sub-elements | TPT, pp. 15-16, 21 | R |
+| TPT framework | three guiding principles, five elements and 19 sub-elements | TPT, pp. 15-16, 21 | R |
 | IFRS S2 transition plan | paragraph 14(a)(iv) | IFRS-S2, para. 14(a)(iv), p. 11 | R |
 | OECD network footprint | 57% devices, 26% networks, 16% data centres; France 79/16/5 | OECD-NETWORKS, p. 17 | M |
 | France digital footprint, 2022 | 29.5 MtCO2e, 4.4% of the national carbon footprint; 50% devices, 46% data centres, 4% networks | ADEME-ARCEP, p. 4 | M |

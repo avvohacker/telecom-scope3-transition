@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Search · Scope 3 in Telecommunications</title>
   <meta name="description" content="Shareable client-side search of the Scope 3 corpus chunks by category, telecom segment and company, with a coverage matrix.">
+  <link rel="canonical" href="https://avvohacker.github.io/telecom-scope3-transition/search.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Search · Scope 3 in Telecommunications">
+  <meta property="og:description" content="Shareable client-side search of the Scope 3 corpus chunks by category, telecom segment and company, with a coverage matrix.">
+  <meta property="og:url" content="https://avvohacker.github.io/telecom-scope3-transition/search.html">
+  <meta name="twitter:card" content="summary">
   <link rel="stylesheet" href="assets/style.css?v=20261204b">
   <script src="assets/search.js?v=20261204f" defer></script>
 </head>
@@ -17,13 +23,15 @@
       <a href="estimates.html">Estimates</a>
       <a href="method.html">Method</a>
       <a href="corpus.html">Corpus</a>
+      <a href="data.html">Data</a>
+      <a href="gaps.html">Gaps</a>
       <a href="search.html" aria-current="page">Search</a>
       <a href="about.html">About</a>
     </nav>
   </header>
 
   <main class="page-wide">
-    <p class="kicker">Search · Version 0.4</p>
+    <p class="kicker">Search · Version 0.5</p>
     <h1>Search the corpus</h1>
     <p class="lede">Filter the retrieval chunks by Scope 3 category, telecom segment and company. Each result gives the heading, tags and a short excerpt, with a link to the canonical Markdown on GitHub. The active filters are kept in the URL, so a view can be bookmarked or shared.</p>
 
@@ -76,7 +84,7 @@
         <div class="search-actions">
           <button class="button" type="submit">Search</button>
           <button class="button secondary" id="reset-search" type="button">Reset</button>
-          <p class="small search-status" id="search-status" role="status">Loading the v0.4 snapshot…</p>
+          <p class="small search-status" id="search-status" role="status">Loading the v0.5 snapshot…</p>
         </div>
       </form>
       <p class="small">The address bar keeps the active filters; copy it to share this view.</p>
@@ -117,7 +125,7 @@
           <tbody></tbody>
         </table>
       </div>
-      <p class="small">Counts cover the full v0.4 snapshot, not the current result set. “None” covers chunks whose frontmatter has no Scope 3 category, including the glossary, the verification register and the enablement document. The All column counts only chunks tagged all segments; generic chunks with no category appear in the None row.</p>
+      <p class="small">Counts cover the full v0.5 snapshot, not the current result set. “None” covers chunks whose frontmatter has no Scope 3 category, including the glossary, the verification register and the enablement document. The All column counts only chunks tagged all segments; generic chunks with no category appear in the None row.</p>
 
       <h3>Company coverage</h3>
       <p class="small">A company tag is lexical: a chunk is tagged when its text names the company, or when it is that company’s section in the company data cards. Short names such as BT, TIM and Orange are matched case-sensitively. Select a company name to filter the results. Counts are search aids, not audited disclosures.</p>
@@ -133,7 +141,7 @@
     </section>
 
     <footer>
-      <p>Version 0.4 · 4 December 2026 · <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/LICENSE">All rights reserved</a>.</p>
+      <p>Version 0.5 · 4 December 2026 · <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/LICENSE">All rights reserved</a>.</p>
       <p><a href="corpus.html">Corpus index</a> · <a href="corpus.html#retrieval">Data exports</a> · <a href="method.html">Method</a></p>
     </footer>
   </main>

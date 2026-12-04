@@ -7,7 +7,11 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [counterfactual baseline, ITU-T L.1480, project accounting]
 key_sources: [ITU-L1480, GHGP-PRODUCT, GHGP-FAQ, BIESER-2024, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.4
+status: v0.5
+part: practice
+order: 3
+summary: "Explains enablement and avoided emissions, why they sit outside the Scope 3 inventory and how to report them without overclaiming."
+questions: ["What is the difference between avoided emissions and Scope 3 reductions?", "How should an enablement claim be constructed?", "Why are avoided emissions not netted against the inventory?"]
 ---
 
 # Enablement and avoided emissions: counting effects outside the inventory
