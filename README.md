@@ -133,14 +133,14 @@ python3 tools/check_tables.py
 
 The check needs no third-party package. It validates every field against the schema, rejects any schema keyword the validator does not enforce, so a misspelt keyword cannot disable a rule silently, and then confirms that the CSV header, row order, row counts, per-row values and recorded SHA-256 checksum agree with the JSON.
 
-The site publishes a versioned snapshot of the seven export files under `docs/dist/v0.2/`, so a cited URL keeps working after a later corpus release. The snapshot is committed; a new version adds a new `docs/dist/vX.Y/` directory and leaves the old one in place. The Pages workflow checks that the current snapshot matches `dist/` byte for byte before deploying. To refresh the v0.2 snapshot locally:
+The site publishes a versioned snapshot of the seven export files under `docs/dist/v0.2/`, so a cited URL keeps working after a later corpus release. The snapshot is committed; a new version adds a new `docs/dist/vX.Y/` directory and leaves the old one in place. The Pages workflow checks that the current snapshot matches `dist/` byte for byte before deploying. It also extracts the export URLs from the JSON-LD block in `docs/corpus.html` and from `docs/llms.txt` and requires each list to equal the snapshot's file set, so a removed JSON-LD entry cannot hide behind a visible link. To refresh the v0.2 snapshot locally:
 
 ```bash
 mkdir -p docs/dist/v0.2
 cp dist/corpus.jsonl dist/bibliography.json dist/manifest.json dist/tables.csv dist/tables.json dist/tables.schema.json dist/tables.sha256 docs/dist/v0.2/
 ```
 
-Use `--check` on both generators in continuous integration (CI) to validate without writing, then run the table check. `tables.sha256` is deterministic, so a stale export or a changed source file fails the check. The workflow also compares the seven versioned files with `dist/`, so a snapshot that diverges from the build fails the run.
+Use `--check` on both generators in continuous integration (CI) to validate without writing, then run the table check and the site export check. `tables.sha256` is deterministic, so a stale export or a changed source file fails the check. The workflow also compares the seven versioned files with `dist/`, so a snapshot that diverges from the build fails the run. `python3 tools/check_site_exports.py` parses the JSON-LD block and the Markdown links in `llms.txt`, compares each list with the files in `docs/dist/<version>/`, and fails on a missing, extra or duplicate entry.
 
 ## Status and limitations
 
