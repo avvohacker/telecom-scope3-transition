@@ -187,7 +187,7 @@ The corpus review date is 2026-12-04. Sources published after that date are outs
 |---|---|---|---|
 | CSRD scope threshold | more than EUR 450 million net turnover and more than 1,000 average employees; both must be exceeded | CSRD-2026-470, Art. 2(4)(a); Art. 19a(1) | R |
 | CSRD scope start | financial years beginning on or after 1 January 2027 | CSRD-2026-470, recital 31; Art. 5(2) | R |
-| ESRS (2026) application | mandatory from FY2027; optional for FY2026 with the version stated | ESRS-2026-1563, Art. 2 | R |
+| ESRS (2026) application | mandatory from FY2027; for FY2026, undertakings within the 2023 ESRS scope may choose the 2023 set with Quick Fix, the 2026 set, or 2023 with Quick Fix plus eight listed reliefs; route stated | ESRS-2026-1563, Art. 2 | R |
 | E1-6 subject | climate-related targets | ESRS-2026-1563, ESRS E1-6, para. 23 | R |
 | E1-8 subject | gross Scope 1, 2 and 3 GHG emissions | ESRS-2026-1563, ESRS E1-8, para. 29 | R |
 | Value-chain cap | protected undertaking at or below 1,000 employees; only Annex II datapoints of Regulation (EU) 2026/1560 | CSRD-2026-470, Art. 2(4)(b); Art. 19a(3); ESRS-VC-2026-1560, Art. 3(2) | R |

@@ -1,6 +1,6 @@
 {
   "corpus_version": "0.4",
-  "generated_at": "2026-12-04T16:18:28+00:00",
+  "generated_at": "2026-12-04T17:02:24+00:00",
   "document_count": 27,
   "chunk_count": 315,
   "bibliography_keys": 77,
@@ -361,7 +361,7 @@
         15
       ],
       "chunks": 13,
-      "words": 4182
+      "words": 4503
     },
     {
       "id": "S3-TEL-REF-01",
@@ -379,7 +379,7 @@
       "path": "corpus/reference/verification.md",
       "scope3_categories": [],
       "chunks": 21,
-      "words": 4608
+      "words": 4631
     },
     {
       "id": "S3-TEL-REF-04",

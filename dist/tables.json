@@ -3,7 +3,7 @@
   "schema_version": "1.2",
   "source": {
     "path": "corpus/reference/verification.md",
-    "sha256": "960ed3a24ac8be931122a240bf9c0d3b2984942e8dfd20309058d32fda2222cc"
+    "sha256": "055d6cd5fbc7f45af3d840f7fc5fb355f401a8600e0e5e57e0d9a55db2f15b6a"
   },
   "company_data_cards": {
     "path": "corpus/reference/company-data-cards.md",
@@ -15,7 +15,7 @@
   },
   "csv": {
     "path": "dist/tables.csv",
-    "sha256": "6ef85cdaf93d57c1251eaac1b54cd227a26b107be9ae78cedca0d1e575f9e373",
+    "sha256": "a24e3337138d24bb07336f028c9b6e9ea3ace7e258bc5f9e4466534bd4e516bb",
     "row_count": 162
   },
   "table_count": 13,
@@ -3164,7 +3164,7 @@
           "row_number": 3,
           "company": "",
           "item": "ESRS (2026) application",
-          "value": "mandatory from FY2027; optional for FY2026 with the version stated",
+          "value": "mandatory from FY2027; for FY2026, undertakings within the 2023 ESRS scope may choose the 2023 set with Quick Fix, the 2026 set, or 2023 with Quick Fix plus eight listed reliefs; route stated",
           "reported_scope3": "",
           "scope3_tco2e": null,
           "scope3_share_pct": null,
@@ -3185,7 +3185,7 @@
           "note": "",
           "cells": {
             "Figure or rule": "ESRS (2026) application",
-            "Value": "mandatory from FY2027; optional for FY2026 with the version stated",
+            "Value": "mandatory from FY2027; for FY2026, undertakings within the 2023 ESRS scope may choose the 2023 set with Quick Fix, the 2026 set, or 2023 with Quick Fix plus eight listed reliefs; route stated",
             "Locator": "ESRS-2026-1563, Art. 2",
             "Status": "R"
           }
