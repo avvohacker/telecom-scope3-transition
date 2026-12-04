@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Search · Scope 3 in Telecommunications</title>
-  <meta name="description" content="Client-side search of the Scope 3 corpus chunks by category, telecom segment and company, with a coverage matrix.">
+  <meta name="description" content="Shareable client-side search of the Scope 3 corpus chunks by category, telecom segment and company, with a coverage matrix.">
   <link rel="stylesheet" href="assets/style.css?v=20261204b">
-  <script src="assets/search.js?v=20261204d" defer></script>
+  <script src="assets/search.js?v=20261204f" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -25,7 +25,7 @@
   <main class="page-wide">
     <p class="kicker">Search · Version 0.4</p>
     <h1>Search the corpus</h1>
-    <p class="lede">Filter the retrieval chunks by Scope 3 category, telecom segment and company. Each result gives the heading, tags and a short excerpt, with a link to the canonical Markdown on GitHub.</p>
+    <p class="lede">Filter the retrieval chunks by Scope 3 category, telecom segment and company. Each result gives the heading, tags and a short excerpt, with a link to the canonical Markdown on GitHub. The active filters are kept in the URL, so a view can be bookmarked or shared.</p>
 
     <section aria-labelledby="search-heading">
       <h2 id="search-heading">Find a chunk</h2>
@@ -79,6 +79,7 @@
           <p class="small search-status" id="search-status" role="status">Loading the v0.4 snapshot…</p>
         </div>
       </form>
+      <p class="small">The address bar keeps the active filters; copy it to share this view.</p>
       <noscript>
         <p class="note">The search runs in the browser and needs JavaScript. The <a href="corpus.html">corpus index</a> and the <a href="corpus.html#retrieval">data exports</a> remain available without it.</p>
       </noscript>

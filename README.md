@@ -14,7 +14,7 @@ It answers three practical questions:
 
 ## Human-readable site
 
-A static site is in [`docs/`](docs/index.html). It provides a summary of findings, the verification register, the estimate inventory, the method note, an index of the corpus and a client-side search by category, telecom segment and company with a coverage matrix. The site is plain HTML, CSS and vanilla JavaScript; no build step is required.
+A static site is in [`docs/`](docs/index.html). It provides a summary of findings, the verification register, the estimate inventory, the method note, an index of the corpus and a client-side search by category, telecom segment and company with URL-addressable filters and a coverage matrix. The site is plain HTML, CSS and vanilla JavaScript; no build step is required.
 
 For GitHub Pages, set **Settings → Pages → Source** to **Deploy from a branch**, branch `main`, folder `/docs`. A root [`index.html`](index.html) redirects to `docs/` if the repository root is used instead.
 

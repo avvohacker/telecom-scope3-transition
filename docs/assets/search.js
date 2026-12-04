@@ -72,6 +72,16 @@
   }
   CATEGORY_ROWS.push('none');
 
+  const CATEGORY_PARAM_VALUES = new Set(CATEGORY_ROWS.map(String));
+  const SEGMENT_PARAM_VALUES = new Set([
+    'all',
+    ...SEGMENTS.map((segment) => segment.value),
+  ]);
+  const COMPANY_PARAM_VALUES = new Set([
+    'none',
+    ...COMPANIES.map((company) => company.name),
+  ]);
+
   const state = {
     chunks: [],
     documents: new Map(),
@@ -535,10 +545,66 @@
     elements.loadMore.hidden = state.filtered.length <= state.shown;
   }
 
+  function syncUrl() {
+    const url = new URL(window.location.href);
+    const params = url.searchParams;
+    const query = elements.query.value.trim();
+
+    if (query) {
+      params.set('q', query);
+    } else {
+      params.delete('q');
+    }
+
+    if (elements.category.value !== 'any') {
+      params.set('category', elements.category.value);
+    } else {
+      params.delete('category');
+    }
+
+    if (elements.segment.value !== 'any') {
+      params.set('segment', elements.segment.value);
+    } else {
+      params.delete('segment');
+    }
+
+    if (elements.company.value !== 'any') {
+      params.set('company', elements.company.value);
+    } else {
+      params.delete('company');
+    }
+
+    url.search = params.toString();
+    try {
+      window.history.replaceState(null, '', url.toString());
+    } catch (error) {
+      // The page still works when the hosting environment disallows history.
+    }
+  }
+
+  function restoreFromUrl() {
+    const params = new URLSearchParams(window.location.search);
+    const query = params.get('q');
+    const category = params.get('category');
+    const segment = params.get('segment');
+    const company = params.get('company');
+
+    elements.query.value = query || '';
+    elements.category.value =
+      category && CATEGORY_PARAM_VALUES.has(category) ? category : 'any';
+    elements.segment.value =
+      segment && SEGMENT_PARAM_VALUES.has(segment) ? segment : 'any';
+    elements.company.value =
+      company && COMPANY_PARAM_VALUES.has(company) ? company : 'any';
+
+    syncUrl();
+  }
+
   function resetFilters(focusQuery) {
     elements.form.reset();
     state.shown = PAGE_SIZE;
     render();
+    syncUrl();
     if (focusQuery) {
       elements.query.focus();
     }
@@ -553,12 +619,14 @@
       event.preventDefault();
       state.shown = PAGE_SIZE;
       render();
+      syncUrl();
       elements.query.blur();
     });
 
     elements.form.addEventListener('input', () => {
       state.shown = PAGE_SIZE;
       render();
+      syncUrl();
     });
 
     elements.reset.addEventListener('click', () => resetFilters(true));
@@ -585,6 +653,7 @@
       elements.segment.value = button.dataset.segment;
       state.shown = PAGE_SIZE;
       render();
+      syncUrl();
       scrollToResults();
     });
 
@@ -599,6 +668,7 @@
       elements.company.value = button.dataset.company;
       state.shown = PAGE_SIZE;
       render();
+      syncUrl();
       scrollToResults();
     });
   }
@@ -637,7 +707,6 @@
           left.chunk_id.localeCompare(right.chunk_id)
       );
 
-      buildSelectOptions();
       elements.status.textContent = `${state.chunks.length} chunks loaded from the v0.4 snapshot.`;
       renderCoverageMatrix();
       renderCompanyCoverage();
@@ -672,6 +741,8 @@
     elements.companyTable = byId('company-coverage');
     elements.resultsHeading = byId('results-heading');
 
+    buildSelectOptions();
+    restoreFromUrl();
     bindEvents();
     load();
   }
