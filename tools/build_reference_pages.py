@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 BIBLIOGRAPHY = ROOT / "dist" / "bibliography.json"
 GLOSSARY = ROOT / "corpus" / "reference" / "glossary.md"
-VERSION = "0.5"
+VERSION = "0.6"
 SITE = "https://avvohacker.github.io/telecom-scope3-transition"
 NAV = [
     ("findings.html", "Findings"),

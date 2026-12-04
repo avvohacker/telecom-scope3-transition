@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: []
 key_sources: [GSMA-MNZ-2026, GSMA-MNZ-2025, ITU-SUP57, OECD-NETWORKS]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: foundations
 order: 1
 summary: "Traces the telecom value chain from suppliers and network build to customers, showing where Scope 1, Scope 2 and each Scope 3 category sit."

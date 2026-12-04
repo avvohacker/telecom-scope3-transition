@@ -61,9 +61,9 @@ For GitHub Pages, set **Settings → Pages → Source** to **Deploy from a branc
 
 ## Verification
 
-Version 0.5 checks the corpus's quantitative claims against primary sources and records the limits where a primary document could not be retrieved. The register is [`corpus/reference/verification.md`](corpus/reference/verification.md). It records:
+Version 0.6 checks the corpus's quantitative claims against primary sources and records the limits where a primary document could not be retrieved. The register is [`corpus/reference/verification.md`](corpus/reference/verification.md). It records:
 
-- twenty-five corrections, each with the source and locator that justify it;
+- twenty-nine corrections, each with the source and locator that justify it;
 - the verified figures, with the locator used in the text;
 - the numbers that remain modelled, derived, illustrative or rule-based, and why.
 
@@ -106,7 +106,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, ITU-SUP57, GSMA-MNZ-2026]
 last_reviewed: 2026-12-04
-status: v0.5
+status: v0.6
 part: categories
 order: 1
 summary: "Covers Category 1 purchased goods and services: network equipment, services, cloud, devices and the methods used to estimate their cradle-to-gate emissions."
@@ -114,7 +114,7 @@ questions: ["What belongs in Category 1 for a telecom?", "How should purchased c
 ---
 ```
 
-`id` is unique and stable within a release. `level` is one of `foundational`, `applied` or `reference`. `part` and `order` place the document in the editorial sequence. `summary` and `questions` give a retrieval system a document-level orientation before it loads any chunk. `status` is `v0.5` for this release. The build script validates these fields, the citation keys and the uniqueness of the editorial order. The v0.5 renumbering changed two identifiers; `dist/manifest.json` records the old-to-new map under `aliases` so a v0.4 client can migrate without guessing.
+`id` is unique and stable within a release. `level` is one of `foundational`, `applied` or `reference`. `part` and `order` place the document in the editorial sequence. `summary` and `questions` give a retrieval system a document-level orientation before it loads any chunk. `status` is `v0.6` for this release. The build script validates these fields, the citation keys and the uniqueness of the editorial order. The v0.5 renumbering changed two identifiers; `dist/manifest.json` records the old-to-new map under `aliases` so a v0.4 client can migrate without guessing.
 
 ## Build and validate
 
@@ -137,28 +137,30 @@ sha256sum -c dist/tables.sha256
 
 ```bash
 python3 tools/check_tables.py
+python3 tools/validate_corpus_exports.py
+python3 tools/check_site_structure.py
 ```
 
-The check needs no third-party package. It validates every field against the schema, rejects any schema keyword the validator does not enforce, so a misspelt keyword cannot disable a rule silently, and then confirms that the CSV header, row order, row counts, per-row values and recorded SHA-256 checksum agree with the JSON.
+The checks need no third-party package. The table check validates every field against the schema, rejects any schema keyword the validator does not enforce, so a misspelt keyword cannot disable a rule silently, and then confirms that the CSV header, row order, row counts, per-row values and recorded SHA-256 checksum agree with the JSON. The corpus check applies the same standard-library validator to `corpus.jsonl`, `manifest.json`, `routing.json` and `bibliography.json` against the definitions in `dist/corpus.schema.json`, and checks the cross-export counts.
 
-The site publishes a versioned snapshot of twelve export files under `docs/dist/v0.5/`, so a cited URL keeps working after a later corpus release. The snapshot is committed; a new version adds a new `docs/dist/vX.Y/` directory and leaves the old one in place. The Pages workflow checks that the current snapshot's generated files match `dist/` byte for byte before deploying. It also extracts the export URLs from the JSON-LD block in `docs/corpus.html` and from `docs/llms.txt` and requires each list to equal the snapshot's file set, so a removed JSON-LD entry cannot hide behind a visible link. To refresh the v0.5 snapshot locally:
+The site publishes a versioned snapshot of twelve export files under `docs/dist/v0.6/`, so a cited URL keeps working after a later corpus release. The snapshot is committed; a new version adds a new `docs/dist/vX.Y/` directory and leaves the old one in place. The Pages workflow checks that the current snapshot's generated files match `dist/` byte for byte before deploying. It also extracts the export URLs from the JSON-LD block in `docs/corpus.html` and from `docs/llms.txt` and requires each list to equal the snapshot's file set, so a removed JSON-LD entry cannot hide behind a visible link. To refresh the v0.6 snapshot locally:
 
 ```bash
 python3 tools/build_corpus.py
 python3 tools/build_corrections.py
 python3 tools/export_tables.py
 python3 tools/build_reference_pages.py
-mkdir -p docs/dist/v0.5
-cp dist/corpus.jsonl dist/manifest.json dist/routing.json dist/bibliography.json dist/corrections.json dist/corpus.md dist/tables.csv dist/tables.json dist/tables.schema.json dist/tables.sha256 dist/corpus.schema.json docs/dist/v0.5/
+mkdir -p docs/dist/v0.6
+cp dist/corpus.jsonl dist/manifest.json dist/routing.json dist/bibliography.json dist/corrections.json dist/corpus.md dist/tables.csv dist/tables.json dist/tables.schema.json dist/tables.sha256 dist/corpus.schema.json docs/dist/v0.6/
 cp dist/corpus.md docs/llms-full.txt
-cd docs/dist/v0.5 && find . -maxdepth 1 -type f ! -name checksums.sha256 -printf '%f\n' | sort | xargs sha256sum | sed 's#  #  docs/dist/v0.5/#' > checksums.sha256
+cd docs/dist/v0.6 && find . -maxdepth 1 -type f ! -name checksums.sha256 -printf '%f\n' | sort | xargs sha256sum | sed 's#  #  docs/dist/v0.6/#' > checksums.sha256
 ```
 
-Use `--check` on the generators in continuous integration (CI) to validate without writing, then run the table check and the site export check. `tables.sha256` and `checksums.sha256` are deterministic, so a stale export or a changed source file fails the check. The workflow compares the eleven generated files with `dist/` byte for byte, checks `docs/llms-full.txt` against `dist/corpus.md`, and verifies the snapshot's own `checksums.sha256`; a snapshot that diverges from the build fails the run. `python3 tools/check_site_exports.py` parses the JSON-LD block and the Markdown links in `llms.txt`, compares each list with the files in `docs/dist/<version>/`, and fails on a missing, extra or duplicate entry.
+Use `--check` on the generators in continuous integration (CI) to validate without writing, then run the corpus-schema check, the table check, the site structure check and the site export check. `tables.sha256` and `checksums.sha256` are deterministic, so a stale export or a changed source file fails the check. The workflow compares the eleven generated files with `dist/` byte for byte, checks `docs/llms-full.txt` against `dist/corpus.md`, and verifies the snapshot's own `checksums.sha256`; a snapshot that diverges from the build fails the run. `python3 tools/validate_corpus_exports.py` validates `corpus.jsonl`, `manifest.json`, `routing.json` and `bibliography.json` against `dist/corpus.schema.json` with the standard-library validator, so the machine contract is enforced rather than merely described. `python3 tools/check_site_structure.py` parses every page under `docs/` and fails on a broken local link or `#fragment`, invalid JSON-LD, or a duplicate or empty HTML `id`. `python3 tools/check_site_exports.py` parses the JSON-LD block and the Markdown links in `llms.txt`, compares each list with the files in `docs/dist/<version>/`, and fails on a missing, extra or duplicate entry.
 
 ## Status and limitations
 
-- Version `v0.5`, first assembled on 2026-12-03 and expanded on 2026-12-04; quantitative claims were verified against primary sources on both dates. v0.4 added the CSRD/ESRS (2026) document, the E1-6/E1-8 crosswalk, the value-chain cap, assurance and phase-in guidance, and five company data cards. v0.5 adds the ESRS E1-1 transition plan document, the editorial renumbering (22 CSRD, 23 E1-1, 24 data centres), summaries and questions in every document, stable section identifiers and content hashes, structured citations, a routing table, a structured correction log, the Data/Gaps/Cite pages, generated bibliography and glossary pages, and a checksummed snapshot.
+- Version `v0.6`, assembled on 2026-12-04; the quantitative claims were checked against primary sources on 2026-12-03 and 2026-12-04. v0.4 added the CSRD/ESRS (2026) document, the E1-6/E1-8 crosswalk, the value-chain cap, assurance and phase-in guidance, and five company data cards. v0.5 added the ESRS E1-1 transition plan document, the editorial renumbering (22 CSRD, 23 E1-1, 24 data centres), summaries and questions in every document, stable section identifiers and content hashes, structured citations, a routing table, a structured correction log, the Data/Gaps/Cite pages, generated bibliography and glossary pages, and a checksummed v0.5 snapshot. v0.6 adds the independent E1-1 and IFRS S2 check, the expanded site visual layer, the site structure check and a separate v0.6 snapshot; the v0.5 snapshot remains in place.
 - The corpus synthesises public standards and guidance. It is not audited, not legal advice and not a substitute for a verifier's opinion.
 - Sector data changes every year. Figures from the GSMA, DESNZ and SBTi are dated in the text; refresh them before using a number in a filing.
 - Coverage is global, with European and United Kingdom examples where disclosure rules are most developed.

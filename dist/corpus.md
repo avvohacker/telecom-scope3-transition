@@ -1,6 +1,6 @@
 # Telecom Scope 3 Transition corpus
 
-Version 0.5. Generated from the individual Markdown documents in this repository. The frontmatter of each document is preserved so that a reader can recover its identifiers, boundary and source list.
+Version 0.6. Generated from the individual Markdown documents in this repository. The frontmatter of each document is preserved so that a reader can recover its identifiers, boundary and source list.
 
 All rights reserved. See LICENSE and docs/cite.html.
 
@@ -20,7 +20,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: []
 key_sources: [GSMA-MNZ-2026, GSMA-MNZ-2025, ITU-SUP57, OECD-NETWORKS]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: foundations
 order: 1
 summary: "Traces the telecom value chain from suppliers and network build to customers, showing where Scope 1, Scope 2 and each Scope 3 category sit."
@@ -126,7 +126,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: []
 key_sources: [GHGP-CORP, GHGP-S2, GHGP-S3, ITU-SUP57, ITU-SUP64, NGMN-ESR, CKH-GHG]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: foundations
 order: 2
 summary: "Sets the boundary decisions that precede every Scope 3 number: consolidation approach, scopes, leases, joint ventures, network sharing and the treatment of sold services."
@@ -232,7 +232,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: []
 key_sources: [GHGP-S3, GHGP-FAQ, ITU-SUP57, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: foundations
 order: 3
 summary: "Explains the 15 GHG Protocol Scope 3 categories and the telecom activities that typically fall into each, including where double counting can occur."
@@ -349,7 +349,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, GHGP-S3-GUIDE, GHGP-FAQ, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: foundations
 order: 4
 summary: "Explains screening, data quality, uncertainty and the evidence needed to choose between supplier-specific, average-data and spend-based methods."
@@ -479,7 +479,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [supplier-specific, average-data, spend-based]
 key_sources: [DESNZ-2026, IEA, GHGP-S2, GHGP-S3-GUIDE, GHGP-ICT]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: foundations
 order: 5
 summary: "Explains how to choose and match emission factors, including geography, technology, year, boundary and the difference between location- and market-based electricity factors."
@@ -616,7 +616,7 @@ telecom_segments: [mobile network operator, fixed network operator, MVNO, equipm
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, GHGP-S3-GUIDE, ITU-SUP57, GSMA-MNZ-2026, GHGP-ICT]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: categories
 order: 1
 summary: "Covers Category 1 purchased goods and services: network equipment, services, cloud, devices and the methods used to estimate their cradle-to-gate emissions."
@@ -784,7 +784,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, ITU-SUP57, GSMA-MNZ-2026, WORLD-BANK-GREENTEL]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: categories
 order: 2
 summary: "Covers Category 2 capital goods, including network equipment, buildings, data-centre hardware and the rule that emissions are counted in the year of acquisition."
@@ -917,7 +917,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [activity-based, supplier-specific]
 key_sources: [GHGP-S2, GHGP-S3, ITU-SUP57, DESNZ-2026, IEA]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: categories
 order: 3
 summary: "Covers Category 3 fuel- and energy-related activities: upstream fuel, transmission and distribution losses, and the parts that are easy to omit."
@@ -1042,7 +1042,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [activity-based, average-data, spend-based]
 key_sources: [GHGP-S3, ITU-SUP57, ITU-SUP64, NGMN-ESR, DESNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: categories
 order: 4
 summary: "Covers Categories 4-8: upstream transport, waste, business travel, employee commuting and upstream leased assets, with telecom-specific boundary questions."
@@ -1178,7 +1178,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [activity-based, average-data, spend-based]
 key_sources: [GHGP-S3, ITU-SUP57, ITU-SUP64, GSMA-CIRC, ITU-L1037]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: categories
 order: 5
 summary: "Covers Categories 9, 10, 12, 13 and 14: downstream transport, processing, end-of-life, leased assets and franchises, and why most telecoms report them as small or not relevant."
@@ -1303,7 +1303,7 @@ telecom_segments: [mobile network operator, fixed network operator, device OEM, 
 methods: [average use profile, supplier data, customer data]
 key_sources: [GHGP-S3, GHGP-ICT, ITU-SUP57, ECO-RATING, JRC-2020, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: categories
 order: 6
 summary: "Covers Category 11 use of sold products, including devices, customer premises equipment and the use-phase assumptions that drive the result."
@@ -1424,7 +1424,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [PCAF attribution, equity share, project finance]
 key_sources: [GHGP-S3, PCAF, GSMA-MNZ-2026, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: categories
 order: 7
 summary: "Covers Category 15 investments, including subsidiaries, joint ventures, associates and project finance, with the PCAF attribution method."
@@ -1533,7 +1533,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [metering, benchmarking, energy intensity metrics]
 key_sources: [GSMA-MNZ-2026, GSMAI-EE, ERICSSON-RAN, NGMN-ESR, ITU-L1390]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: levers
 order: 1
 summary: "Explains where network energy goes and how to measure efficiency, traffic, intensity and the difference between total and per-unit energy."
@@ -1637,7 +1637,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [location-based, market-based, contractual instruments]
 key_sources: [GHGP-S2, GHGP-S3, GSMA-MNZ-2026, SBTI-CNZS-V2, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: levers
 order: 2
 summary: "Explains location-based and market-based electricity accounting, renewable contracts, self-generation, guarantees of origin and the quality criteria for claims."
@@ -1758,7 +1758,7 @@ telecom_segments: [mobile network operator, fixed network operator, device OEM, 
 methods: [activity-based, take-back metrics, lifetime extension]
 key_sources: [GSMA-CIRC, ITU-L1024, ITU-EWASTE-2025, WORLD-BANK-GREENTEL, ECO-RATING]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: levers
 order: 3
 summary: "Covers circular economy levers: lifetime extension, refurbishment, reuse, take-back, e-waste and the Scope 3 categories they affect."
@@ -1881,7 +1881,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [supplier-specific, product carbon footprint, engagement targets]
 key_sources: [GHGP-S3, GHGP-S3-GUIDE, SBTI-CNZS, ITU-SUP57, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: levers
 order: 4
 summary: "Covers supplier engagement and procurement: segmentation, requests, product carbon footprints, targets and the limits of a supplier questionnaire."
@@ -2026,7 +2026,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [absolute contraction approach, sector pathway, supplier engagement]
 key_sources: [SBTI-CNZS, SBTI-CNZS-V2, SBTI-ICT, ITU-L1470, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: targets-plans
 order: 1
 summary: "Explains the SBTi Corporate Net-Zero Standard, near-term and long-term targets, Scope 3 coverage and the changes introduced by V2."
@@ -2158,7 +2158,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: []
 key_sources: [TPT, IFRS-S2, SBTI-CNZS, GSMA-MNZ-2026, ESRS-2026-1563]
 last_reviewed: 2026-12-04
-status: v0.5
+status: v0.6
 part: targets-plans
 order: 2
 summary: "Explains the difference between a target, a transition plan and a disclosure framework, and summarises the TPT principles and IFRS S2 requirements."
@@ -2274,7 +2274,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: []
 key_sources: [TPT, IFRS-S2, SBTI-CNZS, GSMA-MNZ-2026, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: targets-plans
 order: 3
 summary: "Explains the components of a deliverable transition plan: levers, capital expenditure, governance, milestones, adaptation and progress reporting."
@@ -2432,7 +2432,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, GHGP-S2, ITU-SUP57, SBTI-CNZS, TPT]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: practice
 order: 1
 summary: "Sets out the annual Scope 3 measurement cycle, from boundary review and data collection to calculation, review, assurance and restatement."
@@ -2603,7 +2603,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [activity-based, supplier-specific, average-data, spend-based]
 key_sources: [GHGP-S3, GHGP-S2, DESNZ-2026, ITU-SUP57, PCAF]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: practice
 order: 2
 summary: "Provides step-by-step calculation recipes for the main telecom Scope 3 categories, with formulas, inputs, examples and common errors."
@@ -2878,7 +2878,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [counterfactual baseline, ITU-T L.1480, project accounting]
 key_sources: [ITU-L1480, GHGP-PRODUCT, GHGP-FAQ, BIESER-2024, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: practice
 order: 3
 summary: "Explains enablement and avoided emissions, why they sit outside the Scope 3 inventory and how to report them without overclaiming."
@@ -3009,7 +3009,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [CSRD-2022-2464, CSRD-2026-470, ESRS-2023-2772, ESRS-2026-1563, ESRS-VC-2026-1560, GHGP-CORP, GHGP-S2, GHGP-S3]
 last_reviewed: 2026-12-04
-status: v0.5
+status: v0.6
 part: regulation
 order: 1
 summary: "Explains the 2026 CSRD/ESRS changes: scope, E1-6 targets, E1-8 inventory, value-chain cap, assurance and phase-in."
@@ -3216,10 +3216,10 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: []
 key_sources: [ESRS-2026-1563, TPT, IFRS-S2, SBTI-CNZS-V2, CSRD-2026-470]
 last_reviewed: 2026-12-04
-status: v0.5
+status: v0.6
 part: regulation
 order: 2
-summary: "ESRS E1-1 is the transition plan datapoint in the 2026 European Sustainability Reporting Standards. It asks for the plan's assumptions, levers, investment, governance, locked-in emissions and progress, and it requires an explicit statement when no plan exists. It is a disclosure requirement, not a prescription of one plan format."
+summary: "ESRS E1-1 is the transition plan datapoint in the 2026 European Sustainability Reporting Standards. It asks for the plan's assumptions, levers, investment, governance, locked-in emissions and progress; if no qualifying plan is in place, it requires a statement of that fact and whether and when a plan is expected. It is a disclosure requirement, not a prescription of one plan format."
 questions: ["Does ESRS E1-1 require every reporting company to have a transition plan?", "Which elements must an E1-1 disclosure contain?", "How does E1-1 connect to the E1-6 targets and the E1-8 inventory?", "What should a telecom disclose about capital expenditure in fossil-fuel activities?", "How do the TPT framework and IFRS S2 relate to E1-1?"]
 ---
 
@@ -3229,7 +3229,7 @@ questions: ["Does ESRS E1-1 require every reporting company to have a transition
 
 ESRS E1-1 is the climate transition plan datapoint in the European Sustainability Reporting Standards (ESRS) revised by Commission Delegated Regulation (EU) 2026/1563. It sits in the climate change standard, E1, alongside the climate targets in E1-6 and the gross emissions inventory in E1-8. It applies to an undertaking that is within the scope of the Corporate Sustainability Reporting Directive (CSRD), as amended by Directive (EU) 2026/470, and that reports under the 2026 ESRS `[CSRD-2026-470, Art. 19a]` `[ESRS-2026-1563, ESRS E1-1, paras. 11-13]`.
 
-E1-1 does not impose a single transition plan methodology. It requires a disclosure about the plan the undertaking uses, or an explanation of why it has none. The distinction matters: the ESRS tells a reporter what to make visible, while frameworks such as the Transition Plan Taskforce (TPT) Disclosure Framework and IFRS S2 describe how a credible plan can be organised and governed `[TPT, pp. 15-16, 21]` `[IFRS-S2, para. 14(a)(iv), p. 11]`.
+E1-1 does not impose a single transition plan methodology. It requires a disclosure about the plan the undertaking uses or, if it has none with the key features in paragraph 12(a), a statement of that fact and whether and when it expects to adopt one. The distinction matters: the ESRS tells a reporter what to make visible, while frameworks such as the Transition Plan Taskforce (TPT) Disclosure Framework and IFRS S2 describe how a credible plan can be organised and governed `[TPT, pp. 15-16, 21]` `[IFRS-S2, para. 14(a)(iv), p. 11]`.
 
 A plan that exists only in a sustainability report is weak evidence. E1-1 asks how the plan is connected to strategy, capital allocation and decision-making. A plan that exists only in a capital allocation model is also incomplete: it still needs the assumptions, dependencies and emissions consequences that a reader can test.
 
@@ -3239,12 +3239,12 @@ The 2026 E1-1 requirements can be read as a set of questions. The table groups t
 
 | Question | What E1-1 expects | Telecom evidence |
 |---|---|---|
-| Is there a plan? | Whether the undertaking has a transition plan; if it does not, that fact and when it expects to adopt one | Board decision, plan owner, adoption timetable |
+| Is there a plan? | Whether the undertaking has a transition plan; if it does not, that fact and whether and when it expects to adopt one | Board decision, plan owner, adoption timetable |
 | Is the plan ambitious enough? | Whether the plan and its targets are compatible with limiting global warming to 1.5°C; if not, why | Target method, scenario, sector pathway, residual emissions |
 | What will change? | Decarbonisation levers and key actions, including their expected contribution and timing | Network efficiency, renewable electricity, fleet electrification, circular equipment, supplier engagement |
 | Who pays? | Investment and funding needed to deliver the plan, including capital expenditure and operating expenditure | Capex plan, power purchase agreements, lease vs build, grant or subsidy assumptions |
 | What is locked in? | Significant locked-in greenhouse gas emissions from key assets and products | Legacy diesel generation, long-lived buildings, sold devices, network architectures |
-| What is exposed? | Capital expenditure in coal, oil and gas activities | Direct holdings, joint ventures, investments, and any enabling exposure that is material |
+| What fossil-fuel capex is reported? | CapEx invested during the reporting period in coal, oil and gas economic activities, if any | The reported amount, defined by the NACE (Nomenclature of Economic Activities) codes in footnote 23; not a generic exposure test |
 | What is assumed? | Key assumptions and dependencies, including external assumptions | Grid decarbonisation, supplier delivery, technology cost, regulation, customer demand |
 | Who decides? | Whether the plan was approved by the governing bodies and how it is governed | Board approval, committee oversight, executive incentives, audit trail |
 | Is it integrated? | How the plan is embedded in and aligned with overall strategy and financial planning | Strategy, budget, capex committee, risk register, remuneration |
@@ -3254,17 +3254,17 @@ The list is demanding because it connects four things that are often reported se
 
 ## No plan is a disclosure, not a pass
 
-E1-1 recognises that an undertaking may not yet have a transition plan. In that case, the undertaking states that it has no plan and explains when it expects to adopt one `[ESRS-2026-1563, ESRS E1-1, para. 13]`. This is not a loophole. It makes the absence visible, and it creates a dated commitment that readers and assurance providers can follow.
+E1-1 recognises that an undertaking may not yet have a transition plan. If it does not have a plan with the key features listed in paragraph 12(a), it must disclose that fact and indicate whether, and if so when, it expects to adopt one `[ESRS-2026-1563, ESRS E1-1, para. 13]`. This is not a loophole: it makes the absence visible. It is also not a requirement to set a date when the undertaking does not expect to adopt a plan; the disclosure then says so.
 
-The disclosure is also not a substitute for the climate targets. E1-6 requires the targets, including their boundary, base year and method; E1-1 describes the route to them `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`. A company that publishes a target without a plan has an E1-6 disclosure and an incomplete E1-1 disclosure. A company that publishes a plan without a target has an E1-1 narrative that cannot be tied to a measurable endpoint.
+The disclosure is also not a substitute for the climate targets. E1-6 requires the targets, including their boundary, base year and method; E1-1 describes the route to them `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`. A company that publishes a target without a plan can still comply with E1-1 by making the paragraph 13 statement; the plan itself is not mandatory. A company that publishes a plan without a target has an E1-1 narrative that cannot be tied to a measurable endpoint.
 
-For a group, the plan boundary should be explicit. If the plan covers the consolidated group but the target covers only some entities, or if the plan covers Scopes 1 and 2 but the largest exposure is Category 1, the reader needs to see the difference. The ESRS target disclosures already require coverage information where the target boundary differs from the inventory `[ESRS-2026-1563, ESRS E1-6, para. 24(b)]`; E1-1 should use the same perimeter.
+For a group, the plan boundary should be explicit. If the plan covers the consolidated group but the target covers only some entities, or if the plan covers Scopes 1 and 2 but the largest exposure is Category 1, the reader needs to see the difference. The ESRS target disclosures require coverage information where the target boundary differs from the inventory `[ESRS-2026-1563, ESRS E1-6, para. 24(b)]`, and AR 16 requires the target boundary to be consistent with E1-8 `[ESRS-2026-1563, ESRS E1-6, AR 16]`. An E1-1 plan that uses a different perimeter needs an explicit bridge.
 
 ## How E1-1 relates to TPT and IFRS S2
 
 The TPT framework is organised around three guiding principles and five elements. The principles are ambition, action and accountability. The five elements cover foundations, implementation strategy, engagement, metrics and targets, and governance `[TPT, pp. 15-16, 21]`. E1-1 overlaps with all five, but it is not a verbatim copy of the TPT template. A telecom can use the TPT structure to assemble the evidence and then map the relevant parts into E1-1.
 
-IFRS S2 requires a transition plan disclosure as part of climate-related strategy. Paragraph 14(a)(iv) asks for the plan, including the climate-related targets and the actions, or a statement that no plan exists `[IFRS-S2, para. 14(a)(iv), p. 11]`. The wording is shorter than E1-1, but the logic is the same: the plan is part of the strategy, not a separate sustainability annex.
+IFRS S2 requires disclosure of any climate-related transition plan the entity has, including key assumptions used and the dependencies on which the plan relies, as part of climate-related strategy `[IFRS-S2, para. 14(a)(iv), p. 11]`. The datapoint is conditional on a plan existing; it does not add the E1-1 absence statement. The adjacent strategy disclosures cover current and anticipated changes to the business model and how the entity plans to achieve its targets `[IFRS-S2, para. 14(a)(i), (v), p. 11]`. The wording is shorter than E1-1, but the logic is similar: the plan is part of the strategy, not a separate sustainability annex.
 
 | Framework | Main object | What it adds to an E1-1 answer |
 |---|---|---|
@@ -3285,7 +3285,7 @@ The three datapoints form a chain:
 
 A reconciliation table is the simplest way to make the chain visible. Each row should show the inventory line, the target coverage, the planned reduction, the main lever, the investment and the milestone. If a category is material in E1-8 but outside the target, the table should say so. If a target uses market-based Scope 2, the table should show both Scope 2 bases and explain which one the target uses.
 
-The accounting boundary is a common failure point. E1-8 defaults to financial control under the GHG Protocol Corporate Standard, unless the undertaking discloses another approach and applies it consistently `[ESRS-2026-1563, ESRS E1-8, AR 19]`. A transition plan that uses operational control, or that includes a joint venture outside the inventory boundary, will not reconcile without an explicit bridge. Tower leases, network-sharing agreements and data-centre contracts are the usual places where the bridge is missing.
+The accounting boundary is a common failure point. E1-8 defaults to financial control under the GHG Protocol Corporate Standard; an undertaking may instead use the equity-share or operational-control approach as defined in that standard `[ESRS-2026-1563, ESRS E1-8, AR 19]`. A transition plan that uses operational control, or that includes a joint venture outside the inventory boundary, will not reconcile without an explicit bridge. Tower leases, network-sharing agreements and data-centre contracts are the usual places where the bridge is missing.
 
 ## A telecom checklist
 
@@ -3293,7 +3293,7 @@ The accounting boundary is a common failure point. E1-8 defaults to financial co
 2. **State the ambition test.** Say whether the plan and its targets are compatible with 1.5°C. If they are not, explain the gap and the conditions under which the plan would become compatible.
 3. **Map the levers to the inventory.** For each material category, name the lever, the expected reduction, the timing and the evidence. Do not aggregate a portfolio of actions into a single percentage without a bridge.
 4. **Put money against the levers.** Show the capex and opex needed, the funding source and the assumptions. Distinguish committed spend from planned spend.
-5. **Disclose fossil-fuel capex.** Identify capital expenditure in coal, oil and gas activities, including through investments and joint ventures where material. Do not bury it in a generic “other” line.
+5. **Disclose fossil-fuel capex.** Report the CapEx amounts invested during the reporting period in coal, oil and gas economic activities, if the undertaking has them. The scope is defined by the NACE codes in footnote 23 to E1-1, not by a generic exposure test. Do not bury it in a generic “other” line.
 6. **Quantify or qualify locked-in emissions.** Identify the assets and products that could keep emitting beyond the target year, and explain how the plan addresses them.
 7. **Name the dependencies.** Grid decarbonisation, supplier delivery, technology cost, regulation and customer demand are assumptions, not certainties. State what happens if they fail.
 8. **Show governance.** State whether the governing bodies approved the plan and how progress is reviewed, challenged and corrected.
@@ -3322,12 +3322,16 @@ The example also shows why E1-1 is not a communications exercise. The four lever
 - **Treating E1-1 as optional because the plan is voluntary.** The plan may be voluntary; the disclosure is not, for an undertaking in scope.
 - **Answering with a narrative and no numbers.** The disclosure needs levers, investment, assumptions and progress, not only ambition.
 - **Claiming 1.5°C alignment without a method.** The statement must be supported by the target method and the scenario used.
-- **Omitting fossil-fuel capex.** Capital expenditure in coal, oil and gas activities is a specific datapoint, not a reputational footnote.
+- **Omitting fossil-fuel capex.** Capital expenditure invested in the period in coal, oil and gas economic activities is a specific datapoint where it exists, not a reputational footnote. The NACE scope in footnote 23 governs the answer.
 - **Ignoring locked-in emissions.** Long-lived assets and sold products can keep emissions going after the target year.
 - **Using a different boundary from E1-6 or E1-8.** A plan that cannot be reconciled with the inventory and the target is not auditable.
 - **Presenting a plan without governance.** Approval, oversight and incentives are part of the accountability test.
 - **Reporting progress only as a percentage.** Show the baseline, the absolute reduction and the milestones behind it.
 - **Assuming the plan is static.** A plan is a living document; E1-1 should say when it is reviewed and how it is updated.
+
+## Source check
+
+This document was checked against Commission Delegated Regulation (EU) 2026/1563, ESRS E1-1 paragraphs 11-13 and Application Requirements (AR) 1-5; ESRS E1-6 paragraphs 23-24 and AR 16; ESRS E1-8 paragraphs 29-31 and AR 19; and IFRS S2 paragraph 14(a)(i)-(v). Two distinctions drive the wording. First, paragraph 12(b) is a separate datapoint on CapEx invested during the reporting period in coal, oil and gas economic activities, defined by footnote 23's NACE codes; it is not the forward-looking investment and funding disclosure in paragraph 12(a) and AR 2(c). Second, IFRS S2 14(a)(iv) requires disclosure of any plan the entity has, not a statement that it has none. The absence statement and its timing are an ESRS E1-1 requirement, not an IFRS S2 one.
 
 ## Related documents
 
@@ -3352,7 +3356,7 @@ telecom_segments: [mobile network operator, fixed network operator, data centre 
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, GHGP-ICT, ITU-SUP57, IEA-ENERGY-AI, IEA-KEY-AI-2026, EU-DC-2024, ISO-IEC-30134-2, ESRS-2026-1563]
 last_reviewed: 2026-12-04
-status: v0.5
+status: v0.6
 part: deep-dives
 order: 1
 summary: "Covers data centres and AI demand: boundary, PUE, embodied emissions, cloud allocation and disclosure."
@@ -3485,7 +3489,7 @@ telecom_segments: [all]
 methods: []
 key_sources: [GHGP-CORP, GHGP-S3, GHGP-S2, SBTI-CNZS, TPT]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: reference
 order: 1
 summary: "Defines the acronyms and technical terms used across the corpus, with links to the source standards."
@@ -3596,7 +3600,7 @@ telecom_segments: [all]
 methods: []
 key_sources: []
 last_reviewed: 2026-12-04
-status: v0.5
+status: v0.6
 part: reference
 order: 3
 summary: "Records the verification status of figures, locators, corrections and residual estimates."
@@ -3649,7 +3653,7 @@ The corpus review date is 2026-12-04. Sources published after that date are outs
 
 ### 2.1 Later corrections
 
-The table above records the v0.2 verification pass. The table below records the corrections made in v0.4 and v0.5, when the 2026 CSRD/ESRS package, the TPT framework wording and the SBTi V2 boundary were checked again.
+The table above records the v0.2 verification pass. The table below records the corrections made in v0.4 and v0.5, when the 2026 CSRD/ESRS package, the TPT framework wording and the SBTi V2 boundary were checked again, and the independent E1-1 check against the Official Journal text.
 
 | Item | Original text | Correction | Source and locator |
 |---|---|---|---|
@@ -3665,6 +3669,10 @@ The table above records the v0.2 verification pass. The table below records the 
 | FY2026 routes | The 2026 ESRS described as available for all earlier reports | A FY2026 reporter within the 2023 ESRS scope chooses one of three Article 2 routes and states which one; the 2026 set is mandatory from FY2027 | ESRS-2026-1563, Art. 1, Art. 2(1)-(2) |
 | TPT principles | Five principles and 19 sub-elements | Three guiding principles (ambition, action, accountability), five elements and 19 sub-elements | TPT, pp. 15-16, 21 |
 | SBTi V2 exclusions | The 5% test presented as the only boundary rule | V2 also permits optional exclusions in specified categories, including 3, 7, 8, 9, 10 and 14, with disclosure and justification; an exclusion is not automatic | SBTI-CNZS-V2, §3.4, p. 10 |
+| E1-1 absence of a plan | An undertaking without a plan “states that it has no plan and explains when it expects to adopt one” | Paragraph 13 requires the undertaking to disclose the fact and indicate whether, and if so when, it expects to adopt a plan; it does not require a date when no adoption is expected | ESRS-2026-1563, ESRS E1-1, para. 13 |
+| E1-1 fossil-fuel capex | Capital expenditure in coal, oil and gas activities, including through investments and joint ventures where material | Paragraph 12(b) requires the CapEx amounts invested during the reporting period in coal, oil and gas economic activities, if the undertaking has them; footnote 23 defines the activity scope by NACE codes | ESRS-2026-1563, ESRS E1-1, para. 12(b), fn. 23 |
+| E1-1 without a target | A company with a target but no plan described as having an incomplete E1-1 disclosure | A company without a qualifying plan can comply with E1-1 through the paragraph 13 statement; a transition plan is not mandatory | ESRS-2026-1563, ESRS E1-1, paras. 12(a), 13 |
+| IFRS S2 transition plan | IFRS S2 14(a)(iv) described as requiring targets and actions, or a statement that no plan exists | Paragraph 14(a)(iv) requires disclosure of any plan the entity has, including key assumptions and dependencies; it does not require a statement of absence, and the adjacent subparagraphs cover targets and actions | IFRS-S2, para. 14(a)(ii)-(v), p. 11 |
 
 ### 2.2 Bibliographic corrections
 
@@ -3914,7 +3922,7 @@ telecom_segments: [mobile network operator, fixed network operator, converged op
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GSMA-MNZ-2026, DT-AR-2024, DT-AR-2025, VODAFONE-AR-2025, VODAFONE-ESG-2025, TELEFONICA-AR-2023, TELEFONICA-AR-2025, TELEFONICA-AENOR-2025, ORANGE-URD-2025, BT-AR-2025, BT-AR-2026, BT-ESG-2025, BT-CRP-2025, BT-SCOPE3-2025, BT-METHOD-2025, TIM-SR-2023, TIM-AR-2024, TIM-AR-2025, ESRS-2026-1563, ATT-2025, ATT-GHG-2025, VERIZON-2024, VERIZON-2025, TMOBILE-2025, CELLNEX-2024, CELLNEX-2025, EQUINIX-2025, EQUINIX-REPORT-2025]
 last_reviewed: 2026-12-04
-status: v0.5
+status: v0.6
 part: reference
 order: 4
 summary: "Provides company data cards for eleven telecom and digital infrastructure companies, with reported totals, category shares and source locators."

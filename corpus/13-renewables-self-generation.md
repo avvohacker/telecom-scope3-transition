@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [location-based, market-based, contractual instruments]
 key_sources: [GHGP-S2, GHGP-S3, GSMA-MNZ-2026, SBTI-CNZS-V2, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: levers
 order: 2
 summary: "Explains location-based and market-based electricity accounting, renewable contracts, self-generation, guarantees of origin and the quality criteria for claims."

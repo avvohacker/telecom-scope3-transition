@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, device OEM, 
 methods: [activity-based, take-back metrics, lifetime extension]
 key_sources: [GSMA-CIRC, ITU-L1024, ITU-EWASTE-2025, WORLD-BANK-GREENTEL, ECO-RATING]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: levers
 order: 3
 summary: "Covers circular economy levers: lifetime extension, refurbishment, reuse, take-back, e-waste and the Scope 3 categories they affect."

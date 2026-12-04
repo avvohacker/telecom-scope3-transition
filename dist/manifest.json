@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "corpus_version": "0.5",
-  "generated_at": "2026-12-04T17:44:16+00:00",
+  "corpus_version": "0.6",
+  "generated_at": "2026-12-04T18:38:15+00:00",
   "canonical_url": "https://avvohacker.github.io/telecom-scope3-transition/",
   "license": "All rights reserved.",
   "document_count": 28,
   "indexed_document_count": 28,
   "markdown_file_count": 29,
-  "chunk_count": 332,
+  "chunk_count": 333,
   "bibliography_keys": 77,
   "documents": [
     {
@@ -16,7 +16,7 @@
       "level": "foundational",
       "part": "foundations",
       "order": 1,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/00-telecom-value-chain.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/00-telecom-value-chain.md",
       "summary": "Traces the telecom value chain from suppliers and network build to customers, showing where Scope 1, Scope 2 and each Scope 3 category sit.",
@@ -53,7 +53,7 @@
       "chunks": 8,
       "words": 1272,
       "tokens_est": 1692,
-      "sha256": "28668a07f7e99887b1eecdcd4317707a80888919c8405effa84e5acec28635d8"
+      "sha256": "d1d2ab471a4e4ac69f7e1e405665a23636f3fe1732b23574f55859e284935e33"
     },
     {
       "id": "S3-TEL-01",
@@ -61,7 +61,7 @@
       "level": "foundational",
       "part": "foundations",
       "order": 2,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/01-scopes-boundaries-consolidation.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/01-scopes-boundaries-consolidation.md",
       "summary": "Sets the boundary decisions that precede every Scope 3 number: consolidation approach, scopes, leases, joint ventures, network sharing and the treatment of sold services.",
@@ -97,7 +97,7 @@
       "chunks": 8,
       "words": 1132,
       "tokens_est": 1506,
-      "sha256": "46a2e1e1ae08eff93cd80c2e620bc1473c8ad4cb273bfd41e0a2b6ec2f0bed81"
+      "sha256": "4b11368401d9d3fe0dcbd0413843ffb6145ce712da5efe7e56ca8c0cadd7f2b3"
     },
     {
       "id": "S3-TEL-02",
@@ -105,7 +105,7 @@
       "level": "foundational",
       "part": "foundations",
       "order": 3,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/02-scope3-categories.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/02-scope3-categories.md",
       "summary": "Explains the 15 GHG Protocol Scope 3 categories and the telecom activities that typically fall into each, including where double counting can occur.",
@@ -148,7 +148,7 @@
       "chunks": 10,
       "words": 1160,
       "tokens_est": 1543,
-      "sha256": "3616e0169ba6a9c30147170cab2eac720d53daf2de66c5903c2c5f7e0f75b30a"
+      "sha256": "e6d44072657be14ca0c8f70c6142e996b43be21bbc81a0bb69bdcec0c1bb3db7"
     },
     {
       "id": "S3-TEL-03",
@@ -156,7 +156,7 @@
       "level": "foundational",
       "part": "foundations",
       "order": 4,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/03-data-quality-uncertainty.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/03-data-quality-uncertainty.md",
       "summary": "Explains screening, data quality, uncertainty and the evidence needed to choose between supplier-specific, average-data and spend-based methods.",
@@ -195,7 +195,7 @@
       "chunks": 9,
       "words": 1029,
       "tokens_est": 1368,
-      "sha256": "2801b7442264795614a44612d939384a4d79a96690c034e0ca556e4b8658b810"
+      "sha256": "230b4423e8a478d99ddb2ee49e20dcb331aa3ac0698c683414e216b3690f5261"
     },
     {
       "id": "S3-TEL-04",
@@ -203,7 +203,7 @@
       "level": "foundational",
       "part": "foundations",
       "order": 5,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/04-emission-factors.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/04-emission-factors.md",
       "summary": "Explains how to choose and match emission factors, including geography, technology, year, boundary and the difference between location- and market-based electricity factors.",
@@ -244,7 +244,7 @@
       "chunks": 14,
       "words": 1099,
       "tokens_est": 1462,
-      "sha256": "641bc654d49c74e6dab679c9941eebdb4139465e34fa8e7f42b3f174b603f6af"
+      "sha256": "55f65a6922485c844cd4572f2ea83b597571c27d8b7326b3e7d474686a458a8f"
     },
     {
       "id": "S3-TEL-05",
@@ -252,7 +252,7 @@
       "level": "applied",
       "part": "categories",
       "order": 1,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/05-cat1-purchased-goods-services.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/05-cat1-purchased-goods-services.md",
       "summary": "Covers Category 1 purchased goods and services: network equipment, services, cloud, devices and the methods used to estimate their cradle-to-gate emissions.",
@@ -287,7 +287,7 @@
       "chunks": 15,
       "words": 1176,
       "tokens_est": 1565,
-      "sha256": "d8b54b075ab0e0c1749066e689e83cf719b922037f83d6515041e1e5fd9ac2e7"
+      "sha256": "ae3a79fd24822aacf7ae3ff0f33af013d81912afa522062f5793425021fa2a34"
     },
     {
       "id": "S3-TEL-06",
@@ -295,7 +295,7 @@
       "level": "applied",
       "part": "categories",
       "order": 2,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/06-cat2-capital-goods.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/06-cat2-capital-goods.md",
       "summary": "Covers Category 2 capital goods, including network equipment, buildings, data-centre hardware and the rule that emissions are counted in the year of acquisition.",
@@ -328,7 +328,7 @@
       "chunks": 14,
       "words": 1017,
       "tokens_est": 1353,
-      "sha256": "1466a3cf0c9938d188a8ee226d15f5335c03a026c2454466cd32338946230c88"
+      "sha256": "c3b253572dca3139be0e64ffe559ad5642f43c807f0d43528db097a13d904452"
     },
     {
       "id": "S3-TEL-07",
@@ -336,7 +336,7 @@
       "level": "applied",
       "part": "categories",
       "order": 3,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/07-cat3-fuel-energy-related.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/07-cat3-fuel-energy-related.md",
       "summary": "Covers Category 3 fuel- and energy-related activities: upstream fuel, transmission and distribution losses, and the parts that are easy to omit.",
@@ -368,7 +368,7 @@
       "chunks": 11,
       "words": 833,
       "tokens_est": 1107,
-      "sha256": "5613ab573c84babb4829fc0a2eede57c82a6b566d57c562e9953c1d0df3ced73"
+      "sha256": "391a84a90ec7c90bc22cdea13ba092ba77c4b0c44d74e58472a55d3795677c33"
     },
     {
       "id": "S3-TEL-08",
@@ -376,7 +376,7 @@
       "level": "applied",
       "part": "categories",
       "order": 4,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/08-other-upstream.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/08-other-upstream.md",
       "summary": "Covers Categories 4-8: upstream transport, waste, business travel, employee commuting and upstream leased assets, with telecom-specific boundary questions.",
@@ -414,7 +414,7 @@
       "chunks": 9,
       "words": 969,
       "tokens_est": 1287,
-      "sha256": "e819e687e1ace5df76586149d4840ff531643136ff9bbf9f00f0abd88325b35c"
+      "sha256": "b3f419fa5f839aa5e19883e42c6b9a0da35f1106c1e5177b8587bfe7eebe9756"
     },
     {
       "id": "S3-TEL-09",
@@ -422,7 +422,7 @@
       "level": "applied",
       "part": "categories",
       "order": 5,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/09-downstream-non-use.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/09-downstream-non-use.md",
       "summary": "Covers Categories 9, 10, 12, 13 and 14: downstream transport, processing, end-of-life, leased assets and franchises, and why most telecoms report them as small or not relevant.",
@@ -460,7 +460,7 @@
       "chunks": 8,
       "words": 886,
       "tokens_est": 1178,
-      "sha256": "0e60d17f67dc0581b3043236b5cc3cc50dc072b9adcaff8c6b7b1baa46186fcd"
+      "sha256": "11d365e994eef4a2966d5873da824f00d80760a0c3a3829765b73c69e060b252"
     },
     {
       "id": "S3-TEL-10",
@@ -468,7 +468,7 @@
       "level": "applied",
       "part": "categories",
       "order": 6,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/10-cat11-use-of-sold-products.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/10-cat11-use-of-sold-products.md",
       "summary": "Covers Category 11 use of sold products, including devices, customer premises equipment and the use-phase assumptions that drive the result.",
@@ -503,7 +503,7 @@
       "chunks": 13,
       "words": 1063,
       "tokens_est": 1413,
-      "sha256": "cb035fdf66ee55b50c1978830ffbbaa8952ec8f1165490b3b423167b5edcd341"
+      "sha256": "f5ec86ff109e7809e3d9d66988ccb8c87395b68a0906b9644f8275225e5a9775"
     },
     {
       "id": "S3-TEL-11",
@@ -511,7 +511,7 @@
       "level": "applied",
       "part": "categories",
       "order": 7,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/11-cat15-investments.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/11-cat15-investments.md",
       "summary": "Covers Category 15 investments, including subsidiaries, joint ventures, associates and project finance, with the PCAF attribution method.",
@@ -544,7 +544,7 @@
       "chunks": 9,
       "words": 730,
       "tokens_est": 972,
-      "sha256": "5873b4bd3827d59b50b2d4c619696de9f906fea9f1bd917e4eb216d2c50afe96"
+      "sha256": "7e7eefab1c0ff1db3cc6bb9b4424ea76f4331ffd5601927821ce10d595a1b93a"
     },
     {
       "id": "S3-TEL-12",
@@ -552,7 +552,7 @@
       "level": "applied",
       "part": "levers",
       "order": 1,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/12-network-energy-efficiency.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/12-network-energy-efficiency.md",
       "summary": "Explains where network energy goes and how to measure efficiency, traffic, intensity and the difference between total and per-unit energy.",
@@ -587,7 +587,7 @@
       "chunks": 9,
       "words": 860,
       "tokens_est": 1143,
-      "sha256": "3cbf8033fed00cce65d5418ca8fcb1abd7b887f901b36eb76242aaa8f721817c"
+      "sha256": "015039b2950498babd5185ac16e2e4e660eeb90310243e3acf78bae40923d668"
     },
     {
       "id": "S3-TEL-13",
@@ -595,7 +595,7 @@
       "level": "applied",
       "part": "levers",
       "order": 2,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/13-renewables-self-generation.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/13-renewables-self-generation.md",
       "summary": "Explains location-based and market-based electricity accounting, renewable contracts, self-generation, guarantees of origin and the quality criteria for claims.",
@@ -630,7 +630,7 @@
       "chunks": 15,
       "words": 1176,
       "tokens_est": 1564,
-      "sha256": "55f634211cfd8172f659213e54c29e1965813a7c5ae8339f3469c4a4e66ebc72"
+      "sha256": "e77d2ec83ae8d4096df0c6e50ccb8cfca9c445c3602346132e8f56e0965ea7ec"
     },
     {
       "id": "S3-TEL-14",
@@ -638,7 +638,7 @@
       "level": "applied",
       "part": "levers",
       "order": 3,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/14-circular-economy.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/14-circular-economy.md",
       "summary": "Covers circular economy levers: lifetime extension, refurbishment, reuse, take-back, e-waste and the Scope 3 categories they affect.",
@@ -675,7 +675,7 @@
       "chunks": 11,
       "words": 1077,
       "tokens_est": 1432,
-      "sha256": "346c5daaadcf9fb4203ac87c338114400edb898940215e20b24cf2b38a8bd9a2"
+      "sha256": "ddbf3de3ff165c018d513e383ea305480e50bf33b1d759782c2e930982fb2ba2"
     },
     {
       "id": "S3-TEL-15",
@@ -683,7 +683,7 @@
       "level": "applied",
       "part": "levers",
       "order": 4,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/15-supplier-engagement.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/15-supplier-engagement.md",
       "summary": "Covers supplier engagement and procurement: segmentation, requests, product carbon footprints, targets and the limits of a supplier questionnaire.",
@@ -717,7 +717,7 @@
       "chunks": 12,
       "words": 986,
       "tokens_est": 1310,
-      "sha256": "dd78806defd9adb1230fae8063dfd7bf006bfbb6bcda07801e2ece0c326eb9a0"
+      "sha256": "9e274cd3b2f628a91ed3bba6a2da3a21c81727dfac1735f27c2325117cef23aa"
     },
     {
       "id": "S3-TEL-16",
@@ -725,7 +725,7 @@
       "level": "applied",
       "part": "targets-plans",
       "order": 1,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/16-target-setting-sbti.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/16-target-setting-sbti.md",
       "summary": "Explains the SBTi Corporate Net-Zero Standard, near-term and long-term targets, Scope 3 coverage and the changes introduced by V2.",
@@ -763,7 +763,7 @@
       "chunks": 10,
       "words": 1268,
       "tokens_est": 1687,
-      "sha256": "18363e247982731cf11fccdc49263386a587edefd2f552ba5df355528419563a"
+      "sha256": "d937d1bf8819573da77f00f4cc8ead95d7657f8c9a48972dedb80f66884e43c4"
     },
     {
       "id": "S3-TEL-17",
@@ -771,7 +771,7 @@
       "level": "applied",
       "part": "targets-plans",
       "order": 2,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/17-transition-plan-frameworks.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/17-transition-plan-frameworks.md",
       "summary": "Explains the difference between a target, a transition plan and a disclosure framework, and summarises the TPT principles and IFRS S2 requirements.",
@@ -805,7 +805,7 @@
       "chunks": 9,
       "words": 919,
       "tokens_est": 1223,
-      "sha256": "5271342958a1de0b1d3e36f687f29ccb897594d3256789a8c9ddfbf86212d01c"
+      "sha256": "3f8d0676a5deaa238b71872b37b90c13704b5678df59e3decf49a8aa6e03583f"
     },
     {
       "id": "S3-TEL-18",
@@ -813,7 +813,7 @@
       "level": "applied",
       "part": "targets-plans",
       "order": 3,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/18-transition-plan-components.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/18-transition-plan-components.md",
       "summary": "Explains the components of a deliverable transition plan: levers, capital expenditure, governance, milestones, adaptation and progress reporting.",
@@ -846,7 +846,7 @@
       "chunks": 12,
       "words": 1131,
       "tokens_est": 1503,
-      "sha256": "bbd04eac4f2e4bf2d53984765a87e7184d14a2098562bad97e20c2b0fe1fa1da"
+      "sha256": "20e915e11f6b498e9e9c34a70ebb89724f9825ac09a330b4fb1197655380e66d"
     },
     {
       "id": "S3-TEL-19",
@@ -854,7 +854,7 @@
       "level": "applied",
       "part": "practice",
       "order": 1,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/19-measurement-workflow.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/19-measurement-workflow.md",
       "summary": "Sets out the annual Scope 3 measurement cycle, from boundary review and data collection to calculation, review, assurance and restatement.",
@@ -903,7 +903,7 @@
       "chunks": 12,
       "words": 1143,
       "tokens_est": 1520,
-      "sha256": "85281003123e42d3993d179d4d1335cc638e0855aadb49de0167e296141862fa"
+      "sha256": "cc44a47b55e60a4cda3e56dbff602d55d346b61159e9311c00a871f3a30ba170"
     },
     {
       "id": "S3-TEL-20",
@@ -911,7 +911,7 @@
       "level": "applied",
       "part": "practice",
       "order": 2,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/20-calculation-recipes.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/20-calculation-recipes.md",
       "summary": "Provides step-by-step calculation recipes for the main telecom Scope 3 categories, with formulas, inputs, examples and common errors.",
@@ -956,7 +956,7 @@
       "chunks": 20,
       "words": 1161,
       "tokens_est": 1544,
-      "sha256": "740d868a3c9c22e4c930354135096386e8b660bdf83b2733917d06d65eeb7e1a"
+      "sha256": "8c35944617d8725be22f8afd13fbc863f04c00cf0ce844d62172ed1bc887edce"
     },
     {
       "id": "S3-TEL-21",
@@ -964,7 +964,7 @@
       "level": "applied",
       "part": "practice",
       "order": 3,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/21-enablement-avoided-emissions.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/21-enablement-avoided-emissions.md",
       "summary": "Explains enablement and avoided emissions, why they sit outside the Scope 3 inventory and how to report them without overclaiming.",
@@ -995,7 +995,7 @@
       "chunks": 11,
       "words": 921,
       "tokens_est": 1224,
-      "sha256": "df87b1417f0464d43a7b62554903ba62b05027d767fc19eee32b22d0827e62ed"
+      "sha256": "f00e644d8cc6c1dc459b9d9335f51a0433ed1d6d44aef5038cc31e9f73793c93"
     },
     {
       "id": "S3-TEL-22",
@@ -1003,7 +1003,7 @@
       "level": "applied",
       "part": "regulation",
       "order": 1,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/22-csrd-esrs-2026.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/22-csrd-esrs-2026.md",
       "summary": "Explains the 2026 CSRD/ESRS changes: scope, E1-6 targets, E1-8 inventory, value-chain cap, assurance and phase-in.",
@@ -1047,7 +1047,7 @@
       "chunks": 13,
       "words": 4510,
       "tokens_est": 5999,
-      "sha256": "405cb7c3d90966cc8b41d25d817fa8e5aec14f58b55d0cfa6600a506e3738cc1"
+      "sha256": "7fcc01c434078a0ad6876047321e236d2ae2ab7cb260b013bbf7dcc99dd00905"
     },
     {
       "id": "S3-TEL-23",
@@ -1055,10 +1055,10 @@
       "level": "applied",
       "part": "regulation",
       "order": 2,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/23-esrs-e1-1-transition-plan.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/23-esrs-e1-1-transition-plan.md",
-      "summary": "ESRS E1-1 is the transition plan datapoint in the 2026 European Sustainability Reporting Standards. It asks for the plan's assumptions, levers, investment, governance, locked-in emissions and progress, and it requires an explicit statement when no plan exists. It is a disclosure requirement, not a prescription of one plan format.",
+      "summary": "ESRS E1-1 is the transition plan datapoint in the 2026 European Sustainability Reporting Standards. It asks for the plan's assumptions, levers, investment, governance, locked-in emissions and progress; if no qualifying plan is in place, it requires a statement of that fact and whether and when a plan is expected. It is a disclosure requirement, not a prescription of one plan format.",
       "questions": [
         "Does ESRS E1-1 require every reporting company to have a transition plan?",
         "Which elements must an E1-1 disclosure contain?",
@@ -1089,10 +1089,10 @@
         "CSRD-2026-470"
       ],
       "last_reviewed": "2026-12-04",
-      "chunks": 10,
-      "words": 2224,
-      "tokens_est": 2956,
-      "sha256": "7f0588efe8d6f3969cc973ee9ccc9e46d61c479d9567c16c69030df68f55fa92"
+      "chunks": 11,
+      "words": 2536,
+      "tokens_est": 3372,
+      "sha256": "5bb828201b42065633863fe8dd14bed86325a283e5096295e455f12c70f10299"
     },
     {
       "id": "S3-TEL-24",
@@ -1100,7 +1100,7 @@
       "level": "applied",
       "part": "deep-dives",
       "order": 1,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/24-data-centres-ai-demand.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/24-data-centres-ai-demand.md",
       "summary": "Covers data centres and AI demand: boundary, PUE, embodied emissions, cloud allocation and disclosure.",
@@ -1141,7 +1141,7 @@
       "chunks": 13,
       "words": 2342,
       "tokens_est": 3115,
-      "sha256": "d41764fbcab584bf6618df93f926e177501b4bc0e6cd6a70c467cfd61b8bc0ae"
+      "sha256": "5a88d02db5c82d52ffc2b257072ea07785c3d17c874eba97bd870380e661e2ae"
     },
     {
       "id": "S3-TEL-REF-01",
@@ -1149,7 +1149,7 @@
       "level": "reference",
       "part": "reference",
       "order": 1,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/reference/glossary.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/glossary.md",
       "summary": "Defines the acronyms and technical terms used across the corpus, with links to the source standards.",
@@ -1174,7 +1174,7 @@
       "chunks": 7,
       "words": 1177,
       "tokens_est": 1566,
-      "sha256": "9dd79339b3b5b0979a75718e94b473871b50e803c0495a43333fcde5906c554e"
+      "sha256": "5a00e1e10faf82633d9e63e915cb429ec1b77a13ec66ba8575b1f6539cae8ed3"
     },
     {
       "id": "S3-TEL-REF-03",
@@ -1182,7 +1182,7 @@
       "level": "reference",
       "part": "reference",
       "order": 3,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/reference/verification.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/verification.md",
       "summary": "Records the verification status of figures, locators, corrections and residual estimates.",
@@ -1199,9 +1199,9 @@
       "key_sources": [],
       "last_reviewed": "2026-12-04",
       "chunks": 23,
-      "words": 5233,
-      "tokens_est": 6959,
-      "sha256": "2f7351b1d2727c85880d7890215f67b1d7f7dea49cc395eaf668de7d598514eb"
+      "words": 5485,
+      "tokens_est": 7295,
+      "sha256": "56be37ad739370069ea08c15a9622c504caa2dc70f356403a4ffda2379b4e85e"
     },
     {
       "id": "S3-TEL-REF-04",
@@ -1209,7 +1209,7 @@
       "level": "reference",
       "part": "reference",
       "order": 4,
-      "status": "v0.5",
+      "status": "v0.6",
       "path": "corpus/reference/company-data-cards.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/company-data-cards.md",
       "summary": "Provides company data cards for eleven telecom and digital infrastructure companies, with reported totals, category shares and source locators.",
@@ -1281,7 +1281,7 @@
       "chunks": 17,
       "words": 6334,
       "tokens_est": 8424,
-      "sha256": "ef9d5fdc33caf4e442ac4bb99c5660bd759bfed988799bb73e07cb9cf607d66d"
+      "sha256": "807ae5141331327437c808c8afcbee7c2c7bdd164ed63a4af36a4f59bd6fd396"
     }
   ],
   "auxiliary": [
@@ -1291,7 +1291,7 @@
       "level": "reference",
       "part": "reference",
       "order": "2",
-      "status": "v0.5",
+      "status": "v0.6",
       "role": "bibliography",
       "indexed": false,
       "path": "corpus/reference/bibliography.md",

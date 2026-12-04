@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [PCAF attribution, equity share, project finance]
 key_sources: [GHGP-S3, PCAF, GSMA-MNZ-2026, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: categories
 order: 7
 summary: "Covers Category 15 investments, including subsidiaries, joint ventures, associates and project finance, with the PCAF attribution method."

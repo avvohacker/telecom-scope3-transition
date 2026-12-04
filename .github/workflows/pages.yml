@@ -24,6 +24,9 @@ jobs:
       - name: Validate corpus and published counts
         run: python3 tools/build_corpus.py --check
 
+      - name: Validate corpus exports against corpus.schema.json
+        run: python3 tools/validate_corpus_exports.py
+
       - name: Validate the correction log
         run: python3 tools/build_corrections.py --check
 
@@ -35,6 +38,9 @@ jobs:
 
       - name: Check generated reference pages
         run: python3 tools/build_reference_pages.py --check
+
+      - name: Check site links, JSON-LD and duplicate IDs
+        run: python3 tools/check_site_structure.py
 
       - name: Check the versioned site exports
         run: |

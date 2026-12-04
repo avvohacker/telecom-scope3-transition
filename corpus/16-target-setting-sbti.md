@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [absolute contraction approach, sector pathway, supplier engagement]
 key_sources: [SBTI-CNZS, SBTI-CNZS-V2, SBTI-ICT, ITU-L1470, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: targets-plans
 order: 1
 summary: "Explains the SBTi Corporate Net-Zero Standard, near-term and long-term targets, Scope 3 coverage and the changes introduced by V2."

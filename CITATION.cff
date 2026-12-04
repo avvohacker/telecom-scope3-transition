@@ -8,7 +8,7 @@ authors:
     alias: "avvohacker"
     website: "https://github.com/avvohacker"
 date-released: "2026-12-04"
-version: "0.5"
+version: "0.6"
 url: "https://avvohacker.github.io/telecom-scope3-transition/"
 repository-code: "https://github.com/avvohacker/telecom-scope3-transition"
 license: "LicenseRef-AllRightsReserved"

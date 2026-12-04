@@ -7,7 +7,7 @@ telecom_segments: [all]
 methods: []
 key_sources: [GHGP-CORP, GHGP-S3, GHGP-S2, SBTI-CNZS, TPT]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: reference
 order: 1
 summary: "Defines the acronyms and technical terms used across the corpus, with links to the source standards."

@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, converged op
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GSMA-MNZ-2026, DT-AR-2024, DT-AR-2025, VODAFONE-AR-2025, VODAFONE-ESG-2025, TELEFONICA-AR-2023, TELEFONICA-AR-2025, TELEFONICA-AENOR-2025, ORANGE-URD-2025, BT-AR-2025, BT-AR-2026, BT-ESG-2025, BT-CRP-2025, BT-SCOPE3-2025, BT-METHOD-2025, TIM-SR-2023, TIM-AR-2024, TIM-AR-2025, ESRS-2026-1563, ATT-2025, ATT-GHG-2025, VERIZON-2024, VERIZON-2025, TMOBILE-2025, CELLNEX-2024, CELLNEX-2025, EQUINIX-2025, EQUINIX-REPORT-2025]
 last_reviewed: 2026-12-04
-status: v0.5
+status: v0.6
 part: reference
 order: 4
 summary: "Provides company data cards for eleven telecom and digital infrastructure companies, with reported totals, category shares and source locators."

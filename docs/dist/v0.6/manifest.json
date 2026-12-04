@@ -1,0 +1,1323 @@
+{
+  "schema_version": "1.0",
+  "corpus_version": "0.6",
+  "generated_at": "2026-12-04T18:38:15+00:00",
+  "canonical_url": "https://avvohacker.github.io/telecom-scope3-transition/",
+  "license": "All rights reserved.",
+  "document_count": 28,
+  "indexed_document_count": 28,
+  "markdown_file_count": 29,
+  "chunk_count": 333,
+  "bibliography_keys": 77,
+  "documents": [
+    {
+      "id": "S3-TEL-00",
+      "title": "The telecom value chain and where emissions sit",
+      "level": "foundational",
+      "part": "foundations",
+      "order": 1,
+      "status": "v0.6",
+      "path": "corpus/00-telecom-value-chain.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/00-telecom-value-chain.md",
+      "summary": "Traces the telecom value chain from suppliers and network build to customers, showing where Scope 1, Scope 2 and each Scope 3 category sit.",
+      "questions": [
+        "Which parts of a telecom value chain generate the largest Scope 3 emissions?",
+        "How do network operators, tower companies, equipment vendors and device makers differ?",
+        "Why does the same activity appear in different categories for different companies?"
+      ],
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        8,
+        11,
+        13,
+        15
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "tower company",
+        "equipment vendor",
+        "device OEM",
+        "MVNO"
+      ],
+      "methods": [],
+      "key_sources": [
+        "GSMA-MNZ-2026",
+        "GSMA-MNZ-2025",
+        "ITU-SUP57",
+        "OECD-NETWORKS"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 8,
+      "words": 1272,
+      "tokens_est": 1692,
+      "sha256": "d1d2ab471a4e4ac69f7e1e405665a23636f3fe1732b23574f55859e284935e33"
+    },
+    {
+      "id": "S3-TEL-01",
+      "title": "Scopes, boundaries and consolidation",
+      "level": "foundational",
+      "part": "foundations",
+      "order": 2,
+      "status": "v0.6",
+      "path": "corpus/01-scopes-boundaries-consolidation.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/01-scopes-boundaries-consolidation.md",
+      "summary": "Sets the boundary decisions that precede every Scope 3 number: consolidation approach, scopes, leases, joint ventures, network sharing and the treatment of sold services.",
+      "questions": [
+        "Which consolidation approach should a telecom use?",
+        "How should leases and network-sharing agreements be treated?",
+        "What changes when a tower company or data-centre operator is in the value chain?"
+      ],
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        8,
+        13,
+        15
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "tower company"
+      ],
+      "methods": [],
+      "key_sources": [
+        "GHGP-CORP",
+        "GHGP-S2",
+        "GHGP-S3",
+        "ITU-SUP57",
+        "ITU-SUP64",
+        "NGMN-ESR",
+        "CKH-GHG"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 8,
+      "words": 1132,
+      "tokens_est": 1506,
+      "sha256": "4b11368401d9d3fe0dcbd0413843ffb6145ce712da5efe7e56ca8c0cadd7f2b3"
+    },
+    {
+      "id": "S3-TEL-02",
+      "title": "The 15 Scope 3 categories and their telecom relevance",
+      "level": "foundational",
+      "part": "foundations",
+      "order": 3,
+      "status": "v0.6",
+      "path": "corpus/02-scope3-categories.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/02-scope3-categories.md",
+      "summary": "Explains the 15 GHG Protocol Scope 3 categories and the telecom activities that typically fall into each, including where double counting can occur.",
+      "questions": [
+        "Which Scope 3 categories matter most for a telecom?",
+        "How do the 15 categories differ from the three scopes?",
+        "When can one activity appear in more than one category?"
+      ],
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "equipment vendor",
+        "device OEM"
+      ],
+      "methods": [],
+      "key_sources": [
+        "GHGP-S3",
+        "GHGP-FAQ",
+        "ITU-SUP57",
+        "GSMA-MNZ-2026"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 10,
+      "words": 1160,
+      "tokens_est": 1543,
+      "sha256": "e6d44072657be14ca0c8f70c6142e996b43be21bbc81a0bb69bdcec0c1bb3db7"
+    },
+    {
+      "id": "S3-TEL-03",
+      "title": "Data quality, uncertainty and screening",
+      "level": "foundational",
+      "part": "foundations",
+      "order": 4,
+      "status": "v0.6",
+      "path": "corpus/03-data-quality-uncertainty.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/03-data-quality-uncertainty.md",
+      "summary": "Explains screening, data quality, uncertainty and the evidence needed to choose between supplier-specific, average-data and spend-based methods.",
+      "questions": [
+        "How should a telecom screen its Scope 3 inventory?",
+        "What makes emissions data good enough?",
+        "How should uncertainty be reported?"
+      ],
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        8,
+        11,
+        15
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "equipment vendor",
+        "device OEM"
+      ],
+      "methods": [
+        "supplier-specific",
+        "average-data",
+        "spend-based",
+        "hybrid"
+      ],
+      "key_sources": [
+        "GHGP-S3",
+        "GHGP-S3-GUIDE",
+        "GHGP-FAQ",
+        "ITU-SUP57"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 9,
+      "words": 1029,
+      "tokens_est": 1368,
+      "sha256": "230b4423e8a478d99ddb2ee49e20dcb331aa3ac0698c683414e216b3690f5261"
+    },
+    {
+      "id": "S3-TEL-04",
+      "title": "Emission factors: sources, matching and common errors",
+      "level": "foundational",
+      "part": "foundations",
+      "order": 5,
+      "status": "v0.6",
+      "path": "corpus/04-emission-factors.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/04-emission-factors.md",
+      "summary": "Explains how to choose and match emission factors, including geography, technology, year, boundary and the difference between location- and market-based electricity factors.",
+      "questions": [
+        "How do I choose an emission factor for a telecom activity?",
+        "Why do factors for the same activity differ?",
+        "When is a spend-based factor acceptable?"
+      ],
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "equipment vendor",
+        "device OEM"
+      ],
+      "methods": [
+        "supplier-specific",
+        "average-data",
+        "spend-based"
+      ],
+      "key_sources": [
+        "DESNZ-2026",
+        "IEA",
+        "GHGP-S2",
+        "GHGP-S3-GUIDE",
+        "GHGP-ICT"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 14,
+      "words": 1099,
+      "tokens_est": 1462,
+      "sha256": "55f65a6922485c844cd4572f2ea83b597571c27d8b7326b3e7d474686a458a8f"
+    },
+    {
+      "id": "S3-TEL-05",
+      "title": "Scope 3 Category 1: purchased goods and services",
+      "level": "applied",
+      "part": "categories",
+      "order": 1,
+      "status": "v0.6",
+      "path": "corpus/05-cat1-purchased-goods-services.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/05-cat1-purchased-goods-services.md",
+      "summary": "Covers Category 1 purchased goods and services: network equipment, services, cloud, devices and the methods used to estimate their cradle-to-gate emissions.",
+      "questions": [
+        "What belongs in Category 1 for a telecom?",
+        "How should purchased cloud and data-centre services be treated?",
+        "When should a supplier-specific factor replace a spend-based estimate?"
+      ],
+      "scope3_categories": [
+        1
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "MVNO",
+        "equipment vendor"
+      ],
+      "methods": [
+        "supplier-specific",
+        "average-data",
+        "spend-based",
+        "hybrid"
+      ],
+      "key_sources": [
+        "GHGP-S3",
+        "GHGP-S3-GUIDE",
+        "ITU-SUP57",
+        "GSMA-MNZ-2026",
+        "GHGP-ICT"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 15,
+      "words": 1176,
+      "tokens_est": 1565,
+      "sha256": "ae3a79fd24822aacf7ae3ff0f33af013d81912afa522062f5793425021fa2a34"
+    },
+    {
+      "id": "S3-TEL-06",
+      "title": "Scope 3 Category 2: capital goods",
+      "level": "applied",
+      "part": "categories",
+      "order": 2,
+      "status": "v0.6",
+      "path": "corpus/06-cat2-capital-goods.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/06-cat2-capital-goods.md",
+      "summary": "Covers Category 2 capital goods, including network equipment, buildings, data-centre hardware and the rule that emissions are counted in the year of acquisition.",
+      "questions": [
+        "What is a capital good for a telecom?",
+        "Can capital goods emissions be depreciated?",
+        "How should construction and infrastructure be treated?"
+      ],
+      "scope3_categories": [
+        2
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "tower company"
+      ],
+      "methods": [
+        "supplier-specific",
+        "average-data",
+        "spend-based",
+        "hybrid"
+      ],
+      "key_sources": [
+        "GHGP-S3",
+        "ITU-SUP57",
+        "GSMA-MNZ-2026",
+        "WORLD-BANK-GREENTEL"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 14,
+      "words": 1017,
+      "tokens_est": 1353,
+      "sha256": "c3b253572dca3139be0e64ffe559ad5642f43c807f0d43528db097a13d904452"
+    },
+    {
+      "id": "S3-TEL-07",
+      "title": "Scope 3 Category 3: fuel- and energy-related activities",
+      "level": "applied",
+      "part": "categories",
+      "order": 3,
+      "status": "v0.6",
+      "path": "corpus/07-cat3-fuel-energy-related.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/07-cat3-fuel-energy-related.md",
+      "summary": "Covers Category 3 fuel- and energy-related activities: upstream fuel, transmission and distribution losses, and the parts that are easy to omit.",
+      "questions": [
+        "What belongs in Category 3?",
+        "How are transmission and distribution losses calculated?",
+        "How does Category 3 differ from Scope 1 and Scope 2?"
+      ],
+      "scope3_categories": [
+        3
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "tower company"
+      ],
+      "methods": [
+        "activity-based",
+        "supplier-specific"
+      ],
+      "key_sources": [
+        "GHGP-S2",
+        "GHGP-S3",
+        "ITU-SUP57",
+        "DESNZ-2026",
+        "IEA"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 11,
+      "words": 833,
+      "tokens_est": 1107,
+      "sha256": "391a84a90ec7c90bc22cdea13ba092ba77c4b0c44d74e58472a55d3795677c33"
+    },
+    {
+      "id": "S3-TEL-08",
+      "title": "Scope 3 Categories 4-8: transport, waste, travel, commuting and leased assets",
+      "level": "applied",
+      "part": "categories",
+      "order": 4,
+      "status": "v0.6",
+      "path": "corpus/08-other-upstream.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/08-other-upstream.md",
+      "summary": "Covers Categories 4-8: upstream transport, waste, business travel, employee commuting and upstream leased assets, with telecom-specific boundary questions.",
+      "questions": [
+        "Which activities belong in Categories 4-8?",
+        "How should network-sharing and leased sites be treated?",
+        "When is a Category 8 emission also in Category 1 or 2?"
+      ],
+      "scope3_categories": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "tower company",
+        "equipment vendor"
+      ],
+      "methods": [
+        "activity-based",
+        "average-data",
+        "spend-based"
+      ],
+      "key_sources": [
+        "GHGP-S3",
+        "ITU-SUP57",
+        "ITU-SUP64",
+        "NGMN-ESR",
+        "DESNZ-2026"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 9,
+      "words": 969,
+      "tokens_est": 1287,
+      "sha256": "b3f419fa5f839aa5e19883e42c6b9a0da35f1106c1e5177b8587bfe7eebe9756"
+    },
+    {
+      "id": "S3-TEL-09",
+      "title": "Scope 3 Categories 9, 10, 12, 13 and 14: downstream emissions other than use",
+      "level": "applied",
+      "part": "categories",
+      "order": 5,
+      "status": "v0.6",
+      "path": "corpus/09-downstream-non-use.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/09-downstream-non-use.md",
+      "summary": "Covers Categories 9, 10, 12, 13 and 14: downstream transport, processing, end-of-life, leased assets and franchises, and why most telecoms report them as small or not relevant.",
+      "questions": [
+        "Which downstream categories apply to a telecom?",
+        "How should end-of-life treatment of sold devices be estimated?",
+        "When can a category be excluded?"
+      ],
+      "scope3_categories": [
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "tower company",
+        "device OEM"
+      ],
+      "methods": [
+        "activity-based",
+        "average-data",
+        "spend-based"
+      ],
+      "key_sources": [
+        "GHGP-S3",
+        "ITU-SUP57",
+        "ITU-SUP64",
+        "GSMA-CIRC",
+        "ITU-L1037"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 8,
+      "words": 886,
+      "tokens_est": 1178,
+      "sha256": "11d365e994eef4a2966d5873da824f00d80760a0c3a3829765b73c69e060b252"
+    },
+    {
+      "id": "S3-TEL-10",
+      "title": "Scope 3 Category 11: use of sold products",
+      "level": "applied",
+      "part": "categories",
+      "order": 6,
+      "status": "v0.6",
+      "path": "corpus/10-cat11-use-of-sold-products.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/10-cat11-use-of-sold-products.md",
+      "summary": "Covers Category 11 use of sold products, including devices, customer premises equipment and the use-phase assumptions that drive the result.",
+      "questions": [
+        "What is the Category 11 boundary for a telecom?",
+        "How should device lifetime and use profiles be chosen?",
+        "What is the difference between Category 11 and enablement?"
+      ],
+      "scope3_categories": [
+        11
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "device OEM",
+        "equipment vendor"
+      ],
+      "methods": [
+        "average use profile",
+        "supplier data",
+        "customer data"
+      ],
+      "key_sources": [
+        "GHGP-S3",
+        "GHGP-ICT",
+        "ITU-SUP57",
+        "ECO-RATING",
+        "JRC-2020",
+        "GSMA-MNZ-2026"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 13,
+      "words": 1063,
+      "tokens_est": 1413,
+      "sha256": "f5ec86ff109e7809e3d9d66988ccb8c87395b68a0906b9644f8275225e5a9775"
+    },
+    {
+      "id": "S3-TEL-11",
+      "title": "Scope 3 Category 15: investments",
+      "level": "applied",
+      "part": "categories",
+      "order": 7,
+      "status": "v0.6",
+      "path": "corpus/11-cat15-investments.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/11-cat15-investments.md",
+      "summary": "Covers Category 15 investments, including subsidiaries, joint ventures, associates and project finance, with the PCAF attribution method.",
+      "questions": [
+        "Which investments belong in Category 15?",
+        "How does PCAF attribution work?",
+        "How should a telecom avoid double counting an investee's emissions?"
+      ],
+      "scope3_categories": [
+        15
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "tower company",
+        "investor"
+      ],
+      "methods": [
+        "PCAF attribution",
+        "equity share",
+        "project finance"
+      ],
+      "key_sources": [
+        "GHGP-S3",
+        "PCAF",
+        "GSMA-MNZ-2026",
+        "ITU-SUP57"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 9,
+      "words": 730,
+      "tokens_est": 972,
+      "sha256": "7e7eefab1c0ff1db3cc6bb9b4424ea76f4331ffd5601927821ce10d595a1b93a"
+    },
+    {
+      "id": "S3-TEL-12",
+      "title": "Network energy efficiency: where energy goes and how to measure it",
+      "level": "applied",
+      "part": "levers",
+      "order": 1,
+      "status": "v0.6",
+      "path": "corpus/12-network-energy-efficiency.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/12-network-energy-efficiency.md",
+      "summary": "Explains where network energy goes and how to measure efficiency, traffic, intensity and the difference between total and per-unit energy.",
+      "questions": [
+        "Where does a telecom network use the most energy?",
+        "Which intensity metric should be used?",
+        "How can efficiency gains be separated from traffic growth?"
+      ],
+      "scope3_categories": [
+        2,
+        3,
+        11
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "tower company"
+      ],
+      "methods": [
+        "metering",
+        "benchmarking",
+        "energy intensity metrics"
+      ],
+      "key_sources": [
+        "GSMA-MNZ-2026",
+        "GSMAI-EE",
+        "ERICSSON-RAN",
+        "NGMN-ESR",
+        "ITU-L1390"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 9,
+      "words": 860,
+      "tokens_est": 1143,
+      "sha256": "015039b2950498babd5185ac16e2e4e660eeb90310243e3acf78bae40923d668"
+    },
+    {
+      "id": "S3-TEL-13",
+      "title": "Renewables and self-generation: accounting for electricity",
+      "level": "applied",
+      "part": "levers",
+      "order": 2,
+      "status": "v0.6",
+      "path": "corpus/13-renewables-self-generation.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/13-renewables-self-generation.md",
+      "summary": "Explains location-based and market-based electricity accounting, renewable contracts, self-generation, guarantees of origin and the quality criteria for claims.",
+      "questions": [
+        "How should renewable electricity be counted?",
+        "What is the difference between location- and market-based Scope 2?",
+        "When can a power purchase agreement support a market-based claim?"
+      ],
+      "scope3_categories": [
+        1,
+        2,
+        3
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "tower company"
+      ],
+      "methods": [
+        "location-based",
+        "market-based",
+        "contractual instruments"
+      ],
+      "key_sources": [
+        "GHGP-S2",
+        "GHGP-S3",
+        "GSMA-MNZ-2026",
+        "SBTI-CNZS-V2",
+        "ITU-SUP57"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 15,
+      "words": 1176,
+      "tokens_est": 1564,
+      "sha256": "e77d2ec83ae8d4096df0c6e50ccb8cfca9c445c3602346132e8f56e0965ea7ec"
+    },
+    {
+      "id": "S3-TEL-14",
+      "title": "Circular economy: reducing waste and recovering resources",
+      "level": "applied",
+      "part": "levers",
+      "order": 3,
+      "status": "v0.6",
+      "path": "corpus/14-circular-economy.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/14-circular-economy.md",
+      "summary": "Covers circular economy levers: lifetime extension, refurbishment, reuse, take-back, e-waste and the Scope 3 categories they affect.",
+      "questions": [
+        "Which circular economy actions reduce Scope 3 emissions?",
+        "How should refurbished equipment be accounted for?",
+        "What happens at end of life?"
+      ],
+      "scope3_categories": [
+        1,
+        2,
+        5,
+        12
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "device OEM",
+        "equipment vendor"
+      ],
+      "methods": [
+        "activity-based",
+        "take-back metrics",
+        "lifetime extension"
+      ],
+      "key_sources": [
+        "GSMA-CIRC",
+        "ITU-L1024",
+        "ITU-EWASTE-2025",
+        "WORLD-BANK-GREENTEL",
+        "ECO-RATING"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 11,
+      "words": 1077,
+      "tokens_est": 1432,
+      "sha256": "ddbf3de3ff165c018d513e383ea305480e50bf33b1d759782c2e930982fb2ba2"
+    },
+    {
+      "id": "S3-TEL-15",
+      "title": "Supplier engagement and procurement",
+      "level": "applied",
+      "part": "levers",
+      "order": 4,
+      "status": "v0.6",
+      "path": "corpus/15-supplier-engagement.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/15-supplier-engagement.md",
+      "summary": "Covers supplier engagement and procurement: segmentation, requests, product carbon footprints, targets and the limits of a supplier questionnaire.",
+      "questions": [
+        "How should a telecom prioritise suppliers for engagement?",
+        "What should a supplier request ask for?",
+        "How can procurement data improve the inventory?"
+      ],
+      "scope3_categories": [
+        1,
+        2
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "equipment vendor"
+      ],
+      "methods": [
+        "supplier-specific",
+        "product carbon footprint",
+        "engagement targets"
+      ],
+      "key_sources": [
+        "GHGP-S3",
+        "GHGP-S3-GUIDE",
+        "SBTI-CNZS",
+        "ITU-SUP57",
+        "GSMA-MNZ-2026"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 12,
+      "words": 986,
+      "tokens_est": 1310,
+      "sha256": "9e274cd3b2f628a91ed3bba6a2da3a21c81727dfac1735f27c2325117cef23aa"
+    },
+    {
+      "id": "S3-TEL-16",
+      "title": "Target setting with the Science Based Targets initiative",
+      "level": "applied",
+      "part": "targets-plans",
+      "order": 1,
+      "status": "v0.6",
+      "path": "corpus/16-target-setting-sbti.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/16-target-setting-sbti.md",
+      "summary": "Explains the SBTi Corporate Net-Zero Standard, near-term and long-term targets, Scope 3 coverage and the changes introduced by V2.",
+      "questions": [
+        "When does a telecom need a Scope 3 target?",
+        "How much of Scope 3 must a target cover?",
+        "What changes under SBTi V2?"
+      ],
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        11,
+        15
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "equipment vendor",
+        "device OEM"
+      ],
+      "methods": [
+        "absolute contraction approach",
+        "sector pathway",
+        "supplier engagement"
+      ],
+      "key_sources": [
+        "SBTI-CNZS",
+        "SBTI-CNZS-V2",
+        "SBTI-ICT",
+        "ITU-L1470",
+        "GSMA-MNZ-2026"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 10,
+      "words": 1268,
+      "tokens_est": 1687,
+      "sha256": "d937d1bf8819573da77f00f4cc8ead95d7657f8c9a48972dedb80f66884e43c4"
+    },
+    {
+      "id": "S3-TEL-17",
+      "title": "Transition plan frameworks: TPT, IFRS S2 and what disclosure expects",
+      "level": "applied",
+      "part": "targets-plans",
+      "order": 2,
+      "status": "v0.6",
+      "path": "corpus/17-transition-plan-frameworks.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/17-transition-plan-frameworks.md",
+      "summary": "Explains the difference between a target, a transition plan and a disclosure framework, and summarises the TPT principles and IFRS S2 requirements.",
+      "questions": [
+        "What is the difference between a target and a transition plan?",
+        "What are the TPT principles and elements?",
+        "What does IFRS S2 require?"
+      ],
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        11,
+        15
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "tower company",
+        "equipment vendor"
+      ],
+      "methods": [],
+      "key_sources": [
+        "TPT",
+        "IFRS-S2",
+        "SBTI-CNZS",
+        "GSMA-MNZ-2026",
+        "ESRS-2026-1563"
+      ],
+      "last_reviewed": "2026-12-04",
+      "chunks": 9,
+      "words": 919,
+      "tokens_est": 1223,
+      "sha256": "3f8d0676a5deaa238b71872b37b90c13704b5678df59e3decf49a8aa6e03583f"
+    },
+    {
+      "id": "S3-TEL-18",
+      "title": "Building the transition plan: levers, capex, governance and adaptation",
+      "level": "applied",
+      "part": "targets-plans",
+      "order": 3,
+      "status": "v0.6",
+      "path": "corpus/18-transition-plan-components.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/18-transition-plan-components.md",
+      "summary": "Explains the components of a deliverable transition plan: levers, capital expenditure, governance, milestones, adaptation and progress reporting.",
+      "questions": [
+        "Which levers should a telecom transition plan include?",
+        "How should capex and funding be disclosed?",
+        "How should progress be governed?"
+      ],
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        11,
+        15
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "tower company"
+      ],
+      "methods": [],
+      "key_sources": [
+        "TPT",
+        "IFRS-S2",
+        "SBTI-CNZS",
+        "GSMA-MNZ-2026",
+        "ITU-SUP57"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 12,
+      "words": 1131,
+      "tokens_est": 1503,
+      "sha256": "20e915e11f6b498e9e9c34a70ebb89724f9825ac09a330b4fb1197655380e66d"
+    },
+    {
+      "id": "S3-TEL-19",
+      "title": "The annual Scope 3 measurement workflow",
+      "level": "applied",
+      "part": "practice",
+      "order": 1,
+      "status": "v0.6",
+      "path": "corpus/19-measurement-workflow.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/19-measurement-workflow.md",
+      "summary": "Sets out the annual Scope 3 measurement cycle, from boundary review and data collection to calculation, review, assurance and restatement.",
+      "questions": [
+        "What does an annual Scope 3 workflow look like?",
+        "Which controls should be in place before assurance?",
+        "When should a base year be restated?"
+      ],
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "tower company",
+        "equipment vendor"
+      ],
+      "methods": [
+        "supplier-specific",
+        "average-data",
+        "spend-based",
+        "hybrid"
+      ],
+      "key_sources": [
+        "GHGP-S3",
+        "GHGP-S2",
+        "ITU-SUP57",
+        "SBTI-CNZS",
+        "TPT"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 12,
+      "words": 1143,
+      "tokens_est": 1520,
+      "sha256": "cc44a47b55e60a4cda3e56dbff602d55d346b61159e9311c00a871f3a30ba170"
+    },
+    {
+      "id": "S3-TEL-20",
+      "title": "Calculation recipes for telecom Scope 3",
+      "level": "applied",
+      "part": "practice",
+      "order": 2,
+      "status": "v0.6",
+      "path": "corpus/20-calculation-recipes.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/20-calculation-recipes.md",
+      "summary": "Provides step-by-step calculation recipes for the main telecom Scope 3 categories, with formulas, inputs, examples and common errors.",
+      "questions": [
+        "How do I calculate the main telecom Scope 3 categories?",
+        "Which inputs does each recipe need?",
+        "How should illustrative numbers be labelled?"
+      ],
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12,
+        15
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "tower company",
+        "equipment vendor"
+      ],
+      "methods": [
+        "activity-based",
+        "supplier-specific",
+        "average-data",
+        "spend-based"
+      ],
+      "key_sources": [
+        "GHGP-S3",
+        "GHGP-S2",
+        "DESNZ-2026",
+        "ITU-SUP57",
+        "PCAF"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 20,
+      "words": 1161,
+      "tokens_est": 1544,
+      "sha256": "8c35944617d8725be22f8afd13fbc863f04c00cf0ce844d62172ed1bc887edce"
+    },
+    {
+      "id": "S3-TEL-21",
+      "title": "Enablement and avoided emissions: counting effects outside the inventory",
+      "level": "applied",
+      "part": "practice",
+      "order": 3,
+      "status": "v0.6",
+      "path": "corpus/21-enablement-avoided-emissions.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/21-enablement-avoided-emissions.md",
+      "summary": "Explains enablement and avoided emissions, why they sit outside the Scope 3 inventory and how to report them without overclaiming.",
+      "questions": [
+        "What is the difference between avoided emissions and Scope 3 reductions?",
+        "How should an enablement claim be constructed?",
+        "Why are avoided emissions not netted against the inventory?"
+      ],
+      "scope3_categories": [],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "equipment vendor"
+      ],
+      "methods": [
+        "counterfactual baseline",
+        "ITU-T L.1480",
+        "project accounting"
+      ],
+      "key_sources": [
+        "ITU-L1480",
+        "GHGP-PRODUCT",
+        "GHGP-FAQ",
+        "BIESER-2024",
+        "GSMA-MNZ-2026"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 11,
+      "words": 921,
+      "tokens_est": 1224,
+      "sha256": "f00e644d8cc6c1dc459b9d9335f51a0433ed1d6d44aef5038cc31e9f73793c93"
+    },
+    {
+      "id": "S3-TEL-22",
+      "title": "CSRD/ESRS (2026): E1-6, E1-8, value-chain cap, assurance and phase-in",
+      "level": "applied",
+      "part": "regulation",
+      "order": 1,
+      "status": "v0.6",
+      "path": "corpus/22-csrd-esrs-2026.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/22-csrd-esrs-2026.md",
+      "summary": "Explains the 2026 CSRD/ESRS changes: scope, E1-6 targets, E1-8 inventory, value-chain cap, assurance and phase-in.",
+      "questions": [
+        "Who reports under the amended CSRD?",
+        "What changed between E1-6 and E1-8 in 2026?",
+        "How does the value-chain cap affect supplier requests?",
+        "What assurance applies?"
+      ],
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        11,
+        15
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "tower company",
+        "data centre operator",
+        "equipment vendor"
+      ],
+      "methods": [
+        "supplier-specific",
+        "average-data",
+        "spend-based",
+        "hybrid"
+      ],
+      "key_sources": [
+        "CSRD-2022-2464",
+        "CSRD-2026-470",
+        "ESRS-2023-2772",
+        "ESRS-2026-1563",
+        "ESRS-VC-2026-1560",
+        "GHGP-CORP",
+        "GHGP-S2",
+        "GHGP-S3"
+      ],
+      "last_reviewed": "2026-12-04",
+      "chunks": 13,
+      "words": 4510,
+      "tokens_est": 5999,
+      "sha256": "7fcc01c434078a0ad6876047321e236d2ae2ab7cb260b013bbf7dcc99dd00905"
+    },
+    {
+      "id": "S3-TEL-23",
+      "title": "ESRS E1-1: the climate transition plan disclosure",
+      "level": "applied",
+      "part": "regulation",
+      "order": 2,
+      "status": "v0.6",
+      "path": "corpus/23-esrs-e1-1-transition-plan.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/23-esrs-e1-1-transition-plan.md",
+      "summary": "ESRS E1-1 is the transition plan datapoint in the 2026 European Sustainability Reporting Standards. It asks for the plan's assumptions, levers, investment, governance, locked-in emissions and progress; if no qualifying plan is in place, it requires a statement of that fact and whether and when a plan is expected. It is a disclosure requirement, not a prescription of one plan format.",
+      "questions": [
+        "Does ESRS E1-1 require every reporting company to have a transition plan?",
+        "Which elements must an E1-1 disclosure contain?",
+        "How does E1-1 connect to the E1-6 targets and the E1-8 inventory?",
+        "What should a telecom disclose about capital expenditure in fossil-fuel activities?",
+        "How do the TPT framework and IFRS S2 relate to E1-1?"
+      ],
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        11,
+        15
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "tower company",
+        "data centre operator",
+        "equipment vendor"
+      ],
+      "methods": [],
+      "key_sources": [
+        "ESRS-2026-1563",
+        "TPT",
+        "IFRS-S2",
+        "SBTI-CNZS-V2",
+        "CSRD-2026-470"
+      ],
+      "last_reviewed": "2026-12-04",
+      "chunks": 11,
+      "words": 2536,
+      "tokens_est": 3372,
+      "sha256": "5bb828201b42065633863fe8dd14bed86325a283e5096295e455f12c70f10299"
+    },
+    {
+      "id": "S3-TEL-24",
+      "title": "Data centres and AI demand: Scope 3 accounting",
+      "level": "applied",
+      "part": "deep-dives",
+      "order": 1,
+      "status": "v0.6",
+      "path": "corpus/24-data-centres-ai-demand.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/24-data-centres-ai-demand.md",
+      "summary": "Covers data centres and AI demand: boundary, PUE, embodied emissions, cloud allocation and disclosure.",
+      "questions": [
+        "When is data-centre electricity Scope 2 rather than Category 1?",
+        "How should PUE be used?",
+        "How should AI hardware and cloud services be accounted for?"
+      ],
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        11
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "data centre operator",
+        "equipment vendor"
+      ],
+      "methods": [
+        "supplier-specific",
+        "average-data",
+        "spend-based",
+        "hybrid"
+      ],
+      "key_sources": [
+        "GHGP-S3",
+        "GHGP-ICT",
+        "ITU-SUP57",
+        "IEA-ENERGY-AI",
+        "IEA-KEY-AI-2026",
+        "EU-DC-2024",
+        "ISO-IEC-30134-2",
+        "ESRS-2026-1563"
+      ],
+      "last_reviewed": "2026-12-04",
+      "chunks": 13,
+      "words": 2342,
+      "tokens_est": 3115,
+      "sha256": "5a88d02db5c82d52ffc2b257072ea07785c3d17c874eba97bd870380e661e2ae"
+    },
+    {
+      "id": "S3-TEL-REF-01",
+      "title": "Glossary of terms and acronyms",
+      "level": "reference",
+      "part": "reference",
+      "order": 1,
+      "status": "v0.6",
+      "path": "corpus/reference/glossary.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/glossary.md",
+      "summary": "Defines the acronyms and technical terms used across the corpus, with links to the source standards.",
+      "questions": [
+        "What does a term mean?",
+        "Which acronyms are used in the corpus?",
+        "Where does a definition come from?"
+      ],
+      "scope3_categories": [],
+      "telecom_segments": [
+        "all"
+      ],
+      "methods": [],
+      "key_sources": [
+        "GHGP-CORP",
+        "GHGP-S3",
+        "GHGP-S2",
+        "SBTI-CNZS",
+        "TPT"
+      ],
+      "last_reviewed": "2026-12-03",
+      "chunks": 7,
+      "words": 1177,
+      "tokens_est": 1566,
+      "sha256": "5a00e1e10faf82633d9e63e915cb429ec1b77a13ec66ba8575b1f6539cae8ed3"
+    },
+    {
+      "id": "S3-TEL-REF-03",
+      "title": "Verification register: figures, locators and residual estimates",
+      "level": "reference",
+      "part": "reference",
+      "order": 3,
+      "status": "v0.6",
+      "path": "corpus/reference/verification.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/verification.md",
+      "summary": "Records the verification status of figures, locators, corrections and residual estimates.",
+      "questions": [
+        "Which figures are verified?",
+        "What remains estimated?",
+        "What corrections have been applied?"
+      ],
+      "scope3_categories": [],
+      "telecom_segments": [
+        "all"
+      ],
+      "methods": [],
+      "key_sources": [],
+      "last_reviewed": "2026-12-04",
+      "chunks": 23,
+      "words": 5485,
+      "tokens_est": 7295,
+      "sha256": "56be37ad739370069ea08c15a9622c504caa2dc70f356403a4ffda2379b4e85e"
+    },
+    {
+      "id": "S3-TEL-REF-04",
+      "title": "Company data cards: eleven telecom and digital infrastructure companies, 2023-2025",
+      "level": "reference",
+      "part": "reference",
+      "order": 4,
+      "status": "v0.6",
+      "path": "corpus/reference/company-data-cards.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/company-data-cards.md",
+      "summary": "Provides company data cards for eleven telecom and digital infrastructure companies, with reported totals, category shares and source locators.",
+      "questions": [
+        "What did each company report?",
+        "Are the company totals comparable?",
+        "Where does each figure come from?"
+      ],
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "telecom_segments": [
+        "mobile network operator",
+        "fixed network operator",
+        "converged operator",
+        "tower company",
+        "data centre operator"
+      ],
+      "methods": [
+        "supplier-specific",
+        "average-data",
+        "spend-based",
+        "hybrid"
+      ],
+      "key_sources": [
+        "GSMA-MNZ-2026",
+        "DT-AR-2024",
+        "DT-AR-2025",
+        "VODAFONE-AR-2025",
+        "VODAFONE-ESG-2025",
+        "TELEFONICA-AR-2023",
+        "TELEFONICA-AR-2025",
+        "TELEFONICA-AENOR-2025",
+        "ORANGE-URD-2025",
+        "BT-AR-2025",
+        "BT-AR-2026",
+        "BT-ESG-2025",
+        "BT-CRP-2025",
+        "BT-SCOPE3-2025",
+        "BT-METHOD-2025",
+        "TIM-SR-2023",
+        "TIM-AR-2024",
+        "TIM-AR-2025",
+        "ESRS-2026-1563",
+        "ATT-2025",
+        "ATT-GHG-2025",
+        "VERIZON-2024",
+        "VERIZON-2025",
+        "TMOBILE-2025",
+        "CELLNEX-2024",
+        "CELLNEX-2025",
+        "EQUINIX-2025",
+        "EQUINIX-REPORT-2025"
+      ],
+      "last_reviewed": "2026-12-04",
+      "chunks": 17,
+      "words": 6334,
+      "tokens_est": 8424,
+      "sha256": "807ae5141331327437c808c8afcbee7c2c7bdd164ed63a4af36a4f59bd6fd396"
+    }
+  ],
+  "auxiliary": [
+    {
+      "id": "S3-TEL-REF-02",
+      "title": "Bibliography and source register",
+      "level": "reference",
+      "part": "reference",
+      "order": "2",
+      "status": "v0.6",
+      "role": "bibliography",
+      "indexed": false,
+      "path": "corpus/reference/bibliography.md",
+      "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/bibliography.md",
+      "summary": "Lists the sources cited in the corpus, with identifiers, publication years and links.",
+      "questions": [
+        "Which sources support a claim?",
+        "Where can I find a source?",
+        "How are citations structured?"
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "old_id": "S3-TEL-22",
+      "new_id": "S3-TEL-24",
+      "old_path": "corpus/22-data-centres-ai-demand.md",
+      "new_path": "corpus/24-data-centres-ai-demand.md",
+      "reason": "Data centres and AI demand moved to 24 in the v0.5 editorial sequence."
+    },
+    {
+      "old_id": "S3-TEL-23",
+      "new_id": "S3-TEL-22",
+      "old_path": "corpus/23-csrd-esrs-2026.md",
+      "new_path": "corpus/22-csrd-esrs-2026.md",
+      "reason": "CSRD/ESRS moved to 22; the new ESRS E1-1 document is 23."
+    }
+  ]
+}
