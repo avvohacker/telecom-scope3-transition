@@ -155,7 +155,7 @@ Categories: 1-3.
 
 - Which circular practices reduce telecom value-chain emissions?
 - How are take-back, refurbishment and reuse measured?
-- How do circular practices appear in Scope 3 categories 1, 5 and 12?
+- How do circular practices appear in Scope 3 categories 1, 2, 5 and 12?
 - What targets and reporting metrics exist?
 
 Categories: 1, 2, 5, 12.
