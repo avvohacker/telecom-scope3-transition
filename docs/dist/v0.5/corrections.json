@@ -3,7 +3,7 @@
   "corpus_version": "0.5",
   "source": "corpus/reference/verification.md",
   "license": "All rights reserved.",
-  "count": 29,
+  "count": 25,
   "corrections": [
     {
       "id": "COR-001",
@@ -204,38 +204,6 @@
       "original": "The 5% test presented as the only boundary rule",
       "correction": "V2 also permits optional exclusions in specified categories, including 3, 7, 8, 9, 10 and 14, with disclosure and justification; an exclusion is not automatic",
       "source_and_locator": "SBTI-CNZS-V2, §3.4, p. 10"
-    },
-    {
-      "id": "COR-026",
-      "version": "0.4/0.5",
-      "item": "E1-1 absence of a plan",
-      "original": "An undertaking without a plan “states that it has no plan and explains when it expects to adopt one”",
-      "correction": "Paragraph 13 requires the undertaking to disclose the fact and indicate whether, and if so when, it expects to adopt a plan; it does not require a date when no adoption is expected",
-      "source_and_locator": "ESRS-2026-1563, ESRS E1-1, para. 13"
-    },
-    {
-      "id": "COR-027",
-      "version": "0.4/0.5",
-      "item": "E1-1 fossil-fuel capex",
-      "original": "Capital expenditure in coal, oil and gas activities, including through investments and joint ventures where material",
-      "correction": "Paragraph 12(b) requires the CapEx amounts invested during the reporting period in coal, oil and gas economic activities, if the undertaking has them; footnote 23 defines the activity scope by NACE codes",
-      "source_and_locator": "ESRS-2026-1563, ESRS E1-1, para. 12(b), fn. 23"
-    },
-    {
-      "id": "COR-028",
-      "version": "0.4/0.5",
-      "item": "E1-1 without a target",
-      "original": "A company with a target but no plan described as having an incomplete E1-1 disclosure",
-      "correction": "A company without a qualifying plan can comply with E1-1 through the paragraph 13 statement; a transition plan is not mandatory",
-      "source_and_locator": "ESRS-2026-1563, ESRS E1-1, paras. 12(a), 13"
-    },
-    {
-      "id": "COR-029",
-      "version": "0.4/0.5",
-      "item": "IFRS S2 transition plan",
-      "original": "IFRS S2 14(a)(iv) described as requiring targets and actions, or a statement that no plan exists",
-      "correction": "Paragraph 14(a)(iv) requires disclosure of any plan the entity has, including key assumptions and dependencies; it does not require a statement of absence, and the adjacent subparagraphs cover targets and actions",
-      "source_and_locator": "IFRS-S2, para. 14(a)(ii)-(v), p. 11"
     }
   ]
 }

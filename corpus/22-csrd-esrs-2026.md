@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [CSRD-2022-2464, CSRD-2026-470, ESRS-2023-2772, ESRS-2026-1563, ESRS-VC-2026-1560, GHGP-CORP, GHGP-S2, GHGP-S3]
 last_reviewed: 2026-12-04
-status: v0.5
+status: v0.6
 part: regulation
 order: 1
 summary: "Explains the 2026 CSRD/ESRS changes: scope, E1-6 targets, E1-8 inventory, value-chain cap, assurance and phase-in."

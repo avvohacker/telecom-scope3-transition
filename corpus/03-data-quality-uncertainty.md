@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, GHGP-S3-GUIDE, GHGP-FAQ, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: foundations
 order: 4
 summary: "Explains screening, data quality, uncertainty and the evidence needed to choose between supplier-specific, average-data and spend-based methods."

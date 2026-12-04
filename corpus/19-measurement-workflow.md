@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, GHGP-S2, ITU-SUP57, SBTI-CNZS, TPT]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: practice
 order: 1
 summary: "Sets out the annual Scope 3 measurement cycle, from boundary review and data collection to calculation, review, assurance and restatement."

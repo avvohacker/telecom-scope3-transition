@@ -1,0 +1,241 @@
+{
+  "schema_version": "1.0",
+  "corpus_version": "0.6",
+  "source": "corpus/reference/verification.md",
+  "license": "All rights reserved.",
+  "count": 29,
+  "corrections": [
+    {
+      "id": "COR-001",
+      "version": "0.2",
+      "item": "GSMA materiality",
+      "original": "\"The 2024 report found over 90% of Scope 3 in five categories, adding Category 15 to the four above.\"",
+      "correction": "Replaced with the 2026 finding: six categories (1, 2, 3, 8, 11, 15) account for about 92% of Scope 3; about 60% of operators disclose at least ten categories.",
+      "source_and_locator": "GSMA-MNZ-2026, \"Emissions from supply chains and customers\", p. 33"
+    },
+    {
+      "id": "COR-002",
+      "version": "0.2",
+      "item": "GSMA operational share",
+      "original": "27% operational / 73% value chain, cited to the whole report",
+      "correction": "Locator added: p. 14. The executive summary gives the same split as \"around a quarter\" and \"three-quarters\".",
+      "source_and_locator": "GSMA-MNZ-2026, \"Emissions from mobile operators\", p. 14; Executive summary, p. 3"
+    },
+    {
+      "id": "COR-003",
+      "version": "0.2",
+      "item": "GSMA network share",
+      "original": "\"For most operators, networks account for more than three-quarters of electricity use.\"",
+      "correction": "Corrected to: networks are the majority; on average, around three-quarters of operators' electricity use is consumed in fixed and mobile access networks.",
+      "source_and_locator": "GSMA-MNZ-2026, \"Emissions from mobile operators\", p. 22"
+    },
+    {
+      "id": "COR-004",
+      "version": "0.2",
+      "item": "ITU Sup57 priorities",
+      "original": "\"prioritises Categories 1, 2, 11 and 3, and also addresses 8 and 13\"",
+      "correction": "Corrected to six most significant categories: 1, 2, 3, 8, 11 and 13.",
+      "source_and_locator": "ITU-SUP57, §6, p. 8"
+    },
+    {
+      "id": "COR-005",
+      "version": "0.2",
+      "item": "SBTi Scope 3 ambition",
+      "original": "V1 table gave only the 4.2%/yr Scope 1+2 rate",
+      "correction": "Added the Scope 3 near-term minimum: well-below 2°C, at least 2.5% linear reduction per year; long-term 1.5°C and at least 90% by 2050.",
+      "source_and_locator": "SBTI-CNZS, p. 18"
+    },
+    {
+      "id": "COR-006",
+      "version": "0.2",
+      "item": "DESNZ average car",
+      "original": "0.16591 kgCO2e per vehicle-kilometre",
+      "correction": "Corrected to the 2026 workbook value, 0.17265 kgCO2e per vehicle-kilometre for an average diesel car.",
+      "source_and_locator": "DESNZ-2026, \"Passenger vehicles\" worksheet, \"Average car\" row"
+    },
+    {
+      "id": "COR-007",
+      "version": "0.2",
+      "item": "Scope 2 criteria",
+      "original": "Six criteria described as \"the most important\"",
+      "correction": "Replaced with the complete set of eight criteria in §7.5, with the correct scope of each.",
+      "source_and_locator": "GHGP-S2, §7.5, pp. 63-65"
+    },
+    {
+      "id": "COR-008",
+      "version": "0.2",
+      "item": "NGMN cooling",
+      "original": "\"Cooling can account for up to 40% of RAN energy depending on climate and site design.\"",
+      "correction": "Removed. The cited NGMN report contains no cooling share; its only 40% figure concerns supplier concentration.",
+      "source_and_locator": "NGMN-ESR, checked in full text; no supporting passage"
+    },
+    {
+      "id": "COR-009",
+      "version": "0.2",
+      "item": "Scope 2 revision",
+      "original": "Bibliography said a market-based method update was published in October 2026",
+      "correction": "Removed. The 2015 edition remains the current text; the public consultation ran from 20 October 2025 to 31 January 2026.",
+      "source_and_locator": "GHG Protocol, Scope 2 Guidance page, accessed 2026-12-03"
+    },
+    {
+      "id": "COR-010",
+      "version": "0.2",
+      "item": "Connect Europe",
+      "original": "European 80% Scope 3 figure implied to be GSMA",
+      "correction": "Reattributed to Connect Europe, p. 69.",
+      "source_and_locator": "CONNECT-EUROPE-2026, p. 69"
+    },
+    {
+      "id": "COR-011",
+      "version": "0.2",
+      "item": "Deutsche Telekom",
+      "original": "Refurbishment volumes cited to GSMA circularity material",
+      "correction": "Reattributed to the Deutsche Telekom CR Report 2025.",
+      "source_and_locator": "DT-CR-2025, \"Circular economy\""
+    },
+    {
+      "id": "COR-012",
+      "version": "0.2",
+      "item": "E-waste policy",
+      "original": "81 countries / 67 EPR / 25% collection cited to ITU-T L.1037",
+      "correction": "Reattributed to the ITU-D policy report, second edition 2025.",
+      "source_and_locator": "ITU-EWASTE-2025, p. 2"
+    },
+    {
+      "id": "COR-013",
+      "version": "0.2",
+      "item": "JRC smartphone footprint",
+      "original": "77.2 kgCO2e, 76% materials and manufacturing, 11% use, cited to the JRC report",
+      "correction": "The JRC PDF returned HTTP 403. The figures are confirmed in the open-access article by the same authors; the citation now points to the article.",
+      "source_and_locator": "CORDELLA-2021, §3.1.1, Figure 2"
+    },
+    {
+      "id": "COR-014",
+      "version": "0.4/0.5",
+      "item": "CSRD scope",
+      "original": "Earlier company-size thresholds and start dates were presented as the current test",
+      "correction": "Omnibus I applies a cumulative test of more than EUR 450 million net turnover and more than 1,000 employees, for financial years beginning on or after 1 January 2027; Member States transpose by 19 March 2027",
+      "source_and_locator": "CSRD-2026-470, Art. 2(4)(a), Art. 5(1)-(2), Art. 19a(1)"
+    },
+    {
+      "id": "COR-015",
+      "version": "0.4/0.5",
+      "item": "ESRS numbering",
+      "original": "E1-6 treated as the gross Scope 1, 2 and 3 inventory",
+      "correction": "In the 2026 ESRS, E1-6 is climate targets and E1-8 is the gross inventory; old templates need a crosswalk, not a find-and-replace",
+      "source_and_locator": "ESRS-2026-1563, ESRS E1-6, para. 23; ESRS E1-8, para. 29"
+    },
+    {
+      "id": "COR-016",
+      "version": "0.4/0.5",
+      "item": "E1-6 intensity targets",
+      "original": "Absolute targets described as the only permitted form",
+      "correction": "Absolute gross targets are required; an intensity target must disclose the associated absolute values, except for qualifying financial-institution Category 15 targets",
+      "source_and_locator": "ESRS-2026-1563, ESRS E1-6, para. 24(a); AR 13"
+    },
+    {
+      "id": "COR-017",
+      "version": "0.4/0.5",
+      "item": "E1-6 target coverage",
+      "original": "Target boundary assumed to equal the inventory boundary",
+      "correction": "Where the target boundary differs, the undertaking discloses the percentage of Scopes 1, 2 and 3 covered and the GHGs covered",
+      "source_and_locator": "ESRS-2026-1563, ESRS E1-6, para. 24(b); AR 16"
+    },
+    {
+      "id": "COR-018",
+      "version": "0.4/0.5",
+      "item": "E1-8 Scope 3 screening",
+      "original": "The 15 GHG Protocol categories described as the only permitted screen",
+      "correction": "The screen may use the 15 GHG Protocol categories or the categories in EN ISO 14064-1; the criteria and data sources are documented",
+      "source_and_locator": "ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d)"
+    },
+    {
+      "id": "COR-019",
+      "version": "0.4/0.5",
+      "item": "E1-8 global warming potentials",
+      "original": "Only the latest IPCC factors described as permitted",
+      "correction": "The most recent IPCC 100-year values are the default; older factors may be used where more suitable, with the basis explained",
+      "source_and_locator": "ESRS-2026-1563, ESRS E1-8, AR 20"
+    },
+    {
+      "id": "COR-020",
+      "version": "0.4/0.5",
+      "item": "E1-8 disaggregation",
+      "original": "Consolidated and excluded emissions not separated",
+      "correction": "Scope 1 and Scope 2 are disaggregated between the consolidated accounting group and emissions excluded from it",
+      "source_and_locator": "ESRS-2026-1563, ESRS E1-8, para. 30(c)"
+    },
+    {
+      "id": "COR-021",
+      "version": "0.4/0.5",
+      "item": "Value-chain cap",
+      "original": "A reporter could send the full ESRS questionnaire to any supplier",
+      "correction": "A protected undertaking may be asked only for the Annex II datapoints; the full voluntary standard is broader than the cap",
+      "source_and_locator": "ESRS-VC-2026-1560, Art. 1(1), Art. 3(2), Annex II"
+    },
+    {
+      "id": "COR-022",
+      "version": "0.4/0.5",
+      "item": "Assurance",
+      "original": "A path to reasonable assurance was still described as available",
+      "correction": "The statutory level is limited assurance only; the Commission's standards are due by 1 July 2027",
+      "source_and_locator": "CSRD-2026-470, Art. 2(12)(a), Art. 34(1)(aa); recitals 4-5"
+    },
+    {
+      "id": "COR-023",
+      "version": "0.4/0.5",
+      "item": "FY2026 routes",
+      "original": "The 2026 ESRS described as available for all earlier reports",
+      "correction": "A FY2026 reporter within the 2023 ESRS scope chooses one of three Article 2 routes and states which one; the 2026 set is mandatory from FY2027",
+      "source_and_locator": "ESRS-2026-1563, Art. 1, Art. 2(1)-(2)"
+    },
+    {
+      "id": "COR-024",
+      "version": "0.4/0.5",
+      "item": "TPT principles",
+      "original": "Five principles and 19 sub-elements",
+      "correction": "Three guiding principles (ambition, action, accountability), five elements and 19 sub-elements",
+      "source_and_locator": "TPT, pp. 15-16, 21"
+    },
+    {
+      "id": "COR-025",
+      "version": "0.4/0.5",
+      "item": "SBTi V2 exclusions",
+      "original": "The 5% test presented as the only boundary rule",
+      "correction": "V2 also permits optional exclusions in specified categories, including 3, 7, 8, 9, 10 and 14, with disclosure and justification; an exclusion is not automatic",
+      "source_and_locator": "SBTI-CNZS-V2, §3.4, p. 10"
+    },
+    {
+      "id": "COR-026",
+      "version": "0.4/0.5",
+      "item": "E1-1 absence of a plan",
+      "original": "An undertaking without a plan “states that it has no plan and explains when it expects to adopt one”",
+      "correction": "Paragraph 13 requires the undertaking to disclose the fact and indicate whether, and if so when, it expects to adopt a plan; it does not require a date when no adoption is expected",
+      "source_and_locator": "ESRS-2026-1563, ESRS E1-1, para. 13"
+    },
+    {
+      "id": "COR-027",
+      "version": "0.4/0.5",
+      "item": "E1-1 fossil-fuel capex",
+      "original": "Capital expenditure in coal, oil and gas activities, including through investments and joint ventures where material",
+      "correction": "Paragraph 12(b) requires the CapEx amounts invested during the reporting period in coal, oil and gas economic activities, if the undertaking has them; footnote 23 defines the activity scope by NACE codes",
+      "source_and_locator": "ESRS-2026-1563, ESRS E1-1, para. 12(b), fn. 23"
+    },
+    {
+      "id": "COR-028",
+      "version": "0.4/0.5",
+      "item": "E1-1 without a target",
+      "original": "A company with a target but no plan described as having an incomplete E1-1 disclosure",
+      "correction": "A company without a qualifying plan can comply with E1-1 through the paragraph 13 statement; a transition plan is not mandatory",
+      "source_and_locator": "ESRS-2026-1563, ESRS E1-1, paras. 12(a), 13"
+    },
+    {
+      "id": "COR-029",
+      "version": "0.4/0.5",
+      "item": "IFRS S2 transition plan",
+      "original": "IFRS S2 14(a)(iv) described as requiring targets and actions, or a statement that no plan exists",
+      "correction": "Paragraph 14(a)(iv) requires disclosure of any plan the entity has, including key assumptions and dependencies; it does not require a statement of absence, and the adjacent subparagraphs cover targets and actions",
+      "source_and_locator": "IFRS-S2, para. 14(a)(ii)-(v), p. 11"
+    }
+  ]
+}

@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [supplier-specific, average-data, spend-based]
 key_sources: [DESNZ-2026, IEA, GHGP-S2, GHGP-S3-GUIDE, GHGP-ICT]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: foundations
 order: 5
 summary: "Explains how to choose and match emission factors, including geography, technology, year, boundary and the difference between location- and market-based electricity factors."

@@ -3,15 +3,15 @@
   "schema_version": "1.2",
   "source": {
     "path": "corpus/reference/verification.md",
-    "sha256": "2dfbc6d4a560814afde2b059d9d2bbf04b7ef8aba04d5147847c7ab50da2cb8e"
+    "sha256": "56be37ad739370069ea08c15a9622c504caa2dc70f356403a4ffda2379b4e85e"
   },
   "company_data_cards": {
     "path": "corpus/reference/company-data-cards.md",
-    "sha256": "ef9d5fdc33caf4e442ac4bb99c5660bd759bfed988799bb73e07cb9cf607d66d"
+    "sha256": "807ae5141331327437c808c8afcbee7c2c7bdd164ed63a4af36a4f59bd6fd396"
   },
   "bibliography": {
     "path": "corpus/reference/bibliography.md",
-    "sha256": "013b645b79507872adb3f3ddd4eca359fff96441fb168ae7175b2311badaa07e"
+    "sha256": "6de72dd83a2154a2ab1584ba727afcb6b14ba1b14c1502476d8f492793dbdf8a"
   },
   "csv": {
     "path": "dist/tables.csv",

@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: []
 key_sources: [TPT, IFRS-S2, SBTI-CNZS, GSMA-MNZ-2026, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: targets-plans
 order: 3
 summary: "Explains the components of a deliverable transition plan: levers, capital expenditure, governance, milestones, adaptation and progress reporting."

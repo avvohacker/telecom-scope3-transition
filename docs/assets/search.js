@@ -1,8 +1,8 @@
 'use strict';
 
 (() => {
-  const CORPUS_URL = 'dist/v0.5/corpus.jsonl';
-  const MANIFEST_URL = 'dist/v0.5/manifest.json';
+  const CORPUS_URL = 'dist/v0.6/corpus.jsonl';
+  const MANIFEST_URL = 'dist/v0.6/manifest.json';
   const REPO_BLOB = 'https://github.com/avvohacker/telecom-scope3-transition/blob/main/';
   const PAGE_SIZE = 24;
 
@@ -707,7 +707,7 @@
           left.chunk_id.localeCompare(right.chunk_id)
       );
 
-      elements.status.textContent = `${state.chunks.length} chunks loaded from the v0.5 snapshot.`;
+      elements.status.textContent = `${state.chunks.length} chunks loaded from the v0.6 snapshot.`;
       renderCoverageMatrix();
       renderCompanyCoverage();
       render();
@@ -716,7 +716,7 @@
       elements.status.textContent = 'The search data could not be loaded.';
       elements.count.textContent = '';
       elements.results.innerHTML =
-        '<div class="empty"><p>The v0.5 retrieval corpus could not be loaded. ' +
+        '<div class="empty"><p>The v0.6 retrieval corpus could not be loaded. ' +
         'The <a href="corpus.html#retrieval">export links</a> remain available.</p></div>';
     }
   }

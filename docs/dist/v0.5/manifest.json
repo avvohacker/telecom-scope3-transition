@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
   "corpus_version": "0.5",
-  "generated_at": "2026-12-04T18:26:41+00:00",
+  "generated_at": "2026-12-04T17:44:16+00:00",
   "canonical_url": "https://avvohacker.github.io/telecom-scope3-transition/",
   "license": "All rights reserved.",
   "document_count": 28,
   "indexed_document_count": 28,
   "markdown_file_count": 29,
-  "chunk_count": 333,
+  "chunk_count": 332,
   "bibliography_keys": 77,
   "documents": [
     {
@@ -1058,7 +1058,7 @@
       "status": "v0.5",
       "path": "corpus/23-esrs-e1-1-transition-plan.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/23-esrs-e1-1-transition-plan.md",
-      "summary": "ESRS E1-1 is the transition plan datapoint in the 2026 European Sustainability Reporting Standards. It asks for the plan's assumptions, levers, investment, governance, locked-in emissions and progress; if no qualifying plan is in place, it requires a statement of that fact and whether and when a plan is expected. It is a disclosure requirement, not a prescription of one plan format.",
+      "summary": "ESRS E1-1 is the transition plan datapoint in the 2026 European Sustainability Reporting Standards. It asks for the plan's assumptions, levers, investment, governance, locked-in emissions and progress, and it requires an explicit statement when no plan exists. It is a disclosure requirement, not a prescription of one plan format.",
       "questions": [
         "Does ESRS E1-1 require every reporting company to have a transition plan?",
         "Which elements must an E1-1 disclosure contain?",
@@ -1089,10 +1089,10 @@
         "CSRD-2026-470"
       ],
       "last_reviewed": "2026-12-04",
-      "chunks": 11,
-      "words": 2536,
-      "tokens_est": 3372,
-      "sha256": "90fcb899053fb633c0e5b38b655d1f734b838020849f12d06c4265c8c4de0e8f"
+      "chunks": 10,
+      "words": 2224,
+      "tokens_est": 2956,
+      "sha256": "7f0588efe8d6f3969cc973ee9ccc9e46d61c479d9567c16c69030df68f55fa92"
     },
     {
       "id": "S3-TEL-24",
@@ -1199,9 +1199,9 @@
       "key_sources": [],
       "last_reviewed": "2026-12-04",
       "chunks": 23,
-      "words": 5485,
-      "tokens_est": 7295,
-      "sha256": "2dfbc6d4a560814afde2b059d9d2bbf04b7ef8aba04d5147847c7ab50da2cb8e"
+      "words": 5233,
+      "tokens_est": 6959,
+      "sha256": "2f7351b1d2727c85880d7890215f67b1d7f7dea49cc395eaf668de7d598514eb"
     },
     {
       "id": "S3-TEL-REF-04",

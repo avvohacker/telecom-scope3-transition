@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "corpus_version": "0.5",
+  "corpus_version": "0.6",
   "source": "corpus/reference/verification.md",
   "license": "All rights reserved.",
   "count": 29,

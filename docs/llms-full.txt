@@ -1,6 +1,6 @@
 # Telecom Scope 3 Transition corpus
 
-Version 0.5. Generated from the individual Markdown documents in this repository. The frontmatter of each document is preserved so that a reader can recover its identifiers, boundary and source list.
+Version 0.6. Generated from the individual Markdown documents in this repository. The frontmatter of each document is preserved so that a reader can recover its identifiers, boundary and source list.
 
 All rights reserved. See LICENSE and docs/cite.html.
 
@@ -20,7 +20,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: []
 key_sources: [GSMA-MNZ-2026, GSMA-MNZ-2025, ITU-SUP57, OECD-NETWORKS]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: foundations
 order: 1
 summary: "Traces the telecom value chain from suppliers and network build to customers, showing where Scope 1, Scope 2 and each Scope 3 category sit."
@@ -126,7 +126,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: []
 key_sources: [GHGP-CORP, GHGP-S2, GHGP-S3, ITU-SUP57, ITU-SUP64, NGMN-ESR, CKH-GHG]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: foundations
 order: 2
 summary: "Sets the boundary decisions that precede every Scope 3 number: consolidation approach, scopes, leases, joint ventures, network sharing and the treatment of sold services."
@@ -232,7 +232,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: []
 key_sources: [GHGP-S3, GHGP-FAQ, ITU-SUP57, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: foundations
 order: 3
 summary: "Explains the 15 GHG Protocol Scope 3 categories and the telecom activities that typically fall into each, including where double counting can occur."
@@ -349,7 +349,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, GHGP-S3-GUIDE, GHGP-FAQ, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: foundations
 order: 4
 summary: "Explains screening, data quality, uncertainty and the evidence needed to choose between supplier-specific, average-data and spend-based methods."
@@ -479,7 +479,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [supplier-specific, average-data, spend-based]
 key_sources: [DESNZ-2026, IEA, GHGP-S2, GHGP-S3-GUIDE, GHGP-ICT]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: foundations
 order: 5
 summary: "Explains how to choose and match emission factors, including geography, technology, year, boundary and the difference between location- and market-based electricity factors."
@@ -616,7 +616,7 @@ telecom_segments: [mobile network operator, fixed network operator, MVNO, equipm
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, GHGP-S3-GUIDE, ITU-SUP57, GSMA-MNZ-2026, GHGP-ICT]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: categories
 order: 1
 summary: "Covers Category 1 purchased goods and services: network equipment, services, cloud, devices and the methods used to estimate their cradle-to-gate emissions."
@@ -784,7 +784,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, ITU-SUP57, GSMA-MNZ-2026, WORLD-BANK-GREENTEL]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: categories
 order: 2
 summary: "Covers Category 2 capital goods, including network equipment, buildings, data-centre hardware and the rule that emissions are counted in the year of acquisition."
@@ -917,7 +917,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [activity-based, supplier-specific]
 key_sources: [GHGP-S2, GHGP-S3, ITU-SUP57, DESNZ-2026, IEA]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: categories
 order: 3
 summary: "Covers Category 3 fuel- and energy-related activities: upstream fuel, transmission and distribution losses, and the parts that are easy to omit."
@@ -1042,7 +1042,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [activity-based, average-data, spend-based]
 key_sources: [GHGP-S3, ITU-SUP57, ITU-SUP64, NGMN-ESR, DESNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: categories
 order: 4
 summary: "Covers Categories 4-8: upstream transport, waste, business travel, employee commuting and upstream leased assets, with telecom-specific boundary questions."
@@ -1178,7 +1178,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [activity-based, average-data, spend-based]
 key_sources: [GHGP-S3, ITU-SUP57, ITU-SUP64, GSMA-CIRC, ITU-L1037]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: categories
 order: 5
 summary: "Covers Categories 9, 10, 12, 13 and 14: downstream transport, processing, end-of-life, leased assets and franchises, and why most telecoms report them as small or not relevant."
@@ -1303,7 +1303,7 @@ telecom_segments: [mobile network operator, fixed network operator, device OEM, 
 methods: [average use profile, supplier data, customer data]
 key_sources: [GHGP-S3, GHGP-ICT, ITU-SUP57, ECO-RATING, JRC-2020, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: categories
 order: 6
 summary: "Covers Category 11 use of sold products, including devices, customer premises equipment and the use-phase assumptions that drive the result."
@@ -1424,7 +1424,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [PCAF attribution, equity share, project finance]
 key_sources: [GHGP-S3, PCAF, GSMA-MNZ-2026, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: categories
 order: 7
 summary: "Covers Category 15 investments, including subsidiaries, joint ventures, associates and project finance, with the PCAF attribution method."
@@ -1533,7 +1533,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [metering, benchmarking, energy intensity metrics]
 key_sources: [GSMA-MNZ-2026, GSMAI-EE, ERICSSON-RAN, NGMN-ESR, ITU-L1390]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: levers
 order: 1
 summary: "Explains where network energy goes and how to measure efficiency, traffic, intensity and the difference between total and per-unit energy."
@@ -1637,7 +1637,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [location-based, market-based, contractual instruments]
 key_sources: [GHGP-S2, GHGP-S3, GSMA-MNZ-2026, SBTI-CNZS-V2, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: levers
 order: 2
 summary: "Explains location-based and market-based electricity accounting, renewable contracts, self-generation, guarantees of origin and the quality criteria for claims."
@@ -1758,7 +1758,7 @@ telecom_segments: [mobile network operator, fixed network operator, device OEM, 
 methods: [activity-based, take-back metrics, lifetime extension]
 key_sources: [GSMA-CIRC, ITU-L1024, ITU-EWASTE-2025, WORLD-BANK-GREENTEL, ECO-RATING]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: levers
 order: 3
 summary: "Covers circular economy levers: lifetime extension, refurbishment, reuse, take-back, e-waste and the Scope 3 categories they affect."
@@ -1881,7 +1881,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [supplier-specific, product carbon footprint, engagement targets]
 key_sources: [GHGP-S3, GHGP-S3-GUIDE, SBTI-CNZS, ITU-SUP57, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: levers
 order: 4
 summary: "Covers supplier engagement and procurement: segmentation, requests, product carbon footprints, targets and the limits of a supplier questionnaire."
@@ -2026,7 +2026,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [absolute contraction approach, sector pathway, supplier engagement]
 key_sources: [SBTI-CNZS, SBTI-CNZS-V2, SBTI-ICT, ITU-L1470, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: targets-plans
 order: 1
 summary: "Explains the SBTi Corporate Net-Zero Standard, near-term and long-term targets, Scope 3 coverage and the changes introduced by V2."
@@ -2158,7 +2158,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: []
 key_sources: [TPT, IFRS-S2, SBTI-CNZS, GSMA-MNZ-2026, ESRS-2026-1563]
 last_reviewed: 2026-12-04
-status: v0.5
+status: v0.6
 part: targets-plans
 order: 2
 summary: "Explains the difference between a target, a transition plan and a disclosure framework, and summarises the TPT principles and IFRS S2 requirements."
@@ -2274,7 +2274,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: []
 key_sources: [TPT, IFRS-S2, SBTI-CNZS, GSMA-MNZ-2026, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: targets-plans
 order: 3
 summary: "Explains the components of a deliverable transition plan: levers, capital expenditure, governance, milestones, adaptation and progress reporting."
@@ -2432,7 +2432,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, GHGP-S2, ITU-SUP57, SBTI-CNZS, TPT]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: practice
 order: 1
 summary: "Sets out the annual Scope 3 measurement cycle, from boundary review and data collection to calculation, review, assurance and restatement."
@@ -2603,7 +2603,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [activity-based, supplier-specific, average-data, spend-based]
 key_sources: [GHGP-S3, GHGP-S2, DESNZ-2026, ITU-SUP57, PCAF]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: practice
 order: 2
 summary: "Provides step-by-step calculation recipes for the main telecom Scope 3 categories, with formulas, inputs, examples and common errors."
@@ -2878,7 +2878,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [counterfactual baseline, ITU-T L.1480, project accounting]
 key_sources: [ITU-L1480, GHGP-PRODUCT, GHGP-FAQ, BIESER-2024, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: practice
 order: 3
 summary: "Explains enablement and avoided emissions, why they sit outside the Scope 3 inventory and how to report them without overclaiming."
@@ -3009,7 +3009,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [CSRD-2022-2464, CSRD-2026-470, ESRS-2023-2772, ESRS-2026-1563, ESRS-VC-2026-1560, GHGP-CORP, GHGP-S2, GHGP-S3]
 last_reviewed: 2026-12-04
-status: v0.5
+status: v0.6
 part: regulation
 order: 1
 summary: "Explains the 2026 CSRD/ESRS changes: scope, E1-6 targets, E1-8 inventory, value-chain cap, assurance and phase-in."
@@ -3216,7 +3216,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: []
 key_sources: [ESRS-2026-1563, TPT, IFRS-S2, SBTI-CNZS-V2, CSRD-2026-470]
 last_reviewed: 2026-12-04
-status: v0.5
+status: v0.6
 part: regulation
 order: 2
 summary: "ESRS E1-1 is the transition plan datapoint in the 2026 European Sustainability Reporting Standards. It asks for the plan's assumptions, levers, investment, governance, locked-in emissions and progress; if no qualifying plan is in place, it requires a statement of that fact and whether and when a plan is expected. It is a disclosure requirement, not a prescription of one plan format."
@@ -3356,7 +3356,7 @@ telecom_segments: [mobile network operator, fixed network operator, data centre 
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, GHGP-ICT, ITU-SUP57, IEA-ENERGY-AI, IEA-KEY-AI-2026, EU-DC-2024, ISO-IEC-30134-2, ESRS-2026-1563]
 last_reviewed: 2026-12-04
-status: v0.5
+status: v0.6
 part: deep-dives
 order: 1
 summary: "Covers data centres and AI demand: boundary, PUE, embodied emissions, cloud allocation and disclosure."
@@ -3489,7 +3489,7 @@ telecom_segments: [all]
 methods: []
 key_sources: [GHGP-CORP, GHGP-S3, GHGP-S2, SBTI-CNZS, TPT]
 last_reviewed: 2026-12-03
-status: v0.5
+status: v0.6
 part: reference
 order: 1
 summary: "Defines the acronyms and technical terms used across the corpus, with links to the source standards."
@@ -3600,7 +3600,7 @@ telecom_segments: [all]
 methods: []
 key_sources: []
 last_reviewed: 2026-12-04
-status: v0.5
+status: v0.6
 part: reference
 order: 3
 summary: "Records the verification status of figures, locators, corrections and residual estimates."
@@ -3922,7 +3922,7 @@ telecom_segments: [mobile network operator, fixed network operator, converged op
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GSMA-MNZ-2026, DT-AR-2024, DT-AR-2025, VODAFONE-AR-2025, VODAFONE-ESG-2025, TELEFONICA-AR-2023, TELEFONICA-AR-2025, TELEFONICA-AENOR-2025, ORANGE-URD-2025, BT-AR-2025, BT-AR-2026, BT-ESG-2025, BT-CRP-2025, BT-SCOPE3-2025, BT-METHOD-2025, TIM-SR-2023, TIM-AR-2024, TIM-AR-2025, ESRS-2026-1563, ATT-2025, ATT-GHG-2025, VERIZON-2024, VERIZON-2025, TMOBILE-2025, CELLNEX-2024, CELLNEX-2025, EQUINIX-2025, EQUINIX-REPORT-2025]
 last_reviewed: 2026-12-04
-status: v0.5
+status: v0.6
 part: reference
 order: 4
 summary: "Provides company data cards for eleven telecom and digital infrastructure companies, with reported totals, category shares and source locators."

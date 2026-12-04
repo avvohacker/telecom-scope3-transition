@@ -7,7 +7,7 @@ telecom_segments: [all]
 methods: []
 key_sources: []
 last_reviewed: 2026-12-04
-status: v0.5
+status: v0.6
 part: reference
 order: 3
 summary: "Records the verification status of figures, locators, corrections and residual estimates."

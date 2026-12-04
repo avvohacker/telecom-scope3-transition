@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: []
 key_sources: [ESRS-2026-1563, TPT, IFRS-S2, SBTI-CNZS-V2, CSRD-2026-470]
 last_reviewed: 2026-12-04
-status: v0.5
+status: v0.6
 part: regulation
 order: 2
 summary: "ESRS E1-1 is the transition plan datapoint in the 2026 European Sustainability Reporting Standards. It asks for the plan's assumptions, levers, investment, governance, locked-in emissions and progress; if no qualifying plan is in place, it requires a statement of that fact and whether and when a plan is expected. It is a disclosure requirement, not a prescription of one plan format."

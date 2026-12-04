@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "corpus" / "reference" / "verification.md"
 DEFAULT_OUT = ROOT / "dist" / "corrections.json"
-CORPUS_VERSION = "0.5"
+CORPUS_VERSION = "0.6"
 SCHEMA_VERSION = "1.0"
 
 
