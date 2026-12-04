@@ -6,10 +6,11 @@ Version 0.2, published 3 December 2026. All rights reserved. The canonical text 
 
 ## Machine-readable exports
 
-These are the v0.2 snapshots. Each URL is versioned; a later release adds a new directory and leaves this one in place.
+These are the v0.2 snapshots. Each URL is versioned; a later release adds a new directory and leaves this one in place. Chunk ids are positional (`DOC-ID#NN`, numbered in section order) and are valid only for the commit that produced this snapshot; record the commit with the id to retrieve an excerpt later.
 
 - [corpus.jsonl](https://avvohacker.github.io/telecom-scope3-transition/dist/v0.2/corpus.jsonl): 282 JSON Lines chunks, one per section. Each object carries the document id and title, level, Scope 3 categories, telecom segments, methods, key sources, review date, chunk id, heading path, text, word count, token estimate and cited sources.
 - [manifest.json](https://avvohacker.github.io/telecom-scope3-transition/dist/v0.2/manifest.json): the 25-document inventory, with identifiers, titles, levels, paths, categories, chunk counts and word counts.
+- [bibliography.json](https://avvohacker.github.io/telecom-scope3-transition/dist/v0.2/bibliography.json): the 56 citation keys, each with its reference text, publication year, bibliography section and URL, so a consumer that loads only `corpus.jsonl` can resolve every cited key.
 - [tables.csv](https://avvohacker.github.io/telecom-scope3-transition/dist/v0.2/tables.csv): 129 rows across 11 tables, one row per value or company-year observation, with year, perimeter, method, source, locator and page.
 - [tables.json](https://avvohacker.github.io/telecom-scope3-transition/dist/v0.2/tables.json): the same rows nested by table, with a `scope` block listing included and excluded tables.
 - [tables.schema.json](https://avvohacker.github.io/telecom-scope3-transition/dist/v0.2/tables.schema.json): JSON Schema draft 2020-12 for `tables.json`.

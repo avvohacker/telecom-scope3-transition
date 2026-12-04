@@ -13,9 +13,9 @@ are supported, which is all the corpus uses.
 The check also fails when a bibliography entry is never cited or when the
 published counts in README.md, docs/index.html, docs/corpus.html, index.md,
 corpus/reference/bibliography.md or corpus/reference/verification.md disagree
-with the generated corpus. It compares dist/corpus.jsonl and dist/manifest.json
-with what a build would write, so a stale build fails; the manifest's
-generated_at records the build time and is not compared.
+with the generated corpus. It compares dist/corpus.jsonl, dist/manifest.json
+and dist/bibliography.json with what a build would write, so a stale build
+fails; the manifest's generated_at records the build time and is not compared.
 """
 
 from __future__ import annotations
@@ -48,7 +48,10 @@ ID_PATTERN = re.compile(r"^S3-TEL-[A-Z0-9-]+$")
 HEADING_PATTERN = re.compile(r"^(#{2,3})\s+(.*)$")
 CITATION_PATTERN = re.compile(r"\[([A-Z][A-Z0-9-]{1,30})(?:,[^\]]+)?\]")
 BARE_CITATION_PATTERN = re.compile(r"\[([A-Z][A-Z0-9-]{1,30})\]")
-BIB_KEY_PATTERN = re.compile(r"^###\s+([A-Z][A-Z0-9-]+)\s*$", re.MULTILINE)
+BIB_ENTRY_PATTERN = re.compile(r"^###\s+([A-Z][A-Z0-9-]+)\s*$", re.MULTILINE)
+BIB_SECTION_PATTERN = re.compile(r"^##\s+(.+?)\s*$", re.MULTILINE)
+PUBLISHED_PATTERN = re.compile(r"^Published:\s+((?:19|20)\d{2})\.?$", re.MULTILINE)
+BIB_URL_PATTERN = re.compile(r"<(https?://[^>]+)>")
 
 
 def parse_scalar(raw: str):
@@ -93,14 +96,48 @@ def split_frontmatter(text: str):
     return meta, body
 
 
-def bibliography_keys() -> set[str]:
+def parse_bibliography() -> dict[str, dict]:
+    """Parse the bibliography into one record per citation key."""
     if not BIBLIOGRAPHY.exists():
-        return set()
-    keys = BIB_KEY_PATTERN.findall(BIBLIOGRAPHY.read_text(encoding="utf-8"))
-    duplicates = sorted({key for key in keys if keys.count(key) > 1})
-    if duplicates:
-        raise ValueError("duplicate bibliography entries: " + ", ".join(duplicates))
-    return set(keys)
+        return {}
+    text = BIBLIOGRAPHY.read_text(encoding="utf-8")
+    entries: dict[str, dict] = {}
+    matches = list(BIB_ENTRY_PATTERN.finditer(text))
+    sections = list(BIB_SECTION_PATTERN.finditer(text))
+    for index, match in enumerate(matches):
+        key = match.group(1)
+        if key in entries:
+            raise ValueError(f"duplicate bibliography entry: {key}")
+        start = match.end()
+        end = matches[index + 1].start() if index + 1 < len(matches) else len(text)
+        for section in sections:
+            if start <= section.start() < end:
+                end = section.start()
+                break
+        body = text[start:end].strip()
+        published = PUBLISHED_PATTERN.findall(body)
+        if len(published) != 1:
+            raise ValueError(
+                f"bibliography entry {key!r} has {len(published)} "
+                "'Published: YYYY.' lines, expected one"
+            )
+        citation = PUBLISHED_PATTERN.sub("", body).strip()
+        if not citation:
+            raise ValueError(f"bibliography entry {key!r} has no citation text")
+        section_name = ""
+        for section in sections:
+            if section.start() < match.start():
+                section_name = section.group(1).strip()
+            else:
+                break
+        url = BIB_URL_PATTERN.search(citation)
+        entries[key] = {
+            "section": section_name,
+            "year": int(published[0]),
+            "url": url.group(1) if url else "",
+            "citation": citation,
+        }
+    return entries
 
 
 def iter_documents():
@@ -327,17 +364,25 @@ def display(path: Path) -> str:
         return str(path)
 
 
-def compare_outputs(out_dir: Path, corpus_bytes: bytes, manifest: dict) -> list[str]:
+def compare_outputs(
+    out_dir: Path, corpus_bytes: bytes, bibliography_bytes: bytes, manifest: dict
+) -> list[str]:
     """Compare the committed build outputs with what a build would write."""
     errors: list[str] = []
     rebuild = "run python3 tools/build_corpus.py"
     corpus_path = out_dir / "corpus.jsonl"
+    bibliography_path = out_dir / "bibliography.json"
     manifest_path = out_dir / "manifest.json"
 
     if not corpus_path.exists():
         errors.append(f"{display(corpus_path)}: missing; {rebuild}")
     elif corpus_path.read_bytes() != corpus_bytes:
         errors.append(f"{display(corpus_path)}: stale; {rebuild}")
+
+    if not bibliography_path.exists():
+        errors.append(f"{display(bibliography_path)}: missing; {rebuild}")
+    elif bibliography_path.read_bytes() != bibliography_bytes:
+        errors.append(f"{display(bibliography_path)}: stale; {rebuild}")
 
     if not manifest_path.exists():
         errors.append(f"{display(manifest_path)}: missing; {rebuild}")
@@ -368,10 +413,11 @@ def main(argv=None) -> int:
     args = parser.parse_args(argv)
 
     try:
-        known_sources = bibliography_keys()
+        bibliography = parse_bibliography()
     except ValueError as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1
+    known_sources = set(bibliography)
     if not known_sources:
         print("ERROR: bibliography has no parseable '### KEY' entries", file=sys.stderr)
         return 1
@@ -438,9 +484,22 @@ def main(argv=None) -> int:
         "bibliography_keys": len(known_sources),
         "documents": doc_rows,
     }
+    bibliography_bytes = (
+        json.dumps(
+            {
+                "corpus_version": "0.2",
+                "source": "corpus/reference/bibliography.md",
+                "entry_count": len(bibliography),
+                "entries": bibliography,
+            },
+            ensure_ascii=False,
+            indent=2,
+        )
+        + "\n"
+    ).encode("utf-8")
 
     if args.check:
-        errors = compare_outputs(out_dir, corpus_bytes, manifest)
+        errors = compare_outputs(out_dir, corpus_bytes, bibliography_bytes, manifest)
         if errors:
             for error in errors:
                 print(f"ERROR: {error}", file=sys.stderr)
@@ -449,21 +508,25 @@ def main(argv=None) -> int:
         print(
             f"OK: {len(docs)} documents, {len(all_chunks)} chunks, "
             f"{len(known_sources)} bibliography keys, all cited; "
-            f"{display(out_dir / 'corpus.jsonl')} and "
+            f"{display(out_dir / 'corpus.jsonl')}, "
+            f"{display(out_dir / 'bibliography.json')} and "
             f"{display(out_dir / 'manifest.json')} are current."
         )
         return 0
 
     out_dir.mkdir(parents=True, exist_ok=True)
     jsonl_path = out_dir / "corpus.jsonl"
+    bibliography_path = out_dir / "bibliography.json"
     manifest_path = out_dir / "manifest.json"
     jsonl_path.write_bytes(corpus_bytes)
+    bibliography_path.write_bytes(bibliography_bytes)
     manifest_path.write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 
     print(
-        f"Wrote {display(jsonl_path)} ({len(all_chunks)} chunks) and "
+        f"Wrote {display(jsonl_path)} ({len(all_chunks)} chunks), "
+        f"{display(bibliography_path)} ({len(bibliography)} entries) and "
         f"{display(manifest_path)} ({len(docs)} documents)."
     )
     return 0

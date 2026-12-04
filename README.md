@@ -70,9 +70,9 @@ Every citation now carries a page, section, table, box or criterion locator. The
 
 The corpus is designed for retrieval-augmented generation (RAG). Three entry points work well:
 
-1. **Whole-corpus ingest.** Load `dist/corpus.jsonl`, one JSON object per section, with stable `chunk_id`, document metadata, heading path and estimated token count.
+1. **Whole-corpus ingest.** Load `dist/corpus.jsonl`, one JSON object per section, with positional `chunk_id`, document metadata, heading path and estimated token count. Chunk ids are numbered in section order within each document (`DOC-ID#NN`). They are valid only for the commit that produced the export, because editing a document can renumber the sections after it. To retrieve an excerpt later, record the commit and the `chunk_id` together.
 2. **Document routing.** Give the model `index.md` first and let it select documents by question, then load only those files.
-3. **Question answering.** Retrieve the top chunks by embedding similarity, then require the model to cite source keys exactly as written, with a locator (for example `[GHGP-S3, §5.4]`). The bibliography resolves every key.
+3. **Question answering.** Retrieve the top chunks by embedding similarity, then require the model to cite source keys exactly as written, with a locator (for example `[GHGP-S3, §5.4]`). `dist/bibliography.json` resolves every key to its reference, publication year, bibliography section and URL, so a consumer that loads only the corpus does not need the repository.
 
 Recommended prompt constraint:
 
@@ -117,7 +117,7 @@ python3 tools/build_corpus.py
 python3 tools/export_tables.py
 ```
 
-This validates frontmatter, citation keys, locators and bibliography coverage, then writes `dist/corpus.jsonl` (one JSON object per section) and `dist/manifest.json` (document inventory). It fails if a bibliography entry is never cited or if the document, section or bibliography counts in `README.md`, `docs/index.html`, `docs/corpus.html`, `index.md`, `corpus/reference/bibliography.md` or `corpus/reference/verification.md` disagree with the corpus. In check mode it also compares `dist/corpus.jsonl` and `dist/manifest.json` with what a build would write, so a stale build fails; the manifest's `generated_at` timestamp records the build time and is not compared.
+This validates frontmatter, citation keys, locators and bibliography coverage, then writes `dist/corpus.jsonl` (one JSON object per section), `dist/bibliography.json` (citation keys mapped to their references) and `dist/manifest.json` (document inventory). It fails if a bibliography entry is never cited or if the document, section or bibliography counts in `README.md`, `docs/index.html`, `docs/corpus.html`, `index.md`, `corpus/reference/bibliography.md` or `corpus/reference/verification.md` disagree with the corpus. In check mode it also compares `dist/corpus.jsonl`, `dist/bibliography.json` and `dist/manifest.json` with what a build would write, so a stale build fails; the manifest's `generated_at` timestamp records the build time and is not compared.
 
 The table exporter covers the 10 quantitative tables in the verification register (sections 3.1-3.6 and 4.1-4.4) and the five company data cards. The card tables are normalised into one 15-row table, one row per company and year, with `company`, `scope3_tco2e`, `scope3_share_pct`, `scope1_2_tco2e`, `total_tco2e`, `scope2_basis`, perimeter, method, source and page. Vodafone's values are converted from MtCO2e to tCO2e; the reported value remains in `reported_scope3`. The export contains 129 rows across 11 tables. It writes `dist/tables.csv`, one row per value or company-year observation, and `dist/tables.json`, nested by table. Both carry the year, perimeter, method, source and page fields; the CSV also keeps the original row as JSON in `cells_json`. `year` is the data year or target year stated in or for the row, or the table default; `year_basis` records whether that year is a data year (`data`), a target year (`target`), a rule or standard year (`rule`) or the table default (`default`). `source_year` is the publication year stated in the entry's `Published: YYYY.` line. When a row cites more than one source, it is the year of the first key, the primary reference for that row. `page` is blank when the source uses a section, table, box, criterion or worksheet instead of a printed page: the full reference remains in `locator`. For derived and illustrative rows, `source` is `derived` or `illustrative` and `locator` points to the corpus document. `tables.json` also has a top-level `scope` block listing the included tables and the excluded tables with the reason for each exclusion. `dist/tables.sha256` contains the SHA-256 checksums of the CSV, the JSON and the three source files. Verify them from the repository root with:
 
@@ -133,14 +133,14 @@ python3 tools/check_tables.py
 
 The check needs no third-party package. It validates every field against the schema, rejects any schema keyword the validator does not enforce, so a misspelt keyword cannot disable a rule silently, and then confirms that the CSV header, row order, row counts, per-row values and recorded SHA-256 checksum agree with the JSON.
 
-The site publishes a versioned snapshot of the six export files under `docs/dist/v0.2/`, so a cited URL keeps working after a later corpus release. The snapshot is committed; a new version adds a new `docs/dist/vX.Y/` directory and leaves the old one in place. The Pages workflow checks that the current snapshot matches `dist/` byte for byte before deploying. To refresh the v0.2 snapshot locally:
+The site publishes a versioned snapshot of the seven export files under `docs/dist/v0.2/`, so a cited URL keeps working after a later corpus release. The snapshot is committed; a new version adds a new `docs/dist/vX.Y/` directory and leaves the old one in place. The Pages workflow checks that the current snapshot matches `dist/` byte for byte before deploying. To refresh the v0.2 snapshot locally:
 
 ```bash
 mkdir -p docs/dist/v0.2
-cp dist/corpus.jsonl dist/manifest.json dist/tables.csv dist/tables.json dist/tables.schema.json dist/tables.sha256 docs/dist/v0.2/
+cp dist/corpus.jsonl dist/bibliography.json dist/manifest.json dist/tables.csv dist/tables.json dist/tables.schema.json dist/tables.sha256 docs/dist/v0.2/
 ```
 
-Use `--check` on both generators in continuous integration (CI) to validate without writing, then run the table check. `tables.sha256` is deterministic, so a stale export or a changed source file fails the check. The workflow also compares the six versioned files with `dist/`, so a snapshot that diverges from the build fails the run.
+Use `--check` on both generators in continuous integration (CI) to validate without writing, then run the table check. `tables.sha256` is deterministic, so a stale export or a changed source file fails the check. The workflow also compares the seven versioned files with `dist/`, so a snapshot that diverges from the build fails the run.
 
 ## Status and limitations
 
