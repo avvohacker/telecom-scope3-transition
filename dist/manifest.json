@@ -1,9 +1,9 @@
 {
-  "corpus_version": "0.3",
-  "generated_at": "2026-12-04T15:23:44+00:00",
-  "document_count": 26,
-  "chunk_count": 296,
-  "bibliography_keys": 63,
+  "corpus_version": "0.4",
+  "generated_at": "2026-12-04T15:48:11+00:00",
+  "document_count": 27,
+  "chunk_count": 310,
+  "bibliography_keys": 68,
   "documents": [
     {
       "id": "S3-TEL-00",
@@ -262,7 +262,7 @@
         15
       ],
       "chunks": 9,
-      "words": 875
+      "words": 906
     },
     {
       "id": "S3-TEL-18",
@@ -346,7 +346,22 @@
         11
       ],
       "chunks": 12,
-      "words": 2260
+      "words": 2326
+    },
+    {
+      "id": "S3-TEL-23",
+      "title": "CSRD/ESRS (2026): E1-6, E1-8, value-chain cap, assurance and phase-in",
+      "level": "applied",
+      "path": "corpus/23-csrd-esrs-2026.md",
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        11,
+        15
+      ],
+      "chunks": 13,
+      "words": 4182
     },
     {
       "id": "S3-TEL-REF-01",
@@ -363,8 +378,8 @@
       "level": "reference",
       "path": "corpus/reference/verification.md",
       "scope3_categories": [],
-      "chunks": 20,
-      "words": 4205
+      "chunks": 21,
+      "words": 4421
     },
     {
       "id": "S3-TEL-REF-04",
@@ -388,7 +403,7 @@
         15
       ],
       "chunks": 11,
-      "words": 3780
+      "words": 3807
     }
   ]
 }

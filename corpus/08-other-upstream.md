@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [activity-based, average-data, spend-based]
 key_sources: [GHGP-S3, ITU-SUP57, ITU-SUP64, NGMN-ESR, DESNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.3
+status: v0.4
 ---
 
 # Scope 3 Categories 4-8: other upstream categories

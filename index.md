@@ -244,9 +244,19 @@ Categories: outside the inventory.
 
 Categories: 1-3, 11.
 
+### S3-TEL-23 — CSRD/ESRS (2026)
+`corpus/23-csrd-esrs-2026.md`
+
+- Which CSRD undertakings are in scope from FY2027, and what changes?
+- Why is E1-6 now about targets, and where are the gross Scope 1, 2 and 3 emissions?
+- What does the value-chain cap allow a reporter to request from a smaller supplier?
+- What does limited assurance cover, and which disclosures are phased in?
+
+Categories: 1-3, 11, 15.
+
 ## Reference
 
 - [Glossary](corpus/reference/glossary.md) — terms and acronyms.
-- [Bibliography](corpus/reference/bibliography.md) — the 63 cited sources, with identifiers and links.
+- [Bibliography](corpus/reference/bibliography.md) — the 68 cited sources, with identifiers and links.
 - [Verification register](corpus/reference/verification.md) — corrections, verified figures and the estimate inventory.
 - [Company data cards](corpus/reference/company-data-cards.md) — Deutsche Telekom, Vodafone, Telefónica, Orange, BT and TIM: 2023-2025 Scope 3, perimeter, method, sources and GSMA comparison.

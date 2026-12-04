@@ -6,13 +6,13 @@ scope3_categories: []
 telecom_segments: [all]
 methods: []
 key_sources: []
-last_reviewed: 2026-12-03
-status: v0.3
+last_reviewed: 2026-12-04
+status: v0.4
 ---
 
 # Bibliography
 
-Every citation key used in the corpus resolves to an entry below. The bibliography has 63 entries, all cited in the corpus. Access date is 2026-12-04 unless stated. Prefer the publisher's landing page over a file link, because file links change.
+Every citation key used in the corpus resolves to an entry below. The bibliography has 68 entries, all cited in the corpus. Access date is 2026-12-04 unless stated. Prefer the publisher's landing page over a file link, because file links change.
 
 ## Standards and protocol guidance
 
@@ -117,6 +117,43 @@ Published: 2023.
 
 International Sustainability Standards Board (ISSB). *IFRS S2 Climate-related Disclosures*, June 2023; IFRS Foundation guidance *Disclosing information about an entity's climate-related transition, including information about transition plans, in accordance with IFRS S2*, June 2025.
 <https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate-related-disclosures/>
+
+## EU sustainability reporting
+
+### CSRD-2022-2464
+
+Published: 2022.
+
+European Parliament and Council of the European Union. *Directive (EU) 2022/2464 of 14 December 2022 amending Regulation (EU) No 537/2014, Directive 2004/109/EC, Directive 2006/43/EC and Directive 2013/34/EU, as regards corporate sustainability reporting* (Corporate Sustainability Reporting Directive, CSRD). Official Journal of the European Union, OJ L 322, 16.12.2022, p. 15.
+<https://eur-lex.europa.eu/eli/dir/2022/2464/oj/eng>
+
+### ESRS-2023-2772
+
+Published: 2023.
+
+European Commission. *Commission Delegated Regulation (EU) 2023/2772 of 31 July 2023 supplementing Directive 2013/34/EU of the European Parliament and of the Council as regards sustainability reporting standards*. Official Journal of the European Union, OJ L, 2023/2772, 22.12.2023.
+<https://eur-lex.europa.eu/eli/reg_del/2023/2772/oj/eng>
+
+### CSRD-2026-470
+
+Published: 2026.
+
+European Parliament and Council of the European Union. *Directive (EU) 2026/470 of 24 February 2026 amending Directives 2006/43/EC, 2013/34/EU, (EU) 2022/2464 and (EU) 2024/1760 as regards certain corporate sustainability reporting requirements and certain corporate sustainability due diligence requirements* (Omnibus I). Official Journal of the European Union, OJ L, 2026/470, 26.2.2026.
+<https://eur-lex.europa.eu/eli/dir/2026/470/oj/eng>
+
+### ESRS-2026-1563
+
+Published: 2026.
+
+European Commission. *Commission Delegated Regulation (EU) 2026/1563 of 3 July 2026 amending Delegated Regulation (EU) 2023/2772 as regards the simplification of certain sustainability reporting standards*. Official Journal of the European Union, OJ L, 2026/1563, 21.9.2026. In force from 10 November 2026; applies to financial years beginning on or after 1 January 2027, with an option for financial years beginning in 2026.
+<https://eur-lex.europa.eu/eli/reg_del/2026/1563/oj/eng>
+
+### ESRS-VC-2026-1560
+
+Published: 2026.
+
+European Commission. *Commission Delegated Regulation (EU) 2026/1560 of 3 July 2026 supplementing Directive 2013/34/EU of the European Parliament and of the Council by establishing sustainability reporting standards for voluntary use by undertakings protected by the value chain cap*. Official Journal of the European Union, OJ L, 2026/1560, 21.9.2026. Article 3 applies to financial years beginning on or after 1 January 2027.
+<https://eur-lex.europa.eu/eli/reg_del/2026/1560/oj/eng>
 
 ## Telecom sector
 

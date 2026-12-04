@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: []
 key_sources: [GHGP-S3, GHGP-FAQ, ITU-SUP57, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.3
+status: v0.4
 ---
 
 # The 15 Scope 3 categories and their telecom relevance

@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, ITU-SUP57, GSMA-MNZ-2026, WORLD-BANK-GREENTEL]
 last_reviewed: 2026-12-03
-status: v0.3
+status: v0.4
 ---
 
 # Scope 3 Category 2: capital goods

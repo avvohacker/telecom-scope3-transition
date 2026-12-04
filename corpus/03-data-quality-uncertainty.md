@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, GHGP-S3-GUIDE, GHGP-FAQ, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.3
+status: v0.4
 ---
 
 # Data quality, uncertainty and screening

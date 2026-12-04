@@ -7,7 +7,7 @@ telecom_segments: [all]
 methods: []
 key_sources: []
 last_reviewed: 2026-12-04
-status: v0.3
+status: v0.4
 ---
 
 # Verification register
@@ -57,7 +57,7 @@ The corpus review date is 2026-12-04. Sources published after that date are outs
 ### 2.1 Bibliographic corrections
 
 - `ITU-L1420` was dated 2021 in the bibliography. The current edition is ITU-T L.1420 (02/2012), approved on 6 February 2012; the entry and the citation in Document 19 now use that edition.
-- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 63 entries, all cited.
+- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 68 entries, all cited.
 
 ## 3. Verified figures
 
@@ -181,6 +181,19 @@ The corpus review date is 2026-12-04. Sources published after that date are outs
 | EU data-centre reporting threshold | installed IT power demand of at least 500 kW | EU-DC-2024, Art. 1 | R |
 | PUE definition | total data-centre energy divided by IT equipment energy over 12 months | ISO-IEC-30134-2, §3.1.2 | R |
 
+### 3.8 CSRD and ESRS (2026)
+
+| Figure or rule | Value | Locator | Status |
+|---|---|---|---|
+| CSRD scope threshold | more than EUR 450 million net turnover and more than 1,000 average employees; both must be exceeded | CSRD-2026-470, Art. 2(4)(a); Art. 19a(1) | R |
+| CSRD scope start | financial years beginning on or after 1 January 2027 | CSRD-2026-470, recital 31; Art. 5(2) | R |
+| ESRS (2026) application | mandatory from FY2027; optional for FY2026 with the version stated | ESRS-2026-1563, Art. 2 | R |
+| E1-6 subject | climate-related targets | ESRS-2026-1563, ESRS E1-6, para. 23 | R |
+| E1-8 subject | gross Scope 1, 2 and 3 GHG emissions | ESRS-2026-1563, ESRS E1-8, para. 29 | R |
+| Value-chain cap | protected undertaking at or below 1,000 employees; only Annex II datapoints of Regulation (EU) 2026/1560 | CSRD-2026-470, Art. 2(4)(b); Art. 19a(3); ESRS-VC-2026-1560, Art. 3(2) | R |
+| Value-chain transition | first three financial years; explain missing information, then direct data or estimates | CSRD-2026-470, Art. 2(4)(b); Art. 19a(3); ESRS-2026-1563, ESRS 1, para. 123 | R |
+| Limited assurance | the only statutory level; reasonable assurance removed; standards due 1 July 2027 | CSRD-2026-470, recitals 4-5; Art. 2(12)(a) | R |
+
 ## 4. Numbers that remain estimated, modelled or illustrative
 
 The corpus distinguishes four kinds of non-measured number. None of them should be read as a company-specific result.
@@ -261,7 +274,7 @@ These are criteria, not measurements. They are included here because readers oft
 
 ## 5. What was not verified
 
-- Company-specific inventories: the five data cards in [`company-data-cards.md`](company-data-cards.md) verify reported totals, category shares and their locators against company reports, but do not audit the underlying models or assurance. Target progress is not covered.
+- Company-specific inventories: the six data cards in [`company-data-cards.md`](company-data-cards.md) verify reported totals, category shares and their locators against company reports, but do not audit the underlying models or assurance. Target progress is not covered.
 - Supplier product carbon footprints: no supplier PCF was audited for this register.
 - Country-level grid factors other than the United Kingdom: the corpus cites the IEA database and national sources but does not reproduce every factor.
 - The future effect of SBTi V2.0: the standard is in transition; the register records the text as published, not later interpretations.

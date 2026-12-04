@@ -1,0 +1,409 @@
+{
+  "corpus_version": "0.4",
+  "generated_at": "2026-12-04T15:48:11+00:00",
+  "document_count": 27,
+  "chunk_count": 310,
+  "bibliography_keys": 68,
+  "documents": [
+    {
+      "id": "S3-TEL-00",
+      "title": "The telecom value chain and where emissions sit",
+      "level": "foundational",
+      "path": "corpus/00-telecom-value-chain.md",
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        8,
+        11,
+        13,
+        15
+      ],
+      "chunks": 8,
+      "words": 1255
+    },
+    {
+      "id": "S3-TEL-01",
+      "title": "Scopes, boundaries and consolidation",
+      "level": "foundational",
+      "path": "corpus/01-scopes-boundaries-consolidation.md",
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        8,
+        13,
+        15
+      ],
+      "chunks": 8,
+      "words": 1111
+    },
+    {
+      "id": "S3-TEL-02",
+      "title": "The 15 Scope 3 categories and their telecom relevance",
+      "level": "foundational",
+      "path": "corpus/02-scope3-categories.md",
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chunks": 10,
+      "words": 1145
+    },
+    {
+      "id": "S3-TEL-03",
+      "title": "Data quality, uncertainty and screening",
+      "level": "foundational",
+      "path": "corpus/03-data-quality-uncertainty.md",
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        8,
+        11,
+        15
+      ],
+      "chunks": 9,
+      "words": 1016
+    },
+    {
+      "id": "S3-TEL-04",
+      "title": "Emission factors: sources, matching and common errors",
+      "level": "foundational",
+      "path": "corpus/04-emission-factors.md",
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        11
+      ],
+      "chunks": 14,
+      "words": 1083
+    },
+    {
+      "id": "S3-TEL-05",
+      "title": "Scope 3 Category 1: purchased goods and services",
+      "level": "applied",
+      "path": "corpus/05-cat1-purchased-goods-services.md",
+      "scope3_categories": [
+        1
+      ],
+      "chunks": 15,
+      "words": 1162
+    },
+    {
+      "id": "S3-TEL-06",
+      "title": "Scope 3 Category 2: capital goods",
+      "level": "applied",
+      "path": "corpus/06-cat2-capital-goods.md",
+      "scope3_categories": [
+        2
+      ],
+      "chunks": 14,
+      "words": 999
+    },
+    {
+      "id": "S3-TEL-07",
+      "title": "Scope 3 Category 3: fuel- and energy-related activities",
+      "level": "applied",
+      "path": "corpus/07-cat3-fuel-energy-related.md",
+      "scope3_categories": [
+        3
+      ],
+      "chunks": 11,
+      "words": 819
+    },
+    {
+      "id": "S3-TEL-08",
+      "title": "Scope 3 Categories 4-8: transport, waste, travel, commuting and leased assets",
+      "level": "applied",
+      "path": "corpus/08-other-upstream.md",
+      "scope3_categories": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "chunks": 8,
+      "words": 949
+    },
+    {
+      "id": "S3-TEL-09",
+      "title": "Scope 3 Categories 9, 10, 12, 13 and 14: downstream emissions other than use",
+      "level": "applied",
+      "path": "corpus/09-downstream-non-use.md",
+      "scope3_categories": [
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "chunks": 8,
+      "words": 872
+    },
+    {
+      "id": "S3-TEL-10",
+      "title": "Scope 3 Category 11: use of sold products",
+      "level": "applied",
+      "path": "corpus/10-cat11-use-of-sold-products.md",
+      "scope3_categories": [
+        11
+      ],
+      "chunks": 13,
+      "words": 1050
+    },
+    {
+      "id": "S3-TEL-11",
+      "title": "Scope 3 Category 15: investments",
+      "level": "applied",
+      "path": "corpus/11-cat15-investments.md",
+      "scope3_categories": [
+        15
+      ],
+      "chunks": 9,
+      "words": 717
+    },
+    {
+      "id": "S3-TEL-12",
+      "title": "Network energy efficiency: where energy goes and how to measure it",
+      "level": "applied",
+      "path": "corpus/12-network-energy-efficiency.md",
+      "scope3_categories": [
+        2,
+        3,
+        11
+      ],
+      "chunks": 9,
+      "words": 842
+    },
+    {
+      "id": "S3-TEL-13",
+      "title": "Renewables and self-generation: accounting for electricity",
+      "level": "applied",
+      "path": "corpus/13-renewables-self-generation.md",
+      "scope3_categories": [
+        1,
+        2,
+        3
+      ],
+      "chunks": 15,
+      "words": 1163
+    },
+    {
+      "id": "S3-TEL-14",
+      "title": "Circular economy: reducing waste and recovering resources",
+      "level": "applied",
+      "path": "corpus/14-circular-economy.md",
+      "scope3_categories": [
+        1,
+        2,
+        5,
+        12
+      ],
+      "chunks": 11,
+      "words": 1066
+    },
+    {
+      "id": "S3-TEL-15",
+      "title": "Supplier engagement and procurement",
+      "level": "applied",
+      "path": "corpus/15-supplier-engagement.md",
+      "scope3_categories": [
+        1,
+        2
+      ],
+      "chunks": 12,
+      "words": 971
+    },
+    {
+      "id": "S3-TEL-16",
+      "title": "Target setting with the Science Based Targets initiative",
+      "level": "applied",
+      "path": "corpus/16-target-setting-sbti.md",
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        11,
+        15
+      ],
+      "chunks": 10,
+      "words": 1192
+    },
+    {
+      "id": "S3-TEL-17",
+      "title": "Transition plan frameworks: TPT, IFRS S2 and what disclosure expects",
+      "level": "applied",
+      "path": "corpus/17-transition-plan-frameworks.md",
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        11,
+        15
+      ],
+      "chunks": 9,
+      "words": 906
+    },
+    {
+      "id": "S3-TEL-18",
+      "title": "Building the transition plan: levers, capex, governance and adaptation",
+      "level": "applied",
+      "path": "corpus/18-transition-plan-components.md",
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        11,
+        15
+      ],
+      "chunks": 12,
+      "words": 1122
+    },
+    {
+      "id": "S3-TEL-19",
+      "title": "The annual Scope 3 measurement workflow",
+      "level": "applied",
+      "path": "corpus/19-measurement-workflow.md",
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chunks": 12,
+      "words": 1128
+    },
+    {
+      "id": "S3-TEL-20",
+      "title": "Calculation recipes for telecom Scope 3",
+      "level": "applied",
+      "path": "corpus/20-calculation-recipes.md",
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12,
+        15
+      ],
+      "chunks": 19,
+      "words": 1141
+    },
+    {
+      "id": "S3-TEL-21",
+      "title": "Enablement and avoided emissions: counting effects outside the inventory",
+      "level": "applied",
+      "path": "corpus/21-enablement-avoided-emissions.md",
+      "scope3_categories": [],
+      "chunks": 11,
+      "words": 909
+    },
+    {
+      "id": "S3-TEL-22",
+      "title": "Data centres and AI demand: Scope 3 accounting",
+      "level": "applied",
+      "path": "corpus/22-data-centres-ai-demand.md",
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        11
+      ],
+      "chunks": 12,
+      "words": 2326
+    },
+    {
+      "id": "S3-TEL-23",
+      "title": "CSRD/ESRS (2026): E1-6, E1-8, value-chain cap, assurance and phase-in",
+      "level": "applied",
+      "path": "corpus/23-csrd-esrs-2026.md",
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        11,
+        15
+      ],
+      "chunks": 13,
+      "words": 4182
+    },
+    {
+      "id": "S3-TEL-REF-01",
+      "title": "Glossary of terms and acronyms",
+      "level": "reference",
+      "path": "corpus/reference/glossary.md",
+      "scope3_categories": [],
+      "chunks": 6,
+      "words": 1159
+    },
+    {
+      "id": "S3-TEL-REF-03",
+      "title": "Verification register: figures, locators and residual estimates",
+      "level": "reference",
+      "path": "corpus/reference/verification.md",
+      "scope3_categories": [],
+      "chunks": 21,
+      "words": 4421
+    },
+    {
+      "id": "S3-TEL-REF-04",
+      "title": "Company data cards: six telecom operators, 2023-2025",
+      "level": "reference",
+      "path": "corpus/reference/company-data-cards.md",
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "chunks": 11,
+      "words": 3807
+    }
+  ]
+}

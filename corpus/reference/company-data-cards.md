@@ -5,9 +5,9 @@ level: reference
 scope3_categories: [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15]
 telecom_segments: [mobile network operator, fixed network operator, converged operator]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GSMA-MNZ-2026, DT-AR-2024, DT-AR-2025, VODAFONE-AR-2025, VODAFONE-ESG-2025, TELEFONICA-AR-2023, TELEFONICA-AR-2025, TELEFONICA-AENOR-2025, ORANGE-URD-2025, BT-AR-2025, BT-AR-2026, BT-ESG-2025, BT-CRP-2025, BT-SCOPE3-2025, BT-METHOD-2025, TIM-SR-2023, TIM-AR-2024, TIM-AR-2025]
+key_sources: [GSMA-MNZ-2026, DT-AR-2024, DT-AR-2025, VODAFONE-AR-2025, VODAFONE-ESG-2025, TELEFONICA-AR-2023, TELEFONICA-AR-2025, TELEFONICA-AENOR-2025, ORANGE-URD-2025, BT-AR-2025, BT-AR-2026, BT-ESG-2025, BT-CRP-2025, BT-SCOPE3-2025, BT-METHOD-2025, TIM-SR-2023, TIM-AR-2024, TIM-AR-2025, ESRS-2026-1563]
 last_reviewed: 2026-12-04
-status: v0.3
+status: v0.4
 ---
 
 # Company data cards: Deutsche Telekom, Vodafone, Telefónica, Orange, BT and TIM
@@ -141,7 +141,7 @@ TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalon
 
 **Perimeter.** The 2023 inventory covers TIM S.p.A. and the companies consolidated line by line at 31 December 2023, before the disposal of FiberCop/NetCo; it reports only Categories 1, 2 and 11. The 2024 inventory is the post-NetCo Group; the 2024 row uses the 2025-report restatement, which covers 13 categories after adding Categories 4, 5, 6, 7, 9, 13, 14 and 15 to the five first reported. The 2025 inventory covers the same 13 categories, excluding Categories 8 and 10 as not relevant. Scope 1 and 2 are split by financial and operational control. [TIM-SR-2023, p. 141] [TIM-AR-2025, pp. 188-193]
 
-**Method.** The 2023 report uses the Global Reporting Initiative (GRI) standards and the GHG Protocol. Categories 1 and 2 are spend-based with Eurostat NACE factors; Category 11 uses sell-out data and manufacturer life-cycle data. The 2024 and 2025 reports follow the Corporate Sustainability Reporting Directive (CSRD), Italian Legislative Decree 125/24 and the European Sustainability Reporting Standards, with the GHG Protocol Corporate Standard and Scope 3 Standard. Categories 1 and 2 remain spend-based, with the average-data method for devices; Category 3 is activity-based; Category 11 uses the product-use method. Scope 2 is market-based in the table. [TIM-SR-2023, p. 141] [TIM-AR-2025, pp. 191-193]
+**Method.** The 2023 report uses the Global Reporting Initiative (GRI) standards and the GHG Protocol. Categories 1 and 2 are spend-based with Eurostat NACE factors; Category 11 uses sell-out data and manufacturer life-cycle data. The 2024 and 2025 reports follow the Corporate Sustainability Reporting Directive (CSRD), Italian Legislative Decree 125/24 and the European Sustainability Reporting Standards applicable to those years, which are the 2023 set; the revised ESRS (2026) apply from FY2027 and do not retroactively change these figures `[ESRS-2026-1563, Art. 2]`. They use the GHG Protocol Corporate Standard and Scope 3 Standard. Categories 1 and 2 remain spend-based, with the average-data method for devices; Category 3 is activity-based; Category 11 uses the product-use method. Scope 2 is market-based in the table. [TIM-SR-2023, p. 141] [TIM-AR-2025, pp. 191-193]
 
 **Source and page.** 2023: [TIM-SR-2023, p. 141]. 2024 restated and 2025: [TIM-AR-2025, p. 188]; the category table is [TIM-AR-2025, p. 193]. The 2024 report first published 2,025,399.85 tCO2e for Scope 3 with five categories [TIM-AR-2024, p. 193]; the 2025 report restates it to 2,170,925.37 tCO2e with 13 categories. The increase is the eight added categories; the five original categories were not restated. [TIM-AR-2025, pp. 188-190]
 

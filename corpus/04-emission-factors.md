@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [supplier-specific, average-data, spend-based]
 key_sources: [DESNZ-2026, IEA, GHGP-S2, GHGP-S3-GUIDE, GHGP-ICT]
 last_reviewed: 2026-12-03
-status: v0.3
+status: v0.4
 ---
 
 # Emission factors: sources, matching and common errors

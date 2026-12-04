@@ -477,7 +477,7 @@ def main(argv=None) -> int:
         json.dumps(chunk, ensure_ascii=False) + "\n" for chunk in all_chunks
     ).encode("utf-8")
     manifest = {
-        "corpus_version": "0.3",
+        "corpus_version": "0.4",
         "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         "document_count": len(docs),
         "chunk_count": len(all_chunks),
@@ -487,7 +487,7 @@ def main(argv=None) -> int:
     bibliography_bytes = (
         json.dumps(
             {
-                "corpus_version": "0.3",
+                "corpus_version": "0.4",
                 "source": "corpus/reference/bibliography.md",
                 "entry_count": len(bibliography),
                 "entries": bibliography,

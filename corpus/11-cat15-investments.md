@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [PCAF attribution, equity share, project finance]
 key_sources: [GHGP-S3, PCAF, GSMA-MNZ-2026, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.3
+status: v0.4
 ---
 
 # Scope 3 Category 15: investments

@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [metering, benchmarking, energy intensity metrics]
 key_sources: [GSMA-MNZ-2026, GSMAI-EE, ERICSSON-RAN, NGMN-ESR, ITU-L1390]
 last_reviewed: 2026-12-03
-status: v0.3
+status: v0.4
 ---
 
 # Network energy efficiency

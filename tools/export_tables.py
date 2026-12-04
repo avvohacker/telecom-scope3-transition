@@ -2,7 +2,7 @@
 """Export the quantitative tables in the verification register and company cards.
 
 The verification source is corpus/reference/verification.md. Its export covers
-sections 3.1-3.7 and 4.1-4.4: verified figures, sector estimates, derived
+sections 3.1-3.8 and 4.1-4.4: verified figures, sector estimates, derived
 arithmetic, illustrative inputs and rules. The company source is
 corpus/reference/company-data-cards.md; its six three-year tables become one
 normalised table with one row per company and year.
@@ -178,6 +178,17 @@ TABLES = {
         "method": "Scenario model, rule and definition",
         "source": None,
         "header": ["Figure", "Value", "Locator", "Status"],
+    },
+    "3.8": {
+        "table_id": "VER-3.8",
+        "family": "verification",
+        "row_type": "verified_figure",
+        "year": "2026",
+        "year_basis": "rule",
+        "perimeter": "EU corporate sustainability reporting",
+        "method": "Rule, threshold or definition",
+        "source": None,
+        "header": ["Figure or rule", "Value", "Locator", "Status"],
     },
     "4.1": {
         "table_id": "VER-4.1",

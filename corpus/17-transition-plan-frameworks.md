@@ -5,9 +5,9 @@ level: applied
 scope3_categories: [1, 2, 3, 11, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor]
 methods: []
-key_sources: [TPT, IFRS-S2, SBTI-CNZS, GSMA-MNZ-2026]
-last_reviewed: 2026-12-03
-status: v0.3
+key_sources: [TPT, IFRS-S2, SBTI-CNZS, GSMA-MNZ-2026, ESRS-2026-1563]
+last_reviewed: 2026-12-04
+status: v0.4
 ---
 
 # Transition plan frameworks: TPT, IFRS S2 and what disclosure expects
@@ -84,7 +84,7 @@ A plan that says "we will increase renewable electricity and engage suppliers" w
 - **SBTi**: validates the targets that the plan must deliver.
 - **TPT / IFRS S2**: define the disclosure structure and the expectations for credibility.
 - **ISO 14064-1**: provides an alternative inventory standard and verification framework.
-- **Jurisdictional rules**: the EU Corporate Sustainability Reporting Directive and its European Sustainability Reporting Standards, national climate laws and listing rules may add requirements.
+- **Jurisdictional rules**: the EU Corporate Sustainability Reporting Directive and its European Sustainability Reporting Standards (ESRS), national climate laws and listing rules may add requirements. The revised ESRS (2026) apply from FY2027; E1-6 covers climate targets and E1-8 covers gross Scope 1, 2 and 3 emissions `[ESRS-2026-1563, ESRS E1-6, para. 23; ESRS E1-8, para. 29]`.
 
 The plan should be one document with one baseline, even if different audiences need different extracts.
 
