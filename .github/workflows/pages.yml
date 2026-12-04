@@ -45,6 +45,9 @@ jobs:
       - name: Test the site structure check
         run: python3 -m unittest discover -s tests -p 'test_*.py'
 
+      - name: Test search source URLs
+        run: node --test tests/test_search_source_url.js
+
       - name: Check the versioned site exports
         run: |
           python3 tools/check_site_exports.py

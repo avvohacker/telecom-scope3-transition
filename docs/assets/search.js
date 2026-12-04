@@ -142,25 +142,8 @@
     return SEGMENT_LABELS.get(segment) || segment;
   }
 
-  function anchorFor(heading) {
-    return String(heading)
-      .toLowerCase()
-      .replace(/[^\p{L}\p{N}\s-]/gu, '')
-      .trim()
-      .replace(/\s+/g, '-');
-  }
-
   function sourceUrl(chunk, heading) {
-    if (!chunk._path) {
-      return REPO_BLOB;
-    }
-    const anchor =
-      chunk.has_source_heading === false ? '' : anchorFor(heading);
-    return (
-      REPO_BLOB +
-      chunk._path +
-      (anchor ? '#' + encodeURIComponent(anchor) : '')
-    );
+    return window.SearchUrl.sourceUrl(chunk, heading, REPO_BLOB);
   }
 
   function detectCompanies(chunk) {
