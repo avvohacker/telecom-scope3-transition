@@ -24,19 +24,27 @@ jobs:
       - name: Validate corpus and published counts
         run: python3 tools/build_corpus.py --check
 
+      - name: Validate the correction log
+        run: python3 tools/build_corrections.py --check
+
       - name: Check quantitative table exports
         run: python3 tools/export_tables.py --check
 
       - name: Validate table export against its schema and the CSV
         run: python3 tools/check_tables.py
 
+      - name: Check generated reference pages
+        run: python3 tools/build_reference_pages.py --check
+
       - name: Check the versioned site exports
         run: |
           python3 tools/check_site_exports.py
           version=$(python3 -c 'import json; print("v" + json.load(open("dist/manifest.json"))["corpus_version"])')
-          for file in corpus.jsonl bibliography.json manifest.json tables.csv tables.json tables.schema.json tables.sha256; do
+          for file in corpus.jsonl manifest.json routing.json bibliography.json corrections.json corpus.md tables.csv tables.json tables.schema.json tables.sha256 corpus.schema.json; do
             cmp "dist/$file" "docs/dist/$version/$file"
           done
+          cmp dist/corpus.md docs/llms-full.txt
+          sha256sum -c "docs/dist/$version/checksums.sha256"
 
   deploy:
     needs: validate

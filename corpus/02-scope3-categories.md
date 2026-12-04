@@ -7,7 +7,11 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: []
 key_sources: [GHGP-S3, GHGP-FAQ, ITU-SUP57, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.4
+status: v0.5
+part: foundations
+order: 3
+summary: "Explains the 15 GHG Protocol Scope 3 categories and the telecom activities that typically fall into each, including where double counting can occur."
+questions: ["Which Scope 3 categories matter most for a telecom?", "How do the 15 categories differ from the three scopes?", "When can one activity appear in more than one category?"]
 ---
 
 # The 15 Scope 3 categories and their telecom relevance

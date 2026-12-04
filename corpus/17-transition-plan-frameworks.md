@@ -7,7 +7,11 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: []
 key_sources: [TPT, IFRS-S2, SBTI-CNZS, GSMA-MNZ-2026, ESRS-2026-1563]
 last_reviewed: 2026-12-04
-status: v0.4
+status: v0.5
+part: targets-plans
+order: 2
+summary: "Explains the difference between a target, a transition plan and a disclosure framework, and summarises the TPT principles and IFRS S2 requirements."
+questions: ["What is the difference between a target and a transition plan?", "What are the TPT principles and elements?", "What does IFRS S2 require?"]
 ---
 
 # Transition plan frameworks: TPT, IFRS S2 and what disclosure expects

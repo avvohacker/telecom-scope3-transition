@@ -7,7 +7,11 @@ telecom_segments: [mobile network operator, fixed network operator, device OEM, 
 methods: [average use profile, supplier data, customer data]
 key_sources: [GHGP-S3, GHGP-ICT, ITU-SUP57, ECO-RATING, JRC-2020, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.4
+status: v0.5
+part: categories
+order: 6
+summary: "Covers Category 11 use of sold products, including devices, customer premises equipment and the use-phase assumptions that drive the result."
+questions: ["What is the Category 11 boundary for a telecom?", "How should device lifetime and use profiles be chosen?", "What is the difference between Category 11 and enablement?"]
 ---
 
 # Scope 3 Category 11: use of sold products
@@ -65,7 +69,7 @@ These are modelling choices, not universal constants. State them and keep them s
 
 ## Worked example (illustrative)
 
-A operator sells 100,000 set-top boxes. Each draws 8 W on average, runs 24 hours a day, lasts 5 years, and the grid factor is 0.25 kgCO2e/kWh.
+An operator sells 100,000 set-top boxes. Each draws 8 W on average, runs 24 hours a day, lasts 5 years, and the grid factor is 0.25 kgCO2e/kWh.
 
 ```text
 annual energy per unit = 0.008 kW x 8,760 h = 70.08 kWh

@@ -7,7 +7,11 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [activity-based, supplier-specific, average-data, spend-based]
 key_sources: [GHGP-S3, GHGP-S2, DESNZ-2026, ITU-SUP57, PCAF]
 last_reviewed: 2026-12-03
-status: v0.4
+status: v0.5
+part: practice
+order: 2
+summary: "Provides step-by-step calculation recipes for the main telecom Scope 3 categories, with formulas, inputs, examples and common errors."
+questions: ["How do I calculate the main telecom Scope 3 categories?", "Which inputs does each recipe need?", "How should illustrative numbers be labelled?"]
 ---
 
 # Calculation recipes for telecom Scope 3

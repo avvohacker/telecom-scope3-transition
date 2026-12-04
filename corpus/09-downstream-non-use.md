@@ -7,7 +7,11 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [activity-based, average-data, spend-based]
 key_sources: [GHGP-S3, ITU-SUP57, ITU-SUP64, GSMA-CIRC, ITU-L1037]
 last_reviewed: 2026-12-03
-status: v0.4
+status: v0.5
+part: categories
+order: 5
+summary: "Covers Categories 9, 10, 12, 13 and 14: downstream transport, processing, end-of-life, leased assets and franchises, and why most telecoms report them as small or not relevant."
+questions: ["Which downstream categories apply to a telecom?", "How should end-of-life treatment of sold devices be estimated?", "When can a category be excluded?"]
 ---
 
 # Scope 3 Categories 9, 10, 12, 13 and 14: downstream emissions other than use

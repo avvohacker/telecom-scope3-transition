@@ -7,7 +7,11 @@ telecom_segments: [all]
 methods: []
 key_sources: [GHGP-CORP, GHGP-S3, GHGP-S2, SBTI-CNZS, TPT]
 last_reviewed: 2026-12-03
-status: v0.4
+status: v0.5
+part: reference
+order: 1
+summary: "Defines the acronyms and technical terms used across the corpus, with links to the source standards."
+questions: ["What does a term mean?", "Which acronyms are used in the corpus?", "Where does a definition come from?"]
 ---
 
 # Glossary

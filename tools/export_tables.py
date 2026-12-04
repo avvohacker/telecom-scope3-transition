@@ -346,7 +346,7 @@ YEAR_BASIS_OVERRIDES = {
     ("3.5", "Sup57 Category 11"): "rule",
     ("3.5", "Sup57 Category 12"): "rule",
     ("3.5", "Sup64 allocation"): "rule",
-    ("3.5", "TPT principles"): "rule",
+    ("3.5", "TPT framework"): "rule",
     ("3.5", "IFRS S2 transition plan"): "rule",
     ("3.5", "CK Hutchison tower treatment"): "rule",
     ("3.6", "PCAF attribution factor"): "rule",

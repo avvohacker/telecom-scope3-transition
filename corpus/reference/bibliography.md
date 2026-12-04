@@ -7,7 +7,11 @@ telecom_segments: [all]
 methods: []
 key_sources: []
 last_reviewed: 2026-12-04
-status: v0.4
+status: v0.5
+part: reference
+order: 2
+summary: "Lists the sources cited in the corpus, with identifiers, publication years and links."
+questions: ["Which sources support a claim?", "Where can I find a source?", "How are citations structured?"]
 ---
 
 # Bibliography

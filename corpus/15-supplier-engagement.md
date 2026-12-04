@@ -7,7 +7,11 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [supplier-specific, product carbon footprint, engagement targets]
 key_sources: [GHGP-S3, GHGP-S3-GUIDE, SBTI-CNZS, ITU-SUP57, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.4
+status: v0.5
+part: levers
+order: 4
+summary: "Covers supplier engagement and procurement: segmentation, requests, product carbon footprints, targets and the limits of a supplier questionnaire."
+questions: ["How should a telecom prioritise suppliers for engagement?", "What should a supplier request ask for?", "How can procurement data improve the inventory?"]
 ---
 
 # Supplier engagement and procurement

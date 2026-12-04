@@ -7,7 +7,11 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: []
 key_sources: [GHGP-CORP, GHGP-S2, GHGP-S3, ITU-SUP57, ITU-SUP64, NGMN-ESR, CKH-GHG]
 last_reviewed: 2026-12-03
-status: v0.4
+status: v0.5
+part: foundations
+order: 2
+summary: "Sets the boundary decisions that precede every Scope 3 number: consolidation approach, scopes, leases, joint ventures, network sharing and the treatment of sold services."
+questions: ["Which consolidation approach should a telecom use?", "How should leases and network-sharing agreements be treated?", "What changes when a tower company or data-centre operator is in the value chain?"]
 ---
 
 # Scopes, boundaries and consolidation

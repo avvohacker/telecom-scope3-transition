@@ -7,7 +7,11 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [PCAF attribution, equity share, project finance]
 key_sources: [GHGP-S3, PCAF, GSMA-MNZ-2026, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.4
+status: v0.5
+part: categories
+order: 7
+summary: "Covers Category 15 investments, including subsidiaries, joint ventures, associates and project finance, with the PCAF attribution method."
+questions: ["Which investments belong in Category 15?", "How does PCAF attribution work?", "How should a telecom avoid double counting an investee's emissions?"]
 ---
 
 # Scope 3 Category 15: investments
@@ -51,7 +55,7 @@ For listed equity, the outstanding amount is the market value of the shares held
 
 ## Worked example (illustrative)
 
-A operator holds a 30% equity stake in a fibre joint venture. The joint venture emits 40,000 tCO2e in Scope 1 and 2. The operator's share of the enterprise value is 30%.
+An operator holds a 30% equity stake in a fibre joint venture. The joint venture emits 40,000 tCO2e in Scope 1 and 2. The operator's share of the enterprise value is 30%.
 
 ```text
 financed emissions = 0.30 x 40,000 tCO2e = 12,000 tCO2e

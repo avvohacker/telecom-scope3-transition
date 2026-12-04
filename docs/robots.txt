@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://avvohacker.github.io/telecom-scope3-transition/sitemap.xml

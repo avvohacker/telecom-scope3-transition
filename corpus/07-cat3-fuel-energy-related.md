@@ -7,7 +7,11 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [activity-based, supplier-specific]
 key_sources: [GHGP-S2, GHGP-S3, ITU-SUP57, DESNZ-2026, IEA]
 last_reviewed: 2026-12-03
-status: v0.4
+status: v0.5
+part: categories
+order: 3
+summary: "Covers Category 3 fuel- and energy-related activities: upstream fuel, transmission and distribution losses, and the parts that are easy to omit."
+questions: ["What belongs in Category 3?", "How are transmission and distribution losses calculated?", "How does Category 3 differ from Scope 1 and Scope 2?"]
 ---
 
 # Scope 3 Category 3: fuel- and energy-related activities

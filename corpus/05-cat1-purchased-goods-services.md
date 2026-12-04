@@ -7,7 +7,11 @@ telecom_segments: [mobile network operator, fixed network operator, MVNO, equipm
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, GHGP-S3-GUIDE, ITU-SUP57, GSMA-MNZ-2026, GHGP-ICT]
 last_reviewed: 2026-12-03
-status: v0.4
+status: v0.5
+part: categories
+order: 1
+summary: "Covers Category 1 purchased goods and services: network equipment, services, cloud, devices and the methods used to estimate their cradle-to-gate emissions."
+questions: ["What belongs in Category 1 for a telecom?", "How should purchased cloud and data-centre services be treated?", "When should a supplier-specific factor replace a spend-based estimate?"]
 ---
 
 # Scope 3 Category 1: purchased goods and services

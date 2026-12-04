@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://avvohacker.github.io/telecom-scope3-transition/dist/v0.5/corpus.schema.json",
+  "title": "Telecom Scope 3 Transition corpus exports",
+  "description": "Definitions for the JSON Lines chunk, the document manifest, the routing table and the bibliography. The Markdown corpus remains the authoritative source.",
+  "version": "1.0",
+  "$defs": {
+    "citation": {
+      "type": "object",
+      "required": ["key", "locator", "raw"],
+      "properties": {
+        "key": {"type": "string", "pattern": "^[A-Z][A-Z0-9-]+$"},
+        "locator": {"type": "string"},
+        "raw": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "chunk": {
+      "type": "object",
+      "required": [
+        "schema_version", "corpus_version", "doc_id", "doc_title", "doc_path",
+        "canonical_url", "level", "part", "order", "status", "summary",
+        "questions", "scope3_categories", "telecom_segments", "methods",
+        "key_sources", "last_reviewed", "section_id", "chunk_id",
+        "heading_path", "text", "word_count", "tokens_est",
+        "content_sha256", "citations", "sources_in_text"
+      ],
+      "properties": {
+        "schema_version": {"type": "string"},
+        "corpus_version": {"type": "string"},
+        "doc_id": {"type": "string", "pattern": "^S3-TEL-[A-Z0-9-]+$"},
+        "doc_title": {"type": "string"},
+        "doc_path": {"type": "string"},
+        "canonical_url": {"type": "string", "format": "uri"},
+        "level": {"enum": ["foundational", "applied", "reference"]},
+        "part": {"type": "string"},
+        "order": {"type": "integer", "minimum": 1},
+        "status": {"type": "string"},
+        "summary": {"type": "string"},
+        "questions": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+        "scope3_categories": {"type": "array", "items": {"type": "integer"}},
+        "telecom_segments": {"type": "array", "items": {"type": "string"}},
+        "methods": {"type": "array", "items": {"type": "string"}},
+        "key_sources": {"type": "array", "items": {"type": "string"}},
+        "last_reviewed": {"type": "string", "format": "date"},
+        "section_id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*(?:/[a-z0-9]+(?:-[a-z0-9]+)*)*$"},
+        "chunk_id": {"type": "string", "pattern": "^S3-TEL-[A-Z0-9-]+#[0-9]{2,}$"},
+        "heading_path": {"type": "array", "items": {"type": "string"}},
+        "text": {"type": "string", "minLength": 1},
+        "word_count": {"type": "integer", "minimum": 1},
+        "tokens_est": {"type": "integer", "minimum": 1},
+        "content_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "citations": {"type": "array", "items": {"$ref": "#/$defs/citation"}},
+        "sources_in_text": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
+    "document": {
+      "type": "object",
+      "required": [
+        "id", "title", "level", "part", "order", "status", "path",
+        "canonical_url", "summary", "questions", "scope3_categories",
+        "telecom_segments", "methods", "key_sources", "last_reviewed",
+        "chunks", "words", "tokens_est", "sha256"
+      ],
+      "properties": {
+        "id": {"type": "string", "pattern": "^S3-TEL-[A-Z0-9-]+$"},
+        "title": {"type": "string"},
+        "level": {"enum": ["foundational", "applied", "reference"]},
+        "part": {"type": "string"},
+        "order": {"type": "integer", "minimum": 1},
+        "status": {"type": "string"},
+        "path": {"type": "string"},
+        "canonical_url": {"type": "string", "format": "uri"},
+        "summary": {"type": "string"},
+        "questions": {"type": "array", "items": {"type": "string"}},
+        "scope3_categories": {"type": "array", "items": {"type": "integer"}},
+        "telecom_segments": {"type": "array", "items": {"type": "string"}},
+        "methods": {"type": "array", "items": {"type": "string"}},
+        "key_sources": {"type": "array", "items": {"type": "string"}},
+        "last_reviewed": {"type": "string", "format": "date"},
+        "chunks": {"type": "integer", "minimum": 1},
+        "words": {"type": "integer", "minimum": 1},
+        "tokens_est": {"type": "integer", "minimum": 1},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      },
+      "additionalProperties": false
+    },
+    "manifest": {
+      "type": "object",
+      "required": [
+        "schema_version", "corpus_version", "generated_at", "canonical_url",
+        "license", "document_count", "indexed_document_count",
+        "markdown_file_count", "chunk_count", "bibliography_keys",
+        "documents", "auxiliary"
+      ],
+      "properties": {
+        "schema_version": {"type": "string"},
+        "corpus_version": {"type": "string"},
+        "generated_at": {"type": "string"},
+        "canonical_url": {"type": "string", "format": "uri"},
+        "license": {"type": "string"},
+        "document_count": {"type": "integer"},
+        "indexed_document_count": {"type": "integer"},
+        "markdown_file_count": {"type": "integer"},
+        "chunk_count": {"type": "integer"},
+        "bibliography_keys": {"type": "integer"},
+        "documents": {"type": "array", "items": {"$ref": "#/$defs/document"}},
+        "auxiliary": {"type": "array", "items": {"type": "object"}},
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["old_id", "new_id", "old_path", "new_path", "reason"],
+            "properties": {
+              "old_id": {"type": "string"},
+              "new_id": {"type": "string"},
+              "old_path": {"type": "string"},
+              "new_path": {"type": "string"},
+              "reason": {"type": "string"}
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "routing": {
+      "type": "object",
+      "required": ["schema_version", "corpus_version", "canonical_url", "license", "document_count", "routes"],
+      "properties": {
+        "schema_version": {"type": "string"},
+        "corpus_version": {"type": "string"},
+        "canonical_url": {"type": "string", "format": "uri"},
+        "license": {"type": "string"},
+        "document_count": {"type": "integer"},
+        "routes": {"type": "array", "items": {"$ref": "#/$defs/document"}}
+      },
+      "additionalProperties": false
+    },
+    "bibliography": {
+      "type": "object",
+      "required": ["schema_version", "corpus_version", "canonical_url", "license", "source", "entry_count", "entries"],
+      "properties": {
+        "schema_version": {"type": "string"},
+        "corpus_version": {"type": "string"},
+        "canonical_url": {"type": "string", "format": "uri"},
+        "license": {"type": "string"},
+        "source": {"type": "string"},
+        "entry_count": {"type": "integer"},
+        "entries": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "required": ["key", "section", "year", "url", "citation"],
+            "properties": {
+              "key": {"type": "string"},
+              "section": {"type": "string"},
+              "year": {"type": "integer"},
+              "url": {"type": "string"},
+              "citation": {"type": "string"}
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
