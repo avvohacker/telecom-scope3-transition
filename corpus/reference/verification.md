@@ -6,13 +6,13 @@ scope3_categories: []
 telecom_segments: [all]
 methods: []
 key_sources: []
-last_reviewed: 2026-12-03
-status: v0.2
+last_reviewed: 2026-12-04
+status: v0.3
 ---
 
 # Verification register
 
-This register records the check of the quantitative claims in the methodological documents against a primary source. The five [company data cards](company-data-cards.md) have their own source table and comparability notes. The register has four parts:
+This register records the check of the quantitative claims in the methodological documents against a primary source. The six [company data cards](company-data-cards.md) have their own source table and comparability notes. The register has four parts:
 
 1. the method and the status codes;
 2. the corrections applied to the corpus;
@@ -34,7 +34,7 @@ Each number was traced to the publisher's document, not to a search snippet. Whe
 | R | A rule, threshold or definition, not an estimate of emissions |
 | X | Removed or corrected because the source did not support the claim |
 
-The corpus review date is 2026-12-03. Sources published after that date are outside the scope of this check.
+The corpus review date is 2026-12-04. Sources published after that date are outside the scope of this check.
 
 ## 2. Corrections applied
 
@@ -57,7 +57,7 @@ The corpus review date is 2026-12-03. Sources published after that date are outs
 ### 2.1 Bibliographic corrections
 
 - `ITU-L1420` was dated 2021 in the bibliography. The current edition is ITU-T L.1420 (02/2012), approved on 6 February 2012; the entry and the citation in Document 19 now use that edition.
-- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 56 entries, all cited.
+- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 63 entries, all cited.
 
 ## 3. Verified figures
 
@@ -168,6 +168,18 @@ The corpus review date is 2026-12-03. Sources published after that date are outs
 | Average diesel car | 0.17265 kgCO2e/km | DESNZ-2026, "Passenger vehicles" worksheet | V |
 | PCAF attribution factor | outstanding amount / company value; EVIC for listed companies | PCAF, Part A, "Attribution of emissions", p. 41 | R |
 | PCAF data quality score | five-point scale, 1 highest and 5 lowest | PCAF, Part A, Table 5.1-2, p. 46 | R |
+
+### 3.7 Data centres and AI
+
+| Figure | Value | Locator | Status |
+|---|---|---|---|
+| Data-centre electricity consumption, 2024 | 415 TWh, about 1.5% of global electricity | IEA-ENERGY-AI, Ch. 2, "Energy for AI" | M |
+| Data-centre electricity consumption, 2030 | 945 TWh in the Base Case, just under 3% of global electricity | IEA-ENERGY-AI, Ch. 2, "Energy for AI" | M |
+| Data-centre electricity consumption, 2025 | 485 TWh, up 17% year on year | IEA-KEY-AI-2026, Executive summary | M |
+| AI-focused data-centre electricity, 2025 | up 50% year on year | IEA-KEY-AI-2026, Executive summary, p. 10 | M |
+| Indirect CO2 from data-centre electricity, 2024 | 180 MtCO2, about 0.5% of fuel-combustion CO2; excludes backup generation and embodied emissions | IEA-ENERGY-AI, §5.8.1, Figure 5.28, p. 246 | M |
+| EU data-centre reporting threshold | installed IT power demand of at least 500 kW | EU-DC-2024, Art. 1 | R |
+| PUE definition | total data-centre energy divided by IT equipment energy over 12 months | ISO-IEC-30134-2, §3.1.2 | R |
 
 ## 4. Numbers that remain estimated, modelled or illustrative
 

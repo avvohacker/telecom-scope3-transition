@@ -7,12 +7,12 @@ telecom_segments: [all]
 methods: []
 key_sources: []
 last_reviewed: 2026-12-03
-status: v0.2
+status: v0.3
 ---
 
 # Bibliography
 
-Every citation key used in the corpus resolves to an entry below. The bibliography has 56 entries, all cited in the corpus. Access date is 2026-12-03 unless stated. Prefer the publisher's landing page over a file link, because file links change.
+Every citation key used in the corpus resolves to an entry below. The bibliography has 63 entries, all cited in the corpus. Access date is 2026-12-04 unless stated. Prefer the publisher's landing page over a file link, because file links change.
 
 ## Standards and protocol guidance
 
@@ -64,6 +64,20 @@ Published: 2022.
 
 GHG Protocol. *Scope 3 Frequently Asked Questions*, June 2022.
 <https://ghgprotocol.org/sites/default/files/2022-12/Scope%203%20Detailed%20FAQ.pdf>
+
+### EU-DC-2024
+
+Published: 2024.
+
+European Commission. *Commission Delegated Regulation (EU) 2024/1364 of 14 March 2024 on the first phase of the establishment of a common Union rating scheme for data centres*, Official Journal of the European Union, 2024.
+<https://eur-lex.europa.eu/eli/reg_del/2024/1364/oj/eng>
+
+### ISO-IEC-30134-2
+
+Published: 2026.
+
+International Organization for Standardization and International Electrotechnical Commission. *ISO/IEC 30134-2:2026 Information technology — Data centres — Key performance indicators — Part 2: Power usage effectiveness (PUE)*, 2026.
+<https://www.iso.org/obp/ui#iso:std:iso-iec:30134:-2:ed-2:v1:en>
 
 ## Target setting
 
@@ -218,6 +232,27 @@ Published: 2025.
 BT Group plc. *Our Social and Environmental Reporting Methodology 2025*, 23 May 2025. Reporting perimeter, Scope 3 standards and restatement policy.
 <https://www.bt.com/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-our-social-and-environmental-reporting-methodology.pdf>
 
+### TIM-SR-2023
+
+Published: 2024.
+
+TIM S.p.A. *TIM Sustainability Report 2023*, approved 6 March 2024 and published 26 March 2024. Pre-NetCo perimeter; Scope 3 covers categories 1, 2 and 11.
+<https://www.gruppotim.it/content/dam/gt/sostenibilit%C3%A0/doc-bilanci/2023/TIM-Sustainability-Report-2023-ENG.pdf>
+
+### TIM-AR-2024
+
+Published: 2025.
+
+TIM S.p.A. *Annual Report 2024*, including the Sustainability Report prepared under Italian Legislative Decree 125/24, approved 5 March 2025. Post-NetCo perimeter; the first published 2024 Scope 3 figure covers five categories.
+<https://www.gruppotim.it/content/dam/gt/investitori/doc---report-finanziari/2024/Annual%20report%202024.pdf>
+
+### TIM-AR-2025
+
+Published: 2026.
+
+TIM S.p.A. *Annual Report 2025*, including the Sustainability Reporting under Italian Legislative Decree 125/24, approved 11 March 2026. Restates 2024 to 13 categories and reports 2025 on the same category set, excluding categories 8 and 10.
+<https://www.gruppotim.it/content/dam/gt/investitori/doc---report-finanziari/2025/Annual%20report%202025.pdf>
+
 ### GSMA-MNZ-2026
 
 Published: 2026.
@@ -352,6 +387,20 @@ Published: 2026.
 
 Department for Energy Security and Net Zero (DESNZ), United Kingdom. *Greenhouse Gas Reporting: Conversion Factors 2026*, published 11 June 2026, updated 31 July 2026.
 <https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026>
+
+### IEA-ENERGY-AI
+
+Published: 2025.
+
+International Energy Agency (IEA). *Energy and AI*, 10 April 2025. Data-centre electricity demand, indirect emissions and critical-mineral concentration.
+<https://www.iea.org/reports/energy-and-ai>
+
+### IEA-KEY-AI-2026
+
+Published: 2026.
+
+International Energy Agency (IEA). *Key Questions on Energy and AI*, 16 April 2026. Updated data-centre and AI electricity demand projections.
+<https://www.iea.org/reports/key-questions-on-energy-and-ai>
 
 ### IEA
 

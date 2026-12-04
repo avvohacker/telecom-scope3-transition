@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, equipment ve
 methods: [counterfactual baseline, ITU-T L.1480, project accounting]
 key_sources: [ITU-L1480, GHGP-PRODUCT, GHGP-FAQ, BIESER-2024, GSMA-MNZ-2026]
 last_reviewed: 2026-12-03
-status: v0.2
+status: v0.3
 ---
 
 # Enablement and avoided emissions: counting effects outside the inventory

@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "urn:telecom-scope3-transition:tables",
   "title": "Telecom Scope 3 quantitative table export",
-  "description": "JSON Schema for dist/tables.json, the nested export of the ten quantitative tables in corpus/reference/verification.md and the five company data cards in corpus/reference/company-data-cards.md. Each row is one table row or one company-year observation; dist/tables.csv carries the same rows in tabular form and is checked against this document by tools/check_tables.py.",
+  "description": "JSON Schema for dist/tables.json, the nested export of the eleven quantitative tables in corpus/reference/verification.md and the six company data cards in corpus/reference/company-data-cards.md. Each row is one table row or one company-year observation; dist/tables.csv carries the same rows in tabular form and is checked against this document by tools/check_tables.py.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -43,7 +43,7 @@
       }
     },
     "company_data_cards": {
-      "description": "Company data cards the 15 company-year rows are exported from.",
+      "description": "Company data cards the 18 company-year rows are exported from.",
       "type": "object",
       "additionalProperties": false,
       "required": ["path", "sha256"],

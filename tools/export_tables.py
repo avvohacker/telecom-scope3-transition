@@ -2,9 +2,9 @@
 """Export the quantitative tables in the verification register and company cards.
 
 The verification source is corpus/reference/verification.md. Its export covers
-sections 3.1-3.6 and 4.1-4.4: verified figures, sector estimates, derived
+sections 3.1-3.7 and 4.1-4.4: verified figures, sector estimates, derived
 arithmetic, illustrative inputs and rules. The company source is
-corpus/reference/company-data-cards.md; its five three-year tables become one
+corpus/reference/company-data-cards.md; its six three-year tables become one
 normalised table with one row per company and year.
 
 Each row carries the table's year, perimeter and method, plus a source key and
@@ -70,6 +70,7 @@ COMPANY_ORDER = [
     "Telefónica",
     "Orange",
     "BT Group",
+    "TIM",
 ]
 COMPANY_NOTES = {
     "Deutsche Telekom": (
@@ -90,6 +91,11 @@ COMPANY_NOTES = {
     "BT Group": (
         "FY25 report vintage; the FY26 report restates FY25 Scope 3 to "
         "2,691,172 tCO2e. Scope 1+2 is location-based."
+    ),
+    "TIM": (
+        "2023 covers three categories and the pre-NetCo perimeter; 2024 is "
+        "the 2025-report restatement to 13 categories; 2025 covers 13 "
+        "categories and excludes 8 and 10. The series is not like-for-like."
     ),
 }
 
@@ -159,6 +165,17 @@ TABLES = {
         "year_basis": "default",
         "perimeter": "UK emission factors and financed emissions",
         "method": "Emission factor or finance method",
+        "source": None,
+        "header": ["Figure", "Value", "Locator", "Status"],
+    },
+    "3.7": {
+        "table_id": "VER-3.7",
+        "family": "verification",
+        "row_type": "verified_figure",
+        "year": "2024-2030",
+        "year_basis": "default",
+        "perimeter": "Global data centres and EU reporting",
+        "method": "Scenario model, rule and definition",
         "source": None,
         "header": ["Figure", "Value", "Locator", "Status"],
     },
@@ -293,6 +310,9 @@ YEAR_BASIS_OVERRIDES = {
     ("3.5", "CK Hutchison tower treatment"): "rule",
     ("3.6", "PCAF attribution factor"): "rule",
     ("3.6", "PCAF data quality score"): "rule",
+    ("3.7", "Data-centre electricity consumption, 2030"): "target",
+    ("3.7", "EU data-centre reporting threshold"): "rule",
+    ("3.7", "PUE definition"): "rule",
     ("4.1", "-33% by 2030 vs -45% SBT pathway; around 7%/yr"): "target",
     ("4.4", "Paris-aligned global reduction"): "target",
 }
@@ -325,7 +345,7 @@ EXCLUDED_TABLES = [
         "source": "corpus/reference/company-data-cards.md",
         "section": "Comparison with the GSMA shares",
         "reason": (
-            "Derived comparison view of the 15 company-year rows and the GSMA "
+            "Derived comparison view of the 18 company-year rows and the GSMA "
             "aggregate, not independent observations."
         ),
     },
@@ -663,7 +683,7 @@ def build_company_table(
     """Build the normalised company-year table and its flat CSV rows."""
     parsed = parse_company_tables(company_text)
     sections = company_sections(company_text)
-    section_name = "Company data cards: five telecom operators, 2023-2025"
+    section_name = "Company data cards: six telecom operators, 2023-2025"
     table_rows: list[dict[str, object]] = []
     row_number = 0
 
@@ -754,9 +774,11 @@ def build_company_table(
             }
             table_rows.append(record)
 
-    if len(table_rows) != 15:
+    expected_rows = len(COMPANY_ORDER) * 3
+    if len(table_rows) != expected_rows:
         raise ExportError(
-            f"company export has {len(table_rows)} rows, expected 15 (5 companies x 3 years)"
+            f"company export has {len(table_rows)} rows, expected {expected_rows} "
+            f"({len(COMPANY_ORDER)} companies x 3 years)"
         )
 
     table: dict[str, object] = {
@@ -766,7 +788,7 @@ def build_company_table(
         "row_type": "company_year",
         "year": "2023-2025",
         "year_basis_default": "data",
-        "perimeter": "Five telecom operators; company-specific perimeters (see row)",
+        "perimeter": "Six telecom operators; company-specific perimeters (see row)",
         "method": "Reported company inventories; company-specific methods (see row)",
         "source": "multiple",
         "columns": [
@@ -977,7 +999,7 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
         ],
         "excluded": EXCLUDED_TABLES,
         "notes": (
-            "Included tables supply independent quantitative rows. The five "
+            "Included tables supply independent quantitative rows. The six "
             "company tables are merged into one normalised table because they "
             "share a company-year schema; each row retains its company, year, "
             "perimeter and method. Excluded tables are views, correction logs, "

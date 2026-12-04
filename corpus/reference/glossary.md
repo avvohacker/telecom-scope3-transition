@@ -7,7 +7,7 @@ telecom_segments: [all]
 methods: []
 key_sources: [GHGP-CORP, GHGP-S3, GHGP-S2, SBTI-CNZS, TPT]
 last_reviewed: 2026-12-03
-status: v0.2
+status: v0.3
 ---
 
 # Glossary

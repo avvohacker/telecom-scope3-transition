@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [location-based, market-based, contractual instruments]
 key_sources: [GHGP-S2, GHGP-S3, GSMA-MNZ-2026, SBTI-CNZS-V2, ITU-SUP57]
 last_reviewed: 2026-12-03
-status: v0.2
+status: v0.3
 ---
 
 # Renewables and self-generation: accounting for electricity

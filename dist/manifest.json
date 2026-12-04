@@ -1,9 +1,9 @@
 {
-  "corpus_version": "0.2",
-  "generated_at": "2026-12-03T16:46:35+00:00",
-  "document_count": 25,
-  "chunk_count": 282,
-  "bibliography_keys": 56,
+  "corpus_version": "0.3",
+  "generated_at": "2026-12-04T15:23:44+00:00",
+  "document_count": 26,
+  "chunk_count": 296,
+  "bibliography_keys": 63,
   "documents": [
     {
       "id": "S3-TEL-00",
@@ -335,6 +335,20 @@
       "words": 909
     },
     {
+      "id": "S3-TEL-22",
+      "title": "Data centres and AI demand: Scope 3 accounting",
+      "level": "applied",
+      "path": "corpus/22-data-centres-ai-demand.md",
+      "scope3_categories": [
+        1,
+        2,
+        3,
+        11
+      ],
+      "chunks": 12,
+      "words": 2260
+    },
+    {
       "id": "S3-TEL-REF-01",
       "title": "Glossary of terms and acronyms",
       "level": "reference",
@@ -349,12 +363,12 @@
       "level": "reference",
       "path": "corpus/reference/verification.md",
       "scope3_categories": [],
-      "chunks": 19,
-      "words": 4024
+      "chunks": 20,
+      "words": 4205
     },
     {
       "id": "S3-TEL-REF-04",
-      "title": "Company data cards: five telecom operators, 2023-2025",
+      "title": "Company data cards: six telecom operators, 2023-2025",
       "level": "reference",
       "path": "corpus/reference/company-data-cards.md",
       "scope3_categories": [
@@ -362,15 +376,19 @@
         2,
         3,
         4,
+        5,
         6,
         7,
         8,
+        9,
         11,
+        12,
         13,
+        14,
         15
       ],
-      "chunks": 10,
-      "words": 3168
+      "chunks": 11,
+      "words": 3780
     }
   ]
 }

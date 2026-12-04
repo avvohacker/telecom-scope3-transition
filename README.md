@@ -4,7 +4,7 @@ LLM-ready research corpus for Scope 3 measurement methods and transition plans t
 
 ## Purpose
 
-This repository is a structured knowledge base of 25 documents, not a report. It is written to be read by people and retrieved by large language models (LLMs): every document is self-contained, uses one citation scheme, and carries machine-readable frontmatter.
+This repository is a structured knowledge base of 26 documents, not a report. It is written to be read by people and retrieved by large language models (LLMs): every document is self-contained, uses one citation scheme, and carries machine-readable frontmatter.
 
 It answers three practical questions:
 
@@ -51,20 +51,21 @@ For GitHub Pages, set **Settings → Pages → Source** to **Deploy from a branc
 | [Measurement workflow](corpus/19-measurement-workflow.md) | Annual inventory cycle, roles, controls and assurance | All |
 | [Calculation recipes](corpus/20-calculation-recipes.md) | Step-by-step formulas with worked, clearly labelled examples | 1-7, 11, 15 |
 | [Enablement and avoided emissions](corpus/21-enablement-avoided-emissions.md) | Enabling effects, baselines, rebound and separate reporting | Outside the inventory |
+| [Data centres and AI demand](corpus/22-data-centres-ai-demand.md) | Scope 3 boundary, PUE, embodied emissions, cloud allocation and AI reporting | 1-3, 11 |
 | [Glossary](corpus/reference/glossary.md) | Terms and acronyms | - |
-| [Bibliography](corpus/reference/bibliography.md) | All 56 cited sources with identifiers and links | - |
+| [Bibliography](corpus/reference/bibliography.md) | All 63 cited sources with identifiers and links | - |
 | [Verification register](corpus/reference/verification.md) | Corrections, verified figures and the estimate inventory | - |
-| [Company data cards](corpus/reference/company-data-cards.md) | Deutsche Telekom, Vodafone, Telefónica, Orange and BT: Scope 3 2023-2025, perimeter, method, sources and GSMA comparison | All |
+| [Company data cards](corpus/reference/company-data-cards.md) | Deutsche Telekom, Vodafone, Telefónica, Orange, BT and TIM: Scope 3 2023-2025, perimeter, method, sources and GSMA comparison | All |
 
 ## Verification
 
-Version 0.2 checks the corpus's quantitative claims against primary sources and records the limits where a primary document could not be retrieved. The register is [`corpus/reference/verification.md`](corpus/reference/verification.md). It records:
+Version 0.3 checks the corpus's quantitative claims against primary sources and records the limits where a primary document could not be retrieved. The register is [`corpus/reference/verification.md`](corpus/reference/verification.md). It records:
 
 - thirteen corrections, each with the source and locator that justify it;
 - the verified figures, with the locator used in the text;
 - the numbers that remain modelled, derived, illustrative or rule-based, and why.
 
-Every citation now carries a page, section, table, box or criterion locator. The build script rejects a citation that has only a key. The bibliography contains 56 entries, and every entry is cited in the corpus.
+Every citation now carries a page, section, table, box or criterion locator. The build script rejects a citation that has only a key. The bibliography contains 63 entries, and every entry is cited in the corpus.
 
 ## How to use this corpus with an LLM
 
@@ -86,7 +87,7 @@ Recommended prompt constraint:
 - **Citations.** Square-bracket keys with a locator, such as `[GHGP-S3, §5.4]`, refer to entries in the [bibliography](corpus/reference/bibliography.md). The locator is a printed page, section, table, box, criterion or worksheet. A citation without a locator fails the build. Sources are primary standards, sector guidance, peer-reviewed studies or company disclosures, in that order of preference.
 - **Bibliography years.** Every bibliography entry states its publication year in a `Published: YYYY.` line under its heading. That line is the only source of `source_year`; an entry with a missing, repeated or malformed line fails the table export. Where an entry describes an update, the line records the edition the corpus cites.
 - **Illustrative numbers.** Worked examples use round, explicitly labelled illustrative inputs. They show the arithmetic, not a benchmark.
-- **Dates.** "Current" means the state of the source on the corpus review date, 2026-12-03.
+- **Dates.** "Current" means the state of the source on the corpus review date, 2026-12-04.
 
 ## Machine-readable frontmatter
 
@@ -101,12 +102,12 @@ scope3_categories: [1]
 telecom_segments: [mobile network operator, fixed network operator, equipment vendor]
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, ITU-SUP57, GSMA-MNZ-2026]
-last_reviewed: 2026-12-03
-status: v0.2
+last_reviewed: 2026-12-04
+status: v0.3
 ---
 ```
 
-`id` is unique and stable. `level` is one of `foundational`, `applied` or `reference`. `status` is `v0.2` for the verified release. The build script validates these fields and the citation keys.
+`id` is unique and stable. `level` is one of `foundational`, `applied` or `reference`. `status` is `v0.3` for the verified release. The build script validates these fields and the citation keys.
 
 ## Build and validate
 
@@ -119,7 +120,7 @@ python3 tools/export_tables.py
 
 This validates frontmatter, citation keys, locators and bibliography coverage, then writes `dist/corpus.jsonl` (one JSON object per section), `dist/bibliography.json` (citation keys mapped to their references) and `dist/manifest.json` (document inventory). It fails if a bibliography entry is never cited or if the document, section or bibliography counts in `README.md`, `docs/index.html`, `docs/corpus.html`, `index.md`, `corpus/reference/bibliography.md` or `corpus/reference/verification.md` disagree with the corpus. In check mode it also compares `dist/corpus.jsonl`, `dist/bibliography.json` and `dist/manifest.json` with what a build would write, so a stale build fails; the manifest's `generated_at` timestamp records the build time and is not compared.
 
-The table exporter covers the 10 quantitative tables in the verification register (sections 3.1-3.6 and 4.1-4.4) and the five company data cards. The card tables are normalised into one 15-row table, one row per company and year, with `company`, `scope3_tco2e`, `scope3_share_pct`, `scope1_2_tco2e`, `total_tco2e`, `scope2_basis`, perimeter, method, source and page. Vodafone's values are converted from MtCO2e to tCO2e; the reported value remains in `reported_scope3`. The export contains 129 rows across 11 tables. It writes `dist/tables.csv`, one row per value or company-year observation, and `dist/tables.json`, nested by table. Both carry the year, perimeter, method, source and page fields; the CSV also keeps the original row as JSON in `cells_json`. `year` is the data year or target year stated in or for the row, or the table default; `year_basis` records whether that year is a data year (`data`), a target year (`target`), a rule or standard year (`rule`) or the table default (`default`). `source_year` is the publication year stated in the entry's `Published: YYYY.` line. When a row cites more than one source, it is the year of the first key, the primary reference for that row. `page` is blank when the source uses a section, table, box, criterion or worksheet instead of a printed page: the full reference remains in `locator`. For derived and illustrative rows, `source` is `derived` or `illustrative` and `locator` points to the corpus document. `tables.json` also has a top-level `scope` block listing the included tables and the excluded tables with the reason for each exclusion. `dist/tables.sha256` contains the SHA-256 checksums of the CSV, the JSON and the three source files. Verify them from the repository root with:
+The table exporter covers the 11 quantitative tables in the verification register (sections 3.1-3.7 and 4.1-4.4) and the six company data cards. The card tables are normalised into one 18-row table, one row per company and year, with `company`, `scope3_tco2e`, `scope3_share_pct`, `scope1_2_tco2e`, `total_tco2e`, `scope2_basis`, perimeter, method, source and page. Vodafone's values are converted from MtCO2e to tCO2e; the reported value remains in `reported_scope3`. The export contains 139 rows across 12 tables. It writes `dist/tables.csv`, one row per value or company-year observation, and `dist/tables.json`, nested by table. Both carry the year, perimeter, method, source and page fields; the CSV also keeps the original row as JSON in `cells_json`. `year` is the data year or target year stated in or for the row, or the table default; `year_basis` records whether that year is a data year (`data`), a target year (`target`), a rule or standard year (`rule`) or the table default (`default`). `source_year` is the publication year stated in the entry's `Published: YYYY.` line. When a row cites more than one source, it is the year of the first key, the primary reference for that row. `page` is blank when the source uses a section, table, box, criterion or worksheet instead of a printed page: the full reference remains in `locator`. For derived and illustrative rows, `source` is `derived` or `illustrative` and `locator` points to the corpus document. `tables.json` also has a top-level `scope` block listing the included tables and the excluded tables with the reason for each exclusion. `dist/tables.sha256` contains the SHA-256 checksums of the CSV, the JSON and the three source files. Verify them from the repository root with:
 
 ```bash
 sha256sum -c dist/tables.sha256
@@ -133,18 +134,18 @@ python3 tools/check_tables.py
 
 The check needs no third-party package. It validates every field against the schema, rejects any schema keyword the validator does not enforce, so a misspelt keyword cannot disable a rule silently, and then confirms that the CSV header, row order, row counts, per-row values and recorded SHA-256 checksum agree with the JSON.
 
-The site publishes a versioned snapshot of the seven export files under `docs/dist/v0.2/`, so a cited URL keeps working after a later corpus release. The snapshot is committed; a new version adds a new `docs/dist/vX.Y/` directory and leaves the old one in place. The Pages workflow checks that the current snapshot matches `dist/` byte for byte before deploying. It also extracts the export URLs from the JSON-LD block in `docs/corpus.html` and from `docs/llms.txt` and requires each list to equal the snapshot's file set, so a removed JSON-LD entry cannot hide behind a visible link. To refresh the v0.2 snapshot locally:
+The site publishes a versioned snapshot of the seven export files under `docs/dist/v0.3/`, so a cited URL keeps working after a later corpus release. The snapshot is committed; a new version adds a new `docs/dist/vX.Y/` directory and leaves the old one in place. The Pages workflow checks that the current snapshot matches `dist/` byte for byte before deploying. It also extracts the export URLs from the JSON-LD block in `docs/corpus.html` and from `docs/llms.txt` and requires each list to equal the snapshot's file set, so a removed JSON-LD entry cannot hide behind a visible link. To refresh the v0.3 snapshot locally:
 
 ```bash
-mkdir -p docs/dist/v0.2
-cp dist/corpus.jsonl dist/bibliography.json dist/manifest.json dist/tables.csv dist/tables.json dist/tables.schema.json dist/tables.sha256 docs/dist/v0.2/
+mkdir -p docs/dist/v0.3
+cp dist/corpus.jsonl dist/bibliography.json dist/manifest.json dist/tables.csv dist/tables.json dist/tables.schema.json dist/tables.sha256 docs/dist/v0.3/
 ```
 
 Use `--check` on both generators in continuous integration (CI) to validate without writing, then run the table check and the site export check. `tables.sha256` is deterministic, so a stale export or a changed source file fails the check. The workflow also compares the seven versioned files with `dist/`, so a snapshot that diverges from the build fails the run. `python3 tools/check_site_exports.py` parses the JSON-LD block and the Markdown links in `llms.txt`, compares each list with the files in `docs/dist/<version>/`, and fails on a missing, extra or duplicate entry.
 
 ## Status and limitations
 
-- Version `v0.2`, first assembled on 2026-12-03 and verified against primary sources on the same date.
+- Version `v0.3`, first assembled on 2026-12-03 and expanded on 2026-12-04; quantitative claims were verified against primary sources on both dates.
 - The corpus synthesises public standards and guidance. It is not audited, not legal advice and not a substitute for a verifier's opinion.
 - Sector data changes every year. Figures from the GSMA, DESNZ and SBTi are dated in the text; refresh them before using a number in a filing.
 - Coverage is global, with European and United Kingdom examples where disclosure rules are most developed.

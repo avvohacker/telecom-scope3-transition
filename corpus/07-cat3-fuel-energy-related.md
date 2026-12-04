@@ -7,7 +7,7 @@ telecom_segments: [mobile network operator, fixed network operator, tower compan
 methods: [activity-based, supplier-specific]
 key_sources: [GHGP-S2, GHGP-S3, ITU-SUP57, DESNZ-2026, IEA]
 last_reviewed: 2026-12-03
-status: v0.2
+status: v0.3
 ---
 
 # Scope 3 Category 3: fuel- and energy-related activities

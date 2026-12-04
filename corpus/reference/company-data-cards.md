@@ -1,28 +1,28 @@
 ---
 id: S3-TEL-REF-04
-title: "Company data cards: five telecom operators, 2023-2025"
+title: "Company data cards: six telecom operators, 2023-2025"
 level: reference
-scope3_categories: [1, 2, 3, 4, 6, 7, 8, 11, 13, 15]
+scope3_categories: [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15]
 telecom_segments: [mobile network operator, fixed network operator, converged operator]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GSMA-MNZ-2026, DT-AR-2024, DT-AR-2025, VODAFONE-AR-2025, VODAFONE-ESG-2025, TELEFONICA-AR-2023, TELEFONICA-AR-2025, TELEFONICA-AENOR-2025, ORANGE-URD-2025, BT-AR-2025, BT-AR-2026, BT-ESG-2025, BT-CRP-2025, BT-SCOPE3-2025, BT-METHOD-2025]
-last_reviewed: 2026-12-03
-status: v0.2
+key_sources: [GSMA-MNZ-2026, DT-AR-2024, DT-AR-2025, VODAFONE-AR-2025, VODAFONE-ESG-2025, TELEFONICA-AR-2023, TELEFONICA-AR-2025, TELEFONICA-AENOR-2025, ORANGE-URD-2025, BT-AR-2025, BT-AR-2026, BT-ESG-2025, BT-CRP-2025, BT-SCOPE3-2025, BT-METHOD-2025, TIM-SR-2023, TIM-AR-2024, TIM-AR-2025]
+last_reviewed: 2026-12-04
+status: v0.3
 ---
 
-# Company data cards: Deutsche Telekom, Vodafone, Telefónica, Orange and BT
+# Company data cards: Deutsche Telekom, Vodafone, Telefónica, Orange, BT and TIM
 
-These five cards put the sector shares in this corpus beside the reported inventories of five large operators. Each card gives the three-year Scope 3 series, the perimeter and method that make the series intelligible, the source and page, and a comparison with the GSMA aggregate. The cards reproduce reported figures; they do not audit the underlying inventories.
+These six cards put the sector shares in this corpus beside the reported inventories of six large operators. Each card gives the three-year Scope 3 series, the perimeter and method that make the series intelligible, the source and page, and a comparison with the GSMA aggregate. The cards reproduce reported figures; they do not audit the underlying inventories.
 
 ## Scope and comparability
 
-The cards use the latest official report that provides a comparable three-year series at the corpus review date, 2026-12-03. The year labels are not interchangeable:
+The cards use the latest official report that provides a reported three-year series at the corpus review date, 2026-12-04. The year labels and category coverage are not interchangeable:
 
-- Deutsche Telekom, Telefónica and Orange report calendar years 2023, 2024 and 2025.
+- Deutsche Telekom, Telefónica, Orange and TIM report calendar years 2023, 2024 and 2025.
 - Vodafone and BT Group report fiscal years ending 31 March. Their "FY25" is the year from 1 April 2024 to 31 March 2025, not calendar 2025.
 - A company may restate prior years after a divestment, a methodology change or an update to emission factors. Where a later report restates a year, the card uses the latest restated figure and says so.
 - The absolute values are reported by the company. Scope 3 shares and category percentages are arithmetic on those reported values (status D); they are not independent measurements.
-- The GSMA comparison uses the aggregate in this corpus: 115 MtCO2e operational emissions and 310 MtCO2e Scope 3 for 2024, a 27%/73% split, and approximate category shares. It is a sector aggregate of 116 operators covering 85% of mobile connections, not a same-year peer group for these five companies. The comparison is structural, not a like-for-like benchmark.
+- The GSMA comparison uses the aggregate in this corpus: 115 MtCO2e operational emissions and 310 MtCO2e Scope 3 for 2024, a 27%/73% split, and approximate category shares. It is a sector aggregate of 116 operators covering 85% of mobile connections, not a same-year peer group for these six companies. The comparison is structural, not a like-for-like benchmark.
 
 Perimeters also differ in ways that no percentage can remove: consolidation approach (financial control, operational control or the consolidated Group), treatment of joint ventures and associates, treatment of leased assets and customer premises equipment, the set of Scope 3 categories included, and whether Scope 2 is market-based or location-based. The method labels below are therefore part of the result, not background.
 
@@ -35,6 +35,7 @@ Perimeters also differ in ways that no percentage can remove: consolidation appr
 | Telefónica | 2025 | 2.800 MtCO2e | 0.129 MtCO2e (market) | 95.6% | [TELEFONICA-AR-2025, p. 103] |
 | Orange | 2025 | 4.055 MtCO2e | 0.852 MtCO2e (market) | 82.6% | [ORANGE-URD-2025, pp. 381-382] |
 | BT Group | FY25 | 2.854 MtCO2e | 0.650 MtCO2e (location) | 81.5% | [BT-AR-2025, p. 71] |
+| TIM | 2025 | 2.202 MtCO2e | 0.032 MtCO2e (market) | 98.6% | [TIM-AR-2025, p. 188] |
 
 The shares are not a ranking of climate performance. A high Scope 3 share can reflect a large purchased-goods and capital-goods footprint, a large investment portfolio, a small operational footprint, or a boundary that leaves more activities outside Scope 1 and 2.
 
@@ -128,6 +129,26 @@ The shares are not a ranking of climate performance. A high Scope 3 share can re
 
 **Caveat.** The FY25 figures above are from the FY25 Annual Report. BT's FY26 report, published in June 2026, restates FY25 to 2,691,172 tCO2e Scope 3, 654,765 tCO2e Scope 1+2 location-based and 3,345,937 tCO2e total [BT-AR-2026, p. 71]. The restatement is not carried back to FY23 or FY24, so the three-year series in this card uses the FY25 report vintage. The latest FY25 point is the FY26 restatement; do not mix the two.
 
+## TIM
+
+TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalone TIM S.p.A. Scope 3 figure was found in the reports used here. The 2023 row is the pre-NetCo perimeter; the 2024 and 2025 rows are post-NetCo.
+
+| Year | Scope 3 (tCO2e) | Scope 1+2 market (tCO2e) | Total market (tCO2e) | Scope 3 share | Locator |
+|---|---:|---:|---:|---:|---|
+| 2023 | 1,928,756 | 336,687 | 2,265,443 | 85.1% | [TIM-SR-2023, p. 141] |
+| 2024 | 2,170,925 | 152,944 | 2,323,869 | 93.4% | [TIM-AR-2025, p. 188] |
+| 2025 | 2,202,376 | 31,853 | 2,234,229 | 98.6% | [TIM-AR-2025, p. 188] |
+
+**Perimeter.** The 2023 inventory covers TIM S.p.A. and the companies consolidated line by line at 31 December 2023, before the disposal of FiberCop/NetCo; it reports only Categories 1, 2 and 11. The 2024 inventory is the post-NetCo Group; the 2024 row uses the 2025-report restatement, which covers 13 categories after adding Categories 4, 5, 6, 7, 9, 13, 14 and 15 to the five first reported. The 2025 inventory covers the same 13 categories, excluding Categories 8 and 10 as not relevant. Scope 1 and 2 are split by financial and operational control. [TIM-SR-2023, p. 141] [TIM-AR-2025, pp. 188-193]
+
+**Method.** The 2023 report uses the Global Reporting Initiative (GRI) standards and the GHG Protocol. Categories 1 and 2 are spend-based with Eurostat NACE factors; Category 11 uses sell-out data and manufacturer life-cycle data. The 2024 and 2025 reports follow the Corporate Sustainability Reporting Directive (CSRD), Italian Legislative Decree 125/24 and the European Sustainability Reporting Standards, with the GHG Protocol Corporate Standard and Scope 3 Standard. Categories 1 and 2 remain spend-based, with the average-data method for devices; Category 3 is activity-based; Category 11 uses the product-use method. Scope 2 is market-based in the table. [TIM-SR-2023, p. 141] [TIM-AR-2025, pp. 191-193]
+
+**Source and page.** 2023: [TIM-SR-2023, p. 141]. 2024 restated and 2025: [TIM-AR-2025, p. 188]; the category table is [TIM-AR-2025, p. 193]. The 2024 report first published 2,025,399.85 tCO2e for Scope 3 with five categories [TIM-AR-2024, p. 193]; the 2025 report restates it to 2,170,925.37 tCO2e with 13 categories. The increase is the eight added categories; the five original categories were not restated. [TIM-AR-2025, pp. 188-190]
+
+**GSMA comparison.** Scope 3 is 98.6% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14]. Category 1 is 71.0% of Scope 3, Category 2 is 14.1% and Category 1+2 is 85.1%, against the GSMA's approximate 37%, 15% and 52% [GSMA-MNZ-2026, p. 33]. Category 11 is 7.0%, Category 13 is 2.9% and Category 15 is 1.0%. The very high Category 1 share reflects the weight of network and device procurement and the narrow post-NetCo operational footprint.
+
+**Caveat.** The three rows are not a like-for-like series. 2023 covers three categories and includes the pre-NetCo perimeter; 2024 is the 2025-report restatement to 13 categories; 2025 covers 13 categories but excludes 8 and 10. The 2025 Scope 1+2 value is 31,853 tCO2e, far below 2024, so the rise in the Scope 3 share is not evidence of a rising Scope 3 trend. Do not splice the 2024 first-published figure onto the 2025 restatement. [TIM-AR-2025, pp. 188-190] [TIM-AR-2025, p. 193]
+
 ## Comparison with the GSMA shares
 
 The GSMA aggregate for 2024 is 115 MtCO2e operational, 310 MtCO2e Scope 3 and a 27%/73% split [GSMA-MNZ-2026, p. 14]. The operational figure is Scope 1 + Scope 2 **market-based**, so the four companies that report market-based Scope 2 are on the same Scope 2 basis as the aggregate. BT's headline is location-based; its market-based share is 85.3% (D) [BT-ESG-2025, p. 10]. The GSMA's approximate Scope 3 category shares are 37% for Category 1, 15% for Category 2 and 52% for Category 1+2; it also reports about 10% each for Categories 8 and 15 where they apply, and more than 70% across Categories 1, 2, 3 and 11 [GSMA-MNZ-2026, p. 33].
@@ -140,10 +161,11 @@ The GSMA aggregate for 2024 is 115 MtCO2e operational, 310 MtCO2e Scope 3 and a 
 | Telefónica | 2025 | 2.800 | 95.6% | 65.4% | 14.0% | 79.4% | 0.8% |
 | Orange | 2025 | 4.055 | 82.6% | 52.0% | 22.4% | 74.4% | n.d. |
 | BT Group | FY25 | 2.854 | 81.5% (85.3% market) | 65.3% | 7.9% | 73.2% | 0.0% |
+| TIM | 2025 | 2.202 | 98.6% | 71.0% | 14.1% | 85.1% | 1.0% |
 
 \* Market-based Scope 2 for Deutsche Telekom, Vodafone, Telefónica and Orange; BT is shown on its location-based headline, with the market-based equivalent in brackets. The GSMA aggregate is market-based.
 
-All five companies report a higher Scope 3 share than the GSMA's 73%, and every company that discloses a Category 1+2 split is above the GSMA's 52%. That is not evidence that the GSMA is wrong. The GSMA figure is a weighted aggregate of 116 operators with different business models, and its 2024 data are one year older than the company cards. A company with a small owned network, a large procurement base, a large investment portfolio or a wider value-chain boundary will sit above the aggregate.
+All six companies report a higher Scope 3 share than the GSMA's 73%, and every company that discloses a Category 1+2 split is above the GSMA's 52%. That is not evidence that the GSMA is wrong. The GSMA figure is a weighted aggregate of 116 operators with different business models, and its 2024 data are one year older than the company cards. A company with a small owned network, a large procurement base, a large investment portfolio or a wider value-chain boundary will sit above the aggregate.
 
 The category mix is more informative than the total share:
 
@@ -152,14 +174,15 @@ The category mix is more informative than the total share:
 - **Telefónica** has the highest Category 1 share (65.4%) and the highest Category 1+2 share (79.4%). Its Category 11 share is only 2.9% because customer-premises equipment is counted in Category 13 (10.8%).
 - **Orange** has a Category 2 share of 22.4%, above the GSMA's 15%; Deutsche Telekom, at 21.6%, is the closest of the disclosers. Orange's Category 1 is 52.0% and Category 1+2 is 74.4%.
 - **BT Group** has a high Category 1 share (65.3%) and a low Category 2 share (7.9%). Its Category 1+2 total (73.2%) is nevertheless above the GSMA's 52%, showing that the split between the two categories can move without changing the upstream total.
+- **TIM** has the highest Category 1 share (71.0%) and a Category 1+2 share of 85.1%. Its Category 2 share (14.1%) is close to the GSMA's 15%, but the post-NetCo operational footprint is small and the 2023 row is not comparable.
 
 The comparison also exposes definitional differences that a reader should not smooth away:
 
 - Telefónica changes consolidation approach from operational control in 2023 to financial control in 2025 and changes its significant-category set; 2023 is not restated to the 2025 basis.
 - Orange restates 2023 and 2024 after deconsolidating Orange Energia.
-- BT uses location-based Scope 2 for its headline, while the other four use market-based Scope 2. This affects the denominator of the Scope 3 share.
+- BT uses location-based Scope 2 for its headline, while the other five use market-based Scope 2. This affects the denominator of the Scope 3 share.
 - Vodafone reports continuing operations only, after treating Spain and Italy as discontinued.
-- Category 15 is not quantified by Orange, is zero in BT's reported set and is 23% at Vodafone. A comparison of Category 15 shares across the five would be meaningless without those boundary notes.
+- Category 15 is not quantified by Orange, is zero in BT's reported set and is 23% at Vodafone. A comparison of Category 15 shares across the six would be meaningless without those boundary notes.
 
 ## What the cards do not establish
 

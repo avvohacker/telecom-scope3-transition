@@ -234,9 +234,19 @@ Categories: 1-7, 11, 15.
 
 Categories: outside the inventory.
 
+### S3-TEL-22 — Data centres and AI demand
+`corpus/22-data-centres-ai-demand.md`
+
+- How are data centre and AI workloads assigned to Scope 1, 2 and 3?
+- How are PUE, embodied emissions and cloud allocation measured?
+- What changes with accelerated servers and AI demand?
+- How are data centres reported under EU rules and the GHG Protocol?
+
+Categories: 1-3, 11.
+
 ## Reference
 
 - [Glossary](corpus/reference/glossary.md) — terms and acronyms.
-- [Bibliography](corpus/reference/bibliography.md) — the 56 cited sources, with identifiers and links.
+- [Bibliography](corpus/reference/bibliography.md) — the 63 cited sources, with identifiers and links.
 - [Verification register](corpus/reference/verification.md) — corrections, verified figures and the estimate inventory.
-- [Company data cards](corpus/reference/company-data-cards.md) — Deutsche Telekom, Vodafone, Telefónica, Orange and BT: 2023-2025 Scope 3, perimeter, method, sources and GSMA comparison.
+- [Company data cards](corpus/reference/company-data-cards.md) — Deutsche Telekom, Vodafone, Telefónica, Orange, BT and TIM: 2023-2025 Scope 3, perimeter, method, sources and GSMA comparison.
