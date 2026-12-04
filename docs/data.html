@@ -135,12 +135,13 @@ print(len(chunks), chunks[0]["doc_id"], chunks[0]["section_id"])</code></pre>
 
     <section>
       <h2>Schemas and checks</h2>
-      <p>The corpus schema describes the chunk, manifest, routing and bibliography objects. The table schema is separate because the table export has its own history and validator. The schemas are descriptive contracts, not a substitute for the build checks.</p>
+      <p>The corpus schema describes the chunk, manifest, routing and bibliography objects. The table schema is separate because the table export has its own history and validator. The schemas are descriptive contracts, not a substitute for the build checks. The site structure check parses the HTML pages, resolves every local link and fragment, parses the JSON-LD blocks and rejects duplicate or empty IDs before the Pages workflow deploys the site.</p>
       <pre><code>python3 tools/build_corpus.py --check
 python3 tools/validate_corpus_exports.py
 python3 tools/build_corrections.py --check
 python3 tools/export_tables.py --check
 python3 tools/check_tables.py
+python3 tools/check_site_structure.py
 python3 tools/check_site_exports.py</code></pre>
       <p>To verify the snapshot bytes independently, run the checksum file from the repository root. The paths are repository-relative, so the command works on a clean checkout.</p>
       <pre><code>sha256sum -c docs/dist/v0.5/checksums.sha256</code></pre>

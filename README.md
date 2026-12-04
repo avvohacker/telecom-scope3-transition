@@ -138,6 +138,7 @@ sha256sum -c dist/tables.sha256
 ```bash
 python3 tools/check_tables.py
 python3 tools/validate_corpus_exports.py
+python3 tools/check_site_structure.py
 ```
 
 The checks need no third-party package. The table check validates every field against the schema, rejects any schema keyword the validator does not enforce, so a misspelt keyword cannot disable a rule silently, and then confirms that the CSV header, row order, row counts, per-row values and recorded SHA-256 checksum agree with the JSON. The corpus check applies the same standard-library validator to `corpus.jsonl`, `manifest.json`, `routing.json` and `bibliography.json` against the definitions in `dist/corpus.schema.json`, and checks the cross-export counts.
@@ -155,7 +156,7 @@ cp dist/corpus.md docs/llms-full.txt
 cd docs/dist/v0.5 && find . -maxdepth 1 -type f ! -name checksums.sha256 -printf '%f\n' | sort | xargs sha256sum | sed 's#  #  docs/dist/v0.5/#' > checksums.sha256
 ```
 
-Use `--check` on the generators in continuous integration (CI) to validate without writing, then run the corpus-schema check, the table check and the site export check. `tables.sha256` and `checksums.sha256` are deterministic, so a stale export or a changed source file fails the check. The workflow compares the eleven generated files with `dist/` byte for byte, checks `docs/llms-full.txt` against `dist/corpus.md`, and verifies the snapshot's own `checksums.sha256`; a snapshot that diverges from the build fails the run. `python3 tools/validate_corpus_exports.py` validates `corpus.jsonl`, `manifest.json`, `routing.json` and `bibliography.json` against `dist/corpus.schema.json` with the standard-library validator, so the machine contract is enforced rather than merely described. `python3 tools/check_site_exports.py` parses the JSON-LD block and the Markdown links in `llms.txt`, compares each list with the files in `docs/dist/<version>/`, and fails on a missing, extra or duplicate entry.
+Use `--check` on the generators in continuous integration (CI) to validate without writing, then run the corpus-schema check, the table check, the site structure check and the site export check. `tables.sha256` and `checksums.sha256` are deterministic, so a stale export or a changed source file fails the check. The workflow compares the eleven generated files with `dist/` byte for byte, checks `docs/llms-full.txt` against `dist/corpus.md`, and verifies the snapshot's own `checksums.sha256`; a snapshot that diverges from the build fails the run. `python3 tools/validate_corpus_exports.py` validates `corpus.jsonl`, `manifest.json`, `routing.json` and `bibliography.json` against `dist/corpus.schema.json` with the standard-library validator, so the machine contract is enforced rather than merely described. `python3 tools/check_site_structure.py` parses every page under `docs/` and fails on a broken local link or `#fragment`, invalid JSON-LD, or a duplicate or empty HTML `id`. `python3 tools/check_site_exports.py` parses the JSON-LD block and the Markdown links in `llms.txt`, compares each list with the files in `docs/dist/<version>/`, and fails on a missing, extra or duplicate entry.
 
 ## Status and limitations
 

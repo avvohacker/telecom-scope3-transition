@@ -17,6 +17,7 @@ All notable changes to the telecom Scope 3 transition corpus are recorded in thi
 - `CITATION.cff`, `CHANGELOG.md`, `docs/robots.txt` and `docs/sitemap.xml`.
 - A v0.5 snapshot with twelve files and a snapshot-level `checksums.sha256`.
 - `tools/validate_corpus_exports.py`, which validates the four corpus exports against `dist/corpus.schema.json` and checks their cross-export counts, and a matching step in the Pages workflow.
+- `tools/check_site_structure.py`, which checks local links and fragments, JSON-LD syntax and duplicate or empty HTML IDs in every page under `docs/`, and a matching step in the Pages workflow.
 - A CSS-only visual layer on the site: the corpus KPI strip, scope-split and concentration bars, the corrections-by-pass chart, the company Scope 3 share chart, the corpus map and the estimate status scale. The charts carry visible values and text alternatives; they use no JavaScript or external library.
 
 ### Changed
