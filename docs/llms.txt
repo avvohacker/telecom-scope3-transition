@@ -8,11 +8,11 @@ Version 0.5, published 4 December 2026. All rights reserved. The canonical text 
 
 These are the v0.5 snapshots. Each URL is versioned; a later release adds a new directory and leaves this one in place. Each chunk carries a stable `section_id`, a positional compatibility `chunk_id`, a `content_sha256` and a structured `citations` array. Record the corpus version, the `doc_id` and the `section_id` with a quotation; the positional chunk id is not the primary key.
 
-- [corpus.jsonl](https://avvohacker.github.io/telecom-scope3-transition/dist/v0.5/corpus.jsonl): 332 JSON Lines chunks. Each object carries the document identity, editorial part and order, summary, questions, stable section id, compatibility chunk id, heading path, text, citations, content hash, word count and token estimate.
+- [corpus.jsonl](https://avvohacker.github.io/telecom-scope3-transition/dist/v0.5/corpus.jsonl): 333 JSON Lines chunks. Each object carries the document identity, editorial part and order, summary, questions, stable section id, compatibility chunk id, heading path, text, citations, content hash, word count and token estimate.
 - [manifest.json](https://avvohacker.github.io/telecom-scope3-transition/dist/v0.5/manifest.json): the 28 indexed documents, with editorial order, summaries, questions, categories, chunk counts, word counts and file checksums; the bibliography appears as an auxiliary, non-indexed document.
 - [routing.json](https://avvohacker.github.io/telecom-scope3-transition/dist/v0.5/routing.json): one document-level record per indexed document, in editorial order, for question-to-document routing.
 - [bibliography.json](https://avvohacker.github.io/telecom-scope3-transition/dist/v0.5/bibliography.json): the 77 citation keys, each with reference text, publication year, bibliography section and URL, so a consumer that loads only `corpus.jsonl` can resolve every cited key.
-- [corrections.json](https://avvohacker.github.io/telecom-scope3-transition/dist/v0.5/corrections.json): the 25 corrections recorded in the verification register, with original text, correction, version and source locator.
+- [corrections.json](https://avvohacker.github.io/telecom-scope3-transition/dist/v0.5/corrections.json): the 29 corrections recorded in the verification register, with original text, correction, version and source locator.
 - [corpus.md](https://avvohacker.github.io/telecom-scope3-transition/dist/v0.5/corpus.md): the whole corpus in one Markdown file, with each document's frontmatter and source path preserved.
 - [tables.csv](https://avvohacker.github.io/telecom-scope3-transition/dist/v0.5/tables.csv): 162 rows across 13 tables, one row per value or company-year observation, with year, perimeter, method, source, locator and page.
 - [tables.json](https://avvohacker.github.io/telecom-scope3-transition/dist/v0.5/tables.json): the same rows nested by table, with a `scope` block listing included and excluded tables.
@@ -25,7 +25,7 @@ These are the v0.5 snapshots. Each URL is versioned; a later release adds a new 
 
 - [Home](https://avvohacker.github.io/telecom-scope3-transition/): overview and reading order.
 - [Summary of findings](https://avvohacker.github.io/telecom-scope3-transition/findings.html): fourteen findings on where emissions sit, how they are measured and what the standards require.
-- [Verification register](https://avvohacker.github.io/telecom-scope3-transition/verification.html): twenty-five corrections, verified figures, the locator for each one and the 33-row company data table.
+- [Verification register](https://avvohacker.github.io/telecom-scope3-transition/verification.html): twenty-nine corrections, verified figures, the locator for each one and the 33-row company data table.
 - [Estimated figures](https://avvohacker.github.io/telecom-scope3-transition/estimates.html): numbers that remain modelled, derived, illustrative or rule-based, with the reason for each.
 - [Method](https://avvohacker.github.io/telecom-scope3-transition/method.html): source hierarchy, citation convention, status codes and limitations.
 - [Corpus index](https://avvohacker.github.io/telecom-scope3-transition/corpus.html): the 28 indexed documents, company data cards, bibliography and glossary, linked to the canonical Markdown.

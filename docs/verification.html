@@ -32,7 +32,16 @@
   <main>
     <p class="kicker">Verification · Version 0.5</p>
     <h1>Verification register</h1>
-    <p class="lede">Each quantitative claim in the methodological documents was traced to a primary document. This page records the twenty-five corrections and the locators used for the verified figures. The eleven <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/company-data-cards.md">company data cards</a> have their own source table, reproduced below. The full register, including the estimate inventory, is in the <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/verification.md">Markdown source</a>; the machine-readable list is <a href="dist/v0.5/corrections.json">corrections.json</a>.</p>
+    <p class="lede">Each quantitative claim in the methodological documents was traced to a primary document. This page records the twenty-nine corrections and the locators used for the verified figures. The eleven <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/company-data-cards.md">company data cards</a> have their own source table, reproduced below. The full register, including the estimate inventory, is in the <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/verification.md">Markdown source</a>; the machine-readable list is <a href="dist/v0.5/corrections.json">corrections.json</a>.</p>
+
+    <figure class="viz">
+      <figcaption><span class="viz-title">Corrections by verification pass</span> Each bar is a count of statements corrected, not the number of sources checked.</figcaption>
+      <div class="bar-chart" role="img" aria-label="Thirteen corrections in the v0.2 pass; sixteen corrections in the v0.4 and v0.5 passes">
+        <div class="bar-row"><span class="bar-label">v0.2 pass</span><span class="bar-track"><span class="bar-fill muted" style="width: 81.25%"></span></span><span class="bar-value">13</span></div>
+        <div class="bar-row"><span class="bar-label">v0.4 and v0.5</span><span class="bar-track"><span class="bar-fill" style="width: 100%"></span></span><span class="bar-value">16</span></div>
+      </div>
+      <p class="viz-note">Total: 29 corrections. The later pass includes the E1-1 text check, the CSRD/ESRS changes, the TPT wording and the SBTi V2 boundary.</p>
+    </figure>
 
     <section>
       <h2>Status codes</h2>
@@ -73,7 +82,17 @@
           <tr><td>JRC smartphone footprint</td><td>The JRC repository PDF returned HTTP 403; the figures remain cited to the open-access article by the same authors.</td><td>Cordella et al. 2021, §3.1.1 and Figure 2; Document 10 also cites JRC-2020, §5.4.1.1 and Table 30</td></tr>
         </tbody>
       </table>
-      <p class="small">The v0.4/v0.5 pass adds twelve corrections: CSRD scope, ESRS E1-6/E1-8 numbering, E1-6 intensity and coverage, E1-8 screening, global warming potentials and disaggregation, the value-chain cap, limited assurance, the FY2026 routes, the TPT framework structure and the SBTi V2 optional exclusions. They are recorded in full in the <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/verification.md">Markdown register</a> and in <a href="dist/v0.5/corrections.json">corrections.json</a>.</p>
+      <p class="small">The v0.4/v0.5 pass adds sixteen corrections: CSRD scope, ESRS E1-6/E1-8 numbering, E1-6 intensity and coverage, E1-8 screening, global warming potentials and disaggregation, the value-chain cap, limited assurance, the FY2026 routes, the TPT framework structure, the SBTi V2 optional exclusions, and four E1-1/IFRS S2 wording corrections. They are recorded in full in the <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/verification.md">Markdown register</a> and in <a href="dist/v0.5/corrections.json">corrections.json</a>.</p>
+      <h3>E1-1 and IFRS S2 wording</h3>
+      <table>
+        <thead><tr><th>Item</th><th>Correction</th><th>Locator</th></tr></thead>
+        <tbody>
+          <tr><td>Absence of a plan</td><td>Paragraph 13 requires the fact and whether, and if so when, a plan is expected. It does not require a date when no adoption is expected.</td><td>ESRS E1-1, para. 13</td></tr>
+          <tr><td>Fossil-fuel capex</td><td>Paragraph 12(b) covers CapEx invested in the period in coal, oil and gas economic activities, if any; NACE codes in footnote 23 define the scope.</td><td>ESRS E1-1, para. 12(b), fn. 23</td></tr>
+          <tr><td>Target without a plan</td><td>A target without a plan can still comply with E1-1 through the paragraph 13 statement; a plan is not mandatory.</td><td>ESRS E1-1, paras. 12(a), 13</td></tr>
+          <tr><td>IFRS S2 transition plan</td><td>Paragraph 14(a)(iv) covers any plan the entity has, including assumptions and dependencies; it does not require a statement of absence or mention targets and actions in that subparagraph.</td><td>IFRS S2, para. 14(a)(ii)-(v), p. 11</td></tr>
+        </tbody>
+      </table>
     </section>
 
     <section>
@@ -132,6 +151,23 @@
     <section id="company-cards">
       <h2>Company data cards</h2>
       <p>The eleven <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/company-data-cards.md">company data cards</a> normalise the latest reported three-year Scope 3 series for Deutsche Telekom, Vodafone, Telefónica, Orange, BT, TIM, AT&T, Verizon, T-Mobile US, Cellnex and Equinix. The table reproduces the reported totals and shares; it does not audit the underlying inventories. Perimeter and method are compact summaries: the full notes, category comparisons and caveats are in the cards.</p>
+      <figure class="viz">
+        <figcaption><span class="viz-title">Latest reported Scope 3 share</span> Share of Scope 3 in total reported Scope 1, 2 and 3 emissions. Latest year: 2025 or FY25. Perimeters differ; this is a comparison, not a ranking of climate performance.</figcaption>
+        <div class="bar-chart" role="img" aria-label="Scope 3 share by company: Deutsche Telekom 97.3 percent, Vodafone 96.1, Telefónica 95.6, Orange 82.6, BT 81.5, TIM 98.6, AT and T 67.1, Verizon 91.2, T-Mobile US 98.1, Cellnex 99.2, Equinix 86.0">
+          <div class="bar-row"><span class="bar-label">Deutsche Telekom</span><span class="bar-track"><span class="bar-fill" style="width: 97.3%"></span></span><span class="bar-value">97.3%</span></div>
+          <div class="bar-row"><span class="bar-label">Vodafone</span><span class="bar-track"><span class="bar-fill" style="width: 96.1%"></span></span><span class="bar-value">96.1%</span></div>
+          <div class="bar-row"><span class="bar-label">Telefónica</span><span class="bar-track"><span class="bar-fill" style="width: 95.6%"></span></span><span class="bar-value">95.6%</span></div>
+          <div class="bar-row"><span class="bar-label">Orange</span><span class="bar-track"><span class="bar-fill" style="width: 82.6%"></span></span><span class="bar-value">82.6%</span></div>
+          <div class="bar-row"><span class="bar-label">BT Group</span><span class="bar-track"><span class="bar-fill" style="width: 81.5%"></span></span><span class="bar-value">81.5%</span></div>
+          <div class="bar-row"><span class="bar-label">TIM</span><span class="bar-track"><span class="bar-fill" style="width: 98.6%"></span></span><span class="bar-value">98.6%</span></div>
+          <div class="bar-row"><span class="bar-label">AT&amp;T</span><span class="bar-track"><span class="bar-fill" style="width: 67.1%"></span></span><span class="bar-value">67.1%</span></div>
+          <div class="bar-row"><span class="bar-label">Verizon</span><span class="bar-track"><span class="bar-fill" style="width: 91.2%"></span></span><span class="bar-value">91.2%</span></div>
+          <div class="bar-row"><span class="bar-label">T-Mobile US</span><span class="bar-track"><span class="bar-fill" style="width: 98.1%"></span></span><span class="bar-value">98.1%</span></div>
+          <div class="bar-row"><span class="bar-label">Cellnex</span><span class="bar-track"><span class="bar-fill" style="width: 99.2%"></span></span><span class="bar-value">99.2%</span></div>
+          <div class="bar-row"><span class="bar-label">Equinix</span><span class="bar-track"><span class="bar-fill" style="width: 86.0%"></span></span><span class="bar-value">86.0%</span></div>
+        </div>
+        <p class="viz-note">BT uses location-based Scope 2; the other ten use market-based Scope 2. Telefónica 2023–2025 and TIM 2023–2025 are not like-for-like; see the notes below the table. Source: the company cards and their cited reports.</p>
+      </figure>
       <p class="table-hint">Scroll horizontally to see all columns.</p>
       <div class="table-scroll">
       <table>

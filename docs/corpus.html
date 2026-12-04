@@ -17,7 +17,7 @@
   "@type": "Dataset",
   "name": "Telecom Scope 3 Transition corpus",
   "alternateName": "Scope 3 in Telecommunications",
-  "description": "A cited reference corpus on Scope 3 greenhouse-gas accounting, targets and transition plans for the telecommunications sector: 28 indexed documents, 332 retrieval chunks, 77 bibliography entries and 162 quantitative rows.",
+  "description": "A cited reference corpus on Scope 3 greenhouse-gas accounting, targets and transition plans for the telecommunications sector: 28 indexed documents, 333 retrieval chunks, 77 bibliography entries and 162 quantitative rows.",
   "url": "https://avvohacker.github.io/telecom-scope3-transition/corpus.html",
   "sameAs": "https://github.com/avvohacker/telecom-scope3-transition",
   "version": "0.5",
@@ -69,7 +69,7 @@
     {
       "@type": "DataDownload",
       "name": "Correction log",
-      "description": "The 25 corrections recorded in the verification register, with original text, correction, version and source locator.",
+      "description": "The 29 corrections recorded in the verification register, with original text, correction, version and source locator.",
       "encodingFormat": "application/json",
       "contentUrl": "https://avvohacker.github.io/telecom-scope3-transition/dist/v0.5/corrections.json"
     },
@@ -148,10 +148,36 @@
     <h1>Corpus index</h1>
     <p class="lede">The canonical text is Markdown in the repository. This page routes readers to the document that answers a question; the links open the source on GitHub.</p>
 
+    <figure class="viz">
+      <figcaption><span class="viz-title">The reading sequence</span> 28 indexed documents in eight parts. The three reference registers sit outside the sequence.</figcaption>
+      <div class="viz-scroll">
+        <div class="corpus-map" role="img" aria-label="Corpus map: foundations 5, categories 7, levers 4, targets and plans 3, practice 3, regulation 2, deep dives 1, reference 3">
+          <span class="map-foundations" style="width: 17.9%">5</span>
+          <span class="map-categories" style="width: 25%">7</span>
+          <span class="map-levers" style="width: 14.3%">4</span>
+          <span class="map-targets" style="width: 10.7%">3</span>
+          <span class="map-practice" style="width: 10.7%">3</span>
+          <span class="map-regulation" style="width: 7.1%">2</span>
+          <span class="map-deep-dives" style="width: 3.6%">1</span>
+          <span class="map-reference" style="width: 10.7%">3</span>
+        </div>
+      </div>
+      <div class="legend">
+        <span class="map-foundations">Foundations 5</span>
+        <span class="map-categories">Categories 7</span>
+        <span class="map-levers">Levers 4</span>
+        <span class="map-targets">Targets and plans 3</span>
+        <span class="map-practice">Practice 3</span>
+        <span class="map-regulation">Regulation 2</span>
+        <span class="map-deep-dives">Deep dives 1</span>
+        <span class="map-reference">Reference 3</span>
+      </div>
+    </figure>
+
     <section>
       <h2>How the documents are structured</h2>
       <p>Each document begins with machine-readable frontmatter: a stable identifier, title, level, Scope 3 categories, telecom segments, methods, key sources, review date and status. The body is self-contained and uses the citation form <code>[KEY, locator]</code>. The bibliography resolves every key; each of its entries states its publication year in a <code>Published: YYYY.</code> line. The verification register records the locator and status of each quantitative claim in the methodological documents, while the company data cards carry their own source table.</p>
-      <p>The corpus contains 28 indexed documents, 332 retrieval chunks and 77 sources; all 77 are cited in the text. The build script validates the frontmatter, the citation keys, the presence of a locator on every citation, bibliography coverage and the published counts, then writes a retrieval corpus in JSON Lines for use with language models.</p>
+      <p>The corpus contains 28 indexed documents, 333 retrieval chunks and 77 sources; all 77 are cited in the text. The build script validates the frontmatter, the citation keys, the presence of a locator on every citation, bibliography coverage and the published counts, then writes a retrieval corpus in JSON Lines for use with language models.</p>
     </section>
 
     <section>

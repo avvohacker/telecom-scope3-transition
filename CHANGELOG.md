@@ -16,12 +16,15 @@ All notable changes to the telecom Scope 3 transition corpus are recorded in thi
 - `docs/data.html`, `docs/gaps.html`, `docs/cite.html`, `docs/bibliography.html` and `docs/glossary.html`.
 - `CITATION.cff`, `CHANGELOG.md`, `docs/robots.txt` and `docs/sitemap.xml`.
 - A v0.5 snapshot with twelve files and a snapshot-level `checksums.sha256`.
+- `tools/validate_corpus_exports.py`, which validates the four corpus exports against `dist/corpus.schema.json` and checks their cross-export counts, and a matching step in the Pages workflow.
+- A CSS-only visual layer on the site: the corpus KPI strip, scope-split and concentration bars, the corrections-by-pass chart, the company Scope 3 share chart, the corpus map and the estimate status scale. The charts carry visible values and text alternatives; they use no JavaScript or external library.
 
 ### Changed
 
 - Retrieval chunks now include a summary chunk per document and no longer emit heading-only H1 chunks.
 - The manifest records the indexed document count, the Markdown file count, the auxiliary bibliography, word and token totals, file checksums and the editorial order.
 - The site navigation, metadata, counts and export lists now describe v0.5.
+- The site pages place the new visual summaries next to the tables and findings they explain; the retrieval corpus is 333 chunks.
 - The bibliography and glossary pages are generated from the Markdown registers by `tools/build_reference_pages.py`.
 
 ### Fixed
@@ -30,6 +33,7 @@ All notable changes to the telecom Scope 3 transition corpus are recorded in thi
 - The SBTi V2 optional exclusions are described with their disclosure and justification conditions.
 - Two sentences that read “A operator” now read “An operator”.
 - The 2026 CSRD/ESRS changes are recorded as corrections: scope, E1-6/E1-8 numbering, target intensity and coverage, Scope 3 screening, global warming potentials, disaggregation, the value-chain cap, limited assurance and the FY2026 routes.
+- ESRS E1-1 was checked against the Official Journal text: the absence statement is “whether and, if so, when”, the paragraph 12(b) fossil-fuel CapEx datapoint is in-period and NACE-defined, a target without a plan can still comply through paragraph 13, and IFRS S2 14(a)(iv) covers any plan the entity has rather than requiring an absence statement.
 
 ## 0.4 — 2026-12-04
 

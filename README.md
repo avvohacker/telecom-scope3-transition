@@ -63,7 +63,7 @@ For GitHub Pages, set **Settings → Pages → Source** to **Deploy from a branc
 
 Version 0.5 checks the corpus's quantitative claims against primary sources and records the limits where a primary document could not be retrieved. The register is [`corpus/reference/verification.md`](corpus/reference/verification.md). It records:
 
-- twenty-five corrections, each with the source and locator that justify it;
+- twenty-nine corrections, each with the source and locator that justify it;
 - the verified figures, with the locator used in the text;
 - the numbers that remain modelled, derived, illustrative or rule-based, and why.
 
@@ -137,9 +137,10 @@ sha256sum -c dist/tables.sha256
 
 ```bash
 python3 tools/check_tables.py
+python3 tools/validate_corpus_exports.py
 ```
 
-The check needs no third-party package. It validates every field against the schema, rejects any schema keyword the validator does not enforce, so a misspelt keyword cannot disable a rule silently, and then confirms that the CSV header, row order, row counts, per-row values and recorded SHA-256 checksum agree with the JSON.
+The checks need no third-party package. The table check validates every field against the schema, rejects any schema keyword the validator does not enforce, so a misspelt keyword cannot disable a rule silently, and then confirms that the CSV header, row order, row counts, per-row values and recorded SHA-256 checksum agree with the JSON. The corpus check applies the same standard-library validator to `corpus.jsonl`, `manifest.json`, `routing.json` and `bibliography.json` against the definitions in `dist/corpus.schema.json`, and checks the cross-export counts.
 
 The site publishes a versioned snapshot of twelve export files under `docs/dist/v0.5/`, so a cited URL keeps working after a later corpus release. The snapshot is committed; a new version adds a new `docs/dist/vX.Y/` directory and leaves the old one in place. The Pages workflow checks that the current snapshot's generated files match `dist/` byte for byte before deploying. It also extracts the export URLs from the JSON-LD block in `docs/corpus.html` and from `docs/llms.txt` and requires each list to equal the snapshot's file set, so a removed JSON-LD entry cannot hide behind a visible link. To refresh the v0.5 snapshot locally:
 
@@ -154,11 +155,11 @@ cp dist/corpus.md docs/llms-full.txt
 cd docs/dist/v0.5 && find . -maxdepth 1 -type f ! -name checksums.sha256 -printf '%f\n' | sort | xargs sha256sum | sed 's#  #  docs/dist/v0.5/#' > checksums.sha256
 ```
 
-Use `--check` on the generators in continuous integration (CI) to validate without writing, then run the table check and the site export check. `tables.sha256` and `checksums.sha256` are deterministic, so a stale export or a changed source file fails the check. The workflow compares the eleven generated files with `dist/` byte for byte, checks `docs/llms-full.txt` against `dist/corpus.md`, and verifies the snapshot's own `checksums.sha256`; a snapshot that diverges from the build fails the run. `python3 tools/check_site_exports.py` parses the JSON-LD block and the Markdown links in `llms.txt`, compares each list with the files in `docs/dist/<version>/`, and fails on a missing, extra or duplicate entry.
+Use `--check` on the generators in continuous integration (CI) to validate without writing, then run the corpus-schema check, the table check and the site export check. `tables.sha256` and `checksums.sha256` are deterministic, so a stale export or a changed source file fails the check. The workflow compares the eleven generated files with `dist/` byte for byte, checks `docs/llms-full.txt` against `dist/corpus.md`, and verifies the snapshot's own `checksums.sha256`; a snapshot that diverges from the build fails the run. `python3 tools/validate_corpus_exports.py` validates `corpus.jsonl`, `manifest.json`, `routing.json` and `bibliography.json` against `dist/corpus.schema.json` with the standard-library validator, so the machine contract is enforced rather than merely described. `python3 tools/check_site_exports.py` parses the JSON-LD block and the Markdown links in `llms.txt`, compares each list with the files in `docs/dist/<version>/`, and fails on a missing, extra or duplicate entry.
 
 ## Status and limitations
 
-- Version `v0.5`, first assembled on 2026-12-03 and expanded on 2026-12-04; quantitative claims were verified against primary sources on both dates. v0.4 added the CSRD/ESRS (2026) document, the E1-6/E1-8 crosswalk, the value-chain cap, assurance and phase-in guidance, and five company data cards. v0.5 adds the ESRS E1-1 transition plan document, the editorial renumbering (22 CSRD, 23 E1-1, 24 data centres), summaries and questions in every document, stable section identifiers and content hashes, structured citations, a routing table, a structured correction log, the Data/Gaps/Cite pages, generated bibliography and glossary pages, and a checksummed snapshot.
+- Version `v0.5`, first assembled on 2026-12-03 and expanded on 2026-12-04; quantitative claims were verified against primary sources on both dates. v0.4 added the CSRD/ESRS (2026) document, the E1-6/E1-8 crosswalk, the value-chain cap, assurance and phase-in guidance, and five company data cards. v0.5 adds the ESRS E1-1 transition plan document, the editorial renumbering (22 CSRD, 23 E1-1, 24 data centres), summaries and questions in every document, stable section identifiers and content hashes, structured citations, a routing table, a structured correction log, the Data/Gaps/Cite pages, generated bibliography and glossary pages, and a checksummed snapshot. The E1-1 text was subsequently checked against the Official Journal and IFRS S2; four unsupported statements were corrected and added to the register.
 - The corpus synthesises public standards and guidance. It is not audited, not legal advice and not a substitute for a verifier's opinion.
 - Sector data changes every year. Figures from the GSMA, DESNZ and SBTi are dated in the text; refresh them before using a number in a filing.
 - Coverage is global, with European and United Kingdom examples where disclosure rules are most developed.

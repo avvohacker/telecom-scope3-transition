@@ -60,7 +60,7 @@ The corpus review date is 2026-12-04. Sources published after that date are outs
 
 ### 2.1 Later corrections
 
-The table above records the v0.2 verification pass. The table below records the corrections made in v0.4 and v0.5, when the 2026 CSRD/ESRS package, the TPT framework wording and the SBTi V2 boundary were checked again.
+The table above records the v0.2 verification pass. The table below records the corrections made in v0.4 and v0.5, when the 2026 CSRD/ESRS package, the TPT framework wording and the SBTi V2 boundary were checked again, and the independent E1-1 check against the Official Journal text.
 
 | Item | Original text | Correction | Source and locator |
 |---|---|---|---|
@@ -76,6 +76,10 @@ The table above records the v0.2 verification pass. The table below records the 
 | FY2026 routes | The 2026 ESRS described as available for all earlier reports | A FY2026 reporter within the 2023 ESRS scope chooses one of three Article 2 routes and states which one; the 2026 set is mandatory from FY2027 | ESRS-2026-1563, Art. 1, Art. 2(1)-(2) |
 | TPT principles | Five principles and 19 sub-elements | Three guiding principles (ambition, action, accountability), five elements and 19 sub-elements | TPT, pp. 15-16, 21 |
 | SBTi V2 exclusions | The 5% test presented as the only boundary rule | V2 also permits optional exclusions in specified categories, including 3, 7, 8, 9, 10 and 14, with disclosure and justification; an exclusion is not automatic | SBTI-CNZS-V2, §3.4, p. 10 |
+| E1-1 absence of a plan | An undertaking without a plan “states that it has no plan and explains when it expects to adopt one” | Paragraph 13 requires the undertaking to disclose the fact and indicate whether, and if so when, it expects to adopt a plan; it does not require a date when no adoption is expected | ESRS-2026-1563, ESRS E1-1, para. 13 |
+| E1-1 fossil-fuel capex | Capital expenditure in coal, oil and gas activities, including through investments and joint ventures where material | Paragraph 12(b) requires the CapEx amounts invested during the reporting period in coal, oil and gas economic activities, if the undertaking has them; footnote 23 defines the activity scope by NACE codes | ESRS-2026-1563, ESRS E1-1, para. 12(b), fn. 23 |
+| E1-1 without a target | A company with a target but no plan described as having an incomplete E1-1 disclosure | A company without a qualifying plan can comply with E1-1 through the paragraph 13 statement; a transition plan is not mandatory | ESRS-2026-1563, ESRS E1-1, paras. 12(a), 13 |
+| IFRS S2 transition plan | IFRS S2 14(a)(iv) described as requiring targets and actions, or a statement that no plan exists | Paragraph 14(a)(iv) requires disclosure of any plan the entity has, including key assumptions and dependencies; it does not require a statement of absence, and the adjacent subparagraphs cover targets and actions | IFRS-S2, para. 14(a)(ii)-(v), p. 11 |
 
 ### 2.2 Bibliographic corrections
 

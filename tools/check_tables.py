@@ -25,12 +25,14 @@ error and exits 1 on failure; exit 0 prints a one-line OK.
 from __future__ import annotations
 
 import csv
+import datetime as dt
 import hashlib
 import io
 import json
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
@@ -49,6 +51,7 @@ ENFORCED_KEYWORDS = {
     "const",
     "enum",
     "pattern",
+    "format",
     "minLength",
     "minimum",
     "maximum",
@@ -68,6 +71,7 @@ ANNOTATION_KEYWORDS = {
     "$comment",
     "title",
     "description",
+    "version",
     "default",
     "examples",
     "deprecated",
@@ -79,6 +83,7 @@ KNOWN_KEYWORDS = ENFORCED_KEYWORDS | ANNOTATION_KEYWORDS
 SCHEMA_MAP_KEYWORDS = ("$defs", "properties")
 SCHEMA_SINGLE_KEYWORDS = ("items", "additionalProperties")
 TYPE_NAMES = {"object", "array", "string", "integer", "number", "boolean", "null"}
+FORMAT_NAMES = {"date", "uri"}
 DIALECT = "https://json-schema.org/draft/2020-12/schema"
 
 
@@ -235,6 +240,14 @@ def check_schema(schema: object, root: dict, pointer: str = "#") -> list[str]:
             except re.error as exc:
                 errors.append(f"{pointer}/pattern: not a valid regular expression: {exc}")
 
+    if "format" in schema:
+        fmt = schema["format"]
+        if not isinstance(fmt, str) or fmt not in FORMAT_NAMES:
+            errors.append(
+                f"{pointer}/format: expected one of {', '.join(sorted(FORMAT_NAMES))}, "
+                f"found {fmt!r}"
+            )
+
     for key in ("minimum", "maximum", "minLength", "minItems", "maxItems", "minProperties"):
         if key in schema and not is_number(schema[key]):
             errors.append(f"{pointer}/{key}: must be a number, found {describe(schema[key])}")
@@ -292,6 +305,16 @@ def validate(instance: object, schema: dict, root: dict, path: str = "$") -> lis
         pattern = schema.get("pattern")
         if pattern is not None and re.search(pattern, instance) is None:
             errors.append(f"{path}: {instance!r} does not match {pattern!r}")
+        fmt = schema.get("format")
+        if fmt == "date":
+            try:
+                dt.date.fromisoformat(instance)
+            except ValueError:
+                errors.append(f"{path}: {instance!r} is not an ISO date")
+        elif fmt == "uri":
+            parsed = urlsplit(instance)
+            if not parsed.scheme or any(char.isspace() for char in instance):
+                errors.append(f"{path}: {instance!r} is not an absolute URI")
         if "minLength" in schema and len(instance) < schema["minLength"]:
             errors.append(f"{path}: shorter than {schema['minLength']} characters")
 
