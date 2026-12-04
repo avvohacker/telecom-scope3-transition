@@ -1194,9 +1194,9 @@
       "key_sources": [],
       "last_reviewed": "2026-12-04",
       "chunks": 23,
-      "words": 5518,
-      "tokens_est": 7338,
-      "sha256": "660c0ac394b4088a5e9ae19262675bfa7a8e3cff10951f9c6d3815b7ca1fded2"
+      "words": 5520,
+      "tokens_est": 7341,
+      "sha256": "7a9efdaae515fde5b68688a73b254b3aeea9edd92787a17b613dfe13da9f19d8"
     },
     {
       "id": "S3-TEL-REF-04",
@@ -1207,10 +1207,11 @@
       "status": "v0.6",
       "path": "corpus/reference/company-data-cards.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/company-data-cards.md",
-      "summary": "Provides company data cards for eleven telecom and digital infrastructure companies, with reported totals, category shares and source locators.",
+      "summary": "Provides company data cards for eleven telecom and digital infrastructure companies, with reported totals, category shares, target progress, disclosure completeness and source locators.",
       "questions": [
         "What did each company report?",
         "Are the company totals comparable?",
+        "What targets have companies set, and how far have they progressed?",
         "Where does each figure come from?"
       ],
       "scope3_categories": [
@@ -1274,9 +1275,9 @@
       ],
       "last_reviewed": "2026-12-04",
       "chunks": 17,
-      "words": 6334,
-      "tokens_est": 8424,
-      "sha256": "807ae5141331327437c808c8afcbee7c2c7bdd164ed63a4af36a4f59bd6fd396"
+      "words": 7919,
+      "tokens_est": 10532,
+      "sha256": "4e4a08f4d2e72eb2f9eaaa8448eb93a5cdaa9a8222194f19ebfb6411b521e317"
     }
   ]
 }

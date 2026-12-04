@@ -309,7 +309,7 @@ These are criteria, not measurements. They are included here because readers oft
 
 ## 5. What was not verified
 
-- Company-specific inventories: the eleven data cards in [`company-data-cards.md`](company-data-cards.md) verify reported totals, category shares and their locators against company reports, but do not audit the underlying models or assurance. Target progress is not covered.
+- Company-specific inventories: the eleven data cards in [`company-data-cards.md`](company-data-cards.md) verify reported totals, category shares, target statements and their locators against company reports, but do not audit the underlying models or assurance or independently assess target progress.
 - Supplier product carbon footprints: no supplier PCF was audited for this register.
 - Country-level grid factors other than the United Kingdom: the corpus cites the IEA database and national sources but does not reproduce every factor.
 - The future effect of SBTi V2.0: the standard is in transition; the register records the text as published, not later interpretations.

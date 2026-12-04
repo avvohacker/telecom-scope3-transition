@@ -3902,7 +3902,7 @@ These are criteria, not measurements. They are included here because readers oft
 
 ## 5. What was not verified
 
-- Company-specific inventories: the eleven data cards in [`company-data-cards.md`](company-data-cards.md) verify reported totals, category shares and their locators against company reports, but do not audit the underlying models or assurance. Target progress is not covered.
+- Company-specific inventories: the eleven data cards in [`company-data-cards.md`](company-data-cards.md) verify reported totals, category shares, target statements and their locators against company reports, but do not audit the underlying models or assurance or independently assess target progress.
 - Supplier product carbon footprints: no supplier PCF was audited for this register.
 - Country-level grid factors other than the United Kingdom: the corpus cites the IEA database and national sources but does not reproduce every factor.
 - The future effect of SBTi V2.0: the standard is in transition; the register records the text as published, not later interpretations.
@@ -3929,8 +3929,8 @@ last_reviewed: 2026-12-04
 status: v0.6
 part: reference
 order: 4
-summary: "Provides company data cards for eleven telecom and digital infrastructure companies, with reported totals, category shares and source locators."
-questions: ["What did each company report?", "Are the company totals comparable?", "Where does each figure come from?"]
+summary: "Provides company data cards for eleven telecom and digital infrastructure companies, with reported totals, category shares, target progress, disclosure completeness and source locators."
+questions: ["What did each company report?", "Are the company totals comparable?", "What targets have companies set, and how far have they progressed?", "Where does each figure come from?"]
 ---
 
 # Company data cards: Deutsche Telekom, Vodafone, Telefónica, Orange, BT, TIM, AT&T, Verizon, T-Mobile US, Cellnex and Equinix
@@ -3967,6 +3967,48 @@ Perimeters also differ in ways that no percentage can remove: consolidation appr
 | Equinix | 2025 | 1.624 MtCO2e | 0.264 MtCO2e (market) | 86.0% | [EQUINIX-2025, p. 3] |
 
 The shares are not a ranking of climate performance. A high Scope 3 share can reflect a large purchased-goods and capital-goods footprint, a large investment portfolio, a small operational footprint, or a boundary that leaves more activities outside Scope 1 and 2.
+
+**Target progress.** The table records the target statement each company publishes, its base year and target year, the Scope 3 coverage of the target, and the latest progress figure in the cited source. The rows are not a ranking. Target definitions, base years, fiscal calendars and perimeters differ, and a larger percentage or an earlier target year is not evidence of greater ambition or better performance. Where a company reports progress against a target on a different base or perimeter, the cell says so. The percentages are company-reported; the cards do not recalculate them or verify the underlying models.
+
+| Company | Target | Base year | Target year | Scope 3 coverage | Latest data | Source and page |
+|---|---|---|---|---|---|---|
+| Deutsche Telekom | Net zero by 2040; −55% Scopes 1–3 by 2030 and −90% by 2040 | 2020 | 2030 / 2040 | 12 categories; target covers total reported Scope 3 | 2025 Scope 3 8.507 MtCO2e; −26.6% vs 2020 | [DT-AR-2025, pp. 125, 135] |
+| Vodafone | Halve Scope 3 by 2030; −90% Scopes 1–3 and net zero by 2040 | FY20 | FY30 / FY40 | All 15 categories assessed; no full category table | FY25 Scope 3 6.61 MtCO2e; −8% vs FY20 | [VODAFONE-AR-2025, pp. 40-41] |
+| Telefónica | Net zero by 2040; −90% Scopes 1–3 | 2015 (Scopes 1+2); 2016 (Scope 3) | 2040 | 9 significant categories (1, 2, 3, 4, 6, 7, 11, 13, 15) | 2025 Scope 3 2.800 MtCO2e; −91% Scope 1+2 and −34% significant Scope 3 vs base | [TELEFONICA-AR-2025, pp. 92, 98-99, 103] |
+| Orange | −45% Scopes 1–3 by 2030; −90% by 2040 | 2020 | 2030 / 2040 | 10 categories (1–7, 9, 11, 13) | 2025 Scope 3 4.055 MtCO2e; total −24.5%; Scope 3 −16.4% vs 2018 | [ORANGE-URD-2025, pp. 381-382] |
+| BT Group | −42% supply-chain Scope 3 by end FY31; net zero value chain by end FY41 | FY17 | FY31 / FY41 | Supply-chain categories 1–8; value-chain target covers 11 reported categories | FY25 Scope 3 2.854 MtCO2e; supply chain −25% and net Scope 3 −30% vs FY17 | [BT-AR-2025, pp. 33-34, 71] |
+| TIM | Net zero by 2040 (2025 report); −75% Scope 1+2 by 2030 vs 2019 | 2019 for the Scope 1+2 target; 2024 new baseline | 2030 / 2040 | 13 categories (8, 10 excluded); no restated Scope 3 percentage target in the 2025 report | 2025 Scope 3 2.202 MtCO2e; +1.5% vs 2024 | [TIM-AR-2025, pp. 178, 188, 193] |
+| AT&T | −63% Scope 1+2 by 2030; carbon neutral Scope 1+2 by 2035 | 2015 | 2030 / 2035 | No Scope 3 target; 10 categories in the inventory | 2025 Scope 1+2 −57%; Scope 3 7.832 MtCO2e | [ATT-2025, p. 6] |
+| Verizon | −40% Scope 3 by 2035; −53% Scope 1+2 by 2030; net zero operations by 2035 | 2019 | 2030 / 2035 | Categories 1–7, 9, 11, 12; Category 15 not calculated | 2025 Scope 3 11.999 MtCO2e; −34% vs 2019; Scope 1+2 −73% | [VERIZON-2025, p. 3]; [Verizon emissions reporting page](https://www.verizon.com/about/investors/verizon-emissions-and-energy-data) |
+| T-Mobile US | Net zero by 2040 | 2020 | 2040 | Reported categories 1–7, 9, 11, 12, 15 | 2025 total Scopes 1–3 −50%; Scope 3 4.991 MtCO2e | [TMOBILE-2025, p. 3] |
+| Cellnex | Net zero by 2050; −90% Scope 3 by 2050; −70% Scope 1+2 by 2030 | 2020 | 2030 / 2050 | 8 categories (1, 2, 3, 6, 7, 8, 13, 15) | 2025 Scope 3 0.603 MtCO2e; −51% vs 2020; procurement (3.1+3.2) −38% | [CELLNEX-2025, pp. 84-85, 88, 101] |
+| Equinix | Net zero by 2040; −90% Scopes 1–3 by 2040; −50% Scope 1+2 and fuel/energy Scope 3 by 2030 | 2019 | 2030 / 2040 | Total Scope 3; no category table in the data summary | 2025 Scope 3 1.624 MtCO2e; +24% vs 2019 | [EQUINIX-REPORT-2025, pp. 12, 14] |
+
+The target years are the years the company states, not milestones inferred from a chart. Deutsche Telekom's 55% and 90% are reductions in total Scopes 1–3; Vodafone's 50% is a Scope 3 reduction and its 90% is the long-term value-chain target; Telefónica's 90% is the net-zero reduction across Scopes 1–3; Orange's percentages are total Scope 1–3 reductions; BT's 42% covers supply-chain emissions only, while its net-zero target covers the value chain; TIM's 2025 report retains the 2040 net-zero ambition but says the transition plan is being updated for 2026, so its Scope 3 percentage target is not restated on the 2024 baseline; AT&T has no Scope 3 target; Verizon's 40% is a Scope 3 target and its 53% is a Scope 1+2 target; T-Mobile's target is net zero across Scopes 1–3; Cellnex's 90% is a Scope 3 reduction and its 70% is a Scope 1+2 reduction; Equinix's 90% covers Scopes 1–3 and its 50% covers Scope 1+2 and fuel- and energy-related Scope 3 separately.
+
+**Category completeness.** The matrix records whether each company publishes a separate value for each of the 15 GHG Protocol Scope 3 categories. It does not measure the size of a category, the quality of a company's management, or the ambition of its target. `R` means a separate category value is reported in the cited inventory; `A` means the category is assessed but no separate value is published; `S` means the category is reported separately but excluded from the headline total; `T` means only a Scope 3 total is published, with no category table; `X` means the category is excluded as not relevant or not applicable; `N` means the category is not reported or not calculated. A row with more `R` marks is more granular, not better.
+
+| Category | DT | VOD | TEF | ORA | BT | TIM | ATT | VZ | TMUS | CLNX | EQIX |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1. Purchased goods and services | R | A | R | R | R | R | R | R | R | R | T |
+| 2. Capital goods | R | A | R | R | R | R | R | R | R | R | T |
+| 3. Fuel- and energy-related activities | R | A | R | R | R | R | R | R | R | R | T |
+| 4. Upstream transportation and distribution | R | A | R | R | R | R | A | R | R | N | T |
+| 5. Waste generated in operations | R | A | S | R | R | R | R | R | R | N | T |
+| 6. Business travel | R | A | R | R | R | R | R | R | R | R | T |
+| 7. Employee commuting | R | A | R | R | R | R | R | R | R | R | T |
+| 8. Upstream leased assets | X | A | A | X | R | X | N | X | N | R | T |
+| 9. Downstream transportation and distribution | R | A | X | R | X | R | A | R | R | N | T |
+| 10. Processing of sold products | X | A | X | X | X | X | N | X | N | N | T |
+| 11. Use of sold products | R | A | R | R | R | R | R | R | R | N | T |
+| 12. End-of-life treatment of sold products | R | A | S | X | R | R | N | R | R | N | T |
+| 13. Downstream leased assets | R | A | R | R | R | R | R | X | N | R | T |
+| 14. Franchises | X | A | S | X | X | R | N | X | N | N | T |
+| 15. Investments | R | R | R | X | X | R | R | N | R | R | T |
+
+DT = Deutsche Telekom; VOD = Vodafone; TEF = Telefónica; ORA = Orange; BT = BT Group; TIM = TIM; ATT = AT&T; VZ = Verizon; TMUS = T-Mobile US; CLNX = Cellnex; EQIX = Equinix.
+
+The matrix has to be read with the perimeters in the company sections. `R` for Category 15 can cover a different set of investments at each company; `X` can mean not relevant, not applicable or excluded for another reason; and `A` can mean a category is included in another category or in an aggregate. Vodafone assesses all 15 categories but publishes only one category share; Equinix publishes only a total in the Data Summary; AT&T reports Categories 4 and 9 together. The matrix therefore records disclosure granularity, not completeness of the physical inventory, and it does not support a ranking of companies. The category sets and their sources are in the company sections above.
 
 ## Deutsche Telekom
 
@@ -4220,4 +4262,4 @@ The comparison also exposes definitional differences that a reader should not sm
 
 ## What the cards do not establish
 
-The cards verify that the reported numbers appear at the cited page or table and that the percentages follow from the reported values. They do not verify the emission factors, activity data or models behind those numbers, and they do not reproduce each company's assurance opinion. The figures are company-reported estimates; limited assurance covers the reporting process, not every input. The cards also do not assess target progress, avoid double counting across companies, or create a peer group with a common boundary. For a filing or a board paper, use the company report and its assurance statement, and state the perimeter and method alongside the number.
+The cards verify that the reported numbers appear at the cited page or table and that the percentages follow from the reported values. They do not verify the emission factors, activity data or models behind those numbers, and they do not reproduce each company's assurance opinion. The figures are company-reported estimates; limited assurance covers the reporting process, not every input. The cards report each company's own target statement and progress figures, but they do not independently assess progress, verify target ambition or judge whether a target is science-based. They also do not avoid double counting across companies or create a peer group with a common boundary. For a filing or a board paper, use the company report and its assurance statement, and state the perimeter and method alongside the number.
