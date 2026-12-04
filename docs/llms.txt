@@ -24,6 +24,7 @@ These are the v0.4 snapshots. Each URL is versioned; a later release adds a new 
 - [Estimated figures](https://avvohacker.github.io/telecom-scope3-transition/estimates.html): numbers that remain modelled, derived, illustrative or rule-based, with the reason for each.
 - [Method](https://avvohacker.github.io/telecom-scope3-transition/method.html): source hierarchy, citation convention, status codes and limitations.
 - [Corpus index](https://avvohacker.github.io/telecom-scope3-transition/corpus.html): the 27 documents, company data cards, bibliography and glossary, linked to the canonical Markdown.
+- [Search](https://avvohacker.github.io/telecom-scope3-transition/search.html): client-side search of the retrieval chunks by Scope 3 category, telecom segment and company, with a coverage matrix.
 - [About](https://avvohacker.github.io/telecom-scope3-transition/about.html): purpose, audience, independence, version and rights.
 
 ## Repository

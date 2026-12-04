@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search · Scope 3 in Telecommunications</title>
+  <meta name="description" content="Client-side search of the Scope 3 corpus chunks by category, telecom segment and company, with a coverage matrix.">
+  <link rel="stylesheet" href="assets/style.css?v=20261204b">
+  <script src="assets/search.js?v=20261204d" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Scope 3 in Telecommunications</a>
+    <nav>
+      <a href="findings.html">Findings</a>
+      <a href="verification.html">Verification</a>
+      <a href="estimates.html">Estimates</a>
+      <a href="method.html">Method</a>
+      <a href="corpus.html">Corpus</a>
+      <a href="search.html" aria-current="page">Search</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="page-wide">
+    <p class="kicker">Search · Version 0.4</p>
+    <h1>Search the corpus</h1>
+    <p class="lede">Filter the retrieval chunks by Scope 3 category, telecom segment and company. Each result gives the heading, tags and a short excerpt, with a link to the canonical Markdown on GitHub.</p>
+
+    <section aria-labelledby="search-heading">
+      <h2 id="search-heading">Find a chunk</h2>
+      <p class="small">Category and segment tags come from each document’s frontmatter, so every chunk of a document carries the same tags. Company tags are lexical; the rule is described under Company coverage.</p>
+      <form id="search-form" class="search-panel">
+        <div class="search-grid">
+          <div class="field search-query">
+            <label for="query">Keyword</label>
+            <input id="query" name="query" type="search" autocomplete="off" placeholder="e.g. supplier data, Category 11, Vodafone">
+          </div>
+          <div class="field">
+            <label for="category-filter">Scope 3 category</label>
+            <select id="category-filter" name="category">
+              <option value="any">Any category</option>
+              <option value="1">Category 1</option>
+              <option value="2">Category 2</option>
+              <option value="3">Category 3</option>
+              <option value="4">Category 4</option>
+              <option value="5">Category 5</option>
+              <option value="6">Category 6</option>
+              <option value="7">Category 7</option>
+              <option value="8">Category 8</option>
+              <option value="9">Category 9</option>
+              <option value="10">Category 10</option>
+              <option value="11">Category 11</option>
+              <option value="12">Category 12</option>
+              <option value="13">Category 13</option>
+              <option value="14">Category 14</option>
+              <option value="15">Category 15</option>
+              <option value="none">Not specified</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="segment-filter">Telecom segment</label>
+            <select id="segment-filter" name="segment">
+              <option value="any">Any segment</option>
+              <option value="all">All segments (generic)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="company-filter">Company</label>
+            <select id="company-filter" name="company">
+              <option value="any">Any company</option>
+              <option value="none">No company mention</option>
+            </select>
+          </div>
+        </div>
+        <div class="search-actions">
+          <button class="button" type="submit">Search</button>
+          <button class="button secondary" id="reset-search" type="button">Reset</button>
+          <p class="small search-status" id="search-status" role="status">Loading the v0.4 snapshot…</p>
+        </div>
+      </form>
+      <noscript>
+        <p class="note">The search runs in the browser and needs JavaScript. The <a href="corpus.html">corpus index</a> and the <a href="corpus.html#retrieval">data exports</a> remain available without it.</p>
+      </noscript>
+    </section>
+
+    <section aria-labelledby="results-heading">
+      <h2 id="results-heading">Results</h2>
+      <p class="small" id="result-count" role="status" aria-live="polite"></p>
+      <div id="results" class="result-list"></div>
+      <button class="button secondary load-more" id="load-more" type="button" hidden>Show more results</button>
+    </section>
+
+    <section aria-labelledby="coverage-heading">
+      <h2 id="coverage-heading">Coverage matrix</h2>
+      <p>Each cell counts the chunks tagged with both a Scope 3 category and a telecom segment. A chunk tagged <em>all segments</em> is counted in the All column and in every specific segment column; a chunk can carry more than one segment. Click a cell to apply the pair to the results.</p>
+      <p class="table-hint">Scroll horizontally to see all columns.</p>
+      <div class="matrix-scroll" role="region" aria-label="Coverage matrix" tabindex="0">
+        <table class="matrix" id="coverage-matrix">
+          <caption class="sr-only">Chunk counts by Scope 3 category and telecom segment</caption>
+          <thead>
+            <tr>
+              <th scope="col">Category</th>
+              <th scope="col"><abbr title="Chunks tagged all segments">All</abbr></th>
+              <th scope="col"><abbr title="Mobile network operator">Mobile</abbr></th>
+              <th scope="col"><abbr title="Fixed network operator">Fixed</abbr></th>
+              <th scope="col"><abbr title="Converged operator">Converged</abbr></th>
+              <th scope="col"><abbr title="Tower company">Tower</abbr></th>
+              <th scope="col"><abbr title="Data centre operator">Data centre</abbr></th>
+              <th scope="col"><abbr title="Equipment vendor">Equipment</abbr></th>
+              <th scope="col"><abbr title="Device OEM">Device OEM</abbr></th>
+              <th scope="col"><abbr title="Mobile virtual network operator">MVNO</abbr></th>
+              <th scope="col">Investor</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="small">Counts cover the full v0.4 snapshot, not the current result set. “None” covers chunks whose frontmatter has no Scope 3 category, including the glossary, the verification register and the enablement document. The All column counts only chunks tagged all segments; generic chunks with no category appear in the None row.</p>
+
+      <h3>Company coverage</h3>
+      <p class="small">A company tag is lexical: a chunk is tagged when its text names the company, or when it is that company’s section in the company data cards. Short names such as BT, TIM and Orange are matched case-sensitively. Select a company name to filter the results. Counts are search aids, not audited disclosures.</p>
+      <div class="table-scroll">
+        <table class="company-table" id="company-coverage">
+          <caption class="sr-only">Chunks and documents mentioning each company</caption>
+          <thead>
+            <tr><th scope="col">Company</th><th scope="col">Chunks</th><th scope="col">Documents</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <p>Version 0.4 · 4 December 2026 · <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/LICENSE">All rights reserved</a>.</p>
+      <p><a href="corpus.html">Corpus index</a> · <a href="corpus.html#retrieval">Data exports</a> · <a href="method.html">Method</a></p>
+    </footer>
+  </main>
+</body>
+</html>
