@@ -12,7 +12,7 @@ status: v0.4
 
 # Verification register
 
-This register records the check of the quantitative claims in the methodological documents against a primary source. The six [company data cards](company-data-cards.md) have their own source table and comparability notes. The register has four parts:
+This register records the check of the quantitative claims in the methodological documents against a primary source. The eleven [company data cards](company-data-cards.md) have their own source table and comparability notes. The register has four parts:
 
 1. the method and the status codes;
 2. the corrections applied to the corpus;
@@ -57,7 +57,7 @@ The corpus review date is 2026-12-04. Sources published after that date are outs
 ### 2.1 Bibliographic corrections
 
 - `ITU-L1420` was dated 2021 in the bibliography. The current edition is ITU-T L.1420 (02/2012), approved on 6 February 2012; the entry and the citation in Document 19 now use that edition.
-- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 68 entries, all cited.
+- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 77 entries, all cited.
 
 ## 3. Verified figures
 
@@ -270,11 +270,15 @@ These are criteria, not measurements. They are included here because readers oft
 | GSMA 2025 printed pagination | The PDF used for verification has no reliable printed page numbers. | Citations use the "Executive summary" section rather than a page. |
 | ITU L.1390, L.1470 and L.1480 page numbers | The recommendations were checked by section structure; page numbers vary by edition and language. | Citations use section names or numbers. |
 | JRC report Table 30 | The JRC repository PDF returned HTTP 403. | The smartphone figures remain cited to the open-access Cordella et al. article; Document 10 also cites the JRC baseline and Table 30, located in the publisher's indexed PDF text. |
+| AT&T exact GHG values | The 2025 Sustainability Update prints the 2023-2025 series at million precision, not exact tonnes. | Exact values are taken from the official Corporate Responsibility KPIs table linked from ATT-2025; the card and locator state that the PDF page carries the rounded series. |
+| T-Mobile US data tables | The publisher's PDF returns HTTP 403 to automated clients. | The table was read from the publisher's PDF text; the values and page are cited to the official PDF. |
+| Equinix GHG values | The Data Summary rounds each figure independently to the nearest 100 tCO2e; the printed 2024 total is 100 tCO2e above the component sum. | The card uses the printed components and a derived total for 2024, marks it (D), and gives the more precise 2025 figures from the Sustainability Report p. 14. |
+| Cellnex 2023 comparability | 2023 is the 2024-report value and was not restated by the 2025 report, which restates 2024. | The card shows 2023 from the 2024 report, 2024 from the 2025 report and states that the series is not like-for-like. |
 | UNCTAD 1.4% and 4% | Verified through the official chapter PDF text; the PDF is image-heavy in places. | Retained with chapter and page locator. |
 
 ## 5. What was not verified
 
-- Company-specific inventories: the six data cards in [`company-data-cards.md`](company-data-cards.md) verify reported totals, category shares and their locators against company reports, but do not audit the underlying models or assurance. Target progress is not covered.
+- Company-specific inventories: the eleven data cards in [`company-data-cards.md`](company-data-cards.md) verify reported totals, category shares and their locators against company reports, but do not audit the underlying models or assurance. Target progress is not covered.
 - Supplier product carbon footprints: no supplier PCF was audited for this register.
 - Country-level grid factors other than the United Kingdom: the corpus cites the IEA database and national sources but does not reproduce every factor.
 - The future effect of SBTi V2.0: the standard is in transition; the register records the text as published, not later interpretations.

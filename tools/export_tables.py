@@ -4,7 +4,7 @@
 The verification source is corpus/reference/verification.md. Its export covers
 sections 3.1-3.8 and 4.1-4.4: verified figures, sector estimates, derived
 arithmetic, illustrative inputs and rules. The company source is
-corpus/reference/company-data-cards.md; its six three-year tables become one
+corpus/reference/company-data-cards.md; its eleven three-year tables become one
 normalised table with one row per company and year.
 
 Each row carries the table's year, perimeter and method, plus a source key and
@@ -71,6 +71,11 @@ COMPANY_ORDER = [
     "Orange",
     "BT Group",
     "TIM",
+    "AT&T",
+    "Verizon",
+    "T-Mobile US",
+    "Cellnex",
+    "Equinix",
 ]
 COMPANY_NOTES = {
     "Deutsche Telekom": (
@@ -96,6 +101,31 @@ COMPANY_NOTES = {
         "2023 covers three categories and the pre-NetCo perimeter; 2024 is "
         "the 2025-report restatement to 13 categories; 2025 covers 13 "
         "categories and excludes 8 and 10. The series is not like-for-like."
+    ),
+    "AT&T": (
+        "2024 restated for a methodology adjustment; the exact 2023-2025 "
+        "values are in the KPI table linked from ATT-2025, while the PDF "
+        "prints the series at million precision."
+    ),
+    "Verizon": (
+        "2023-2024 from the 2024 report; 2025 from the 2025 assurance "
+        "schedule; the 2019 baseline was recalculated in 2025 but 2023-2024 "
+        "were not restated; Frontier is excluded."
+    ),
+    "T-Mobile US": (
+        "All years recast for 2025 acquisitions; 2025 market-based Scope 2 is "
+        "zero after renewable procurement was extended to consolidated "
+        "subsidiaries; the 2023 reported total is 1 tCO2e below the component "
+        "sum."
+    ),
+    "Cellnex": (
+        "2023 is the 2024-report value and was not restated; 2024 is the "
+        "2025-report restatement; the series is not like-for-like."
+    ),
+    "Equinix": (
+        "Values are rounded to the nearest 100 tCO2e; the 2024 total is "
+        "derived from the printed components; the 2025 report gives slightly "
+        "more precise 2025 figures."
     ),
 }
 
@@ -356,7 +386,7 @@ EXCLUDED_TABLES = [
         "source": "corpus/reference/company-data-cards.md",
         "section": "Comparison with the GSMA shares",
         "reason": (
-            "Derived comparison view of the 18 company-year rows and the GSMA "
+            "Derived comparison view of the 33 company-year rows and the GSMA "
             "aggregate, not independent observations."
         ),
     },
@@ -694,7 +724,10 @@ def build_company_table(
     """Build the normalised company-year table and its flat CSV rows."""
     parsed = parse_company_tables(company_text)
     sections = company_sections(company_text)
-    section_name = "Company data cards: six telecom operators, 2023-2025"
+    section_name = (
+        "Company data cards: eleven telecom and digital infrastructure "
+        "companies, 2023-2025"
+    )
     table_rows: list[dict[str, object]] = []
     row_number = 0
 
@@ -799,7 +832,10 @@ def build_company_table(
         "row_type": "company_year",
         "year": "2023-2025",
         "year_basis_default": "data",
-        "perimeter": "Six telecom operators; company-specific perimeters (see row)",
+        "perimeter": (
+            "Eleven telecom and digital-infrastructure companies; "
+            "company-specific perimeters (see row)"
+        ),
         "method": "Reported company inventories; company-specific methods (see row)",
         "source": "multiple",
         "columns": [
@@ -1010,7 +1046,7 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
         ],
         "excluded": EXCLUDED_TABLES,
         "notes": (
-            "Included tables supply independent quantitative rows. The six "
+            "Included tables supply independent quantitative rows. The eleven "
             "company tables are merged into one normalised table because they "
             "share a company-year schema; each row retains its company, year, "
             "perimeter and method. Excluded tables are views, correction logs, "

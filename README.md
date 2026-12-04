@@ -54,9 +54,9 @@ For GitHub Pages, set **Settings → Pages → Source** to **Deploy from a branc
 | [Data centres and AI demand](corpus/22-data-centres-ai-demand.md) | Scope 3 boundary, PUE, embodied emissions, cloud allocation and AI reporting | 1-3, 11 |
 | [CSRD/ESRS (2026)](corpus/23-csrd-esrs-2026.md) | E1-6 targets, E1-8 gross emissions, value-chain cap, assurance and phase-in | 1-3, 11, 15 |
 | [Glossary](corpus/reference/glossary.md) | Terms and acronyms | - |
-| [Bibliography](corpus/reference/bibliography.md) | All 68 cited sources with identifiers and links | - |
+| [Bibliography](corpus/reference/bibliography.md) | All 77 cited sources with identifiers and links | - |
 | [Verification register](corpus/reference/verification.md) | Corrections, verified figures and the estimate inventory | - |
-| [Company data cards](corpus/reference/company-data-cards.md) | Deutsche Telekom, Vodafone, Telefónica, Orange, BT and TIM: Scope 3 2023-2025, perimeter, method, sources and GSMA comparison | All |
+| [Company data cards](corpus/reference/company-data-cards.md) | Deutsche Telekom, Vodafone, Telefónica, Orange, BT, TIM, AT&T, Verizon, T-Mobile US, Cellnex and Equinix: Scope 3 2023-2025, perimeter, method, sources and GSMA comparison | All |
 
 ## Verification
 
@@ -66,7 +66,7 @@ Version 0.4 checks the corpus's quantitative claims against primary sources and 
 - the verified figures, with the locator used in the text;
 - the numbers that remain modelled, derived, illustrative or rule-based, and why.
 
-Every citation now carries a page, section, table, box or criterion locator. The build script rejects a citation that has only a key. The bibliography contains 68 entries, and every entry is cited in the corpus.
+Every citation now carries a page, section, table, box or criterion locator. The build script rejects a citation that has only a key. The bibliography contains 77 entries, and every entry is cited in the corpus.
 
 ## How to use this corpus with an LLM
 
@@ -121,7 +121,7 @@ python3 tools/export_tables.py
 
 This validates frontmatter, citation keys, locators and bibliography coverage, then writes `dist/corpus.jsonl` (one JSON object per section), `dist/bibliography.json` (citation keys mapped to their references) and `dist/manifest.json` (document inventory). It fails if a bibliography entry is never cited or if the document, section or bibliography counts in `README.md`, `docs/index.html`, `docs/corpus.html`, `index.md`, `corpus/reference/bibliography.md` or `corpus/reference/verification.md` disagree with the corpus. In check mode it also compares `dist/corpus.jsonl`, `dist/bibliography.json` and `dist/manifest.json` with what a build would write, so a stale build fails; the manifest's `generated_at` timestamp records the build time and is not compared.
 
-The table exporter covers the 12 quantitative tables in the verification register (sections 3.1-3.8 and 4.1-4.4) and the six company data cards. The card tables are normalised into one 18-row table, one row per company and year, with `company`, `scope3_tco2e`, `scope3_share_pct`, `scope1_2_tco2e`, `total_tco2e`, `scope2_basis`, perimeter, method, source and page. Vodafone's values are converted from MtCO2e to tCO2e; the reported value remains in `reported_scope3`. The export contains 147 rows across 13 tables. It writes `dist/tables.csv`, one row per value or company-year observation, and `dist/tables.json`, nested by table. Both carry the year, perimeter, method, source and page fields; the CSV also keeps the original row as JSON in `cells_json`. `year` is the data year or target year stated in or for the row, or the table default; `year_basis` records whether that year is a data year (`data`), a target year (`target`), a rule or standard year (`rule`) or the table default (`default`). `source_year` is the publication year stated in the entry's `Published: YYYY.` line. When a row cites more than one source, it is the year of the first key, the primary reference for that row. `page` is blank when the source uses a section, table, box, criterion or worksheet instead of a printed page: the full reference remains in `locator`. For derived and illustrative rows, `source` is `derived` or `illustrative` and `locator` points to the corpus document. `tables.json` also has a top-level `scope` block listing the included tables and the excluded tables with the reason for each exclusion. `dist/tables.sha256` contains the SHA-256 checksums of the CSV, the JSON and the three source files. Verify them from the repository root with:
+The table exporter covers the 12 quantitative tables in the verification register (sections 3.1-3.8 and 4.1-4.4) and the eleven company data cards. The card tables are normalised into one 33-row table, one row per company and year, with `company`, `scope3_tco2e`, `scope3_share_pct`, `scope1_2_tco2e`, `total_tco2e`, `scope2_basis`, perimeter, method, source and page. Vodafone's values are converted from MtCO2e to tCO2e; the reported value remains in `reported_scope3`. The export contains 162 rows across 13 tables. It writes `dist/tables.csv`, one row per value or company-year observation, and `dist/tables.json`, nested by table. Both carry the year, perimeter, method, source and page fields; the CSV also keeps the original row as JSON in `cells_json`. `year` is the data year or target year stated in or for the row, or the table default; `year_basis` records whether that year is a data year (`data`), a target year (`target`), a rule or standard year (`rule`) or the table default (`default`). `source_year` is the publication year stated in the entry's `Published: YYYY.` line. When a row cites more than one source, it is the year of the first key, the primary reference for that row. `page` is blank when the source uses a section, table, box, criterion or worksheet instead of a printed page: the full reference remains in `locator`. For derived and illustrative rows, `source` is `derived` or `illustrative` and `locator` points to the corpus document. `tables.json` also has a top-level `scope` block listing the included tables and the excluded tables with the reason for each exclusion. `dist/tables.sha256` contains the SHA-256 checksums of the CSV, the JSON and the three source files. Verify them from the repository root with:
 
 ```bash
 sha256sum -c dist/tables.sha256
@@ -146,7 +146,7 @@ Use `--check` on both generators in continuous integration (CI) to validate with
 
 ## Status and limitations
 
-- Version `v0.4`, first assembled on 2026-12-03 and expanded on 2026-12-04; quantitative claims were verified against primary sources on both dates. v0.4 adds the CSRD/ESRS (2026) document, the E1-6/E1-8 crosswalk and the value-chain cap, assurance and phase-in guidance.
+- Version `v0.4`, first assembled on 2026-12-03 and expanded on 2026-12-04; quantitative claims were verified against primary sources on both dates. v0.4 adds the CSRD/ESRS (2026) document, the E1-6/E1-8 crosswalk and the value-chain cap, assurance and phase-in guidance, and five company data cards for AT&T, Verizon, T-Mobile US, Cellnex and Equinix.
 - The corpus synthesises public standards and guidance. It is not audited, not legal advice and not a substitute for a verifier's opinion.
 - Sector data changes every year. Figures from the GSMA, DESNZ and SBTi are dated in the text; refresh them before using a number in a filing.
 - Coverage is global, with European and United Kingdom examples where disclosure rules are most developed.

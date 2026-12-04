@@ -12,7 +12,7 @@ status: v0.4
 
 # Bibliography
 
-Every citation key used in the corpus resolves to an entry below. The bibliography has 68 entries, all cited in the corpus. Access date is 2026-12-04 unless stated. Prefer the publisher's landing page over a file link, because file links change.
+Every citation key used in the corpus resolves to an entry below. The bibliography has 77 entries, all cited in the corpus. Access date is 2026-12-04 unless stated. Prefer the publisher's landing page over a file link, because file links change.
 
 ## Standards and protocol guidance
 
@@ -289,6 +289,70 @@ Published: 2026.
 
 TIM S.p.A. *Annual Report 2025*, including the Sustainability Reporting under Italian Legislative Decree 125/24, approved 11 March 2026. Restates 2024 to 13 categories and reports 2025 on the same category set, excluding categories 8 and 10.
 <https://www.gruppotim.it/content/dam/gt/investitori/doc---report-finanziari/2025/Annual%20report%202025.pdf>
+
+### ATT-2025
+
+Published: 2026.
+
+AT&T Inc. *2025 Sustainability Update*, July 2026. The 2023-2025 GHG chart and total reported emissions are on p. 13; the exact 2023-2025 Scope 1, Scope 2 market-based and Scope 3 values are in the Corporate Responsibility KPIs table.
+<https://sustainability.att.com/Media/2025SustainabilityUpdate.pdf>
+<https://sustainability.att.com/progress/corporate-responsibility-kpis>
+
+### ATT-GHG-2025
+
+Published: 2026.
+
+AT&T Inc. *Basis of Calculations for Greenhouse Gas Emissions Data: 2025*, 2026. Boundary and accounting standards on pp. 2-3; recalculation policy on p. 7; 2025 Scope 3 categories on p. 9.
+<https://sustainability.att.com/Media/ATT-GHG-Basis-of-Calculations-2025.pdf>
+
+### VERIZON-2024
+
+Published: 2025.
+
+Verizon Communications Inc. *2024 Responsible Business Update*, 2025. The 2023 and 2024 Scope 1, Scope 2 market-based and Scope 3 table is on p. 18.
+<https://www.verizon.com/about/sites/default/files/2024-Responsible-Business-Report.pdf>
+
+### VERIZON-2025
+
+Published: 2026.
+
+Ernst & Young LLP. *Independent Accountants' Review Report: Verizon Communications Inc.*, 23 June 2026. Appendix A, schedule of select environmental metrics, p. 1 of 16; Scope 3 category schedule, p. 3 of 16.
+<https://www.verizon.com/about/sites/default/files/Verizon-EY-independent-Accountants-Report-2025.pdf>
+
+### TMOBILE-2025
+
+Published: 2026.
+
+T-Mobile US, Inc. *2025 Corporate Responsibility Data Tables*, 2026. Environmental table on p. 3 of 5; recast and renewable-procurement notes on the same page. The publisher's PDF returns HTTP 403 to automated clients; the table was read from the publisher's PDF text.
+<https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-corporate-responsibility-data-tables.pdf>
+
+### CELLNEX-2024
+
+Published: 2025.
+
+Cellnex Telecom, S.A. *2024 Integrated Annual Report*, 2025. E1-6 gross Scope 1-3 table on p. 186; 2023 and first-published 2024 values.
+<https://informeanualintegrado.cellnex.com/files/2024/Informe_Anual_Integrado_2024_EN.pdf>
+
+### CELLNEX-2025
+
+Published: 2026.
+
+Cellnex Telecom, S.A. *2025 Integrated Annual Report*, 2026. E1-6 gross Scope 1-3 table and 2024 restatement on p. 101; methodology note on the same page.
+<https://informeanualintegrado.cellnex.com/files/2025/Informe%20Anual%20Integrado%202025_EN.pdf>
+
+### EQUINIX-2025
+
+Published: 2026.
+
+Equinix, Inc. *2025 Sustainability Data Summary*, 2026. GHG emissions by scope table on p. 3; values rounded to the nearest 100 tCO2e.
+<https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/urn:aaid:aem:39ee2b33-ca04-460f-a97b-1e92ef62ec05/Equinix-Inc_2025_Data-Summary.pdf>
+
+### EQUINIX-REPORT-2025
+
+Published: 2026.
+
+Equinix, Inc. *2025 Sustainability Report*, 2026. 2025 emissions and the 2023-2025 series on p. 14; Scope 3 upstream share on p. 20; ISO 14064-3 assurance note on p. 14.
+<https://www.equinix.com/about/sustainability>
 
 ### GSMA-MNZ-2026
 

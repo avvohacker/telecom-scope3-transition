@@ -257,6 +257,6 @@ Categories: 1-3, 11, 15.
 ## Reference
 
 - [Glossary](corpus/reference/glossary.md) — terms and acronyms.
-- [Bibliography](corpus/reference/bibliography.md) — the 68 cited sources, with identifiers and links.
+- [Bibliography](corpus/reference/bibliography.md) — the 77 cited sources, with identifiers and links.
 - [Verification register](corpus/reference/verification.md) — corrections, verified figures and the estimate inventory.
-- [Company data cards](corpus/reference/company-data-cards.md) — Deutsche Telekom, Vodafone, Telefónica, Orange, BT and TIM: 2023-2025 Scope 3, perimeter, method, sources and GSMA comparison.
+- [Company data cards](corpus/reference/company-data-cards.md) — Deutsche Telekom, Vodafone, Telefónica, Orange, BT, TIM, AT&T, Verizon, T-Mobile US, Cellnex and Equinix: 2023-2025 Scope 3, perimeter, method, sources and GSMA comparison.
