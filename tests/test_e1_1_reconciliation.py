@@ -127,6 +127,13 @@ def quantize(value: Decimal, places: int) -> Decimal:
     return value.quantize(step, rounding=ROUND_HALF_UP)
 
 
+def prose_only(section: str) -> str:
+    """Drop Markdown table rows so prose checks cannot read table cells."""
+    return "\n".join(
+        line for line in section.splitlines() if not line.lstrip().startswith("|")
+    )
+
+
 class E11ReconciliationTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
@@ -181,11 +188,6 @@ class E11ReconciliationTest(unittest.TestCase):
             reduction = self.number(self.near_term, row, REDUCTION)
             target = self.number(self.near_term, row, TARGET)
             gap = self.number(self.near_term, row, GAP)
-            self.assertEqual(
-                target,
-                base - reduction - gap,
-                f"{row}: target, planned reduction and gap do not reconcile",
-            )
             self.assertEqual(
                 gap,
                 (base - reduction) - target,
@@ -480,6 +482,8 @@ class E11ReconciliationTest(unittest.TestCase):
         self.assertEqual(uncovered_total, Decimal(222250))
 
     def test_narrative_reports_the_computed_figures(self) -> None:
+        near_term_prose = prose_only(self.near_term_text)
+        long_term_prose = prose_only(self.long_term_text)
         for figure in (
             "1,462,000",
             "1,260,500",
@@ -494,7 +498,7 @@ class E11ReconciliationTest(unittest.TestCase):
             "92.9%",
             "70,000",
         ):
-            self.assertIn(figure, self.near_term_text)
+            self.assertIn(figure, near_term_prose)
         for figure in (
             "970,000",
             "773,000",
@@ -508,7 +512,7 @@ class E11ReconciliationTest(unittest.TestCase):
             "69,750",
             "222,250",
         ):
-            self.assertIn(figure, self.long_term_text)
+            self.assertIn(figure, long_term_prose)
 
 
 if __name__ == "__main__":
