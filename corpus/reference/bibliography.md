@@ -6,7 +6,7 @@ scope3_categories: []
 telecom_segments: [all]
 methods: []
 key_sources: []
-last_reviewed: 2026-12-04
+last_reviewed: 2026-12-05
 status: v0.6
 part: reference
 order: 2
@@ -16,7 +16,7 @@ questions: ["Which sources support a claim?", "Where can I find a source?", "How
 
 # Bibliography
 
-Every citation key used in the corpus resolves to an entry below. The bibliography has 83 entries, all cited in the corpus. Access date is 2026-12-04 unless stated. Prefer the publisher's landing page over a file link, because file links change.
+Every citation key used in the corpus resolves to an entry below. The bibliography has 83 entries, all cited in the corpus. Access date is 2026-12-05 unless stated. Prefer a stable publisher page that identifies the cited document; where that page is generic, shared by several documents or no longer serves the cited edition, link the document file directly.
 
 ## Standards and protocol guidance
 
@@ -81,8 +81,8 @@ GHG Protocol. *Product Life Cycle Accounting and Reporting Standard*. WRI and WB
 
 Published: 2017.
 
-Carbon Trust and Global Enabling Sustainability Initiative (GeSI). *GHG Protocol ICT Sector Guidance*, built on the GHG Protocol Product Standard. Chapters cover telecommunications network services, desktop managed services, cloud and data-centre services, hardware and software, July 2017.
-<https://ghgprotocol.org/guidance-built-ghg-protocol>
+Carbon Trust and Global Enabling Sustainability Initiative (GeSI). *GHG Protocol ICT Sector Guidance*, built on the GHG Protocol Product Standard. Chapters cover telecommunications network services, desktop managed services, cloud and data-centre services, hardware and software, July 2017. The telecommunications chapter defines the functional unit in §2.3.1.
+<https://ghgprotocol.org/sites/default/files/2023-03/GHGP-ICTSG%20-%20ALL%20Chapters.pdf>
 
 ### GHGP-FAQ
 
@@ -111,22 +111,23 @@ International Organization for Standardization and International Electrotechnica
 
 Published: 2026.
 
-Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028.
-<https://sciencebasedtargets.org/corporate-net-zero>
+Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028. The 4.2%/yr Scope 1+2 and 2.5%/yr Scope 3 minima are on p. 18.
+<https://files.sciencebasedtargets.org/production/files/Net-Zero-Standard.pdf>
 
 ### SBTI-CNZS-V2
 
 Published: 2026.
 
-SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028.
-<https://sciencebasedtargets.org/corporate-net-zero>
+SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028. The standard and the main changes document are separate files; both links are given.
+<https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-version-2.pdf>
+<https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-V2-Main-Changes-Document.pdf>
 
 ### SBTI-ICT
 
 Published: 2020.
 
-ITU, GeSI, GSMA and SBTi. *Guidance for ICT Companies Setting Science Based Targets*, 2020. Covers mobile network operators, fixed network operators and data-centre operators.
-<https://sciencebasedtargets.org/sectors/ict>
+ITU, GeSI, GSMA and SBTi. *Guidance for ICT Companies Setting Science Based Targets*, 2020. Covers mobile network operators, fixed network operators and data-centre operators. The Scope 3 criteria are on p. 13.
+<https://files.sciencebasedtargets.org/production/legacy/2020/04/GSMA_IP_SBT-report_WEB-SINGLE.pdf>
 
 ## Transition plans and disclosure
 
@@ -134,8 +135,8 @@ ITU, GeSI, GSMA and SBTi. *Guidance for ICT Companies Setting Science Based Targ
 
 Published: 2023.
 
-Transition Plan Taskforce (TPT). *Disclosure Framework*, October 2023; sector guidance published April 2024. The TPT completed its work and disbanded in October 2024.
-<https://www.ifrs.org/sustainability/knowledge-hub/transition-plan-taskforce-resources>
+Transition Plan Taskforce (TPT). *Disclosure Framework*, October 2023; sector guidance published April 2024. The TPT completed its work and disbanded in October 2024. The three guiding principles and five elements are on pp. 15-16, and the 19 sub-elements on p. 21.
+<https://www.ifrs.org/content/dam/ifrs/knowledge-hub/resources/tpt/disclosure-framework-oct-2023.pdf>
 
 ### IFRS-S2
 
@@ -187,8 +188,8 @@ European Commission. *Commission Delegated Regulation (EU) 2026/1560 of 3 July 2
 
 Published: 2026.
 
-Connect Europe. *State of Digital Communications 2026*, February 2026.
-<https://connecteurope.org/>
+Connect Europe. *State of Digital Communications 2026*, February 2026. The Scope 3 share and upstream split are on p. 69.
+<https://connecteurope.org/sites/default/files/2026-02/connectEU-Rapport-web-2026-onepage-v2.pdf>
 
 ### DT-CR-2025
 
@@ -278,7 +279,7 @@ BT Group plc. *Annual Report 2026*, 4 June 2026. The FY26 report restates FY25; 
 
 Published: 2025.
 
-BT Group plc. *Carbon Reduction Plan 2025*, June 2025. The baseline and current-year Scope 3 category table is on pp. 7-8; the publisher's current URL opens the 2026 edition, so the 2025 locator is the archived edition described here.
+BT Group plc. *Carbon Reduction Plan 2025*, June 2025. The baseline and current-year Scope 3 category table is on pp. 7-8. The publisher's current URL opens the 2026 edition, and no stable 2025 archive URL was found at the review date; this entry remains unresolved.
 <https://www.bt.com/carbonreductionplan>
 
 ### BT-SCOPE3-2025
@@ -398,8 +399,8 @@ Equinix, Inc. *2025 Sustainability Data Summary*, 2026. GHG emissions by scope t
 
 Published: 2026.
 
-Equinix, Inc. *2025 Sustainability Report*, 2026. 2025 emissions and the 2023-2025 series on p. 14; Scope 3 upstream share on p. 20; ISO 14064-3 assurance note on p. 14.
-<https://www.equinix.com/about/sustainability>
+Equinix, Inc. *2025 Sustainability Report*, 2026. 2025 emissions and the 2023-2025 series on p. 14; Scope 3 upstream share on p. 20; ISO 14064-3 assurance note on p. 14. The sustainability page is a general hub; the report file is linked directly.
+<https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/urn:aaid:aem:116e6fc1-6217-4132-8fcf-1dc7096396df/Equinix-Inc_2025_Sustainability-Report.pdf>
 
 ### GSMA-MNZ-2026
 
@@ -431,10 +432,10 @@ GSMA. *Circularity Targets: Definitions and Terminology*, 2025, and the Reuse, R
 
 ### GSMAI-EE
 
-Published: 2022.
+Published: 2023.
 
-GSMA Intelligence. *Going Green: Benchmarking the Energy Efficiency of Mobile Networks*, second edition, 2022.
-<https://www.gsmaintelligence.com/>
+GSMA Intelligence. *Going green: benchmarking the energy efficiency of mobile networks*, second edition, February 2023. The 87% RAN share and 0.13 kWh/GB figure are on p. 11.
+<https://www.gsmaintelligence.com/research/going-green-benchmarking-the-energy-efficiency-of-mobile-networks-second-edition>
 
 ### ITU-L1390
 
@@ -503,22 +504,22 @@ International Telecommunication Union (ITU), Telecommunication Development Burea
 
 Published: 2025.
 
-Next Generation Mobile Networks (NGMN) Alliance. *Environmental Sustainability and Reporting*, version 1.0, May 2025.
-<https://www.ngmn.org/publications/environmental-sustainability-and-reporting.html>
+Next Generation Mobile Networks (NGMN) Alliance. *Environmental Sustainability and Reporting*, version 1.0, 20 May 2025. The leased-site allocation passage is in §2.2, p. 15.
+<https://www.ngmn.org/wp-content/uploads/Environmental-sustainability-and-reporting_V1.0.pdf>
 
 ### CKH-GHG
 
 Published: 2025.
 
-CK Hutchison Group Telecom. *Greenhouse Gas Reporting Criteria*, 2025.
-<https://www.ckhutchisontelecom.com/en/sustainability/reports/>
+CK Hutchison Group Telecom. *Greenhouse Gas Reporting Criteria (2025)*, 2025. The operational-control boundary and TowerCo treatment are on pp. 1-2.
+<https://www.ckhutchisontelecom.com/en/sustainability/reports/Greenhouse_Gas_Reporting_Criteria_2025.pdf>
 
 ### WORLD-BANK-GREENTEL
 
 Published: 2024.
 
-World Bank. *Greening Telecom: A Practitioner's Guide*, 2024.
-<https://documents.worldbank.org/>
+World Bank. *Green telecommunications: Policies and practices for more sustainable networks – A practitioner's guide*, 2024. The refurbished-equipment and secondary-market passage is on p. 13.
+<https://documents1.worldbank.org/curated/en/099121824172031430/pdf/P178597-4fa8526f-09b8-490f-ae9a-4d7c63fcf649.pdf>
 
 ### ERICSSON-RAN
 
@@ -575,15 +576,15 @@ Cordella, M., Alfieri, F. and Sanfelix, J. "Reducing the carbon footprint of ICT
 
 Published: 2025.
 
-ADEME and Arcep. *Évaluation de l'impact environnemental du numérique en France*, 2022, with 2025 update; the 2025 update is the edition cited in this corpus.
-<https://www.arcep.fr/>
+ADEME and Arcep. *Évaluation de l'impact environnemental du numérique en France*, 2025 update of the 2022 study, 35 pp. The 2025 update is the edition cited in this corpus; the headline figures are on p. 4.
+<https://ecoresponsable.numerique.gouv.fr/docs/2024/etude-ademe-impacts-environnementaux-numerique.pdf>
 
 ### ECO-RATING
 
 Published: 2025.
 
-Eco Rating consortium (Deutsche Telekom, Orange, Telefónica, Telia, Vodafone). *Guidelines to Drive Environmental Improvements for Mobile Devices Based on Eco Rating Statistics*, 2025.
-<https://www.ecoratingdevices.com/>
+Eco Rating consortium (Deutsche Telekom, Orange, Telefónica, Telia, Vodafone). *Guidelines to Drive Environmental Improvements for Mobile Devices Based on Eco Rating Statistics*, V2, 2025. The 74/19/6/1 lifecycle profile is on p. 21.
+<https://www.ecoratingdevices.com/Eco_Rating_Statistics_report_V2_2025.pdf>
 
 ### UNCTAD-DER-2024
 

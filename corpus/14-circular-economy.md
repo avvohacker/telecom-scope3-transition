@@ -52,7 +52,7 @@ Deutsche Telekom reports 2,451,124 fixed-line devices refurbished and 224,077 mo
 
 ## Network equipment
 
-Refurbished network equipment is a growing secondary market. Operators procure used or remanufactured basebands, radio modules, batteries, rectifiers and power equipment. `[WORLD-BANK-GREENTEL, p. 17]` The emissions logic is straightforward: a refurbished radio unit avoids the embodied emissions of a new one, provided it delivers the required performance and reliability.
+Refurbished network equipment is a growing secondary market. Operators procure used or remanufactured basebands, radio modules, batteries, rectifiers and power equipment. `[WORLD-BANK-GREENTEL, p. 13]` The emissions logic is straightforward: a refurbished radio unit avoids the embodied emissions of a new one, provided it delivers the required performance and reliability.
 
 Practical requirements:
 

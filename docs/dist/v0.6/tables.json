@@ -3,7 +3,7 @@
   "schema_version": "1.2",
   "source": {
     "path": "corpus/reference/verification.md",
-    "sha256": "0e26f5afbb7eae93764c6704876e1a13d79afa0d361c570e29bd5b2a0070a7d9"
+    "sha256": "741bb297860929a26b5e89b7a1473f3c6fac9055194fdd87f71f117923adeee7"
   },
   "company_data_cards": {
     "path": "corpus/reference/company-data-cards.md",
@@ -11,11 +11,11 @@
   },
   "bibliography": {
     "path": "corpus/reference/bibliography.md",
-    "sha256": "1bf5ad70e81348f1ef892cae9468581176b33a73ac672830fd709e7e1e186b5f"
+    "sha256": "735deb75911f6c4116fe26fb93c53c5c70aac88bd6e0edecc73ab750fe503732"
   },
   "csv": {
     "path": "dist/tables.csv",
-    "sha256": "49891a399ac94e64527cb04e26e7dd29e7b9a42bbeca0dbcab33eb4e0d51c0c2",
+    "sha256": "c4f2cc596cf04f2852b14d720a384315e4e843c7c07d5da885b26dcabda599f6",
     "row_count": 162
   },
   "table_count": 13,
@@ -1354,8 +1354,8 @@
           "page": "24",
           "status": "R",
           "source_year": "2026",
-          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028. The 4.2%/yr Scope 1+2 and 2.5%/yr Scope 3 minima are on p. 18.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Net-Zero-Standard.pdf",
           "locator": "SBTI-CNZS, C4, p. 24",
           "note": "",
           "cells": {
@@ -1387,8 +1387,8 @@
           "page": "25",
           "status": "R",
           "source_year": "2026",
-          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028. The 4.2%/yr Scope 1+2 and 2.5%/yr Scope 3 minima are on p. 18.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Net-Zero-Standard.pdf",
           "locator": "SBTI-CNZS, C17, p. 25",
           "note": "",
           "cells": {
@@ -1420,8 +1420,8 @@
           "page": "24",
           "status": "R",
           "source_year": "2026",
-          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028. The 4.2%/yr Scope 1+2 and 2.5%/yr Scope 3 minima are on p. 18.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Net-Zero-Standard.pdf",
           "locator": "SBTI-CNZS, C20, p. 24",
           "note": "",
           "cells": {
@@ -1453,8 +1453,8 @@
           "page": "18",
           "status": "R",
           "source_year": "2026",
-          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028. The 4.2%/yr Scope 1+2 and 2.5%/yr Scope 3 minima are on p. 18.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Net-Zero-Standard.pdf",
           "locator": "SBTI-CNZS, p. 18",
           "note": "",
           "cells": {
@@ -1486,8 +1486,8 @@
           "page": "18",
           "status": "R",
           "source_year": "2026",
-          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028. The 4.2%/yr Scope 1+2 and 2.5%/yr Scope 3 minima are on p. 18.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Net-Zero-Standard.pdf",
           "locator": "SBTI-CNZS, p. 18",
           "note": "",
           "cells": {
@@ -1519,8 +1519,8 @@
           "page": "21",
           "status": "R",
           "source_year": "2026",
-          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028. The 4.2%/yr Scope 1+2 and 2.5%/yr Scope 3 minima are on p. 18.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Net-Zero-Standard.pdf",
           "locator": "SBTI-CNZS, C16, p. 21",
           "note": "",
           "cells": {
@@ -1552,8 +1552,8 @@
           "page": "28",
           "status": "R",
           "source_year": "2026",
-          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028. The 4.2%/yr Scope 1+2 and 2.5%/yr Scope 3 minima are on p. 18.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Net-Zero-Standard.pdf",
           "locator": "SBTI-CNZS, p. 28",
           "note": "",
           "cells": {
@@ -1585,8 +1585,8 @@
           "page": "6",
           "status": "R",
           "source_year": "2026",
-          "source_title": "SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028. The standard and the main changes document are separate files; both links are given.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-version-2.pdf",
           "locator": "SBTI-CNZS-V2, p. 6",
           "note": "",
           "cells": {
@@ -1618,8 +1618,8 @@
           "page": "8",
           "status": "R",
           "source_year": "2026",
-          "source_title": "SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028. The standard and the main changes document are separate files; both links are given.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-version-2.pdf",
           "locator": "SBTI-CNZS-V2, p. 8",
           "note": "",
           "cells": {
@@ -1651,8 +1651,8 @@
           "page": "10",
           "status": "R",
           "source_year": "2026",
-          "source_title": "SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028. The standard and the main changes document are separate files; both links are given.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-version-2.pdf",
           "locator": "SBTI-CNZS-V2, §3.4, p. 10",
           "note": "",
           "cells": {
@@ -1684,8 +1684,8 @@
           "page": "10",
           "status": "R",
           "source_year": "2026",
-          "source_title": "SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028. The standard and the main changes document are separate files; both links are given.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-version-2.pdf",
           "locator": "SBTI-CNZS-V2, §3.3, p. 10",
           "note": "",
           "cells": {
@@ -1717,8 +1717,8 @@
           "page": "10",
           "status": "R",
           "source_year": "2026",
-          "source_title": "SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028. The standard and the main changes document are separate files; both links are given.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-version-2.pdf",
           "locator": "SBTI-CNZS-V2, §3.4, p. 10",
           "note": "",
           "cells": {
@@ -1750,8 +1750,8 @@
           "page": "9",
           "status": "R",
           "source_year": "2026",
-          "source_title": "SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028. The standard and the main changes document are separate files; both links are given.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-version-2.pdf",
           "locator": "SBTI-CNZS-V2, §2.2, p. 9",
           "note": "",
           "cells": {
@@ -1783,8 +1783,8 @@
           "page": "9",
           "status": "R",
           "source_year": "2026",
-          "source_title": "SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028. The standard and the main changes document are separate files; both links are given.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-version-2.pdf",
           "locator": "SBTI-CNZS-V2, §2.5, p. 9",
           "note": "",
           "cells": {
@@ -1816,8 +1816,8 @@
           "page": "10",
           "status": "R",
           "source_year": "2026",
-          "source_title": "SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028. The standard and the main changes document are separate files; both links are given.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-version-2.pdf",
           "locator": "SBTI-CNZS-V2, §3.5, p. 10",
           "note": "",
           "cells": {
@@ -2132,8 +2132,8 @@
           "page": "15-16, 21",
           "status": "R",
           "source_year": "2023",
-          "source_title": "Transition Plan Taskforce (TPT). *Disclosure Framework*, October 2023; sector guidance published April 2024. The TPT completed its work and disbanded in October 2024.",
-          "source_url": "https://www.ifrs.org/sustainability/knowledge-hub/transition-plan-taskforce-resources",
+          "source_title": "Transition Plan Taskforce (TPT). *Disclosure Framework*, October 2023; sector guidance published April 2024. The TPT completed its work and disbanded in October 2024. The three guiding principles and five elements are on pp. 15-16, and the 19 sub-elements on p. 21.",
+          "source_url": "https://www.ifrs.org/content/dam/ifrs/knowledge-hub/resources/tpt/disclosure-framework-oct-2023.pdf",
           "locator": "TPT, pp. 15-16, 21",
           "note": "",
           "cells": {
@@ -2231,8 +2231,8 @@
           "page": "4",
           "status": "M",
           "source_year": "2025",
-          "source_title": "ADEME and Arcep. *Évaluation de l'impact environnemental du numérique en France*, 2022, with 2025 update; the 2025 update is the edition cited in this corpus.",
-          "source_url": "https://www.arcep.fr/",
+          "source_title": "ADEME and Arcep. *Évaluation de l'impact environnemental du numérique en France*, 2025 update of the 2022 study, 35 pp. The 2025 update is the edition cited in this corpus; the headline figures are on p. 4.",
+          "source_url": "https://ecoresponsable.numerique.gouv.fr/docs/2024/etude-ademe-impacts-environnementaux-numerique.pdf",
           "locator": "ADEME-ARCEP, p. 4",
           "note": "",
           "cells": {
@@ -2264,8 +2264,8 @@
           "page": "69",
           "status": "V",
           "source_year": "2026",
-          "source_title": "Connect Europe. *State of Digital Communications 2026*, February 2026.",
-          "source_url": "https://connecteurope.org/",
+          "source_title": "Connect Europe. *State of Digital Communications 2026*, February 2026. The Scope 3 share and upstream split are on p. 69.",
+          "source_url": "https://connecteurope.org/sites/default/files/2026-02/connectEU-Rapport-web-2026-onepage-v2.pdf",
           "locator": "CONNECT-EUROPE-2026, p. 69",
           "note": "",
           "cells": {
@@ -2294,17 +2294,17 @@
           "perimeter": "ICT and telecom sector; source-specific",
           "method": "Mixed: verified data, sector model and rule",
           "source": "WORLD-BANK-GREENTEL",
-          "page": "17",
+          "page": "13",
           "status": "V",
           "source_year": "2024",
-          "source_title": "World Bank. *Greening Telecom: A Practitioner's Guide*, 2024.",
-          "source_url": "https://documents.worldbank.org/",
-          "locator": "WORLD-BANK-GREENTEL, p. 17",
+          "source_title": "World Bank. *Green telecommunications: Policies and practices for more sustainable networks – A practitioner's guide*, 2024. The refurbished-equipment and secondary-market passage is on p. 13.",
+          "source_url": "https://documents1.worldbank.org/curated/en/099121824172031430/pdf/P178597-4fa8526f-09b8-490f-ae9a-4d7c63fcf649.pdf",
+          "locator": "WORLD-BANK-GREENTEL, p. 13",
           "note": "",
           "cells": {
             "Figure": "World Bank refurbished equipment",
             "Value": "basebands, radio modules, batteries, rectifiers, power equipment",
-            "Locator": "WORLD-BANK-GREENTEL, p. 17",
+            "Locator": "WORLD-BANK-GREENTEL, p. 13",
             "Status": "V"
           }
         },
@@ -2330,8 +2330,8 @@
           "page": "1-2",
           "status": "V",
           "source_year": "2025",
-          "source_title": "CK Hutchison Group Telecom. *Greenhouse Gas Reporting Criteria*, 2025.",
-          "source_url": "https://www.ckhutchisontelecom.com/en/sustainability/reports/",
+          "source_title": "CK Hutchison Group Telecom. *Greenhouse Gas Reporting Criteria (2025)*, 2025. The operational-control boundary and TowerCo treatment are on pp. 1-2.",
+          "source_url": "https://www.ckhutchisontelecom.com/en/sustainability/reports/Greenhouse_Gas_Reporting_Criteria_2025.pdf",
           "locator": "CKH-GHG, pp. 1-2",
           "note": "",
           "cells": {
@@ -2363,8 +2363,8 @@
           "page": "21",
           "status": "V",
           "source_year": "2025",
-          "source_title": "Eco Rating consortium (Deutsche Telekom, Orange, Telefónica, Telia, Vodafone). *Guidelines to Drive Environmental Improvements for Mobile Devices Based on Eco Rating Statistics*, 2025.",
-          "source_url": "https://www.ecoratingdevices.com/",
+          "source_title": "Eco Rating consortium (Deutsche Telekom, Orange, Telefónica, Telia, Vodafone). *Guidelines to Drive Environmental Improvements for Mobile Devices Based on Eco Rating Statistics*, V2, 2025. The 74/19/6/1 lifecycle profile is on p. 21.",
+          "source_url": "https://www.ecoratingdevices.com/Eco_Rating_Statistics_report_V2_2025.pdf",
           "locator": "ECO-RATING, p. 21",
           "note": "",
           "cells": {
@@ -3555,8 +3555,8 @@
           "page": "4",
           "status": "M",
           "source_year": "2025",
-          "source_title": "ADEME and Arcep. *Évaluation de l'impact environnemental du numérique en France*, 2022, with 2025 update; the 2025 update is the edition cited in this corpus.",
-          "source_url": "https://www.arcep.fr/",
+          "source_title": "ADEME and Arcep. *Évaluation de l'impact environnemental du numérique en France*, 2025 update of the 2022 study, 35 pp. The 2025 update is the edition cited in this corpus; the headline figures are on p. 4.",
+          "source_url": "https://ecoresponsable.numerique.gouv.fr/docs/2024/etude-ademe-impacts-environnementaux-numerique.pdf",
           "locator": "ADEME-ARCEP, p. 4",
           "note": "ADEME–Arcep 2025 update. It includes French use hosted in data centres abroad, so it is not comparable with the 2022 French 79/16/5 split.",
           "cells": {
@@ -3619,8 +3619,8 @@
           "page": "21",
           "status": "M",
           "source_year": "2025",
-          "source_title": "Eco Rating consortium (Deutsche Telekom, Orange, Telefónica, Telia, Vodafone). *Guidelines to Drive Environmental Improvements for Mobile Devices Based on Eco Rating Statistics*, 2025.",
-          "source_url": "https://www.ecoratingdevices.com/",
+          "source_title": "Eco Rating consortium (Deutsche Telekom, Orange, Telefónica, Telia, Vodafone). *Guidelines to Drive Environmental Improvements for Mobile Devices Based on Eco Rating Statistics*, V2, 2025. The 74/19/6/1 lifecycle profile is on p. 21.",
+          "source_url": "https://www.ecoratingdevices.com/Eco_Rating_Statistics_report_V2_2025.pdf",
           "locator": "ECO-RATING, p. 21",
           "note": "Eco Rating statistics aggregate manufacturer declarations under a common method. They are model results, not measurements of a specific device.",
           "cells": {
@@ -4304,8 +4304,8 @@
           "page": "",
           "status": "R",
           "source_year": "2026",
-          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028. The 4.2%/yr Scope 1+2 and 2.5%/yr Scope 3 minima are on p. 18.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Net-Zero-Standard.pdf",
           "locator": "SBTI-CNZS, C4",
           "note": "",
           "cells": {
@@ -4336,8 +4336,8 @@
           "page": "",
           "status": "R",
           "source_year": "2026",
-          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028. The 4.2%/yr Scope 1+2 and 2.5%/yr Scope 3 minima are on p. 18.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Net-Zero-Standard.pdf",
           "locator": "SBTI-CNZS, C17",
           "note": "",
           "cells": {
@@ -4368,8 +4368,8 @@
           "page": "",
           "status": "R",
           "source_year": "2026",
-          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028. The 4.2%/yr Scope 1+2 and 2.5%/yr Scope 3 minima are on p. 18.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Net-Zero-Standard.pdf",
           "locator": "SBTI-CNZS, C20",
           "note": "",
           "cells": {
@@ -4400,8 +4400,8 @@
           "page": "18",
           "status": "R",
           "source_year": "2026",
-          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028. The 4.2%/yr Scope 1+2 and 2.5%/yr Scope 3 minima are on p. 18.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Net-Zero-Standard.pdf",
           "locator": "SBTI-CNZS, p. 18",
           "note": "",
           "cells": {
@@ -4432,8 +4432,8 @@
           "page": "",
           "status": "R",
           "source_year": "2026",
-          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028. The 4.2%/yr Scope 1+2 and 2.5%/yr Scope 3 minima are on p. 18.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Net-Zero-Standard.pdf",
           "locator": "SBTI-CNZS, C16",
           "note": "",
           "cells": {
@@ -4464,8 +4464,8 @@
           "page": "",
           "status": "R",
           "source_year": "2026",
-          "source_title": "SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028. The standard and the main changes document are separate files; both links are given.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-version-2.pdf",
           "locator": "SBTI-CNZS-V2, §3.4",
           "note": "",
           "cells": {
@@ -4560,8 +4560,8 @@
           "page": "18",
           "status": "R",
           "source_year": "2026",
-          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028.",
-          "source_url": "https://sciencebasedtargets.org/corporate-net-zero",
+          "source_title": "Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028. The 4.2%/yr Scope 1+2 and 2.5%/yr Scope 3 minima are on p. 18.",
+          "source_url": "https://files.sciencebasedtargets.org/production/files/Net-Zero-Standard.pdf",
           "locator": "SBTI-CNZS, p. 18",
           "note": "",
           "cells": {

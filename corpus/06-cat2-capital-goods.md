@@ -108,7 +108,7 @@ The factors are invented for illustration. A real assessment separates equipment
 5. **Right-size**: avoid over-provisioning capacity that is never used.
 6. **Refurbish instead of replace**: remanufactured radio units and power systems.
 
-The World Bank's telecom greening guide notes a growing secondary market for refurbished network equipment, including basebands, radio modules, batteries, rectifiers and power equipment. `[WORLD-BANK-GREENTEL, p. 17]`
+The World Bank's telecom greening guide notes a growing secondary market for refurbished network equipment, including basebands, radio modules, batteries, rectifiers and power equipment. `[WORLD-BANK-GREENTEL, p. 13]`
 
 ## Pitfalls
 

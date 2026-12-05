@@ -915,7 +915,7 @@ The factors are invented for illustration. A real assessment separates equipment
 5. **Right-size**: avoid over-provisioning capacity that is never used.
 6. **Refurbish instead of replace**: remanufactured radio units and power systems.
 
-The World Bank's telecom greening guide notes a growing secondary market for refurbished network equipment, including basebands, radio modules, batteries, rectifiers and power equipment. `[WORLD-BANK-GREENTEL, p. 17]`
+The World Bank's telecom greening guide notes a growing secondary market for refurbished network equipment, including basebands, radio modules, batteries, rectifiers and power equipment. `[WORLD-BANK-GREENTEL, p. 13]`
 
 ## Pitfalls
 
@@ -1835,7 +1835,7 @@ Deutsche Telekom reports 2,451,124 fixed-line devices refurbished and 224,077 mo
 
 ## Network equipment
 
-Refurbished network equipment is a growing secondary market. Operators procure used or remanufactured basebands, radio modules, batteries, rectifiers and power equipment. `[WORLD-BANK-GREENTEL, p. 17]` The emissions logic is straightforward: a refurbished radio unit avoids the embodied emissions of a new one, provided it delivers the required performance and reliability.
+Refurbished network equipment is a growing secondary market. Operators procure used or remanufactured basebands, radio modules, batteries, rectifiers and power equipment. `[WORLD-BANK-GREENTEL, p. 13]` The emissions logic is straightforward: a refurbished radio unit avoids the embodied emissions of a new one, provided it delivers the required performance and reliability.
 
 Practical requirements:
 
@@ -3702,7 +3702,7 @@ scope3_categories: []
 telecom_segments: [all]
 methods: []
 key_sources: []
-last_reviewed: 2026-12-04
+last_reviewed: 2026-12-05
 status: v0.6
 part: reference
 order: 3
@@ -3874,7 +3874,7 @@ The table above records the v0.2 verification pass. The table below records the 
 | OECD network footprint | 57% devices, 26% networks, 16% data centres; France 79/16/5 | OECD-NETWORKS, p. 17 | M |
 | France digital footprint, 2022 | 29.5 MtCO2e, 4.4% of the national carbon footprint; 50% devices, 46% data centres, 4% networks | ADEME-ARCEP, p. 4 | M |
 | Connect Europe Scope 3 share | around 80%; 80-90% of it upstream | CONNECT-EUROPE-2026, p. 69 | V |
-| World Bank refurbished equipment | basebands, radio modules, batteries, rectifiers, power equipment | WORLD-BANK-GREENTEL, p. 17 | V |
+| World Bank refurbished equipment | basebands, radio modules, batteries, rectifiers, power equipment | WORLD-BANK-GREENTEL, p. 13 | V |
 | CK Hutchison tower treatment | operational control; TowerCo passive assets in Scope 1-2 where controlled | CKH-GHG, pp. 1-2 | V |
 | Eco Rating lifecycle profile | 74% materials/manufacturing, 19% use, 6% transport, 1% end-of-life | ECO-RATING, p. 21 | V |
 | JRC/Cordella smartphone footprint | 77.2 kgCO2e over 4.5 years; 76% materials and manufacturing; 11% use | CORDELLA-2021, §3.1.1, Figure 2 | V |
