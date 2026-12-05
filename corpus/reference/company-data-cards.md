@@ -26,6 +26,7 @@ The cards use the latest official report that provides a reported three-year ser
 - Vodafone and BT Group report fiscal years ending 31 March. Their "FY25" is the year from 1 April 2024 to 31 March 2025, not calendar 2025.
 - A company may restate prior years after a divestment, a methodology change or an update to emission factors. Where a later report restates a year, the card uses the latest restated figure and says so. Cellnex is a partial exception: 2024 is the 2025-report restatement, while 2023 is still the 2024-report value, so its three rows are not a like-for-like series.
 - AT&T publishes the exact 2023-2025 figures in its Corporate Responsibility KPIs table; the PDF update prints the same series at million precision. Equinix publishes its data summary rounded to the nearest 100 tCO2e. Those precisions are stated in the cards.
+- Three further Scope 3 totals differ from the sum of their rounded category rows by one tonne: Deutsche Telekom 2024, Telefónica 2024 and Orange 2024. The table keeps the printed total. The T-Mobile US 2023 and AT&T 2025 cards record the other one-tonne differences.
 - The absolute values are reported by the company. Scope 3 shares and category percentages are arithmetic on those reported values (status D); they are not independent measurements.
 - The GSMA comparison uses the aggregate in this corpus: 115 MtCO2e operational emissions and 310 MtCO2e Scope 3 for 2024, a 27%/73% split, and approximate category shares. It is a sector aggregate of 116 operators covering 85% of mobile connections, not a same-year peer group for these eleven companies. The comparison is structural, not a like-for-like benchmark.
 
@@ -318,12 +319,12 @@ Ten of the eleven companies report a higher Scope 3 share than the GSMA's 73%; A
 
 The category mix is more informative than the total share:
 
-- **Deutsche Telekom** is the closest to the GSMA on Category 1 (36.0% against 37%), but its Category 2 share is higher (21.6% against 15%) and its Category 15 share is much lower (1.3% against about 10% where applicable).
-- **Vodafone** stands out for Category 15 at 23% of Scope 3. Its total share is also the second highest, but the company does not publish Category 1 and 2 shares, so no upstream comparison is possible.
-- **Telefónica** has the highest Category 1 share (65.4%) and the highest Category 1+2 share (79.4%). Its Category 11 share is only 2.9% because customer-premises equipment is counted in Category 13 (10.8%).
-- **Orange** has a Category 2 share of 22.4%, above the GSMA's 15%; Deutsche Telekom, at 21.6%, is the closest of the disclosers. Orange's Category 1 is 52.0% and Category 1+2 is 74.4%.
+- **Deutsche Telekom** is close to the GSMA on Category 1 (36.0% against 37%), but its Category 2 share is higher (21.6% against 15%) and its Category 15 share is much lower (1.3% against about 10% where applicable).
+- **Vodafone** stands out for Category 15 at 23% of Scope 3. Its total share is also the fifth highest, but the company does not publish Category 1 and 2 shares, so no upstream comparison is possible.
+- **Telefónica** has the third-highest Category 1 share (65.4%) and the second-highest Category 1+2 share (79.4%). Its Category 11 share is only 2.9% because customer-premises equipment is counted in Category 13 (10.8%).
+- **Orange** has a Category 2 share of 22.4%, above the GSMA's 15%; Deutsche Telekom is just above it at 21.6%, while TIM (14.1%) and Telefónica (14.0%) are closest to the GSMA's 15%. Orange's Category 1 is 52.0% and Category 1+2 is 74.4%.
 - **BT Group** has a high Category 1 share (65.3%) and a low Category 2 share (7.9%). Its Category 1+2 total (73.2%) is nevertheless above the GSMA's 52%, showing that the split between the two categories can move without changing the upstream total.
-- **TIM** has the highest Category 1 share (71.0%) and a Category 1+2 share of 85.1%. Its Category 2 share (14.1%) is close to the GSMA's 15%, but the post-NetCo operational footprint is small and the 2023 row is not comparable.
+- **TIM** shares the highest Category 1 share (71.0%, level with Verizon) and has a Category 1+2 share of 85.1%. Its Category 2 share (14.1%) is close to the GSMA's 15%, but the post-NetCo operational footprint is small and the 2023 row is not comparable.
 - **AT&T** is the only company below the GSMA total share (67.1%). Its Category 1 (36.2%) is close to the GSMA's 37%, but Category 2 is 28.3%, almost double the GSMA's 15%, and Category 13 is 9.5%. Its Scope 1+2 is 32.9% of the footprint, against 27% for the GSMA.
 - **Verizon** has a Category 1 share of 71.0% and a Category 1+2 share of 75.3%, with Category 11 at 18.6%. Category 15 is not calculated, so its Scope 3 total is not directly comparable with companies that include investments.
 - **T-Mobile US** has the highest Category 11 share (31.9%) and a Category 1+2 share of 53.2%, close to the GSMA's 52%. Its 98.1% total share is inflated by a zero market-based Scope 2 denominator, not by a zero operational footprint.

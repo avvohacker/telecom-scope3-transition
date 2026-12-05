@@ -104,7 +104,7 @@ The capital goods acquired in the year are 100 servers at 1.5 tCO2e each (150 tC
 
 Using an illustrative upstream and losses rate of 10% of total energy, Category 3 is 1,400 MWh × 0.30 = 420 tCO2e. The illustrated total is 4,200 + 750 + 420 = 5,370 tCO2e. The operational share is 78%, the embodied share is 14% and the upstream energy share is 8%. `[GHGP-S3, §5.5, Category 3]`
 
-If PUE falls from 1.4 to 1.3 at the same IT energy, total energy falls from 14,000 to 13,000 MWh, saving 300 tCO2e at the same grid factor. If the servers and accelerators last five years instead of four, their annual embodied charge falls from 250 to 200 tCO2e. Neither change affects the other; report both. `[ISO-IEC-30134-2, §3.1.2]`
+If PUE falls from 1.4 to 1.3 at the same IT energy, total energy falls from 14,000 to 13,000 MWh, saving 300 tCO2e at the same grid factor. If the servers and accelerators last five years instead of four, their annual embodied charge falls from 62.5 to 50 tCO2e. Neither change affects the other; report both. `[ISO-IEC-30134-2, §3.1.2]`
 
 ## 10. Checklist
 
