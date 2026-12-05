@@ -358,11 +358,11 @@
         },
         "scope2_location_tco2e": {
           "$ref": "#/$defs/nullableCount",
-          "description": "Location-based Scope 2 in tCO2e, normalised; null when the card records n.d."
+          "description": "Location-based Scope 2 in tCO2e, normalised; null when the card records n.d. or n.v."
         },
         "scope2_location_reported": {
           "type": "string",
-          "description": "The card's Scope 2 location cell: a reported number as printed, or n.d."
+          "description": "The card's Scope 2 location cell: a reported number as printed, n.d. when the source prints none, or n.v. when the cited edition could not be retrieved."
         },
         "total_tco2e": {
           "$ref": "#/$defs/nullableCount"

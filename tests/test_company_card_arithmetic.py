@@ -479,22 +479,33 @@ class CompanyCardArithmeticTest(unittest.TestCase):
 
     def test_location_column_is_declared_or_not_disclosed(self) -> None:
         located = 0
+        not_retrieved = 0
+        not_disclosed = 0
         for company in self.companies:
             rows = parse_year_rows(self.sections[company])
             self.assertEqual(len(rows), 3, f"{company}: expected three data years")
             for row in rows:
                 cell = row["location"]
                 if cell == "n.d.":
+                    not_disclosed += 1
+                    continue
+                if cell == "n.v.":
+                    not_retrieved += 1
                     continue
                 self.assertIsNotNone(
                     re.fullmatch(r"[0-9][0-9,]*", cell),
                     f"{company} {row['year']}: Scope 2 location is neither a "
-                    f"number nor n.d.: {cell!r}",
+                    f"number, n.d. nor n.v.: {cell!r}",
                 )
                 located += 1
+        self.assertEqual(located, 25, "expected 25 located Scope 2 values")
         self.assertEqual(
-            located, 2, "expected two located Scope 2 values (T-Mobile US and Cellnex 2025)"
+            not_retrieved, 2, "expected n.v. for T-Mobile US 2023 and 2024"
         )
+        self.assertEqual(
+            not_disclosed, 6, "expected n.d. for BT and Vodafone, three years each"
+        )
+        self.assertEqual(located + not_retrieved + not_disclosed, 33)
 
     def test_bt_category_values_are_absolute_and_flagged(self) -> None:
         section = self.sections["BT Group"]

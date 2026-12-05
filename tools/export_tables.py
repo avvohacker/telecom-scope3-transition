@@ -763,7 +763,7 @@ def build_company_table(
             reported_location = cells[3].strip()
             location = (
                 None
-                if reported_location == "n.d."
+                if reported_location in ("n.d.", "n.v.")
                 else company_number(reported_location, scale)
             )
             total = company_number(cells[4], scale)

@@ -28,7 +28,7 @@ The cards use the latest official report that provides a reported three-year ser
 - AT&T publishes the exact 2023-2025 figures in its Corporate Responsibility KPIs table; the PDF update prints the same series at million precision. Equinix publishes its data summary rounded to the nearest 100 tCO2e. Those precisions are stated in the cards.
 - Three further Scope 3 totals differ from the sum of their rounded category rows by one tonne: Deutsche Telekom 2024, Telefónica 2024 and Orange 2024. The table keeps the printed total. The T-Mobile US 2023 and AT&T 2025 cards record the other one-tonne differences.
 - The absolute values are reported by the company. Scope 3 shares and category percentages are arithmetic on those reported values (status D), as is a total marked (D); they are not independent measurements.
-- The Scope 2 location column records a location-based value only where the cited source prints one that the card can locate. `n.d.` means the card records no such value in the cited source; it is not an estimate and it is not derived from the market-based figure. Several cards state that the company reports Scope 2 on both bases without printing a location-based number, so the column is deliberately sparse.
+- The Scope 2 location column records a location-based value only where the cited source prints one that the card can locate, with the exact page in the card's Source and page field. `n.d.` means the cited source prints no location-based Scope 2 figure for that perimeter, even where the company reports on both bases: BT and Vodafone print it only for regions or for a wider perimeter than the card series. `n.v.` means the cited edition could not be retrieved. No cell is estimated, summed from regional cells, or derived from the market-based figure.
 - The GSMA comparison uses the aggregate in this corpus: 115 MtCO2e operational emissions and 310 MtCO2e Scope 3 for 2024, a 27%/73% split, and approximate category shares. It is a sector aggregate of 116 operators covering 85% of mobile connections, not a same-year peer group for these eleven companies. The comparison is structural, not a like-for-like benchmark.
 
 Perimeters also differ in ways that no percentage can remove: consolidation approach (financial control, operational control or the consolidated Group), business model (mobile, fixed, tower or data centre), treatment of joint ventures and associates, treatment of leased assets and customer premises equipment, the set of Scope 3 categories included, and whether Scope 2 is market-based or location-based. The method labels below are therefore part of the result, not background.
@@ -99,15 +99,15 @@ The matrix has to be read with the perimeters in the company sections. `R` for C
 
 | Year | Scope 3 (tCO2e) | Scope 1+2 market (tCO2e) | Scope 2 location (tCO2e) | Total market (tCO2e) | Scope 3 share | Locator |
 |---|---:|---:|---:|---:|---:|---|
-| 2023 | 10,360,124 | 257,559 | n.d. | 10,617,683 | 97.6% | [DT-AR-2024, p. 135] |
-| 2024 | 9,733,536 | 252,568 | n.d. | 9,986,103 | 97.5% | [DT-AR-2025, p. 133] |
-| 2025 | 8,507,234 | 240,165 | n.d. | 8,747,399 | 97.3% | [DT-AR-2025, p. 133] |
+| 2023 | 10,360,124 | 257,559 | 3,979,565 | 10,617,683 | 97.6% | [DT-AR-2024, p. 135] |
+| 2024 | 9,733,536 | 252,568 | 4,002,218 | 9,986,103 | 97.5% | [DT-AR-2025, p. 133] |
+| 2025 | 8,507,234 | 240,165 | 3,736,800 | 8,747,399 | 97.3% | [DT-AR-2025, p. 133] |
 
 **Perimeter.** The consolidated Group, on the same scope of consolidation as the financial statements, with 326 fully consolidated companies (59 German and 267 foreign). It includes T-Mobile US. The inventory covers 12 of the 15 GHG Protocol categories; categories 8 (upstream leased assets), 10 (processing of sold products) and 14 (franchises) are excluded as not relevant. [DT-AR-2025, pp. 132-133, 264]
 
 **Method.** GHG Protocol Corporate Standard and Scope 2 Guidance. Market-based Scope 2 is the leading method; location-based Scope 2 is reported alongside it. Scope 3 is calculated from supplier data and indirect statistical data, with 58% of 2025 Scope 3 based on primary data (60% in 2024). Categories 1 and 2 use supplier-specific emissions factors per euro of procurement, with fallbacks. [DT-AR-2025, pp. 132-134]
 
-**Source and page.** 2025 and restated 2024: [DT-AR-2025, p. 133]. 2023: [DT-AR-2024, p. 135]. The 2024 figure in the 2024 report was 10,141,734 tCO2e; the 2025 report restated it to 9,733,536 tCO2e after updated factors and method changes. The 2023 figure is the restated figure from the 2024 report.
+**Source and page.** 2025 and restated 2024: [DT-AR-2025, p. 133]. 2023: [DT-AR-2024, p. 135]. Location-based Scope 2 is 3,979,565 tCO2e for 2023 [DT-AR-2024, p. 135], and 4,002,218 tCO2e for 2024 and 3,736,800 tCO2e for 2025 [DT-AR-2025, p. 133]. The 2024 figure in the 2024 report was 10,141,734 tCO2e; the 2025 report restated it to 9,733,536 tCO2e after updated factors and method changes. The 2023 figure is the restated figure from the 2024 report.
 
 **GSMA comparison.** Scope 3 is 97.3% of the market-based footprint, against the GSMA aggregate of 73% [GSMA-MNZ-2026, p. 14]. Category 1 is 36.0% of Scope 3 and Category 2 is 21.6%, so Category 1+2 is 57.6%, against the GSMA's approximate 37%, 15% and 52% [GSMA-MNZ-2026, p. 33]. Category 11 is 16.0%, Category 13 is 10.1% and Category 15 is 1.3%. The upstream share is higher than the GSMA aggregate, but the company includes T-Mobile US and a large device and network procurement base.
 
@@ -123,7 +123,7 @@ The matrix has to be read with the perimeters in the company sections. `R` for C
 
 **Perimeter.** Continuing operations, on a fiscal year ending 31 March. Vodafone Spain and Vodafone Italy are treated as discontinued operations and excluded from the continuing-operations series. The annual report notes that prior periods were restated for the new shape of the Group and for the Scope 3 methodology. [VODAFONE-AR-2025, pp. 7, 36]
 
-**Method.** GHG Protocol. Scope 2 is reported on both market-based and location-based bases; the table uses the market-based method and the location column is `n.d.` because the addendum prints the location-based figure only for the Group including discontinued operations. Scope 3 is calculated with a spend-based and product-specific hybrid for purchased goods and transport, and with modelled data from Vodafone's carbon accounting process. All 15 categories are assessed; the company does not publish a full category table in the annual report. [VODAFONE-ESG-2025, Scope 3 methodology, p. 12]
+**Method.** GHG Protocol. Scope 2 is reported on both market-based and location-based bases; the table uses the market-based method and the location column is `n.d.` because the cited tables print location-based Scope 2 only for the Group including discontinued operations (1.95 MtCO2e in FY24 and 2.07 MtCO2e in FY25), while continuing operations are given only as a combined Scope 1+2 location-based figure (2.17 MtCO2e in FY25). [VODAFONE-AR-2025, p. 41] Scope 3 is calculated with a spend-based and product-specific hybrid for purchased goods and transport, and with modelled data from Vodafone's carbon accounting process. All 15 categories are assessed; the company does not publish a full category table in the annual report. [VODAFONE-ESG-2025, Scope 3 methodology, p. 12]
 
 **Source and page.** The three-year table is [VODAFONE-AR-2025, p. 7]; the FY25 narrative and the Category 15 share are [VODAFONE-AR-2025, p. 36]. The 2025 ESG Addendum and methodology give the category and calculation detail. [VODAFONE-ESG-2025, pp. 9-12]
 
@@ -135,15 +135,15 @@ The matrix has to be read with the perimeters in the company sections. `R` for C
 
 | Year | Scope 3 (tCO2e) | Scope 1+2 market (tCO2e) | Scope 2 location (tCO2e) | Total market (tCO2e) | Scope 3 share | Locator |
 |---|---:|---:|---:|---:|---:|---|
-| 2023 | 1,970,583 | 337,119 | n.d. | 2,307,702 | 85.4% | [TELEFONICA-AR-2023, p. 113] |
-| 2024 | 2,775,774 | 150,500 | n.d. | 2,926,275 | 94.9% | [TELEFONICA-AR-2025, p. 103] |
-| 2025 | 2,800,109 | 129,432 | n.d. | 2,929,541 | 95.6% | [TELEFONICA-AR-2025, p. 103] |
+| 2023 | 1,970,583 | 337,119 | 1,036,537 | 2,307,702 | 85.4% | [TELEFONICA-AR-2023, p. 113] |
+| 2024 | 2,775,774 | 150,500 | 721,983 | 2,926,275 | 94.9% | [TELEFONICA-AR-2025, p. 103] |
+| 2025 | 2,800,109 | 129,432 | 705,207 | 2,929,541 | 95.6% | [TELEFONICA-AR-2025, p. 103] |
 
 **Perimeter.** The 2023 inventory uses operational control and five material categories: 1, 2, 3, 6 and 11. Category 15 is calculated separately and is outside the 2023 headline. The 2024 column was restated in the 2025 report after a new 15-category screening and divestments; it uses the same operational-control approach as 2023 but a wider significant-category set. The 2025 inventory uses financial control and nine significant categories: 1, 2, 3, 4, 6, 7, 11, 13 and 15. Categories 5, 12 and 14 are reported separately but excluded from the 2025 headline. [TELEFONICA-AR-2025, pp. 100-104; TELEFONICA-AR-2023, p. 113] [TELEFONICA-AENOR-2025, p. 2]
 
 **Method.** GHG Protocol Corporate Standard and Corporate Value Chain Standard, with ITU/GeSI/GSMA telecom guidance. Category 1 and 2 use a hybrid of supplier-specific data and spend-based factors; Category 11 and 13 use device counts, energy use and country grid factors. Scope 2 is dual-reported; the table uses the market-based result. The 2025 report says 62% of Scope 3 was calculated with primary data (38% estimated or modelled). [TELEFONICA-AR-2025, pp. 100-105]
 
-**Source and page.** 2025 and restated 2024: [TELEFONICA-AR-2025, p. 103]. 2023: [TELEFONICA-AR-2023, p. 113]. The 2025 report does not restate 2023 to the 2025 financial-control and nine-category basis, so the three rows are not a like-for-like series.
+**Source and page.** 2025 and restated 2024: [TELEFONICA-AR-2025, p. 103]. 2023: [TELEFONICA-AR-2023, p. 113]. Location-based Scope 2 is 1,036,537 tCO2e for 2023 [TELEFONICA-AR-2023, p. 113], and 721,983 tCO2e for 2024 and 705,207 tCO2e for 2025 [TELEFONICA-AR-2025, p. 103]. The 2025 report does not restate 2023 to the 2025 financial-control and nine-category basis, so the three rows are not a like-for-like series.
 
 **GSMA comparison.** Scope 3 is 95.6% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14]. Category 1 is 65.4% and Category 2 is 14.0%, so Category 1+2 is 79.4%, against the GSMA's approximate 52% [GSMA-MNZ-2026, p. 33]. Category 13 is 10.8% and Category 11 is 2.9%; the company moved customer-premises equipment emissions into downstream leased assets. Category 15 is 0.8%. The very high Category 1 share reflects the weight of network and device purchasing and a narrower operational footprint than the GSMA average.
 
@@ -153,15 +153,15 @@ The matrix has to be read with the perimeters in the company sections. `R` for C
 
 | Year | Scope 3 (tCO2e) | Scope 1+2 market (tCO2e) | Scope 2 location (tCO2e) | Total market (tCO2e) | Scope 3 share | Locator |
 |---|---:|---:|---:|---:|---:|---|
-| 2023 | 4,742,048 | 981,036 | n.d. | 5,723,084 | 82.9% | [ORANGE-URD-2025, pp. 381-382] |
-| 2024 | 4,330,724 | 1,030,064 | n.d. | 5,360,789 | 80.8% | [ORANGE-URD-2025, pp. 381-382] |
-| 2025 | 4,054,932 | 851,608 | n.d. | 4,906,540 | 82.6% | [ORANGE-URD-2025, pp. 381-382] |
+| 2023 | 4,742,048 | 981,036 | 1,063,777 | 5,723,084 | 82.9% | [ORANGE-URD-2025, pp. 381-382] |
+| 2024 | 4,330,724 | 1,030,064 | 1,104,385 | 5,360,789 | 80.8% | [ORANGE-URD-2025, pp. 381-382] |
+| 2025 | 4,054,932 | 851,608 | 1,025,455 | 4,906,540 | 82.6% | [ORANGE-URD-2025, pp. 381-382] |
 
 **Perimeter.** Financial control, covering all financially consolidated subsidiaries. The 2023 and 2024 figures are restated for the deconsolidation of Orange Energia at the end of June 2025; the restated Group totals equal the digital-sector totals. Scope 3 reporting covers 100% of consolidated revenue. [ORANGE-URD-2025, pp. 381-392]
 
 **Method.** GHG Protocol, supplemented by ITU L.1420 and the ITU/GSMA/GeSI Scope 3 guide. The assessed set is 10 categories: 1, 2, 3, 4, 5, 6, 7, 9, 11 and 13. Categories 8, 10, 12, 14 and 15 are not quantified as not material or not applicable. Market-based Scope 2 is the headline basis; location-based Scope 2 is also reported. The 2025 report says 79% of Scope 3 was calculated with primary data. [ORANGE-URD-2025, pp. 382-392]
 
-**Source and page.** The three-year E1-6 table is [ORANGE-URD-2025, pp. 381-382]; the category values are on p. 383; the method and boundary text is at pp. 388-392.
+**Source and page.** The three-year E1-6 table is [ORANGE-URD-2025, pp. 381-382]; the category values are on p. 383; the method and boundary text is at pp. 388-392. The by-scope table on p. 383 prints location-based Scope 2 of 1,063,777 tCO2e for 2023, 1,104,385 tCO2e for 2024 and 1,025,455 tCO2e for 2025. [ORANGE-URD-2025, p. 383]
 
 **GSMA comparison.** Scope 3 is 82.6% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14]. Category 1 is 52.0% and Category 2 is 22.4%, so Category 1+2 is 74.4%, against the GSMA's approximate 52% [GSMA-MNZ-2026, p. 33]. Category 11 is 5.0% and Category 13 is 8.4%. Category 15 is not quantified. The mix is closer to the GSMA aggregate than Deutsche Telekom's or Telefónica's, but Category 2 is still above the GSMA's 15%.
 
@@ -179,7 +179,7 @@ The matrix has to be read with the perimeters in the company sections. `R` for C
 
 **Method.** GHG Protocol Corporate Standard and Corporate Value Chain Standard. Scope 2 is dual-reported; BT's headline and target use the location-based method, which is why the table uses location-based Scope 1+2. Category 1 and 2 are primarily spend-based EEIO estimates refined with supplier CDP data and product life-cycle assessments; the other categories use process or hybrid methods. [BT-AR-2025, p. 71; BT-SCOPE3-2025, pp. 2-5]
 
-**Source and page.** The three-year table is [BT-AR-2025, p. 71]; the FY25 total is printed in Table 5 at [BT-AR-2025, p. 70] and the category table is [BT-CRP-2025, pp. 7-8, not verified in this pass]. BT says Scope 3 is 81% of its end-to-end footprint. [BT-SCOPE3-2025, p. 2]
+**Source and page.** The three-year table is [BT-AR-2025, p. 71]; the FY25 total is printed in Table 5 at [BT-AR-2025, p. 70] and the category table is [BT-CRP-2025, pp. 7-8, not verified in this pass]. The table prints location-based Scope 2 only as UK and non-UK columns (FY23 441,713 + 56,121; FY24 458,247 + 60,770; FY25 443,863 + 59,111 tCO2e), with no worldwide Scope 2 total, so the column stays `n.d.` rather than summing the two regions. [BT-AR-2025, p. 71] BT says Scope 3 is 81% of its end-to-end footprint. [BT-SCOPE3-2025, p. 2]
 
 **GSMA comparison.** Scope 3 is 81.5% of the location-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14]. The GSMA figure uses market-based Scope 2, so BT's like-for-like market-based share is 85.3% (D): 2,853,536 / (2,853,536 + 489,938) [BT-ESG-2025, p. 10]. The category table gives absolute values: Category 1 is 1,862,225 tCO2e, Category 2 is 225,138 tCO2e and Category 1+2 is 2,087,363 tCO2e, against the GSMA's approximate 37%, 15% and 52% of Scope 3 [BT-CRP-2025, pp. 7-8, not verified in this pass] [GSMA-MNZ-2026, p. 33]. Category 11 is 207,907 tCO2e and Category 13 is 220,544 tCO2e; Category 15 is zero in the reported set. **Category not verifiable: the publisher serves the 2026 edition.** The 2025 Carbon Reduction Plan could not be retrieved at the review date, so the card publishes the absolute values recorded in the earlier check and no category shares. BT's Category 2 value is unusually low and its Category 1 value unusually high; much upstream transport is counted inside Category 1 rather than Category 4.
 
@@ -191,15 +191,15 @@ TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalon
 
 | Year | Scope 3 (tCO2e) | Scope 1+2 market (tCO2e) | Scope 2 location (tCO2e) | Total market (tCO2e) | Scope 3 share | Locator |
 |---|---:|---:|---:|---:|---:|---|
-| 2023 | 1,928,756 | 336,687 | n.d. | 2,265,443 | 85.1% | [TIM-SR-2023, p. 141] |
-| 2024 | 2,170,925 | 152,944 | n.d. | 2,323,869 | 93.4% | [TIM-AR-2025, p. 188] |
-| 2025 | 2,202,376 | 31,853 | n.d. | 2,234,229 | 98.6% | [TIM-AR-2025, p. 188] |
+| 2023 | 1,928,756 | 336,687 | 408,431 | 2,265,443 | 85.1% | [TIM-SR-2023, p. 141] |
+| 2024 | 2,170,925 | 152,944 | 350,081 | 2,323,869 | 93.4% | [TIM-AR-2025, p. 188] |
+| 2025 | 2,202,376 | 31,853 | 302,249 | 2,234,229 | 98.6% | [TIM-AR-2025, p. 188] |
 
 **Perimeter.** The 2023 inventory covers TIM S.p.A. and the companies consolidated line by line at 31 December 2023, before the disposal of FiberCop/NetCo; it reports only Categories 1, 2 and 11. The 2024 inventory is the post-NetCo Group; the 2024 row uses the 2025-report restatement, which covers 13 categories after adding Categories 4, 5, 6, 7, 9, 13, 14 and 15 to the five first reported. The 2025 inventory covers the same 13 categories, excluding Categories 8 and 10 as not relevant. Scope 1 and 2 are split by financial and operational control. [TIM-SR-2023, p. 141] [TIM-AR-2025, pp. 188-193]
 
 **Method.** The 2023 report uses the Global Reporting Initiative (GRI) standards and the GHG Protocol. Categories 1 and 2 are spend-based with Eurostat NACE factors; Category 11 uses sell-out data and manufacturer life-cycle data. The 2024 and 2025 reports follow the Corporate Sustainability Reporting Directive (CSRD), Italian Legislative Decree 125/24 and the European Sustainability Reporting Standards applicable to those years, which are the 2023 set; the revised ESRS (2026) apply from FY2027 and do not retroactively change these figures `[ESRS-2026-1563, Art. 2]`. They use the GHG Protocol Corporate Standard and Scope 3 Standard. Categories 1 and 2 remain spend-based, with the average-data method for devices; Category 3 is activity-based; Category 11 uses the product-use method. Scope 2 is market-based in the table. [TIM-SR-2023, p. 141] [TIM-AR-2025, pp. 191-193]
 
-**Source and page.** 2023: [TIM-SR-2023, p. 141]. 2024 restated and 2025: [TIM-AR-2025, p. 188]; the category table is [TIM-AR-2025, p. 193]. The 2024 report first published 2,025,399.85 tCO2e for Scope 3 with five categories [TIM-AR-2024, p. 193]; the 2025 report restates it to 2,170,925.37 tCO2e with 13 categories. The increase is the eight added categories; the five original categories were not restated. [TIM-AR-2025, pp. 188-190]
+**Source and page.** 2023: [TIM-SR-2023, p. 141]. 2024 restated and 2025: [TIM-AR-2025, p. 188]; location-based Scope 2 is 408,431 tCO2e for 2023 (408,430.773 tCO2e; 408,430,773 kgCO2eq printed) [TIM-SR-2023, p. 140], and 350,081 tCO2e for 2024 and 302,249 tCO2e for 2025 (350,081.45 and 302,249.37 printed) [TIM-AR-2025, p. 188]. The category table is [TIM-AR-2025, p. 193]. The 2024 report first published 2,025,399.85 tCO2e for Scope 3 with five categories [TIM-AR-2024, p. 193]; the 2025 report restates it to 2,170,925.37 tCO2e with 13 categories. The increase is the eight added categories; the five original categories were not restated. [TIM-AR-2025, pp. 188-190]
 
 **GSMA comparison.** Scope 3 is 98.6% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14]. Category 1 is 71.0% of Scope 3, Category 2 is 14.1% and Category 1+2 is 85.1%, against the GSMA's approximate 37%, 15% and 52% [GSMA-MNZ-2026, p. 33]. Category 11 is 7.0%, Category 13 is 2.9% and Category 15 is 1.0%. The very high Category 1 share reflects the weight of network and device procurement and the narrow post-NetCo operational footprint.
 
@@ -209,15 +209,15 @@ TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalon
 
 | Year | Scope 3 (tCO2e) | Scope 1+2 market (tCO2e) | Scope 2 location (tCO2e) | Total market (tCO2e) | Scope 3 share | Locator |
 |---|---:|---:|---:|---:|---:|---|
-| 2023 | 11,004,731 | 4,228,354 | n.d. | 15,233,085 | 72.24% | [ATT-2025, p. 13; KPI table] |
-| 2024 | 8,540,371 | 4,148,777 | n.d. | 12,689,148 | 67.30% | [ATT-2025, p. 13; KPI table] |
-| 2025 | 7,831,937 | 3,834,951 | n.d. | 11,666,888 | 67.13% | [ATT-2025, p. 13; KPI table] |
+| 2023 | 11,004,731 | 4,228,354 | 4,816,513 | 15,233,085 | 72.24% | [ATT-2025, p. 13; KPI table] |
+| 2024 | 8,540,371 | 4,148,777 | 4,479,117 | 12,689,148 | 67.30% | [ATT-2025, p. 13; KPI table] |
+| 2025 | 7,831,937 | 3,834,951 | 4,553,005 | 11,666,888 | 67.13% | [ATT-2025, p. 13; KPI table] |
 
 **Perimeter.** AT&T Inc. reports global operations under operational control, with network operations in the United States and Mexico and business customers worldwide. The 2025 Scope 3 table covers Categories 1, 2, 3, 4+9, 5, 6, 7, 11, 13 and 15; Categories 8, 10, 12 and 14 are not in the 2025 table. [ATT-GHG-2025, pp. 2, 9]
 
 **Method.** GHG Protocol Corporate Standard, Scope 2 Guidance and Corporate Value Chain Standard. Operational control; Scope 2 market-based; Scope 3 uses supplier-specific, spend-based and activity data; the inventory applies IPCC AR6 global warming potentials where available and AR5 otherwise. [ATT-GHG-2025, pp. 2-3, 7]
 
-**Source and page.** The exact 2023-2025 figures are in the Corporate Responsibility KPIs table linked from [ATT-2025, KPI table]; the 2025 Sustainability Update prints the same series at million precision and the 2025 total on p. 13 [ATT-2025, p. 13]. The KPI table carries the 2024 restatement; the update says the 2024 value was restated for a data-methodology adjustment. [ATT-2025, p. 13]
+**Source and page.** The exact 2023-2025 figures are in the Corporate Responsibility KPIs table linked from [ATT-2025, KPI table], which also prints location-based Scope 2 of 4,816,513 tCO2e for 2023, 4,479,117 tCO2e for 2024 and 4,553,005 tCO2e for 2025 [ATT-2025, KPI table]; the 2025 Sustainability Update prints the same series at million precision and the 2025 total on p. 13 [ATT-2025, p. 13]. The KPI table carries the 2024 restatement; the update says the 2024 value was restated for a data-methodology adjustment. [ATT-2025, p. 13]
 
 **GSMA comparison.** Scope 3 is 67.1% of the market-based footprint, below the GSMA aggregate of 73% [GSMA-MNZ-2026, p. 14]. Category 1 is 36.2% of Scope 3 and Category 2 is 28.3%, so Category 1+2 is 64.5%, against the GSMA's approximate 37%, 15% and 52% [GSMA-MNZ-2026, p. 33]. Category 13 is 9.5%, Category 11 is 4.2% and Category 15 is 0.2%. AT&T is the only company in this set below the GSMA share because its Scope 1+2 is 3.835 MtCO2e, 32.9% of the footprint, reflecting fleet and purchased electricity.
 
@@ -227,15 +227,15 @@ TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalon
 
 | Year | Scope 3 (tCO2e) | Scope 1+2 market (tCO2e) | Scope 2 location (tCO2e) | Total market (tCO2e) | Scope 3 share | Locator |
 |---|---:|---:|---:|---:|---:|---|
-| 2023 | 15,124,184 | 2,464,848 | n.d. | 17,589,032 (D) | 85.99% | [VERIZON-2024, p. 18] |
-| 2024 | 13,743,238 | 1,724,394 | n.d. | 15,467,632 (D) | 88.85% | [VERIZON-2024, p. 18] |
-| 2025 | 11,999,234 | 1,162,229 | n.d. | 13,161,463 (D) | 91.17% | [VERIZON-2025, p. 1] |
+| 2023 | 15,124,184 | 2,464,848 | 3,511,076 | 17,589,032 (D) | 85.99% | [VERIZON-2024, p. 18] |
+| 2024 | 13,743,238 | 1,724,394 | 3,596,917 | 15,467,632 (D) | 88.85% | [VERIZON-2024, p. 18] |
+| 2025 | 11,999,234 | 1,162,229 | 3,335,994 | 13,161,463 (D) | 91.17% | [VERIZON-2025, p. 1] |
 
 **Perimeter.** Verizon Communications Inc., consolidated, on a calendar year. The 2025 inventory excludes Frontier Communications Parent, Inc., acquired in January 2026. Scope 3 covers Categories 1-7, 9, 11 and 12; Categories 8, 10, 13 and 14 are not applicable and Category 15 is not calculated. [VERIZON-2025, pp. 1, 3; VERIZON-2024, p. 18]
 
 **Method.** GHG Protocol Corporate Standard, Scope 2 Guidance and Corporate Value Chain Standard. Scope 2 is market-based in the table; Scope 3 uses spend-based and supplier-specific data for purchased goods and capital goods, with activity data for the other categories. The 2025 schedule received limited assurance from Ernst & Young LLP. [VERIZON-2025, pp. 1-3; VERIZON-2024, p. 18]
 
-**Source and page.** 2023 and 2024: [VERIZON-2024, p. 18]. 2025: [VERIZON-2025, p. 1]; the Scope 3 category schedule is [VERIZON-2025, p. 3]. The 2025 report recalculated the 2019 baseline to 18,189,022 tCO2e after emission-factor and boundary updates, but it does not restate 2023 or 2024. [VERIZON-2025, pp. 3-4]
+**Source and page.** 2023 and 2024: [VERIZON-2024, p. 18]. 2025: [VERIZON-2025, p. 1]; location-based Scope 2 is 3,511,076 tCO2e for 2023 and 3,596,917 tCO2e for 2024 [VERIZON-2024, p. 18], and 3,335,994 tCO2e for 2025 [VERIZON-2025, p. 3]. The Scope 3 category schedule is [VERIZON-2025, p. 3]. The 2025 report recalculated the 2019 baseline to 18,189,022 tCO2e after emission-factor and boundary updates, but it does not restate 2023 or 2024. [VERIZON-2025, pp. 3-4]
 
 **GSMA comparison.** Scope 3 is 91.2% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14]. Category 1 is 71.0% of Scope 3 and Category 2 is 4.3%, so Category 1+2 is 75.3%, against the GSMA's approximate 37%, 15% and 52% [GSMA-MNZ-2026, p. 33]. Category 11 is 18.6%; Category 15 is not calculated. The very high Category 1 share reflects network, device and services procurement.
 
@@ -245,15 +245,15 @@ TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalon
 
 | Year | Scope 3 (tCO2e) | Scope 1+2 market (tCO2e) | Scope 2 location (tCO2e) | Total market (tCO2e) | Scope 3 share | Locator |
 |---|---:|---:|---:|---:|---:|---|
-| 2023 | 5,747,794 | 289,364 | n.d. | 6,037,157 | 95.21% | [TMOBILE-2025, p. 3] |
-| 2024 | 5,073,675 | 251,298 | n.d. | 5,324,973 | 95.28% | [TMOBILE-2025, p. 3] |
+| 2023 | 5,747,794 | 289,364 | n.v. | 6,037,157 | 95.21% | [TMOBILE-2025, p. 3] |
+| 2024 | 5,073,675 | 251,298 | n.v. | 5,324,973 | 95.28% | [TMOBILE-2025, p. 3] |
 | 2025 | 4,991,221 | 94,243 | 2,618,452 | 5,085,464 | 98.15% | [TMOBILE-2025, p. 3] |
 
 **Perimeter.** T-Mobile US, Inc., consolidated, on a calendar year. All years are recast for the 2025 acquisitions of Ka'ena, Vistar Media, Blis and UScellular's wireless operations, and 2025 also reflects the Lumos and Metronet joint ventures. Scope 3 covers Categories 1-7, 9, 11, 12 and 15; Categories 8, 10, 13 and 14 are not reported. [TMOBILE-2025, p. 3]
 
 **Method.** GHG Protocol. Scope 2 is market-based in the table and location-based alongside it. Category 11 is split into direct and indirect use-phase emissions; the data table reports each Scope 3 category separately. All years were recast to the 2025 organizational boundary. [TMOBILE-2025, p. 3]
 
-**Source and page.** The three-year environmental table is [TMOBILE-2025, p. 3]; the recast note and the renewable-procurement note are on the same page. The 2023 total is printed as 6,037,157 tCO2e, one tonne below the sum of its printed components; the table uses the reported total. [TMOBILE-2025, p. 3]
+**Source and page.** The three-year environmental table is [TMOBILE-2025, p. 3]; the recast note and the renewable-procurement note are on the same page. The 2025 location-based Scope 2 value, 2,618,452 tCO2e, was read from that table in the earlier verification pass. The 2023 and 2024 cells are `n.v.` because the publisher's PDF returned HTTP 403 to automated retrieval in this pass, so no value could be read for those years; they are not inferred from the 2025 figure or from any other company's disclosure. The 2023 total is printed as 6,037,157 tCO2e, one tonne below the sum of its printed components; the table uses the reported total. [TMOBILE-2025, p. 3]
 
 **GSMA comparison.** Scope 3 is 98.1% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14]. Category 1 is 32.4% of Scope 3 and Category 2 is 20.8%, so Category 1+2 is 53.2%, close to the GSMA's 52% [GSMA-MNZ-2026, p. 33]. Category 11 is 31.9% and Category 15 is 0.6%; the large use-phase share reflects sold devices and equipment.
 
@@ -263,15 +263,15 @@ TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalon
 
 | Year | Scope 3 (tCO2e) | Scope 1+2 market (tCO2e) | Scope 2 location (tCO2e) | Total market (tCO2e) | Scope 3 share | Locator |
 |---|---:|---:|---:|---:|---:|---|
-| 2023 | 414,709 | 42,227 | n.d. | 456,936 | 90.76% | [CELLNEX-2024, p. 186] |
-| 2024 | 803,745 | 20,541 | n.d. | 824,286 | 97.51% | [CELLNEX-2025, p. 101] |
+| 2023 | 414,709 | 42,227 | 346,207 | 456,936 | 90.76% | [CELLNEX-2024, p. 186] |
+| 2024 | 803,745 | 20,541 | 331,703 | 824,286 | 97.51% | [CELLNEX-2025, p. 101] |
 | 2025 | 603,073 | 5,165 | 288,926 | 608,238 | 99.15% | [CELLNEX-2025, p. 101] |
 
 **Perimeter.** Cellnex Telecom, S.A. Group, a tower and telecom-infrastructure company, on a calendar year. The 2025 report excludes Austria, Ireland and MBA Datacenters and restates 2024 and 2020 to that perimeter; 2023 is the 2024-report value and is not restated. Scope 3 covers Categories 1, 2, 3, 6, 7, 8, 13 and 15; it does not report Category 11. [CELLNEX-2025, p. 101; CELLNEX-2024, p. 186]
 
 **Method.** ISO 14064-1:2018 and the GHG Protocol. Scope 2 is market-based in the table; location-based Scope 2 is 288,926 tCO2e in 2025. The inventory received limited assurance from TÜV Rheinland. [CELLNEX-2025, p. 101]
 
-**Source and page.** 2025 and restated 2024: [CELLNEX-2025, p. 101]. 2023: [CELLNEX-2024, p. 186]. The 2023 source reports 5,088.03, 37,139.14 and 414,708.87 tCO2e; the table rounds them to the nearest tonne. The 2024 report first published 297,577.28 tCO2e for 2024; the 2025 report restates it to 803,745 tCO2e. [CELLNEX-2024, p. 186; CELLNEX-2025, p. 101]
+**Source and page.** 2025 and restated 2024: [CELLNEX-2025, p. 101]. 2023: [CELLNEX-2024, p. 186]. Location-based Scope 2 is 346,207 tCO2e for 2023 (346,206.87 printed) [CELLNEX-2024, p. 186], and 331,703 tCO2e for 2024 and 288,926 tCO2e for 2025 [CELLNEX-2025, p. 101]. The 2023 source reports 5,088.03, 37,139.14 and 414,708.87 tCO2e; the table rounds them to the nearest tonne. The 2024 report first published 297,577.28 tCO2e for 2024; the 2025 report restates it to 803,745 tCO2e. [CELLNEX-2024, p. 186; CELLNEX-2025, p. 101]
 
 **GSMA comparison.** Scope 3 is 99.2% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14]. Category 1 is 9.0% of Scope 3 and Category 2 is 64.0%, so Category 1+2 is 73.0%, against the GSMA's approximate 37%, 15% and 52% [GSMA-MNZ-2026, p. 33]. Category 8 is 12.7%, Category 13 is 7.9% and Category 15 is 0.3%; there is no Category 11. The mix reflects tower construction and leased-site assets, not a mobile operator's device and network footprint.
 
@@ -281,15 +281,15 @@ TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalon
 
 | Year | Scope 3 (tCO2e) | Scope 1+2 market (tCO2e) | Scope 2 location (tCO2e) | Total market (tCO2e) | Scope 3 share | Locator |
 |---|---:|---:|---:|---:|---:|---|
-| 2023 | 1,234,100 | 274,000 | n.d. | 1,508,100 | 81.83% | [EQUINIX-2025, p. 3] |
-| 2024 | 1,441,900 | 273,200 | n.d. | 1,715,100 (D) | 84.07% | [EQUINIX-2025, p. 3] |
-| 2025 | 1,623,900 | 264,200 | n.d. | 1,888,100 | 86.01% | [EQUINIX-2025, p. 3] |
+| 2023 | 1,234,100 | 274,000 | 2,536,000 | 1,508,100 | 81.83% | [EQUINIX-2025, p. 3] |
+| 2024 | 1,441,900 | 273,200 | 2,482,200 | 1,715,100 (D) | 84.07% | [EQUINIX-2025, p. 3] |
+| 2025 | 1,623,900 | 264,200 | 2,478,700 | 1,888,100 | 86.01% | [EQUINIX-2025, p. 3] |
 
 **Perimeter.** Equinix, Inc., global colocation and data-centre operations, on a calendar year. The 2025 Data Summary reports Scope 1, Scope 2 location-based and market-based, and Scope 3 market-based; it does not publish a Scope 3 category table. Values are rounded to the nearest 100 tCO2e. The company updated its GHG boundary in 2025, and the adjustments explain small differences from earlier editions. [EQUINIX-2025, p. 3]
 
 **Method.** GHG Protocol, with market-based Scope 2 in the table. The 2025 report says emissions are assured to ISO 14064-3:2019; about 46% of Scope 3 is upstream supplier activity related to purchased goods and services. The 2025 report gives more precise 2025 values than the rounded Data Summary. [EQUINIX-REPORT-2025, pp. 14, 20]
 
-**Source and page.** The three-year table is [EQUINIX-2025, p. 3]. The Data Summary prints Scope 1+2 subtotals of 273,970 tCO2e (2023), 273,263 tCO2e (2024) and 264,179 tCO2e (2025), while each component is rounded to the nearest 100 tCO2e; the card keeps the sum of the rounded components, 274,000, 273,200 and 264,200 tCO2e. The 2024 derived total is therefore 100 tCO2e below the printed 1,715,200 tCO2e: each figure was rounded before addition, so the difference is a rounding effect, not a missing emission. The 2025 report gives 30,161 tCO2e Scope 1, 234,018 tCO2e Scope 2 market-based, 1,623,917 tCO2e Scope 3 and 1,888,096 tCO2e total for 2025 [EQUINIX-REPORT-2025, p. 14].
+**Source and page.** The three-year table is [EQUINIX-2025, p. 3], which prints location-based Scope 2 of 2,536,000 tCO2e for 2023, 2,482,200 tCO2e for 2024 and 2,478,700 tCO2e for 2025. [EQUINIX-2025, p. 3] The Data Summary prints Scope 1+2 subtotals of 273,970 tCO2e (2023), 273,263 tCO2e (2024) and 264,179 tCO2e (2025), while each component is rounded to the nearest 100 tCO2e; the card keeps the sum of the rounded components, 274,000, 273,200 and 264,200 tCO2e. The 2024 derived total is therefore 100 tCO2e below the printed 1,715,200 tCO2e: each figure was rounded before addition, so the difference is a rounding effect, not a missing emission. The 2025 report gives 30,161 tCO2e Scope 1, 234,018 tCO2e Scope 2 market-based, 1,623,917 tCO2e Scope 3 and 1,888,096 tCO2e total for 2025 [EQUINIX-REPORT-2025, p. 14].
 
 **GSMA comparison.** Scope 3 is 86.0% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14]. The Data Summary does not publish Category 1, 2 or 15 shares, so no category comparison is possible. The 2025 report's 46% upstream supplier share is not a Category 1+2 share and should not be compared with the GSMA's 52% [EQUINIX-REPORT-2025, p. 20].
 

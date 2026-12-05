@@ -18,6 +18,7 @@ All notable changes to the telecom Scope 3 transition corpus are recorded in thi
 - The site navigation, metadata, citation formats, JSON-LD and export lists now describe v0.6; historical v0.5 references remain where they describe the previous release.
 - ESRS E1-1 was checked against the Official Journal and IFRS S2; four unsupported statements were corrected and added to the register.
 - The company cards were cross-checked against their sources: four more corrections were added to the register, the cards gained a Scope 2 location column (a value only where the cited source prints one, `n.d.` otherwise), and the table export contract moved to schema version 1.3 with `scope2_location_tco2e` and `scope2_location_reported`.
+- A source pass filled the Scope 2 location column company by company: 23 more company-year cells now carry a printed value with its exact page, two T-Mobile US cells are `n.v.` because the publisher returned HTTP 403, and six cells stay `n.d.` because BT and Vodafone print only regional or wider-perimeter figures. The export and schema description treat `n.v.` as null, and no cell is estimated or summed from regional cells.
 
 ## 0.5 — 2026-12-04
 
