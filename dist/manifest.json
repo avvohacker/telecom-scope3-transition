@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "corpus_version": "0.6",
-  "generated_at": "2026-12-05T12:30:55+00:00",
+  "generated_at": "2026-12-05T12:42:17+00:00",
   "canonical_url": "https://avvohacker.github.io/telecom-scope3-transition/",
   "license": "All rights reserved.",
   "document_count": 28,
@@ -97,9 +97,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 10,
-      "words": 1638,
-      "tokens_est": 2180,
-      "sha256": "b27200def1d8d6875a5e2b313a31b475f90bc03155d9bcadd0706885e26c9d1e"
+      "words": 1631,
+      "tokens_est": 2171,
+      "sha256": "c096fe5fb3a8d70ef35c1b92bc556d0fdea6ac2497288ad46302c162576f96c1"
     },
     {
       "id": "S3-TEL-02",
@@ -149,9 +149,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 11,
-      "words": 1356,
-      "tokens_est": 1804,
-      "sha256": "5195f6253142d0d5eb8ea24efd68a7c75153fde823636aa2f2c6cb604417a685"
+      "words": 1377,
+      "tokens_est": 1832,
+      "sha256": "cfaa5b3b1bc1455c5b482e06cab8805fab079c879b1951655055be99de5cd727"
     },
     {
       "id": "S3-TEL-03",
@@ -547,9 +547,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 9,
-      "words": 845,
-      "tokens_est": 1125,
-      "sha256": "c2dbd0083ded49e54560b71ac813689a84fa5d160de0cf282cc0f0a476aa0406"
+      "words": 857,
+      "tokens_est": 1141,
+      "sha256": "8667e47b13773578e1fef792ffda6d14e6dc15dc12bed1d4d3d09d0333976864"
     },
     {
       "id": "S3-TEL-12",
@@ -809,9 +809,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 9,
-      "words": 1005,
-      "tokens_est": 1337,
-      "sha256": "66ed0fa7796ea41bdd96d94abe774ccbca046a858f41c10e06e4e4bdca92e3c1"
+      "words": 1013,
+      "tokens_est": 1348,
+      "sha256": "e84e09af9b436d5cd9b8932cd343d8aee0b78ed04ff8106022b1c3a07416cf46"
     },
     {
       "id": "S3-TEL-18",
@@ -912,7 +912,7 @@
       "chunks": 13,
       "words": 1371,
       "tokens_est": 1823,
-      "sha256": "1863a2f0465efe656cc5fe77d993aeb17cfb9d4054669995754c89ec075e604e"
+      "sha256": "b6e18e7269752a28e3595fe6aa2d5bff8dc71e161c2004aa1b8619f93d1a74ed"
     },
     {
       "id": "S3-TEL-20",

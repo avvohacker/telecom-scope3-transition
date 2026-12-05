@@ -52,7 +52,7 @@ GHG Protocol. *Scope 2 Guidance: An amendment to the Corporate GHG Protocol*. WR
 
 Published: 2025.
 
-GHG Protocol. *Corporate Standard Revisions: Phase 1 Progress Update*, December 2025. Status: draft progress update, not a standard and not a consultation draft; a complete draft revised Corporate Standard was expected in mid-2026 for public consultation. Accessed 2026-12-05.
+GHG Protocol. *Corporate Standard Revisions: Phase 1 Progress Update*, December 2025. Status: draft progress update, not a final standard; its contents were not subject to public consultation when published. The document states that a complete draft revised Corporate Standard would be released in mid-2026 for public consultation. Accessed 2026-12-05.
 <https://ghgprotocol.org/corporate-standard-phase-1-progress-update>
 
 ### GHGP-S3-P1-2026

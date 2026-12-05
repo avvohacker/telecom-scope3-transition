@@ -162,7 +162,7 @@ Set one or two priorities per year. A plan that tries to fix everything at once 
 
 ## Watching the standards process
 
-The three draft or announced changes in this corpus affect method, not the current inventory: the Corporate Standard phase 1 update, the Scope 3 phase 1 update and the planned consolidation with ISO 14064-1. `[GHGP-CS-P1-2025, §1]` `[GHGP-S3-P1-2026, §1.1]` `[GHGP-ISO-2026, "Standard Development Plan", v2.0, §9]` Keep the published standard as the basis for the reporting year, record which draft or consultation each planned change comes from, and avoid restating a base year to a proposal that may change. The consolidated standard is estimated for publication in the fourth quarter of 2028, after a consultation draft in the second quarter of 2027. `[GHGP-ISO-2026, "Standard Development Plan", v2.0, §9]`
+The three draft or announced changes in this corpus affect method, not the current inventory: the Corporate Standard phase 1 update, the Scope 3 phase 1 update and the planned consolidation with ISO 14064-1. `[GHGP-CS-P1-2025, §1]` `[GHGP-S3-P1-2026, §1.1]` `[GHGP-ISO-2026, "Standard Development Plan", v2.0, §1]` Keep the published standard as the basis for the reporting year, record which draft or consultation each planned change comes from, and avoid restating a base year to a proposal that may change. The consolidated standard is estimated for publication in the fourth quarter of 2028, after a consultation draft in the second quarter of 2027. `[GHGP-ISO-2026, "Standard Development Plan", v2.0, §9]`
 
 ## Related documents
 

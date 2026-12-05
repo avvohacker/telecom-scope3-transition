@@ -22,7 +22,7 @@ Category 15 covers emissions associated with the reporting company's investments
 
 For telecom, Category 15 can be material: the GSMA 2026 analysis found that Category 15 accounted for around 10% of Scope 3 where it applied. `[GSMA-MNZ-2026, p. 33]` Typical sources are joint ventures, associates, infrastructure funds, fibre and data-centre special purpose vehicles, and tower company stakes.
 
-The March 2026 draft would narrow the category to investments, which the draft calls financed emissions. Every investment type listed in the category would become required; insurance, underwriting and other financial services would move to the proposed optional Category 16. The boundary would include the investee's Scope 1, Scope 2 and Scope 3 emissions. `[GHGP-S3-P1-2026, §4.1; Revisions C2-C6]` The 5% exclusion threshold would apply to Category 15 like any other required category, and a category-specific justified-exclusion clause would cover specified investment types within that threshold. `[GHGP-S3-P1-2026, §4.1; Revisions C7-C8]` These are draft revisions, not requirements in force.
+The March 2026 draft would narrow the category to investments, which the draft calls financed emissions. All investment types listed in the revised category table would be required by default; insurance, underwriting and other financial services would move to the proposed optional Category 16. The boundary would include the investee's Scope 1, Scope 2 and required Scope 3 emissions. `[GHGP-S3-P1-2026, §4.3-§4.7; Revisions C2-C6]` The 5% exclusion threshold would apply to Category 15 like any other required category, but a separate justified-exclusion clause would let companies exclude specified instruments outside that threshold, subject to justification and disclosure. `[GHGP-S3-P1-2026, §4.8-§4.9; Revisions C7-C8]` These are draft revisions, not requirements in force.
 
 ## What belongs in Category 15
 
@@ -95,7 +95,7 @@ Influence is indirect:
 - **Using ownership share for debt investments.** Debt attribution follows the outstanding amount, not equity.
 - **Negative or zero EVIC.** Handle with a documented policy; do not create negative emissions.
 - **Mixing consolidation approaches.** A joint venture cannot be both consolidated and in Category 15.
-- **Ignoring Scope 3 of investees.** PCAF initially requires Scope 1 and 2; Scope 3 is optional but increasingly expected for material portfolios. The March 2026 draft would bring the investee's Scope 3 into the Category 15 boundary. `[GHGP-S3-P1-2026, Revision C6]`
+- **Ignoring Scope 3 of investees.** PCAF initially requires Scope 1 and 2; Scope 3 is optional but increasingly expected for material portfolios. The March 2026 draft would bring the investee's required Scope 3 into the Category 15 boundary. `[GHGP-S3-P1-2026, Revision C6]`
 - **Stale data.** Investee emissions are often two years old; state the vintage.
 
 ## Related documents
