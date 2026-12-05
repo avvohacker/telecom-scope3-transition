@@ -271,7 +271,7 @@ TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalon
 
 **Source and page.** 2025 and restated 2024: [CELLNEX-2025, p. 101]. 2023: [CELLNEX-2024, p. 186]. The 2023 source reports 5,088.03, 37,139.14 and 414,708.87 tCO2e; the table rounds them to the nearest tonne. The 2024 report first published 297,577.28 tCO2e for 2024; the 2025 report restates it to 803,745 tCO2e. [CELLNEX-2024, p. 186; CELLNEX-2025, p. 101]
 
-**GSMA comparison.** Scope 3 is 99.2% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14]. Category 1 is 9.0% of Scope 3 and Category 2 is 63.9%, so Category 1+2 is 72.9%, against the GSMA's approximate 37%, 15% and 52% [GSMA-MNZ-2026, p. 33]. Category 8 is 12.7%, Category 13 is 7.9% and Category 15 is 0.3%; there is no Category 11. The mix reflects tower construction and leased-site assets, not a mobile operator's device and network footprint.
+**GSMA comparison.** Scope 3 is 99.2% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14]. Category 1 is 9.0% of Scope 3 and Category 2 is 64.0%, so Category 1+2 is 73.0%, against the GSMA's approximate 37%, 15% and 52% [GSMA-MNZ-2026, p. 33]. Category 8 is 12.7%, Category 13 is 7.9% and Category 15 is 0.3%; there is no Category 11. The mix reflects tower construction and leased-site assets, not a mobile operator's device and network footprint.
 
 **Caveat.** The three rows are not a like-for-like series. 2023 is on the 2024-report perimeter; 2024 is the 2025-report restatement; 2025 is on the 2025 perimeter. The jump from 456,936 tCO2e in 2023 to 824,286 tCO2e in 2024 is a boundary and method change, not a trend. The 2023 share is 90.8%, not the 99.2% of 2025. [CELLNEX-2025, p. 101; CELLNEX-2024, p. 186]
 
@@ -309,7 +309,7 @@ The GSMA aggregate for 2024 is 115 MtCO2e operational, 310 MtCO2e Scope 3 and a 
 | AT&T | 2025 | 7.832 | 67.1% | 36.2% | 28.3% | 64.5% | 0.2% |
 | Verizon | 2025 | 11.999 | 91.2% | 71.0% | 4.3% | 75.3% | n.c. |
 | T-Mobile US | 2025 | 4.991 | 98.1% | 32.4% | 20.8% | 53.2% | 0.6% |
-| Cellnex | 2025 | 0.603 | 99.2% | 9.0% | 63.9% | 72.9% | 0.3% |
+| Cellnex | 2025 | 0.603 | 99.2% | 9.0% | 64.0% | 73.0% | 0.3% |
 | Equinix | 2025 | 1.624 | 86.0% | n.d. | n.d. | n.d. | n.d. |
 
 \* Market-based Scope 2 for every company except BT; BT is shown on its location-based headline, with the market-based equivalent in brackets. The GSMA aggregate is market-based. n.d. = not disclosed in the cited source; n.c. = not calculated.
@@ -327,7 +327,7 @@ The category mix is more informative than the total share:
 - **AT&T** is the only company below the GSMA total share (67.1%). Its Category 1 (36.2%) is close to the GSMA's 37%, but Category 2 is 28.3%, almost double the GSMA's 15%, and Category 13 is 9.5%. Its Scope 1+2 is 32.9% of the footprint, against 27% for the GSMA.
 - **Verizon** has a Category 1 share of 71.0% and a Category 1+2 share of 75.3%, with Category 11 at 18.6%. Category 15 is not calculated, so its Scope 3 total is not directly comparable with companies that include investments.
 - **T-Mobile US** has the highest Category 11 share (31.9%) and a Category 1+2 share of 53.2%, close to the GSMA's 52%. Its 98.1% total share is inflated by a zero market-based Scope 2 denominator, not by a zero operational footprint.
-- **Cellnex** has the highest Category 2 share (63.9%) and the lowest Category 1 share (9.0%) in the set. Its Category 8 (12.7%) and Category 13 (7.9%) reflect leased tower sites, and it reports no Category 11. It is a tower company, not a mobile operator.
+- **Cellnex** has the highest Category 2 share (64.0%) and the lowest Category 1 share (9.0%) in the set. Its Category 8 (12.7%) and Category 13 (7.9%) reflect leased tower sites, and it reports no Category 11. It is a tower company, not a mobile operator.
 - **Equinix** is the only company in the set without published Category 1, 2 or 15 shares in the source used here. Its 86.0% total share is comparable with the GSMA at the total level only; its 46% upstream supplier share is not a Category 1+2 share.
 
 The comparison also exposes definitional differences that a reader should not smooth away:
