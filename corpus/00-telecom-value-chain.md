@@ -65,7 +65,7 @@ GSMA's 2026 analysis, covering 116 operators and 85% of mobile connections, foun
 
 Categories 8 (upstream leased assets) and 15 (investments) each accounted for around 10% of Scope 3 where they applied. Six categories (1, 2, 3, 8, 11 and 15) account for about 92% of Scope 3, and around 60% of operators disclose at least ten categories. `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]`
 
-The global and national splits are not interchangeable. An OECD synthesis attributes about 57% of the global ICT carbon footprint to end-user devices, 26% to networks and 16% to data centres; a 2022 French study put devices at 79%, data centres at 16% and networks at 5%. The 2025 ADEME–Arcep update, which includes French use hosted in data centres abroad, reports 29.5 MtCO2e, or 4.4% of France's carbon footprint, with 50% from devices, 46% from data centres and 4% from networks. The differences are boundary effects, not revisions of one estimate. `[OECD-NETWORKS, p. 17]` `[ADEME-ARCEP, p. 4]`
+The global and national splits are not interchangeable. An OECD paper reports that, in a global assessment, the production and use of end-user devices represent about 57% of the annual carbon footprint of the ICT sector, compared with 26% for networks and 16% for data centres; a 2022 French study put devices at 79%, data centres at 16% and networks at 5%. The 2025 ADEME–Arcep update, which includes French use hosted in data centres abroad, reports 29.5 MtCO2e, or 4.4% of France's carbon footprint, with 50% from devices, 46% from data centres and 4% from networks. The differences are boundary effects, not revisions of one estimate. `[OECD-NETWORKS, p. 17]` `[ADEME-ARCEP, p. 4]`
 
 The profile shifts with the business model:
 

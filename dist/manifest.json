@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "corpus_version": "0.6",
-  "generated_at": "2026-12-05T12:56:32+00:00",
+  "generated_at": "2026-12-05T13:01:20+00:00",
   "canonical_url": "https://avvohacker.github.io/telecom-scope3-transition/",
   "license": "All rights reserved.",
   "document_count": 28,
@@ -51,9 +51,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 8,
-      "words": 1272,
-      "tokens_est": 1692,
-      "sha256": "d1d2ab471a4e4ac69f7e1e405665a23636f3fe1732b23574f55859e284935e33"
+      "words": 1287,
+      "tokens_est": 1712,
+      "sha256": "d9f6c056def51d3036eb6dcf6c49efb82fc4622118da2cb1565e933bfd82f2fa"
     },
     {
       "id": "S3-TEL-01",

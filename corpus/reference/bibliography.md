@@ -596,8 +596,8 @@ United Nations Conference on Trade and Development (UNCTAD). *Digital Economy Re
 
 Published: 2025.
 
-OECD. *The Environmental Sustainability of Communication Networks*, OECD Digital Economy Papers, February 2025.
-<https://www.oecd.org/>
+OECD. *The environmental sustainability of communication networks*, OECD Digital Economy Papers, No. 372, OECD Publishing, Paris, 28 February 2025.
+<https://doi.org/10.1787/d1cb2210-en>
 
 ### PCAF
 

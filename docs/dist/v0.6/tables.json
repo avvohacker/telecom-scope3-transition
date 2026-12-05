@@ -11,11 +11,11 @@
   },
   "bibliography": {
     "path": "corpus/reference/bibliography.md",
-    "sha256": "b96e7107d19fe4f564cbe19951abbc6378384c6cac07ef03ec20e05fb6cbdf4c"
+    "sha256": "1bf5ad70e81348f1ef892cae9468581176b33a73ac672830fd709e7e1e186b5f"
   },
   "csv": {
     "path": "dist/tables.csv",
-    "sha256": "2bdd9252c73583e8e0b8a8574a37b163d6aceb7785036a022549e22f4a44ab7f",
+    "sha256": "49891a399ac94e64527cb04e26e7dd29e7b9a42bbeca0dbcab33eb4e0d51c0c2",
     "row_count": 162
   },
   "table_count": 13,
@@ -2198,8 +2198,8 @@
           "page": "17",
           "status": "M",
           "source_year": "2025",
-          "source_title": "OECD. *The Environmental Sustainability of Communication Networks*, OECD Digital Economy Papers, February 2025.",
-          "source_url": "https://www.oecd.org/",
+          "source_title": "OECD. *The environmental sustainability of communication networks*, OECD Digital Economy Papers, No. 372, OECD Publishing, Paris, 28 February 2025.",
+          "source_url": "https://doi.org/10.1787/d1cb2210-en",
           "locator": "OECD-NETWORKS, p. 17",
           "note": "",
           "cells": {
@@ -3523,8 +3523,8 @@
           "page": "17",
           "status": "M",
           "source_year": "2025",
-          "source_title": "OECD. *The Environmental Sustainability of Communication Networks*, OECD Digital Economy Papers, February 2025.",
-          "source_url": "https://www.oecd.org/",
+          "source_title": "OECD. *The environmental sustainability of communication networks*, OECD Digital Economy Papers, No. 372, OECD Publishing, Paris, 28 February 2025.",
+          "source_url": "https://doi.org/10.1787/d1cb2210-en",
           "locator": "OECD-NETWORKS, p. 17",
           "note": "OECD literature synthesis. The split depends on the system boundary and the country; the France case is not a global default.",
           "cells": {
