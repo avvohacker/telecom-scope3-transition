@@ -6,7 +6,7 @@ scope3_categories: [1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor]
 methods: [activity-based, supplier-specific, average-data, spend-based]
 key_sources: [GHGP-S3, GHGP-S2, DESNZ-2026, ITU-SUP57, PCAF]
-last_reviewed: 2026-12-03
+last_reviewed: 2026-12-05
 status: v0.6
 part: practice
 order: 2
@@ -16,7 +16,7 @@ questions: ["How do I calculate the main telecom Scope 3 categories?", "Which in
 
 # Calculation recipes for telecom Scope 3
 
-All examples use round, **illustrative** inputs. They show the arithmetic and the unit handling, not benchmarks. Replace every input with your own data and the current factor set.
+Examples use round activity inputs and are illustrative. Recipes 1-3 use the DESNZ 2026 UK factors cited there; the factors in the remaining recipes are invented. They show the arithmetic and the unit handling, not benchmarks. Replace every input with your own data and the current factor set.
 
 ## General formula
 
@@ -48,7 +48,7 @@ market-based   = sum over instruments (kWh x instrument factor)
                + residual kWh x residual-mix factor
 ```
 
-Example: 1,200,000 kWh, grid factor 0.13096 kgCO2e/kWh.
+Example: 1,200,000 kWh, grid factor 0.13096 kgCO2e/kWh. `[DESNZ-2026, "UK electricity"]`
 
 ```text
 1,200,000 x 0.13096 = 157,152 kgCO2e = 157.2 tCO2e
@@ -63,11 +63,11 @@ Scope 1     = litres x combustion factor
 Category 3  = litres x well-to-tank factor
 ```
 
-Example: 20,000 litres, combustion 2.58354 kgCO2e/L, WTT 0.548 kgCO2e/L.
+Example: 20,000 litres, combustion 2.58354 kgCO2e/L for diesel (average biofuel blend), WTT 0.61101 kgCO2e/L. `[DESNZ-2026, "Fuels" and "WTT- fuels"]`
 
 ```text
 Scope 1    = 20,000 x 2.58354 = 51,670.8 kgCO2e = 51.7 tCO2e
-Category 3 = 20,000 x 0.548    = 10,960 kgCO2e   = 11.0 tCO2e
+Category 3 = 20,000 x 0.61101 = 12,220.2 kgCO2e = 12.2 tCO2e
 ```
 
 ## Recipe 3: electricity well-to-tank and T&D losses (Category 3)
@@ -77,13 +77,15 @@ WTT   = kWh x electricity WTT factor
 T&D   = kWh x T&D loss factor
 ```
 
-Example: 1,200,000 kWh, WTT 0.0311, losses 0.01299.
+Example: 1,200,000 kWh, WTT 0.03682, losses 0.01299. `[DESNZ-2026, "WTT- UK electricity" and "Transmission and distribution"]`
 
 ```text
-WTT   = 1,200,000 x 0.0311  = 37,320 kgCO2e = 37.3 tCO2e
+WTT   = 1,200,000 x 0.03682 = 44,184 kgCO2e = 44.2 tCO2e
 T&D   = 1,200,000 x 0.01299 = 15,588 kgCO2e = 15.6 tCO2e
-Total = 52.9 tCO2e
+Total = 59.8 tCO2e
 ```
+
+The factors in Recipes 1-3 are the UK 2026 DESNZ values; the factors in the remaining recipes are invented for illustration and are not source factors or benchmarks.
 
 If the electricity factor you used already includes losses, do not add the T&D line again.
 

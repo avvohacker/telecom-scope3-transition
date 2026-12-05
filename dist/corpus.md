@@ -508,7 +508,7 @@ scope3_categories: [1, 2, 3, 4, 5, 6, 7, 11]
 telecom_segments: [mobile network operator, fixed network operator, equipment vendor, device OEM]
 methods: [supplier-specific, average-data, spend-based]
 key_sources: [DESNZ-2026, IEA, GHGP-S2, GHGP-S3-GUIDE, GHGP-ICT]
-last_reviewed: 2026-12-03
+last_reviewed: 2026-12-05
 status: v0.6
 part: foundations
 order: 5
@@ -553,7 +553,9 @@ This mirrors the calculation-method hierarchy in the Scope 3 guidance: more spec
 | Supplier product carbon footprints | Product-specific | Category 1 and 2 where available | Per model or year |
 | Environmental Product Declarations (EPDs) | Product-specific | Construction materials, some equipment | Per product |
 
-The UK 2026 set illustrates the level of detail available: grid electricity generated 0.13096 kgCO2e per kWh, consumed 0.14396 kgCO2e per kWh including transmission and distribution losses of 0.01299, natural gas 0.18231 kgCO2e per kWh (gross calorific value), diesel 2.58354 kgCO2e per litre and an average diesel car 0.17265 kgCO2e per vehicle-kilometre. `[DESNZ-2026, "UK electricity", "Fuels" and "Passenger vehicles" worksheets]` These are UK factors; do not apply them globally.
+The UK 2026 set illustrates the level of detail available: grid electricity generated 0.13096 kgCO2e per kWh; transmission and distribution losses 0.01299 kgCO2e per kWh; the published consumed figure is their sum, 0.14396 kgCO2e per kWh (rounding aside); natural gas 0.18231 kgCO2e per kWh (gross calorific value); diesel (average biofuel blend) 2.58354 kgCO2e per litre; and an average diesel car 0.17265 kgCO2e per vehicle-kilometre. `[DESNZ-2026, "UK electricity", "Transmission and distribution", "Fuels" and "Passenger vehicles" worksheets]` These are UK factors; do not apply them globally.
+
+DESNZ 2026 also gives the upstream well-to-tank (WTT) factors: 0.03682 kgCO2e per kWh for UK electricity generation and 0.61101 kgCO2e per litre for diesel (average biofuel blend). These belong in Category 3, not in the Scope 1 or Scope 2 totals. `[DESNZ-2026, "WTT- UK electricity" and "WTT- fuels" worksheets]`
 
 ## Matching rules
 
@@ -813,7 +815,7 @@ scope3_categories: [2]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, ITU-SUP57, GSMA-MNZ-2026, WORLD-BANK-GREENTEL]
-last_reviewed: 2026-12-03
+last_reviewed: 2026-12-05
 status: v0.6
 part: categories
 order: 2
@@ -900,7 +902,7 @@ An operator builds 500 macro sites and 2,000 km of fibre in a year.
 ```text
 Macro sites: 500 x 12 tCO2e per site        = 6,000 tCO2e
 Fibre:       2,000 km x 1.5 tCO2e per km    = 3,000 tCO2e
-Civil works: 8,000 m3 concrete x 0.28 tCO2e = 2,240 tCO2e
+Civil works: 8,000 m3 concrete x 0.28 tCO2e/m3 = 2,240 tCO2e
 Category 2 total                            = 11,240 tCO2e
 ```
 
@@ -946,7 +948,7 @@ scope3_categories: [3]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: [activity-based, supplier-specific]
 key_sources: [GHGP-S2, GHGP-S3, ITU-SUP57, DESNZ-2026, IEA]
-last_reviewed: 2026-12-03
+last_reviewed: 2026-12-05
 status: v0.6
 part: categories
 order: 3
@@ -990,18 +992,18 @@ WTT emissions (kgCO2e) = activity (litres or kWh) x WTT factor
 T&D losses (kgCO2e)    = electricity consumed (kWh) x loss factor
 ```
 
-## Worked example (illustrative, UK factors)
+## Worked example (illustrative quantities, UK 2026 factors)
 
 A site consumes 1,000,000 kWh of grid electricity and 20,000 litres of diesel in backup generators.
 
 ```text
-Electricity WTT: 1,000,000 kWh x 0.0311 kgCO2e/kWh = 31,100 kgCO2e
+Electricity WTT: 1,000,000 kWh x 0.03682 kgCO2e/kWh = 36,820 kgCO2e
 T&D losses:      1,000,000 kWh x 0.01299 kgCO2e/kWh = 12,990 kgCO2e
-Diesel WTT:      20,000 L x 0.548 kgCO2e/L          = 10,960 kgCO2e
-Category 3 total                                    = 55,050 kgCO2e = 55.1 tCO2e
+Diesel WTT:      20,000 L x 0.61101 kgCO2e/L        = 12,220.2 kgCO2e
+Category 3 total                                    = 62,030.2 kgCO2e = 62.0 tCO2e
 ```
 
-The WTT factors above are illustrative; use the current DESNZ, IEA or national set for the reporting year. `[DESNZ-2026, "WTT- fuels"]` `[IEA, Emissions Factors 2025]`
+The WTT and T&D factors above are the UK 2026 DESNZ values; the activity quantities are illustrative. Use the current DESNZ, IEA or national set for the reporting year. `[DESNZ-2026, "WTT- fuels", "WTT- UK electricity" and "Transmission and distribution" worksheets]` `[IEA, Emissions Factors 2025]`
 
 ## Interaction with Scope 2 methods
 
@@ -2641,7 +2643,7 @@ scope3_categories: [1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor]
 methods: [activity-based, supplier-specific, average-data, spend-based]
 key_sources: [GHGP-S3, GHGP-S2, DESNZ-2026, ITU-SUP57, PCAF]
-last_reviewed: 2026-12-03
+last_reviewed: 2026-12-05
 status: v0.6
 part: practice
 order: 2
@@ -2651,7 +2653,7 @@ questions: ["How do I calculate the main telecom Scope 3 categories?", "Which in
 
 # Calculation recipes for telecom Scope 3
 
-All examples use round, **illustrative** inputs. They show the arithmetic and the unit handling, not benchmarks. Replace every input with your own data and the current factor set.
+Examples use round activity inputs and are illustrative. Recipes 1-3 use the DESNZ 2026 UK factors cited there; the factors in the remaining recipes are invented. They show the arithmetic and the unit handling, not benchmarks. Replace every input with your own data and the current factor set.
 
 ## General formula
 
@@ -2683,7 +2685,7 @@ market-based   = sum over instruments (kWh x instrument factor)
                + residual kWh x residual-mix factor
 ```
 
-Example: 1,200,000 kWh, grid factor 0.13096 kgCO2e/kWh.
+Example: 1,200,000 kWh, grid factor 0.13096 kgCO2e/kWh. `[DESNZ-2026, "UK electricity"]`
 
 ```text
 1,200,000 x 0.13096 = 157,152 kgCO2e = 157.2 tCO2e
@@ -2698,11 +2700,11 @@ Scope 1     = litres x combustion factor
 Category 3  = litres x well-to-tank factor
 ```
 
-Example: 20,000 litres, combustion 2.58354 kgCO2e/L, WTT 0.548 kgCO2e/L.
+Example: 20,000 litres, combustion 2.58354 kgCO2e/L for diesel (average biofuel blend), WTT 0.61101 kgCO2e/L. `[DESNZ-2026, "Fuels" and "WTT- fuels"]`
 
 ```text
 Scope 1    = 20,000 x 2.58354 = 51,670.8 kgCO2e = 51.7 tCO2e
-Category 3 = 20,000 x 0.548    = 10,960 kgCO2e   = 11.0 tCO2e
+Category 3 = 20,000 x 0.61101 = 12,220.2 kgCO2e = 12.2 tCO2e
 ```
 
 ## Recipe 3: electricity well-to-tank and T&D losses (Category 3)
@@ -2712,13 +2714,15 @@ WTT   = kWh x electricity WTT factor
 T&D   = kWh x T&D loss factor
 ```
 
-Example: 1,200,000 kWh, WTT 0.0311, losses 0.01299.
+Example: 1,200,000 kWh, WTT 0.03682, losses 0.01299. `[DESNZ-2026, "WTT- UK electricity" and "Transmission and distribution"]`
 
 ```text
-WTT   = 1,200,000 x 0.0311  = 37,320 kgCO2e = 37.3 tCO2e
+WTT   = 1,200,000 x 0.03682 = 44,184 kgCO2e = 44.2 tCO2e
 T&D   = 1,200,000 x 0.01299 = 15,588 kgCO2e = 15.6 tCO2e
-Total = 52.9 tCO2e
+Total = 59.8 tCO2e
 ```
+
+The factors in Recipes 1-3 are the UK 2026 DESNZ values; the factors in the remaining recipes are invented for illustration and are not source factors or benchmarks.
 
 If the electricity factor you used already includes losses, do not add the T&D line again.
 
@@ -3734,7 +3738,7 @@ Each number was traced to the publisher's document, not to a search snippet. Whe
 | R | A rule, threshold or definition, not an estimate of emissions |
 | X | Removed or corrected because the source did not support the claim |
 
-The corpus review date is 2026-12-04. Sources published after that date are outside the scope of this check.
+The corpus review date is 2026-12-05. Sources published after that date are outside the scope of this check.
 
 ## 2. Corrections applied
 
@@ -3887,14 +3891,16 @@ The table above records the v0.2 verification pass. The table below records the 
 | Figure | Value | Locator | Status |
 |---|---|---|---|
 | UK grid electricity, generated | 0.13096 kgCO2e/kWh | DESNZ-2026, "UK electricity" worksheet | V |
-| UK grid electricity, consumed | 0.14396 kgCO2e/kWh | DESNZ-2026, "UK electricity" worksheet | V |
+| UK grid electricity, consumed | 0.14396 kgCO2e/kWh (generated + T&D; derived) | DESNZ-2026, "UK electricity" and "Transmission and distribution" worksheets (sum) | V |
 | UK transmission and distribution losses | 0.01299 kgCO2e/kWh | DESNZ-2026, "Transmission and distribution" worksheet | V |
 | Natural gas | 0.18231 kgCO2e/kWh (gross CV) | DESNZ-2026, "Fuels" worksheet | V |
-| Diesel | 2.58354 kgCO2e/litre | DESNZ-2026, "Fuels" worksheet | V |
-| Petrol | 2.075 kgCO2e/litre | DESNZ-2026, "Fuels" worksheet | V |
+| Diesel (average biofuel blend) | 2.58354 kgCO2e/litre | DESNZ-2026, "Fuels" worksheet | V |
+| Petrol (average biofuel blend) | 2.075 kgCO2e/litre | DESNZ-2026, "Fuels" worksheet | V |
 | Average diesel car | 0.17265 kgCO2e/km | DESNZ-2026, "Passenger vehicles" worksheet | V |
 | PCAF attribution factor | outstanding amount / company value; EVIC for listed companies | PCAF, Part A, "Attribution of emissions", p. 41 | R |
 | PCAF data quality score | five-point scale, 1 highest and 5 lowest | PCAF, Part A, Table 5.1-2, p. 46 | R |
+
+DESNZ 2026 also gives WTT factors of 0.03682 kgCO2e/kWh for UK electricity generation and 0.61101 kgCO2e/litre for diesel (average biofuel blend); Docs 07 and 20 use these values.
 
 ### 3.7 Data centres and AI
 
@@ -3964,14 +3970,16 @@ These numbers are invented to show the arithmetic. They are labelled "illustrati
 
 | Illustrative input | Where |
 |---|---|
-| 45 kgCO2e per router; EUR 0.18/kgCO2e per euro of services; 100,000 routers; EUR 20 million services | Doc 05 |
+| 45 kgCO2e per router; 0.18 kgCO2e per euro of services; 100,000 routers; EUR 20 million services | Doc 05 |
 | 12 tCO2e per macro site; 1.5 tCO2e per km of fibre; 0.28 tCO2e per m3 of concrete; 500 sites; 2,000 km; 8,000 m3 | Doc 06 |
-| 0.548 kgCO2e/litre WTT diesel and the other WTT values in the table | Doc 07 |
+| 1,000,000 kWh and 20,000 litres in the Category 3 example; the WTT and T&D factors are DESNZ 2026 | Doc 07 |
 | 8 W set-top box; 24 hours/day; 5-year life; 0.25 kgCO2e/kWh; 100,000 units | Doc 10 |
 | 2,000 PB; 260 GWh | Doc 12 |
 | 10,000 MWh; 0.40 kgCO2e/kWh grid; 6,000 MWh PPA; 0.55 kgCO2e/kWh residual mix | Doc 13 |
 | 0.17 kgCO2e/km average car in the worked example; 0.15 tCO2e/t waste; 0.5 tCO2e/t e-waste; 1.5% refrigerant leakage | Doc 20 |
-| All other round inputs in the calculation recipes | Doc 20 |
+| All other invented factors and round inputs in the calculation recipes | Doc 20 |
+
+The DESNZ 2026 factors in Doc 20 Recipes 1-3 are sourced, not illustrative; the table lists the remaining invented inputs.
 
 ### 4.4 Rules and thresholds (not estimates)
 

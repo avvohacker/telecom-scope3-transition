@@ -239,11 +239,11 @@
         "GHGP-S3-GUIDE",
         "GHGP-ICT"
       ],
-      "last_reviewed": "2026-12-03",
+      "last_reviewed": "2026-12-05",
       "chunks": 14,
-      "words": 1099,
-      "tokens_est": 1462,
-      "sha256": "55f65a6922485c844cd4572f2ea83b597571c27d8b7326b3e7d474686a458a8f"
+      "words": 1163,
+      "tokens_est": 1547,
+      "sha256": "80b52d745a3b634bcc5b97a0bcf988a623a0167def932776cc44a526c68ed609"
     },
     {
       "id": "S3-TEL-05",
@@ -323,11 +323,11 @@
         "GSMA-MNZ-2026",
         "WORLD-BANK-GREENTEL"
       ],
-      "last_reviewed": "2026-12-03",
+      "last_reviewed": "2026-12-05",
       "chunks": 14,
       "words": 1017,
       "tokens_est": 1353,
-      "sha256": "fc06022d5b0b5a162fdf93331695fb3f520e0874e4ef9d7d82e9bc30fbe507d1"
+      "sha256": "7a40dba74d985925b66637b2cd45254bfd8e1e73ee99db53fc86f93171762aac"
     },
     {
       "id": "S3-TEL-07",
@@ -363,11 +363,11 @@
         "DESNZ-2026",
         "IEA"
       ],
-      "last_reviewed": "2026-12-03",
+      "last_reviewed": "2026-12-05",
       "chunks": 11,
-      "words": 833,
-      "tokens_est": 1107,
-      "sha256": "391a84a90ec7c90bc22cdea13ba092ba77c4b0c44d74e58472a55d3795677c33"
+      "words": 854,
+      "tokens_est": 1135,
+      "sha256": "f8ee981a5db6d50990eec6271d037dee75a85260b190a43a3d309c4c06e8b125"
     },
     {
       "id": "S3-TEL-08",
@@ -956,11 +956,11 @@
         "ITU-SUP57",
         "PCAF"
       ],
-      "last_reviewed": "2026-12-03",
+      "last_reviewed": "2026-12-05",
       "chunks": 20,
-      "words": 1161,
-      "tokens_est": 1544,
-      "sha256": "8c35944617d8725be22f8afd13fbc863f04c00cf0ce844d62172ed1bc887edce"
+      "words": 1230,
+      "tokens_est": 1635,
+      "sha256": "16239aebd0c3e56f7a7257239899c0cbceaa4ff584bb931d47d65671a91b7251"
     },
     {
       "id": "S3-TEL-21",
@@ -1203,9 +1203,9 @@
       "key_sources": [],
       "last_reviewed": "2026-12-05",
       "chunks": 23,
-      "words": 5520,
-      "tokens_est": 7341,
-      "sha256": "741bb297860929a26b5e89b7a1473f3c6fac9055194fdd87f71f117923adeee7"
+      "words": 5592,
+      "tokens_est": 7437,
+      "sha256": "dc0e99b6a65b9cee6adab86cf0e6b9141a7242499f707f8ff15d6153cb42237b"
     },
     {
       "id": "S3-TEL-REF-04",

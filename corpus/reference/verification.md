@@ -38,7 +38,7 @@ Each number was traced to the publisher's document, not to a search snippet. Whe
 | R | A rule, threshold or definition, not an estimate of emissions |
 | X | Removed or corrected because the source did not support the claim |
 
-The corpus review date is 2026-12-04. Sources published after that date are outside the scope of this check.
+The corpus review date is 2026-12-05. Sources published after that date are outside the scope of this check.
 
 ## 2. Corrections applied
 
@@ -191,14 +191,16 @@ The table above records the v0.2 verification pass. The table below records the 
 | Figure | Value | Locator | Status |
 |---|---|---|---|
 | UK grid electricity, generated | 0.13096 kgCO2e/kWh | DESNZ-2026, "UK electricity" worksheet | V |
-| UK grid electricity, consumed | 0.14396 kgCO2e/kWh | DESNZ-2026, "UK electricity" worksheet | V |
+| UK grid electricity, consumed | 0.14396 kgCO2e/kWh (generated + T&D; derived) | DESNZ-2026, "UK electricity" and "Transmission and distribution" worksheets (sum) | V |
 | UK transmission and distribution losses | 0.01299 kgCO2e/kWh | DESNZ-2026, "Transmission and distribution" worksheet | V |
 | Natural gas | 0.18231 kgCO2e/kWh (gross CV) | DESNZ-2026, "Fuels" worksheet | V |
-| Diesel | 2.58354 kgCO2e/litre | DESNZ-2026, "Fuels" worksheet | V |
-| Petrol | 2.075 kgCO2e/litre | DESNZ-2026, "Fuels" worksheet | V |
+| Diesel (average biofuel blend) | 2.58354 kgCO2e/litre | DESNZ-2026, "Fuels" worksheet | V |
+| Petrol (average biofuel blend) | 2.075 kgCO2e/litre | DESNZ-2026, "Fuels" worksheet | V |
 | Average diesel car | 0.17265 kgCO2e/km | DESNZ-2026, "Passenger vehicles" worksheet | V |
 | PCAF attribution factor | outstanding amount / company value; EVIC for listed companies | PCAF, Part A, "Attribution of emissions", p. 41 | R |
 | PCAF data quality score | five-point scale, 1 highest and 5 lowest | PCAF, Part A, Table 5.1-2, p. 46 | R |
+
+DESNZ 2026 also gives WTT factors of 0.03682 kgCO2e/kWh for UK electricity generation and 0.61101 kgCO2e/litre for diesel (average biofuel blend); Docs 07 and 20 use these values.
 
 ### 3.7 Data centres and AI
 
@@ -268,14 +270,16 @@ These numbers are invented to show the arithmetic. They are labelled "illustrati
 
 | Illustrative input | Where |
 |---|---|
-| 45 kgCO2e per router; EUR 0.18/kgCO2e per euro of services; 100,000 routers; EUR 20 million services | Doc 05 |
+| 45 kgCO2e per router; 0.18 kgCO2e per euro of services; 100,000 routers; EUR 20 million services | Doc 05 |
 | 12 tCO2e per macro site; 1.5 tCO2e per km of fibre; 0.28 tCO2e per m3 of concrete; 500 sites; 2,000 km; 8,000 m3 | Doc 06 |
-| 0.548 kgCO2e/litre WTT diesel and the other WTT values in the table | Doc 07 |
+| 1,000,000 kWh and 20,000 litres in the Category 3 example; the WTT and T&D factors are DESNZ 2026 | Doc 07 |
 | 8 W set-top box; 24 hours/day; 5-year life; 0.25 kgCO2e/kWh; 100,000 units | Doc 10 |
 | 2,000 PB; 260 GWh | Doc 12 |
 | 10,000 MWh; 0.40 kgCO2e/kWh grid; 6,000 MWh PPA; 0.55 kgCO2e/kWh residual mix | Doc 13 |
 | 0.17 kgCO2e/km average car in the worked example; 0.15 tCO2e/t waste; 0.5 tCO2e/t e-waste; 1.5% refrigerant leakage | Doc 20 |
-| All other round inputs in the calculation recipes | Doc 20 |
+| All other invented factors and round inputs in the calculation recipes | Doc 20 |
+
+The DESNZ 2026 factors in Doc 20 Recipes 1-3 are sourced, not illustrative; the table lists the remaining invented inputs.
 
 ### 4.4 Rules and thresholds (not estimates)
 

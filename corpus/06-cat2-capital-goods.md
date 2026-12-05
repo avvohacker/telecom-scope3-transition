@@ -6,7 +6,7 @@ scope3_categories: [2]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GHGP-S3, ITU-SUP57, GSMA-MNZ-2026, WORLD-BANK-GREENTEL]
-last_reviewed: 2026-12-03
+last_reviewed: 2026-12-05
 status: v0.6
 part: categories
 order: 2
@@ -93,7 +93,7 @@ An operator builds 500 macro sites and 2,000 km of fibre in a year.
 ```text
 Macro sites: 500 x 12 tCO2e per site        = 6,000 tCO2e
 Fibre:       2,000 km x 1.5 tCO2e per km    = 3,000 tCO2e
-Civil works: 8,000 m3 concrete x 0.28 tCO2e = 2,240 tCO2e
+Civil works: 8,000 m3 concrete x 0.28 tCO2e/m3 = 2,240 tCO2e
 Category 2 total                            = 11,240 tCO2e
 ```
 

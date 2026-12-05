@@ -3,7 +3,7 @@
   "schema_version": "1.2",
   "source": {
     "path": "corpus/reference/verification.md",
-    "sha256": "741bb297860929a26b5e89b7a1473f3c6fac9055194fdd87f71f117923adeee7"
+    "sha256": "dc0e99b6a65b9cee6adab86cf0e6b9141a7242499f707f8ff15d6153cb42237b"
   },
   "company_data_cards": {
     "path": "corpus/reference/company-data-cards.md",
@@ -15,7 +15,7 @@
   },
   "csv": {
     "path": "dist/tables.csv",
-    "sha256": "c4f2cc596cf04f2852b14d720a384315e4e843c7c07d5da885b26dcabda599f6",
+    "sha256": "b205aa0c5d43ccebc8f844f6a73c01e12394e72883caecb46b8dc7bebe3693a5",
     "row_count": 162
   },
   "table_count": 13,
@@ -2565,7 +2565,7 @@
           "row_number": 2,
           "company": "",
           "item": "UK grid electricity, consumed",
-          "value": "0.14396 kgCO2e/kWh",
+          "value": "0.14396 kgCO2e/kWh (generated + T&D; derived)",
           "reported_scope3": "",
           "scope3_tco2e": null,
           "scope3_share_pct": null,
@@ -2582,12 +2582,12 @@
           "source_year": "2026",
           "source_title": "Department for Energy Security and Net Zero (DESNZ), United Kingdom. *Greenhouse Gas Reporting: Conversion Factors 2026*, published 11 June 2026, updated 31 July 2026.",
           "source_url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026",
-          "locator": "DESNZ-2026, \"UK electricity\" worksheet",
+          "locator": "DESNZ-2026, \"UK electricity\" and \"Transmission and distribution\" worksheets (sum)",
           "note": "",
           "cells": {
             "Figure": "UK grid electricity, consumed",
-            "Value": "0.14396 kgCO2e/kWh",
-            "Locator": "DESNZ-2026, \"UK electricity\" worksheet",
+            "Value": "0.14396 kgCO2e/kWh (generated + T&D; derived)",
+            "Locator": "DESNZ-2026, \"UK electricity\" and \"Transmission and distribution\" worksheets (sum)",
             "Status": "V"
           }
         },
@@ -2663,7 +2663,7 @@
           "row_type": "verified_figure",
           "row_number": 5,
           "company": "",
-          "item": "Diesel",
+          "item": "Diesel (average biofuel blend)",
           "value": "2.58354 kgCO2e/litre",
           "reported_scope3": "",
           "scope3_tco2e": null,
@@ -2684,7 +2684,7 @@
           "locator": "DESNZ-2026, \"Fuels\" worksheet",
           "note": "",
           "cells": {
-            "Figure": "Diesel",
+            "Figure": "Diesel (average biofuel blend)",
             "Value": "2.58354 kgCO2e/litre",
             "Locator": "DESNZ-2026, \"Fuels\" worksheet",
             "Status": "V"
@@ -2696,7 +2696,7 @@
           "row_type": "verified_figure",
           "row_number": 6,
           "company": "",
-          "item": "Petrol",
+          "item": "Petrol (average biofuel blend)",
           "value": "2.075 kgCO2e/litre",
           "reported_scope3": "",
           "scope3_tco2e": null,
@@ -2717,7 +2717,7 @@
           "locator": "DESNZ-2026, \"Fuels\" worksheet",
           "note": "",
           "cells": {
-            "Figure": "Petrol",
+            "Figure": "Petrol (average biofuel blend)",
             "Value": "2.075 kgCO2e/litre",
             "Locator": "DESNZ-2026, \"Fuels\" worksheet",
             "Status": "V"
@@ -4022,8 +4022,8 @@
           "row_type": "illustrative_input",
           "row_number": 1,
           "company": "",
-          "item": "45 kgCO2e per router; EUR 0.18/kgCO2e per euro of services; 100,000 routers; EUR 20 million services",
-          "value": "45 kgCO2e per router; EUR 0.18/kgCO2e per euro of services; 100,000 routers; EUR 20 million services",
+          "item": "45 kgCO2e per router; 0.18 kgCO2e per euro of services; 100,000 routers; EUR 20 million services",
+          "value": "45 kgCO2e per router; 0.18 kgCO2e per euro of services; 100,000 routers; EUR 20 million services",
           "reported_scope3": "",
           "scope3_tco2e": null,
           "scope3_share_pct": null,
@@ -4043,7 +4043,7 @@
           "locator": "Doc 05",
           "note": "",
           "cells": {
-            "Illustrative input": "45 kgCO2e per router; EUR 0.18/kgCO2e per euro of services; 100,000 routers; EUR 20 million services",
+            "Illustrative input": "45 kgCO2e per router; 0.18 kgCO2e per euro of services; 100,000 routers; EUR 20 million services",
             "Where": "Doc 05"
           }
         },
@@ -4084,8 +4084,8 @@
           "row_type": "illustrative_input",
           "row_number": 3,
           "company": "",
-          "item": "0.548 kgCO2e/litre WTT diesel and the other WTT values in the table",
-          "value": "0.548 kgCO2e/litre WTT diesel and the other WTT values in the table",
+          "item": "1,000,000 kWh and 20,000 litres in the Category 3 example; the WTT and T&D factors are DESNZ 2026",
+          "value": "1,000,000 kWh and 20,000 litres in the Category 3 example; the WTT and T&D factors are DESNZ 2026",
           "reported_scope3": "",
           "scope3_tco2e": null,
           "scope3_share_pct": null,
@@ -4105,7 +4105,7 @@
           "locator": "Doc 07",
           "note": "",
           "cells": {
-            "Illustrative input": "0.548 kgCO2e/litre WTT diesel and the other WTT values in the table",
+            "Illustrative input": "1,000,000 kWh and 20,000 litres in the Category 3 example; the WTT and T&D factors are DESNZ 2026",
             "Where": "Doc 07"
           }
         },
@@ -4239,8 +4239,8 @@
           "row_type": "illustrative_input",
           "row_number": 8,
           "company": "",
-          "item": "All other round inputs in the calculation recipes",
-          "value": "All other round inputs in the calculation recipes",
+          "item": "All other invented factors and round inputs in the calculation recipes",
+          "value": "All other invented factors and round inputs in the calculation recipes",
           "reported_scope3": "",
           "scope3_tco2e": null,
           "scope3_share_pct": null,
@@ -4260,7 +4260,7 @@
           "locator": "Doc 20",
           "note": "",
           "cells": {
-            "Illustrative input": "All other round inputs in the calculation recipes",
+            "Illustrative input": "All other invented factors and round inputs in the calculation recipes",
             "Where": "Doc 20"
           }
         }

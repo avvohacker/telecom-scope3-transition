@@ -6,7 +6,7 @@ scope3_categories: [3]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: [activity-based, supplier-specific]
 key_sources: [GHGP-S2, GHGP-S3, ITU-SUP57, DESNZ-2026, IEA]
-last_reviewed: 2026-12-03
+last_reviewed: 2026-12-05
 status: v0.6
 part: categories
 order: 3
@@ -50,18 +50,18 @@ WTT emissions (kgCO2e) = activity (litres or kWh) x WTT factor
 T&D losses (kgCO2e)    = electricity consumed (kWh) x loss factor
 ```
 
-## Worked example (illustrative, UK factors)
+## Worked example (illustrative quantities, UK 2026 factors)
 
 A site consumes 1,000,000 kWh of grid electricity and 20,000 litres of diesel in backup generators.
 
 ```text
-Electricity WTT: 1,000,000 kWh x 0.0311 kgCO2e/kWh = 31,100 kgCO2e
+Electricity WTT: 1,000,000 kWh x 0.03682 kgCO2e/kWh = 36,820 kgCO2e
 T&D losses:      1,000,000 kWh x 0.01299 kgCO2e/kWh = 12,990 kgCO2e
-Diesel WTT:      20,000 L x 0.548 kgCO2e/L          = 10,960 kgCO2e
-Category 3 total                                    = 55,050 kgCO2e = 55.1 tCO2e
+Diesel WTT:      20,000 L x 0.61101 kgCO2e/L        = 12,220.2 kgCO2e
+Category 3 total                                    = 62,030.2 kgCO2e = 62.0 tCO2e
 ```
 
-The WTT factors above are illustrative; use the current DESNZ, IEA or national set for the reporting year. `[DESNZ-2026, "WTT- fuels"]` `[IEA, Emissions Factors 2025]`
+The WTT and T&D factors above are the UK 2026 DESNZ values; the activity quantities are illustrative. Use the current DESNZ, IEA or national set for the reporting year. `[DESNZ-2026, "WTT- fuels", "WTT- UK electricity" and "Transmission and distribution" worksheets]` `[IEA, Emissions Factors 2025]`
 
 ## Interaction with Scope 2 methods
 
