@@ -75,6 +75,21 @@ def parse_percent(cell: str) -> tuple[Decimal, int]:
     return value, decimal_places(value)
 
 
+def parse_percentages(cell: str) -> list[tuple[Decimal, int]]:
+    values = []
+    for match in PERCENT_RE.finditer(cell):
+        value = Decimal(match.group(1))
+        values.append((value, decimal_places(value)))
+    if not values:
+        raise ValueError(f"no percentage in table cell: {cell!r}")
+    return values
+
+
+def parse_number_with_places(cell: str) -> tuple[Decimal, int]:
+    value = parse_number(cell)
+    return value, decimal_places(value)
+
+
 def parse_year_rows(section: str) -> list[dict[str, Decimal | int]]:
     rows = []
     for line in section.splitlines():
@@ -97,12 +112,12 @@ def parse_year_rows(section: str) -> list[dict[str, Decimal | int]]:
     return rows
 
 
-def parse_comparison_table(section: str) -> dict[str, dict[str, str]]:
+def parse_markdown_table(
+    section: str, header_prefix: str
+) -> dict[str, dict[str, str]]:
     lines = section.splitlines()
     header_index = next(
-        index
-        for index, line in enumerate(lines)
-        if line.startswith("| Company | Year | Scope 3 (Mt)")
+        index for index, line in enumerate(lines) if line.startswith(header_prefix)
     )
     header = split_row(lines[header_index])
     table: dict[str, dict[str, str]] = {}
@@ -113,9 +128,37 @@ def parse_comparison_table(section: str) -> dict[str, dict[str, str]]:
         if all(re.fullmatch(r":?-+:?", cell) for cell in cells):
             continue
         if len(cells) != len(header):
-            raise ValueError(f"malformed comparison row: {line!r}")
+            raise ValueError(f"malformed table row: {line!r}")
         table[cells[0]] = dict(zip(header, cells))
     return table
+
+
+def parse_comparison_table(section: str) -> dict[str, dict[str, str]]:
+    return parse_markdown_table(section, "| Company | Year | Scope 3 (Mt)")
+
+
+def parse_summary_table(section: str) -> dict[str, dict[str, str]]:
+    return parse_markdown_table(
+        section, "| Company | Reporting year | Scope 3"
+    )
+
+
+def scope3_to_mt_factor(section: str) -> Decimal:
+    for line in section.splitlines():
+        if not line.startswith("|"):
+            continue
+        cells = split_row(line)
+        if (
+            len(cells) < 2
+            or cells[0] not in {"Year", "Fiscal year"}
+            or not cells[1].startswith("Scope 3 (")
+        ):
+            continue
+        if "MtCO2e" in cells[1]:
+            return Decimal(1)
+        if "tCO2e" in cells[1]:
+            return Decimal("0.000001")
+    raise ValueError("company table has no Scope 3 unit header")
 
 
 def parse_prose_shares(section: str) -> dict[str, tuple[Decimal, int]]:
@@ -174,8 +217,11 @@ class CompanyCardArithmeticTest(unittest.TestCase):
         cls.sections = sections
         cls.fixture = json.loads(SOURCES.read_text(encoding="utf-8"))
         cls.companies = cls.fixture["companies"]
-        cls.comparison = parse_comparison_table(sections["Comparison with the GSMA shares"])
+        cls.comparison = parse_comparison_table(
+            sections["Comparison with the GSMA shares"]
+        )
         cls.comparison_companies = set(cls.comparison) - {"GSMA aggregate"}
+        cls.summary = parse_summary_table(sections["Summary"])
 
     def test_scope3_share_matches_every_company_year(self) -> None:
         checked = 0
@@ -207,6 +253,108 @@ class CompanyCardArithmeticTest(unittest.TestCase):
                 )
                 checked += 1
         self.assertEqual(checked, 33, "expected 33 company-year rows")
+
+    def test_summary_and_comparison_scope3_values(self) -> None:
+        self.assertEqual(
+            set(self.summary),
+            set(self.companies),
+            "the summary table and the source fixture must cover the same companies",
+        )
+        for company_name, company in self.companies.items():
+            year = company["year"]
+            section = self.sections[company_name]
+            year_rows = {row["year"]: row for row in parse_year_rows(section)}
+            card_year = year_rows[year]
+            summary_row = self.summary[company_name]
+            comparison_row = self.comparison[company_name]
+
+            self.assertEqual(summary_row["Reporting year"], year)
+            self.assertEqual(comparison_row["Year"], year)
+
+            factor = scope3_to_mt_factor(section)
+            summary_scope3, summary_scope3_places = parse_number_with_places(
+                summary_row["Scope 3"]
+            )
+            summary_scope1_2, summary_scope1_2_places = parse_number_with_places(
+                summary_row["Scope 1+2"]
+            )
+            comparison_scope3, comparison_scope3_places = parse_number_with_places(
+                comparison_row["Scope 3 (Mt)"]
+            )
+            summary_share, summary_share_places = parse_percent(
+                summary_row["Scope 3 share"]
+            )
+            comparison_shares = parse_percentages(
+                comparison_row["Scope 3 share*"]
+            )
+
+            self.assertEqual(
+                summary_scope3,
+                quantize(card_year["scope3"] * factor, summary_scope3_places),
+                f"{company_name}: summary Scope 3 does not match the company table",
+            )
+            self.assertEqual(
+                summary_scope1_2,
+                quantize(card_year["scope1_2"] * factor, summary_scope1_2_places),
+                f"{company_name}: summary Scope 1+2 does not match the company table",
+            )
+            self.assertEqual(
+                comparison_scope3,
+                quantize(card_year["scope3"] * factor, comparison_scope3_places),
+                f"{company_name}: comparison Scope 3 does not match the company table",
+            )
+            self.assertEqual(
+                summary_scope3,
+                comparison_scope3,
+                f"{company_name}: summary and comparison Scope 3 values differ",
+            )
+
+            calculated_share = (
+                Decimal(100)
+                * card_year["scope3"]
+                / (card_year["scope3"] + card_year["scope1_2"])
+            )
+            self.assertEqual(
+                summary_share,
+                quantize(calculated_share, summary_share_places),
+                f"{company_name}: summary Scope 3 share does not match the company table",
+            )
+            self.assertEqual(
+                comparison_shares[0][0],
+                quantize(calculated_share, comparison_shares[0][1]),
+                f"{company_name}: comparison Scope 3 share does not match the company table",
+            )
+            self.assertEqual(
+                summary_share,
+                comparison_shares[0][0],
+                f"{company_name}: summary and comparison Scope 3 shares differ",
+            )
+
+            if len(comparison_shares) == 2:
+                self.assertIn(
+                    "market_scope1_2_tco2e",
+                    company,
+                    f"{company_name}: market-based share has no source Scope 1+2 value",
+                )
+                market_scope1_2 = Decimal(company["market_scope1_2_tco2e"])
+                market_share = (
+                    Decimal(100)
+                    * card_year["scope3"]
+                    / (card_year["scope3"] + market_scope1_2)
+                )
+                self.assertEqual(
+                    comparison_shares[1][0],
+                    quantize(market_share, comparison_shares[1][1]),
+                    f"{company_name}: market-based Scope 3 share does not match "
+                    "the source Scope 1+2 value",
+                )
+            else:
+                self.assertNotIn(
+                    "market_scope1_2_tco2e",
+                    company,
+                    f"{company_name}: fixture has a market Scope 1+2 value but "
+                    "the comparison table has no market-based share",
+                )
 
     def test_category_shares_match_source_values(self) -> None:
         self.assertEqual(
