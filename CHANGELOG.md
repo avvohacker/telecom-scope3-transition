@@ -6,7 +6,7 @@ All notable changes to the telecom Scope 3 transition corpus are recorded in thi
 
 ### Added
 
-- A separate `v0.6` snapshot with the refreshed exports: 333 retrieval chunks and 29 corrections. The `v0.5` snapshot and its checksums remain in place.
+- A separate `v0.6` snapshot with the refreshed exports: 334 retrieval chunks and 29 corrections. The `v0.5` snapshot and its checksums remain in place.
 - `tools/validate_corpus_exports.py`, which validates the four corpus exports against `dist/corpus.schema.json` and checks their cross-export counts, and a matching step in the Pages workflow.
 - `tools/check_site_structure.py`, which checks local links and fragments, JSON-LD syntax and duplicate or empty HTML IDs in every page under `docs/`, and a matching step in the Pages workflow.
 - CSS-only visual summaries for the Scope 3 split, concentration thresholds, corrections by pass, company shares, renewable procurement, network energy, data-centre demand, the corpus map and the estimate status scale.

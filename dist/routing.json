@@ -1084,10 +1084,10 @@
         "CSRD-2026-470"
       ],
       "last_reviewed": "2026-12-04",
-      "chunks": 11,
-      "words": 3285,
-      "tokens_est": 4369,
-      "sha256": "f68f2f68dce9e78c18846c359a22ac22aa7cb636ccb1d6b77b28f66124a55282"
+      "chunks": 12,
+      "words": 4391,
+      "tokens_est": 5840,
+      "sha256": "0f7cf8f226371e9ba1685207f8faeee8017c915d7fb0e4ac001ee1d3c0c8a77c"
     },
     {
       "id": "S3-TEL-24",
