@@ -6,7 +6,7 @@ scope3_categories: [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15]
 telecom_segments: [mobile network operator, fixed network operator, converged operator, tower company, data centre operator]
 methods: [supplier-specific, average-data, spend-based, hybrid]
 key_sources: [GSMA-MNZ-2026, DT-AR-2024, DT-AR-2025, VODAFONE-AR-2025, VODAFONE-ESG-2025, TELEFONICA-AR-2023, TELEFONICA-AR-2025, TELEFONICA-AENOR-2025, ORANGE-URD-2025, BT-AR-2025, BT-AR-2026, BT-ESG-2025, BT-CRP-2025, BT-SCOPE3-2025, BT-METHOD-2025, TIM-SR-2023, TIM-AR-2024, TIM-AR-2025, TIM-CTP-2026, ESRS-2026-1563, ATT-2025, ATT-GHG-2025, VERIZON-2024, VERIZON-2025, VERIZON-EMISSIONS, TMOBILE-2025, TMOBILE-CRR-2025, CELLNEX-2024, CELLNEX-2025, EQUINIX-2025, EQUINIX-REPORT-2025]
-last_reviewed: 2026-12-04
+last_reviewed: 2026-12-05
 status: v0.6
 part: reference
 order: 4
@@ -20,14 +20,14 @@ These eleven cards put the sector shares in this corpus beside the reported inve
 
 ## Scope and comparability
 
-The cards use the latest official report that provides a reported three-year series at the corpus review date, 2026-12-04. The year labels and category coverage are not interchangeable:
+The cards use the latest official report that provides a reported three-year series at the corpus review date, 2026-12-05. The year labels and category coverage are not interchangeable:
 
 - Deutsche Telekom, Telefónica, Orange, TIM, AT&T, Verizon, T-Mobile US, Cellnex and Equinix report calendar years 2023, 2024 and 2025.
 - Vodafone and BT Group report fiscal years ending 31 March. Their "FY25" is the year from 1 April 2024 to 31 March 2025, not calendar 2025.
 - A company may restate prior years after a divestment, a methodology change or an update to emission factors. Where a later report restates a year, the card uses the latest restated figure and says so. Cellnex is a partial exception: 2024 is the 2025-report restatement, while 2023 is still the 2024-report value, so its three rows are not a like-for-like series.
 - AT&T publishes the exact 2023-2025 figures in its Corporate Responsibility KPIs table; the PDF update prints the same series at million precision. Equinix publishes its data summary rounded to the nearest 100 tCO2e. Those precisions are stated in the cards.
 - Three further Scope 3 totals differ from the sum of their rounded category rows by one tonne: Deutsche Telekom 2024, Telefónica 2024 and Orange 2024. The table keeps the printed total. The T-Mobile US 2023 and AT&T 2025 cards record the other one-tonne differences.
-- The absolute values are reported by the company. Scope 3 shares and category percentages are arithmetic on those reported values (status D); they are not independent measurements.
+- The absolute values are reported by the company. Scope 3 shares and category percentages are arithmetic on those reported values (status D), as is a total marked (D); they are not independent measurements.
 - The GSMA comparison uses the aggregate in this corpus: 115 MtCO2e operational emissions and 310 MtCO2e Scope 3 for 2024, a 27%/73% split, and approximate category shares. It is a sector aggregate of 116 operators covering 85% of mobile connections, not a same-year peer group for these eleven companies. The comparison is structural, not a like-for-like benchmark.
 
 Perimeters also differ in ways that no percentage can remove: consolidation approach (financial control, operational control or the consolidated Group), business model (mobile, fixed, tower or data centre), treatment of joint ventures and associates, treatment of leased assets and customer premises equipment, the set of Scope 3 categories included, and whether Scope 2 is market-based or location-based. The method labels below are therefore part of the result, not background.
@@ -60,7 +60,7 @@ The shares are not a ranking of climate performance. A high Scope 3 share can re
 | Orange | −45% Scopes 1–3 by 2030; −90% by 2040 | 2020 | 2030 / 2040 | 10 categories (1–7, 9, 11, 13) | 2025 Scope 3 4.055 MtCO2e; total −24.5%; Scope 3 −16.4% vs 2018 | [ORANGE-URD-2025, pp. 381-382] |
 | BT Group | −42% supply-chain Scope 3 by end FY31; net zero value chain by end FY41 | FY17 | FY31 / FY41 | Supply-chain categories 1–8; value-chain target covers 11 reported categories | FY25 Scope 3 2.854 MtCO2e; supply chain −25% and net Scope 3 −30% vs FY17 | [BT-AR-2025, pp. 33-34, 71] |
 | TIM | Net zero by 2050; −83% Scope 1+2 by 2030; −15% Scope 3 by 2030 and −55% by 2040 | 2024 | 2030 / 2040 / 2050 | 13 categories (8, 10 excluded); target covers total reported Scope 3 | 2025 Scope 3 2.193 MtCO2e (slightly up vs 2024) and total 2.224 MtCO2e; −3.4% total vs 2024 plan base (D) | [TIM-CTP-2026, pp. 5-6, 16] |
-| AT&T | −63% Scope 1+2 by 2030; carbon neutral Scope 1+2 by 2035 | 2015 | 2030 / 2035 | No Scope 3 target; 10 categories in the inventory | 2025 Scope 1+2 −57%; Scope 3 7.832 MtCO2e | [ATT-2025, p. 6] |
+| AT&T | −63% Scope 1+2 by 2030; carbon neutral Scope 1+2 by 2035 | 2015 | 2030 / 2035 | No Scope 3 target; 11 categories in the inventory (10 reported lines) | 2025 Scope 1+2 −57%; Scope 3 7.832 MtCO2e | [ATT-2025, p. 6] |
 | Verizon | −40% Scope 3 by 2035; −53% Scope 1+2 by 2030; net zero operations by 2035 | 2019 | 2030 / 2035 | Categories 1–7, 9, 11, 12; Category 15 not calculated | 2025 Scope 3 11.999 MtCO2e; −34% vs 2019; Scope 1+2 −73% | [VERIZON-2025, p. 3]; [VERIZON-EMISSIONS, "Emissions reduction and sourcing targets and progress"] |
 | T-Mobile US | Net zero by 2040; −55% Scopes 1–3 by 2030; −90% by 2040 | 2020 | 2030 / 2040 | Reported categories 1–7, 9, 11, 12, 15; target covers total Scope 1–3 | 2025 total Scopes 1–3 −50%; Scope 3 4.991 MtCO2e | [TMOBILE-2025, p. 3]; [TMOBILE-CRR-2025, p. 41] |
 | Cellnex | Net zero by 2050; −90% Scope 3 by 2050; −70% Scope 1+2 by 2030 | 2020 | 2030 / 2050 | 8 categories (1, 2, 3, 6, 7, 8, 13, 15) | 2025 Scope 3 0.603 MtCO2e; −51% vs 2020; procurement (3.1+3.2) −38% | [CELLNEX-2025, pp. 84-85, 88, 101] |
@@ -116,9 +116,9 @@ The matrix has to be read with the perimeters in the company sections. `R` for C
 
 | Fiscal year | Scope 3 (MtCO2e) | Scope 1+2 market (MtCO2e) | Total market (MtCO2e) | Scope 3 share | Locator |
 |---|---:|---:|---:|---:|---|
-| FY23 | 8.21 | 0.92 | 9.13 | 89.9% | [VODAFONE-AR-2025, p. 7] |
-| FY24 | 7.17 | 0.69 | 7.86 | 91.2% | [VODAFONE-AR-2025, p. 7] |
-| FY25 | 6.61 | 0.27 | 6.88 | 96.1% | [VODAFONE-AR-2025, p. 7] |
+| FY23 | 8.21 | 0.92 | 9.13 (D) | 89.9% | [VODAFONE-AR-2025, p. 7] |
+| FY24 | 7.17 | 0.69 | 7.86 (D) | 91.2% | [VODAFONE-AR-2025, p. 7] |
+| FY25 | 6.61 | 0.27 | 6.88 (D) | 96.1% | [VODAFONE-AR-2025, p. 7] |
 
 **Perimeter.** Continuing operations, on a fiscal year ending 31 March. Vodafone Spain and Vodafone Italy are treated as discontinued operations and excluded from the continuing-operations series. The annual report notes that prior periods were restated for the new shape of the Group and for the Scope 3 methodology. [VODAFONE-AR-2025, pp. 7, 36]
 
@@ -178,7 +178,7 @@ The matrix has to be read with the perimeters in the company sections. `R` for C
 
 **Method.** GHG Protocol Corporate Standard and Corporate Value Chain Standard. Scope 2 is dual-reported; BT's headline and target use the location-based method, which is why the table uses location-based Scope 1+2. Category 1 and 2 are primarily spend-based EEIO estimates refined with supplier CDP data and product life-cycle assessments; the other categories use process or hybrid methods. [BT-AR-2025, p. 71; BT-SCOPE3-2025, pp. 2-5]
 
-**Source and page.** The three-year table is [BT-AR-2025, p. 71]; the FY25 total is printed at [BT-AR-2025, p. 71] and the category table is [BT-CRP-2025, pp. 7-8]. BT says Scope 3 is 81% of its end-to-end footprint. [BT-SCOPE3-2025, p. 2]
+**Source and page.** The three-year table is [BT-AR-2025, p. 71]; the FY25 total is printed in Table 5 at [BT-AR-2025, p. 70] and the category table is [BT-CRP-2025, pp. 7-8]. BT says Scope 3 is 81% of its end-to-end footprint. [BT-SCOPE3-2025, p. 2]
 
 **GSMA comparison.** Scope 3 is 81.5% of the location-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14]. The GSMA figure uses market-based Scope 2, so BT's like-for-like market-based share is 85.3% (D): 2,853,536 / (2,853,536 + 489,938) [BT-ESG-2025, p. 10]. Category 1 is 65.3% and Category 2 is 7.9%, so Category 1+2 is 73.2%, against the GSMA's approximate 52% [GSMA-MNZ-2026, p. 33]. Category 11 is 7.3% and Category 13 is 7.7%. Category 15 is zero in the reported set. BT's Category 2 share is unusually low and its Category 1 share unusually high; much upstream transport is counted inside Category 1 rather than Category 4.
 
@@ -226,9 +226,9 @@ TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalon
 
 | Year | Scope 3 (tCO2e) | Scope 1+2 market (tCO2e) | Total market (tCO2e) | Scope 3 share | Locator |
 |---|---:|---:|---:|---:|---|
-| 2023 | 15,124,184 | 2,464,848 | 17,589,032 | 85.99% | [VERIZON-2024, p. 18] |
-| 2024 | 13,743,238 | 1,724,394 | 15,467,632 | 88.85% | [VERIZON-2024, p. 18] |
-| 2025 | 11,999,234 | 1,162,229 | 13,161,463 | 91.17% | [VERIZON-2025, p. 1] |
+| 2023 | 15,124,184 | 2,464,848 | 17,589,032 (D) | 85.99% | [VERIZON-2024, p. 18] |
+| 2024 | 13,743,238 | 1,724,394 | 15,467,632 (D) | 88.85% | [VERIZON-2024, p. 18] |
+| 2025 | 11,999,234 | 1,162,229 | 13,161,463 (D) | 91.17% | [VERIZON-2025, p. 1] |
 
 **Perimeter.** Verizon Communications Inc., consolidated, on a calendar year. The 2025 inventory excludes Frontier Communications Parent, Inc., acquired in January 2026. Scope 3 covers Categories 1-7, 9, 11 and 12; Categories 8, 10, 13 and 14 are not applicable and Category 15 is not calculated. [VERIZON-2025, pp. 1, 3; VERIZON-2024, p. 18]
 

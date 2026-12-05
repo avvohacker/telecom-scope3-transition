@@ -7,7 +7,7 @@
   },
   "company_data_cards": {
     "path": "corpus/reference/company-data-cards.md",
-    "sha256": "d58afa6ef65f6b11167d0ab1a159e53a8bc9e37db17bba0d9fb9a3966d9eb0d6"
+    "sha256": "3c9a048bbcdaa6c2b251b4c9dd8450d2510e3263953ebb7e3db702c154d0b1e5"
   },
   "bibliography": {
     "path": "corpus/reference/bibliography.md",
@@ -15,7 +15,7 @@
   },
   "csv": {
     "path": "dist/tables.csv",
-    "sha256": "b205aa0c5d43ccebc8f844f6a73c01e12394e72883caecb46b8dc7bebe3693a5",
+    "sha256": "da198740c5c68bc0aa65742367a09ab8dac3ce39526cbc4b6f1f491022fa74f5",
     "row_count": 162
   },
   "table_count": 13,
@@ -4729,7 +4729,7 @@
             "Fiscal year": "FY23",
             "Scope 3 (MtCO2e)": "8.21",
             "Scope 1+2 market (MtCO2e)": "0.92",
-            "Total market (MtCO2e)": "9.13",
+            "Total market (MtCO2e)": "9.13 (D)",
             "Scope 3 share": "89.9%",
             "Locator": "[VODAFONE-AR-2025, p. 7]"
           }
@@ -4764,7 +4764,7 @@
             "Fiscal year": "FY24",
             "Scope 3 (MtCO2e)": "7.17",
             "Scope 1+2 market (MtCO2e)": "0.69",
-            "Total market (MtCO2e)": "7.86",
+            "Total market (MtCO2e)": "7.86 (D)",
             "Scope 3 share": "91.2%",
             "Locator": "[VODAFONE-AR-2025, p. 7]"
           }
@@ -4799,7 +4799,7 @@
             "Fiscal year": "FY25",
             "Scope 3 (MtCO2e)": "6.61",
             "Scope 1+2 market (MtCO2e)": "0.27",
-            "Total market (MtCO2e)": "6.88",
+            "Total market (MtCO2e)": "6.88 (D)",
             "Scope 3 share": "96.1%",
             "Locator": "[VODAFONE-AR-2025, p. 7]"
           }
@@ -5359,7 +5359,7 @@
             "Year": "2023",
             "Scope 3 (tCO2e)": "15,124,184",
             "Scope 1+2 market (tCO2e)": "2,464,848",
-            "Total market (tCO2e)": "17,589,032",
+            "Total market (tCO2e)": "17,589,032 (D)",
             "Scope 3 share": "85.99%",
             "Locator": "[VERIZON-2024, p. 18]"
           }
@@ -5394,7 +5394,7 @@
             "Year": "2024",
             "Scope 3 (tCO2e)": "13,743,238",
             "Scope 1+2 market (tCO2e)": "1,724,394",
-            "Total market (tCO2e)": "15,467,632",
+            "Total market (tCO2e)": "15,467,632 (D)",
             "Scope 3 share": "88.85%",
             "Locator": "[VERIZON-2024, p. 18]"
           }
@@ -5429,7 +5429,7 @@
             "Year": "2025",
             "Scope 3 (tCO2e)": "11,999,234",
             "Scope 1+2 market (tCO2e)": "1,162,229",
-            "Total market (tCO2e)": "13,161,463",
+            "Total market (tCO2e)": "13,161,463 (D)",
             "Scope 3 share": "91.17%",
             "Locator": "[VERIZON-2025, p. 1]"
           }

@@ -1285,11 +1285,11 @@
         "EQUINIX-2025",
         "EQUINIX-REPORT-2025"
       ],
-      "last_reviewed": "2026-12-04",
+      "last_reviewed": "2026-12-05",
       "chunks": 17,
-      "words": 8115,
-      "tokens_est": 10794,
-      "sha256": "d58afa6ef65f6b11167d0ab1a159e53a8bc9e37db17bba0d9fb9a3966d9eb0d6"
+      "words": 8133,
+      "tokens_est": 10818,
+      "sha256": "3c9a048bbcdaa6c2b251b4c9dd8450d2510e3263953ebb7e3db702c154d0b1e5"
     }
   ]
 }
