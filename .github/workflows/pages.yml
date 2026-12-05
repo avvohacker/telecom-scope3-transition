@@ -3,15 +3,16 @@ name: Validate and deploy site to GitHub Pages
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
+# Keep a pull-request run from cancelling a deployment of main.
 concurrency:
-  group: pages
+  group: pages-${{ github.event_name }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -42,12 +43,6 @@ jobs:
       - name: Check site links, JSON-LD and duplicate IDs
         run: python3 tools/check_site_structure.py
 
-      - name: Test the site structure check
-        run: python3 -m unittest discover -s tests -p 'test_*.py'
-
-      - name: Test search source URLs
-        run: node --test tests/test_search_source_url.js
-
       - name: Check the versioned site exports
         run: |
           python3 tools/check_site_exports.py
@@ -58,8 +53,36 @@ jobs:
           cmp dist/corpus.md docs/llms-full.txt
           sha256sum -c "docs/dist/$version/checksums.sha256"
 
+  test-python:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Run the Python test suite
+        run: python3 -m unittest discover -s tests -p 'test_*.py'
+
+  test-node:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Run the Node test suite
+        run: node --test tests/*.js
+
   deploy:
-    needs: validate
+    needs: [validate, test-python, test-node]
+    if: github.event_name != 'pull_request'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
