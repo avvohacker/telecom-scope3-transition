@@ -55,7 +55,7 @@ For GitHub Pages, set **Settings → Pages → Source** to **Deploy from a branc
 | [ESRS E1-1 transition plan](corpus/23-esrs-e1-1-transition-plan.md) | Transition plan disclosure: ambition, levers, capex, governance, locked-in emissions and progress | 1-3, 11, 15 |
 | [Data centres and AI demand](corpus/24-data-centres-ai-demand.md) | Scope 3 boundary, PUE, embodied emissions, cloud allocation and AI reporting | 1-3, 11 |
 | [Glossary](corpus/reference/glossary.md) | Terms and acronyms | - |
-| [Bibliography](corpus/reference/bibliography.md) | All 77 cited sources with identifiers and links | - |
+| [Bibliography](corpus/reference/bibliography.md) | All 80 cited sources with identifiers and links | - |
 | [Verification register](corpus/reference/verification.md) | Corrections, verified figures and the estimate inventory | - |
 | [Company data cards](corpus/reference/company-data-cards.md) | Deutsche Telekom, Vodafone, Telefónica, Orange, BT, TIM, AT&T, Verizon, T-Mobile US, Cellnex and Equinix: Scope 3 2023-2025, perimeter, method, sources and GSMA comparison | All |
 
@@ -67,7 +67,7 @@ Version 0.6 checks the corpus's quantitative claims against primary sources and 
 - the verified figures, with the locator used in the text;
 - the numbers that remain modelled, derived, illustrative or rule-based, and why.
 
-Every citation now carries a page, section, table, box or criterion locator. The build script rejects a citation that has only a key. The bibliography contains 77 entries, and every entry is cited in the corpus.
+Every citation now carries a page, section, table, box or criterion locator. The build script rejects a citation that has only a key. The bibliography contains 80 entries, and every entry is cited in the corpus.
 
 ## How to use this corpus with an LLM
 

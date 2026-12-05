@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "corpus_version": "0.6",
-  "generated_at": "2026-12-04T20:09:22+00:00",
+  "generated_at": "2026-12-05T10:53:58+00:00",
   "canonical_url": "https://avvohacker.github.io/telecom-scope3-transition/",
   "license": "All rights reserved.",
   "document_count": 28,
   "indexed_document_count": 28,
   "markdown_file_count": 29,
   "chunk_count": 333,
-  "bibliography_keys": 77,
+  "bibliography_keys": 80,
   "documents": [
     {
       "id": "S3-TEL-00",
@@ -1201,7 +1201,7 @@
       "chunks": 23,
       "words": 5520,
       "tokens_est": 7341,
-      "sha256": "7a9efdaae515fde5b68688a73b254b3aeea9edd92787a17b613dfe13da9f19d8"
+      "sha256": "2da3e1d54daa01e544e341c1e26553a80e8c219a29221dba30f9a5752e45517b"
     },
     {
       "id": "S3-TEL-REF-04",
@@ -1267,12 +1267,15 @@
         "TIM-SR-2023",
         "TIM-AR-2024",
         "TIM-AR-2025",
+        "TIM-CTP-2026",
         "ESRS-2026-1563",
         "ATT-2025",
         "ATT-GHG-2025",
         "VERIZON-2024",
         "VERIZON-2025",
+        "VERIZON-EMISSIONS",
         "TMOBILE-2025",
+        "TMOBILE-CRR-2025",
         "CELLNEX-2024",
         "CELLNEX-2025",
         "EQUINIX-2025",
@@ -1280,9 +1283,9 @@
       ],
       "last_reviewed": "2026-12-04",
       "chunks": 17,
-      "words": 7919,
-      "tokens_est": 10532,
-      "sha256": "4e4a08f4d2e72eb2f9eaaa8448eb93a5cdaa9a8222194f19ebfb6411b521e317"
+      "words": 8005,
+      "tokens_est": 10647,
+      "sha256": "6c212a98871855d2646737b52da38bc296b396e1652feec1158efd3d12c3b69c"
     }
   ],
   "auxiliary": [

@@ -16,7 +16,7 @@ questions: ["Which sources support a claim?", "Where can I find a source?", "How
 
 # Bibliography
 
-Every citation key used in the corpus resolves to an entry below. The bibliography has 77 entries, all cited in the corpus. Access date is 2026-12-04 unless stated. Prefer the publisher's landing page over a file link, because file links change.
+Every citation key used in the corpus resolves to an entry below. The bibliography has 80 entries, all cited in the corpus. Access date is 2026-12-04 unless stated. Prefer the publisher's landing page over a file link, because file links change.
 
 ## Standards and protocol guidance
 
@@ -294,6 +294,13 @@ Published: 2026.
 TIM S.p.A. *Annual Report 2025*, including the Sustainability Reporting under Italian Legislative Decree 125/24, approved 11 March 2026. Restates 2024 to 13 categories and reports 2025 on the same category set, excluding categories 8 and 10.
 <https://www.gruppotim.it/content/dam/gt/investitori/doc---report-finanziari/2025/Annual%20report%202025.pdf>
 
+### TIM-CTP-2026
+
+Published: 2026.
+
+TIM S.p.A. *Il Piano di Transizione Climatica del Gruppo TIM* (Climate Transition Plan), July 2026; accessed 2026-12-05. Target chart on p. 6: net zero by 2050, −83% Scope 1+2 by 2030, −15% Scope 3 by 2030 and −55% by 2040, all against a 2024 base. The 2025 plan-perimeter inventory is on p. 5 and the 2024 base total on p. 16; the plan excludes the Sparkle Group.
+<https://www.gruppotim.it/content/dam/gt/sostenibilit%C3%A0/piano-di-transizione-climatica/Piano%20di%20Transizione%20Climatica%20Gruppo%20TIM%202026.pdf>
+
 ### ATT-2025
 
 Published: 2026.
@@ -323,12 +330,26 @@ Published: 2026.
 Ernst & Young LLP. *Independent Accountants' Review Report: Verizon Communications Inc.*, 23 June 2026. Appendix A, schedule of select environmental metrics, p. 1 of 16; Scope 3 category schedule, p. 3 of 16.
 <https://www.verizon.com/about/sites/default/files/Verizon-EY-independent-Accountants-Report-2025.pdf>
 
+### VERIZON-EMISSIONS
+
+Published: 2026.
+
+Verizon Communications Inc. *Verizon Emissions Reporting*, accessed 2026-12-05. Enterprise-wide targets: net-zero operational emissions by 2035, a 53% Scope 1+2 reduction by 2030 and a 40% Scope 3 reduction by 2035, all against a 2019 baseline; 2025 progress is reported on the same page.
+<https://www.verizon.com/about/investors/verizon-emissions-and-energy-data>
+
 ### TMOBILE-2025
 
 Published: 2026.
 
 T-Mobile US, Inc. *2025 Corporate Responsibility Data Tables*, 2026. Environmental table on p. 3 of 5; recast and renewable-procurement notes on the same page. The publisher's PDF returns HTTP 403 to automated clients; the table was read from the publisher's PDF text.
 <https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-corporate-responsibility-data-tables.pdf>
+
+### TMOBILE-CRR-2025
+
+Published: 2026.
+
+T-Mobile US, Inc. *2025 Corporate Responsibility Report*, 2026; accessed 2026-12-05. Climate and net-zero section, p. 41: near-term target to reduce absolute Scope 1, 2 and 3 emissions by 55% by 2030 and net-zero by 2040, from a 2020 base year. The publisher's PDF returns HTTP 403 to automated clients; the target text was read from the publisher's PDF.
+<https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/T-Mobile_2025_Corporate_Responsibility_Report.pdf>
 
 ### CELLNEX-2024
 
