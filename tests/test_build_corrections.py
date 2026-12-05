@@ -58,7 +58,7 @@ class CorrectionVersionTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "malformed correction row"):
             build_corrections.parse_corrections(malformed)
 
-    def test_current_register_has_twelve_later_and_four_v06_corrections(
+    def test_current_register_has_twelve_later_and_eight_v06_corrections(
         self,
     ) -> None:
         text = (
@@ -69,9 +69,9 @@ class CorrectionVersionTest(unittest.TestCase):
 
         self.assertEqual(
             counts,
-            Counter({"0.2": 13, "0.4/0.5": 12, "0.6": 4}),
+            Counter({"0.2": 13, "0.4/0.5": 12, "0.6": 8}),
         )
-        self.assertEqual(len(corrections), 29)
+        self.assertEqual(len(corrections), 33)
 
 
 if __name__ == "__main__":

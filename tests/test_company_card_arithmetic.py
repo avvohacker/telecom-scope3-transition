@@ -91,20 +91,40 @@ def parse_number_with_places(cell: str) -> tuple[Decimal, int]:
 
 
 def parse_year_rows(section: str) -> list[dict[str, Decimal | int]]:
+    """Return the three-year rows, keyed by the table header, not position."""
+    header: list[str] | None = None
     rows = []
+    total_column = None
     for line in section.splitlines():
         if not line.startswith("|"):
             continue
         cells = split_row(line)
-        if len(cells) < 5 or YEAR_RE.fullmatch(cells[0]) is None:
+        if (
+            header is None
+            and cells[0] in {"Year", "Fiscal year"}
+            and len(cells) > 1
+            and cells[1].startswith("Scope 3 (")
+        ):
+            header = cells
+            total_column = next(name for name in header if name.startswith("Total"))
             continue
-        share, places = parse_percent(cells[4])
+        if header is None:
+            continue
+        if all(re.fullmatch(r":?-+:?", cell) for cell in cells):
+            continue
+        if len(cells) != len(header) or YEAR_RE.fullmatch(cells[0]) is None:
+            continue
+        record = dict(zip(header, cells))
+        share, places = parse_percent(record["Scope 3 share"])
         rows.append(
             {
                 "year": cells[0],
-                "scope3": parse_number(cells[1]),
-                "scope1_2": parse_number(cells[2]),
-                "total": parse_number(cells[3]),
+                "scope3": parse_number(record[header[1]]),
+                "scope1_2": parse_number(record[header[2]]),
+                "location": record[
+                    next(name for name in header if name.startswith("Scope 2 location"))
+                ],
+                "total": parse_number(record[total_column]),
                 "share": share,
                 "places": places,
             }
@@ -388,7 +408,7 @@ class CompanyCardArithmeticTest(unittest.TestCase):
 
             for category, expected in calculated.items():
                 column = TABLE_COLUMNS.get(category)
-                if column is not None:
+                if column is not None and PERCENT_RE.fullmatch(row[column]):
                     value, places = parse_percent(row[column])
                     self.assertEqual(
                         quantize(expected, places),
@@ -433,6 +453,11 @@ class CompanyCardArithmeticTest(unittest.TestCase):
                     f"{quantize(expected, places)}%, comparison bullet gives {value}%",
                 )
 
+            if company_name == "BT Group":
+                # The 2025 category table is not verifiable in this pass, so the
+                # card publishes absolute values and no shares. The dedicated
+                # test below checks those values.
+                continue
             for category in calculated:
                 if category in prose or category in TABLE_COLUMNS:
                     continue
@@ -451,6 +476,48 @@ class CompanyCardArithmeticTest(unittest.TestCase):
                     f"{company_name} Category {category}: card table publishes "
                     f"{cell}, but the fixture has no source value",
                 )
+
+    def test_location_column_is_declared_or_not_disclosed(self) -> None:
+        located = 0
+        for company in self.companies:
+            rows = parse_year_rows(self.sections[company])
+            self.assertEqual(len(rows), 3, f"{company}: expected three data years")
+            for row in rows:
+                cell = row["location"]
+                if cell == "n.d.":
+                    continue
+                self.assertIsNotNone(
+                    re.fullmatch(r"[0-9][0-9,]*", cell),
+                    f"{company} {row['year']}: Scope 2 location is neither a "
+                    f"number nor n.d.: {cell!r}",
+                )
+                located += 1
+        self.assertEqual(
+            located, 2, "expected two located Scope 2 values (T-Mobile US and Cellnex 2025)"
+        )
+
+    def test_bt_category_values_are_absolute_and_flagged(self) -> None:
+        section = self.sections["BT Group"]
+        self.assertIn("1,862,225 tCO2e", section)
+        self.assertIn("225,138 tCO2e", section)
+        self.assertIn("2,087,363 tCO2e", section)
+        self.assertIn("207,907 tCO2e", section)
+        self.assertIn("220,544 tCO2e", section)
+        self.assertIn(
+            "Category not verifiable: the publisher serves the 2026 edition", section
+        )
+        self.assertIsNone(
+            PROSE_RE.search(section),
+            "BT card still publishes a category percentage; only absolute values "
+            "are allowed while the 2025 table is unavailable",
+        )
+        for column in ("Cat. 1", "Cat. 2", "Cat. 1+2", "Cat. 15"):
+            self.assertEqual(
+                self.comparison["BT Group"][column],
+                "n.v.",
+                f"BT Group {column}: the comparison table must not publish an "
+                "unverifiable share",
+            )
 
     def test_cellnex_category_two_rounds_to_64(self) -> None:
         company = self.companies["Cellnex"]

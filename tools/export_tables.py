@@ -412,6 +412,8 @@ CSV_FIELDS = [
     "scope3_tco2e",
     "scope3_share_pct",
     "scope1_2_tco2e",
+    "scope2_location_tco2e",
+    "scope2_location_reported",
     "total_tco2e",
     "scope2_basis",
     "year",
@@ -622,24 +624,26 @@ def company_metadata(company: str, section: str) -> tuple[str, str]:
 
 def company_table_config(company: str, header: list[str]) -> tuple[int, str, str]:
     """Validate a company table header and return its scale and labels."""
-    if len(header) != 6:
-        raise ExportError(f"{company} table has {len(header)} columns, expected 6")
+    if len(header) != 7:
+        raise ExportError(f"{company} table has {len(header)} columns, expected 7")
     if header[0] not in {"Year", "Fiscal year"}:
         raise ExportError(f"{company} has unexpected year column {header[0]!r}")
     if not header[1].startswith("Scope 3 ("):
         raise ExportError(f"{company} has unexpected Scope 3 column {header[1]!r}")
     if not header[2].startswith("Scope 1+2 "):
         raise ExportError(f"{company} has unexpected Scope 1+2 column {header[2]!r}")
-    if not header[3].startswith("Total"):
-        raise ExportError(f"{company} has unexpected total column {header[3]!r}")
-    if header[4] != "Scope 3 share" or header[5] != "Locator":
+    if not header[4].startswith("Total"):
+        raise ExportError(f"{company} has unexpected total column {header[4]!r}")
+    if header[5] != "Scope 3 share" or header[6] != "Locator":
         raise ExportError(f"{company} has unexpected share or locator column: {header!r}")
 
     unit_match = re.search(r"\((M?tCO2e)\)", header[1])
     if not unit_match:
         raise ExportError(f"{company} has no recognised unit in {header[1]!r}")
     unit = unit_match.group(1)
-    for column in header[1:4]:
+    if header[3] != f"Scope 2 location ({unit})":
+        raise ExportError(f"{company} has unexpected location column {header[3]!r}")
+    for column in header[1:5]:
         if f"({unit})" not in column:
             raise ExportError(
                 f"{company} mixes units: {column!r} does not contain ({unit})"
@@ -756,8 +760,14 @@ def build_company_table(
             reported_scope3 = cells[1].strip()
             scope3 = company_number(reported_scope3, scale)
             scope1_2 = company_number(cells[2], scale)
-            total = company_number(cells[3], scale)
-            share = company_share(cells[4])
+            reported_location = cells[3].strip()
+            location = (
+                None
+                if reported_location == "n.d."
+                else company_number(reported_location, scale)
+            )
+            total = company_number(cells[4], scale)
+            share = company_share(cells[5])
             if abs(scope3 + scope1_2 - total) > 2:
                 raise ExportError(
                     f"{company} {year}: Scope 3 + Scope 1+2 does not equal total"
@@ -769,7 +779,7 @@ def build_company_table(
                     f"calculated {calculated_share:.3f}%"
                 )
 
-            locator = cells[5].strip()
+            locator = cells[6].strip()
             if locator.startswith("[") and locator.endswith("]"):
                 locator = locator[1:-1].strip()
             keys = source_keys(locator, known_keys)
@@ -800,6 +810,8 @@ def build_company_table(
                 "scope3_tco2e": scope3,
                 "scope3_share_pct": share,
                 "scope1_2_tco2e": scope1_2,
+                "scope2_location_tco2e": location,
+                "scope2_location_reported": reported_location,
                 "total_tco2e": total,
                 "scope2_basis": scope2_basis,
                 "year": year,
@@ -843,6 +855,7 @@ def build_company_table(
             "Year",
             "Scope 3 (tCO2e, normalised)",
             "Scope 1+2 (tCO2e, normalised)",
+            "Scope 2 location (tCO2e, normalised)",
             "Total (tCO2e, normalised)",
             "Scope 2 basis",
             "Scope 3 share (%)",
@@ -1015,6 +1028,16 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
     csv_rows.extend(company_rows)
     total_rows += len(company_rows)
 
+    canonical_keys = [
+        "cells" if name == "cells_json" else name for name in CSV_FIELDS
+    ]
+    for record in csv_rows:
+        record.setdefault("scope2_location_tco2e", None)
+        record.setdefault("scope2_location_reported", "")
+        ordered = {key: record[key] for key in canonical_keys}
+        record.clear()
+        record.update(ordered)
+
     csv_buffer = io.StringIO(newline="")
     writer = csv.DictWriter(csv_buffer, fieldnames=CSV_FIELDS, lineterminator="\n")
     writer.writeheader()
@@ -1025,7 +1048,7 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
                     record["cells"], ensure_ascii=False, separators=(",", ":")
                 )
                 if field == "cells_json"
-                else record[field]
+                else record.get(field, "")
             )
             for field in CSV_FIELDS
         }
@@ -1056,7 +1079,7 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
 
     payload = {
         "$schema": "tables.schema.json",
-        "schema_version": "1.2",
+        "schema_version": "1.3",
         "source": {
             "path": "corpus/reference/verification.md",
             "sha256": sha256(verification_bytes),

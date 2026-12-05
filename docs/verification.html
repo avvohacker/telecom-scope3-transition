@@ -32,16 +32,16 @@
   <main>
     <p class="kicker">Verification · Version 0.6</p>
     <h1>Verification register</h1>
-    <p class="lede">Each quantitative claim in the methodological documents was traced to a primary document. This page records the twenty-nine corrections and the locators used for the verified figures. The eleven <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/company-data-cards.md">company data cards</a> have their own source table, reproduced below. The full register, including the estimate inventory, is in the <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/verification.md">Markdown source</a>; the machine-readable list is <a href="dist/v0.6/corrections.json">corrections.json</a>.</p>
+    <p class="lede">Each quantitative claim in the methodological documents was traced to a primary document. This page records the thirty-three corrections and the locators used for the verified figures. The eleven <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/company-data-cards.md">company data cards</a> have their own source table, reproduced below. The full register, including the estimate inventory, is in the <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/verification.md">Markdown source</a>; the machine-readable list is <a href="dist/v0.6/corrections.json">corrections.json</a>.</p>
 
     <figure class="viz">
       <figcaption><span class="viz-title">Corrections by verification pass</span> Each bar is a count of statements corrected, not the number of sources checked.</figcaption>
-      <div class="bar-chart" role="img" aria-label="Thirteen corrections in the v0.2 pass; twelve corrections in the v0.4 and v0.5 passes; four corrections in the v0.6 pass">
+      <div class="bar-chart" role="img" aria-label="Thirteen corrections in the v0.2 pass; twelve corrections in the v0.4 and v0.5 passes; eight corrections in the v0.6 pass">
         <div class="bar-row"><span class="bar-label">v0.2 pass</span><span class="bar-track"><span class="bar-fill muted" style="width: 100%"></span></span><span class="bar-value">13</span></div>
         <div class="bar-row"><span class="bar-label">v0.4 and v0.5</span><span class="bar-track"><span class="bar-fill" style="width: 92.31%"></span></span><span class="bar-value">12</span></div>
-        <div class="bar-row"><span class="bar-label">v0.6 pass</span><span class="bar-track"><span class="bar-fill" style="width: 30.77%"></span></span><span class="bar-value">4</span></div>
+        <div class="bar-row"><span class="bar-label">v0.6 pass</span><span class="bar-track"><span class="bar-fill" style="width: 61.54%"></span></span><span class="bar-value">8</span></div>
       </div>
-      <p class="viz-note">Total: 29 corrections. The v0.4/v0.5 pass covers the CSRD/ESRS changes, the TPT wording and the SBTi V2 boundary; the v0.6 pass covers the E1-1 and IFRS S2 text check.</p>
+      <p class="viz-note">Total: 33 corrections. The v0.4/v0.5 pass covers the CSRD/ESRS changes, the TPT wording and the SBTi V2 boundary; the v0.6 pass covers the E1-1 and IFRS S2 text check and the company-card cross-check.</p>
     </figure>
 
     <section>
@@ -83,7 +83,7 @@
           <tr><td>JRC smartphone footprint</td><td>The JRC repository PDF returned HTTP 403; the figures remain cited to the open-access article by the same authors.</td><td>Cordella et al. 2021, §3.1.1 and Figure 2; Document 10 also cites JRC-2020, §5.4.1.1 and Table 30</td></tr>
         </tbody>
       </table>
-      <p class="small">The v0.4/v0.5 pass adds twelve corrections: CSRD scope, ESRS E1-6/E1-8 numbering, E1-6 intensity and coverage, E1-8 screening, global warming potentials and disaggregation, the value-chain cap, limited assurance, the FY2026 routes, the TPT framework structure and the SBTi V2 optional exclusions. The v0.6 pass adds four E1-1/IFRS S2 wording corrections. They are recorded in full in the <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/verification.md">Markdown register</a> and in <a href="dist/v0.6/corrections.json">corrections.json</a>.</p>
+      <p class="small">The v0.4/v0.5 pass adds twelve corrections: CSRD scope, ESRS E1-6/E1-8 numbering, E1-6 intensity and coverage, E1-8 screening, global warming potentials and disaggregation, the value-chain cap, limited assurance, the FY2026 routes, the TPT framework structure and the SBTi V2 optional exclusions. The v0.6 pass adds four E1-1/IFRS S2 wording corrections and four company-card cross-check corrections. They are recorded in full in the <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/verification.md">Markdown register</a> and in <a href="dist/v0.6/corrections.json">corrections.json</a>.</p>
       <h3>E1-1 and IFRS S2 wording</h3>
       <table>
         <thead><tr><th>Item</th><th>Correction</th><th>Locator</th></tr></thead>
@@ -92,6 +92,16 @@
           <tr><td>Fossil-fuel capex</td><td>Paragraph 12(b) covers CapEx invested in the period in coal, oil and gas economic activities, if any; NACE codes in footnote 23 define the scope.</td><td>ESRS E1-1, para. 12(b), fn. 23</td></tr>
           <tr><td>Target without a plan</td><td>A target without a plan can still comply with E1-1 through the paragraph 13 statement; a plan is not mandatory.</td><td>ESRS E1-1, paras. 12(a), 13</td></tr>
           <tr><td>IFRS S2 transition plan</td><td>Paragraph 14(a)(iv) covers any plan the entity has, including assumptions and dependencies; it does not require a statement of absence or mention targets and actions in that subparagraph.</td><td>IFRS S2, para. 14(a)(ii)-(v), p. 11</td></tr>
+        </tbody>
+      </table>
+      <h3>Company-card cross-check</h3>
+      <table>
+        <thead><tr><th>Item</th><th>Correction</th><th>Locator</th></tr></thead>
+        <tbody>
+          <tr><td>Equinix derived total</td><td>The card keeps the sum of the rounded components and records the Data Summary Scope 1+2 subtotals (273,970 for 2023, 273,263 for 2024, 264,179 for 2025); the 2024 derived total is 100 tCO2e below the printed total because each component is rounded to the nearest 100 tCO2e.</td><td>Equinix 2025 Data Summary, p. 3</td></tr>
+          <tr><td>BT category shares</td><td>Category percentages replaced with absolute values and marked category not verifiable: the publisher serves the 2026 edition of the Carbon Reduction Plan.</td><td>BT Carbon Reduction Plan 2025, pp. 7–8 (not verified in this pass)</td></tr>
+          <tr><td>Vodafone category coverage</td><td>The all-15-categories statement is verified and located at the Scope 3 methodology page.</td><td>Vodafone ESG Addendum 2025, Scope 3 methodology, p. 12</td></tr>
+          <tr><td>T-Mobile US target boundary</td><td>The 50% reduction is qualified: the company figure excludes Category 11 indirect use-phase emissions.</td><td>T-Mobile 2025 Data Tables, p. 3, data-table footnote</td></tr>
         </tbody>
       </table>
     </section>

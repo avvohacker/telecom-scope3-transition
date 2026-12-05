@@ -6,7 +6,7 @@ All notable changes to the telecom Scope 3 transition corpus are recorded in thi
 
 ### Added
 
-- A separate `v0.6` snapshot with the refreshed exports: 339 retrieval chunks and 29 corrections. The `v0.5` snapshot and its checksums remain in place.
+- A separate `v0.6` snapshot with the refreshed exports: 339 retrieval chunks and 33 corrections. The `v0.5` snapshot and its checksums remain in place.
 - `tools/validate_corpus_exports.py`, which validates the four corpus exports against `dist/corpus.schema.json` and checks their cross-export counts, and a matching step in the Pages workflow.
 - `tools/check_site_structure.py`, which checks local links and fragments, JSON-LD syntax and duplicate or empty HTML IDs in every page under `docs/`, and a matching step in the Pages workflow.
 - CSS-only visual summaries for the Scope 3 split, concentration thresholds, corrections by pass, company shares, renewable procurement, network energy, data-centre demand, the corpus map and the estimate status scale.
@@ -17,6 +17,7 @@ All notable changes to the telecom Scope 3 transition corpus are recorded in thi
 
 - The site navigation, metadata, citation formats, JSON-LD and export lists now describe v0.6; historical v0.5 references remain where they describe the previous release.
 - ESRS E1-1 was checked against the Official Journal and IFRS S2; four unsupported statements were corrected and added to the register.
+- The company cards were cross-checked against their sources: four more corrections were added to the register, the cards gained a Scope 2 location column (a value only where the cited source prints one, `n.d.` otherwise), and the table export contract moved to schema version 1.3 with `scope2_location_tco2e` and `scope2_location_reported`.
 
 ## 0.5 — 2026-12-04
 
