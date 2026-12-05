@@ -16,7 +16,7 @@ questions: ["Which sources support a claim?", "Where can I find a source?", "How
 
 # Bibliography
 
-Every citation key used in the corpus resolves to an entry below. The bibliography has 80 entries, all cited in the corpus. Access date is 2026-12-04 unless stated. Prefer the publisher's landing page over a file link, because file links change.
+Every citation key used in the corpus resolves to an entry below. The bibliography has 83 entries, all cited in the corpus. Access date is 2026-12-04 unless stated. Prefer the publisher's landing page over a file link, because file links change.
 
 ## Standards and protocol guidance
 
@@ -47,6 +47,28 @@ Published: 2015.
 
 GHG Protocol. *Scope 2 Guidance: An amendment to the Corporate GHG Protocol*. WRI, 2015. The 2015 edition remains the current text. A public consultation on the guidance ran from 20 October 2025 to 31 January 2026; no replacement edition had been published at the corpus review date.
 <https://ghgprotocol.org/scope-2-guidance>
+
+### GHGP-CS-P1-2025
+
+Published: 2025.
+
+GHG Protocol. *Corporate Standard Revisions: Phase 1 Progress Update*, December 2025. Status: draft progress update, not a standard and not a consultation draft; a complete draft revised Corporate Standard was expected in mid-2026 for public consultation. Accessed 2026-12-05.
+<https://ghgprotocol.org/corporate-standard-phase-1-progress-update>
+
+### GHGP-S3-P1-2026
+
+Published: 2026.
+
+GHG Protocol. *Scope 3 Standard Revisions: Phase 1 Progress Update*, March 2026. Status: draft progress update, not a GHG Protocol Standard; all content is subject to change. Accessed 2026-12-05.
+<https://ghgprotocol.org/scope-3-standard-revisions-phase-1-progress-update>
+
+### GHGP-ISO-2026
+
+Published: 2026.
+
+GHG Protocol. "GHG Protocol Announces Key Standard Development Updates", 29 July 2026, with the accompanying *Corporate Standard – Standard Development Plan*, version 2.0, 29 July 2026. The announcement sets out the consolidation of the Corporate Standard, Scope 2 Guidance, Scope 3 Standard and Actions and Market Instruments workstream with ISO 14064-1 into one co-branded corporate standard. Accessed 2026-12-05.
+<https://ghgprotocol.org/blog/ghg-protocol-announces-key-standard-development-updates>
+<https://ghgprotocol.org/sites/default/files/2026-07/Consolidated-StandardDevelopmentPlan%28SDP%29-2026.07.29.pdf>
 
 ### GHGP-PRODUCT
 

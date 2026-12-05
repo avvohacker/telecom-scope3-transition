@@ -5,8 +5,8 @@ level: foundational
 scope3_categories: [1, 2, 3, 8, 11, 15]
 telecom_segments: [mobile network operator, fixed network operator, equipment vendor, device OEM]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GHGP-S3, GHGP-S3-GUIDE, GHGP-FAQ, ITU-SUP57]
-last_reviewed: 2026-12-03
+key_sources: [GHGP-S3, GHGP-S3-P1-2026, GHGP-S3-GUIDE, GHGP-FAQ, ITU-SUP57]
+last_reviewed: 2026-12-05
 status: v0.6
 part: foundations
 order: 4
@@ -60,6 +60,14 @@ A useful hierarchy for telecom procurement:
 
 Move down the hierarchy only when the data above is unavailable, and record why.
 
+## Draft data-quality revisions (March 2026)
+
+The March 2026 Scope 3 progress update proposes to make data quality visible in the inventory structure, not only in the method note. Revision A1 would require reported Scope 3 emissions to be disaggregated by data type: emissions calculated from specific activity data and specific emission factors, emissions calculated with spend-based methods, and an "unclassified" share where the company cannot classify them. The parallel Corporate Standard work is considering a fifth tier for measured data, and the classification rules are not final. `[GHGP-S3-P1-2026, §2.2; Revision A1]` Revision A2 would require a company to disclose whether its inventory is verified. `[GHGP-S3-P1-2026, Revision A2]`
+
+Two supporting revisions turn data quality into a target: companies should set data specificity goals (Revision A6) and data quality improvement targets (Revision A7). `[GHGP-S3-P1-2026, Revisions A6-A7]` Revision A8 would restrict corporate-level data allocation to homogeneous value chain partners and allow non-attributable corporate data to be allocated to a partner's sold products. `[GHGP-S3-P1-2026, Revision A8]` The revisions are draft and subject to change.
+
+For a telecom, the data-type split maps onto the existing method hierarchy: supplier product footprints and metered energy are specific; spend-based Category 1 and 2 estimates are not. A data model that already tags each line with method and source can produce the new disclosure without a rebuild.
+
 ## Where uncertainty comes from
 
 | Source | Telecom example | Mitigation |
@@ -95,7 +103,7 @@ Define thresholds in a policy. A workable structure:
 | Category below 1% | Estimate and disclose; review annually |
 | Any excluded category | Written justification and estimated size |
 
-Thresholds are a management tool, not a GHG Protocol requirement. The requirement is to include all relevant emissions and justify exclusions. `[GHGP-S3, §7.3]`
+Thresholds are a management tool. Under the current standard the requirement is to account for all Scope 3 emissions and justify exclusions. `[GHGP-S3, ch. 6]` The March 2026 draft would make completeness quantitative: at least 95% of total required Scope 3 emissions, with exclusions capped at 5% and total required emissions quantified to demonstrate the cap. `[GHGP-S3-P1-2026, §3.2; Revisions B1-B2]` `[GHGP-CS-P1-2025, §5.1]`
 
 ## Data quality documentation template
 

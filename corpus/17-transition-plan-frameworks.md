@@ -5,8 +5,8 @@ level: applied
 scope3_categories: [1, 2, 3, 11, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor]
 methods: []
-key_sources: [TPT, IFRS-S2, SBTI-CNZS, GSMA-MNZ-2026, ESRS-2026-1563]
-last_reviewed: 2026-12-04
+key_sources: [TPT, IFRS-S2, SBTI-CNZS, GHGP-ISO-2026, GSMA-MNZ-2026, ESRS-2026-1563]
+last_reviewed: 2026-12-05
 status: v0.6
 part: targets-plans
 order: 2
@@ -87,7 +87,7 @@ A plan that says "we will increase renewable electricity and engage suppliers" w
 - **GHG Protocol**: defines the inventory that underpins the baseline.
 - **SBTi**: validates the targets that the plan must deliver.
 - **TPT / IFRS S2**: define the disclosure structure and the expectations for credibility.
-- **ISO 14064-1**: provides an alternative inventory standard and verification framework.
+- **ISO 14064-1**: provides an alternative inventory standard and verification framework. On 29 July 2026 GHG Protocol and ISO announced that they will consolidate ISO 14064-1 with the GHG Protocol Corporate Standard, Scope 2 Guidance, Scope 3 Standard and Actions and Market Instruments workstream into one co-branded corporate standard, with a consultation draft estimated for the second quarter of 2027 and publication in the fourth quarter of 2028. `[GHGP-ISO-2026, "Standard Development Plan", v2.0, §9]` Nothing in force changes yet; a transition plan should state which inventory standard its baseline uses and how it will handle the consolidation.
 - **Jurisdictional rules**: the EU Corporate Sustainability Reporting Directive and its European Sustainability Reporting Standards (ESRS), national climate laws and listing rules may add requirements. The revised ESRS (2026) apply from FY2027; E1-6 covers climate targets and E1-8 covers gross Scope 1, 2 and 3 emissions `[ESRS-2026-1563, ESRS E1-6, para. 23; ESRS E1-8, para. 29]`.
 
 The plan should be one document with one baseline, even if different audiences need different extracts.

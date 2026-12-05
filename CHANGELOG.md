@@ -2,14 +2,16 @@
 
 All notable changes to the telecom Scope 3 transition corpus are recorded in this file. The project uses a versioned corpus and a versioned export snapshot. Corrections are listed in [`corpus/reference/verification.md`](corpus/reference/verification.md) and, in machine-readable form, in `dist/corrections.json`.
 
-## 0.6 — 2026-12-04
+## 0.6 — 2026-12-04, updated 2026-12-05
 
 ### Added
 
-- A separate `v0.6` snapshot with the refreshed exports: 334 retrieval chunks and 29 corrections. The `v0.5` snapshot and its checksums remain in place.
+- A separate `v0.6` snapshot with the refreshed exports: 339 retrieval chunks and 29 corrections. The `v0.5` snapshot and its checksums remain in place.
 - `tools/validate_corpus_exports.py`, which validates the four corpus exports against `dist/corpus.schema.json` and checks their cross-export counts, and a matching step in the Pages workflow.
 - `tools/check_site_structure.py`, which checks local links and fragments, JSON-LD syntax and duplicate or empty HTML IDs in every page under `docs/`, and a matching step in the Pages workflow.
 - CSS-only visual summaries for the Scope 3 split, concentration thresholds, corrections by pass, company shares, renewable procurement, network energy, data-centre demand, the corpus map and the estimate status scale.
+- Three GHG Protocol sources: the Corporate Standard Phase 1 Progress Update (December 2025), the Scope 3 Phase 1 Progress Update (March 2026), and the 29 July 2026 GHG Protocol–ISO consolidation announcement with Standard Development Plan version 2.0. The corpus now has 339 retrieval chunks and 83 bibliography entries; each source is flagged as draft or announced, not in force.
+- Recursive Node test discovery in the Pages workflow (`tests/**/*.js`), so tests in subdirectories of `tests/` run.
 
 ### Changed
 

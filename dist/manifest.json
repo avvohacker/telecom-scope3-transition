@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "corpus_version": "0.6",
-  "generated_at": "2026-12-05T11:32:39+00:00",
+  "generated_at": "2026-12-05T12:30:55+00:00",
   "canonical_url": "https://avvohacker.github.io/telecom-scope3-transition/",
   "license": "All rights reserved.",
   "document_count": 28,
   "indexed_document_count": 28,
   "markdown_file_count": 29,
-  "chunk_count": 334,
-  "bibliography_keys": 80,
+  "chunk_count": 339,
+  "bibliography_keys": 83,
   "documents": [
     {
       "id": "S3-TEL-00",
@@ -88,16 +88,18 @@
         "GHGP-CORP",
         "GHGP-S2",
         "GHGP-S3",
+        "GHGP-CS-P1-2025",
+        "GHGP-ISO-2026",
         "ITU-SUP57",
         "ITU-SUP64",
         "NGMN-ESR",
         "CKH-GHG"
       ],
-      "last_reviewed": "2026-12-03",
-      "chunks": 8,
-      "words": 1132,
-      "tokens_est": 1506,
-      "sha256": "4b11368401d9d3fe0dcbd0413843ffb6145ce712da5efe7e56ca8c0cadd7f2b3"
+      "last_reviewed": "2026-12-05",
+      "chunks": 10,
+      "words": 1638,
+      "tokens_est": 2180,
+      "sha256": "b27200def1d8d6875a5e2b313a31b475f90bc03155d9bcadd0706885e26c9d1e"
     },
     {
       "id": "S3-TEL-02",
@@ -140,15 +142,16 @@
       "methods": [],
       "key_sources": [
         "GHGP-S3",
+        "GHGP-S3-P1-2026",
         "GHGP-FAQ",
         "ITU-SUP57",
         "GSMA-MNZ-2026"
       ],
-      "last_reviewed": "2026-12-03",
-      "chunks": 10,
-      "words": 1160,
-      "tokens_est": 1543,
-      "sha256": "e6d44072657be14ca0c8f70c6142e996b43be21bbc81a0bb69bdcec0c1bb3db7"
+      "last_reviewed": "2026-12-05",
+      "chunks": 11,
+      "words": 1356,
+      "tokens_est": 1804,
+      "sha256": "5195f6253142d0d5eb8ea24efd68a7c75153fde823636aa2f2c6cb604417a685"
     },
     {
       "id": "S3-TEL-03",
@@ -187,15 +190,16 @@
       ],
       "key_sources": [
         "GHGP-S3",
+        "GHGP-S3-P1-2026",
         "GHGP-S3-GUIDE",
         "GHGP-FAQ",
         "ITU-SUP57"
       ],
-      "last_reviewed": "2026-12-03",
-      "chunks": 9,
-      "words": 1029,
-      "tokens_est": 1368,
-      "sha256": "230b4423e8a478d99ddb2ee49e20dcb331aa3ac0698c683414e216b3690f5261"
+      "last_reviewed": "2026-12-05",
+      "chunks": 10,
+      "words": 1287,
+      "tokens_est": 1711,
+      "sha256": "425673901fadcf579797ee6c030025a50f123f78029045dffc880d81958b2a1b"
     },
     {
       "id": "S3-TEL-04",
@@ -536,15 +540,16 @@
       ],
       "key_sources": [
         "GHGP-S3",
+        "GHGP-S3-P1-2026",
         "PCAF",
         "GSMA-MNZ-2026",
         "ITU-SUP57"
       ],
-      "last_reviewed": "2026-12-03",
+      "last_reviewed": "2026-12-05",
       "chunks": 9,
-      "words": 730,
-      "tokens_est": 972,
-      "sha256": "7e7eefab1c0ff1db3cc6bb9b4424ea76f4331ffd5601927821ce10d595a1b93a"
+      "words": 845,
+      "tokens_est": 1125,
+      "sha256": "c2dbd0083ded49e54560b71ac813689a84fa5d160de0cf282cc0f0a476aa0406"
     },
     {
       "id": "S3-TEL-12",
@@ -798,14 +803,15 @@
         "TPT",
         "IFRS-S2",
         "SBTI-CNZS",
+        "GHGP-ISO-2026",
         "GSMA-MNZ-2026",
         "ESRS-2026-1563"
       ],
-      "last_reviewed": "2026-12-04",
+      "last_reviewed": "2026-12-05",
       "chunks": 9,
-      "words": 919,
-      "tokens_est": 1223,
-      "sha256": "3f8d0676a5deaa238b71872b37b90c13704b5678df59e3decf49a8aa6e03583f"
+      "words": 1005,
+      "tokens_est": 1337,
+      "sha256": "66ed0fa7796ea41bdd96d94abe774ccbca046a858f41c10e06e4e4bdca92e3c1"
     },
     {
       "id": "S3-TEL-18",
@@ -895,15 +901,18 @@
       "key_sources": [
         "GHGP-S3",
         "GHGP-S2",
+        "GHGP-CS-P1-2025",
+        "GHGP-S3-P1-2026",
+        "GHGP-ISO-2026",
         "ITU-SUP57",
         "SBTI-CNZS",
         "TPT"
       ],
-      "last_reviewed": "2026-12-03",
-      "chunks": 12,
-      "words": 1143,
-      "tokens_est": 1520,
-      "sha256": "cc44a47b55e60a4cda3e56dbff602d55d346b61159e9311c00a871f3a30ba170"
+      "last_reviewed": "2026-12-05",
+      "chunks": 13,
+      "words": 1371,
+      "tokens_est": 1823,
+      "sha256": "1863a2f0465efe656cc5fe77d993aeb17cfb9d4054669995754c89ec075e604e"
     },
     {
       "id": "S3-TEL-20",
@@ -1201,7 +1210,7 @@
       "chunks": 23,
       "words": 5520,
       "tokens_est": 7341,
-      "sha256": "2da3e1d54daa01e544e341c1e26553a80e8c219a29221dba30f9a5752e45517b"
+      "sha256": "0e26f5afbb7eae93764c6704876e1a13d79afa0d361c570e29bd5b2a0070a7d9"
     },
     {
       "id": "S3-TEL-REF-04",

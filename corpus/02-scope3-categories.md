@@ -5,8 +5,8 @@ level: foundational
 scope3_categories: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
 telecom_segments: [mobile network operator, fixed network operator, equipment vendor, device OEM]
 methods: []
-key_sources: [GHGP-S3, GHGP-FAQ, ITU-SUP57, GSMA-MNZ-2026]
-last_reviewed: 2026-12-03
+key_sources: [GHGP-S3, GHGP-S3-P1-2026, GHGP-FAQ, ITU-SUP57, GSMA-MNZ-2026]
+last_reviewed: 2026-12-05
 status: v0.6
 part: foundations
 order: 3
@@ -46,6 +46,12 @@ The boundary between categories follows the financial transaction: a purchased s
 | 13 | Downstream leased assets | Operation of assets owned by the company and leased to others, not in Scope 1-2 | Low to medium. Tower capacity, colocation, space and fibre leased to others |
 | 14 | Franchises | Scope 1-2 emissions of franchisees | Low. Retail franchise stores |
 | 15 | Investments | Scope 1-2 emissions of investees, proportional to the investment | Medium where material. Joint ventures, associates, infrastructure funds |
+
+## Proposed Category 16 (draft, not in force)
+
+The March 2026 Scope 3 progress update proposes a sixteenth category for "other value chain activities" that do not satisfy the required or optional boundaries of Scope 1, Scope 2 or categories 1 to 15. The category covers facilitated activities, where the reporting company earns direct transactional income from a third-party activity but never buys, sells or owns it, and it includes a licensing subcategory. Most subcategories would be optional; oil and gas distributors are the exception. Insurance, underwriting and other financial services would move out of Category 15 into optional Category 16, leaving Category 15 to financed emissions. `[GHGP-S3-P1-2026, §3.1; Revisions B11, C3-C4]` The draft does not prescribe calculation methods for Category 16 and would require optional emissions to be reported separately from required emissions. `[GHGP-S3-P1-2026, Annex C; Revision B12]`
+
+The 15 categories remain the current standard. A telecom group that earns transactional income from activities it does not own — a marketplace, device financing arranged by a partner, insurance sold with a handset, or licensed content and technology — should track the proposal, because those activities currently have no clear home in categories 1 to 15.
 
 ## Relevance criteria
 

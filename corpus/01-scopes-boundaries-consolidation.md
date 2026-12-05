@@ -5,8 +5,8 @@ level: foundational
 scope3_categories: [1, 2, 3, 8, 13, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: []
-key_sources: [GHGP-CORP, GHGP-S2, GHGP-S3, ITU-SUP57, ITU-SUP64, NGMN-ESR, CKH-GHG]
-last_reviewed: 2026-12-03
+key_sources: [GHGP-CORP, GHGP-S2, GHGP-S3, GHGP-CS-P1-2025, GHGP-ISO-2026, ITU-SUP57, ITU-SUP64, NGMN-ESR, CKH-GHG]
+last_reviewed: 2026-12-05
 status: v0.6
 part: foundations
 order: 2
@@ -39,6 +39,8 @@ A company must choose one approach and apply it consistently:
 The choice changes the inventory materially. A company that operates a network it does not own may report the electricity under Scope 1-2 under operational control; under equity share it may report only its ownership share. `[GHGP-CORP, ch. 3-4]`
 
 The Scope 3 Standard requires the consolidation approach to be disclosed together with the inventory. `[GHGP-S3, ch. 11]`
+
+The Corporate Standard revision would change the financial-control test. The December 2025 phase 1 progress update proposes to define financial control by reference to the company's consolidated financial statements, applying the same accounting standard and consolidation methods, instead of a separate GHG-specific control test. Equity-method investees, associates and joint ventures outside the financial consolidation would leave Scope 1 and 2 and be reported in Category 15 at the owned percentage. `[GHGP-CS-P1-2025, §4.2]` The proposal is a draft, not a standard in force.
 
 ## Leased assets, towers and network sharing
 
@@ -81,6 +83,20 @@ Recalculate the base year when a structural change would materially alter the in
 | Organic growth or decline | More subscribers | No recalculation; explain in the report |
 
 Define "material" in a policy before it is needed. A common threshold is 5% of the affected scope or category, but the choice must be justified and applied consistently.
+
+## Exclusion thresholds in the draft revision
+
+The current standard is qualitative: the completeness principle requires a company to account for all emissions in its inventory boundary and to disclose and justify exclusions. `[GHGP-CORP, ch. 1]` The December 2025 Corporate Standard progress update proposes to make it quantitative with separate thresholds: at least 99% of Scope 1 emissions, 99% of Scope 2 emissions and 95% of total required Scope 3 emissions, so that no more than 1%, 1% and 5% respectively may be excluded. Companies would have to quantify total emissions to justify an exclusion, and Scope 3 reporting would become a requirement of the Corporate Standard rather than an optional category. `[GHGP-CS-P1-2025, §5.1; §5.2]` The Scope 2 threshold is still under review by the Scope 2 technical working group. `[GHGP-CS-P1-2025, §5.2, fn. 14]`
+
+The March 2026 Scope 3 progress update repeats the 95% rule as Revision B1, requires total required Scope 3 emissions to be quantified to show that exclusions stay within 5% (Revision B2), allows de minimis exclusions inside the same 5% (Revision B5), and requires required and optional emissions to be reported separately (Revision B7). `[GHGP-S3-P1-2026, §3.2; Revisions B1-B7]` The threshold would not apply to optional emissions. `[GHGP-S3-P1-2026, §3.2]`
+
+For a telecom, the practical consequence is that a boundary statement would need to demonstrate coverage numerically, not only describe the perimeter. A group that excludes a joint venture, a small tower entity or an outsourced activity would have to size the exclusion against total required emissions.
+
+## The consolidated standard (announced, not in force)
+
+On 29 July 2026 GHG Protocol and the International Organization for Standardization (ISO) announced that they will publish a single, co-branded corporate standard. The consolidated Corporate Standard (version 3.0) will integrate the Corporate Standard, Scope 2 Guidance, Scope 3 Standard and the Actions and Market Instruments workstream with ISO 14064-1, in two parts: general requirements and the physical inventory, and actions and market instruments, with the part structure still subject to change. `[GHGP-ISO-2026, "Standard Development Plan", v2.0, §1; §6]` The plan estimates a consolidated draft for public consultation in the second quarter of 2027 and publication in the fourth quarter of 2028. `[GHGP-ISO-2026, "Standard Development Plan", v2.0, §9]`
+
+Nothing in this corpus changes until that standard is published. Inventories should continue to be built on the current standards, but the data model should be able to separate required from optional emissions, Scope 1 and 2 from Scope 3, and specific from secondary data, because those separations are the ones the drafts and the consolidation keep. `[GHGP-S3-P1-2026, §2.2]`
 
 ## GWP sets and gases
 

@@ -74,7 +74,7 @@ jobs:
           node-version: 24
 
       - name: Run the Node test suite
-        run: node --test tests/*.js
+        run: node --test "tests/**/*.js"
 
   deploy:
     needs: [validate, test-python, test-node]

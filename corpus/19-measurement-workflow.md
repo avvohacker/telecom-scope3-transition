@@ -5,8 +5,8 @@ level: applied
 scope3_categories: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GHGP-S3, GHGP-S2, ITU-SUP57, SBTI-CNZS, TPT]
-last_reviewed: 2026-12-03
+key_sources: [GHGP-S3, GHGP-S2, GHGP-CS-P1-2025, GHGP-S3-P1-2026, GHGP-ISO-2026, ITU-SUP57, SBTI-CNZS, TPT]
+last_reviewed: 2026-12-05
 status: v0.6
 part: practice
 order: 1
@@ -32,6 +32,8 @@ questions: ["What does an annual Scope 3 workflow look like?", "Which controls s
 | 10. Improve | Improvement plan and next-year targets | Month 12 |
 
 The calendar shifts with the financial year. The important discipline is that measurement starts early enough to feed the annual report, not after it.
+
+Two draft changes affect the first step. The Corporate Standard revision would make Scope 3 a requirement of the Corporate Standard and set quantitative exclusion thresholds of 1% for Scope 1, 1% for Scope 2 and 5% for required Scope 3. `[GHGP-CS-P1-2025, §5.1; §5.2]` The Scope 3 revision would require at least 95% of total required Scope 3 emissions and quantification of total required emissions to justify exclusions. `[GHGP-S3-P1-2026, §3.2; Revisions B1-B2]` A boundary statement should therefore record how coverage is demonstrated, not only which entities are included.
 
 ## Roles
 
@@ -108,6 +110,7 @@ A complete disclosure includes:
 - The consolidation approach and boundary.
 - The methods and data sources per category.
 - Data quality and the share of primary data.
+- Data type: the share of emissions calculated from specific data, from spend-based methods and, where permitted, unclassified, if the March 2026 draft is adopted. `[GHGP-S3-P1-2026, §2.2; Revision A1]`
 - Exclusions and their justification.
 - Base year, GWP set and any restatements.
 - Targets and progress.
@@ -156,6 +159,10 @@ Set one or two priorities per year. A plan that tries to fix everything at once 
 6. Supplier PCFs use different functional units.
 7. Base year is not recalculated after a divestment.
 8. Renewable certificates are counted without evidence of retirement.
+
+## Watching the standards process
+
+The three draft or announced changes in this corpus affect method, not the current inventory: the Corporate Standard phase 1 update, the Scope 3 phase 1 update and the planned consolidation with ISO 14064-1. `[GHGP-CS-P1-2025, §1]` `[GHGP-S3-P1-2026, §1.1]` `[GHGP-ISO-2026, "Standard Development Plan", v2.0, §9]` Keep the published standard as the basis for the reporting year, record which draft or consultation each planned change comes from, and avoid restating a base year to a proposal that may change. The consolidated standard is estimated for publication in the fourth quarter of 2028, after a consultation draft in the second quarter of 2027. `[GHGP-ISO-2026, "Standard Development Plan", v2.0, §9]`
 
 ## Related documents
 

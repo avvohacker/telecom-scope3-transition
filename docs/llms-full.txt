@@ -124,8 +124,8 @@ level: foundational
 scope3_categories: [1, 2, 3, 8, 13, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: []
-key_sources: [GHGP-CORP, GHGP-S2, GHGP-S3, ITU-SUP57, ITU-SUP64, NGMN-ESR, CKH-GHG]
-last_reviewed: 2026-12-03
+key_sources: [GHGP-CORP, GHGP-S2, GHGP-S3, GHGP-CS-P1-2025, GHGP-ISO-2026, ITU-SUP57, ITU-SUP64, NGMN-ESR, CKH-GHG]
+last_reviewed: 2026-12-05
 status: v0.6
 part: foundations
 order: 2
@@ -158,6 +158,8 @@ A company must choose one approach and apply it consistently:
 The choice changes the inventory materially. A company that operates a network it does not own may report the electricity under Scope 1-2 under operational control; under equity share it may report only its ownership share. `[GHGP-CORP, ch. 3-4]`
 
 The Scope 3 Standard requires the consolidation approach to be disclosed together with the inventory. `[GHGP-S3, ch. 11]`
+
+The Corporate Standard revision would change the financial-control test. The December 2025 phase 1 progress update proposes to define financial control by reference to the company's consolidated financial statements, applying the same accounting standard and consolidation methods, instead of a separate GHG-specific control test. Equity-method investees, associates and joint ventures outside the financial consolidation would leave Scope 1 and 2 and be reported in Category 15 at the owned percentage. `[GHGP-CS-P1-2025, §4.2]` The proposal is a draft, not a standard in force.
 
 ## Leased assets, towers and network sharing
 
@@ -201,6 +203,20 @@ Recalculate the base year when a structural change would materially alter the in
 
 Define "material" in a policy before it is needed. A common threshold is 5% of the affected scope or category, but the choice must be justified and applied consistently.
 
+## Exclusion thresholds in the draft revision
+
+The current standard is qualitative: the completeness principle requires a company to account for all emissions in its inventory boundary and to disclose and justify exclusions. `[GHGP-CORP, ch. 1]` The December 2025 Corporate Standard progress update proposes to make it quantitative with separate thresholds: at least 99% of Scope 1 emissions, 99% of Scope 2 emissions and 95% of total required Scope 3 emissions, so that no more than 1%, 1% and 5% respectively may be excluded. Companies would have to quantify total emissions to justify an exclusion, and Scope 3 reporting would become a requirement of the Corporate Standard rather than an optional category. `[GHGP-CS-P1-2025, §5.1; §5.2]` The Scope 2 threshold is still under review by the Scope 2 technical working group. `[GHGP-CS-P1-2025, §5.2, fn. 14]`
+
+The March 2026 Scope 3 progress update repeats the 95% rule as Revision B1, requires total required Scope 3 emissions to be quantified to show that exclusions stay within 5% (Revision B2), allows de minimis exclusions inside the same 5% (Revision B5), and requires required and optional emissions to be reported separately (Revision B7). `[GHGP-S3-P1-2026, §3.2; Revisions B1-B7]` The threshold would not apply to optional emissions. `[GHGP-S3-P1-2026, §3.2]`
+
+For a telecom, the practical consequence is that a boundary statement would need to demonstrate coverage numerically, not only describe the perimeter. A group that excludes a joint venture, a small tower entity or an outsourced activity would have to size the exclusion against total required emissions.
+
+## The consolidated standard (announced, not in force)
+
+On 29 July 2026 GHG Protocol and the International Organization for Standardization (ISO) announced that they will publish a single, co-branded corporate standard. The consolidated Corporate Standard (version 3.0) will integrate the Corporate Standard, Scope 2 Guidance, Scope 3 Standard and the Actions and Market Instruments workstream with ISO 14064-1, in two parts: general requirements and the physical inventory, and actions and market instruments, with the part structure still subject to change. `[GHGP-ISO-2026, "Standard Development Plan", v2.0, §1; §6]` The plan estimates a consolidated draft for public consultation in the second quarter of 2027 and publication in the fourth quarter of 2028. `[GHGP-ISO-2026, "Standard Development Plan", v2.0, §9]`
+
+Nothing in this corpus changes until that standard is published. Inventories should continue to be built on the current standards, but the data model should be able to separate required from optional emissions, Scope 1 and 2 from Scope 3, and specific from secondary data, because those separations are the ones the drafts and the consolidation keep. `[GHGP-S3-P1-2026, §2.2]`
+
 ## GWP sets and gases
 
 Use one IPCC Assessment Report set consistently. The GHG Protocol requires reporting of the seven Kyoto gases and allows the use of AR5 or AR6 global warming potentials; the chosen set must be disclosed and not changed silently. Refrigerants are a common telecom error: R-410A and R-134a have high GWP values, so a small leak can be material in Scope 1.
@@ -230,8 +246,8 @@ level: foundational
 scope3_categories: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
 telecom_segments: [mobile network operator, fixed network operator, equipment vendor, device OEM]
 methods: []
-key_sources: [GHGP-S3, GHGP-FAQ, ITU-SUP57, GSMA-MNZ-2026]
-last_reviewed: 2026-12-03
+key_sources: [GHGP-S3, GHGP-S3-P1-2026, GHGP-FAQ, ITU-SUP57, GSMA-MNZ-2026]
+last_reviewed: 2026-12-05
 status: v0.6
 part: foundations
 order: 3
@@ -271,6 +287,12 @@ The boundary between categories follows the financial transaction: a purchased s
 | 13 | Downstream leased assets | Operation of assets owned by the company and leased to others, not in Scope 1-2 | Low to medium. Tower capacity, colocation, space and fibre leased to others |
 | 14 | Franchises | Scope 1-2 emissions of franchisees | Low. Retail franchise stores |
 | 15 | Investments | Scope 1-2 emissions of investees, proportional to the investment | Medium where material. Joint ventures, associates, infrastructure funds |
+
+## Proposed Category 16 (draft, not in force)
+
+The March 2026 Scope 3 progress update proposes a sixteenth category for "other value chain activities" that do not satisfy the required or optional boundaries of Scope 1, Scope 2 or categories 1 to 15. The category covers facilitated activities, where the reporting company earns direct transactional income from a third-party activity but never buys, sells or owns it, and it includes a licensing subcategory. Most subcategories would be optional; oil and gas distributors are the exception. Insurance, underwriting and other financial services would move out of Category 15 into optional Category 16, leaving Category 15 to financed emissions. `[GHGP-S3-P1-2026, §3.1; Revisions B11, C3-C4]` The draft does not prescribe calculation methods for Category 16 and would require optional emissions to be reported separately from required emissions. `[GHGP-S3-P1-2026, Annex C; Revision B12]`
+
+The 15 categories remain the current standard. A telecom group that earns transactional income from activities it does not own — a marketplace, device financing arranged by a partner, insurance sold with a handset, or licensed content and technology — should track the proposal, because those activities currently have no clear home in categories 1 to 15.
 
 ## Relevance criteria
 
@@ -347,8 +369,8 @@ level: foundational
 scope3_categories: [1, 2, 3, 8, 11, 15]
 telecom_segments: [mobile network operator, fixed network operator, equipment vendor, device OEM]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GHGP-S3, GHGP-S3-GUIDE, GHGP-FAQ, ITU-SUP57]
-last_reviewed: 2026-12-03
+key_sources: [GHGP-S3, GHGP-S3-P1-2026, GHGP-S3-GUIDE, GHGP-FAQ, ITU-SUP57]
+last_reviewed: 2026-12-05
 status: v0.6
 part: foundations
 order: 4
@@ -402,6 +424,14 @@ A useful hierarchy for telecom procurement:
 
 Move down the hierarchy only when the data above is unavailable, and record why.
 
+## Draft data-quality revisions (March 2026)
+
+The March 2026 Scope 3 progress update proposes to make data quality visible in the inventory structure, not only in the method note. Revision A1 would require reported Scope 3 emissions to be disaggregated by data type: emissions calculated from specific activity data and specific emission factors, emissions calculated with spend-based methods, and an "unclassified" share where the company cannot classify them. The parallel Corporate Standard work is considering a fifth tier for measured data, and the classification rules are not final. `[GHGP-S3-P1-2026, §2.2; Revision A1]` Revision A2 would require a company to disclose whether its inventory is verified. `[GHGP-S3-P1-2026, Revision A2]`
+
+Two supporting revisions turn data quality into a target: companies should set data specificity goals (Revision A6) and data quality improvement targets (Revision A7). `[GHGP-S3-P1-2026, Revisions A6-A7]` Revision A8 would restrict corporate-level data allocation to homogeneous value chain partners and allow non-attributable corporate data to be allocated to a partner's sold products. `[GHGP-S3-P1-2026, Revision A8]` The revisions are draft and subject to change.
+
+For a telecom, the data-type split maps onto the existing method hierarchy: supplier product footprints and metered energy are specific; spend-based Category 1 and 2 estimates are not. A data model that already tags each line with method and source can produce the new disclosure without a rebuild.
+
 ## Where uncertainty comes from
 
 | Source | Telecom example | Mitigation |
@@ -437,7 +467,7 @@ Define thresholds in a policy. A workable structure:
 | Category below 1% | Estimate and disclose; review annually |
 | Any excluded category | Written justification and estimated size |
 
-Thresholds are a management tool, not a GHG Protocol requirement. The requirement is to include all relevant emissions and justify exclusions. `[GHGP-S3, §7.3]`
+Thresholds are a management tool. Under the current standard the requirement is to account for all Scope 3 emissions and justify exclusions. `[GHGP-S3, ch. 6]` The March 2026 draft would make completeness quantitative: at least 95% of total required Scope 3 emissions, with exclusions capped at 5% and total required emissions quantified to demonstrate the cap. `[GHGP-S3-P1-2026, §3.2; Revisions B1-B2]` `[GHGP-CS-P1-2025, §5.1]`
 
 ## Data quality documentation template
 
@@ -1422,8 +1452,8 @@ level: applied
 scope3_categories: [15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, investor]
 methods: [PCAF attribution, equity share, project finance]
-key_sources: [GHGP-S3, PCAF, GSMA-MNZ-2026, ITU-SUP57]
-last_reviewed: 2026-12-03
+key_sources: [GHGP-S3, GHGP-S3-P1-2026, PCAF, GSMA-MNZ-2026, ITU-SUP57]
+last_reviewed: 2026-12-05
 status: v0.6
 part: categories
 order: 7
@@ -1438,6 +1468,8 @@ questions: ["Which investments belong in Category 15?", "How does PCAF attributi
 Category 15 covers emissions associated with the reporting company's investments in the reporting year, not already included in Scope 1 or Scope 2. It is designed primarily for financial institutions but applies to any company with equity or debt investments that are not consolidated. `[GHGP-S3, §5.5, Category 15]`
 
 For telecom, Category 15 can be material: the GSMA 2026 analysis found that Category 15 accounted for around 10% of Scope 3 where it applied. `[GSMA-MNZ-2026, p. 33]` Typical sources are joint ventures, associates, infrastructure funds, fibre and data-centre special purpose vehicles, and tower company stakes.
+
+The March 2026 draft would narrow the category to investments, which the draft calls financed emissions. Every investment type listed in the category would become required; insurance, underwriting and other financial services would move to the proposed optional Category 16. The boundary would include the investee's Scope 1, Scope 2 and Scope 3 emissions. `[GHGP-S3-P1-2026, §4.1; Revisions C2-C6]` The 5% exclusion threshold would apply to Category 15 like any other required category, and a category-specific justified-exclusion clause would cover specified investment types within that threshold. `[GHGP-S3-P1-2026, §4.1; Revisions C7-C8]` These are draft revisions, not requirements in force.
 
 ## What belongs in Category 15
 
@@ -1510,7 +1542,7 @@ Influence is indirect:
 - **Using ownership share for debt investments.** Debt attribution follows the outstanding amount, not equity.
 - **Negative or zero EVIC.** Handle with a documented policy; do not create negative emissions.
 - **Mixing consolidation approaches.** A joint venture cannot be both consolidated and in Category 15.
-- **Ignoring Scope 3 of investees.** PCAF initially requires Scope 1 and 2; Scope 3 is optional but increasingly expected for material portfolios.
+- **Ignoring Scope 3 of investees.** PCAF initially requires Scope 1 and 2; Scope 3 is optional but increasingly expected for material portfolios. The March 2026 draft would bring the investee's Scope 3 into the Category 15 boundary. `[GHGP-S3-P1-2026, Revision C6]`
 - **Stale data.** Investee emissions are often two years old; state the vintage.
 
 ## Related documents
@@ -2156,8 +2188,8 @@ level: applied
 scope3_categories: [1, 2, 3, 11, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor]
 methods: []
-key_sources: [TPT, IFRS-S2, SBTI-CNZS, GSMA-MNZ-2026, ESRS-2026-1563]
-last_reviewed: 2026-12-04
+key_sources: [TPT, IFRS-S2, SBTI-CNZS, GHGP-ISO-2026, GSMA-MNZ-2026, ESRS-2026-1563]
+last_reviewed: 2026-12-05
 status: v0.6
 part: targets-plans
 order: 2
@@ -2238,7 +2270,7 @@ A plan that says "we will increase renewable electricity and engage suppliers" w
 - **GHG Protocol**: defines the inventory that underpins the baseline.
 - **SBTi**: validates the targets that the plan must deliver.
 - **TPT / IFRS S2**: define the disclosure structure and the expectations for credibility.
-- **ISO 14064-1**: provides an alternative inventory standard and verification framework.
+- **ISO 14064-1**: provides an alternative inventory standard and verification framework. On 29 July 2026 GHG Protocol and ISO announced that they will consolidate ISO 14064-1 with the GHG Protocol Corporate Standard, Scope 2 Guidance, Scope 3 Standard and Actions and Market Instruments workstream into one co-branded corporate standard, with a consultation draft estimated for the second quarter of 2027 and publication in the fourth quarter of 2028. `[GHGP-ISO-2026, "Standard Development Plan", v2.0, §9]` Nothing in force changes yet; a transition plan should state which inventory standard its baseline uses and how it will handle the consolidation.
 - **Jurisdictional rules**: the EU Corporate Sustainability Reporting Directive and its European Sustainability Reporting Standards (ESRS), national climate laws and listing rules may add requirements. The revised ESRS (2026) apply from FY2027; E1-6 covers climate targets and E1-8 covers gross Scope 1, 2 and 3 emissions `[ESRS-2026-1563, ESRS E1-6, para. 23; ESRS E1-8, para. 29]`.
 
 The plan should be one document with one baseline, even if different audiences need different extracts.
@@ -2430,8 +2462,8 @@ level: applied
 scope3_categories: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GHGP-S3, GHGP-S2, ITU-SUP57, SBTI-CNZS, TPT]
-last_reviewed: 2026-12-03
+key_sources: [GHGP-S3, GHGP-S2, GHGP-CS-P1-2025, GHGP-S3-P1-2026, GHGP-ISO-2026, ITU-SUP57, SBTI-CNZS, TPT]
+last_reviewed: 2026-12-05
 status: v0.6
 part: practice
 order: 1
@@ -2457,6 +2489,8 @@ questions: ["What does an annual Scope 3 workflow look like?", "Which controls s
 | 10. Improve | Improvement plan and next-year targets | Month 12 |
 
 The calendar shifts with the financial year. The important discipline is that measurement starts early enough to feed the annual report, not after it.
+
+Two draft changes affect the first step. The Corporate Standard revision would make Scope 3 a requirement of the Corporate Standard and set quantitative exclusion thresholds of 1% for Scope 1, 1% for Scope 2 and 5% for required Scope 3. `[GHGP-CS-P1-2025, §5.1; §5.2]` The Scope 3 revision would require at least 95% of total required Scope 3 emissions and quantification of total required emissions to justify exclusions. `[GHGP-S3-P1-2026, §3.2; Revisions B1-B2]` A boundary statement should therefore record how coverage is demonstrated, not only which entities are included.
 
 ## Roles
 
@@ -2533,6 +2567,7 @@ A complete disclosure includes:
 - The consolidation approach and boundary.
 - The methods and data sources per category.
 - Data quality and the share of primary data.
+- Data type: the share of emissions calculated from specific data, from spend-based methods and, where permitted, unclassified, if the March 2026 draft is adopted. `[GHGP-S3-P1-2026, §2.2; Revision A1]`
 - Exclusions and their justification.
 - Base year, GWP set and any restatements.
 - Targets and progress.
@@ -2581,6 +2616,10 @@ Set one or two priorities per year. A plan that tries to fix everything at once 
 6. Supplier PCFs use different functional units.
 7. Base year is not recalculated after a divestment.
 8. Renewable certificates are counted without evidence of retirement.
+
+## Watching the standards process
+
+The three draft or announced changes in this corpus affect method, not the current inventory: the Corporate Standard phase 1 update, the Scope 3 phase 1 update and the planned consolidation with ISO 14064-1. `[GHGP-CS-P1-2025, §1]` `[GHGP-S3-P1-2026, §1.1]` `[GHGP-ISO-2026, "Standard Development Plan", v2.0, §9]` Keep the published standard as the basis for the reporting year, record which draft or consultation each planned change comes from, and avoid restating a base year to a proposal that may change. The consolidated standard is estimated for publication in the fourth quarter of 2028, after a consultation draft in the second quarter of 2027. `[GHGP-ISO-2026, "Standard Development Plan", v2.0, §9]`
 
 ## Related documents
 
@@ -3745,7 +3784,7 @@ The table above records the v0.2 verification pass. The table below records the 
 ### 2.2 Bibliographic corrections
 
 - `ITU-L1420` was dated 2021 in the bibliography. The current edition is ITU-T L.1420 (02/2012), approved on 6 February 2012; the entry and the citation in Document 19 now use that edition.
-- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 80 entries, all cited.
+- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 83 entries, all cited.
 
 ## 3. Verified figures
 
