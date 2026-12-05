@@ -91,22 +91,43 @@ The accounting boundary is a common failure point. E1-8 defaults to financial co
 9. **Integrate with financial planning.** Show where the plan appears in the budget, the capex committee, the risk register and remuneration.
 10. **Report progress.** Use milestones and leading indicators, not only annual emissions. Explain any deviation and the corrective action.
 
-## Worked example: connecting plan to inventory (illustrative)
+## Worked example: a complete E1-8 / E1-6 / E1-1 reconciliation (illustrative)
 
-The numbers below are invented to show the arithmetic. They are not a benchmark or a company plan.
+The numbers below are invented to show the arithmetic and the boundary checks. They are not a benchmark, a company plan or a forecast. The example uses a 2024 base year, a 2025 current inventory and one 2030 near-term target; a real plan would repeat the bridge for each interim and long-term target year.
 
-A telecom has a 2024 baseline of 100,000 tCO2e for Scope 1 and location-based Scope 2, and 900,000 tCO2e for the Scope 3 categories covered by its target. It adopts a 2030 target of -50% for Scope 1 and 2 and -30% for covered Scope 3. The E1-1 plan lists four levers:
+E1-8 supplies the gross inventory lines `[ESRS-2026-1563, ESRS E1-8, paras. 29-31]`. E1-6 supplies the target and its coverage `[ESRS-2026-1563, ESRS E1-6, paras. 23-24; AR 16]`. E1-1 supplies the levers, capex and milestones `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`; the table follows the TPT implementation-strategy logic of actions, investment and milestones `[TPT, pp. 15-16, 21]`.
 
-| Lever | 2030 reduction (tCO2e) | Capex (EUR million) | Main assumption |
-|---|---:|---:|---|
-| Network energy efficiency | 30,000 | 120 | Traffic growth 20%; efficiency 3% per year |
-| Renewable electricity | 20,000 | 80 | 80% contracted renewable electricity by 2030 |
-| Fleet electrification | 5,000 | 25 | 70% of fleet electric by 2030; grid factor falls |
-| Supplier engagement | 90,000 | 5 | Top suppliers adopt science-based targets |
+The inventory reports market-based and location-based Scope 2. The target and the total use market-based Scope 2; the location-based line is a memo and is not added to the total or used in the gap. The E1-6 target is an absolute reduction of 50% for Scope 1+2 combined and 30% for the covered Scope 3 categories (1, 2, 3, 11 and 15), against 2024. The row-level 2030 targets allocate those percentages pro rata to each line for reconciliation; they are not separate E1-6 targets. The target boundary covers 94.0% of the E1-8 inventory (1,895,000 / 2,015,000) and 92.9% of Scope 3 (1,565,000 / 1,685,000). The remaining 120,000 tCO2e of Scope 3 is reported in E1-8 but lies outside the target.
 
-The planned reductions sum to 145,000 tCO2e, against a required reduction of 50,000 tCO2e for Scope 1 and 2 and 270,000 tCO2e for covered Scope 3. The plan is therefore not yet sufficient for the Scope 3 target. E1-1 should say so, explain the additional levers and assumptions needed, and give the date by which the plan will be updated. A plan that reports only the four levers and omits the gap is not a complete answer.
+| E1-8 line | 2024 base (tCO2e) | 2025 current (tCO2e) | 2030 E1-6 target (tCO2e) | E1-1 lever | Planned reduction vs 2024 (tCO2e) | Capex 2025-2030 (EUR million) | Milestone | Residual gap (tCO2e) |
+|---|---:|---:|---:|---|---:|---:|---|---:|
+| Scope 1 | 90,000 | 84,000 | 45,000 | Fleet electrification; refrigerant and heating replacement | 15,000 | 45 | 2027: 40% electric fleet; 2030: 70% | 30,000 |
+| Scope 2, market-based | 240,000 | 220,000 | 120,000 | Network efficiency; renewable power purchase agreements (PPAs) | 140,000 | 260 | 2026: 60% renewable; 2028: 80%; 2030: 90% | −20,000 |
+| Scope 2, location-based (memo) | 310,000 | 285,000 | n/a | Reported under E1-8; not the target basis | n/a | n/a | Both bases reported annually | n/a |
+| Scope 1+2, market-based (subtotal) | 330,000 | 304,000 | 165,000 | Combined portfolio | 155,000 | 305 | 2030 target gate | 10,000 |
+| Scope 3 Category 1 | 1,050,000 | 1,030,000 | 735,000 | Supplier engagement; circular equipment | 180,000 | 30 | 2027: suppliers covering 70% of spend; 2030: 100% | 135,000 |
+| Scope 3 Category 2 | 260,000 | 255,000 | 182,000 | Circular equipment; supplier engagement | 40,000 | 20 | 2027: refurbished equipment 20%; 2030: 35% | 38,000 |
+| Scope 3 Category 3 | 55,000 | 52,000 | 38,500 | Follows the Scope 2 energy levers | 8,000 | 0 | 2028 factor review | 8,500 |
+| Scope 3 Category 11 | 180,000 | 175,000 | 126,000 | Device efficiency; lifetime extension and take-back | 45,000 | 25 | 2027: repair score; 2030: 30% devices recovered | 9,000 |
+| Scope 3 Category 15 | 20,000 | 19,500 | 14,000 | Investee engagement | 5,000 | 5 | 2027: targets for material investees | 1,000 |
+| Scope 3 covered (subtotal) | 1,565,000 | 1,531,500 | 1,095,500 | Combined portfolio | 278,000 | 80 | 2030 target gate | 191,500 |
+| Target boundary total | 1,895,000 | 1,835,500 | 1,260,500 | Combined portfolio | 433,000 | 385 | 2028 reforecast; 2030 target gate | 201,500 |
+| Other Scope 3 outside target | 120,000 | 120,000 | n/a | No lever in this plan | 0 | 0 | E1-8 only | n/a |
+| Total E1-8 inventory (memo) | 2,015,000 | 1,955,500 | n/a | — | 433,000 | 385 | Annual inventory | n/a |
 
-The example also shows why E1-1 is not a communications exercise. The four levers have different owners, different budgets and different evidence. The plan is credible only when each row can be traced to a business case, a contract or a supplier commitment.
+The arithmetic is:
+
+- Projected 2030 target-boundary emissions are 1,895,000 − 433,000 = 1,462,000 tCO2e.
+- The 2030 target is 165,000 + 1,095,500 = 1,260,500 tCO2e.
+- The residual gap is 1,462,000 − 1,260,500 = 201,500 tCO2e. That is 10.6% of the 2024 target-boundary base and 16.0% above the target.
+
+The planned levers cover 433,000 of the 634,500 tCO2e required, or 68.2%. Scope 1+2 accounts for 10,000 tCO2e of the gap and covered Scope 3 for 191,500 tCO2e. Category 1 alone accounts for 135,000 tCO2e, or 67.0% of the total gap. The Scope 2 market-based line over-delivers by 20,000 tCO2e against its allocated target, but that does not close the 30,000 tCO2e Scope 1 shortfall; the combined Scope 1+2 gap is 10,000 tCO2e. The offset is available only because E1-6 sets a combined Scope 1+2 target. It is not a credit against Scope 3, and the negative row gap should not be read as a transferable surplus.
+
+The 385 million capex is about EUR 889 per tonne of planned reduction (385,000,000 / 433,000), undiscounted. That average is not a marginal cost and should not be used to rank levers. More importantly, the 201,500 tCO2e gap has no lever or capex line in the table. The plan therefore does not yet reconcile to the 2030 target: E1-1 should disclose the shortfall, name the additional levers and funding required, and state when the plan will be updated. The 2028 reforecast is the milestone that should trigger that update if the gap remains.
+
+The boundary checks are as important as the arithmetic. The 120,000 tCO2e outside the target is not part of the gap; it is inventory that E1-8 must still report. The 70,000 tCO2e difference between location-based and market-based Scope 2 in 2024 is an accounting difference, not a reduction, and it is not added to the market-based total. The target uses 100% of Scope 1+2 and 92.9% of Scope 3; E1-6 would disclose the coverage percentages and the target's market-based Scope 2 basis `[ESRS-2026-1563, ESRS E1-6, para. 24(b); AR 12]`.
+
+This table reconciles one 2030 target on one perimeter. Locked-in emissions beyond 2030, long-term targets, removals and the location-based trajectory need their own bridges. A complete E1-1 answer says which of those bridges exist and which do not.
 
 ## Common errors
 
