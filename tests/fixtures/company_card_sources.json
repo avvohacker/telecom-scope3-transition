@@ -1,0 +1,127 @@
+{
+  "description": "Absolute Scope 3 category values used to check the percentages in corpus/reference/company-data-cards.md. Values are decimal strings to avoid binary floating-point rounding. A list is summed; T-Mobile reports Category 11 as direct plus indirect use-phase lines.",
+  "companies": {
+    "Deutsche Telekom": {
+      "year": "2025",
+      "scope3_reported": "8507234",
+      "categories": {
+        "1": "3064914",
+        "2": "1834815",
+        "11": "1362542",
+        "13": "856577",
+        "15": "108908"
+      },
+      "source_locator": "DT-AR-2025, p. 133"
+    },
+    "Vodafone": {
+      "year": "FY25",
+      "scope3_reported": "6.61",
+      "categories": {},
+      "reported_shares": {
+        "15": "23.0"
+      },
+      "source_locator": "VODAFONE-AR-2025, p. 36"
+    },
+    "Telefónica": {
+      "year": "2025",
+      "scope3_reported": "2800109",
+      "categories": {
+        "1": "1830025",
+        "2": "392574",
+        "11": "82505",
+        "13": "301876",
+        "15": "22918"
+      },
+      "source_locator": "TELEFONICA-AR-2025, p. 103"
+    },
+    "Orange": {
+      "year": "2025",
+      "scope3_reported": "4054932",
+      "categories": {
+        "1": "2108179",
+        "2": "909913",
+        "11": "202499",
+        "13": "340149"
+      },
+      "source_locator": "ORANGE-URD-2025, p. 383"
+    },
+    "BT Group": {
+      "year": "FY25",
+      "scope3_reported": "2853536",
+      "categories": {
+        "1": "1862225",
+        "2": "225138",
+        "11": "207907",
+        "13": "220544",
+        "15": "0"
+      },
+      "source_locator": "BT-CRP-2025, pp. 7-8"
+    },
+    "TIM": {
+      "year": "2025",
+      "scope3_reported": "2202376.07",
+      "categories": {
+        "1": "1563689.88",
+        "2": "310727.26",
+        "11": "153754.04",
+        "13": "63586.96",
+        "15": "22678.20"
+      },
+      "source_locator": "TIM-AR-2025, p. 193"
+    },
+    "AT&T": {
+      "year": "2025",
+      "scope3_reported": "7831937",
+      "categories": {
+        "1": "2836562",
+        "2": "2214103",
+        "11": "325923",
+        "13": "745741",
+        "15": "17643"
+      },
+      "source_locator": "ATT-2025, KPI table"
+    },
+    "Verizon": {
+      "year": "2025",
+      "scope3_reported": "11999234",
+      "categories": {
+        "1": "8517235",
+        "2": "515900",
+        "11": "2229905"
+      },
+      "source_locator": "VERIZON-2025, p. 3"
+    },
+    "T-Mobile US": {
+      "year": "2025",
+      "scope3_reported": "4991221",
+      "categories": {
+        "1": "1616043",
+        "2": "1039801",
+        "11": [
+          "1088234",
+          "506434"
+        ],
+        "15": "29989"
+      },
+      "source_locator": "TMOBILE-2025, p. 3"
+    },
+    "Cellnex": {
+      "year": "2025",
+      "scope3_reported": "603073",
+      "categories": {
+        "1": "54340",
+        "2": "385688",
+        "8": "76659",
+        "13": "47351",
+        "15": "1652"
+      },
+      "source_locator": "CELLNEX-2025, p. 101"
+    },
+    "Equinix": {
+      "year": "2025",
+      "scope3_reported": "1623900",
+      "categories": {},
+      "source_locator": "EQUINIX-2025, p. 3"
+    }
+  }
+}
