@@ -42,12 +42,16 @@ REQUIRED = (
     "licence",
 )
 STATUSES = {"downloaded", "metadata-only"}
-DOMAINS = {"net-zero", "methodology", "energy-efficiency", "5g"}
+DOMAINS = {"net-zero", "methodology", "standards", "energy-efficiency", "5g"}
 
 FIELDS = [
     {"name": "id", "type": "string", "description": "Stable identifier of the source; also the card's file name."},
     {"name": "title", "type": "string", "description": "Title as printed on the document or its official page."},
-    {"name": "domain", "type": "string", "description": "Thematic domain: net-zero, methodology, energy-efficiency or 5g."},
+    {
+        "name": "domain",
+        "type": "string",
+        "description": "Thematic domain: net-zero, methodology, standards, energy-efficiency or 5g.",
+    },
     {"name": "host", "type": "string", "description": "Web domain of the official URL, as a reader would check it."},
     {"name": "publisher", "type": "string", "description": "Organisation that published the document."},
     {"name": "year", "type": "integer", "description": "Publication year stated by the document or its page."},
@@ -146,7 +150,10 @@ def read_cards() -> list[dict[str, object]]:
                 "card": relative,
             }
         )
-    order = {domain: index for index, domain in enumerate(["net-zero", "methodology", "energy-efficiency", "5g"])}
+    order = {
+        domain: index
+        for index, domain in enumerate(["net-zero", "methodology", "standards", "energy-efficiency", "5g"])
+    }
     cards.sort(key=lambda card: (order[card["domain"]], -card["year"], card["id"]))
     return cards
 
