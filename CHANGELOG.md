@@ -22,6 +22,7 @@ All notable changes to the telecom Scope 3 transition corpus are recorded in thi
 
 ### Fixed
 
+- The Pages workflow uploaded the site artifact and deployed it from the same job, so the deployment could list the run's artifacts before the upload had become visible; a re-run then left two `github-pages` artifacts in the run and the deployment stopped. The upload moved to a `build` job that deletes any earlier `github-pages` artifact before uploading, and `deploy` now needs it.
 - The `v0.6` snapshot's `checksums.sha256` was regenerated with bare file names, which the workflow's `sha256sum -c` cannot resolve from the repository root: the check failed after the push and the deployment was skipped. The file now carries the `docs/dist/v0.6/` paths produced by the README recipe, and `tests/test_site_checksums.py` pins the prefix, the coverage of the snapshot and every digest, so the same slip fails in the test suite instead of in the deployment.
 
 ## 0.5 — 2026-12-04
