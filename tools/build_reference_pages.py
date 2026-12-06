@@ -30,6 +30,7 @@ NAV = [
     ("estimates.html", "Estimates"),
     ("method.html", "Method"),
     ("corpus.html", "Corpus"),
+    ("sources.html", "Sources"),
     ("data.html", "Data"),
     ("gaps.html", "Gaps"),
     ("search.html", "Search"),

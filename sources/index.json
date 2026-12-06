@@ -1,0 +1,77 @@
+{
+ "version": 1,
+ "description": "Import register of the primary sources filed under sources/.",
+ "fields": [
+  {
+   "name": "id",
+   "type": "string",
+   "description": "Stable identifier of the source; also the card's file name."
+  },
+  {
+   "name": "title",
+   "type": "string",
+   "description": "Title as printed on the document or its official page."
+  },
+  {
+   "name": "domain",
+   "type": "string",
+   "description": "Thematic domain: net-zero, methodology, energy-efficiency or 5g."
+  },
+  {
+   "name": "host",
+   "type": "string",
+   "description": "Web domain of the official URL, as a reader would check it."
+  },
+  {
+   "name": "publisher",
+   "type": "string",
+   "description": "Organisation that published the document."
+  },
+  {
+   "name": "year",
+   "type": "integer",
+   "description": "Publication year stated by the document or its page."
+  },
+  {
+   "name": "url",
+   "type": "string",
+   "description": "Official landing page of the document."
+  },
+  {
+   "name": "sha256",
+   "type": "string",
+   "description": "SHA-256 of the downloaded file; empty when no file was obtained."
+  },
+  {
+   "name": "accessed",
+   "type": "string",
+   "description": "Access date, ISO 8601 (YYYY-MM-DD)."
+  },
+  {
+   "name": "status",
+   "type": "string",
+   "description": "'downloaded' when a file was obtained and hashed, 'metadata-only' when access needs an account or a form."
+  },
+  {
+   "name": "card",
+   "type": "string",
+   "description": "Repository path of the source card."
+  }
+ ],
+ "totals": {
+  "sources": 8,
+  "downloaded": 5,
+  "metadata_only": 3,
+  "domains": 4
+ },
+ "rows": [
+{"id": "gsma-mnz-2026", "title": "Mobile Net Zero 2026: State of the Industry on Climate Action", "domain": "net-zero", "host": "gsma.com", "publisher": "GSMA", "year": 2026, "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/gsma_resources/mobile-net-zero-2026", "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30", "accessed": "2026-12-06", "status": "downloaded", "card": "sources/gsma/gsma-mnz-2026.md"},
+{"id": "gsma-mnz-2025", "title": "Mobile Net Zero 2025: State of the Industry on Climate Action", "domain": "net-zero", "host": "gsma.com", "publisher": "GSMA", "year": 2025, "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/climate-action/mobile-net-zero-2025", "sha256": "4dc1fa012ed6169c029f1bd8056f1324a970f5a01c1c90a1024c9cb820bd766b", "accessed": "2026-12-06", "status": "downloaded", "card": "sources/gsma/gsma-mnz-2025.md"},
+{"id": "gsma-mnz-2024", "title": "Mobile Net Zero 2024: State of the Industry on Climate Action", "domain": "net-zero", "host": "gsma.com", "publisher": "GSMA", "year": 2024, "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/climate-action/mobile-net-zero-2024", "sha256": "551f39b05e5743545e87796920aaf3ec25c0d3913d848776b7cec5032f7d55f4", "accessed": "2026-12-06", "status": "downloaded", "card": "sources/gsma/gsma-mnz-2024.md"},
+{"id": "gsma-esg-metrics-2024", "title": "ESG Metrics for Mobile: Realising value for society through common industry KPIs", "domain": "methodology", "host": "gsma.com", "publisher": "GSMA", "year": 2024, "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/esg-metrics-for-mobile", "sha256": "5b80120e7ee290574af305c0070565068cea4a9b6757f213b72fbdb853bab74f", "accessed": "2026-12-06", "status": "downloaded", "card": "sources/gsma/gsma-esg-metrics-2024.md"},
+{"id": "gsmai-going-green-4e-2025", "title": "Going green: measuring the energy efficiency of mobile networks (fourth edition)", "domain": "energy-efficiency", "host": "gsmaintelligence.com", "publisher": "GSMA Intelligence", "year": 2025, "url": "https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition", "sha256": "", "accessed": "2026-12-06", "status": "metadata-only", "card": "sources/gsma/gsmai-going-green-4e-2025.md"},
+{"id": "gsmai-going-green-2e-2023", "title": "Going green: benchmarking the energy efficiency of mobile networks (second edition)", "domain": "energy-efficiency", "host": "gsmaintelligence.com", "publisher": "GSMA Intelligence", "year": 2023, "url": "https://www.gsmaintelligence.com/research/going-green-benchmarking-the-energy-efficiency-of-mobile-networks-second-edition", "sha256": "", "accessed": "2026-12-06", "status": "metadata-only", "card": "sources/gsma/gsmai-going-green-2e-2023.md"},
+{"id": "gsmai-true-north-2024", "title": "True north: a guide to green network evolution", "domain": "5g", "host": "gsma.com", "publisher": "GSMA Intelligence", "year": 2024, "url": "https://www.gsma.com/get-involved/gsma-foundry/wp-content/uploads/2024/12/131224-True-North-Green-Network.pdf", "sha256": "8d84fe68bc87fbb550df80187e93e819ab12f2ec00e0f987a58b797651911970", "accessed": "2026-12-06", "status": "downloaded", "card": "sources/gsma/gsmai-true-north-2024.md"},
+{"id": "gsmai-5g-energy-2020", "title": "5G energy efficiencies: green is the new black", "domain": "5g", "host": "gsmaintelligence.com", "publisher": "GSMA Intelligence", "year": 2020, "url": "https://www.gsmaintelligence.com/research/5g-energy-efficiencies-green-is-the-new-black", "sha256": "", "accessed": "2026-12-06", "status": "metadata-only", "card": "sources/gsma/gsmai-5g-energy-2020.md"}
+ ]
+}

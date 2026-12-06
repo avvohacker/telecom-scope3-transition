@@ -1,0 +1,49 @@
+---
+id: gsmai-going-green-4e-2025
+title: "Going green: measuring the energy efficiency of mobile networks (fourth edition)"
+publisher: "GSMA Intelligence"
+domain: energy-efficiency
+year: 2025
+version: "Fourth edition, March 2025"
+url: https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition
+file_url: ""
+accessed: 2026-12-06
+status: metadata-only
+sha256: ""
+bytes: 0
+pages: 22
+licence: "No licence visible; the report is locked behind a free GSMA Intelligence account."
+corpus_keys: []
+---
+
+# Going green: measuring the energy efficiency of mobile networks (fourth edition)
+
+**Publisher.** GSMA Intelligence, the research arm of the GSMA.
+
+**Year and version.** March 2025, fourth edition of the benchmarking series.
+
+**Official URL.** <https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition>
+
+**Accessed.** 2026-12-06.
+
+**File.** Not downloaded. The public page is visible, but the report is locked: it asks the reader to create a free account or sign in before downloading. No hash is recorded, because no file was obtained.
+
+**Rights.** No licence is visible on the public page. The report pages that are visible carry no reuse statement; this card therefore records only what the public page shows.
+
+## What it contains that the corpus needs
+
+- The current edition of the network energy benchmark that the corpus uses for energy-intensity figures: the public page states that 16 operator groups took part, providing data on 95 networks in 73 countries and serving more than 1.7 billion connections, about 21% of total cellular connections.
+- Measured rather than modelled network energy consumption, efficiency and fuel sources, collected on an anonymised basis from participating operators.
+- A definition of the metrics an operator can use to compare itself with a peer group, which is the operational counterpart of the corpus's method chapter on intensity metrics.
+- The distinction between active and passive infrastructure, the split that decides whether a network's energy is reported in Scope 1, Scope 2 or a leased-asset category.
+- The limits of a benchmark: a participating sample is not a census, and the corpus needs that caveat whenever it quotes a sector intensity.
+- A year-on-year comparison with earlier editions, useful when an efficiency trend is quoted.
+
+## Quotation
+
+The public page describes the project as one that "aims to quantify network energy consumption, efficiency levels and fuel sources" from real-world operator data.
+
+## Links
+
+- Report page: <https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition>
+- Corpus bibliography: no key cites this edition; `GSMAI-EE` cites the second edition.

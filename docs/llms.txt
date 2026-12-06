@@ -29,6 +29,7 @@ These are the v0.6 snapshots. Each URL is versioned; a later release adds a new 
 - [Estimated figures](https://avvohacker.github.io/telecom-scope3-transition/estimates.html): numbers that remain modelled, derived, illustrative or rule-based, with the reason for each.
 - [Method](https://avvohacker.github.io/telecom-scope3-transition/method.html): source hierarchy, citation convention, status codes and limitations.
 - [Corpus index](https://avvohacker.github.io/telecom-scope3-transition/corpus.html): the 28 indexed documents, company data cards, bibliography and glossary, linked to the canonical Markdown.
+- [Primary sources](https://avvohacker.github.io/telecom-scope3-transition/sources.html): the imported documents behind the corpus, with title, publisher, year, official link, access date and file hash, and no reproduced text.
 - [Data and machine contract](https://avvohacker.github.io/telecom-scope3-transition/data.html): exports, identifiers, schemas, checksums and validation commands.
 - [Gaps and open questions](https://avvohacker.github.io/telecom-scope3-transition/gaps.html): deliberate omissions, evidence limits and the questions that would change the work.
 - [Cite the work](https://avvohacker.github.io/telecom-scope3-transition/cite.html): citation formats for the corpus, a document, a chunk and the data.
