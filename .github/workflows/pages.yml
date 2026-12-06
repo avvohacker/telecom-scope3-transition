@@ -76,16 +76,15 @@ jobs:
       - name: Run the Node test suite
         run: node --test "tests/**/*.js"
 
-  deploy:
+  # The artifact is uploaded here and deployed from the next job, so the
+  # deployment never looks for an artifact the run is still creating.
+  build:
     needs: [validate, test-python, test-node]
     if: github.event_name != 'pull_request'
     permissions:
       contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      # Needed to delete a leftover github-pages artifact from an earlier attempt.
+      actions: write
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -94,11 +93,54 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
+      # Artifacts belong to the run, not to the attempt: re-running a failed job
+      # uploads a second github-pages artifact, and deploy-pages refuses to pick
+      # one when it finds two. Clear the earlier uploads first.
+      - name: Delete a leftover github-pages artifact
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPOSITORY: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          artifacts_url="https://api.github.com/repos/${REPOSITORY}/actions/runs/${RUN_ID}/artifacts?per_page=100"
+          curl_headers=(
+            --header "Authorization: Bearer ${GH_TOKEN}"
+            --header "Accept: application/vnd.github+json"
+            --header "X-GitHub-Api-Version: 2022-11-28"
+          )
+          ids=$(curl --silent --show-error --fail "${curl_headers[@]}" "${artifacts_url}" \
+            | jq --raw-output '.artifacts[] | select(.name == "github-pages") | .id')
+          if [ -z "${ids}" ]; then
+            echo "No github-pages artifact in run ${RUN_ID}."
+            exit 0
+          fi
+          for id in ${ids}; do
+            echo "Deleting github-pages artifact ${id} from run ${RUN_ID}."
+            curl --silent --show-error --fail --request DELETE "${curl_headers[@]}" \
+              "https://api.github.com/repos/${REPOSITORY}/actions/artifacts/${id}"
+          done
+          left=$(curl --silent --show-error --fail "${curl_headers[@]}" "${artifacts_url}" \
+            | jq '[.artifacts[] | select(.name == "github-pages")] | length')
+          echo "github-pages artifacts left in run ${RUN_ID}: ${left}"
+          test "${left}" = "0"
+
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: docs
 
+  deploy:
+    needs: build
+    if: github.event_name != 'pull_request'
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
