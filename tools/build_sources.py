@@ -3,9 +3,10 @@
 
 Each imported source has a Markdown card under ``sources/<publisher>/<id>.md``
 whose YAML-style frontmatter records its metadata. This script reads those
-cards, writes ``sources/index.json`` and fills the list and filter blocks of
-``docs/sources.html``, so the index, the site page and the cards cannot drift
-apart.
+cards, writes ``sources/index.json``, publishes an identical copy at
+``docs/sources/index.json`` so the register can be read from the site, and fills
+the list and filter blocks of ``docs/sources.html``, so the index, its published
+copy, the site page and the cards cannot drift apart.
 
 It fetches nothing and hashes nothing: a card records the SHA-256 of a file that
 was downloaded and hashed by hand, and a card without a file says so.
@@ -26,6 +27,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = "sources"
 INDEX = "sources/index.json"
+INDEX_COPY = "docs/sources/index.json"
 PAGE = "docs/sources.html"
 REPO_URL = "https://github.com/avvohacker/telecom-scope3-transition/blob/main"
 
@@ -250,7 +252,7 @@ def build() -> dict[str, str]:
     page = replace_block(page, "sources:rows", render_rows(cards))
     index = render_index(cards)
     json.loads(index)
-    return {INDEX: index, PAGE: page}
+    return {INDEX: index, INDEX_COPY: index, PAGE: page}
 
 
 def main() -> int:
@@ -276,6 +278,7 @@ def main() -> int:
         return 0
 
     for name, text in outputs.items():
+        (ROOT / name).parent.mkdir(parents=True, exist_ok=True)
         (ROOT / name).write_text(text, encoding="utf-8")
         print(f"wrote {name}")
     return 0

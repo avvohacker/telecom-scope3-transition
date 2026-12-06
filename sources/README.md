@@ -52,6 +52,25 @@ Third-party documents remain subject to their own rights. The repository's own l
 1. Confirm the document exists at a publisher URL, and record what the page says about title, year and edition.
 2. Download it if the publisher allows it without an account; compute the hash, the byte count and the page count.
 3. Write the card with the fields above, a body of five to ten lines on what the document contains that the corpus needs, and the links.
-4. Run `python3 tools/build_sources.py` to rebuild `index.json` and the site table, then `python3 tools/build_sources.py --check` to confirm the three agree.
+4. Run `python3 tools/build_sources.py` to rebuild `index.json`, its published copy at `docs/sources/index.json` and the site table, then `python3 tools/build_sources.py --check` to confirm the four agree. The validation job also runs `cmp sources/index.json docs/sources/index.json`, so the copy served with the site cannot differ from the register.
 
 Adding a source does not change the corpus. A document becomes a citation when the editorial decision is taken, and that decision changes the bibliography and the declared counts, so it is made deliberately and not as a side effect of an import.
+
+## Known discrepancies
+
+Places where a publisher's documents disagree with each other, or where the corpus and a document it cites do not say the same thing. They are recorded here and nowhere else: no count, figure or corpus sentence was changed on the strength of an entry below.
+
+### SBTi Corporate Net-Zero Standard V2.0: effective date and approval dates
+
+The corpus says V2.0 is in effect from 31 January 2027, with a transition from Q1 2027 to Q1 2028, and cites the standard at page 6. Read against the June 2026 file (`sources/sbti/sbti-cnzs-v2-2026.md`):
+
+- The version history at the front of the standard, on an unnumbered page (page 4 of the PDF), prints release date **11 June 2026** and effective date **1 February 2027**.
+- Printed page 6, the page the corpus cites, is the executive summary. The only date sentence there is "Version 1 of the Standard will remain open for setting targets until the end of 2027."
+- The approval dates the corpus gives (Technical Council 8 May 2026, Board of Trustees 21 May 2026) do not appear in the standard. They appear in the *Main Changes Document*, which also states "Corporate Net-Zero Standard V2.0 will be in effect as of 31 January 2027" and a transition period "between Q1 2027 and Q1 2028".
+- SBTi Services' transition guide for companies gives 1 February 2027 as the date validations open and 31 January 2028 as the date V1.3.1 submissions close.
+
+So the corpus's dates match the Main Changes Document and the validation timetable, and are one day earlier than the version history of the standard itself. The standard does not carry the approval dates at all, and the page cited for them is the executive summary rather than the version history.
+
+### GHG Protocol: the calculation guidance edition
+
+The corpus describes `GHGP-S3-GUIDE` as the *Technical Guidance for Calculating Scope 3 Emissions* "including the updated chapter 'Selecting calculation methods', October 2025". The file at the URL the corpus gives is the **2013** edition: its copyright page reads 2013, it contains no text dated 2025, and what it has on the subject is an introduction section titled "Selecting calculation methods" at page 11, not a chapter. If a 2025 revision is published, it is not in that file.

@@ -46,6 +46,9 @@ jobs:
       - name: Check the source import register
         run: python3 tools/build_sources.py --check
 
+      - name: Check the published register copy is identical
+        run: cmp sources/index.json docs/sources/index.json
+
       - name: Check the numeric value inventory
         run: python3 tools/inventory_numbers.py --check
 
