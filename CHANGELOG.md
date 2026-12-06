@@ -20,6 +20,10 @@ All notable changes to the telecom Scope 3 transition corpus are recorded in thi
 - The company cards were cross-checked against their sources: four more corrections were added to the register, the cards gained a Scope 2 location column (a value only where the cited source prints one, `n.d.` otherwise), and the table export contract moved to schema version 1.3 with `scope2_location_tco2e` and `scope2_location_reported`.
 - A source pass filled the Scope 2 location column company by company: 23 more company-year cells now carry a printed value with its exact page, two T-Mobile US cells are `n.v.` because the publisher returned HTTP 403, and six cells stay `n.d.` because BT and Vodafone print only regional or wider-perimeter figures. The export and schema description treat `n.v.` as null, and no cell is estimated or summed from regional cells.
 
+### Fixed
+
+- The `v0.6` snapshot's `checksums.sha256` was regenerated with bare file names, which the workflow's `sha256sum -c` cannot resolve from the repository root: the check failed after the push and the deployment was skipped. The file now carries the `docs/dist/v0.6/` paths produced by the README recipe, and `tests/test_site_checksums.py` pins the prefix, the coverage of the snapshot and every digest, so the same slip fails in the test suite instead of in the deployment.
+
 ## 0.5 — 2026-12-04
 
 ### Added
