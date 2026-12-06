@@ -85,16 +85,17 @@
         "GHGP-S3",
         "GHGP-CS-P1-2025",
         "GHGP-ISO-2026",
+        "ITU-L1450",
         "ITU-SUP57",
         "ITU-SUP64",
         "NGMN-ESR",
         "CKH-GHG"
       ],
       "last_reviewed": "2026-12-05",
-      "chunks": 10,
-      "words": 1631,
-      "tokens_est": 2171,
-      "sha256": "c096fe5fb3a8d70ef35c1b92bc556d0fdea6ac2497288ad46302c162576f96c1"
+      "chunks": 11,
+      "words": 1782,
+      "tokens_est": 2372,
+      "sha256": "cf27825d3514d15b47dc5ecc10c34f2894e7ddce63d3d352114ddc76a2347285"
     },
     {
       "id": "S3-TEL-02",
@@ -630,7 +631,7 @@
       "chunks": 15,
       "words": 1176,
       "tokens_est": 1564,
-      "sha256": "e77d2ec83ae8d4096df0c6e50ccb8cfca9c445c3602346132e8f56e0965ea7ec"
+      "sha256": "c2df242717a952114f5459a81fa2c9f0760d8e1afe0c0f010596ffb25ff93804"
     },
     {
       "id": "S3-TEL-14",
@@ -761,9 +762,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 10,
-      "words": 1268,
-      "tokens_est": 1687,
-      "sha256": "d937d1bf8819573da77f00f4cc8ead95d7657f8c9a48972dedb80f66884e43c4"
+      "words": 1302,
+      "tokens_est": 1732,
+      "sha256": "3ecfac012eefbc5c237c81b3c035dae1942615d2f7ddffef28ff84f35d0dec68"
     },
     {
       "id": "S3-TEL-17",
@@ -899,15 +900,17 @@
         "GHGP-CS-P1-2025",
         "GHGP-S3-P1-2026",
         "GHGP-ISO-2026",
+        "ITU-L1410",
+        "ITU-L1420",
         "ITU-SUP57",
         "SBTI-CNZS",
         "TPT"
       ],
       "last_reviewed": "2026-12-05",
-      "chunks": 13,
-      "words": 1371,
-      "tokens_est": 1823,
-      "sha256": "b6e18e7269752a28e3595fe6aa2d5bff8dc71e161c2004aa1b8619f93d1a74ed"
+      "chunks": 14,
+      "words": 1540,
+      "tokens_est": 2048,
+      "sha256": "86f899242a8ee60e01e4bd317f9ea7b2fc6504673b827ba0aa9c5eaa49e48bd1"
     },
     {
       "id": "S3-TEL-20",
@@ -1203,9 +1206,9 @@
       "key_sources": [],
       "last_reviewed": "2026-12-05",
       "chunks": 23,
-      "words": 5840,
-      "tokens_est": 7767,
-      "sha256": "864f93e472b33a29d8dc85ab54a7c37b1dbae19992224bbb9f01ae120794577e"
+      "words": 5849,
+      "tokens_est": 7779,
+      "sha256": "3d80fd3f124d67a78e5caa8601d9c51a33a11ff8963ac78303a7449745a4a9b0"
     },
     {
       "id": "S3-TEL-REF-04",

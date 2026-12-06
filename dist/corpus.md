@@ -124,7 +124,7 @@ level: foundational
 scope3_categories: [1, 2, 3, 8, 13, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: []
-key_sources: [GHGP-CORP, GHGP-S2, GHGP-S3, GHGP-CS-P1-2025, GHGP-ISO-2026, ITU-SUP57, ITU-SUP64, NGMN-ESR, CKH-GHG]
+key_sources: [GHGP-CORP, GHGP-S2, GHGP-S3, GHGP-CS-P1-2025, GHGP-ISO-2026, ITU-L1450, ITU-SUP57, ITU-SUP64, NGMN-ESR, CKH-GHG]
 last_reviewed: 2026-12-05
 status: v0.6
 part: foundations
@@ -160,6 +160,12 @@ The choice changes the inventory materially. A company that operates a network i
 The Scope 3 Standard requires the consolidation approach to be disclosed together with the inventory. `[GHGP-S3, ch. 11]`
 
 The Corporate Standard revision would change the financial-control test. The December 2025 phase 1 progress update proposes to define financial control by reference to the company's consolidated financial statements, applying the same accounting standard and consolidation methods, instead of a separate GHG-specific control test. Equity-method investees, associates and joint ventures outside the financial consolidation would leave Scope 1 and 2 and be reported in Category 15 at the owned percentage. `[GHGP-CS-P1-2025, §4.2]` The proposal is a draft, not a standard in force.
+
+## Sector footprint and sector budget
+
+A company boundary is not a sector boundary. ITU-T L.1450 defines both: Part I is the method for the environmental footprint of the ICT sector, built from national and organisational data with explicit treatment of imports, exports and life cycle stages; Part II turns a global carbon budget into a sector budget and a trajectory, using proportional contraction or an adjustment for the sector's net second-order effects. `[ITU-L1450, §1 Scope, p. 1]`
+
+The distinction matters when an operator compares itself with "the sector". A company target is set against a company inventory under the GHG Protocol; a sector trajectory is derived from a different boundary and a different allocation of the budget. The two can be put side by side only after saying which boundary each uses, and a sector figure is not a benchmark that an individual company meets or misses on its own.
 
 ## Leased assets, towers and network sharing
 
@@ -1745,7 +1751,7 @@ In 2023, operators disclosing to CDP purchased 37% of their electricity from ren
 
 ## What changes under SBTi V2.0
 
-The SBTi Corporate Net-Zero Standard V2.0, in effect from 31 January 2027, bases Scope 2 targets only on the location-based inventory. Requirements for market instruments are addressed in the implementation hierarchy, not by treating certificates as an unlimited reduction. `[SBTI-CNZS-V2, §3.3, p. 10]`
+The SBTi Corporate Net-Zero Standard V2.0, in effect from 1 February 2027, bases Scope 2 targets only on the location-based inventory. Requirements for market instruments are addressed in the implementation hierarchy, not by treating certificates as an unlimited reduction. `[SBTI-CNZS-V2, §3.3, p. 10]`
 
 Practical consequence: a company cannot meet a Scope 2 target under V2.0 by purchasing certificates alone. It must reduce physical electricity consumption and the carbon intensity of the electricity it actually consumes, or use instruments in the way the implementation hierarchy allows.
 
@@ -2076,9 +2082,11 @@ Two versions of the SBTi Corporate Net-Zero Standard are relevant:
 | Version | Status | Applies to |
 |---|---|---|
 | V1.3.1 / V1.3.2 | Remains the applicable framework for target validation throughout 2026; available until 31 January 2028 | Companies submitting before the V2.0 transition |
-| V2.0 | Approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027 | Companies submitting from Q1 2027; both versions accepted during the transition to Q1 2028 |
+| V2.0 | In effect from 1 February 2027 | Companies submitting from Q1 2027; both versions accepted during the transition to Q1 2028 |
 
-`[SBTI-CNZS, §1]` `[SBTI-CNZS-V2, §1, p. 6]`
+`[SBTI-CNZS, §1]` `[SBTI-CNZS-V2, Version history, p. 4]`
+
+V2.0 was approved by the SBTi Technical Council on 8 May 2026 and adopted by the Board of Trustees on 21 May 2026. Both dates, and the Q1 2027 to Q1 2028 transition, are stated in the Main Changes Document rather than in the standard. `[SBTI-CNZS-V2, Main Changes Document, p. 4]`
 
 A company setting a target in 2026 should state which version it is using and why. A company preparing for 2027 should model both.
 
@@ -2464,7 +2472,7 @@ level: applied
 scope3_categories: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GHGP-S3, GHGP-S2, GHGP-CS-P1-2025, GHGP-S3-P1-2026, GHGP-ISO-2026, ITU-SUP57, SBTI-CNZS, TPT]
+key_sources: [GHGP-S3, GHGP-S2, GHGP-CS-P1-2025, GHGP-S3-P1-2026, GHGP-ISO-2026, ITU-L1410, ITU-L1420, ITU-SUP57, SBTI-CNZS, TPT]
 last_reviewed: 2026-12-05
 status: v0.6
 part: practice
@@ -2547,6 +2555,14 @@ ITU-T L.1420 provides an organizational ICT methodology that supplements ISO 140
 - Calculate each Scope 3 category independently, then reconcile totals.
 - Store the calculation at the most granular level available (site, supplier, product, country) so it can be reaggregated.
 - Never overwrite a prior year; create a new version.
+
+## Life cycle assessment of goods, networks and services
+
+A Scope 3 inventory measures a company; a life cycle assessment (LCA) measures a product system: one item of equipment, one network or one service. ITU-T L.1410 is the method for the second. It sets the four phases (goal and scope, inventory, impact assessment, interpretation), the boundary that decides which processes belong to the system, and the allocation between a network and the services it carries. `[ITU-L1410, §1 Scope, p. 1]`
+
+An operator needs it twice: to build a supplier's cradle-to-gate figure from components rather than take an industry average, and to state its own network footprint per unit of service. Part II of the recommendation covers the comparison with a reference product system, which is the framework behind any claim that a service avoids emissions elsewhere. `[ITU-L1410, §1 Scope, p. 1]`
+
+L.1420 aggregates LCA results at organisational level, so per-network results can be summed under the organisational boundary and period instead of being re-estimated at each site. `[ITU-L1420, §8]`
 
 ## Quality review
 
@@ -3792,7 +3808,7 @@ The table above records the v0.2 verification pass. The table below records the 
 ### 2.2 Bibliographic corrections
 
 - `ITU-L1420` was dated 2021 in the bibliography. The current edition is ITU-T L.1420 (02/2012), approved on 6 February 2012; the entry and the citation in Document 19 now use that edition.
-- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 83 entries, all cited.
+- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 85 entries, all cited.
 
 ## 3. Verified figures
 
@@ -3856,7 +3872,7 @@ The table above records the v0.2 verification pass. The table below records the 
 | Scope 3 minimum rate, V1 | 2.5% per year linear, well-below 2°C | SBTI-CNZS, p. 18 | R |
 | Base year, V1 | no earlier than 2015 | SBTI-CNZS, C16, p. 21 | R |
 | Near-term timeframe, V1 | 5-10 years from submission | SBTI-CNZS, p. 28 | R |
-| V2 approval and effect | Technical Council 8 May 2026; Board 21 May 2026; effective 31 January 2027 | SBTI-CNZS-V2, p. 6 | R |
+| V2 approval and effect | Technical Council 8 May 2026; Board of Trustees 21 May 2026; effective 1 February 2027 | SBTI-CNZS-V2, version history p. 4; Main Changes Document, p. 4 | R |
 | V2 company categories | Category A and Category B | SBTI-CNZS-V2, p. 8 | R |
 | V2 Scope 3 boundary | every category at least 5% of Categories 1-14 | SBTI-CNZS-V2, §3.4, p. 10 | R |
 | V2 Scope 2 basis | location-based inventory only for target accounting | SBTI-CNZS-V2, §3.3, p. 10 | R |

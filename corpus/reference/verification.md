@@ -92,7 +92,7 @@ The table above records the v0.2 verification pass. The table below records the 
 ### 2.2 Bibliographic corrections
 
 - `ITU-L1420` was dated 2021 in the bibliography. The current edition is ITU-T L.1420 (02/2012), approved on 6 February 2012; the entry and the citation in Document 19 now use that edition.
-- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 83 entries, all cited.
+- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 85 entries, all cited.
 
 ## 3. Verified figures
 
@@ -156,7 +156,7 @@ The table above records the v0.2 verification pass. The table below records the 
 | Scope 3 minimum rate, V1 | 2.5% per year linear, well-below 2°C | SBTI-CNZS, p. 18 | R |
 | Base year, V1 | no earlier than 2015 | SBTI-CNZS, C16, p. 21 | R |
 | Near-term timeframe, V1 | 5-10 years from submission | SBTI-CNZS, p. 28 | R |
-| V2 approval and effect | Technical Council 8 May 2026; Board 21 May 2026; effective 31 January 2027 | SBTI-CNZS-V2, p. 6 | R |
+| V2 approval and effect | Technical Council 8 May 2026; Board of Trustees 21 May 2026; effective 1 February 2027 | SBTI-CNZS-V2, version history p. 4; Main Changes Document, p. 4 | R |
 | V2 company categories | Category A and Category B | SBTI-CNZS-V2, p. 8 | R |
 | V2 Scope 3 boundary | every category at least 5% of Categories 1-14 | SBTI-CNZS-V2, §3.4, p. 10 | R |
 | V2 Scope 2 basis | location-based inventory only for target accounting | SBTI-CNZS-V2, §3.3, p. 10 | R |

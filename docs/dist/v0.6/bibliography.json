@@ -4,7 +4,7 @@
   "canonical_url": "https://avvohacker.github.io/telecom-scope3-transition/",
   "license": "All rights reserved.",
   "source": "corpus/reference/bibliography.md",
-  "entry_count": 83,
+  "entry_count": 85,
   "entries": {
     "GHGP-CORP": {
       "key": "GHGP-CORP",
@@ -23,9 +23,9 @@
     "GHGP-S3-GUIDE": {
       "key": "GHGP-S3-GUIDE",
       "section": "Standards and protocol guidance",
-      "year": 2025,
+      "year": 2013,
       "url": "https://ghgprotocol.org/scope-3-technical-calculation-guidance",
-      "citation": "GHG Protocol. *Technical Guidance for Calculating Scope 3 Emissions* (Scope 3 calculation guidance), including the updated chapter \"Selecting calculation methods\", October 2025.\n<https://ghgprotocol.org/scope-3-technical-calculation-guidance>"
+      "citation": "GHG Protocol. *Technical Guidance for Calculating Scope 3 Emissions* (Scope 3 calculation guidance), 2013 edition, developed with the Carbon Trust. The introduction explains how to select a calculation method (\"Selecting calculation methods\", p. 11); the calculation methods themselves are set out category by category.\n<https://ghgprotocol.org/scope-3-technical-calculation-guidance>"
     },
     "GHGP-S2": {
       "key": "GHGP-S2",
@@ -102,7 +102,7 @@
       "section": "Target setting",
       "year": 2026,
       "url": "https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-version-2.pdf",
-      "citation": "SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028. The standard and the main changes document are separate files; both links are given.\n<https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-version-2.pdf>\n<https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-V2-Main-Changes-Document.pdf>"
+      "citation": "SBTi. *Corporate Net-Zero Standard V2.0*, version history dated 11 June 2026 and in effect from 1 February 2027 (p. 4 of the PDF). The separate *Main Changes Document* records the approval by the Technical Council on 8 May 2026 and adoption by the Board of Trustees on 21 May 2026, sets the transition period from Q1 2027 to Q1 2028, and states the effective date as 31 January 2027; where the two files differ, this corpus follows the version history of the standard itself. Both links are given.\n<https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-version-2.pdf>\n<https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-V2-Main-Changes-Document.pdf>"
     },
     "SBTI-ICT": {
       "key": "SBTI-ICT",
@@ -432,6 +432,20 @@
       "year": 2012,
       "url": "https://www.itu.int/rec/T-REC-L.1420-201202-I/en",
       "citation": "ITU-T. *Recommendation L.1420: Methodology for energy consumption and greenhouse gas emissions impact assessment of information and communication technologies in organizations*, ITU-T L.1420 (02/2012), approved 6 February 2012.\n<https://www.itu.int/rec/T-REC-L.1420-201202-I/en>"
+    },
+    "ITU-L1410": {
+      "key": "ITU-L1410",
+      "section": "Telecom sector",
+      "year": 2024,
+      "url": "https://www.itu.int/rec/T-REC-L.1410",
+      "citation": "ITU-T. *Recommendation L.1410: Methodology for environmental life cycle assessments of information and communication technology goods, networks and services*, ITU-T L.1410 (11/2024), approved November 2024. Part I sets out the life cycle assessment framework for goods, networks and services; Part II covers the comparative analysis against a reference product system (Summary, p. 2).\n<https://www.itu.int/rec/T-REC-L.1410>"
+    },
+    "ITU-L1450": {
+      "key": "ITU-L1450",
+      "section": "Telecom sector",
+      "year": 2025,
+      "url": "https://www.itu.int/rec/T-REC-L.1450",
+      "citation": "ITU-T. *Recommendation L.1450: Methodologies for the assessment of the environmental impact of the information and communication technology sector*, ITU-T L.1450 (12/2025), approved December 2025. Part I is the sector footprint method and Part II the methodology for a sector greenhouse gas budget on a 2 °C or lower trajectory (Clause 1, p. 1).\n<https://www.itu.int/rec/T-REC-L.1450>"
     },
     "ITU-SUP57": {
       "key": "ITU-SUP57",

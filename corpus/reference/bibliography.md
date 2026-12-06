@@ -16,7 +16,7 @@ questions: ["Which sources support a claim?", "Where can I find a source?", "How
 
 # Bibliography
 
-Every citation key used in the corpus resolves to an entry below. The bibliography has 83 entries, all cited in the corpus. Access date is 2026-12-05 unless stated. Prefer a stable publisher page that identifies the cited document; where that page is generic, shared by several documents or no longer serves the cited edition, link the document file directly.
+Every citation key used in the corpus resolves to an entry below. The bibliography has 85 entries, all cited in the corpus. Access date is 2026-12-05 unless stated. Prefer a stable publisher page that identifies the cited document; where that page is generic, shared by several documents or no longer serves the cited edition, link the document file directly.
 
 ## Standards and protocol guidance
 
@@ -36,9 +36,9 @@ GHG Protocol. *Corporate Value Chain (Scope 3) Accounting and Reporting Standard
 
 ### GHGP-S3-GUIDE
 
-Published: 2025.
+Published: 2013.
 
-GHG Protocol. *Technical Guidance for Calculating Scope 3 Emissions* (Scope 3 calculation guidance), including the updated chapter "Selecting calculation methods", October 2025.
+GHG Protocol. *Technical Guidance for Calculating Scope 3 Emissions* (Scope 3 calculation guidance), 2013 edition, developed with the Carbon Trust. The introduction explains how to select a calculation method ("Selecting calculation methods", p. 11); the calculation methods themselves are set out category by category.
 <https://ghgprotocol.org/scope-3-technical-calculation-guidance>
 
 ### GHGP-S2
@@ -118,7 +118,7 @@ Science Based Targets initiative (SBTi). *Corporate Net-Zero Standard*, version 
 
 Published: 2026.
 
-SBTi. *Corporate Net-Zero Standard V2.0* and *Main Changes Document*, approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027, with a transition period from Q1 2027 to Q1 2028. The standard and the main changes document are separate files; both links are given.
+SBTi. *Corporate Net-Zero Standard V2.0*, version history dated 11 June 2026 and in effect from 1 February 2027 (p. 4 of the PDF). The separate *Main Changes Document* records the approval by the Technical Council on 8 May 2026 and adoption by the Board of Trustees on 21 May 2026, sets the transition period from Q1 2027 to Q1 2028, and states the effective date as 31 January 2027; where the two files differ, this corpus follows the version history of the standard itself. Both links are given.
 <https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-version-2.pdf>
 <https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-V2-Main-Changes-Document.pdf>
 
@@ -457,6 +457,20 @@ Published: 2012.
 
 ITU-T. *Recommendation L.1420: Methodology for energy consumption and greenhouse gas emissions impact assessment of information and communication technologies in organizations*, ITU-T L.1420 (02/2012), approved 6 February 2012.
 <https://www.itu.int/rec/T-REC-L.1420-201202-I/en>
+
+### ITU-L1410
+
+Published: 2024.
+
+ITU-T. *Recommendation L.1410: Methodology for environmental life cycle assessments of information and communication technology goods, networks and services*, ITU-T L.1410 (11/2024), approved November 2024. Part I sets out the life cycle assessment framework for goods, networks and services; Part II covers the comparative analysis against a reference product system (Summary, p. 2).
+<https://www.itu.int/rec/T-REC-L.1410>
+
+### ITU-L1450
+
+Published: 2025.
+
+ITU-T. *Recommendation L.1450: Methodologies for the assessment of the environmental impact of the information and communication technology sector*, ITU-T L.1450 (12/2025), approved December 2025. Part I is the sector footprint method and Part II the methodology for a sector greenhouse gas budget on a 2 °C or lower trajectory (Clause 1, p. 1).
+<https://www.itu.int/rec/T-REC-L.1450>
 
 ### ITU-SUP57
 

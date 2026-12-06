@@ -23,9 +23,11 @@ Two versions of the SBTi Corporate Net-Zero Standard are relevant:
 | Version | Status | Applies to |
 |---|---|---|
 | V1.3.1 / V1.3.2 | Remains the applicable framework for target validation throughout 2026; available until 31 January 2028 | Companies submitting before the V2.0 transition |
-| V2.0 | Approved by the Technical Council on 8 May 2026 and adopted by the Board on 21 May 2026; in effect from 31 January 2027 | Companies submitting from Q1 2027; both versions accepted during the transition to Q1 2028 |
+| V2.0 | In effect from 1 February 2027 | Companies submitting from Q1 2027; both versions accepted during the transition to Q1 2028 |
 
-`[SBTI-CNZS, §1]` `[SBTI-CNZS-V2, §1, p. 6]`
+`[SBTI-CNZS, §1]` `[SBTI-CNZS-V2, Version history, p. 4]`
+
+V2.0 was approved by the SBTi Technical Council on 8 May 2026 and adopted by the Board of Trustees on 21 May 2026. Both dates, and the Q1 2027 to Q1 2028 transition, are stated in the Main Changes Document rather than in the standard. `[SBTI-CNZS-V2, Main Changes Document, p. 4]`
 
 A company setting a target in 2026 should state which version it is using and why. A company preparing for 2027 should model both.
 

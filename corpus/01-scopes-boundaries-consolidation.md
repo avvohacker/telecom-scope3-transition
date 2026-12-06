@@ -5,7 +5,7 @@ level: foundational
 scope3_categories: [1, 2, 3, 8, 13, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: []
-key_sources: [GHGP-CORP, GHGP-S2, GHGP-S3, GHGP-CS-P1-2025, GHGP-ISO-2026, ITU-SUP57, ITU-SUP64, NGMN-ESR, CKH-GHG]
+key_sources: [GHGP-CORP, GHGP-S2, GHGP-S3, GHGP-CS-P1-2025, GHGP-ISO-2026, ITU-L1450, ITU-SUP57, ITU-SUP64, NGMN-ESR, CKH-GHG]
 last_reviewed: 2026-12-05
 status: v0.6
 part: foundations
@@ -41,6 +41,12 @@ The choice changes the inventory materially. A company that operates a network i
 The Scope 3 Standard requires the consolidation approach to be disclosed together with the inventory. `[GHGP-S3, ch. 11]`
 
 The Corporate Standard revision would change the financial-control test. The December 2025 phase 1 progress update proposes to define financial control by reference to the company's consolidated financial statements, applying the same accounting standard and consolidation methods, instead of a separate GHG-specific control test. Equity-method investees, associates and joint ventures outside the financial consolidation would leave Scope 1 and 2 and be reported in Category 15 at the owned percentage. `[GHGP-CS-P1-2025, §4.2]` The proposal is a draft, not a standard in force.
+
+## Sector footprint and sector budget
+
+A company boundary is not a sector boundary. ITU-T L.1450 defines both: Part I is the method for the environmental footprint of the ICT sector, built from national and organisational data with explicit treatment of imports, exports and life cycle stages; Part II turns a global carbon budget into a sector budget and a trajectory, using proportional contraction or an adjustment for the sector's net second-order effects. `[ITU-L1450, §1 Scope, p. 1]`
+
+The distinction matters when an operator compares itself with "the sector". A company target is set against a company inventory under the GHG Protocol; a sector trajectory is derived from a different boundary and a different allocation of the budget. The two can be put side by side only after saying which boundary each uses, and a sector figure is not a benchmark that an individual company meets or misses on its own.
 
 ## Leased assets, towers and network sharing
 

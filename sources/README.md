@@ -58,19 +58,21 @@ Adding a source does not change the corpus. A document becomes a citation when t
 
 ## Known discrepancies
 
-Places where a publisher's documents disagree with each other, or where the corpus and a document it cites do not say the same thing. They are recorded here and nowhere else: no count, figure or corpus sentence was changed on the strength of an entry below.
+Places where a publisher's own documents disagree, and where the corpus has to choose one. Each entry records what the documents say and which one the corpus followed, so a later reader can see why the text reads as it does.
 
-### SBTi Corporate Net-Zero Standard V2.0: effective date and approval dates
+### SBTi Corporate Net-Zero Standard V2.0: two effective dates, one day apart
 
-The corpus says V2.0 is in effect from 31 January 2027, with a transition from Q1 2027 to Q1 2028, and cites the standard at page 6. Read against the June 2026 file (`sources/sbti/sbti-cnzs-v2-2026.md`):
+The SBTi publishes the standard and a separate *Main Changes Document*, and the two print different effective dates:
 
-- The version history at the front of the standard, on an unnumbered page (page 4 of the PDF), prints release date **11 June 2026** and effective date **1 February 2027**.
-- Printed page 6, the page the corpus cites, is the executive summary. The only date sentence there is "Version 1 of the Standard will remain open for setting targets until the end of 2027."
-- The approval dates the corpus gives (Technical Council 8 May 2026, Board of Trustees 21 May 2026) do not appear in the standard. They appear in the *Main Changes Document*, which also states "Corporate Net-Zero Standard V2.0 will be in effect as of 31 January 2027" and a transition period "between Q1 2027 and Q1 2028".
-- SBTi Services' transition guide for companies gives 1 February 2027 as the date validations open and 31 January 2028 as the date V1.3.1 submissions close.
+- The version history at the front of the standard, on an unnumbered page (page 4 of the PDF), gives release **11 June 2026** and effective **1 February 2027**.
+- The *Main Changes Document*, p. 4, gives the approval dates (Technical Council 8 May 2026, Board of Trustees 21 May 2026), the transition period from Q1 2027 to Q1 2028, and states "Corporate Net-Zero Standard V2.0 will be in effect as of 31 January 2027".
 
-So the corpus's dates match the Main Changes Document and the validation timetable, and are one day earlier than the version history of the standard itself. The standard does not carry the approval dates at all, and the page cited for them is the executive summary rather than the version history.
+The corpus follows the version history of the standard and says **1 February 2027**, and attributes the approval dates and the transition to the Main Changes Document, p. 4. The earlier corpus text said 31 January 2027 and cited page 6 of the standard, which is the executive summary and carries neither date; that citation was wrong and is corrected. This is the one place where the corpus overrides a publisher's sentence rather than averaging the two.
 
 ### GHG Protocol: the calculation guidance edition
 
-The corpus describes `GHGP-S3-GUIDE` as the *Technical Guidance for Calculating Scope 3 Emissions* "including the updated chapter 'Selecting calculation methods', October 2025". The file at the URL the corpus gives is the **2013** edition: its copyright page reads 2013, it contains no text dated 2025, and what it has on the subject is an introduction section titled "Selecting calculation methods" at page 11, not a chapter. If a 2025 revision is published, it is not in that file.
+The corpus described `GHGP-S3-GUIDE` as including an "updated chapter 'Selecting calculation methods', October 2025". The file the publisher serves at that URL is the **2013** edition: the copyright page reads 2013, and the subject appears as an introduction section, "Selecting calculation methods", at p. 11, not as a chapter. The landing page, opened in a browser on 2026-12-06, offers the full guide and a set of chapter PDFs dated 2022, with no 2025 revision and no separate URL for one. The corpus entry now describes the 2013 edition and the section where the guidance actually sits.
+
+### Landing pages
+
+The three GHG Protocol landing pages used by the cards (the scope 3 standard, the calculation guidance, the product standard) were opened in a browser on 2026-12-06; each returned HTTP 200 with its title and body text. That host rejects scripted requests with 403, which is why the cards give the file as `file_url` and the page as `url`. No link needed replacing.

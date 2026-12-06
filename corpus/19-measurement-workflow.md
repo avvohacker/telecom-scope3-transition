@@ -5,7 +5,7 @@ level: applied
 scope3_categories: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GHGP-S3, GHGP-S2, GHGP-CS-P1-2025, GHGP-S3-P1-2026, GHGP-ISO-2026, ITU-SUP57, SBTI-CNZS, TPT]
+key_sources: [GHGP-S3, GHGP-S2, GHGP-CS-P1-2025, GHGP-S3-P1-2026, GHGP-ISO-2026, ITU-L1410, ITU-L1420, ITU-SUP57, SBTI-CNZS, TPT]
 last_reviewed: 2026-12-05
 status: v0.6
 part: practice
@@ -88,6 +88,14 @@ ITU-T L.1420 provides an organizational ICT methodology that supplements ISO 140
 - Calculate each Scope 3 category independently, then reconcile totals.
 - Store the calculation at the most granular level available (site, supplier, product, country) so it can be reaggregated.
 - Never overwrite a prior year; create a new version.
+
+## Life cycle assessment of goods, networks and services
+
+A Scope 3 inventory measures a company; a life cycle assessment (LCA) measures a product system: one item of equipment, one network or one service. ITU-T L.1410 is the method for the second. It sets the four phases (goal and scope, inventory, impact assessment, interpretation), the boundary that decides which processes belong to the system, and the allocation between a network and the services it carries. `[ITU-L1410, §1 Scope, p. 1]`
+
+An operator needs it twice: to build a supplier's cradle-to-gate figure from components rather than take an industry average, and to state its own network footprint per unit of service. Part II of the recommendation covers the comparison with a reference product system, which is the framework behind any claim that a service avoids emissions elsewhere. `[ITU-L1410, §1 Scope, p. 1]`
+
+L.1420 aggregates LCA results at organisational level, so per-network results can be summed under the organisational boundary and period instead of being re-estimated at each site. `[ITU-L1420, §8]`
 
 ## Quality review
 

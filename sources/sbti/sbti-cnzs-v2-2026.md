@@ -20,7 +20,7 @@ corpus_keys: [SBTI-CNZS-V2]
 
 **Publisher.** Science Based Targets initiative (SBTi).
 
-**Year and version.** June 2026, version 2.0. The document records a full revision, with consultation drafts in March and November 2025 and an effective date after the 1.3.x series.
+**Year and version.** June 2026, version 2.0. The document records a full revision, with consultation drafts in March and November 2025 and an effective date after the 1.3.x series. The version history prints 11 June 2026 as the release date and 1 February 2027 as the effective date; the separate *Main Changes Document* prints 31 January 2027 (see `sources/README.md`, Known discrepancies).
 
 **Official URL.** <https://sciencebasedtargets.org/corporate-net-zero-standard-v2>
 
