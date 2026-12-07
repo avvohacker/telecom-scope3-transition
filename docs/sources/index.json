@@ -59,8 +59,8 @@
   }
  ],
  "totals": {
-  "sources": 75,
-  "downloaded": 63,
+  "sources": 76,
+  "downloaded": 64,
   "metadata_only": 12,
   "domains": 7
  },
@@ -89,6 +89,7 @@
 {"id": "telekom-cdp-climate-response-2025", "title": "Deutsche Telekom AG 2025 CDP Corporate Questionnaire 2025", "domain": "net-zero", "host": "cr-report.telekom.com", "publisher": "Deutsche Telekom AG", "year": 2025, "url": "https://www.cr-report.telekom.com/crwissen/categories/enviroment", "sha256": "25107d72c4e6095820a438d7a17416f140de01819df3955882bfbc174807d464", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/telekom/telekom-cdp-climate-response-2025.md"},
 {"id": "telekom-climate-transition-plan-2025", "title": "Corporate Responsibility Report 2025: Environment, chapter 'Climate protection: our path to achieving net zero by 2040'", "domain": "net-zero", "host": "report.telekom.com", "publisher": "Deutsche Telekom AG", "year": 2025, "url": "https://report.telekom.com/cr-report/2025/environment/climate-protection.html", "sha256": "a8bcdd156d3a2075cbd256461afd7bb31cba6f5afc4e77a50e80da4a75404980", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/telekom/telekom-climate-transition-plan-2025.md"},
 {"id": "vantage-towers-sustainability-report-fy25", "title": "We CARE Sustainability Report FY25", "domain": "net-zero", "host": "vantagetowers.com", "publisher": "Vantage Towers AG", "year": 2025, "url": "https://www.vantagetowers.com/sites/tower-co-v2/files/home/vantage-towers/homepage/VT-sustainability-report-fy25.pdf", "sha256": "d9ae281f2c0ff7b2e43973ed3b5c4d936746501694ded8e561da6f6607379adb", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/vantage/vantage-towers-sustainability-report-fy25.md"},
+{"id": "verizon-2024", "title": "2024 Responsible Business Update", "domain": "net-zero", "host": "verizon.com", "publisher": "Verizon Communications Inc.", "year": 2025, "url": "https://www.verizon.com/about/sites/default/files/2024-Responsible-Business-Report.pdf", "sha256": "2c915f3c7b19ea0ed488d52cbaa901289b040ee490a82c4733c5f0901c59a3bd", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/verizon/verizon-2024.md"},
 {"id": "vodafone-ar-2025", "title": "Vodafone Group Plc Annual Report 2025 (Form 20-F)", "domain": "net-zero", "host": "vodafone.com", "publisher": "Vodafone Group Plc", "year": 2025, "url": "https://www.vodafone.com/~/media/Files/V/vodafone/corp/documents/performance/financial-results/2025/form-20-f-2025.pdf", "sha256": "4bcd1269fd96f56bf8080387869f3650c7c8f5e0ce0d9d069795fe127e9a11bb", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/vodafone/vodafone-ar-2025.md"},
 {"id": "vodafone-cdp-climate-response-2025", "title": "Vodafone Group CDP Corporate Questionnaire 2025", "domain": "net-zero", "host": "vodafone.com", "publisher": "Vodafone Group Plc", "year": 2025, "url": "https://www.vodafone.com/sustainable-business/esg-reporting-centre", "sha256": "71efd8d8eac43b433fce18b56c4c865df118dcc67c67456516c53a6ea4ce3b2d", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/vodafone/vodafone-cdp-climate-response-2025.md"},
 {"id": "cellnex-integrated-annual-report-2024", "title": "Integrated Annual Report 2024", "domain": "net-zero", "host": "informeanualintegrado.cellnex.com", "publisher": "Cellnex Telecom, S.A.", "year": 2024, "url": "https://informeanualintegrado.cellnex.com/files/2024/Informe_Anual_Integrado_2024_EN.pdf", "sha256": "34f0e67e141d562095f368a7373d0948c2a4f731195b5303a7d09701fe2aede8", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/cellnex/cellnex-integrated-annual-report-2024.md"},
