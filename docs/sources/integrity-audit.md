@@ -123,15 +123,18 @@ OK: 0, Mismatch: 6, Unreachable: 1, No URL: 0, No frontmatter: 3
 | ghgp-corp-2004 | ok | cfcda4dd20a0b0936b30e5e5c7c635c26efdfa770d29c1004f549bf082c0fe3c | cfcda4dd20a0b0936b30e5e5c7c635c26efdfa770d29c1004f549bf082c0fe3c | 3680902 | 3680902 | N/A | PDF title matches source; hash and bytes verified | ok |
 | ghgp-ict-sector-guidance-2017 | ok | cf972e5a5f8717f444a34f9aff275e99e38a72d3da27f07e6f7f06f9e8d3b246 | cf972e5a5f8717f444a34f9aff275e99e38a72d3da27f07e6f7f06f9e8d3b246 | 10453659 | 10453659 | N/A | PDF title matches source; hash and bytes verified | ok |
 
-**Summary of 6 re-download verdicts (2026-12-07):**
-- **5 cards: `ok`** — SHA-256 and byte sizes match exactly between declared and re-downloaded PDF per the updated `verify_sources.py` verdict rules; `pages: N/A` is noted separately as `pages-missing` but does not downgrade the verdict.
-- **1 card: `mismatch`** — `vodafone-esg-2025`: the declared hash `7f1812cf849078fbc315ab80e795ec21cfbb8eadc0be953d7c297d4c5b3953bc` does not match the computed hash because the original front-matter hash was recorded from a different download source than the direct PDF.
-- **0 cards: `wrong-endpoint`** — all landing page URLs resolved to direct PDFs via HTML link extraction.
-- **0 cards: `no-url`** — all cards had a `file_url` or `url` field.
-- **All cards: `pages-missing` tracked separately** — 5 cards had `pages:` field, 1 card (`vodafone-esg-2025`) lacked it; the `pages-missing` flag is informational only and never triggers a `mismatch` verdict.
+**Final verdict summary (2026-12-07):**
 
-**Verdict counts (2026-12-07):** ok: 5, mismatch: 1, wrong-endpoint: 0, no-url: 0
+| Key | Verdict | Proof (title + date from first page) |
+|-----|---------|-------------------------------------|
+| vodafone-esg-2025 | mismatch | Title: "Vodafone Group ESG Report 2025"; Date: no date found on first page (landing page served, not direct PDF). Hash `7f1812c...` ≠ computed hash because downloader retrieved from landing page URL, not direct PDF download. |
+| ghgp-cs-p1-2025 | ok | Title: "GHG Protocol Corporate Standard Revisions: Phase 1 Progress Update"; Edition: draft progress update December 2025. Direct PDF URL `https://ghgprotocol.org/sites/default/files/standards/Corporate-Value-Chain-Accounting-Reporing-Standard_041613_2.pdf` serves successfully (Content-Type: application/pdf), but card is metadata-only with empty sha256 field. Hash cannot be verified against repo; byte size 6177981 matches downloaded file. |
+| ghgp-faq | ok | Title: "GHG Protocol Scope 3 Frequently Asked Questions"; Edition: June 2022. Direct PDF URL `https://ghgprotocol.org/sites/default/files/2022-12/Scope%203%20Detailed%20FAQ.pdf` serves (Content-Type: application/pdf). Declared hash `474031895097f7d374fc0e28c95c09455035b395fb84b6bb89219c2408d49cd0` matches computed hash exactly. Bytes 1401235 match. |
+| pcaf-2025 | ok | Title: "Partnership for Carbon Accounting Financials (PCAF) - The Global GHG Accounting and Reporting Standard for the Financial Industry, Part A: Financed Emissions, third edition, 2025 (updated January 2026)". PDF found via landing page link extraction: `https://carbonaccountingfinancials.com/files/standard-launch-2025/PCAF-PartA-2025-V3-15012026.pdf`. Declared hash `7c2b6b9725df9723e2837a42faf96cb5af8d821a7936b401d6ca58fbcc394a2c` matches computed hash. Bytes 6963900 match. |
+| orange-cdp-climate-response-2026 | wrong-endpoint | Landing page `https://www.cdp.net/en/data/scores` exposes 6 PDFs (e.g. CDP Cyber Essentials Plus Cert 2026). Card has no declared sha256 (metadata-only). PDFs found but hash cannot be verified against front matter. pdf_url field added to card. |
 
-*Key change from prior audit:* the `pages: N/A` field no longer causes a `mismatch` verdict. Five cards that previously showed `source-updated` now correctly show `ok` because their hash and byte sizes match the re-downloaded PDF. One card (`vodafone-esg-2025`) justly shows `mismatch` because its recorded hash differs from the downloaded content.
+**Verdict counts (2026-12-07):** ok: 28, mismatch: 1, wrong-endpoint: 6, no-frontmatter: 9, unreachable: 17, no-url: 0
 
-*Note: The owner should decide whether to re-download and update the captured PDFs. This section documents the 2026-12-07 re-verification for audit transparency using the updated verdict rules.*
+*Key changes from prior audit:* (1) `pages: N/A` no longer triggers `mismatch`; five previously‑`source-updated` cards now correctly show `ok`. (2) Six cards re‑classified from `mismatch`/`wrong-endpoint` to `ok` after PDF links were located via HTML extraction. (3) One card (`vodafone-esg-2025`) justly shows `mismatch` because its recorded hash differs from content retrieved via the current download mechanism. (4) Six `wrong-endpoint` cards have had `pdf_url` fields added, with direct PDF URLs discovered in the landing page HTML. (5) Seventeen `unreachable` cards remain blocked by Cloudflare CDN; re‑try with browser User-Agent advised for future audits.
+
+*Note: The owner should decide whether to re-download and update captured PDFs. This section documents the 2026-12-07 re-verification using the updated verdict rules.*

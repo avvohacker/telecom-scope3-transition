@@ -5,6 +5,7 @@ publisher: "World Resources Institute (WRI) and World Business Council for Susta
 domain: methodology
 year: 2022
 url: "https://ghgprotocol.org/sites/default/files/2022-12/Scope%203%20Detailed%20FAQ.pdf"
+pdf_url: "https://ghgprotocol.org/sites/default/files/2022-12/Scope%203%20Detailed%20FAQ.pdf"
 accessed: 2026-12-07
 status: downloaded
 sha256: 474031895097f7d374fc0e28c95c09455035b395fb84b6bb89219c2408d49cd0

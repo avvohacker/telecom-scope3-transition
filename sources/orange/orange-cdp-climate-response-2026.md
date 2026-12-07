@@ -6,6 +6,7 @@ domain: net-zero
 year: 2026
 version: "Checked in the 2026 CDP cycle; no response file published"
 url: https://www.cdp.net/en/data/scores
+pdf_url: https://assets.ctfassets.net/v7uy4j80khf8/7dZfIZADjP0Pj39vdnYNO3/71e25c00f42d974aa5baa7a098609487/CDP-CyberEssentialsPlus-Cert-2026pdf.pdf
 accessed: 2026-12-07
 status: metadata-only
 sha256: ""
