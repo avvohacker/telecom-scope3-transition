@@ -5,6 +5,7 @@ publisher: "World Resources Institute (WRI) and World Business Council for Susta
 domain: methodology
 year: 2025
 url: "https://ghgprotocol.org/corporate-standard-phase-1-progress-update"
+file_url: "https://ghgprotocol.org/sites/default/files/standards/Corporate-Value-Chain-Accounting-Reporing-Standard_041613_2.pdf"
 accessed: 2026-12-07
 status: metadata-only
 sha256: ""
