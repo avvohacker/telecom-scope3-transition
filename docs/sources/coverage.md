@@ -3,9 +3,9 @@
 | Measure | Value |
 |---|---|
 | Keys cited | 87 |
-| Keys covered | 47 |
-| Keys missing | 40 |
-| Share of citations covered | 54.0% |
+| Keys covered | 52 |
+| Keys missing | 35 |
+| Share of citations covered | 59.8% |
 
 | Key | Citations | Card | Card status | Domain |
 |---|---|---|---|---|
@@ -40,11 +40,11 @@
 | GHGP-ISO-2026 | 9 | ghgp-iso-2026 | downloaded | methodology |
 | ITU-L1480 | 9 | itu-l1480 | downloaded | net-zero |
 | IFRS-S2 | 8 | ifrs-s2 | downloaded | standards |
-| IEA-ENERGY-AI | 8 | missing | ? | ? |
-| ISO-IEC-30134-2 | 7 | missing | ? | ? |
-| GHGP-FAQ | 6 | missing | ? | ? |
-| ITU-SUP64 | 6 | missing | ? | ? |
-| NGMN-ESR | 6 | missing | ? | ? |
+| IEA-ENERGY-AI | 8 | iea-energy-ai | metadata-only | estimates |
+| ISO-IEC-30134-2 | 7 | iso-30134-2 | metadata-only | estimates |
+| GHGP-FAQ | 6 | ghgp-faq | downloaded | methodology |
+| ITU-SUP64 | 6 | itu-sup64 | metadata-only | estimates |
+| NGMN-ESR | 6 | ngmn-esr | downloaded | net-zero |
 | GHGP-PRODUCT | 6 | ghgp-product-standard-2011 | downloaded | methodology |
 | EQUINIX-REPORT-2025 | 6 | missing | ? | ? |
 | TIM-SR-2023 | 6 | missing | ? | ? |
