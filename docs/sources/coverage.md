@@ -3,9 +3,9 @@
 | Measure | Value |
 |---|---|
 | Keys cited | 87 |
-| Keys covered | 70 |
-| Keys missing | 17 |
-| Share of citations covered | 80.5% |
+| Keys covered | 75 |
+| Keys missing | 12 |
+| Share of citations covered | 86.2% |
 
 | Key | Citations | Card | Card status | Domain |
 |---|---|---|---|---|
@@ -71,12 +71,12 @@
 | ADEME-ARCEP | 2 | adem-arcep | downloaded | net-zero |
 | GSMA-MNZ-2024 | 2 | gsma-mnz-2024 | downloaded | net-zero |
 | ITU-L1450 | 2 | itu-l1450 | downloaded | estimates |
-| CKH-GHG | 2 | missing | ? | ? |
-| CORDELLA-2021 | 2 | missing | ? | ? |
-| JRC-2020 | 2 | missing | ? | ? |
-| UNCTAD-DER-2024 | 2 | missing | ? | ? |
+| CKH-GHG | 2 | ckh-ghg | downloaded | net-zero |
+| CORDELLA-2021 | 2 | cordella-2021 | metadata-only | net-zero |
+| JRC-2020 | 2 | jrc-2020 | downloaded | estimates |
+| UNCTAD-DER-2024 | 2 | unctad-der-2024 | downloaded | net-zero |
 | GSMAI-EE | 2 | gsmai-going-green-2e-2023 | metadata-only | energy-efficiency |
-| ITU-L1390 | 2 | missing | ? | ? |
+| ITU-L1390 | 2 | itu-l1390 | metadata-only | estimates |
 | GSMA-MNZ-2025 | 2 | gsma-mnz-2025 | downloaded | net-zero |
 | GSMA-CIRC | 2 | missing | ? | ? |
 | DT-CR-2025 | 2 | missing | ? | ? |
