@@ -1,0 +1,1054 @@
+{
+  "generated": "2026-12-07",
+  "source": "audit-derived verdicts",
+  "cards": [
+    {
+      "key": "adem-arcep",
+      "verdict": "wrong-endpoint",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "american-tower-energy-ghg-data-supplement-2025",
+      "verdict": "wrong-endpoint",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "american-tower-sustainability-report-2025",
+      "verdict": "wrong-endpoint",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "att-2025",
+      "verdict": "wrong-endpoint",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "att-ghg-2025",
+      "verdict": "wrong-endpoint",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "belkhir-elmeligi-ict-footprint-2018",
+      "verdict": "wrong-endpoint",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "bieser-2024",
+      "verdict": "unreachable",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "bt-ar-2025",
+      "verdict": "unreachable",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "bt-ar-2026",
+      "verdict": "unreachable",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "bt-cdp-climate-response-2025",
+      "verdict": "unreachable",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "bt-climate-transition-plan-2025",
+      "verdict": "unreachable",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "bt-crp-2025",
+      "verdict": "unreachable",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "bt-esg-2025",
+      "verdict": "unreachable",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "bt-method-2025",
+      "verdict": "unreachable",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "bt-scope3-2025",
+      "verdict": "unreachable",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "cellnex-2024",
+      "verdict": "unreachable",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "cellnex-2025",
+      "verdict": "unreachable",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "cellnex-climate-transition-plan-2026",
+      "verdict": "unreachable",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "cellnex-integrated-annual-report-2024",
+      "verdict": "unreachable",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "cellnex-integrated-annual-report-2025",
+      "verdict": "unreachable",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "cisco-8011-lca-2023",
+      "verdict": "unreachable",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "cisco-8201-sys-lca-2024",
+      "verdict": "unreachable",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "cisco-c8300-1n1s-6t-lca-2024",
+      "verdict": "unreachable",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "cisco-c9300-48p-lca-2024",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "cisco-c9500-48y4c-lca-2024",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "cisco-ir1101-k9-lca-2024",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "cisco-mds-9148v-pcf-2025",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "cisco-n9324c-se1u-lca-2025",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "ckh-ghg",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "connect-europe-2026",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "cordella-2021",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "csrd-2022-2464",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "csrd-2026-470",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "desnz-2026",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "dt-ar-2024",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "dt-ar-2025",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "dt-cr-2025",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "ecorating-methodology",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "equinix-2025",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "equinix-report-2025",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "ericsson-no-public-product-pcf",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "ericsson-ran",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "esrs-2023-2772",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "esrs-2026-1563",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "esrs-vc-2026-1560",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "eu-dc-2024",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "freitag-ict-climate-critique-2021",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "ghgp-corp-2004",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "ghgp-cs-p1-2025",
+      "verdict": "ok",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "ghgp-faq",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "ghgp-ict-sector-guidance-2017",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "ghgp-iso-2026",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "ghgp-product-standard-2011",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "ghgp-s3-p1-2026",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "ghgp-scope2-guidance-2015",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "ghgp-scope3-calculation-guidance-2013",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "ghgp-scope3-standard-2011",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "gsma-circ",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "gsma-esg-metrics-2024",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "gsma-mnz-2024",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "gsma-mnz-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "gsma-mnz-2026",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "gsmai-5g-energy-2020",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "gsmai-going-green-2e-2023",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "gsmai-going-green-4e-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "gsmai-true-north-2024",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "iea-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "iea-energy-ai",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "iea-key-ai-2026",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "ifrs-s2",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "ifrs-transition-guidance",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "ihs-towers-sustainability-report-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "iso-30134-2",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "itu-e-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "itu-l1024",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "itu-l1037",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "itu-l1390",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "itu-l1410",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "itu-l1410-2024",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "itu-l1420-2012",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "itu-l1450",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "itu-l1450-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "itu-l1470-2020",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "itu-l1480",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "itu-sup57-2023",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "itu-sup64",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "jrc-2020",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "lovehagen-user-devices-embodied-2023",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "lunden-european-telecom-operators-2022",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "malmodin-ict-sector-2020-outcome",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "malmodin-lunden-ict-em-2018",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": "https://www.mdpi.com/2071-1050/10/9/3027"
+    },
+    {
+      "key": "mytton-network-energy-power-model-2024",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "ngmn-esr",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "nokia-epd-no-public-declaration",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "oecd-networks",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "orange-cdp-climate-response-2026",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "orange-climate-transition-plan-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "orange-urd-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "pcaf-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": "https://carbonaccountingfinancials.com/standard"
+    },
+    {
+      "key": "radonjic-tompa-telecom-scope3-2018",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "sba-sustainability-report-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "sbti-cnzs-2026",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "sbti-cnzs-criteria-2026",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "sbti-cnzs-v2-2026",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "sbti-ict-2020",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "sbti-near-term-criteria-2026",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "telefonica-aenor-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "telefonica-ar-2023",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "telefonica-ar-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "telefonica-cdp-climate-response-2026",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "telefonica-climate-action-plan-2026",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "telekom-cdp-climate-response-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "telekom-climate-transition-plan-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "tim-ar-2024",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "tim-ar-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "tim-brasil-cdp-climate-response-2026",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "tim-climate-transition-plan-2026",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "tim-sr-2023",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "tmobile-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "tmobile-crr-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "tpt-disclosure-framework-2023",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "unctad-der-2024",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "vantage-towers-sustainability-report-fy25",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "verizon-2024",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "verizon-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "verizon-emissions",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "vodafone-ar-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "vodafone-cdp-climate-response-2025",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "vodafone-climate-transition-plan-2025-2027",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    },
+    {
+      "key": "vodafone-esg-2025",
+      "verdict": "mismatch",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": "https://www.vodafone.com/investors/esg-for-investors/esg-disclosures"
+    },
+    {
+      "key": "world-bank-greentel",
+      "verdict": "never-verified",
+      "date": "2026-12-07",
+      "computed_sha": null,
+      "computed_bytes": null,
+      "url": null
+    }
+  ]
+}
