@@ -3,9 +3,9 @@
 | Measure | Value |
 |---|---|
 | Keys cited | 87 |
-| Keys covered | 45 |
-| Keys missing | 42 |
-| Share of citations covered | 51.7% |
+| Keys covered | 47 |
+| Keys missing | 40 |
+| Share of citations covered | 54.0% |
 
 | Key | Citations | Card | Card status | Domain |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@
 | TMOBILE-2025 | 13 | tmobile-2025 | metadata-only | net-zero |
 | ATT-2025 | 12 | att-2025 | downloaded | net-zero |
 | VERIZON-2025 | 12 | verizon-2025 | downloaded | net-zero |
-| GHGP-CS-P1-2025 | 11 | missing | ? | ? |
+| GHGP-CS-P1-2025 | 11 | ghgp-cs-p1-2025 | metadata-only | methodology |
 | GHGP-S3-GUIDE | 11 | ghgp-scope3-calculation-guidance-2013 | downloaded | methodology |
 | TPT | 11 | tpt-disclosure-framework-2023 | downloaded | standards |
 | DT-AR-2025 | 11 | dt-ar-2025 | downloaded | net-zero |
@@ -37,7 +37,7 @@
 | GHGP-ICT | 10 | ghgp-ict-sector-guidance-2017 | downloaded | methodology |
 | TELEFONICA-AR-2025 | 10 | telefonica-ar-2025 | downloaded | net-zero |
 | EQUINIX-2025 | 10 | equinix-2025 | downloaded | net-zero |
-| GHGP-ISO-2026 | 9 | missing | ? | ? |
+| GHGP-ISO-2026 | 9 | ghgp-iso-2026 | downloaded | methodology |
 | ITU-L1480 | 9 | itu-l1480 | downloaded | net-zero |
 | IFRS-S2 | 8 | ifrs-s2 | downloaded | standards |
 | IEA-ENERGY-AI | 8 | missing | ? | ? |
