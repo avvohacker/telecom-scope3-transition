@@ -11,7 +11,7 @@ The register is machine-readable as [`index.json`](index.json), which declares i
 | `id` | Stable identifier; also the file name. Prefix it with the publisher (`gsma-`, `sbti-`) so two archives cannot collide. |
 | `title` | Title as printed on the document or its official page, not a paraphrase. |
 | `publisher` | Organisation that published it. For joint publications, all of them. |
-| `domain` | Thematic domain: `net-zero`, `estimates`, `methodology`, `standards`, `energy-efficiency` or `5g`. `estimates` covers the academic literature that estimates sector or operator emissions. |
+| `domain` | Thematic domain: `net-zero`, `estimates`, `products`, `methodology`, `standards`, `energy-efficiency` or `5g`. `estimates` covers the academic literature that estimates sector or operator emissions; `products` covers product-level carbon footprint and life-cycle declarations for network equipment. |
 | `year` | Publication year stated by the document or its page. Not the access year. |
 | `version` | Edition, revision or effective date, when the document states one. |
 | `url` | Official landing page, or the file itself when the publisher offers no page. |
@@ -103,3 +103,28 @@ Reading the table:
 - The spread is not a data error. It comes from what each study counts (production, use, televisions, enterprise networks), how it allocates embodied emissions and whether it corrects for supply-chain truncation.
 - None of the sector studies reports an operator's Scope 1, 2 and 3, and the one operator-level study in the group (Radonjič & Tompa, 2018) gives no absolute total in its abstract. A company inventory cannot take a sector number as its own, and the table is not a benchmark.
 - The regional figures for network operators are not a subset of the global ICT estimates in a way that can be subtracted from them: one is operational, the other life-cycle.
+
+## Product carbon footprint declarations
+
+What equipment vendors publish at product level is the bottom of the supply chain, and it is where an operator's Category 2 either gets a supplier-specific factor or gets a model. The public declarations found on 2026-12-07 are almost all Cisco's; the two other vendors checked publish either relative claims or customer-only documents. Every value below was read in the document named.
+
+| Product | Code | Vendor | Declared value | Perimeter and unit | Document |
+|---|---|---|---|---|---|
+| 8201 provider-edge router | 8201-SYS | Cisco | 8,939 kg CO2e | cradle-to-grave, per device; use 96%, manufacturing 3% | ISO-aligned LCA report, September 2024 |
+| 8011 router | 8011-4G24Y4H-I | Cisco | 3,374 kg CO2e (previous generation 4,436) | cradle-to-grave, per device; use 92% | ISO-aligned comparative LCA report, November 2023 |
+| Catalyst 8300 router | C8300-1N1S-6T | Cisco | 1,926 kg CO2e | cradle-to-grave, per device; use 88.1%, manufacturing 10.8% | ISO-aligned LCA report, July 2024 |
+| Catalyst 9500 switch | C9500-48Y4C | Cisco | 5,054 kg CO2e | cradle-to-grave, per device; use 94% | ISO-aligned LCA report, July 2024 |
+| Catalyst 9300 switch | C9300-48P | Cisco | 2,720 kg CO2e | cradle-to-grave, per device; use 85%, manufacturing 14% | ISO-aligned LCA report, February 2024 |
+| N9300 data-centre switch | N9324C-SE1U | Cisco | 16,638 kg CO2e | cradle-to-grave, per device; use 94% | ISO-aligned LCA report, August 2025 |
+| IR1101 industrial router | IR1101-K9 | Cisco | 256 kg CO2e | cradle-to-grave, per device; use 79% | ISO-aligned LCA report, July 2024 |
+| MDS 9148V fibre-channel switch | DS-C9148V-48PEVK9 | Cisco | 2,877 ± 2,106 kg CO2e (minimum configuration) and 3,641 ± 2,995 kg CO2e (maximum) | cradle-to-grave, per configuration; use 71.2% and 77.1% | PAIA screening report, May 2025 |
+| AirScale base stations and radios | not stated | Nokia | not publicly declared | EPD supplied to customers, LCA to ITU-T L.1410 and ISO 14040/14044 | no public file |
+| Radio and transport portfolio | not stated | Ericsson | not publicly declared; relative claims only | embodied carbon, cradle-to-gate by definition | no public file |
+
+Reading the table:
+
+- **The unit is the device, not a system.** Every Cisco value is one box as configured, over a 5-year life on the United States grid. None of the reports produces a functional-unit result, and none claims a per-port or per-gigabyte intensity.
+- **Only the 8011 report supports a comparison.** It sets the new router against the previous generation on the same method, grid and lifetime, and reports a 24% reduction. Comparing two different products across the other rows is a comparison of boxes that do different jobs, and the reports say so by setting no functional unit.
+- **The PAIA report is not comparable with the others.** It uses a streamlined screening model rather than a full ISO 14040/14044 assessment, models the use in Europe rather than the United States, publishes two configurations with a wide uncertainty band, and states that its results are not intended for comparison. Putting its 2.9–3.6 tCO2e next to the 5.0 tCO2e of the ISO-aligned switch would be a method error, not a finding.
+- **A product footprint tracks the use-stage assumption.** The N9324C's 16.6 tCO2e follows from 6,832.8 kWh a year, not from a different boundary; change the grid or the lifetime and the number moves. That is why the declaration must travel with its assumptions.
+- **No public declaration exists for the two vendors the lot started from.** Nokia supplies EPDs to customers and Ericsson publishes relative reductions against an unpublished baseline. An operator's Category 2 for their hardware cannot be built from a public figure today, and the archive records the absence rather than substituting a model.

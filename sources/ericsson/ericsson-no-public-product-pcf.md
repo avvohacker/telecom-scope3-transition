@@ -1,0 +1,46 @@
+---
+id: ericsson-no-public-product-pcf
+title: "Product carbon footprints: relative embodied-carbon claims only, no public declaration per product"
+publisher: "Ericsson AB"
+domain: products
+year: 2025
+version: "Checked on Ericsson's public product pages, 2026-12-07"
+url: https://www.ericsson.com/en/ran/accelerate-5g-everywhere
+accessed: 2026-12-07
+status: metadata-only
+sha256: ""
+licence: "No document was obtained. The pages read are Ericsson's own, which carry Ericsson's copyright and reserve all rights."
+corpus_keys: []
+---
+
+# Ericsson: no public absolute product carbon footprint
+
+**Publisher.** Ericsson AB.
+
+**Year and version.** Checked on 2026-12-07 on Ericsson's public radio pages and press material for the AIR 3255, AIR 3266, Radio 4461HP, Radio 4485 and Radio 8873.
+
+**Official URL.** <https://www.ericsson.com/en/ran/accelerate-5g-everywhere>
+
+**Accessed.** 2026-12-07.
+
+**File.** None obtained, because there is no public declaration to obtain. What Ericsson publishes per product is a **relative** claim — for example Radio 4485 with a 50% lower embodied carbon footprint than comparable radios, AIR 3255 with 20% lower than the previous generation — together with its definition of the metric. The public pages checked carry no absolute value, no cradle-to-gate total and no per-product document. The corporate environmental product declarations, where they exist, are not published on the public site.
+
+**Rights.** Ericsson's copyright, all rights reserved. The card records metadata and one short quotation of a public page.
+
+## What it contains that the corpus needs
+
+- The finding: Ericsson's public reporting is enough to see the direction of travel and not enough to build an inventory line. A relative claim cannot become a Category 2 factor without the baseline it is relative to, and that baseline is not public.
+- The boundary Ericsson uses for the metric, in its own words: all greenhouse gas emissions that have occurred before the product is used, from raw material extraction and transport to suppliers, through Ericsson manufacturing, to transport to the customer — a cradle-to-gate embodied figure, not cradle-to-grave.
+- What is still usable: the definition of embodied carbon, which fixes the boundary the relative claims are made against. That definition is quoted below; it is the only part of the claim a corpus can use.
+- Why no card of a declaration: a metadata-only card does not assert the contents of a document nobody read, and a percentage is not a declaration.
+
+## Quotation
+
+> "Embodied carbon consists of all greenhouse gas emissions that have occurred before the product is used. It includes emissions from the extraction of raw materials, transportation to suppliers' production, Ericsson manufacturing, and product transportation up to the customer."
+
+Ericsson, "Ericsson radios for capacity and energy efficiency", accessed 2026-12-07.
+
+## Links
+
+- Ericsson radios page with the embodied-carbon definition: <https://www.ericsson.com/en/ran/accelerate-5g-everywhere>
+- Corpus bibliography: no key cites an Ericsson product footprint.
