@@ -3,9 +3,9 @@
 | Measure | Value |
 |---|---|
 | Keys cited | 87 |
-| Keys covered | 80 |
-| Keys missing | 7 |
-| Share of citations covered | 92.0% |
+| Keys covered | 87 |
+| Keys missing | 0 |
+| Share of citations covered | 100.0% |
 
 | Key | Citations | Card | Card status | Domain |
 |---|---|---|---|---|
@@ -86,13 +86,13 @@
 | SBTI-ICT | 2 | sbti-ict-2020 | downloaded | standards |
 | ITU-L1470 | 2 | itu-l1470-2020 | downloaded | standards |
 | AMERICAN-TOWER-2025 | 2 | american-tower-energy-ghg-data-supplement-2025 | downloaded | net-zero |
-| BIESER-2024 | 2 | missing | ? | ? |
-| CSRD-2022-2464 | 2 | missing | ? | ? |
-| ESRS-2023-2772 | 2 | missing | ? | ? |
+| BIESER-2024 | 2 | bieser-2024 | metadata-only | estimates |
+| CSRD-2022-2464 | 2 | csrd-2022-2464 | metadata-only | standards |
+| ESRS-2023-2772 | 2 | esrs-2023-2772 | downloaded | standards |
 | TIM-CTP-2026 | 2 | tim-climate-transition-plan-2026 | downloaded | net-zero |
 | VERIZON-EMISSIONS | 2 | verizon-emissions | metadata-only | net-zero |
 | TMOBILE-CRR-2025 | 2 | tmobile-crr-2025 | metadata-only | net-zero |
-| BT-METHOD-2025 | 2 | missing | ? | ? |
-| BT-SCOPE3-2025 | 2 | missing | ? | ? |
-| BT-AR-2026 | 2 | missing | ? | ? |
-| TIM-AR-2024 | 2 | missing | ? | ? |
+| BT-METHOD-2025 | 2 | bt-method-2025 | downloaded | net-zero |
+| BT-SCOPE3-2025 | 2 | bt-scope3-2025 | downloaded | net-zero |
+| BT-AR-2026 | 2 | bt-ar-2026 | downloaded | net-zero |
+| TIM-AR-2024 | 2 | tim-ar-2024 | downloaded | net-zero |
