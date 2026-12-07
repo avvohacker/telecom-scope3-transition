@@ -37,7 +37,7 @@ corpus_keys: []
 - Base year: 2020 (base year end 12/30/2020) for the scopes 1-3 targets, while the operational target keeps 2017 as its base.
 - Calculation method: GHG Protocol; scope 2 disclosed on both methods (C7.7.1 and C7.7.2); the sustainability statement lists the emission factor sources used (DESNZ, IEA, EPA, ecoinvent, AGFW, WRI).
 - Reported figures for the year: gross scope 1 236,355 tCO2e, scope 2 location-based 4,002,218 tCO2e, scope 2 market-based 16,212 tCO2e (C7.6, C7.7).
-- External verification: third-party verification or assurance in place for scope 1, scope 2 and scope 3 (C7.9); the group reports its climate data in an audited sustainability statement under ESRS E1.
+- External verification: third-party verification or assurance in place for scope 1, scope 2 and scope 3 (C7.9); the group reports its climate data in an audited sustainability statement under ESRS E1. The card does not name the assurance provider: the assurance statement published with the report is the reference.
 - Targets disclosed in the response: a net zero target across scopes 1-3 with an end date of 12/30/2040, recorded as approved by the SBTi (C7.54.3.5 and C7.54.3.6), and the operational target of net zero in scopes 1 and 2 by 2025 against 2017.
 
 ## Links

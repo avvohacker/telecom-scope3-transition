@@ -1,0 +1,49 @@
+---
+id: belkhir-elmeligi-ict-footprint-2018
+title: "Assessing ICT global emissions footprint: Trends to 2040 & recommendations"
+publisher: "Elsevier (Journal of Cleaner Production)"
+domain: estimates
+year: 2018
+version: "Volume 177, pages 448–463; March 2018"
+url: https://www.sciencedirect.com/science/article/pii/S095965261733233X
+accessed: 2026-12-07
+status: metadata-only
+sha256: ""
+licence: "No open licence. The article is published by Elsevier under its TDM and user licences, and the publisher's copyright notice applies; no file was obtained."
+corpus_keys: []
+---
+
+# Assessing ICT global emissions footprint: Trends to 2040 & recommendations
+
+**Authors.** Lotfi Belkhir and Ahmed Elmeligi (W Booth School of Engineering Practice and Technology, McMaster University).
+
+**Journal.** *Journal of Cleaner Production*, volume 177, pages 448–463, March 2018. DOI: <https://doi.org/10.1016/j.jclepro.2017.12.239>. Closed access.
+
+**Official URL.** <https://www.sciencedirect.com/science/article/pii/S095965261733233X>
+
+**Accessed.** 2026-12-07.
+
+**File.** None obtained. The article is closed access: the publisher requires a subscription for the full text, and Unpaywall and OpenAlex record no open repository copy (checked 2026-12-07). The card therefore summarises only the public abstract and the highlights on the publisher's page, and records no checksum.
+
+**Rights.** No open licence; Elsevier's terms apply. No quotation beyond one sentence of the public abstract.
+
+## What it contains that the corpus needs
+
+- Perimeter: the whole ICT industry — consumer devices, data centres and communication networks — counted from production through operational energy. Not telecom operators as a segment, and no individual company.
+- Data years: a model over 2007–2040, calibrated on earlier years and projecting forward; the abstract's baseline is 2016 for the comparison with global emissions.
+- Methodology: a model built from device and infrastructure unit counts, with production and use-stage energy; it is an estimate driven by assumptions about device uptake, not a data collection from companies.
+- Declared values: the abstract states that ICT's relative contribution could grow from roughly 1%–1.6% in 2007 to exceed 14% of the 2016-level worldwide greenhouse gas emissions by 2040, and that by 2020 the footprint of smartphones alone would surpass desktops, laptops and displays taken individually.
+- Position among the estimates: Freitag et al. (2021) report this study's 2020 estimates at 1.9%–2.3% of global emissions, which is the high end of the published range, and note that the study omits televisions from its total. The card does not restate a 2020 figure of its own, because the abstract gives none.
+- Scope treatment: production plus operational energy, i.e. a life-cycle boundary that does not map onto an operator's Scope 1, 2 and 3.
+
+## Quotation
+
+> "if unchecked, ICT GHGE relative contribution could grow from roughly 1–1.6% in 2007 to exceed 14% of the 2016-level worldwide GHGE by 2040"
+
+Abstract, *Journal of Cleaner Production* 177:448–463, 2018.
+
+## Links
+
+- Article page: <https://www.sciencedirect.com/science/article/pii/S095965261733233X>
+- DOI: <https://doi.org/10.1016/j.jclepro.2017.12.239>
+- Corpus bibliography: no key cites this article.

@@ -11,7 +11,7 @@ The register is machine-readable as [`index.json`](index.json), which declares i
 | `id` | Stable identifier; also the file name. Prefix it with the publisher (`gsma-`, `sbti-`) so two archives cannot collide. |
 | `title` | Title as printed on the document or its official page, not a paraphrase. |
 | `publisher` | Organisation that published it. For joint publications, all of them. |
-| `domain` | Thematic domain: `net-zero`, `methodology`, `standards`, `energy-efficiency` or `5g`. |
+| `domain` | Thematic domain: `net-zero`, `estimates`, `methodology`, `standards`, `energy-efficiency` or `5g`. `estimates` covers the academic literature that estimates sector or operator emissions. |
 | `year` | Publication year stated by the document or its page. Not the access year. |
 | `version` | Edition, revision or effective date, when the document states one. |
 | `url` | Official landing page, or the file itself when the publisher offers no page. |
@@ -28,6 +28,8 @@ The register is machine-readable as [`index.json`](index.json), which declares i
 A source is `metadata-only` when the publisher requires an account, a subscription or a form before the file can be read. The card then records only what the public page shows: title, publisher, year, edition, page count, the access rule and the statement that no file was obtained. It carries no hash, because a hash without a file would be a claim about a document nobody here read.
 
 A `metadata-only` card never asserts the contents of the locked document. What it summarises comes from the public abstract, and the card says so. When access is later obtained, the card is completed: status becomes `downloaded`, the hash and byte count are added, and the summary can be rewritten from the text.
+
+The same status is used when an open-access article's file cannot be obtained: several publishers answer a scripted request with HTTP 403 and a bot challenge, and sometimes no repository copy exists. The card then says which endpoint refused and on what date, summarises only the public abstract, and records no hash, because a hash without a file would be a claim about a document nobody here read.
 
 ## How the hash is computed
 
@@ -76,3 +78,28 @@ The corpus described `GHGP-S3-GUIDE` as including an "updated chapter 'Selecting
 ### Landing pages
 
 The three GHG Protocol landing pages used by the cards (the scope 3 standard, the calculation guidance, the product standard) were opened in a browser on 2026-12-06; each returned HTTP 200 with its title and body text. That host rejects scripted requests with 403, which is why the cards give the file as `file_url` and the page as `url`. No link needed replacing.
+
+### TIM: the subsidiary and the group use different base years and different perimeters
+
+The public CDP climate response of the TIM group is the one filed by TIM Brasil, and it uses **2019** as its base year for the emissions data and the targets, under operational control, for the Brazilian subsidiary. The group's July 2026 climate transition plan uses **2024** as its base year, because the NetCo spin-off changed the perimeter, and it excludes the Sparkle group. The two documents describe different entities, so their figures are not a time series and cannot be compared or added. The corpus keeps them apart: the CDP card reports TIM Brasil, the plan card reports the group, and each states its own base year. Neither base year is corrected or reconciled here.
+
+## Estimates that diverge
+
+The academic literature agrees on the order of magnitude of ICT's footprint and not much else. The cards in the `estimates` domain record what each study says; the table below puts the numbers for the same year and the same perimeter side by side, because the divergence is itself the finding that a corpus about Scope 3 has to carry. Every value in it was read in the source named.
+
+| Year | Perimeter | Source | Value as published | Scope and method | Why it differs |
+|---|---|---|---|---|---|
+| 2015 | Global ICT, life cycle | Malmodin & Lundén (2018) | 730 MtCO2e; 1.4% of global GHG; 805 TWh, 3.6% of global electricity | Use stage plus embodied; bottom-up life-cycle assessment on primary data from about 100 companies | Measured-year estimate; the sector's largest sub-sector is user devices (395 Mt) |
+| 2020 | Global ICT, life cycle | Malmodin et al. (2024) | 764 MtCO2e; 1.4% of global GHG; about 4% of global electricity in the use stage | Same method as 2015, updated with 2020 data; 57% user devices, 36% embodied | The outcome for the year, published in 2024 |
+| 2020 | Global ICT, life cycle | Freitag et al. (2021) | 0.8–2.3 GtCO2e across peer-reviewed studies; 1.0–1.7 GtCO2e and 1.8%–2.8% after adjustment to a common scope; 2.1%–3.9% after adjusting for truncated supply chains | Review and normalisation of the other studies, not a new inventory | The studies use different boundaries and truncate supply-chain pathways |
+| 2020 | Global ICT | Belkhir & Elmeligi (2018), as reported by Freitag et al. (2021) | 1.9%–2.3% of global GHG | Model to 2040, production plus operational energy; omits televisions | A projection, not an outcome for the year |
+| 2020 | Global ICT | Malmodin, as reported by Freitag et al. (2021) | 1.9% of global GHG | Estimate given in personal communication, before the 2024 publication | An earlier estimate for the same year by the same group |
+| 2018 | European telecom network operators | Lundén et al. (2022) | 14 MtCO2e for Europe-30, of which 3.36 Mt for the ETNO reporters; 39.5 TWh and 14.5 TWh | Operational only; a single Scope 3 line for fuel and energy supply; embodied emissions excluded | Extrapolation from the ETNO data set to a regional perimeter; excludes purchased equipment |
+| 2020 | Communication user devices, embodied | Lövehagen et al. (2023) | About 180 MtCO2e | Upstream Scope 3 of purchased goods; three allocation approaches compared | The result depends on the allocation method; the authors judge one approach the most reasonable |
+
+Reading the table:
+
+- For 2020 the published estimates for the same perimeter span a factor of about three, from 0.76 GtCO2e to 2.3 GtCO2e, and the share of global emissions from 1.4% to 2.8% before the truncation adjustment. A corpus that quotes one of these numbers without the others is choosing a side in a live disagreement.
+- The spread is not a data error. It comes from what each study counts (production, use, televisions, enterprise networks), how it allocates embodied emissions and whether it corrects for supply-chain truncation.
+- None of the sector studies reports an operator's Scope 1, 2 and 3, and the one operator-level study in the group (Radonjič & Tompa, 2018) gives no absolute total in its abstract. A company inventory cannot take a sector number as its own, and the table is not a benchmark.
+- The regional figures for network operators are not a subset of the global ICT estimates in a way that can be subtracted from them: one is operational, the other life-cycle.
