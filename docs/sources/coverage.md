@@ -3,9 +3,9 @@
 | Measure | Value |
 |---|---|
 | Keys cited | 87 |
-| Keys covered | 52 |
-| Keys missing | 35 |
-| Share of citations covered | 59.8% |
+| Keys covered | 57 |
+| Keys missing | 30 |
+| Share of citations covered | 65.5% |
 
 | Key | Citations | Card | Card status | Domain |
 |---|---|---|---|---|
@@ -46,14 +46,14 @@
 | ITU-SUP64 | 6 | itu-sup64 | metadata-only | estimates |
 | NGMN-ESR | 6 | ngmn-esr | downloaded | net-zero |
 | GHGP-PRODUCT | 6 | ghgp-product-standard-2011 | downloaded | methodology |
-| EQUINIX-REPORT-2025 | 6 | missing | ? | ? |
-| TIM-SR-2023 | 6 | missing | ? | ? |
+| EQUINIX-REPORT-2025 | 6 | equinix-report-2025 | downloaded | net-zero |
+| TIM-SR-2023 | 6 | tim-sr-2023 | downloaded | net-zero |
 | CELLNEX-2024 | 6 | cellnex-2024 | downloaded | net-zero |
-| ERICSSON-RAN | 5 | missing | ? | ? |
-| TELEFONICA-AR-2023 | 5 | missing | ? | ? |
+| ERICSSON-RAN | 5 | ericsson-ran | metadata-only | estimates |
+| TELEFONICA-AR-2023 | 5 | telefonica-ar-2023 | downloaded | net-zero |
 | VERIZON-2024 | 5 | verizon-2024 | downloaded | net-zero |
 | IEA | 4 | iea-2025 | metadata-only | methodology |
-| WORLD-BANK-GREENTEL | 4 | missing | ? | ? |
+| WORLD-BANK-GREENTEL | 4 | world-bank-greentel | downloaded | net-zero |
 | ECO-RATING | 4 | missing | ? | ? |
 | ITU-L1420 | 4 | itu-l1420-2012 | downloaded | standards |
 | DT-AR-2024 | 4 | missing | ? | ? |
