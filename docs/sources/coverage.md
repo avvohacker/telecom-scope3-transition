@@ -3,9 +3,9 @@
 | Measure | Value |
 |---|---|
 | Keys cited | 87 |
-| Keys covered | 61 |
-| Keys missing | 26 |
-| Share of citations covered | 70.1% |
+| Keys covered | 62 |
+| Keys missing | 25 |
+| Share of citations covered | 71.3% |
 
 | Key | Citations | Card | Card status | Domain |
 |---|---|---|---|---|
@@ -57,8 +57,8 @@
 | ECO-RATING | 4 | ecorating-methodology | downloaded | estimates |
 | ITU-L1420 | 4 | itu-l1420-2012 | downloaded | standards |
 | DT-AR-2024 | 4 | dt-ar-2024 | downloaded | net-zero |
-| BT-ESG-2025 | 4 | missing | ? | ? |
-| ITU-L1410 | 3 | itu-l1410 | metadata-only | estimates |
+| BT-ESG-2025 | 4 | bt-esg-2025 | downloaded | net-zero |
+| ITU-L1410 | 3 | itu-l1410 | metadata-only | standards |
 | IHS-2025 | 3 | ihs-towers-sustainability-report-2025 | downloaded | net-zero |
 | ESRS-VC-2026-1560 | 3 | esrs-vc-2026-1560 | metadata-only | standards |
 | IEA-KEY-AI-2026 | 3 | missing | ? | ? |
