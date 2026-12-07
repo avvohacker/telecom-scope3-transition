@@ -1,0 +1,156 @@
+# Source-import cycle: index, link check and coverage
+
+This file closes the import cycle that ran over sessions 1 to 8 of December 2026 (2026-12-05 to 2026-12-07) and leaves the next session the state it needs without repeating any research. It is the readable companion to `sources/index.json`, which remains the machine-readable register; the numbers below are counted from that register, from the cards under `sources/` and from `dist/bibliography.json`, not from memory.
+
+Access date of every link check in this file: **2026-12-07**.
+
+## 1. What the cycle imported
+
+**59 cards**, of which **48 carry a downloaded and hashed file** and **11 are metadata-only** (the publisher serves the document only through an account, a form or a paywall, and the card records the reason instead of a hash). The register has **7 domains** and one card per source.
+
+### By domain
+
+| Domain | Cards |
+|---|---:|
+| net-zero | 23 |
+| products | 10 |
+| standards | 9 |
+| estimates | 8 |
+| methodology | 5 |
+| energy-efficiency | 2 |
+| 5g | 2 |
+| **Total** | **59** |
+
+### By year
+
+The register's `year` field is the **publication year** of the document or its page, not the year the data describe; a report published in 2026 usually carries 2025 data. The data year of each source is stated in its card and is not aggregated here, because the cards use several conventions (calendar year, financial year, fiscal year to 31 March).
+
+| Publication year | Cards |
+|---|---:|
+| 2011 | 2 |
+| 2012 | 1 |
+| 2013 | 1 |
+| 2017 | 1 |
+| 2018 | 3 |
+| 2020 | 3 |
+| 2021 | 1 |
+| 2022 | 1 |
+| 2023 | 3 |
+| 2024 | 13 |
+| 2025 | 18 |
+| 2026 | 12 |
+| **Total** | **59** |
+
+### By type
+
+Type is not a register field; it is read from each card and recorded here once, so that the next session can recount it without re-reading 59 files.
+
+| Type | Cards | Sources |
+|---|---:|---|
+| Transition plan | 7 | Cellnex, Telefónica, TIM, BT, Orange, Deutsche Telekom, Vodafone |
+| CDP climate response | 6 | Orange, Telefónica, TIM Brasil, BT, Deutsche Telekom, Vodafone |
+| Product carbon footprint or life-cycle declaration | 10 | Cisco (8 products), Nokia (no public declaration), Ericsson (no public declaration) |
+| Tower-company disclosure | 7 | American Tower (2), Cellnex (2), IHS Towers, SBA, Vantage Towers |
+| Academic article | 8 | Belkhir and Elmeligi, Freitag et al., Lunden et al., Lovehagen et al., Malmodin and Lunden, Malmodin et al., Mytton and Aslan, Radonjic and Tompa |
+| Standard or methodology guidance | 14 | GHG Protocol (4), SBTi (5), ITU-T (4), GSMA ESG metrics |
+| Industry report | 3 | GSMA Mobile Net Zero 2024, 2025, 2026 |
+| Industry analysis | 4 | GSMA Intelligence: Going green 2nd and 4th editions, True north, 5G energy efficiencies |
+| **Total** | **59** | |
+
+## 2. Link check on every URL in the register
+
+Method, so the result can be reproduced: a `HEAD` request with `curl` and a browser user agent, following redirects; where that returned 403, 400, 405 or no connection, a `GET` limited to the first 2 KB. Every URL that still did not answer 200 was opened in a headless Chromium session, with a seven-second wait, and the response status and page title were read. A URL is called **live** only where a 200 was seen; a challenge page that resolves into the real document is recorded as live with the status it answered to the first request.
+
+| Outcome | URLs |
+|---|---:|
+| HTTP 200 to the first automated request | 32 |
+| HTTP 403 to the first request, 200 in the browser | 25 |
+| HTTP 404 in both | 2 |
+| **Total** | **59** |
+
+The 25 that answered 403 to `curl` are not dead: they sit behind Cloudflare or a similar bot filter, and every one of them served the real document to a browser session (for example `sciencedirect.com`, `cell.com`, `onlinelibrary.wiley.com`, `ericsson.com`, `americantower.com` and all eight Cisco PDFs). They are recorded as live, with the caveat that a scripted client without a browser will keep seeing 403.
+
+### The two dead links, and what was done
+
+| Source | URL that returns 404 | Replacement, and the 200 seen | Register and card |
+|---|---|---|---|
+| `gsma-mnz-2025` | `gsma.com/.../climate-action/mobile-net-zero-2025` | The official GSMA upload path `gsma.com/.../wp-content/uploads/2025/07/The_GSMA-Mobile-Net-Zero-2025-State-of-the-Industry-on-Climate-Action.pdf` answers 200. The GSMA viewer address `view.gsma.com/mobile-net-zero-2025/p/1` answers 200 but redirects to the **2026** edition, so it was rejected as a locator for the 2025 report. | `url` updated in the card and in `sources/index.json`; the card records the check |
+| `orange-climate-transition-plan-2025` | `orange.com/en/commitments/to-the-environment/net-zero-carbon-by-2040` | Orange restructured its site: the commitment pages `/our-impact/our-environmental-impact` and `/our-impact/our-environmental-impact/reducing-co2` answer 200 but neither links the plan. The corporate asset URL `assets.orange.com/medias/domain12751/media101611/483387-gqohn4qd8t.pdf` answers 200 and serves the PDF whose hash the card records. | `url` updated in the card and in the register; the card records the check |
+
+No link needed an archive copy: both dead URLs are replaced by live official files that match the recorded SHA-256.
+
+Two further URLs answered 404 to `curl` but 200 in the browser and are **not** changed: `ihstowers.com/sustainability/our-reports` (the site refuses scripted clients, and the page is the one the site itself links) and the same page from the IHS card. The Orange and GSMA cases above are different: a browser saw the 404 too.
+
+## 3. Coverage: which corpus data now rest on an imported primary source
+
+Definition, so the two numbers mean something: the corpus cites **87 bibliography keys**; a key is **backed** when at least one imported card lists it in `corpus_keys` and holds a downloaded, hashed file. A card that could not obtain the file does not back the key, whatever it records.
+
+| Measure | Backed | Not backed | Total |
+|---|---:|---:|---:|
+| Bibliography keys | **17** | **70** (69 with no card, 1 with a metadata-only card: `GSMAI-EE`) | 87 |
+| Citation occurrences in `corpus/` | **329** (31.9%) | 703 | 1,032 |
+
+The second row is the same count weighted by use: a key cited 76 times (the ESRS delegated regulation) matters more to a reader than a key cited once, even though both are one key. Both figures are counts of citation keys, not of numbers: a paragraph that cites one backed key and one unbacked key counts once for each, and a number with no citation at all is not counted here at all.
+
+The 17 backed keys, in register order: `AMERICAN-TOWER-2025`, `CELLNEX-2024`, `CELLNEX-2025`, `GHGP-ICT`, `GHGP-PRODUCT`, `GHGP-S3`, `GHGP-S3-GUIDE`, `GSMA-MNZ-2024`, `GSMA-MNZ-2025`, `GSMA-MNZ-2026`, `IHS-2025`, `ITU-L1420`, `ITU-L1470`, `SBTI-CNZS`, `SBTI-CNZS-V2`, `SBTI-ICT`, `TIM-CTP-2026`. The set is computed, not listed by hand, by matching `corpus_keys` in the cards against `dist/bibliography.json`. Two absences are worth noting: the ITU cards that back `L1420` and `L1470` do not back `L1410` or `L1450`, which no card lists; and the academic cards for Malmodin and Lunden, Lunden, Belkhir, Freitag, Mytton and Radonjic carry no `corpus_keys`, so those keys stay unbacked even where a PDF was downloaded.
+
+### The twenty unbacked keys that carry the most citations
+
+Ranked by how many times the corpus cites them; this is the queue for the next cycle, in the order a reader would meet the gap.
+
+| Rank | Key | Citations | Section | Published |
+|---:|---|---:|---|---:|
+| 1 | `ESRS-2026-1563` | 76 | EU sustainability reporting | 2026 |
+| 2 | `TPT` | 38 | Transition plans and disclosure | 2023 |
+| 3 | `GHGP-S2` | 37 | Standards and protocol guidance | 2015 |
+| 4 | `ITU-SUP57` | 35 | Telecom sector | 2023 |
+| 5 | `IEA` | 31 | Data, methods and studies | 2025 |
+| 6 | `CSRD-2026-470` | 24 | EU sustainability reporting | 2026 |
+| 7 | `DESNZ-2026` | 21 | Data, methods and studies | 2026 |
+| 8 | `GHGP-S3-P1-2026` | 20 | Standards and protocol guidance | 2026 |
+| 9 | `PCAF` | 19 | Data, methods and studies | 2025 |
+| 10 | `TMOBILE-2025` | 14 | Telecom sector | 2026 |
+| 11 | `GHGP-CORP` | 14 | Standards and protocol guidance | 2004 |
+| 12 | `EU-DC-2024` | 14 | Standards and protocol guidance | 2024 |
+| 13 | `TIM-AR-2025` | 13 | Telecom sector | 2026 |
+| 14 | `ATT-2025` | 13 | Telecom sector | 2026 |
+| 15 | `VERIZON-2025` | 12 | Telecom sector | 2026 |
+| 16 | `VODAFONE-AR-2025` | 11 | Telecom sector | 2025 |
+| 17 | `ORANGE-URD-2025` | 11 | Telecom sector | 2026 |
+| 18 | `IFRS-S2` | 11 | Transition plans and disclosure | 2023 |
+| 19 | `EQUINIX-2025` | 11 | Telecom sector | 2026 |
+| 20 | `DT-AR-2025` | 11 | Telecom sector | 2026 |
+
+Three families dominate the queue: the EU legal acts and the delegated regulation (items 1, 6, 12), the GHG Protocol and ITU guidance the corpus leans on for method (2, 3, 4, 8, 11), and the annual reports of the operators and data-centre companies whose numbers the company cards compute (10, 13-20). The first family is free to import and would remove the largest single block; the third is the one that would let every company-card row be checked against a file in this repository rather than against a URL.
+
+## 4. Status, backlog and what the next session should not re-research
+
+### Done in this cycle
+
+- Eight import lots, 59 cards, the register, the site page that renders it and the README section that explains each group.
+- The tower-company lot, with the two warnings that matter more than its numbers: the span from 0.5 to 102 MWh per site is set by the power source, and the rows cannot be compared or summed because the meter boundaries differ.
+- The Cellnex restatement is in the company data card with both values and both publication dates (297,577.28 tCO2e published in 2025, 803,745 tCO2e published in 2026).
+- Recipe 11 no longer rests on a made-up 12,000 kWh per site: the placeholder is kept and marked superseded, the published per-site values are next to it with their own citations, and the recipe says which of the two to use.
+- The Cellnex-against-American-Tower gap has a documented mechanism, not a number: Cellnex's own efficiency index divides total site energy by the energy its customers' equipment uses, so its reported energy includes tenant load, while American Tower reports customer equipment in Scope 3 Category 13 and keeps it out of the per-site figure. That closes part of the gap and cannot close all of it, because neither company publishes the split that would let a reader quantify it.
+
+### Backlog, in the order it pays
+
+1. Import the EU legal acts already cited by key: `ESRS-2026-1563`, `CSRD-2026-470`, `EU-DC-2024`, `IFRS-S2`. They are free, official and stable, and they account for 125 citation occurrences.
+2. Import the method guidance cited without a file: `GHGP-S2`, `ITU-SUP57`, `GHGP-CORP`, `GHGP-S3-P1-2026`, `TPT`. Same reason, 144 occurrences.
+3. Import one annual report per company card row (`TMOBILE-2025`, `ATT-2025`, `VERIZON-2025`, `VODAFONE-AR-2025`, `ORANGE-URD-2025`, `DT-AR-2025`, `TIM-AR-2025`, `EQUINIX-2025`), so that every computed row can be re-derived from a file in this repository; the eight keys account for 96 occurrences.
+4. Decide whether the corpus should carry a per-site energy figure for SBA and Vantage, which publish totals but no per-site metric; if yes, it is declared arithmetic and not a company figure.
+5. Re-run this link check when the next cycle closes; the two 404s found here came from site restructurings, which happen without notice.
+
+### What is settled and should not be researched again
+
+- The 300 TWh sector figure in the GSMA series excludes tower companies; the corpus says so, and the tower lot now shows the other half of the perimeter.
+- Ericsson and Nokia publish no public product carbon footprint; the two metadata-only cards record what they publish instead, and that is a finding, not a gap in the archive.
+- The per-site factor built from product declarations was rejected: a switch's declared footprint is not a site's energy.
+- A tower's embodied emissions per tower cannot be computed from these disclosures; only portfolio Category 2 totals exist.
+
+## 5. Open decisions for the owner
+
+1. Whether to add a `sites` domain to the register, or keep every tower card under `net-zero` as now.
+2. Whether the derived per-site quotients (Cellnex 12.5, IHS 102.0, SBA 1.2, Vantage 3.4 MWh) should stay in the archive as declared arithmetic, or be dropped for the published values only.
+3. Whether the new tower keys added by Recipe 11 (`AMERICAN-TOWER-2025`, `IHS-2025`) should extend to the SBA and Vantage reports as well, which would add two bibliography entries and two citation sites.
+4. Whether the TowerXchange energy report and the BEREC/WIK study on tower and network companies should be imported as the market-level explanation of the meter boundary, or whether the two company disclosures now in the corpus are enough.

@@ -13,7 +13,7 @@ sha256: f2bc63521badb6a8f876dd1bc481de0aaec2a2d40331c9f3ae728f2e9487f9cb
 bytes: 3598123
 pages: 14
 licence: "The report prints '© 2026 ATC TRS V LLC. All rights reserved.' It is published as a public sustainability report; no reuse licence is granted."
-corpus_keys: []
+corpus_keys: [AMERICAN-TOWER-2025]
 ---
 
 # American Tower 2025 Sustainability Executive Report

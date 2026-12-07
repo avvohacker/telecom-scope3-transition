@@ -5,7 +5,7 @@ publisher: GSMA
 domain: net-zero
 year: 2025
 version: "Fifth annual assessment, June 2025"
-url: https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/climate-action/mobile-net-zero-2025
+url: https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2025/07/The_GSMA-Mobile-Net-Zero-2025-State-of-the-Industry-on-Climate-Action.pdf
 file_url: https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2025/07/The_GSMA-Mobile-Net-Zero-2025-State-of-the-Industry-on-Climate-Action.pdf
 accessed: 2026-12-06
 status: downloaded
@@ -22,7 +22,9 @@ corpus_keys: [GSMA-MNZ-2025]
 
 **Year and version.** June 2025. The report describes itself as the mobile sector's fifth annual assessment of progress towards the 2050 net zero goal.
 
-**Official URL.** <https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/climate-action/mobile-net-zero-2025>
+**Official URL.** <https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2025/07/The_GSMA-Mobile-Net-Zero-2025-State-of-the-Industry-on-Climate-Action.pdf>
+
+**Link status, 2026-12-07.** The landing page recorded at import, `.../climate-action/mobile-net-zero-2025`, now answers HTTP 404, and the GSMA viewer address `view.gsma.com/mobile-net-zero-2025/p/1` redirects to the 2026 edition, so neither can serve as the locator for this report. The official GSMA upload path above answered HTTP 200 on the same date and serves the PDF whose hash this card records; the register now points to it.
 
 **Accessed.** 2026-12-06.
 

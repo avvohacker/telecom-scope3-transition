@@ -16,7 +16,7 @@ questions: ["Which sources support a claim?", "Where can I find a source?", "How
 
 # Bibliography
 
-Every citation key used in the corpus resolves to an entry below. The bibliography has 85 entries, all cited in the corpus. Access date is 2026-12-05 unless stated. Prefer a stable publisher page that identifies the cited document; where that page is generic, shared by several documents or no longer serves the cited edition, link the document file directly.
+Every citation key used in the corpus resolves to an entry below. The bibliography has 87 entries, all cited in the corpus. Access date is 2026-12-05 unless stated. Prefer a stable publisher page that identifies the cited document; where that page is generic, shared by several documents or no longer serves the cited edition, link the document file directly.
 
 ## Standards and protocol guidance
 
@@ -387,6 +387,20 @@ Published: 2026.
 
 Cellnex Telecom, S.A. *2025 Integrated Annual Report*, 2026. E1-6 gross Scope 1-3 table and 2024 restatement on p. 101; methodology note on the same page.
 <https://informeanualintegrado.cellnex.com/files/2025/Informe%20Anual%20Integrado%202025_EN.pdf>
+
+### AMERICAN-TOWER-2025
+
+Published: 2025.
+
+American Tower Corporation. *Energy and Greenhouse Gas Emissions Data: 2025 Sustainability Report supplement*, 2025. Operational energy intensity per communications site by region and the absolute energy by source, same page; perimeter note on customer equipment in Scope 3 Category 13.
+<https://storage.pardot.com/25692/17828217331gZWmsT2/atc_sustainability_2025_energy_and_greenhouse_gas_emissions_data_supple.pdf>
+
+### IHS-2025
+
+Published: 2025.
+
+IHS Holding Limited. *2025 Sustainability Report*, 2025. Energy use by source with tower diesel, tower count and the hybrid, generator-only and grid breakdown.
+<https://www.ihstowers.com/sustainability/our-reports>
 
 ### EQUINIX-2025
 

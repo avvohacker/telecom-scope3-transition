@@ -13,7 +13,7 @@ sha256: 686ebc9ee091a613580e52d837e40dba5e9781a3d09f00fbc37eca6ad76bf922
 bytes: 155679
 pages: 5
 licence: "The document prints no rights statement in the pages read; it is published by American Tower Corporation as a supplement to its 2025 sustainability report."
-corpus_keys: []
+corpus_keys: [AMERICAN-TOWER-2025]
 ---
 
 # American Tower energy and GHG data supplement, 2025

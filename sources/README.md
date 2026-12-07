@@ -4,6 +4,8 @@ One card per document imported into the corpus, filed under `sources/<publisher>
 
 The register is machine-readable as [`index.json`](index.json), which declares its `version`, its `fields` and one row per source. [`../docs/sources.html`](../docs/sources.html) is the human view, with a filter by domain and year. Both are generated from the cards by `tools/build_sources.py`; `--check` fails when they disagree.
 
+[`cycle-index.md`](cycle-index.md) closes the December 2026 import cycle: the count of cards by domain, publication year and type, the link check on every URL in the register with the two dead links and their replacements, the coverage count of bibliography keys that rest on a downloaded card, the ranked backlog, the decisions that remain with the owner and what should not be researched again.
+
 ## What a card contains
 
 | Field | Meaning |
@@ -144,7 +146,7 @@ Five tower companies' reports, imported on 2026-12-07, are the first sources in 
 Reading the table:
 
 - **The span is two orders of magnitude, and it is the power source that sets it.** A grid-connected European site is 2.0 to 3.4 MWh a year; an African site on diesel is about 53 MWh at American Tower and about 102 MWh at IHS. The same table gives the reason in emissions terms: American Tower reports 0.07 tCO2e per MWh in Europe and 0.53 in Africa and Asia-Pacific.
-- **The per-site figures are not comparable across rows without the meter boundary.** Only American Tower states what the boundary excludes (customer equipment) and only IHS states what dominates it (its own diesel). Cellnex's 12.5 MWh per site sits in the European range by location and above it by value, and no document in the lot settles whether that is tenant load, cooling or a different site mix.
+- **The per-site figures are not comparable across rows without the meter boundary.** American Tower states what the boundary excludes (customer equipment, which it reports in Scope 3 Category 13) and IHS states what dominates it (its own diesel). Cellnex publishes the mechanism that explains part of its own high figure: its Tower Energy Efficiency Index divides the total energy used at a site by the energy its customers' equipment consumes, so the total it reports includes the tenant load that American Tower keeps out (2025 Integrated Annual Report, p. 97). That narrows the gap between 12.5 and 2.0 MWh without closing it: neither company publishes the split between tower, cooling and tenant equipment, so the residual difference cannot be quantified from these disclosures and the 12.5 remains a group average over a portfolio whose smallest sites may not be metered the same way.
 - **The published emissions intensities have different perimeters too.** American Tower's 2.7 tCO2e per site is Scope 1 and 2; Cellnex's 5 tCO2e per site is the whole market-based footprint; SBA's 0.5 tCO2e per tower is Scope 1 and 2. They answer different questions and must not be ranked.
 - **Vantage and Cellnex put the tower's own weight in Category 2, not at the meter.** Capital goods are 141,161 tCO2e of Vantage's 342,014 total, and Cellnex's Categories 1 and 2 are 73% of its footprint. A tower company's per-site electricity can approach zero while its footprint grows with construction, which is the opposite of a diesel portfolio's profile.
 - **No total is additive.** The five portfolios overlap in what they count (Data centres at American Tower, small cells at Vantage, managed power at IHS) and no two use the same boundary, so the rows cannot be summed into a tower-sector energy figure.

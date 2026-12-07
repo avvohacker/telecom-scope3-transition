@@ -2855,6 +2855,14 @@ Example: 1,500 sites x 12,000 kWh x 0.40 kgCO2e/kWh.
 1,500 x 12,000 x 0.40 = 7,200,000 kgCO2e = 7,200 tCO2e
 ```
 
+**The 12,000 kWh is a superseded placeholder.** It was never a published figure; it is kept so that a calculation written against an earlier version of this document can still be followed, and it should not be used for a new one. Use instead the energy per site that the tower company discloses, reconciled to the sites in the contract.
+
+What the tower companies published for 2025: American Tower reports an operational energy intensity of **11.0 MWh per communications site** company-wide, and by region 2.0 in Europe, 1.9 in the United States and Canada, 0.5 in Latin America and 53.1 in Africa and Asia-Pacific `[AMERICAN-TOWER-2025, p. 4]`. Cellnex reports **1,421,442 MWh** of total energy consumption over **113,801 sites**, which is **12.5 MWh per site** by the arithmetic of this document, not a figure the company states `[CELLNEX-2025, p. 101]`. IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MWh per tower** by the same arithmetic, of which **3,426,268 MWh** is diesel burned at the towers `[IHS-2025, p. 31]`.
+
+**Which of the two to use.** The disclosed per-site figure, when the tower company publishes one, as American Tower does; otherwise the division of its published total by its published site count, declared as arithmetic and not as a company figure. Keep 12,000 kWh only where no site data exist, and say so in the filing rather than passing an example off as a measurement.
+
+The three values are not comparable with each other, and the reason is the boundary rather than the tower. American Tower reports customer equipment energy in Scope 3 Category 13 and excludes it from the per-site energy; Cellnex divides the total energy used at a site by the energy its customers' equipment consumes, its Tower Energy Efficiency Index, so the energy it reports includes equipment it does not own `[CELLNEX-2025, p. 97]`; IHS Towers carries the diesel it generates for its tenants `[IHS-2025, p. 31]`. Two operators on the same grid can therefore report a six-fold difference per site without either being wrong. Fix the boundary before comparing, and state whose equipment the number covers.
+
 If the TowerCo reports this energy in its Scope 1-2, the operator reports it in Category 8 to avoid a gap; confirm the contract and disclose the treatment. `[ITU-SUP57, Category 8]`
 
 ## Recipe 12: device or CPE use (Category 11)
@@ -3808,7 +3816,7 @@ The table above records the v0.2 verification pass. The table below records the 
 ### 2.2 Bibliographic corrections
 
 - `ITU-L1420` was dated 2021 in the bibliography. The current edition is ITU-T L.1420 (02/2012), approved on 6 February 2012; the entry and the citation in Document 19 now use that edition.
-- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 85 entries, all cited.
+- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 87 entries, all cited.
 
 ## 3. Verified figures
 
@@ -4322,6 +4330,8 @@ TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalon
 **Method.** ISO 14064-1:2018 and the GHG Protocol. Scope 2 is market-based in the table; location-based Scope 2 is 288,926 tCO2e in 2025. The inventory received limited assurance from TÜV Rheinland. [CELLNEX-2025, p. 101]
 
 **Source and page.** 2025 and restated 2024: [CELLNEX-2025, p. 101]. 2023: [CELLNEX-2024, p. 186]. Location-based Scope 2 is 346,207 tCO2e for 2023 (346,206.87 printed) [CELLNEX-2024, p. 186], and 331,703 tCO2e for 2024 and 288,926 tCO2e for 2025 [CELLNEX-2025, p. 101]. The 2023 source reports 5,088.03, 37,139.14 and 414,708.87 tCO2e; the table rounds them to the nearest tonne. The 2024 report first published 297,577.28 tCO2e for 2024; the 2025 report restates it to 803,745 tCO2e. [CELLNEX-2024, p. 186; CELLNEX-2025, p. 101]
+
+**Restatement.** The 2024 Scope 3 figure exists in two published versions and both are kept here. **297,577.28 tCO2e**, published in 2025 in the 2024 Integrated Annual Report, is the original; **803,745 tCO2e**, published in 2026 in the 2025 Integrated Annual Report, is the restatement that follows the perimeter change described above. The table's 2024 row carries the 2026 value because that is the version a reader comparing 2024 with 2025 needs; the restated figure, 2.7 times the original, is a boundary and method effect and is not a reduction or an increase in emissions. A reader working from a 2025 filing will still meet the original, so it is recorded here rather than replaced. [CELLNEX-2024, p. 186; CELLNEX-2025, p. 101]
 
 **GSMA comparison.** Scope 3 is 99.2% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14]. Category 1 is 9.0% of Scope 3 and Category 2 is 64.0%, so Category 1+2 is 73.0%, against the GSMA's approximate 37%, 15% and 52% [GSMA-MNZ-2026, p. 33]. Category 8 is 12.7%, Category 13 is 7.9% and Category 15 is 0.3%; there is no Category 11. The mix reflects tower construction and leased-site assets, not a mobile operator's device and network footprint.
 

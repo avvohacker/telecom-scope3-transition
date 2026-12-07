@@ -5,7 +5,7 @@ publisher: "Orange S.A."
 domain: net-zero
 year: 2025
 version: "October 2025 edition"
-url: https://www.orange.com/en/commitments/to-the-environment/net-zero-carbon-by-2040
+url: https://assets.orange.com/medias/domain12751/media101611/483387-gqohn4qd8t.pdf
 file_url: https://assets.orange.com/medias/domain12751/media101611/483387-gqohn4qd8t.pdf
 accessed: 2026-12-07
 status: downloaded
@@ -22,7 +22,9 @@ corpus_keys: []
 
 **Year and version.** October 2025. The plan states that the group renewed its net zero carbon commitment in 2023 under the strategic plan Lead the Future, and that the emissions trajectory was approved by the Science Based Targets initiative (SBTi) as consistent with 1.5 °C in 2024.
 
-**Official URL.** <https://www.orange.com/en/commitments/to-the-environment/net-zero-carbon-by-2040>
+**Official URL.** <https://assets.orange.com/medias/domain12751/media101611/483387-gqohn4qd8t.pdf>
+
+**Link status, 2026-12-07.** The landing page recorded at import, `orange.com/en/commitments/to-the-environment/net-zero-carbon-by-2040`, now answers HTTP 404 after Orange restructured its site into `orange.com/en/our-impact/`. The replacement commitment pages (`/our-impact/our-environmental-impact` and `/our-impact/our-environmental-impact/reducing-co2`) answer HTTP 200 but neither links this plan, so the register points at the corporate asset host, which answered HTTP 200 on the same date and serves the PDF whose hash this card records.
 
 **Accessed.** 2026-12-07.
 

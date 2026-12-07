@@ -55,7 +55,7 @@ For GitHub Pages, set **Settings → Pages → Source** to **GitHub Actions**. T
 | [ESRS E1-1 transition plan](corpus/23-esrs-e1-1-transition-plan.md) | Transition plan disclosure: ambition, levers, capex, governance, locked-in emissions and progress | 1-3, 11, 15 |
 | [Data centres and AI demand](corpus/24-data-centres-ai-demand.md) | Scope 3 boundary, PUE, embodied emissions, cloud allocation and AI reporting | 1-3, 11 |
 | [Glossary](corpus/reference/glossary.md) | Terms and acronyms | - |
-| [Bibliography](corpus/reference/bibliography.md) | All 85 cited sources with identifiers and links | - |
+| [Bibliography](corpus/reference/bibliography.md) | All 87 cited sources with identifiers and links | - |
 | [Verification register](corpus/reference/verification.md) | Corrections, verified figures and the estimate inventory | - |
 | [Company data cards](corpus/reference/company-data-cards.md) | Deutsche Telekom, Vodafone, Telefónica, Orange, BT, TIM, AT&T, Verizon, T-Mobile US, Cellnex and Equinix: Scope 3 2023-2025, perimeter, method, sources and GSMA comparison | All |
 
@@ -67,7 +67,7 @@ Version 0.6 checks the corpus's quantitative claims against primary sources and 
 - the verified figures, with the locator used in the text;
 - the numbers that remain modelled, derived, illustrative or rule-based, and why.
 
-Every citation now carries a page, section, table, box or criterion locator. The build script rejects a citation that has only a key. The bibliography contains 85 entries, and every entry is cited in the corpus.
+Every citation now carries a page, section, table, box or criterion locator. The build script rejects a citation that has only a key. The bibliography contains 87 entries, and every entry is cited in the corpus.
 
 ## How to use this corpus with an LLM
 
@@ -164,6 +164,7 @@ Use `--check` on the generators in continuous integration (CI) to validate witho
 ## Status and limitations
 
 - Version `v0.6`, assembled on 2026-12-04; the quantitative claims were checked against primary sources on 2026-12-03, 2026-12-04 and 2026-12-05. Three GHG Protocol progress updates and the ISO consolidation announcement were added on 2026-12-05. v0.4 added the CSRD/ESRS (2026) document, the E1-6/E1-8 crosswalk, the value-chain cap, assurance and phase-in guidance, and five company data cards. v0.5 added the ESRS E1-1 transition plan document, the editorial renumbering (22 CSRD, 23 E1-1, 24 data centres), summaries and questions in every document, stable section identifiers and content hashes, structured citations, a routing table, a structured correction log, the Data/Gaps/Cite pages, generated bibliography and glossary pages, and a checksummed v0.5 snapshot. v0.6 adds the independent E1-1 and IFRS S2 check, the company-card cross-check with its Scope 2 location column, the expanded site visual layer, the site structure check and a separate v0.6 snapshot; the v0.5 snapshot remains in place.
+- The source archive holds 59 imported cards in 7 domains, 48 of them with a downloaded and hashed file and 11 metadata-only, covering the operators' transition plans and CDP responses, the tower companies' reports, the network vendors' product declarations, the academic estimates and the sector standards. Every URL in the register was checked on 2026-12-07: 57 answered as live (32 at the first automated request, 25 behind a bot filter that a browser passed) and 2 returned HTTP 404 and were replaced with live official files whose hash matches the card. Of the 87 bibliography keys, 17 rest on a downloaded card, which is 329 of the 1,032 citation occurrences in the corpus; the ranked list of the remaining 70 and the state of the cycle are in [`sources/cycle-index.md`](sources/cycle-index.md).
 - The corpus synthesises public standards and guidance. It is not audited, not legal advice and not a substitute for a verifier's opinion.
 - Sector data changes every year. Figures from the GSMA, DESNZ and SBTi are dated in the text; refresh them before using a number in a filing.
 - Coverage is global, with European and United Kingdom examples where disclosure rules are most developed.

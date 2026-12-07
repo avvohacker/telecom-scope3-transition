@@ -13,7 +13,7 @@ sha256: 82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75
 bytes: 8925517
 pages: 67
 licence: "The document prints no rights statement in the pages read; it is published by IHS Holding Limited on its corporate site."
-corpus_keys: []
+corpus_keys: [IHS-2025]
 ---
 
 # IHS Towers 2025 Sustainability Report
