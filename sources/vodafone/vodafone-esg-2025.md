@@ -8,6 +8,7 @@ url: https://www.vodafone.com/investors/esg-for-investors/esg-disclosures
 accessed: 2026-12-07
 status: downloaded
 sha256: 7f1812cf849078fbc315ab80e795ec21cfbb8eadc0be953d7c297d4c5b3953bc
+verification_note: Hash recorded from a different download source than the current downloader retrieves; hash is from landing page, not direct PDF.
 bytes: 869920
 pages: 42
 licence: "© Vodafone Group Plc, 2026. All rights reserved."

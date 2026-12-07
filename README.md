@@ -57,6 +57,7 @@ For GitHub Pages, set **Settings → Pages → Source** to **GitHub Actions**. T
 | [Glossary](corpus/reference/glossary.md) | Terms and acronyms | - |
 | [Bibliography](corpus/reference/bibliography.md) | All 87 cited sources with identifiers and links | - |
 | [Verification register](corpus/reference/verification.md) | Corrections, verified figures and the estimate inventory | - |
+| [Sources verification](docs/sources/verification.md) | 88 source cards with verdicts, hash status and verification reasons | - |
 | [Company data cards](corpus/reference/company-data-cards.md) | Deutsche Telekom, Vodafone, Telefónica, Orange, BT, TIM, AT&T, Verizon, T-Mobile US, Cellnex and Equinix: Scope 3 2023-2025, perimeter, method, sources and GSMA comparison | All |
 
 ## Verification
