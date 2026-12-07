@@ -59,8 +59,8 @@
   }
  ],
  "totals": {
-  "sources": 61,
-  "downloaded": 50,
+  "sources": 62,
+  "downloaded": 51,
   "metadata_only": 11,
   "domains": 7
  },
@@ -118,6 +118,7 @@
 {"id": "sbti-cnzs-v2-2026", "title": "SBTi Corporate Net-Zero Standard, version 2.0", "domain": "standards", "host": "sciencebasedtargets.org", "publisher": "Science Based Targets initiative (SBTi)", "year": 2026, "url": "https://sciencebasedtargets.org/corporate-net-zero-standard-v2", "sha256": "3f61766aa5c0411de8b09106aecfd549dcf075bf59bec3e47fdb59db64af0a1d", "accessed": "2026-12-06", "status": "downloaded", "card": "sources/sbti/sbti-cnzs-v2-2026.md"},
 {"id": "sbti-near-term-criteria-2026", "title": "SBTi Corporate Near-Term Criteria, version 5.3.1", "domain": "standards", "host": "sciencebasedtargets.org", "publisher": "Science Based Targets initiative (SBTi)", "year": 2026, "url": "https://sciencebasedtargets.org/standards-and-guidance", "sha256": "5224b460bdd5a179676525f3fc6f8fb2a65dc21e86e03d7f672f1dd6b6624724", "accessed": "2026-12-06", "status": "downloaded", "card": "sources/sbti/sbti-near-term-criteria-2026.md"},
 {"id": "itu-l1450-2025", "title": "Recommendation ITU-T L.1450: Methodologies for the assessment of the environmental impact of the information and communication technology sector", "domain": "standards", "host": "itu.int", "publisher": "International Telecommunication Union (ITU), Telecommunication Standardization Sector (ITU-T)", "year": 2025, "url": "https://www.itu.int/rec/T-REC-L.1450", "sha256": "6b616b22ea9053c7c925afc9297ddf7218371e396fb015dbfac51e120b4cf218", "accessed": "2026-12-06", "status": "downloaded", "card": "sources/itu/itu-l1450-2025.md"},
+{"id": "eu-dc-2024", "title": "Commission Delegated Regulation (EU) 2024/1364", "domain": "standards", "host": "eur-lex.europa.eu", "publisher": "European Commission", "year": 2024, "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_2024R1364", "sha256": "8d14e946f76d9c7c41116dd0228addba16053e7221cbf96d103863f349599f34", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/eu/eu-dc-2024.md"},
 {"id": "itu-l1410-2024", "title": "Recommendation ITU-T L.1410: Methodology for environmental life cycle assessments of information and communication technology goods, networks and services", "domain": "standards", "host": "itu.int", "publisher": "International Telecommunication Union (ITU), Telecommunication Standardization Sector (ITU-T)", "year": 2024, "url": "https://www.itu.int/rec/T-REC-L.1410", "sha256": "34bb02a27c428c460950811cc45f43ba0a26c7956d3c71454efece7a43061d2a", "accessed": "2026-12-06", "status": "downloaded", "card": "sources/itu/itu-l1410-2024.md"},
 {"id": "itu-l1470-2020", "title": "Recommendation ITU-T L.1470: Greenhouse gas emissions trajectories for the information and communication technology sector compatible with the UNFCCC Paris Agreement", "domain": "standards", "host": "itu.int", "publisher": "International Telecommunication Union (ITU), Telecommunication Standardization Sector (ITU-T)", "year": 2020, "url": "https://www.itu.int/rec/T-REC-L.1470", "sha256": "e9038b87f2c5bf607d7e4bf6e14eb22b9d82b1e518f380671895514625b12401", "accessed": "2026-12-06", "status": "downloaded", "card": "sources/itu/itu-l1470-2020.md"},
 {"id": "sbti-ict-2020", "title": "Guidance for ICT companies setting science based targets", "domain": "standards", "host": "sciencebasedtargets.org", "publisher": "ITU, GeSI, GSMA and SBTi", "year": 2020, "url": "https://sciencebasedtargets.org/sectors/ict", "sha256": "ac4b76e94bdae2536183f19b2a3e2ae639286531b714c92de14e79ce5da10a44", "accessed": "2026-12-06", "status": "downloaded", "card": "sources/sbti/sbti-ict-2020.md"},
