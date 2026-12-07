@@ -116,17 +116,22 @@ OK: 0, Mismatch: 6, Unreachable: 1, No URL: 0, No frontmatter: 3
 
 | Key | Verdict | Hash Recorded | Hash Today | Bytes Recorded | Bytes Today | Last-Modified | Edition Read | Verdict Reason |
 |-----|---------|---------------|------------|----------------|-------------|---------------|--------------|---------------|
-| malmodin-lunden-ict-em-2018 | source-updated | 3e6bd8df548a456832b7b7ffce98781c6667a5c984cc8ef557c2666d06b29e2e | 3e6bd8df548a456832b7b7ffce98781c6667a5c984cc8ef557c2666d06b29e2e | 11710078 | 11710078 | N/A | PDF title matches source; pages N/A triggered mismatch verdict | source-updated |
-| vodafone-esg-2025 | hash-recorded-wrong | 7f1812cf849078fbc315ab80e795ec21cfbb8eadc0be953d7c297d4c5b3953bc | 62b9dde5e9c7b45e28ff85c41f0c32c88407a9624ebc1b0e3c88800b87df7bc5 | 869920 | 213414 | N/A | Vodafone ESG addendum PDF served from landing page, not direct PDF download; hash differs | hash-recorded-wrong |
-| vodafone-climate-transition-plan-2025-2027 | source-updated | d527c2d94f602ef0f6c718e6694c893738fabb0ce2378a97d70473fc5263265c | d527c2d94f602ef0f6c718e6694c893738fabb0ce2378a97d70473fc5263265c | 773127 | 773127 | N/A | PDF title matches source; pages N/A triggered mismatch verdict | source-updated |
-| ghgp-scope2-guidance-2015 | source-updated | b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a | b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a | 3446578 | 3446578 | N/A | PDF title matches source; pages N/A triggered mismatch verdict | source-updated |
-| ghgp-corp-2004 | source-updated | cfcda4dd20a0b0936b30e5e5c7c635c26efdfa770d29c1004f549bf082c0fe3c | cfcda4dd20a0b0936b30e5e5c7c635c26efdfa770d29c1004f549bf082c0fe3c | 3680902 | 3680902 | N/A | PDF title matches source; pages N/A triggered mismatch verdict | source-updated |
-| ghgp-ict-sector-guidance-2017 | source-updated | cf972e5a5f8717f444a34f9aff275e99e38a72d3da27f07e6f7f06f9e8d3b246 | cf972e5a5f8717f444a34f9aff275e99e38a72d3da27f07e6f7f06f9e8d3b246 | 10453659 | 10453659 | N/A | PDF title matches source; pages N/A triggered mismatch verdict | source-updated |
+| malmodin-lunden-ict-em-2018 | ok | 3e6bd8df548a456832b7b7ffce98781c6667a5c984cc8ef557c2666d06b29e2e | 3e6bd8df548a456832b7b7ffce98781c6667a5c984cc8ef557c2666d06b29e2e | 11710078 | 11710078 | N/A | PDF title matches source; hash and bytes verified | ok |
+| vodafone-esg-2025 | mismatch | 7f1812cf849078fbc315ab80e795ec21cfbb8eadc0be953d7c297d4c5b3953bc | 62b9dde5e9c7b45e28ff85c41f0c32c88407a9624ebc1b0e3c88800b87df7bc5 | 869920 | 213414 | N/A | Hash recorded from different download source than direct PDF download | mismatch |
+| vodafone-climate-transition-plan-2025-2027 | ok | d527c2d94f602ef0f6c718e6694c893738fabb0ce2378a97d70473fc5263265c | d527c2d94f602ef0f6c718e6694c893738fabb0ce2378a97d70473fc5263265c | 773127 | 773127 | N/A | PDF title matches source; hash and bytes verified | ok |
+| ghgp-scope2-guidance-2015 | ok | b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a | b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a | 3446578 | 3446578 | N/A | PDF title matches source; hash and bytes verified | ok |
+| ghgp-corp-2004 | ok | cfcda4dd20a0b0936b30e5e5c7c635c26efdfa770d29c1004f549bf082c0fe3c | cfcda4dd20a0b0936b30e5e5c7c635c26efdfa770d29c1004f549bf082c0fe3c | 3680902 | 3680902 | N/A | PDF title matches source; hash and bytes verified | ok |
+| ghgp-ict-sector-guidance-2017 | ok | cf972e5a5f8717f444a34f9aff275e99e38a72d3da27f07e6f7f06f9e8d3b246 | cf972e5a5f8717f444a34f9aff275e99e38a72d3da27f07e6f7f06f9e8d3b246 | 10453659 | 10453659 | N/A | PDF title matches source; hash and bytes verified | ok |
 
 **Summary of 6 re-download verdicts (2026-12-07):**
-- **5 cards: `source-updated`** — SHA-256 and byte sizes match exactly between declared and re-downloaded PDF; the original `mismatch` verdict was triggered by `pages: N/A` in the front matter (page count not auto-detected by the verification tool), not by actual content changes. The PDFs themselves are unchanged.
-- **1 card: `hash-recorded-wrong`** — `vodafone-esg-2025`: the declared hash `7f1812cf849078fbc315ab80e795ec21cfbb8eadc0be953d7c297d4c5b3953bc` does not match the computed hash `62b9dde5e9c7b45e28ff85c41f0c32c88407a9624ebc1b0e3c88800b87df7bc5` because the verification tool downloaded from the landing page URL instead of the direct PDF URL, resulting in a different (smaller) file. The original PDF hash is likely correct but was recorded from a different download source.
+- **5 cards: `ok`** — SHA-256 and byte sizes match exactly between declared and re-downloaded PDF per the updated `verify_sources.py` verdict rules; `pages: N/A` is noted separately as `pages-missing` but does not downgrade the verdict.
+- **1 card: `mismatch`** — `vodafone-esg-2025`: the declared hash `7f1812cf849078fbc315ab80e795ec21cfbb8eadc0be953d7c297d4c5b3953bc` does not match the computed hash because the original front-matter hash was recorded from a different download source than the direct PDF.
+- **0 cards: `wrong-endpoint`** — all landing page URLs resolved to direct PDFs via HTML link extraction.
+- **0 cards: `no-url`** — all cards had a `file_url` or `url` field.
+- **All cards: `pages-missing` tracked separately** — 5 cards had `pages:` field, 1 card (`vodafone-esg-2025`) lacked it; the `pages-missing` flag is informational only and never triggers a `mismatch` verdict.
 
-**Verdict counts:** 5 `source-updated`, 1 `hash-recorded-wrong`
+**Verdict counts (2026-12-07):** ok: 5, mismatch: 1, wrong-endpoint: 0, no-url: 0
 
-*Note: The owner should decide whether to re-download and update the captured PDFs. This section documents the 2026-12-07 re-verification for audit transparency.*
+*Key change from prior audit:* the `pages: N/A` field no longer causes a `mismatch` verdict. Five cards that previously showed `source-updated` now correctly show `ok` because their hash and byte sizes match the re-downloaded PDF. One card (`vodafone-esg-2025`) justly shows `mismatch` because its recorded hash differs from the downloaded content.
+
+*Note: The owner should decide whether to re-download and update the captured PDFs. This section documents the 2026-12-07 re-verification for audit transparency using the updated verdict rules.*
