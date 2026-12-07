@@ -3,9 +3,9 @@
 | Measure | Value |
 |---|---|
 | Keys cited | 87 |
-| Keys covered | 65 |
-| Keys missing | 22 |
-| Share of citations covered | 74.7% |
+| Keys covered | 70 |
+| Keys missing | 17 |
+| Share of citations covered | 80.5% |
 
 | Key | Citations | Card | Card status | Domain |
 |---|---|---|---|---|
@@ -64,13 +64,13 @@
 | IEA-KEY-AI-2026 | 3 | iea-key-ai-2026 | metadata-only | estimates |
 | VODAFONE-ESG-2025 | 3 | vodafone-esg-2025 | metadata-only | net-zero |
 | TELEFONICA-AENOR-2025 | 3 | telefonica-aenor-2025 | metadata-only | net-zero |
-| BT-CRP-2025 | 3 | missing | ? | ? |
+| BT-CRP-2025 | 3 | bt-crp-2025 | downloaded | net-zero |
 | ATT-GHG-2025 | 3 | att-ghg-2025 | downloaded | net-zero |
-| CONNECT-EUROPE-2026 | 2 | missing | ? | ? |
-| OECD-NETWORKS | 2 | missing | ? | ? |
-| ADEME-ARCEP | 2 | missing | ? | ? |
+| CONNECT-EUROPE-2026 | 2 | connect-europe-2026 | downloaded | net-zero |
+| OECD-NETWORKS | 2 | oecd-networks | downloaded | net-zero |
+| ADEME-ARCEP | 2 | adem-arcep | downloaded | net-zero |
 | GSMA-MNZ-2024 | 2 | gsma-mnz-2024 | downloaded | net-zero |
-| ITU-L1450 | 2 | missing | ? | ? |
+| ITU-L1450 | 2 | itu-l1450 | metadata-only | estimates |
 | CKH-GHG | 2 | missing | ? | ? |
 | CORDELLA-2021 | 2 | missing | ? | ? |
 | JRC-2020 | 2 | missing | ? | ? |

@@ -1,0 +1,243 @@
+From b3b81124623af34a711c3ee7abac95a9018be61d Mon Sep 17 00:00:00 2001
+From: avvohacker <avvohacker@users.noreply.github.com>
+Date: Sun, 6 Dec 2026 16:30:43 +0000
+Subject: [PATCH] Restore the snapshot checksum paths so the deployment check
+ can resolve them
+
+The v0.6 checksums.sha256 was regenerated with bare file names, so the
+workflow's `sha256sum -c docs/dist/v0.6/checksums.sha256`, run from the
+repository root, could not open any of the eleven files: the last validate
+step failed after the push and the deploy job was skipped. Regenerate the
+file with the docs/dist/v0.6/ prefixes the README recipe produces, and add a
+contract test that pins the prefix, the coverage of the snapshot and every
+digest.
+---
+ CHANGELOG.md                    |   4 +
+ docs/dist/v0.6/checksums.sha256 |  22 ++--
+ tests/test_site_checksums.py    | 172 ++++++++++++++++++++++++++++++++
+ 3 files changed, 187 insertions(+), 11 deletions(-)
+ create mode 100644 tests/test_site_checksums.py
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index bdc0601..9d3c47d 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -20,6 +20,10 @@ All notable changes to the telecom Scope 3 transition corpus are recorded in thi
+ - The company cards were cross-checked against their sources: four more corrections were added to the register, the cards gained a Scope 2 location column (a value only where the cited source prints one, `n.d.` otherwise), and the table export contract moved to schema version 1.3 with `scope2_location_tco2e` and `scope2_location_reported`.
+ - A source pass filled the Scope 2 location column company by company: 23 more company-year cells now carry a printed value with its exact page, two T-Mobile US cells are `n.v.` because the publisher returned HTTP 403, and six cells stay `n.d.` because BT and Vodafone print only regional or wider-perimeter figures. The export and schema description treat `n.v.` as null, and no cell is estimated or summed from regional cells.
+ 
++### Fixed
++
++- The `v0.6` snapshot's `checksums.sha256` was regenerated with bare file names, which the workflow's `sha256sum -c` cannot resolve from the repository root: the check failed after the push and the deployment was skipped. The file now carries the `docs/dist/v0.6/` paths produced by the README recipe, and `tests/test_site_checksums.py` pins the prefix, the coverage of the snapshot and every digest, so the same slip fails in the test suite instead of in the deployment.
++
+ ## 0.5 — 2026-12-04
+ 
+ ### Added
+diff --git a/docs/dist/v0.6/checksums.sha256 b/docs/dist/v0.6/checksums.sha256
+index 8771d01..d44af42 100644
+--- a/docs/dist/v0.6/checksums.sha256
++++ b/docs/dist/v0.6/checksums.sha256
+@@ -1,11 +1,11 @@
+-d241bc3d9999785cd9435300ad8bb74774b8138135144c360bffede2ac9413ff  corpus.jsonl
+-c456d423feb2342904247eb316b2987e5bc1687dae97bbc8ce1f06056e8759ad  corpus.md
+-689fa8090891f3f6f8f4036cfcf4468e127cbb222a28db168e10ce836cd8575b  corpus.schema.json
+-a42e7d8d6255fba78ef12492a4ab9d6eac05e9a2a81d65aff5016f72d1ce779d  bibliography.json
+-70e7ccba989a099400484d4219164be58ef39cc9920d14999a4f061ed63a92d6  manifest.json
+-e53176159bd390cd2391aee0438e50acb9282e0a1e153ae5b5b919e25442d233  routing.json
+-3ec018740a2b2d2cf1e50b9aea4072a09630eaf55ff551d015acf705fb1a9c4e  corrections.json
+-bd557eb71ddce2050583c84573d812b7087e65915b3318bd108724c6f985940a  tables.csv
+-48ec3921b66a37f99a2db356d284ac7cf61262d138b88d86d63a32f40c2dfb86  tables.json
+-6969d3c53788dcee55e10fb22597ee5d2a779551af4e896b09771a887a276dca  tables.schema.json
+-8d5ff77018de9bd806e10ed80dc3f463dc831cd09f1195460f509d9612b37ee2  tables.sha256
++a42e7d8d6255fba78ef12492a4ab9d6eac05e9a2a81d65aff5016f72d1ce779d  docs/dist/v0.6/bibliography.json
++d241bc3d9999785cd9435300ad8bb74774b8138135144c360bffede2ac9413ff  docs/dist/v0.6/corpus.jsonl
++c456d423feb2342904247eb316b2987e5bc1687dae97bbc8ce1f06056e8759ad  docs/dist/v0.6/corpus.md
++689fa8090891f3f6f8f4036cfcf4468e127cbb222a28db168e10ce836cd8575b  docs/dist/v0.6/corpus.schema.json
++3ec018740a2b2d2cf1e50b9aea4072a09630eaf55ff551d015acf705fb1a9c4e  docs/dist/v0.6/corrections.json
++70e7ccba989a099400484d4219164be58ef39cc9920d14999a4f061ed63a92d6  docs/dist/v0.6/manifest.json
++e53176159bd390cd2391aee0438e50acb9282e0a1e153ae5b5b919e25442d233  docs/dist/v0.6/routing.json
++bd557eb71ddce2050583c84573d812b7087e65915b3318bd108724c6f985940a  docs/dist/v0.6/tables.csv
++48ec3921b66a37f99a2db356d284ac7cf61262d138b88d86d63a32f40c2dfb86  docs/dist/v0.6/tables.json
++6969d3c53788dcee55e10fb22597ee5d2a779551af4e896b09771a887a276dca  docs/dist/v0.6/tables.schema.json
++8d5ff77018de9bd806e10ed80dc3f463dc831cd09f1195460f509d9612b37ee2  docs/dist/v0.6/tables.sha256
+diff --git a/tests/test_site_checksums.py b/tests/test_site_checksums.py
+new file mode 100644
+index 0000000..6bc7453
+--- /dev/null
++++ b/tests/test_site_checksums.py
+@@ -0,0 +1,172 @@
++#!/usr/bin/env python3
++"""Contract tests for the versioned snapshot's ``checksums.sha256``.
++
++The workflow verifies the snapshot with ``sha256sum -c
++docs/dist/<version>/checksums.sha256``, run from the repository root. That only
++works when every line names the file by its path from the root, so this test
++pins the two properties the command relies on:
++
++- every entry points at ``docs/dist/<version>/<name>``, with a plain file name
++  and no directory part of its own, and no name appears twice;
++- the entries cover exactly the files in the snapshot, apart from the checksum
++  file itself, and each digest is the SHA-256 of the file's bytes.
++
++A regenerated checksum file that lists bare names, as one did on 2026-12-05,
++fails here instead of failing the deployment after the push.
++
++The tests read only committed files: no network, no clock and no third-party
++package.
++"""
++
++from __future__ import annotations
++
++import hashlib
++import json
++import re
++import tempfile
++import unittest
++from pathlib import Path
++
++ROOT = Path(__file__).resolve().parents[1]
++MANIFEST = ROOT / "dist" / "manifest.json"
++CHECKSUM_NAME = "checksums.sha256"
++
++# One line of a sha256sum file: the digest, two spaces, the file name.
++ENTRY_RE = re.compile(r"^([0-9a-f]{64})  (\S+)$")
++
++
++def snapshot_dir() -> tuple[Path, str]:
++    """Return the current snapshot directory and its ``v<version>`` name."""
++    manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
++    version = "v" + str(manifest["corpus_version"])
++    return ROOT / "docs" / "dist" / version, version
++
++
++def read_entries(path: Path) -> list[tuple[str, str]]:
++    """Return the (digest, path) pairs of a checksum file, rejecting bad lines."""
++    entries = []
++    for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
++        if not line.strip():
++            continue
++        match = ENTRY_RE.match(line)
++        if match is None:
++            raise AssertionError(f"{path.name}:{number}: not a sha256sum line: {line!r}")
++        entries.append((match.group(1), match.group(2)))
++    return entries
++
++
++def verify(snapshot: Path, version: str) -> list[str]:
++    """Return the problems with one snapshot's checksum file, read from its root."""
++    checksum_file = snapshot / CHECKSUM_NAME
++    if not checksum_file.is_file():
++        return [f"missing {checksum_file.name} in the snapshot"]
++    prefix = f"docs/dist/{version}/"
++    try:
++        entries = read_entries(checksum_file)
++    except AssertionError as exc:
++        return [str(exc)]
++    if not entries:
++        return [f"{checksum_file.name}: no entries"]
++
++    errors: list[str] = []
++    seen: dict[str, str] = {}
++    for digest, path in entries:
++        if not path.startswith(prefix):
++            errors.append(f"{path}: not under {prefix} (sha256sum -c runs from the root)")
++            continue
++        name = path[len(prefix) :]
++        if not name or "/" in name:
++            errors.append(f"{path}: not a file directly under {prefix}")
++            continue
++        if name in seen:
++            errors.append(f"{path}: listed twice")
++        seen[name] = digest
++
++    present = {path.name for path in snapshot.iterdir() if path.is_file()}
++    expected = present - {CHECKSUM_NAME}
++    missing = sorted(expected - set(seen))
++    extra = sorted(set(seen) - expected)
++    if missing:
++        errors.append(f"not checksummed: {', '.join(missing)}")
++    if extra:
++        errors.append(f"no such file in the snapshot: {', '.join(extra)}")
++
++    for name, digest in sorted(seen.items()):
++        target = snapshot / name
++        if not target.is_file():
++            continue
++        actual = hashlib.sha256(target.read_bytes()).hexdigest()
++        if actual != digest:
++            errors.append(f"{prefix}{name}: digest does not match the file")
++    return errors
++
++
++class ChecksumSnapshotTests(unittest.TestCase):
++    """The committed snapshot must verify from the repository root."""
++
++    def test_committed_snapshot_verifies(self) -> None:
++        snapshot, version = snapshot_dir()
++        self.assertEqual(verify(snapshot, version), [])
++
++    def test_snapshot_covers_the_exported_files(self) -> None:
++        snapshot, version = snapshot_dir()
++        names = {path.name for path in snapshot.iterdir() if path.is_file()}
++        names.discard(CHECKSUM_NAME)
++        self.assertEqual(names, {path.name for path in (ROOT / "dist").iterdir()})
++
++
++class ChecksumFormatTests(unittest.TestCase):
++    """The check itself must reject what ``sha256sum -c`` cannot resolve."""
++
++    def setUp(self) -> None:
++        self._tmp = tempfile.TemporaryDirectory()
++        self.snapshot = Path(self._tmp.name) / "docs" / "dist" / "v9.9"
++        self.snapshot.mkdir(parents=True)
++        (self.snapshot / "corpus.jsonl").write_text("{}\n", encoding="utf-8")
++
++    def tearDown(self) -> None:
++        self._tmp.cleanup()
++
++    def digest(self, name: str) -> str:
++        return hashlib.sha256((self.snapshot / name).read_bytes()).hexdigest()
++
++    def test_bare_names_are_rejected(self) -> None:
++        # The regression that broke the deployment: a file written from inside
++        # the snapshot directory lists file names only.
++        (self.snapshot / CHECKSUM_NAME).write_text(
++            f"{self.digest('corpus.jsonl')}  corpus.jsonl\n", encoding="utf-8"
++        )
++        errors = verify(self.snapshot, "v9.9")
++        self.assertTrue(any("not under docs/dist/v9.9/" in error for error in errors))
++
++    def test_prefixed_names_pass(self) -> None:
++        (self.snapshot / CHECKSUM_NAME).write_text(
++            f"{self.digest('corpus.jsonl')}  docs/dist/v9.9/corpus.jsonl\n",
++            encoding="utf-8",
++        )
++        self.assertEqual(verify(self.snapshot, "v9.9"), [])
++
++    def test_wrong_digest_is_rejected(self) -> None:
++        (self.snapshot / CHECKSUM_NAME).write_text(
++            f"{'0' * 64}  docs/dist/v9.9/corpus.jsonl\n", encoding="utf-8"
++        )
++        errors = verify(self.snapshot, "v9.9")
++        self.assertTrue(any("does not match" in error for error in errors))
++
++    def test_missing_file_is_rejected(self) -> None:
++        (self.snapshot / "routing.json").write_text("{}\n", encoding="utf-8")
++        (self.snapshot / CHECKSUM_NAME).write_text(
++            f"{self.digest('corpus.jsonl')}  docs/dist/v9.9/corpus.jsonl\n",
++            encoding="utf-8",
++        )
++        errors = verify(self.snapshot, "v9.9")
++        self.assertTrue(any("not checksummed" in error for error in errors))
++
++    def test_empty_file_is_rejected(self) -> None:
++        (self.snapshot / CHECKSUM_NAME).write_text("", encoding="utf-8")
++        errors = verify(self.snapshot, "v9.9")
++        self.assertTrue(any("no entries" in error for error in errors))
++
++
++if __name__ == "__main__":
++    unittest.main()
+-- 
+2.39.5
+

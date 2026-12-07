@@ -1,0 +1,1895 @@
+
+===== PDFPAGE 1 =====
+ENVIRONMENTAL 
+SUSTAINABILITY  
+AND REPORTING 
+V1.0
+ngmn.org
+===== PDFPAGE 2 =====
+2
+ENVIRONMENTAL  
+SUSTAINABILITY  
+AND REPORTING
+by NGMN Alliance
+Version: 1.0 
+Date:   20.05.2025
+Document Type:   Final Deliverable (approved)  
+Confidentiality Class:   P - Public  
+Project: Green Future Networks
+Project Lead & Editor: Saima Ansari / Deutsche Telekom
+Yuanyuan Huang / Orange
+NGMN Programme Manager: Chris Hogg, representing NGMN
+Approved by / Date: NGMN Board / 26 March 2025
+For Public documents (P): © 2025 Next Generation Mobile Networks Alliance e.V. All rights reserved. No part of this document 
+may be reproduced or transmitted in any form or by any means without prior written permission from NGMN Alliance e.V.
+The information contained in this document represents the current view held by NGMN Alliance e.V. on the issues discussed as of 
+the date of publication. This document is provided “as is” with no warranties whatsoever including any warranty of merchantability, 
+non-infringement, or fitness for any particular purpose. All liability (including liability for infringement of any property rights) 
+relating to the use of information in this document is disclaimed. No license, express or implied, to any intellectual property 
+rights are granted herein. This document is distributed for informational purposes only and is subject to change without notice. 
+Readers should not design products based on this document.
+===== PDFPAGE 3 =====
+3
+EXECUTIVE SUMMARY
+The telecommunications industry is actively 
+collaborating to minimise its negative environmental 
+impacts through the Next Generation Mobile Network 
+(NGMN) Green Future Networks project. However, 
+meaningful reductions are only achievable in areas 
+that can be effectively assessed and measured. 
+This publication highlights the challenges and 
+collaborative efforts needed between mobile 
+network operators (MNOs) and their suppliers for 
+a better emissions assessment and more accurate 
+environmental data while driving reductions in 
+greenhouse gas (GHG) emissions across the value 
+chain.
+At an industry wide level, keeping pace with 
+numerous evolving regulations for reporting is 
+one of the main challenges. It is recognised that 
+alignment of members of the Telecom ecosystem 
+on the key reporting standards will help reduce 
+complexity. Once this is done, adapting internal 
+processes to meet reporting requirements is the true 
+demanding task. But most importantly, reporting 
+is a necessity to steer impact actions to reduce 
+companies’ environmental impacts.
+For MNOs, enhancing carbon emissions reporting 
+begins with reporting the full value chain (scopes 
+1, 2 and most impacting scope 3 categories). Then, 
+transitioning from financial to primary emission 
+factors, which provides greater accuracy through 
+energy, product, services, etc. This can be achieved 
+by focusing on accurate measurements of the 
+network’s energy consumption and the cradle-to-gate 
+carbon assessment of high-emission equipment and 
+services. The latter constitutes an opportunity for a 
+reinforced collaboration with suppliers. The adoption 
+of advanced carbon accounting tools in gathering 
+up-to-date data from the supply chain can also help 
+to achieve that. Additionally, MNOs should prioritise 
+environmental impact as a key factor in business 
+growth by integrating sustainability criteria into 
+network design and procurement processes. Finally, 
+as MNOs increasingly share their infrastructure, 
+clear guidelines are needed to help them accurately 
+report carbon emissions associated with shared 
+infrastructure.
+For equipment manufacturers, improving the energy 
+efficiency of sold products is key. Additionally, 
+gathering quality carbon data on MNOs’ use of 
+renewable energy and breaking down data sharing 
+barriers are essential. Collecting reliable data on 
+the upstream side of the value chain is also a 
+challenge as the ESG maturity and willingness 
+encountered are highly variable. From a technical 
+perspective, simplifying life cycle analysis approaches 
+(e.g. estimating cradle-to-gate emissions) could 
+be a game changer to address these issues and 
+drive targeted reductions. Transitioning to low-
+carbon supply chains is often costly and complex. 
+A pertinent way for manufacturers to move forward 
+is to balance immediate actions with sustained 
+long-term commitments, for instance, improve the 
+energy mix, adopt energy-efficient manufacturing 
+processes and integrate design-for-environment 
+principles.
+Sustainability in the Information Communication 
+Technology (ICT) industry depends on a shared 
+responsibility between MNOs and manufacturers. 
+Cooperation plays a vital role, and this publication 
+illustrates how common projects can foster 
+knowledge sharing, prioritisation, and data exchange 
+to improve reporting and avoid duplication of efforts. 
+Contributing as a company to regulatory policies can 
+be a meaningful way to collaborate, building policies 
+that make sense and influencing the decisions on the 
+key measures in the reporting that have concrete 
+impacts on sustainability.
+The ultimate objective is for both MNOs and their 
+suppliers to take actions to drive down their emissions 
+once they can identify the main contributors to 
+their emissions and hence can prioritise initiatives 
+to reduce the most impacting components. This 
+publication serves as both a guideline and a call for 
+industry-wide cooperation to build a sustainable and 
+resilient future while meeting the growing demand 
+for connectivity. By addressing these challenges 
+collectively, the sector can play a pivotal role in 
+global climate action efforts.
+===== PDFPAGE 4 =====
+4
+CONTENTS 
+01 INTRODUCTION �����������������������������������5
+1.1  Importance of environmental    
+ sustainability in 
+ the telecommunications sector �������������5
+1.2    Scope ������������������������������������������������������������6
+02 ENVIRONMENTAL 
+ SUSTAINABILITY AND  
+ REPORTING CHALLENGES ��������������7
+2.1   Industry wide challenges ������������������������7
+2�1�1 Regulatory frameworks ��������������������9
+2�1�2 Environmental  
+sustainability indicators ������������������������� 10
+2.2.   MNO challenges �������������������������������������� 11
+2.2.1. Shift from financial  
+towards primary emission factors �������� 11
+2�2�2 Targeting high 
+emission equipment ������������������������������� 13
+2�2�3 Managing complex 
+supply chains ������������������������������������������� 14
+2�2�4  The challenge of reporting  
+carbon emissions in case  
+of sharing infrastructure ������������������������ 14
+2.3   Network equipment  
+ manufacturer challenges ��������������������� 15
+2�3�1 Managing electricity's  
+carbon intensity ��������������������������������������� 16
+2�3�2 Harmonised  
+product-level metrics  
+for embodied carbon ������������������������������ 17
+2�3�3 Manufacturers’  
+upstream supply chain maturity ����������� 18
+03 RECOMMENDATIONS  
+ AND COLLABORATION ���������������� 19
+3.1   Engagement and  
+ collaboration between  
+ MNOs and manufacturers ������������������ 19
+3.2    Participating in  
+ consultations for regulation ��������������� 19
+3.3   Carbon accounting  
+ tools for enhanced  
+ emissions reporting ������������������������������ 19
+04  CONCLUSIONS AND    
+ RECOMMENDATIONS �������������������21
+05  LIST OF ABBREVIATIONS �����������22
+06  REFERENCES ���������������������������������������23
+07  FIGURES AND TABLES �������������������25
+08  APPENDIX ��������������������������������������������26
+09  ACKNOWLEDGEMENTS ����������������27
+===== PDFPAGE 5 =====
+5
+01 INTRODUCTION
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+2020 2030 2040
+CO2eq emissions (2020 baseline = 100%)
+CO2eq emissions
+Figure 1 Illustrative example of Telecom companies’ engagement towards Net Zero.
+1.1 IMPORTANCE OF 
+ENVIRONMENTAL SUSTAINABILITY 
+IN THE TELECOMMUNICATIONS 
+SECTOR
+As global environmental concerns escalate, the 
+Telecom industry is facing increasing pressure to align 
+with ambitious sustainability targets. Approaching 
+these environmental issues requires a broad 
+perspective. The nine planetary boundaries, 
+as defined in 2009 [1] give a grid to assess the 
+resilience of the system earth so that it can stay in 
+a relative state of stability. In 2023, six of the nine - 
+complementary - planetary boundaries were said 
+to be exceeded [2]. This publication focuses on 
+the Climate Change limit, relating to greenhouse 
+gas (GHG) emissions. It specifically addresses 
+the identification of environmental sustainability 
+reporting measures to assess the Telecom industry's 
+contribution to GHG emissions and the challenges 
+to measure them. With the right measures in place, 
+the Telecom industry will be in a better position to 
+contribute to the reduction of its own emissions and 
+consequently help prevent a breach to the climate 
+change limit.
+Regulators, consumers, and investors are indeed 
+demanding that Mobile Network Operators (MNOs) 
+and their suppliers demonstrate clear and credible 
+commitments to reducing GHG emissions. To 
+substantiate this commitment, these Telecom players 
+must provide GHG reduction plans validated by 
+recognised organisations such as SBTi (Science 
+Based Target initiative). Most telecom companies 
+have already committed to reduce carbon emissions 
+by at least 50%, with targets set 1  for 2030 [3]. 
+Additionally, more companies are setting Net Zero 
+Carbon targets aligned with 1.5° trajectory, e.g. 
+90% 2  emissions reduction in 2040 with a baseline 
+year, for instance, of 2020 (Figure 1). Reaching 
+these targets involves significant efforts of MNOs 
+and their suppliers to build a more responsible 
+Information Communication Technology (ICT) sector. 
+This translates into considerable efforts to reduce 
+direct and indirect CO2 equivalent (CO2e) emissions, 
+via energy efficiency, renewable energy, circular 
+economy, responsible supply, design for environment 
+principles, etc. 
+In addition, companies are increasingly required to 
+disclose their environmental impact, for instance 
+1.  Target set : shows clearly-defined, science-based pathways for companies and financial institutions to decarbonise their operations and value 
+chains, which have been reviewed and validated by the SBTi.
+2.  To achieve the Net Zero Carbon target, the remaining 10% residual emissions will have to be compensated, for example, by investing in carbon 
+sequestration initiatives.
+CO2eq emission (2020 baseline = 100%)
+CO2eq emission
+===== PDFPAGE 6 =====
+6
+through different reporting frameworks, such 
+as Carbon Disclosure Project (CDP), Corporate 
+Sustainability Reporting Directive (CSRD), etc. So far, 
+the ecosystem has widely adopted the GHG protocol 
+framework [4] or reporting carbon emissions. 
+In the telecommunications sector, GHG scopes 
+1 and 2 emissions can represent around 10% of 
+total operator’s carbon emissions and about 5% 
+of total manufacturer’s carbon emissions  . These 
+emissions encompass the direct or indirect emissions 
+associated with energy consumed, making it easy to 
+measure them. Putting in place plans for reducing 
+these emissions appears as a logical first step since 
+companies have accurate measurements and can 
+drive strategies for energy efficient operations, 
+use of renewable energy, digitalisation, etc. The 
+telecommunication sector has been putting 
+significant efforts to reduce these emissions through 
+the increased adoption of renewable energy sources 
+and adopting energy efficient solutions, optimising 
+network operations, etc. A previous NGMN publication 
+highlights various energy-saving techniques that are 
+either currently in use or under development within 
+the telecommunications industry [5]. 
+In addition to these efforts, it is important to note 
+that carbon emissions primarily come from GHG 
+Scope 3 (~ 90% of total operator’s emissions and 
+~95% of total manufacturer’s emissions ), which are 
+the indirect emissions generated throughout the 
+entire value chain. Hence collaboration between 
+MNOs and network equipment manufacturers is 
+crucial to reduce the telecommunication industry's 
+carbon footprint. Scope 3 emissions reporting is 
+gaining in accuracy due to improved calculation 
+methods and data availability. Recent reported 
+results  show scope 3 emissions to be either stable or 
+slightly increasing despite the traffic growth thanks 
+to innovation and technological improvements. 
+Accurately assessing and reporting these emissions 
+is essential for driving meaningful progress toward 
+environmental sustainability. 
+1.2  SCOPE
+This publication seeks to assess the current state of 
+sustainability reporting efforts for MNOs Business 
+Value Chain within the telecommunications sector. 
+Our primary objectives are to identify and analyse 
+the key challenges that MNOs and their suppliers are 
+facing for accurate carbon reporting. This publication 
+then explores how both parties can collaborate in a 
+win-win scheme to achieve the shared goal of a more 
+resilient and stable future, while also supporting 
+national and global sustainability strategies.
+3. The values are averaged based on data from leading international operators and their suppliers, as reported in their ESG reports in 2023.
+4. The values are averaged based on data from leading international operators and their suppliers, as reported in their ESG reports in 2023.
+5. The results are based on Scope 3 emissions derived from leading international operators and their suppliers in their ESG reports from 2018 to 2023
+===== PDFPAGE 7 =====
+7
+02 ENVIRONMENTAL 
+SUSTAINABILITY AND 
+REPORTING CHALLENGES   
+Figure 2 Emissions of ICT sector by The World Bank report, December 2023
+2.1 INDUSTRY WIDE CHALLENGES
+The ICT industry, and the mobile telecommunication 
+industry within, have become over the last decades 
+strategic and essential industries supporting all 
+other sectors. The example of the 2022 and 2023 
+nationwide network outages in Canada and Australia 
+[6] [7] was for instance a stark reminder of the 
+centrality of the mobile network infrastructure, as 
+during the outage, public and private sectors, such 
+as banks, hospitals, universities, public transports, 
+wireless payment devices, etc., were impacted.
+The ICT industry only contributes to 1.7% of global 
+GHG emissions in 2022 according to the joint ITU 
+and World Bank report [8]. This impact, however, has 
+doubled in the last 15 years. Among the key sources of 
+ICT sector GHG emissions (Figure 2), network (mobile 
+and fixed) infrastructure accounts for a share of 29% 
+and smartphone devices represent 13% (including 
+manufacturing and usage) of total ICT emissions. 
+Whilst this contribution is still modest, the ICT 
+industry and Telecom operators, more specifically, 
+have been striving to reduce their environmental 
+impact due to the increasing adoption of ICT and 
+Telecom services. 
+As sustainability has become a top priority in the 
+Telecom industry, it is necessary to define the 
+priorities of measures, assessment, reporting, 
+and accounting. Industries have often given 
+the priority to financial considerations when it 
+comes to decision making. Today, sustainability 
+reporting and accounting constitute an opportunity 
+to make environmental impacts more readable, 
+understandable and a decision-making factor. The 
+Telecom industry intends to reduce its negative 
+environmental impact and meet its net zero targets. 
+However, we can only reduce what we can evaluate, 
+and we can only put thresholds and targets on what 
+we can measure. Finally, reporting on environmental 
+sustainability should have a triple objective:
+• Act as corporate role models fulfilling regulatory 
+requirements.
+• Demonstrate both the plans and effective actions 
+to reduce negative environmental impacts, while 
+focusing on the areas of higher opportunities for 
+reduction. This objective starts with the impact 
+reduction of the telecom industry but also expands 
+to supporting other sectors in lowering their 
+environmental footprint. For example, many 
+other sectors use telecom services, and they need 
+Network infrastructure (Mobile and Fixed)
+Smartphones
+Data centres
+Other Consumer Devices
+GHG EMISSIONS IN ICT
+43%
+29%
+13%
+15%
+===== PDFPAGE 8 =====
+8
+to correctly account and reduce for their scope  
+3 emissions related to use of those services. 
+• Make company’s stakeholders accountable, 
+raise awareness and encourage virtuous and 
+collaborative actions.
+The following subheadings outline the key obstacles 
+the telecom industry must overcome to achieve 
+effective and transparent sustainability reporting.
+Understanding regulations and their specific 
+features and adapting our organisations to 
+them
+Several sustainability reporting standards exist today. 
+All have been created with different focus (reporting 
+users, business risks, environmental risks), different 
+geographical (World, US, EU) or business scope 
+with varying degrees of industry specific guidance. 
+Many of the standards also use industry agnostic 
+measures so that they are applicable to all sectors. 
+Given the plethora of standards, this can become 
+overwhelming for MNOs, making them less able to 
+compile qualitative data for reporting. 
+The first exercise of MNOs and manufacturers in their 
+journey to sustainability reporting is to identify which 
+of the standards is most relevant for their industry 
+and further evaluate which of the reporting measures 
+within those standards to prioritise (an overview of 
+different reporting frameworks is provided in section 
+2.1.1). Equally important is aligning with standards 
+widely adopted by the telecom industry to promote 
+consistency and comparability. 
+Another challenge is that the global regulatory 
+framework for sustainability reporting is constantly 
+evolving e.g. for now GHG emissions reporting is 
+widely adopted. Soon, water use assessments, 
+circular economy, Life cycle Assessments (LCA) 
+and biodiversity impacts evaluation might become 
+mandatory to report. Different environmental 
+sustainability indicators are discussed in  
+the section 2.1.2. Incremental adaptation and 
+anticipation are key.
+Making data easily accessible, collectable on 
+a regular basis, and as accurate as possible
+Environmental impact data collection is time 
+consuming and probably tougher than financial 
+accounting. Future reporting demands will require 
+far more: to find better sources of high-quality data, 
+the right tools for collecting and processing it and to 
+exchange data with suppliers or clients. In addition, 
+the periodic nature of sustainability reporting like 
+the financial accounting requires efficient processes 
+and tools (refer the section 3.3 for solution). Cradle-
+to-gate emissions assessments are sometimes 
+performed to assess the environmental impacts 
+of products and services, but the accuracy of their 
+results is still limited, and the process can be very 
+expensive. Results cannot be compared between two 
+products, given the level of uncertainty of tools and 
+different assumptions used for each assessment. 
+Please refer to section 2.3.2 for details regarding this 
+challenge and the corresponding solutions. Whilst the 
+Telecom industry should continue to work towards 
+better accuracy, this should not prevent MNOs from 
+starting to use available cradle-to-gate emissions 
+assessment in their reporting, where available, 
+instead of striving for ultimate precision before 
+starting to use those assessments. Due diligence is 
+required though to understand the limitations and 
+uncertainties of available assessments.
+Moving from reporting to action plan 
+implementation
+ 
+Aside from collecting data, skilled people are also 
+needed to contribute to the relevant work streams 
+for better sustainability governance and reporting 
+indicators. Corporate strategies must allow for this 
+and make it visible in extra-financial objectives. This 
+work is crucial to reduce the overshoot of planetary 
+boundaries. Being a real contributor to sustainability 
+implies to think deeply about the impact of the 
+indicators and methodologies used. Environmental 
+sustainability reporting should not be just about the 
+accountability of some so-called ‘green’ indicators 
+but should be the lever to move towards concrete 
+action on environmental sustainability.
+6. For example, please see: 
+https://sasb.ifrs.org/blog/gri-and-sasb-announce-collaboration-sustainability-reporting/
+https://www.esgtoday.com/ifrs-gri-collaborate-on-interoperability-for-sustainability-disclosure-standards/
+https://www.ifrs.org/content/dam/ifrs/supporting-implementation/issb-standards/esrs-issb-standards-interoperability-guidance.pdf
+===== PDFPAGE 9 =====
+9
+2.1.1 Regulatory frameworks 
+Different national and international organisations 
+are now giving a prominent place to sustainability. 
+This has led to specific regulations, thresholds to 
+be set, progress to be assessed and all this to be 
+reported. To navigate this issue, the organisations in 
+charge of standards are creating mappings between 
+sustainability reporting frameworks .
+The main sustainability reporting frameworks are 
+CSRD ESRS, ISSB, US SEC Rules, GRI, CDP, SASB and 
+TCFD (see table 1). In addition to these, there are 
+several other markets that are developing reporting 
+regulations, mainly on climate change, which will 
+also concern companies doing business in multiple 
+CSRD & ESRS  ISSB US SEC Rules GRI CDP
+Full Name 
+Corporate 
+Sustainability 
+Reporting 
+Directive & 
+European 
+Sustainability 
+Reporting 
+Standards
+International 
+Sustainability 
+Standards Board
+US Securities 
+and Exchange 
+Commission’s 
+Climate Risk 
+Disclosure Rule
+Global Reporting 
+Initiative
+Carbon  
+Disclosure  
+Project
+Organisation
+EFRAG (European 
+Financial 
+Reporting 
+Advisory Group)
+IFRS (International 
+Financial 
+Reporting 
+Standards 
+Foundation)
+US SEC (US 
+Securities 
+and Exchange 
+Commission) 
+UNEP (United 
+Nations 
+Environment 
+Programme)
+CDP NGO (non-
+governmental 
+organisation)  
+(UK)
+Scope
+Environment
+Social
+Governance
+Environment 
+(Climate Change)
+Environment 
+(Climate Change)
+Environment
+Social
+Governance
+Environment, 
+Climate 
+Change, Water, 
+Deforestation
+Materiality
+Double 
+Materiality
+(financial and 
+impact)
+Single Materiality 
+(financial)
+Single Materiality 
+(financial)
+Double 
+Materiality
+Double 
+Materiality
+Focus
+Multi-stakeholder
+Environmental 
+impact
+Investor 
+Investor Investor
+Multi-stakeholder
+(stakeholder 
+inclusiveness)
+Multi-stakeholder
+Investors, 
+companies, 
+cities, states, and 
+regions 
+Aligned or 
+Interoperable 
+with
+GRI [9] 
+TCFD (Task Force 
+on Climate-
+related Financial 
+Disclosures)
+GRI [10]
+TCFD  [11]  SASB 
+(Sustainability 
+Accounting 
+Standards Board 
+) [12] 
+TCFD [13]
+ISSB [14]
+CSRD &ESRS 
+TNFD (Taskforce 
+on Nature-
+related Financial 
+Disclosures) [15] 
+TCFD
+ISSB IFRS S2
+CSRD & ESRS 
+TNFDUS Sec rules  
+[16]
+Note: The reporting frameworks proposed in this table are not exhaustive. They have been chosen based 
+on their popularity and frequency of appearance at the time of writing. Other national, international or 
+NGOs-issued reporting frameworks exist and may be relevant to use.
+Table 1 Simplified table of main reporting frameworks 
+markets. These standards and frameworks differ 
+in their scope of application (geographical, type 
+of organisations), their content (single or double 
+materiality, material risks and impacts dimensions), 
+their binding (or not) nature and their focus (investors 
+vs multi-stakeholders). TCFD and SASB are highly 
+integrated to ISSB making them more consistent to 
+be used within the ISSB framework and are therefore 
+not included in Table 1. Other frameworks exist such 
+as SB-261 to be applied in California or the Chinese 
+Sustainability Disclosure Standards for Businesses 
+aligned on ISSB (non-exhaustive). Please refer to 
+Table 1 for an explanation of the various standards 
+and frameworks.
+===== PDFPAGE 10 =====
+10
+2.1.2 Environmental sustainability indicators 
+NGMN has contributed with insights on the important 
+question of relevant and effective sustainability KPIs 
+for the telecommunication industry and stakeholders, 
+with the early 2023 publication on KPIs and Target 
+Values for Green Networks [17].
+As previously mentioned, the discussion is ongoing 
+on the evolution of regulations and their usage of 
+relevant sustainability indicators covered by adequate 
+methodologies in standards. A primary example is 
+the objective of the European Union to define and 
+publish during 2025, a voluntary Code of Conduct 
+(CoC) for Electronic Communication Networks (ECNs). 
+Within this intent, the EU DG JRC (Joint Research 
+Centre) together with DG CNECT (Communications 
+Networks, Content and Technology) published 
+a report on “Identifying common indicators for 
+measuring the environmental footprint of Electronic 
+Communications Networks (ECNs) for the provision 
+of Electronic Communications Services (ECSs)” [18]. 
+Here are the recommended sustainability indicators 
+in that report:
+Furthermore, some organisations looking into 
+definition of environmental sustainability indicators 
+specific to the Telecom industry, like EU JRC and 
+GSMA, have used the generic environmental 
+sustainability indicators as a starting point and 
+complemented them with a subset of environmental 
+sustainability indicators defined by the ITU.  In a 
+previous publication, NGMN Alliance have looked 
+specifically at sustainability indicators for future 
+generations of mobile networks and come up with a 
+set of environmental sustainability metrics specific to 
+mobile networks. A summary of the key sustainability 
+indicators put forward by those industry-agnostic 
+and Telecom specific organisations can be found 
+in the Appendix. In this publication, NGMN has not 
+taken a position on which of those sustainability 
+indicators MNOs should adopt in their sustainability 
+reporting activities. NGMN intends to first consult 
+its membership on which indicators have the most 
+value and intends to provide a view of its membership 
+in a future publication.
+Table 2 Sustainability indicators recommended by DG JRC and DG CNECT
+Energy Climate Environment
+Consumption Efficiency
+GHG
+Scope 1
+GHG
+Scope 2
+GHG
+Scope 3
+Renewable
+Energy E-waste
+Distribution or utilisation 
+of recycled/ refurbished/ 
+reused products
+===== PDFPAGE 11 =====
+11
+2.2. MNO CHALLENGES 
+2.2.1. Shift from financial towards primary 
+emission factors
+Financial emission factors for carbon reporting 
+are not correlated to actual emissions 
+Using financial emissions factors is a useful 
+approach for MNOs at the start of their journey 
+on environmental sustainability reporting to get 
+a rough estimate of their emission sources and to 
+help them focus their efforts on the most impacting 
+ones. This spend-based method quantifies emissions 
+for purchased goods (e.g., Product P) in kilograms 
+of CO2eq, based on given financial emission factor 
+of P product type per unit of economic value (€, ＄, 
+etc.), as expressed in Equation 1.
+                   
+Equation 1
+For instance, to calculate the carbon emissions 
+associated with a service, one would multiply the 
+cost of that service by its corresponding financial 
+emission factor. Financial emission factors can 
+be provided either by specialised organisations 
+or available in specific databases. In France, for 
+example, companies utilise factors given by ADEME 
+(the Environment and Energy Management Agency) 
+to estimate emissions based on total expenditures.
+Financial emission factors offer a simplified approach 
+to assess GHG emissions across various Scope 
+3 categories, particularly where detailed activity 
+or inventory data is not readily available. This 
+generalised method is predominantly adopted 
+to estimate emissions from purchased goods and 
+services (category 1 of scope 3) and capital goods 
+(category 2 of scope 3), which together account for 
+the approximately 70% of total Scope 3 emissions 
+of an MNO. 
+However, these factors are derived from broad 
+averages and often lack precision due to the diverse 
+nature of expenditures, such as products, services, 
+and different types of operational interventions. For 
+example, when estimating emissions for a Radio 
+Access Network (RAN) product (a component of 
+purchased goods), a single, average financial emission 
+factor might be applied across various components, 
+such as antennas, power amplifiers, and cables. 
+Additionally, services like deployment, interventions, 
+and maintenance are sometimes bundled with 
+equipment on the same invoice, leading to the same 
+emission factor being applied indiscriminately.
+The financial based approach does not account for 
+the specific carbon footprint of each component or 
+product, leading to inaccuracies in reporting. The 
+application of specific emission factors in carbon 
+calculations is contingent upon the cost of goods and 
+services, thereby necessitating the implementation 
+of rigorous financial management procedures. In 
+developing countries, where inflation is a common 
+phenomenon, adjustments for inflation in financial 
+data are necessary, which can lead to discrepancies 
+in carbon calculations. While some companies 
+employ an inflation-adjusted approach to financial 
+calculations, others may utilise invoice amounts as 
+the basis for their calculations.
+ 
+Moreover, emission factors are typically calculated 
+in fixed currencies, such as USD or EUR. However, 
+a significant number of countries utilise their own 
+currencies, and fluctuations in exchange rates 
+can result in errors during currency conversions. 
+It is therefore incumbent upon MNOs to record 
+their expenditure not only in local currencies but 
+also according to the exchange rates applicable 
+at the time of the transaction. The application of 
+average rates or retroactively determined rates 
+may result in discrepancies in the calculations. Such 
+discrepancies can negatively impact the accuracy of 
+carbon calculations, hence make carbon reporting 
+less reliable.
+Furthermore, price discounts and deals among 
+MNO’s and suppliers can cause the price of the same 
+product to vary from year to year. In return, these 
+price changes can lead to variations in the reported 
+GHG emissions when using financial emission factors. 
+Relying on financial emission factors also limits the 
+ability of companies to work effectively with their 
+suppliers to identify and implement targeted carbon 
+reduction strategies. 
+===== PDFPAGE 12 =====
+12
+Transition to primary emission factors 
+A more accurate and impactful approach to carbon 
+reporting involves transitioning to primary emission 
+factors, also known as primary data (Equation 2). This 
+approach uses cradle-to-gate emissions calculations 
+per purchased good (e.g., Product P) based on 
+simplified LCA methodologies (see section 2.3.2):
+Equation 2
+The discrepancy between emissions calculated 
+using financial factors and those derived from 
+primary methods can be significant—sometimes 
+up to 70-80% for a single product. It is important 
+to note, however, that primary emission factors 
+(cradle-to-gate data) still exhibit a large variability 
+when it comes to similar products from different 
+manufacturers.
+Unlike financial emission factors, cradle-to-gate 
+primary data provide a comprehensive assessment of 
+emissions before use of a product. This methodology 
+enables MNOs to identify specific areas for emission 
+reduction and work more effectively with suppliers 
+to implement targeted sustainability improvements.
+Recognising these advantages, many operators 
+are beginning to shift from financial to primary 
+assessment methods where possible, particularly 
+for category 1 and 2 (see Table 3). This shift is 
+being prioritised for products with the greatest 
+environmental impact (also known as ‘high runners’) 
+to more accurately assess carbon footprints and 
+develop strategies for long-term reduction. This 
+transition process and its implications will be 
+discussed further in Section 2.2.2.
+Table 3 Methodology for Accounting Scope 3 by Category
+Assessment methodology GHG Protocol GHG Protocol GHG Protocol GHG Protocol
+Operator / Scope 3 categories Operator1 Operator2 Operator3 Operator4
+1. Purchased Goods and Services
+2. Capital Goods
+3. Fuel and Energy-related Activities
+4. Upstream Transportation and Distribution
+5. Waste Generated in Operations
+6. Business Travel
+7. Employee Commuting
+8. Upstream Leased Assets
+9. Downstream Transportation and distribution
+11. Use of Sold Products
+12. End-of-Life Treatment of Sold Products
+13. Downstream Leased Assets
+15. Investments
+ 
+Financial factors predominating  Primary factors predominating No information
+===== PDFPAGE 13 =====
+13
+Challenges in the use of primary emission factors
+The process based on primary data requires more 
+in-depth investigations. Specifically, MNOs need 
+to gather precise volume data, sometimes at the 
+reference level, and primary emission factors— 
+primary data from suppliers – ideally at a similar 
+level of granularity as the volume data. Cradle-
+to-gate products emissions are to be considered 
+during the purchasing phase, with the relevant 
+information provided by suppliers. These primary 
+data are expected to be updated once per year to 
+reflect the aforementioned changes.
+Another hidden key challenge associated with 
+the use of primary emission factors is the need 
+for their regular updates to reflect changes in the 
+underlying manufacturing processes or materials 
+or others. Several factors can drive the evolution of 
+primary emission factors over time. For instance, 
+improvements in the energy sources used in 
+manufacturing, such as increased adoption of 
+solar or other renewable energy technologies, can 
+significantly reduce the emissions associated with 
+production processes. Additionally, changes in the 
+materials used in new product releases, driven by 
+eco-design principles, can further reduce the carbon 
+footprint of these products.
+2.2.2 Targeting high emission equipment
+The telecommunications sector is often perceived as 
+wireless and immaterial by society. In reality, millions 
+Figure 3 Emissions from network equipment of a typical MNO 
+in Europe 7
+of kilometres of cables and hundreds of thousands 
+of pieces of equipment are required to facilitate 
+communications. Cradle-to-gate emissions are not 
+equally available for all types of equipment such as 
+network equipment, cables, servers, routers, user 
+devices, etc. This diversity makes it challenging to 
+collect accurate and comprehensive primary data 
+for carbon footprint assessments. If the inventory is 
+not maintained in a way that is suitable for carbon 
+footprint calculation, the resulting carbon footprint 
+assessments will be based on average values and 
+will produce uncertain results. 
+To mitigate the challenge posed by equipment 
+diversity in carbon footprint calculations, it is valuable 
+to apply the Pareto principle, starting transition 
+from financial to primary data with the most used 
+equipment, known as ‘high runners’. By focusing on 
+these, MNOs can make significant improvements in 
+understanding and enhancing accurate reporting. 
+For example, the majority of carbon emissions from 
+the operator's capital goods (scope 3.2) are linked 
+to network equipment. Of all network equipment 
+categories, the fixed and RAN infrastructure is the 
+largest contributor, accounting for around 80% for 
+an MNO in Europe (Figure 3). However, the hardware 
+inventory in this sector is dynamic. Therefore, the 
+identification of high runners is operator-specific and 
+subject to change over time following the trends in 
+purchases. Other high-emission categories include 
+pylons and data centres, though the contribution of 
+these categories may differ between MNOs.
+Fixed Networks
+RAN
+Other
+Pylons
+Datacenters
+7.   The values are provided by one of the members of NGMN Green Future Networks project 
+===== PDFPAGE 14 =====
+14
+Identifying the most impactful equipment by 
+collecting and analysing purchase data helps to 
+identify suppliers responsible for the largest share 
+of carbon emissions. For example, for one MNO, 
+70% of product-related emissions come from 15 
+suppliers, with 40% of these emissions concentrated 
+in only 15 key products. Therefore, there is significant 
+potential for reduction by focusing on just a few key 
+products and suppliers. 
+2.2.3 Managing complex supply chains
+The carbon footprint of the supply chain in the 
+telecommunications sector represents the largest 
+and most challenging component of a company's 
+total carbon footprint. MNOs collaborate with a 
+diverse array of suppliers, encompassing hardware, 
+software, services, and infrastructure. MNOs key 
+challenge is to correctly quantify the contributions 
+of this diverse mix of suppliers in their supply chain 
+towards the MNOs scope 3 calculations. Beyond 
+that, a comprehensive financial accounting of spend 
+per supplier is required, together with a detailed 
+inventory of purchased goods and services from 
+each respective supplier.
+Logistics and distribution
+The global transportation and distribution of 
+equipment has a considerable impact on the 
+environment, particularly regarding fuel consumption 
+and emissions. The carbon footprint is notably 
+increased by long-distance shipments, particularly 
+those conducted by air. The implementation of 
+alternative logistics methods, lower-carbon transport 
+options, or the utilisation of local suppliers can 
+facilitate the realisation of more environmentally 
+friendly processes. The optimisation of logistics and 
+distribution processes within the supply chain is of 
+paramount importance in the reduction of costs and 
+the minimisation of the carbon footprint. Reduction 
+linked to logistics and distribution, specifically when 
+it comes to reducing airfreight is only possible when 
+good planning is performed, taking into account 
+the longer delivery time when using sea/truck 
+transportation instead of air.
+Governance and communication challenges
+The coordination of diverse stakeholders within 
+the supply chain, coupled with the communication 
+of environmental sustainability objectives, can 
+prove challenging due to the existence of disparate 
+cultural, linguistic, and regulatory frameworks. 
+MNOs are required to establish more robust and 
+sustainable relationships with their suppliers. It is of 
+the utmost importance to assess the environmental 
+performance of suppliers, encourage them to reduce 
+their carbon footprint, and assist them in setting 
+environmental sustainability goals. The overcoming of 
+these challenges requires international cooperation 
+and technological solutions, which will be the most 
+important tools in supporting sustainability efforts.
+2.2.4  The challenge of reporting carbon emissions 
+in case of sharing infrastructure
+There is There is a wide variety of possibilities and 
+setups to share infrastructure between telecom 
+operators and other actors such as tower or fibre 
+companies. As such, there are different possibilities to 
+report carbon emissions when sharing infrastructure. 
+Given the complexity of some setups, it might be a 
+good idea to refer to specialised carbon accounting 
+firms for guidance, or more proficient methodology 
+guidelines such as the one from the GHG Protocol 
+[19] and the GeSi/ITU/GSMA guidance [20]. In this 
+section, we explore four setups and the way an 
+operator could report them carbon-wise.
+One-to-one sharing 
+An example of this is if operator A and operator B 
+decided to do a RAN sharing deal, with operator A 
+and B both bringing 100 towers to the table. Both 
+operators can now enjoy and run services on 200 
+sites while each operator owns 100 towers and 
+takes credit for the carbon footprint of only these 
+100 towers.
+Sharing on consortium
+Another example of sharing infrastructure is the 
+consortium model, where several parties own shares 
+in a piece of infrastructure. For instance, this can 
+be the case of submarine cables which are typically 
+owned by consortia. For example, if operator A has 
+a 20% stake in the submarine cable, it should only 
+consider 20% of the carbon impact of the submarine 
+cable, for all life cycle phases.
+Leased asset
+A more complicated example is the case of leased 
+asset, for example an operator (i.e., a lessee or 
+tenant) that rents a space on a tower that belongs 
+to a tower company (i.e., the lessor). In this case, 
+the tower company should consider all upstream 
+===== PDFPAGE 15 =====
+15
+emissions regarding manufacturing and installation 
+of the tower, while it is left at the discretion of the 
+operator whether to consider these emissions or not. 
+Considering the run emissions though, related for 
+example to the energy use of products in the technical 
+environment or even maintenance emissions, these 
+should be split between the tower company, the 
+operator and the other tenants. Unless specifically 
+agreed by contract with the lessor, operators should 
+always account for use emissions of their own 
+equipment in leased sites because they are in control 
+of choosing the equipment and the lessor. They are 
+therefore eligible for operational control for their 
+supplied equipment. For emissions not related to 
+operator’s own supplied equipment on leased sites 
+and shared among lessees, the split should be made 
+in accordance with the relative use by the different 
+lessees or tenants. For example, if there are three 
+tenants on a given tower then the carbon bill for 
+common equipment and infrastructure should 
+be split in three. For more ease, the split can be 
+mentioned on the legally binding contract between 
+the lessor and the tenant. In this case, such split 
+emissions should not be counted in scopes 1 and 2 
+for the tower company, but in scope 3.8 “upstream 
+leased assets” for the operator (see p47 in [20]).
+For shared infrastructure, it is possible for energy 
+costs to be subsumed under broader operational 
+costs in the lease agreement, with energy contracts 
+put in place by the lessor. This creates a challenge 
+where operators are unable to choose the type of 
+energy contract to be consumed by their equipment 
+or even to have visibility into the energy source used. 
+Ideally, operators would like to incentivise their 
+lessors to procure and provide 100% renewable 
+electricity. However, until this happens, operators 
+should get better insight from lessors on the source 
+of energy used on the shared sites.
+Operators are also not able to have metered 
+consumption for their own assets, as is typically the 
+case for data centres. For more accurate reporting, it 
+is desirable for lessors to make metering provisions 
+so that all operators using a shared site can get 
+an accurate view of their own equipment energy 
+consumption. 
+Finally, Operators currently do not have the flexibility 
+to choose the type of back-up power technology 
+on shared sites and control on triggers to switch 
+to different energy sources e.g. to switch to HVO 
+(Hydrotreated Vegetable Oil) or battery powered 
+back-ups to reduce emissions. 
+Purchase of services
+Finally, it can happen that a party technically does 
+not lease an asset but rather purchases service from 
+a provider of some sort. The line between the two 
+(leasing an asset and purchasing a service) can be 
+quite a fine one. Consider for example a satellite 
+service provider. One interpretation could lead to 
+thinking an operator leases capacity on the satellite, 
+thus referring to the aforementioned example with 
+leased assets. Another interpretation could lead 
+to think that the operator purchases a service of 
+connectivity to the provider, in which case it should 
+be reported under GHG protocol scope 3.1 “purchase 
+of services”. In this case, the GHG Protocol states that 
+the different life cycle stages of the service should 
+be considered, and then the carbon footprint should 
+be split between the users of the service. 
+There is not a significant difference in energy 
+consumption between leased assets and 
+purchased services. However, when it comes to 
+the manufacturing and installation of infrastructure, 
+the responsibility for these life cycle stages differs. 
+In the case of leased assets, the reporting of life-
+cycle emissions associated with the manufacture or 
+construction of the asset is optional. In the case of 
+purchase of services, the users of the service take 
+responsibility for reporting these emissions. 
+Given this complexity it is often useful to engage a 
+mediator specialised in carbon accounting for advice 
+in order to find an agreement between parties.
+2.3 NETWORK EQUIPMENT 
+MANUFACTURER CHALLENGES
+Value chain (Scope 3) emissions, which include 
+upstream and downstream activities, generally 
+account for the largest share of emissions for 
+companies within the ICT sector by far. According 
+to ITU and WBA, Scope 3 emissions are, on average, 
+over six times greater than operational (Scope 1 and 
+2) emissions [21].
+Telecom equipment manufacturers’ sustainability 
+reports show that their biggest share of carbon 
+===== PDFPAGE 16 =====
+16
+footprint (~90 %) comes from MNO’s use of the 
+sold products, as part of their scope 3 downstream. 
+A reason for the high share of emissions is that 
+manufacturers must report lifetime use emissions 
+for products they sell in the reporting year. Energy 
+performance of sold products and customers’ use 
+of renewable energy will be key parameters for 
+lowering manufacturers’ carbon footprint. 
+Manufacturers typically have customers across 
+the world using network equipment with different 
+energy mix profiles. Having high quality data on 
+MNO’s actual energy mix in terms of CO2e/kWh is 
+key. This becomes especially important for global 
+MNOs as for the moment, renewable energy ratios, 
+are typically reported globally and not per country.
+Another important challenge manufacturers face 
+is the complexity of their supply chain. Gathering 
+quality primary data from the supply chain remains 
+difficult as key suppliers can be numerous and their 
+level of maturity in terms of ESG reporting varies 
+broadly from one supplier to another.
+The production of telecommunications equipment 
+includes energy-intensive processes. Optimising 
+energy use in production processes and having 
+the supply chain to transition to renewable energy 
+sources appears as an important opportunity for 
+reducing these emissions. 
+2.3.1 Managing electricity's carbon intensity
+ 
+Following the GHG protocol, manufacturers must 
+report their scope 3 category 11 for the energy 
+consumption during the entire life span of the 
+products sold during the reporting year. To do so, 
+the metrics needed are the number of products 
+sold to each MNO and country of operation, the 
+total energy consumption during each product 
+lifespan and the energy emission factor to use for 
+each MNO in each country of operation. Information 
+about which products each MNO purchases in each 
+country of operation is held by the manufacturer.
+The total energy consumption during the lifespan of 
+each product can be calculated theoretically under  
+a typical traffic model and activation of typical energy 
+saving features. The energy consumption is to be 
+calculated per year in kWh/year. Then, the energy 
+consumption per year needs to be multiplied by 
+the typical duration of the product type in years, 
+which gives the total energy consumption per 
+product during its lifespan, in kWh. Ideally, real 
+MNO energy consumption per product could be used 
+but complexity of quality data gathering remains an 
+issue. Furthermore, the sharing of this information 
+varies among MNOs.
+It is encouraged to use the most accurate data for 
+the energy mix that is applicable and when known, 
+market-based data (emissions from electricity that 
+a company have purposefully chosen, e.g., derived 
+from contractual instruments) is recommended for 
+most accurate results. Location-based data (average 
+grid emission factor data for the given locality or 
+region) can be used when market-based data is not 
+available 8.  Global average data is not preferred as 
+it provides the least accurate results. 
+However, in reality often manufacturers need to 
+estimate the MNO energy mix based on operating 
+country grid and renewable energy ratio. 
+Manufacturers need to gather published information 
+on percentage of renewable energy usage, typically 
+available in sustainability reports or MNO’s official 
+sites. This exercise remains extremely complex 
+since there is no standardised reporting or naming 
+for energy type used in reports. Moreover, the 
+reporting of energy type used varies significantly 
+between MNOs. From the OEM standpoint, MNOs 
+should share the energy mix used per country with 
+manufacturers; to improve the accuracy of the 
+emission reporting otherwise manufacturers need 
+to use other reliable sources for country energy mix 
+emission factors such as those of the International 
+Energy Agency (IEA). 
+Note that the emission factor used for both MNO 
+energy mix and country energy mix evolution 
+shall not include projections on decarbonisation 
+trajectories during the lifespan of the product as 
+this is not guaranteed to happen and may lead to 
+optimistic scenarios.
+8. In reporting, both locations based and market-based emissions are required.
+===== PDFPAGE 17 =====
+17
+2.3.2 Harmonised product-level metrics for 
+embodied carbon 
+Improved energy performance and energy mix 
+are not enough for MNOs and manufacturers to 
+reach their Net Zero targets. Improvements on 
+upstream Scope 3 emissions (especially on purchased 
+goods and services) will also be required. Therefore, 
+cradle-to-gate emissions capturing emissions from 
+the supply chain of the products will be required. 
+Cradle-to-gate emissions calculations are complex, 
+and manufacturers have been investing over recent 
+years to improve the accuracy. Figure 4 presents an 
+example of evolution of a manufacturer embodied 
+emissions calculations for the purpose of their own 
+reporting and collaboration with MNOs.
+The most accurate determination of a product 
+embodied emissions 9  calculation involves primary 
+data for most impacting component/part contained 
+in the product Bill-of-Materials. Getting this type 
+of information is complex as upstream suppliers 
+currently do not have or share such primary data. 
+This is why, OEMs have been employing secondary 
+(or industry averaged, as allowed in standards) data 
+and performing simplified LCA estimation to provide 
+product cradle-to-gate 10  emissions results for their 
+own and MNOs reporting.
+Figure 4 Improvement of product embodied emissions calculation as a function of maturity
+There are several simplified approaches available 
+such as parameterised models based on hardware/
+component parameterisation, life cycle stage ratio 
+profiling and environmentally extended input output 
+analysis. The approach usually depends on the need 
+for accuracy and the data availability. ICT Sector 
+Guidance built on the GHG Protocol Product Life 
+Cycle Accounting and Reporting Standard provides 
+further details on these simplified approaches [22].
+As mentioned in earlier section, one such simplified 
+approach is streamlined parameterised models that 
+looks at the different life cycle stages and combines 
+Bill of Materials, energy consumption and emissions 
+factors. This method builds up a metric that can 
+estimate environmental emissions in the different 
+phases and stages and support the actions required 
+to lower them. 
+As presented in Figure 4, the investment and effort 
+when calculating product cradle-to-gate emissions 
+will vary with companies’ maturity and purposes. 
+Manufacturers could use:
+• LCA’s for defining the environmental hotspots 
+across a company or in a portfolio. Full LCA’s in 
+accordance with ITU-T L.1410 [23] are usually only 
+performed on few selected type products. These 
+are not mandatory as more simplified solutions 
+can also work.
+Economic 
+model based on 
+secondary data
+Economic 
+allocation based 
+on reporting of 
+monetary factors 
+or similar
+Parameterized 
+model using 
+weight and 
+emission factors
+Parameterized 
+model using 
+more emission 
+driving
+parameters
+Life Cycle
+Assessment
+research to 
+identify hotspots 
+for improvement
+Increasing accuracy and complexity
+Reporting Reporting+ Research
+9.  Embodied emissions [ITU-T L.1410]: life cycle(s) emissions from the following life cycle stages:  raw material acquisition, production and end-of-life 
+treatment ( all life cycle stages other than the use stage).  NOTE – Each life cycle includes transportation as generic process as described in L.1410 
+Recommendation.
+10. Cradle-to-gate [ITU-T L.1410]: partial life cycle of ICT goods or parts, from material acquisition through to when they leave the factory gate  (e.g. 
+immediately following the production)   This definition has been amended from GHG Protocol Product  Standard. E.g. ICT goods ready to be put 
+on the market/sales with no need for further processing.
+===== PDFPAGE 18 =====
+18
+• Emissions from product in use depends on the 
+individual operator conditions, so this should be 
+separated from the supply chain metrics 
+• Parametrised model based on a product’s Bill of 
+Material to calculate the product carbon footprint 
+from “cradle to gate”, covering all emissions 
+from raw material (the "cradle") acquisition and 
+production to the point when products leave 
+the factory facility (the "gate"), in other words, 
+ICT goods ready to be put on the market with no 
+need for further processing. 
+Such cradle-to-gate footprints should include 
+GHG emissions from raw materials (including 
+transportation), processes (including transportation 
+to sub-suppliers’ production facilities), sub-suppliers’ 
+production, telecom equipment manufacturer’s 
+activities (i.e., production, design, business travel and 
+office facilities and transportation to the customer 
+site or warehouse).
+Standardisation is ongoing in ITU for these type of 
+simplified embodied carbon calculations. Finally, 
+streamlined requests from MNO's will be important 
+for efficient collaborations. Today this is not always 
+the case with many different requests, templates 
+and interpretation of results.
+2.3.3 Manufacturers’ upstream supply chain 
+maturity 
+This section emphasises the essential need for 
+a shared responsibility between MNOs, network 
+manufacturers and the rest of the ICT supply chain.
+Challenges with supply chain data remains 
+Manufacturers’ suppliers often lack primary data 
+and maturity when it comes to climate emissions. 
+Of course, this will change over time but for a long 
+time some of the emissions will have to be modelled. 
+The final results of embodied emissions calculation 
+for reporting will be much more accurate if focus is 
+concentrated in understanding climate plans and 
+collecting primary data from the higher emitters 
+suppliers. 
+Business case challenges for low carbon supply 
+chains
+Suppliers to the ICT industry often have a large mix 
+of fossil fuel-based energy supply. To short-term shift 
+supply chains to countries with low carbon energy 
+mix to get emissions down involves large complexity. 
+Suppliers to telecom OEMs are working towards this 
+objective on multiple fronts: migration to renewable 
+energy sources, yield improvement, material and 
+energy efficient manufacturing processes and 
+equipment, and improvements in component designs 
+via design-for-environment principles. One prescribed 
+approach will not work for all suppliers. Rather it 
+will be varied for each type of component, and the 
+suppliers should be working together to develop 
+new processes, materials selections, and circular 
+practices to lower their emissions to net zero by a 
+target year.
+===== PDFPAGE 19 =====
+19
+03 RECOMMENDATIONS 
+AND COLLABORATION  
+3.1 ENGAGEMENT AND 
+COLLABORATION BETWEEN MNOs 
+AND MANUFACTURERS
+Cooperation is key between MNOs and their suppliers 
+to exchange about the level of maturity each player 
+in the industry has achieved, to understand the 
+way to go and to find paths to progress. In that 
+sense, cooperation can be used to exchange data. 
+For example, on the one hand MNOs need their 
+suppliers to provide accurate emission factors for 
+their products and services. On the other hand, 
+suppliers of network equipment need MNOs to be 
+transparent about the energy consumption of their 
+networks and the energy mix used. 
+This spirit of collaboration becomes even more 
+critical when addressing shared challenges, such 
+as reducing emissions to achieve net-zero targets. 
+Both MNOs and OEMs face these challenges, and 
+industry wide cooperation on sustainability topics 
+is quite prominent in the Standards Development 
+Organisations (SDOs) as well as industry alliances.  Key 
+areas of collaboration include energy efficiency, supply 
+chain transparency, improving carbon accounting 
+practices and circular economy (sustainable product 
+design).  In addition to these broader industry 
+initiatives, many operators collaborate directly with 
+their suppliers to reduce domain-specific emissions. 
+Well-structured programs between MNOs and 
+OEMs are fundamental to align expectations, data 
+availability and technical feasibility. These have 
+helped to accelerate the progress in climate change 
+actions in our industry. Such partnerships and 
+collaboration projects also facilitate knowledge 
+sharing, prioritisation, data exchange to improve 
+reporting and reduce duplication of efforts. 
+However, despite these benefits, current collaboration 
+models still face gaps and open points that must be 
+addressed to unlock potential:
+– Maximise the use of standardised requirements 
+to avoid overload: ensure supplier engagement 
+is streamlined by prioritising widely recognised 
+frameworks such as CDP, SBTi and CSRD. This 
+includes establishing clear guidance on mandatory 
+criteria to reduce duplication and minimise 
+reporting burdens for suppliers.
+– Taking existing blueprints in the industry and 
+scaling it, for example by identifying successful 
+decarbonisation practices already implemented 
+within the telco sector (e.g., joint energy efficiency 
+projects, circular economy initiatives) and expand 
+their application in the network.
+3.2  PARTICIPATING IN 
+CONSULTATIONS FOR REGULATION
+Public authorities often open consultations to the 
+purpose of regulating around sustainability questions. 
+Participating in these consultations to propose ideas, 
+best practices and solutions that make sense not 
+only from individual company's perspective but from 
+an overall industry sustainability perspective can 
+help to make regulation more relevant.
+3.3 CARBON ACCOUNTING TOOLS 
+FOR ENHANCED EMISSIONS 
+REPORTING   
+MNOs face increasing pressure to meet environmental 
+sustainability goals while complying with regulatory 
+requirements on carbon emissions reporting. 
+However, the complexity and rigour of these reporting 
+tasks means they often require significant manual 
+effort.
+Given the scale of telecom operations, MNOs require 
+more efficient and scalable solutions. The adoption of 
+modern carbon accounting tools can address these 
+inefficiencies, enabling operators to streamline their 
+sustainability reporting processes while improving 
+accuracy.
+===== PDFPAGE 20 =====
+20
+Modern carbon accounting tools now offer advanced 
+features that can support complex processes such 
+as the mapping of industry emission factors to 
+products and services. 
+However, the nomenclature used in internal company 
+reporting still needs to be matched against industry-
+accepted categories with support of internal company 
+experts and carbon accounting tooling experts. 
+Once this is in place though, accounting tools could 
+leverage machine learning in the future to enable 
+continuous reporting.
+In the future, some tools will also link to business 
+systems such as enterprise resource planning (ERP) 
+systems to pull relevant spend data in and allocate 
+emission factors based on predefined categories. 
+In consequence, this will enable the integration 
+of data in near real-time, allowing MNOs to make 
+more informed decisions about their environmental 
+strategies continuously.
+Furthermore, tools which offer direct integration 
+of supplier data can reduce the amount of manual 
+intervention required in Scope 3 emissions reporting, 
+while also helping to standardise the process. 
+Providers recognise the importance of simplifying 
+the carbon accounting process and making it more 
+accessible across the value chain, enabling easier 
+access to Scope 3 data. Some offerings natively 
+collect ESG supplier data from publicly available 
+sources, improving reporting efficiency.
+Many providers of carbon accounting tools also offer 
+expert advisory services, both on the use of their 
+platform and broader ESG strategy. This expertise 
+from providers of carbon accounting tools can be 
+especially valuable in the early stages of adoption 
+of a new carbon accounting system. 
+In recent years, many carbon accounting tools and 
+broader sustainability management platforms 
+have entered the market. Providers differ in their 
+expertise across various use cases, their focus on 
+carbon accounting versus ESG as a whole, their 
+suitability to different sized enterprises, and other 
+factors. Choosing the right solution requires a 
+detailed assessment of MNOs' existing processes, 
+and consideration of which capabilities would deliver 
+the greatest efficiency gains in emissions reporting. 
+By leveraging advanced carbon accounting solutions, 
+MNOs can significantly reduce the administrative 
+burden of compliance reporting while driving 
+meaningful progress toward their environmental 
+sustainability targets.
+Providers of carbon accounting tools should be 
+encouraged to further evolve their tools to the 
+specific needs of MNOs, which will further reduce 
+the effort of operators to create accurate emissions 
+reporting.
+===== PDFPAGE 21 =====
+21
+04 CONCLUSIONS AND  
+RECOMMENDATIONS  
+The telecommunications industry is at the forefront 
+of a global transformation, balancing the client need 
+for connectivity with the need to reduce its own 
+environmental impact. One can only reduce what is 
+assessed and set targets on what is measured. Hence, 
+it becomes crucial to enable sustainability assessment, 
+to enhance environmental data accuracy and to reduce 
+GHG emissions across the value chain.
+In this report, we explored the challenges and 
+opportunities that lie ahead for mobile network 
+operators and network equipment manufacturers. 
+Recommendations are provided, along with a call for 
+collaborative efforts within the broader ICT eco-system 
+to tackle challenges to sustainability assessment, 
+reporting and GHG reduction challenges. 
+In summary the key recommendations are: 
+Keeping sight on the main objective: reducing 
+negative environmental impacts
+The underlying rationale of sustainability assessment 
+is to reduce negative environmental impact. Reporting 
+should be the lever to move towards concrete action, 
+not an end goal. 
+Keeping pace with evolving regulatory landscape 
+and prioritise 
+Identifying the indicators and frameworks that are 
+the most relevant in each context is key along with 
+the need to anticipate on the next requirements and 
+regulations to come. Harmonising regulations and 
+frameworks are essential to reduce complexity.
+ 
+Contributing to sustainability regulation initiatives 
+Being a real contributor to sustainability implies to 
+think deeply about the impact of the indicators and 
+methodologies used. Policies, standards, regulations 
+are built thanks to companies’ contributions. 
+ 
+Improving carbon emissions reporting in scope 3 
+by using primary emission factors 
+Transitioning from financial to primary emission 
+factors has been identified as a key strategy to improve 
+reporting accuracy. This shift requires access to 
+reliable data, energy consumption data and supplier 
+engagement on providing cradle-to-gate emissions 
+for their products. 
+Addressing high emission equipment to prioritise 
+data collection 
+Footprint assessment cannot be performed as a 
+whole. Breaking down tasks is required and starting by 
+focusing on high emission equipment is often relevant. 
+ 
+Improving upstream supply chain emissions 
+evaluation and accounting  
+In the telecommunications industry supply chains 
+are large. Each stakeholder can engage its direct 
+supplier - starting with the most important ones 
+– to jointly work on GHG emissions reduction. The 
+adoption of advanced carbon accounting tools across 
+the value chain can reduce administrative burdens and 
+support data-driven decision-making for environmental 
+sustainability strategies.
+Integrating sustainability environmental criteria 
+in our supply chain
+Considering sustainability efforts by integrating 
+environmental criteria into purchasing decisions. To 
+do so, maximising the use of standardised criteria (e.g. 
+elements in CDP, SBTi, CSRD, etc.) is recommended to 
+allow scalability.
+Fostering data sharing and accuracy between 
+MNOs and manufacturers 
+Breaking down barriers to data sharing is essential. 
+By facilitating exchanging data such as, energy mix, 
+high-quality primary information, etc., both parties 
+can improve their sustainability practices and improve 
+emissions accuracy. 
+Strengthening collective efforts through joint 
+initiatives as a driver of change 
+Environmental sustainability commitments can 
+only be achieved through well-structured programs 
+and by aligning expectations through partnerships 
+and individual collaboration between MNOs and its 
+manufacturers. 
+===== PDFPAGE 22 =====
+22
+05 LIST OF ABBREVIATIONS
+Abbreviation Description
+ADEME French Environment and Energy Management Agency
+CO2e/CO2eq Carbon dioxide equivalent
+CSRD Corporate Sustainability Reporting Directive
+CoC Code of Conduct
+ECN Electronic Communications Networks
+ECS Electronic Communications Services
+EFRAG European Financial Reporting Advisory Group
+ESG Environmental Social Governance
+ESRS European Sustainability Reporting Standards
+EU DG CNECT Directorate-General for Communications Networks, Content and Technology
+EU DG JRC/
+EU JRC European Commission Directorate General Joint Research Centre
+GHG Green House Gas
+GRI Global Reporting Initiative
+GSMA GSM Alliance
+GeSi Global Enabling Sustainability Initiative
+HVO Hydrotreated Vegetable Oil
+IFRS International Financial Reporting Standards Foundation
+ISSB International Sustainability Standards Board
+ITU International Telecommunications Union
+===== PDFPAGE 23 =====
+23
+Abbreviation Description
+ICT Information and Communication Technology
+KPI Key Performance Indicator
+LCA Life cycle Analysis
+MNO Mobile Network Operator
+RAN Radio Access Network
+SASB Sustainability Accounting Standards Board
+SBTi Science Based Targets Initiative
+SDO Standards Development Organisations
+TCFD Task Force on Climate-related Financial Disclosures
+UNEP United Nations Environment Programme
+US SEC United States Securities and Exchange Commission
+WBA World Benchmarking Alliance
+CDP Carbon Disclosure Project
+kWh Kilowatt-hour
+===== PDFPAGE 24 =====
+24
+06 REFERENCES
+[1]  J. Rockström, W. Steffen, K. Noone, Å. Persson, 
+S. Chapin, E. F. Lambin, T. M. Lenton, M. 
+Scheffer, C. Folke, J. Schellnhuber, B. Nykvist, 
+C. A. DeWit, T. Hughes, S. van der Leeuw, H. 
+Rodhe, S. Sörlin, P. K. Snyder, R. Costanza, U. 
+Svedin, M. Falkenmark, , “A safe operating 
+space for humanity,” Nature Vol 461, 24 Sep 
+2009. [Online]. Available: https://www.4eco.nl/
+wp-content/uploads/2018/02/rockstrom.pdf. 
+[Accessed 10 02 2025].
+[2]  Stockholm Resilience Centre, “Planetary 
+boundaries,” Stockholm Resilience 
+Centre, [Online]. Available: https://www.
+stockholmresilience.org/research/planetary-
+boundaries.html. [Accessed 12 02 2025].
+[3]  CDP Europe, “CDP Europe's comment on EU 
+climate ambition for 2030 and for the design 
+of certain climate and energy policies of the 
+European Green Deal,” CDP Europe, 22 06 2020. 
+[Online]. Available: https://cdn.cdp.net/cdp-
+production/comfy/cms/files/files/000/003/656/
+original/CDP_Europe_on_EU_climate_ambition_
+for_2030.pdf. [Accessed 12 02 2025].
+[4]  GHG Protocol, “Greenhouse Gas Protocol 
+(Revised Edition),” GHG Protocol, [Online]. 
+Available: https://ghgprotocol.org/sites/default/
+files/standards/ghg-protocol-revised.pdf. 
+[Accessed 12 02 2025].
+[5]  NGMN Alliance, “Green Future Networks: A 
+roadmap to energy efficient mobile networks,” 
+NGMN Alliance, 02 July 2024. [Online]. Available: 
+https://www.ngmn.org/wp-content/uploads/
+GFN_Energy_Efficiency_Roadmap_V1.0.pdf. 
+[Accessed 12 02 2025].
+[6]  Wikipedia, “2022 Rogers Communications 
+outage,” 2022. [Online]. Available: https://
+en.wikipedia.org/wiki/2022_Rogers_
+Communications_outage. [Accessed 14 January 
+2025].
+[7]  Wikipedia, “2023 Optus outage,” Wikipedia, 
+2023. [Online]. Available: https://en.wikipedia.
+org/wiki/2023_Optus_outage. [Accessed 14 
+January 2025].
+[8]  World Bank, “Measuring the Emissions and 
+Energy Footprint of the ICT Sector : Implications 
+for Climate Action,” World Bank, 21 03 2024. 
+[Online]. Available: https://documents.
+worldbank.org/en/publication/documents-
+reports/documentdetail/099121223165540890/
+p17859702a98880540a4b70d57876048abb. 
+[Accessed 12 02 2025].
+[9]  BR-AG P.S.A, “ ESRS and GRI Standards for 
+sustainability reporting: Is alignment achieved?,” 
+BR-AG P.S.A, 20 August 2024. [Online]. 
+Available: https://br-ag.eu/2024/08/20/esrs-
+and-gri-standards-for-sustainability-reporting-
+is-alignment-achieved/. [Accessed 14 January 
+2025].
+[10]  IFRS, “ISSB and GRI provide update on ongoing 
+collaboration,” IFRS, 22 June 2022. [Online]. 
+Available: https://www.ifrs.org/news-and-
+events/news/2022/06/issb-and-gri-provide-
+update-on-ongoing-collaboration/. [Accessed 14 
+January 2025].
+[11]  IFRS, “ISSB and TCFD,” [Online]. Available: 
+https://www.ifrs.org/sustainability/tcfd/. 
+[Accessed 14 January 2025].
+[12]  SASB, “SASB: Your pathway to ISSB,” SASB, 
+[Online]. Available: https://sasb.ifrs.org/sasb-
+your-pathway-to-issb/. [Accessed 14 January 
+2025].
+[13]  PWC, “SEC adopts climate-related disclosure 
+rules,” PWC, 7 March 2024. [Online]. Available: 
+https://viewpoint.pwc.com/dt/us/en/pwc/
+in_briefs/2024/2024-in-brief/ib202402.html. 
+[Accessed 14 January 2025].
+[14]  Global Reporting Initiative (GRI), “The reporting 
+landscape,” GRI, [Online]. Available: https://
+www.globalreporting.org/public-policy/the-
+reporting-landscape/. [Accessed 14 January 
+2025].
+[15]  Global Reporting Initiative (GRI), “GRI and TNFD 
+make reporting on biodiversity easier,” Global 
+Reporting Initiative (GRI), 30 July 2024. [Online]. 
+Available: https://www.globalreporting.org/
+news/news-center/gri-and-tnfd-make-reporting-
+on-biodiversity-easier/. [Accessed 14 January 
+2025].
+===== PDFPAGE 25 =====
+25
+[16]  CDP, “CDP's Alignment with Disclosure 
+Frameworks and Standards,” CDP, [Online]. 
+Available: https://www.cdp.net/en/about/
+framework-alignment. [Accessed 12 02 2025].
+[17]  NGMN Alliance, “KPIs and Target Values for 
+Green Networks Assessment,” NGMN, 22 
+February 2022. [Online]. Available: https://www.
+ngmn.org/wp-content/uploads/230222_NGMN_
+GFN_KPIs_Target_Values-V1.0.pdf. [Accessed 14 
+January 2025].
+[18]  G. C. I. a. C. C. Baldini, “Identifying common 
+indicators for measuring the environmental 
+footprint of electronic communications 
+networks (ECNs) for the provision of electronic 
+communications services (ECSs),” European 
+Commission, 11 March 2024. [Online]. Available: 
+https://publications.jrc.ec.europa.eu/repository/
+handle/JRC136475. [Accessed 14 January 2025].
+[19]  World Resources Institute & World Business 
+Council for Sustainable Development, “GHG 
+Protocol: Technical guidance for calculating 
+scope 3 emissions,” World Resources Institute 
+& World Business Council for Sustainable 
+Development, 2013. [Online]. Available: https://
+ghgprotocol.org/sites/default/files/2023-03/
+Scope3_Calculation_Guidance_0%5B1%5D.pdf. 
+[Accessed 14 January 2025].
+[20]  GSMA, GeSI, ITU, “Scope 3 guidance for Telecom 
+Operators,” GSMA-GESI-ITU, 2023. [Online]. 
+Available: https://www.gsma.com/solutions-
+and-impact/connectivity-for-good/external-
+affairs/wp-content/uploads/2023/07/Scope-3-
+Guidance-2023.pdf. [Accessed 14 January 2025].
+[21]  ITU and WBA, “Greening Digital 
+Companies Report 2024,” ITU and WBA, 
+2024. [Online]. Available: https://assets.
+worldbenchmarkingalliance.org/app/
+uploads/2024/09/Greening-Digital-Companies-
+Report-2024.pdf. [Accessed 14 January 2024].
+[22]  GESI and Carbon Trust, “ICT Sector Guidance 
+built on the GHG Protocol Product Life Cycle 
+Accounting and Reporting Standard,” July 2017. 
+[Online]. Available: https://ghgprotocol.org/
+sites/default/files/2023-03/GHGP-ICTSG%20
+-%20ALL%20Chapters.pdf. [Accessed 14 January 
+2025].
+[23]  ITU-T, “L.1410 : Methodology for environmental 
+life cycle assessments of information and 
+communication technology goods, networks 
+and services,” ITU-T, 06 11 2024. [Online]. 
+Available: https://www.itu.int/rec/T-REC-L.1410-
+202411-P/en. [Accessed 12 02 2025].
+[24]  European Commission, “Green and sustainable 
+telecom networks,” European Commission, 
+[Online]. Available: https://joint-research-centre.
+ec.europa.eu/scientific-activities-z/green-and-
+sustainable-telecom-networks_en. [Accessed 14 
+January 2025].
+[25]  Orange, “Orange Business and Cisco sign first-
+of-its-kind MoU to accelerate GHG emissions 
+reduction and support net zero goals,” Orange, 
+26 February 2024. [Online]. Available: https://
+newsroom.orange.com/orange-business-and-
+cisco-sign-first-of-its-kind-mou-to-accelerate-
+ghg-emissions-reduction-and-support-net-zero-
+goals/. [Accessed 12 Feb 2025].
+[26]  Ericsson, “Swisscom and Ericsson: together 
+turning Switzerland’s best network into its 
+smartest one,” Ericsson, 12 April 2024. [Online]. 
+Available: https://www.ericsson.com/en/
+press-releases/3/2024/swisscom-and-ericsson-
+together-turning-switzerlands-best-network-
+into-its-smartest-one. [Accessed 12 Feb 2025].
+[27]  Nokia, “Nokia joins Orange in United Nations 
+Industrial Development Organization (UNIDO) 
+circular economy initiative,” Nokia, 29 Nov 
+2023. [Online]. Available: https://www.nokia.
+com/about-us/news/releases/2023/11/29/
+nokia-joins-orange-in-united-nations-industrial-
+development-organization-unido-circular-
+economy-initiative/. [Accessed 12 Feb 2025].
+[28]  Huawei, “Zain KSA and Huawei Sign MoU 
+to Promote Green Industry and Green 
+Network Development,” Huawei, 13 Oct 2023. 
+[Online]. Available: https://www.huawei.
+com/en/news/2023/10/zainksa-huawei-
+greendevelopment. [Accessed 12 Feb 2025].
+[29]  GSMA, “Mobile Net Zero 2024 State of the 
+Industry on Climate Action,” GSMA, 2024. 
+[Online]. Available: https://www.gsma.com/
+solutions-and-impact/connectivity-for-good/
+external-affairs/wp-content/uploads/2024/02/
+Mobile-Net-Zero-2024-State-of-the-Industry-on-
+Climate-Action.pdf. [Accessed 12 Feb 2024].
+[30]  Joint Alliance for CSR, Joint Alliance for CSR, 
+[Online]. Available: https://jointallianceforcsr.
+org. [Accessed 12 Feb 2025].
+===== PDFPAGE 26 =====
+26
+07 FIGURES AND TABLES
+Table 1  
+Simplified table of main reporting  
+frameworks .......................................................................9
+Table 2  
+Sustainability indicators recommended  
+by DG JRC and DG CNECT ............................................ 10
+Table 3 
+Methodology for Accounting Scope 3  
+by Category .................................................................... 12
+Figure 1  
+Illustrative example of Telecom companies’ 
+engagement towards Net Zero ..................................... 5
+Figure 2  
+Emissions of ICT sector by  
+The World Bank report, December 2023 .................... 7
+Figure 3  
+Emissions from network equipment  
+of a typical MNO in Europe ......................................... 13
+Figure 4 
+Improvement of product embodied emissions 
+calculation as a function of maturity ......................... 17
+===== PDFPAGE 27 =====
+27
+ Telecom specific Generic 
+Sustainability Indicators EU JRC NextG Alliance GSMA ITU GSSB/ GRI SASB/ IFRS CSRD/ EFRAG
+Total Energy Consumption *  * *  *  
+Energy Efficiency * *  *   *
+Renewable Energy use * * *  * * *
+GHG-Scope 1 *  *  *  *
+GHG-Scope 2 *  *  *  *
+GHG-Scope 3 *  *  *  *
+CHG Total       *
+E-Waste-Production *  *     
+E-waste-Product reuse/circularity *  *     
+E-Waste-Component reuse *  * *    
+E-Waste-Material recovered *  *     
+Recyclability *   *    
+Repairability *   *    
+Expected Lifetime *   *    
+Raw Material Depletion *   *    
+Water Usage *   *    
+Water heat recovery *   *    
+Land use *       
+Eco Toxicity *       
+Human Toxicity *       
+Eutrophication *       
+Grid Dependency Ratio  *      
+Carbon Intensity of Energy  *      
+Peak Load Efficiency  *      
+Dominant Energy Source  *      
+Energy Storage Efficiency  *      
+Life cycle Assessment metrics  *      
+Service configuration metrics  *      
+AI Optimisation Efficiency  *      
+Science Based Targets   *     
+GHG emissions Intensity     *   
+GHG reduction metric     *   
+08 APPENDIX
+Overview of key environmental sustainability indicators put forward by Telecom specific or generic 
+organisations
+Note:  Indicators put forward by the respective organisations are not all mandatory. 
+===== PDFPAGE 28 =====
+28
+09 ACKNOWLEDGEMENTS 
+The following people and companies participated in the development of this publication. 
+Deutsche Telekom, Grazielle Bonaldo Teixeira  
+Deutsche Telekom, Saima Ansari  
+Ericsson, Ana Galindo  
+Ericsson, Daniel Dianat  
+Ericsson, Jenny Sandahl  
+Ericsson, Ove Persson  
+Huawei, Magnus Olsson  
+KPN, Richold van der Wal  
+Liberty Global, Assen Golaup  
+Liberty Global, Nadja Radovic  
+Nokia, Olivier Guyot  
+Orange, Esteban Selva  
+Orange, Xavier Parmantier  
+Orange, Yuanyuan Huang  
+Smart, Andronic C. Agapinan  
+Tele2, Anders Björk  
+Turkcell, Alper Tolga Kocaoglu  
+Turkcell, Hakan Balaban  
+Turkcell, Haluk Onay  
+Turkcell, Umut Kirmit  
+Turkcell, Yıldıray Ornekli  
+Vodafone, Rishikesh Chakraborty
+===== PDFPAGE 29 =====
+NEXT  
+GENERATION 
+MOBILE  
+NETWORKS  
+ALLIANCE
+© 2025 Next Generation Mobile Networks Alliance e.V.
+All rights reserved. No part of this document may be reproduced or transmitted in any form or by any means without the prior written permission of NGMN Alliance e.V.
+VISION
+The vision of NGMN is to provide impactful industry 
+guidance to achieve innovative, sustainable and 
+affordable mobile telecommunication services to 
+meet the requirements of operators and address the 
+demands and expectations of end users. Key focus 
+areas include Mastering the Route to Disaggregation, 
+Green Future Networks and 6G, while supporting the 
+full implementation of 5G.
+MISSION
+The mission of NGMN is:
+• To evaluate and drive technology evolution towards 
+the three Strategic Focus Topics:
+• Mastering to the Route to Disaggregation: 
+ Leading in the development of open, disaggregated, 
+virtualised and cloud native solutions
+• Green Future Networks: 
+ Developing sustainable and environmentally  
+conscious solutions
+• 6G:
+ Providing guidance and requirements related to 
+design considerations and network architecture 
+evolution 
+• To define precise functional and non-functional 
+requirements for the next generation of mobile 
+networks
+• To provide guidance to equipment developers, 
+standardisation bodies, and collaborative partners, 
+leading to the implementation of a cost-effective 
+network evolution 
+• To serve as a platform for information exchange  
+within the industry, addressing urgent concerns,  
+sharing experiences, and learning from technological 
+challenges
+• To identify and eliminate obstacles hindering the 
+successful implementation of appealing mobile  
+services. 
+NGMN is a global, operator-driven leadership 
+network founded in 2006 by leading international 
+mobile network operators (MNOs). As a global 
+alliance of nearly 70 companies and organisations - 
+including operators, vendors, and academia - NGMN 
+provides industry guidance to enable innovative, 
+sustainable and affordable next-generation mobile 
+network infrastructure.
+NGMN drives global alignment of technology 
+standards, fosters collaboration with industry 
+organisations and ensures efficient, project-driven 
+processes to address the evolving demands of the 
+telecommunications ecosystem.

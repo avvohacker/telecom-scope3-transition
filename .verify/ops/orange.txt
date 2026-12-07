@@ -1,0 +1,685 @@
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Climate Transition Plan 
+Orange Group 
+October 2025 
+
+Climate Transition Plan Orange Group I October 2025  2 
+Contents 
+ 
+ 
+ 
+Purpose of this document 3 
+1. The Orange Group’s climate strategy, policy, commitments and governance 4 
+1.1 Climate strategy 4 
+1.2 Environment and energy policy 4 
+1.3 Commitments to reducing carbon emissions 6 
+1.4 Governance 6 
+2.  Mitigation plan for Group GHG Emissions 6 
+2.1 Measuring, reporting and verifying emissions levels 7 
+2.2 GHG emissions reduction programs and levers 7 
+2.2.1 Energy eﬃciency 8 
+2.2.2 Decarbonizing our electricity supply 9 
+2.2.3 Supplier commitments and decarbonization of the value chain 11 
+2.2.4 Circular economy and eco-design 12 
+2.2.5 Customer commitments 13 
+2.3 The 2030 carbon emissions trajectory 14 
+2.4 Carbon sequestration programs 15 
+3. Climate change adaptation plan  17 
+3.1 Exposure to climate risks 17 
+3.2 Identiﬁcation of climate risks 18 
+3.3 Climate risk adaptation strategy 18 
+4.  Awareness and skills development 19 
+ 
+ 
+Climate Transition Plan Orange Group I October 2025  3 
+Purpose of this document 
+This document describes the Orange Group’s climate transition plan, detailing the commitments 
+and measures taken by Orange in order to drive its climate transition: this involves both mitigating 
+the Group’s climate impact (in particular via commitments to reducing Carbon emissions), and also 
+adaptation to climate risks (with a view to guaranteeing the resilience of networks and 
+infrastructures, as well as the safety of employees and sub-contractors). 
+ 
+The climate transition plan will be implemented in alignment with the new Orange business 
+model. 
+ 
+In addition to the measures undertaken to drive its own energy transition, Orange provides services 
+to its customers and helps them to steer their own transitions. These elements exceed the remit of 
+this document; they are brieﬂy outlined but are not covered in detail, and readers can access further 
+information via the universal registration document available from the Group’s website 
+www.orange.com 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+
+Climate Transition Plan Orange Group I October 2025  4 
+1 The Orange Group’s climate strategy, policy, 
+commitments and governance 
+ 
+ 
+ 
+1.1 Climate strategy 
+Orange has defined a climate strategy, and 
+made various commitments to its achievement.  
+This strategy includes three main components: 
+mitigation, adaptation and customer 
+assistance. 
+Orange wishes to make an active contribution 
+to the global effort to contain global warming 
+at or below +1.5° compared to pre-industrial 
+levels, to ensure the continuity of services 
+provided to its customers and communities 
+within a world whose climate is changing, and 
+to help them reduce their climate impacts while 
+also adapting to the transformations brought 
+about by climate change.  
+This climate strategy engages Orange in a 
+responsible approach, while also guaranteeing 
+the company’s long-term health and 
+performance levels. 
+ 
+1.2 Environment and energy policy 
+In December 2024, the Group validated its new environment and energy policy (Orange Group’s 
+Environment and Energy Policy). This policy addresses the impacts, risks and opportunities deemed 
+to be material during the double materiality analysis undertaken with its stakeholders.  
+This policy centers around four principles:  
+1. Mitigating the impact of Orange’s activities 
+Orange is mitigating its impacts by: 
+g Reducing greenhouse gas (GHG) emissions and the consumption of natural resources, as well 
+as the production of waste throughout the value chain.  
+g Taking action on the use of raw materials through the development of the circular economy, via 
+the collection and processing of customer and network equipment and by tapping into existing 
+channels in each of the countries in which the Group operates. 
+1 
+
+Climate Transition Plan Orange Group I October 2025  5 
+2. Sequestering residual emissions 
+In addition to programs aiming to mitigate its climate impacts, the Group has identiﬁed its requirements 
+in terms of Carbon credits, in order to capture residual carbon emissions and thereby achieve its Net 
+Zero Carbon commitment by 2040.  
+This commitment complies with current recommendations from the Science Based Targets initiative. 
+To achieve this, Orange selects projects that can sustainably store atmospheric carbon in organic 
+matter, and prioritizes new projects generating reforestation, in addition to “avoidance” projects.  
+ 
+3. Guaranteeing the resilience of its networks, sites and services, as well as the safety 
+of its staff and sub-contractors vis-à-vis extreme climate hazards: 
+In order to ensure the continuity of the services provided to its customers and communities in 
+a world experiencing climate change, Orange is developing action plans to protect its staﬀ and 
+sub-contractors, as well as network infrastructures and information systems, tertiary buildings and 
+logistics warehouses. Orange is able to draw upon its business continuity management policy, 
+whose objective is to protect the organization's business lines as a whole, and applies the ISO/IEC 
+22301 standard on safety and resilience, supplemented by the Group’s own principles.  
+Orange has developed its continuity plan in alignment with the recommendations of the GSMA, 
+which lists the risks and key factors that operators should take into account, and the key elements to 
+consider when preparing their disaster response scenarios. Orange interacts with other stakeholders 
+for the development of prevention and repair plans, notably with electricity distribution managers. 
+Orange is carrying out an analysis of how exposed its staﬀ and infrastructures are to climate hazards 
+(including in the most pessimistic scenario, SSP5-8.5), in order to develop appropriate adaptation 
+plans to address local needs.  
+ 
+4. Seising business development opportunities 
+Climate change is an accelerator for Orange in terms of its ability to oﬀer carbon reduction services 
+to its customers. For example, Orange Business has expanded its oﬀering in solutions aiming to 
+reduce environmental footprints, including remote work tools and energy consumption management, 
+in order to optimize expenses while supporting sustainability. Orange also oﬀers emergency 
+connectivity services in the event of extreme climate events.  
+Elsewhere, in 13 African 
+countries Orange Energies  
+is working to promote energy 
+inclusion in areas with little  
+or no access to electricity, 
+oﬀering individual solar 
+production solutions via solar 
+panels, and digital tools 
+enabling both consumers and 
+energy suppliers to monitor 
+consumption or production  
+of energy and to facilitate 
+payments. 
+
+Climate Transition Plan Orange Group I October 2025  6 
+1.3 Commitments to reducing carbon emissions 
+In 2023, as part of its Lead the Future strategic plan, the Orange Group renewed its commitment to 
+achieving Net Zero Carbon across all its activities by 2040. This commitment is based on objectives 
+established according to the international methodology developed by the International 
+Telecommunications Union (ITU), in collaboration with the SBTi (Science-Based Targets initiative), the 
+GSMA, the GeSI and the International Energy Agency. Orange's GHG emissions trajectory has been 
+approved by SBTi as being consistent with the goal of limiting global warming to 1.5°C. Orange's 
+targets are as follows: 
+g Reducing GHG emissions in scopes 1 and 2 by 30% by 2025, compared to 2015 levels. 
+g Reducing GHG emissions in scope 3 by 14 % by 2025, compared to 2018 levels. 
+g Reducing GHG emissions in all three scopes by 45% by 2030, compared to 2020 levels. 
+g Reducing GHG emissions in all three scopes by 90% by 2040, compared to 2020 levels. 
+g Sequestering the 10% of residual emissions by 2040. 
+ 
+At the same time, Orange is integrating the principles of the circular economy into its processes, 
+thereby enabling it to reduce scope 3 emissions and to promote the development of circularity.  
+The Group’s mobilisation has led to signiﬁcant outcomes: 
+g Over the past ten years, Orange has collected more than 22 million mobile phones,  
+with a collection rate showing steady growth.  
+g In 2024, Orange France achieved a collection rate exceeding 30%, positioning the company 
+as a European leader in this ﬁeld.  
+g In 2024, Orange collected more than 65% of the ﬁxed devices distributed at the end  
+of customer subscriptions. 
+ 
+1.4 Governance 
+Orange has established a speciﬁc structure of governance to provide oversight of the environmental 
+challenges: climate change, use of resources, the circular economy, biodiversity and ecosystems. 
+This structured governance, supported by strategic tools and a network of dedicated supervisors, 
+enables Orange to ensure the coherent implementation of its environmental strategy across all the 
+Group’s entities. 
+g The environmental objectives are integrated into the budgetary and strategic processes, with 
+oversight from the Executive Committee, and are regularly reported to the Board of Directors. 
+g The overarching decarbonization programs (cf. chapter 2.2) are steered by speciﬁc committees, 
+sponsored by members of the Executive Committee or by directly involved staﬀ members.  
+g The strategic orientations for energy and major electricity purchasing programs are overseen 
+by a committee chaired by the executive director for Finance and Performance. 
+g Environmental commitments and the monitoring of regulatory developments in Orange 
+purchasing are steered by a committee chaired by the Group Purchasing Director. 
+ 
+A central department, created in 2023 (the department for Environmental and Energy Transition) 
+brings together core competencies (strategic planning, policy, reporting, performance analysis) 
+across the joint domains of Environment and Energy. It oversees a network of around 90 
+environmental agents, working within the divisions and business units to pursue these objectives at 
+the local level. Each division, and almost all of the country aﬃliates, have appointed an 
+Environmental Challenges rapporteur to their Management Committee in order to implement the 
+required transformations. 
+Climate Transition Plan Orange Group I October 2025  7 
+2   
+Mitigation plan for Group GHG Emissions 
+ 
+ 
+ 
+2.1 Measuring, reporting and verifying emissions levels  
+The production of reporting on GHG emissions constitutes one of the major processes identiﬁed 
+within the Orange Group, and falls under the responsibility of a GPL (Global Process Leader).  
+This process describes each of the steps required for the production of reports, as well as the 
+stakeholders involved. 
+As such, the Orange Group periodically evaluates greenhouse gas (GHG) emissions based on GHG 
+Protocol methodologies and ITU standards, integrating scopes 1, 2 and 3. The scope 3 assessment 
+covers the 15 categories deﬁned by the GHG Protocol.  
+In 2024, the Group adopted a dedicated tool for data collection and calculation for monitoring  
+its emissions in scopes 1, 2 and 3. This tool also enables reporting on other Environment-related 
+indicators (circular economy, including waste). 
+In its procedures and methodological guidelines, the Group describes the full range of components 
+required for this reporting, and has implemented an internal control system. 
+The frequency of data collection is either quarterly (in the case of energy consumption data)  
+or bi-annual/annual for certain categories in scope 3. 
+The collection range includes the totality of the Group’s consolidated aﬃliates (98% coverage rate  
+for “Energy” data, and 100% coverage rate for “scope 3”). 
+If certain data is unavailable, estimates are requested. 
+The assessment of GHG emissions is performed as follows: 
+g Scopes 1 and 2: evaluations based on energy consumption, to which Orange applies 
+emissions factors. 
+g Scope 3: evaluations based on physical activity data and monetary data, to which the Group 
+applies emissions factors. 
+Each year, the Group’s GHG emissions are subject to veriﬁcation by external auditors. 
+ 
+2.2 GHG emissions reduction programs and levers 
+Eﬀorts to reduce to the Group’s carbon footprint are based around two main areas of action,  
+in order to reach the digital sector target of “Net Zero Carbon by 2040”: reducing the volume  
+of services used by Orange to perform its activities (energy, equipment, services) and reducing 
+the carbon intensity of its products and services all throughout the value chain (suppliers, 
+sub-contractors, customer uses).  
+2 
+Climate Transition Plan Orange Group I October 2025  8 
+ 
+Actions contributing to decarbonization are described in the following sections.  
+ 
+2.2.1 Energy efficiency  
+The main programs applied by the Group in order to reduce energy consumption are as follows: 
+ 
+Green ITN program 
+Launched in 2008, the goal of this program is to reduce energy consumption by the Orange Group’s 
+networks and information systems. Thanks to this program, the Group has been able to avoid the 
+emission of 4.26 million metric tons of GHG over the 2015-2024 period. 
+This program applies several diﬀerent mechanisms.  
+The program makes it possible to improve the energy eﬃciency of network devices and information 
+systems by integrating advanced technologies, such as sleep/standby modes, which enable users to 
+reduce energy consumption when equipment is not in use, or virtualization and cloudiﬁcation, which 
+enable more eﬃcient pooling of devices. The modernization of technical infrastructures, as well as 
+the eco-eﬃciency of data centers, also play a crucial role. For example, the three target data centers 
+in France have seen their energy eﬃciency improved by 30% (Power Usage Eﬃciency) compared to 
+their predecessors.  
+The Group is also promoting the sharing of infrastructures and equipment between operators (RAN 
+sharing). As of the end of 2024, two thirds of radio facilities were being shared with the infrastructure; 
+for 20% of facilities, this sharing was extended to include radio access, which contributes to 
+reducing energy consumption and global emissions. 
+
+Climate Transition Plan Orange Group I October 2025  9 
+ 
+Fleet optimization 
+Regarding mobility, Orange has deﬁned an action plan to reduce 
+and electrify its vehicle ﬂeets by 2025 (with the installation of 
+recharging stations for electric vehicles at Orange facilities). In 
+France, as of the end of 2024 Orange operated 2,400 electric 
+vehicles and 826 electriﬁed vehicles (meaning 22% of the ﬂeet is 
+either electric or electriﬁed), oﬀered 2,150 recharging stations at 
+Orange sites, and provided access to 140,000 public recharging 
+stations. In addition, Orange has stated its ambition to remain the 
+leading European business ﬂeet for car-sharing. Furthermore, 
+Orange remains highly active in trialing electriﬁcation the vehicle 
+ﬂeets used by call-out technicians (electric utility vehicles or 
+green hydrogen vehicles). 
+ 
+ 
+Energy-efﬁcient buildings 
+Orange is also implementing actions aiming to reduce consumption levels by the Group’s properties; 
+this notably involves optimization of tertiary spaces and the application of “360° steering” in all main 
+buildings, in order to measure (so as to optimize and reduce) energy consumption for heating,  
+air conditioning and lighting. In France, in 2024, the optimization plan for tertiary spaces enabled a 
+further 2% reduction in square meterage compared to 2023, while energy eﬃciency initiatives 
+enabled a 4.5% drop in consumption during the winter of 2023-2024, and 5.5% during summer 2024 
+compared to the previous year. In addition, Orange is working with service providers to gradually 
+equip its properties with heat pumps, replacing oil or gas boilers. 
+ 
+2.2.2 Decarbonizing our electricity supply 
+Orange is firmly committed to reducing the carbon intensity of its electricity supply, primarily via 
+additional production of electricity from renewable sources, and as a secondary priority the use of 
+Guarantee of Origin (GoO) certificates; the Group also benefits from the decarbonization of the 
+energy mix in the countries in which it operates. 
+In France, the Group benefits from a low-carbon energy mix, and has also signed renewable-origin 
+electricity purchasing contracts for new production capacities (known as Power Purchase 
+Agreements, or PPA). 
+In Europe (excluding France), several affiliates have entered into PPAs, notably in Poland and in 
+Romania (active as of 2024 in Romania). As such, as of the end of 2024 the Group had entered into 
+PPAs with a total capacity equivalent to one third of electricity consumption for the zone. 
+In the African and Middle-Eastern countries where Orange operates, electricity supply is high-
+carbon, and PPAs are not yet available. Orange deploys solar power solutions to power its sites, 
+using internal solutions or working with energy provider partners (ESCO – Energy Service 
+Companies). In the latter cases, this involves outsourcing the investment, installation, modernization 
+and operational management of electricity generation infrastructures, in order to optimize the 
+consumption of electricity, the reliability of supply, its environmental impact and energy-related 
+expenditure. 
+
+Climate Transition Plan Orange Group I October 2025  10 
+Orange Africa and Middle East has equipped over 12,000 sites with solar systems (as of the end of 
+2024), i.e. over 26% of sites. Moreover, Orange has installed solar equipment at 24 strategic sites, 
+including data centers for the Africa and Middle East zone.  
+Orange has also built three solar farms in Jordan, covering almost 50% of electricity requirements for 
+its operations. This solution is set to be extended to other countries, once regulatory obstacles to 
+remote self-consumption and distribution across Orange’s points of consumption have been lifted. 
+Renewable-origin electricity produced via this capacity represents 13% of electricity consumed on 
+the network (including the use of generators).  
+In addition, Orange uses Guarantee of Origin certificates (which are separate from PPAs) for all or 
+part of its electricity purchases in certain countries: in 2024 this was the case for Orange Belgium for 
+100% of its scope 2 electricity, for 84% of supply in Orange Romania (where the application of new 
+PPAs will significantly reduce the need for these certificates), and for 40% of Orange Egypt for 
+Telecommunications.  
+When we include electricity from renewable sources provided by electricity suppliers in the countries 
+where Orange operates, in 2024 low-carbon energy (renewable or nuclear electricity) accounted  
+for 66% of the Group’s energy consumption, and 75% of energy consumption by its network and 
+information systems. 
+
+Climate Transition Plan Orange Group I October 2025  11 
+2.2.3 Supplier commitments and decarbonization of the value chain 
+In 2024, purchasing accounted for 85% of emissions in scope 3 (almost 27% of which was customer 
+and technical equipment purchasing, 47% provision of services, 8% upstream energy, and 3% other 
+purchases). Achieving the decarbonization trajectory will therefore need to involve joint actions with 
+suppliers, taking action in production processes and logistics for the design and manufacture of 
+products or the provision of services, and also in purchasing processes, in order to initiate greater 
+control over both volumes and carbon intensity in purchasing.  
+Orange is working with its main suppliers in order to understand where their emissions come from, 
+and to jointly develop progress plans in order to take action on principal factors. These progress 
+plans are often the subject of decarbonization commitments made by our suppliers; these 
+commitments are submitted to the Science Based Targets initiative (SBTi). 
+ 
+Partners to Net Zero Carbon program (PTNZC) 
+In 2024, Orange launched Partners to Net Zero Carbon (PTNZC) in order to actively engage suppliers 
+at the Group level in the process of decarbonization. Co-sponsored by the director of Group 
+Procurement & Supply chain (GPS) and the director of the Group’s Environmental and Energy 
+Transition, it aims to lower Orange’s scope 3 GHG emissions through purchasing, in correlation with 
+the objectives of each entity; to improve the quality of Orange’s scope 3 reporting, by collecting 
+more comprehensive information from suppliers in order to estimate the carbon footprint of their 
+products and services; and to encourage a more global transformation of the wider ecosystem and 
+supply chain. 
+Through this program, Orange is seeking to enhance its relationship with suppliers, and to make 
+them partners in a shared process of decarbonization. As a priority, Orange has launched projects 
+with suppliers who have the greatest impact on the carbon trajectory (35 suppliers representing 60% 
+of purchasing-related GHG emissions), with whom collaborative eﬀorts are underway to sign new 
+progress plans (the ﬁrst of which was signed in H1 2025). 
+ 
+The O’GREEN Supply Chain program 
+This program aims to measure and reduce the carbon footprint of Orange’s distribution chains.  
+It encompasses several European countries and the MEA zones, representing almost 90% of 
+aﬃliates’ cumulative revenue. By evaluating energy consumption in warehouses and optimizing 
+logistical processes, O’GREEN enables us to target concrete actions in order to reduce emissions  
+in the supply chain. Plans have been implemented to reduce the carbon impacts of logistical ﬂows, 
+including contractual clauses for transporters aiming to reduce GHG emissions. In particular,  
+Orange has committed to using low-emissions vehicles and to reducing excess packaging,  
+thereby contributing to a more sustainable form of logistics. These initiatives are essential in order  
+to improve operational eﬃciency while also reducing the environmental impact.
+Climate Transition Plan Orange Group I October 2025  12 
+International cooperation 
+Orange ﬁrmly believes that decarbonization can only succeed through cooperation across the 
+ecosystem as a whole. In this context, the Group contributes actively to sector-wide organizations 
+(in particular the GSMA, ITU, and JAC1) to provide the ecosystem with tools for calculating the 
+carbon footprint of their purchasing, and for identifying pathways to decarbonization.  
+ 
+2.2.4 Circular economy and eco-design 
+Orange seeks to develop circularity and eco-design, which have an impact on the GHG emissions 
+trajectory. Circularity is embodied in the use of refurbished devices for sale or rental to our customers 
+(e.g. the RE Program and refurbishment of STBs), in purchasing for our networks (OSCAR program), 
+in recovering devices from customers or the network, and in extending the lifespan of network 
+equipment and customer devices. By reducing the volume of new equipment purchases, circularity 
+enables us to reduce GHG emissions. Eco-design, meanwhile, aims to reduce the consumption of 
+resources, particularly virgin materials during the upstream manufacturing phase, and downstream in 
+energy consumption (eco-design program for set-top boxes): two actions that help to reduce 
+Orange’s GHG emissions.  
+ 
+ 
+RƎ Program 
+The goal of this program is to improve customer awareness  
+of the importance of recycling and purchasing refurbished 
+equipment. By oﬀering collection and recycling services,  
+the Group encourages more responsible consumption and 
+contributes to reducing electronic waste.  
+The RƎ program also aims to inform customers about the 
+environmental impacts of their consumption choices, thereby 
+encouraging the transition to more sustainable practices.  
+In 2024, thanks to the RƎ program, the number of telephones 
+collected by Orange across Europe represented the equivalent 
+of 23% of smartphones retailed, and the share of refurbished 
+telephones amounted to 4.4% of sales. 
+ 
+ 
+OSCAR program (Orange Sustainable & Circular Ambition for Recertiﬁcation) 
+The OSCAR program (Orange Sustainable & Circular Ambition for Recertiﬁcation) encourages 
+circularity within the Group by developing an ecosystem that extends the lifespan of network  
+and IT equipment. By encouraging the re-use and purchase of refurbished devices, OSCAR helps  
+to reduce waste and to minimize the environmental impact of its operations. The program also 
+includes awareness and training initiatives for employees and partners, in order to promote a culture 
+of sustainability within the company.
+ 
+1 GSMA: GSM Alliance, ITU: International Telecommunications Union, JAC: Joint Alliance for CSR 
+
+Climate Transition Plan Orange Group I October 2025  13 
+Eco-design approach for its products and services 
+Orange has implemented an eco-design approach for all products sold by the brand. Eco-designing 
+products, services and oﬀerings constitutes a key pillar of Orange’s circular Economy policy; it helps 
+reduce the use of rare-earth metals and improves durability and recyclability, while also curbing e-
+waste. 
+A methodological framework and training course are now available to project managers, product 
+managers, experts and project contributors; this methodological framework and training course are 
+available across all Group entities. A dedicated training course on software eco-design has been 
+developed for IT architects, developers and IT integrators to help them build lower-consumption 
+solutions. 
+The eco-design approach to products includes routers (Livebox, Airbox, etc.), STBs (set-top-boxes), 
+repeaters and certain telephones in the Africa/Middle East zone. Orange is particularly attentive to 
+the electrical consumption of Liveboxes and set-top boxes, as the use phase for these devices can 
+account for over 80% of GHG emissions over the course of their life cycles, in countries in which the 
+electrical mix is particularly high-carbon. On the latest set-top box, the optimization of consumption 
+in nominal operating mode, and the default activation of a more eﬃcient sleep/standby mode have 
+made it possible to reduce average electricity consumption by 70% compared to the previous 
+generation. The Livebox 7 has been designed to be easy to repair, with a 100% recycled (and 
+recyclable) plastic casing, and allows users to adjust the settings for standby mode, enabling a 
+reduction in energy consumption. This product, along with TV 6 boxes, thereby successfully meet 
+the criteria for this eco-design approach. The Livebox 7 received the Footprint Progress certiﬁcation 
+from Bureau Veritas, in recognition of the eco-design approach implemented. 
+In 2022, Orange partnered with other European operators to create an index entitled the “Eco-
+Rating”, which evaluates the environmental impact of smartphones based on ﬁve criteria: durability, 
+repairability, recyclability, climate eﬃciency and resource eﬃciency. This initiative, which has been 
+deployed in all countries in the Europe zone, makes customers aware of the ecological impact of 
+smartphones and encourages manufacturers to improve their products. 
+ 
+2.2.5 Customer commitments  
+The Group provides services to its client companies in order to help them reduce their carbon 
+footprint, including through the Circular Mobility oﬀering. 
+This service is designed to help companies to reduce the carbon footprint of their mobile device 
+ﬂeets. By oﬀering ﬂeet management solutions that integrate refurbished devices and responsible 
+user practices, Circular Mobility enables customers to optimize their costs while also contributing to 
+environmental sustainability. This oﬀering also includes analytical tools for monitoring and improving 
+the environmental impact of ﬂeets.
+Climate Transition Plan Orange Group I October 2025  14 
+2.3 The 2030 carbon emissions trajectory 
+As part of its climate transition plan, Orange has defined an ambitious trajectory for the reduction of 
+emissions, built around a structured and quantified approach.  
+The method is founded primarily on calculating the variation of emissions associated with business 
+development (business impact), expressed as carbon intensity correlated to each business unit, 
+which makes it possible to integrate the increase / decrease effect of business activities 
+independently from decarbonization. Once this variation has been integrated, the various operational 
+levers for emissions reduction can be applied; these are divided into three key (and inter-linked) 
+pillars:  
+1. Continuous improvement of energy performance and purchase of decarbonized energy,  
+2. Pro-active collaboration with suppliers in order to decarbonize the supply chain,  
+3. Development of the circular economy across all devices and services. 
+In practical terms, between 2020 and 2024 Orange had already reduced its global emissions by 
+almost 18%, going from 6,5 Mt GHG to around 5,4 Mt GHG. Over the course of 2025-2030, the main 
+levers identified will enable this progress to be continued. We estimate an increase in emissions due 
+to business growth in the region of 15%, which will be more than offset via these levers. The 
+improvement of energy efficiency and decarbonization of the Group’s energy supply will contribute 
+to a drop in emissions of around 15%; engagement with suppliers will bring a further reduction of 
+around 5%, while the deployment of circular economy solutions will bring a drop of around 2%.  
+Elsewhere, based on forecasts by the International Energy Agency, the advancement of electrical 
+networks will contribute to reducing GHG emissions by a further 5%, due to both the consumption 
+of electricity by Orange itself and by the products sold or rented to our customers. As such, the 
+levers already identified will contribute to a reduction of around 33% in GHG emissions between 
+2020 and 2030. 
+Additional levers are being identified to achieve the Group's target of a 45% reduction compared to 
+2020. Orange has launched efforts to identify additional decarbonization actions in three areas: 
+energy, supplier engagement and the circular economy. A portfolio of additional actions is currently 
+being developed, with mechanisms to evaluate impact value. 
+Climate Transition Plan Orange Group I October 2025  15 
+Percentages are expressed in relation to emissions during the target reference year (2020). 
+The Orange Emissions trajectory for 2030 has been established for each division of the Group, based 
+on its business and operational context, as well as its capacity to activate decarbonization levers.  
+A framework for energy consumption and GHG emissions for 2030 has been attributed to each 
+division based on these trajectories, in order to enable them to develop their own operational 
+mitigation plan. These ambitions are expressed in GHG emissions, and are codiﬁed via “budget 
+guideline letters” signed by the Group’s ﬁnancial director. 
+ 
+2.4 Carbon sequestration programs 
+In order to honor its commitment to achieving carbon neutrality by 2040, Orange will need to reduce 
+its GHG emissions by 90% via the various programs outlined above. However, residual emissions 
+will remain in spite of these efforts; these are offset via natural carbon sinks. 
+Orange has established a trajectory for its carbon credit requirements up until 2040, following the 
+recommendations of the SBTi for the progressive management of residual emissions. The Group has 
+made the strategic and voluntary decision to adopt a structural approach, by exclusively financing 
+projects that involve natural carbon sinks, such as reforesting, agroforestry and mangrove 
+restoration, rather than purchasing credits on the voluntary carbon market. In addition to GHG 
+capture, these projects offer significant advantages for biodiversity and socio-economic 
+development for local populations. Given the timeframes required for project selection and the 
+growth of plantations, the first carbon credits are expected to take effect starting in 2026.
+
+Climate Transition Plan Orange Group I October 2025  16 
+The selection criteria for carbon sequestration projects are as follows: 
+g The measures must sustainably trap atmospheric carbon and store it within organic matter;  
+g The majority of funding should generate new reforestation projects which provide additional 
+decarbonization (“sequestration”), compared to projects aiming to protect existing resources 
+(“avoidance”).  
+g The projects must include certiﬁcation and accreditation with international standards such as 
+Verra or Gold Standard;  
+g Projects must bring about positive impacts for local populations (social and economic 
+inclusion) and for biodiversity.  
+ 
+In order to address the need for quality carbon credits, since 2021 Orange has been actively involved 
+in various structures and projects: 
+g Projects involving funds: in 2021, the Group joined the multi-investor fund Livelihoods Carbon 
+Fund, and also co-developed its own single-investor fund, Orange Nature (with €50 million in 
+ﬁnancing over the long term) alongside Mirova (an aﬃliate of Natixis), which has been entrusted 
+with management of the fund. The commitment to these two funds will allow Orange to cover 
+the majority of the Group’s carbon credit needs. Thanks to the managing companies’ expertise 
+in natural capital, the diversiﬁcation of the future project portfolio (species, geographic 
+locations, etc.), the certiﬁcation of projects and the governance models established, these 
+funds provide a certain level of assurance with regard to the various existing threats. 
+g Direct involvement in projects with project owners: partnership signed with the Alliance Forêt 
+Bois in 2021 for 160 hectares’ worth of reforestation in mainland France (carbon credits certiﬁed 
+by the Label Bas Carbon2); partnership with Sia Partners in 2022 to support the Planète 
+Urgence NGO for an expansive project enabling the restoration and sustainable management of 
+almost 1,000 hectares of mangrove forests in Cameroon; partnership with Canopy Energies in 
+2023 to ﬁnance part of a reforestation project that aims to replant 5,500 hectares of dilapidated 
+land in eastern Madagascar.
+ 
+2 A low-carbon accreditation awarded by the French government 
+
+Climate Transition Plan Orange Group I October 2025  17 
+3 Climate change adaptation plan 
+ 
+ 
+ 
+3.1 Exposure to climate risks 
+Since 2021, the Orange Risk Management Department, supported by the Group’s department for 
+Environment and Energy Transition, has presented a study to the executive committee and board of 
+directors to identify climate change-related risks, highlighting their strategic or measurable impacts. 
+This study lists 65 direct and indirect impacts, divided into the short, medium and long-term 
+categories.  
+In 2022, a more in-depth analysis was carried out in a selection of countries in which the Group 
+operates, in order to identify the potential impacts of certain climate risks by 2050, based on the 
+SSP5 8.5 scenario. 
+Since 2023, the Group has worked with a specialist service provider, AXA CLIMATE, which provides 
+projections based on various timeframes and IPCC scenarios with exposure to a wide number of 
+climate risks, in each one of the zones in which the Group has business operations. 
+The diagram below provides an overview of the Group’s strategic sites, showing forecasts for the 
+most critical exposures to climate risks and their potential impacts by 2030 and 2050, based on the 
+IPCC’s SSP5-8.5 scenario: 
+g By 2030, the two risks most likely to impact the Group are: landslides (in Europe) and heat 
+stress3 (in the MEA zone and French overseas territories). 
+g By 2050, exposure to heat stress will increase signiﬁcantly for European countries. 
+ 
+ 
+ 
+3 Heat stress: this indicator takes into account both temperature and humidity levels, as opposed to the “heat   
+  waves” indicator which only accounts for temperature. 
+3 
+Climate Transition Plan Orange Group I October 2025  18 
+3.2 Identification of climate risks 
+Orange’s approach to climate risk adaptation falls under the joint responsibility of the Group’s 
+Environmental and Energy Transition department and the Audit and Risk Control and Management 
+Department, working alongside the departments of Strategy, Finance and Performance and 
+Innovation. 
+Leadership and coordination for this approach is provided within the Group’s countries, zones and 
+entities. Based on knowledge of risk exposure forecasts, each entity analyses its own potential 
+vulnerabilities.  
+The combination of signiﬁcant exposure and heightened vulnerability constitutes a risk, and must be 
+taken into account in the development of the adaptation strategy and any associated plans.  
+The Group divides climate risks into two categories: physical risks and transition risks. 
+Physical climate risks aﬀect network infrastructures, buildings and people, with a priority focus on 
+the health and safety of teams. They may potentially impact the ability of these infrastructures and 
+sites to deliver their services. 
+Transition climate risk aﬀects several areas: economic impacts with disruptions to the supply 
+chain, rising energy costs and insurance premiums; strategic impacts due to economic uncertainty 
+and service interruptions; regulatory impacts including increased obligations and the risk of 
+complaints, and ﬁnally human impacts due to geopolitical instability threatening human safety. 
+ 
+ 
+3.3 Climate risk adaptation strategy 
+For Orange, the adaptation strategy involves organizing in order to ensure the continuity of services 
+provided to customers and communities in a world that is experiencing climate change. This strategy 
+aims to guarantee the resilience of our networks, as well as the security of our staﬀ and employees 
+of sub-contracting companies. 
+Adaptation plans are in development for the Group’s most critical sites, as well as for operational 
+procedures: they will aim to identify the measures to be taken into account in order to contend with 
+site vulnerabilities, and to ensure the suitability of operational procedures in light of changes to the 
+climate. 
+The intensiﬁcation of these climate risks also constitutes an opportunity for our Group to present 
+dedicated service oﬀerings to its client companies and operators.  
+Climate Transition Plan Orange Group I October 2025  19 
+4  
+Awareness and skills development 
+ 
+ 
+ 
+ 
+In order to develop the required skill sets, and to prioritize and structure the development of CSR 
+training options on climate and environment topics, several programs have been set up, led by a 
+dedicated strategic committee.  
+These actions focus on the following two themes: 
+Awareness and incentives: 
+g Orange promotes specialized training programs. 
+g For all Orange employees entitled to an annual bonus, the collective share of this remuneration 
+is partially indexed to the GHG emissions reduction indicator. 
+g For the Group’s executives, Orange’s Long-Term Incentives Plan integrates environmental 
+criteria (reduction of GHG emissions / low-carbon energy). 
+ 
+Skills development: 
+g Training programs have been developed based on 3 key pillars: raising awareness of 
+challenges for all employees; integrating social and environmental skills into commercial 
+approaches; ensuring the development of expertise within the Group. 
+g Two online training programs have been made available on environment-related topics: 
+“Understanding Orange’s Carbon Footprint” and “The Circular Economy at Orange”. 
+g In 2020, the “Orange CSR Visa” was launched, which presents the Group’s main CSR 
+challenges and commitments and includes a climate section: since 2023, over 60,000 visas 
+have been awarded. 
+g As of the end of 2024, 35% of the Group’s workforce had completed at least one learning 
+action (e-learning, training course, etc.) on the environment. 
+- In 2024 alone, 34,000 staﬀ members had completed at least one learning action on the 
+environment. In addition, 58,000 hours of environment-related learning actions have been 
+completed. 
+- Over 23,000 staﬀ members received training at the “Climate Fresk” event. 
+- Over 16,000 staﬀ members have taken the e-learning course entitled “understanding the 
+wider climate system”. 
+4 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Orange 
+111, quai du Président Roosevelt - 92130 Issy-les-Moulineaux 
+Public stock corporation incorporated in France  
+with registered share capital of Euro 10 640 226 396 
+RCS Nanterre 380 129 866 
+www.orange.com  
+ 

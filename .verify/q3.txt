@@ -1,0 +1,26 @@
+ghgp s2 eight|eight scope 2 quality criteria|Eight Scope 2 Quality Criteria
+ghgp s2 dual|dual reporting
+ghgp s2 residual|residual mix
+ghgp s2 losses|transmission and distribution losses
+ghgp s2 market|market-based method
+sbti v2 5 percent|at least 5% of
+sbti v2 location|location-based
+sbti v2 2027|31 January 2027
+sbti v2 2028|31 January 2028
+sbti v2 category a|Category A
+sbti v2 longterm|long-term scope 3 targets are optional
+sbti v2 fiveyear|five-year
+itu sup57 priority|prioritizes Categories 1 to 2 and 11
+itu sup57 towerco|leased telecommunication towers
+itu sup57 cat11|Category 11
+itu sup57 waste|average waste handling
+itu sup57 supplement|supplement, not supersede
+tpt 19|19 sub-elements
+tpt principles|three guiding principles|ambition, action
+tpt five|five elements
+desnz 013096|0.13096
+desnz 014396|0.14396
+desnz 001299|0.01299
+desnz 018231|0.18231
+desnz 258354|2.58354
+desnz 016591|0.16591

@@ -1,0 +1,15 @@
+gsma operational share|operational emissions \(Scope 1 and 2\) account for around a quarter
+gsma scope3 share|three-quarters of the mobile industry's carbon footprint
+gsma cat1 share|Category 1 accounting for 37
+gsma cat2 share|Category 2 for 15
+gsma cat8 cat15|Categories 8 .{0,80} and 15 .{0,80} each accounted for around 10
+gsma electricity|300 terawatt-hours|300 TWh
+gsma intensity|15% per year between 2019 and 2025
+gsma decoupling|connections rose 10% and data traffic more than quadrupled
+gsma 45|45% reduction required
+gsma 33|33% by 2030
+gsma operators sbt|81 operators have near-term
+gsma net zero|50 operators have also committed to net zero
+gsma 115|115 MtCO2e in 2024
+gsma four categories|more than 70% of operators. Scope 3 emissions came from just four
+gsma disclosure coverage|nearly 60% of operators disclosing 10 or more categories

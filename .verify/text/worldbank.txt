@@ -1,0 +1,2262 @@
+
+===== PDFPAGE 1 =====
+Green telecommunications:
+Policies and practices
+for more sustainable
+networks  
+A practitioner’s guide
+2024
+Public Disclosure AuthorizedPublic Disclosure AuthorizedPublic Disclosure AuthorizedPublic Disclosure Authorized
+===== PDFPAGE 2 =====
+Copyright and Publishing
+© 2024 The World Bank 
+1818 H Street NW, Washington DC 20433 
+Telephone: 202-473-1000; Internet: www.worldbank.org 
+Some rights reserved
+This work is a product of The World Bank. The findings, interpretations, and conclusions expressed in this 
+work do not necessarily reflect the views of the Executive Directors of The World Bank or the governments 
+they represent. 
+The World Bank does not guarantee the accuracy, completeness, or currency of the data included in this work 
+and does not assume responsibility for any errors, omissions, or discrepancies in the information, or liability 
+with respect to the use of or failure to use the information, methods, processes, or conclusions set forth. The 
+boundaries, colors, denominations, links/footnotes and other information shown in this work do not imply 
+any judgment on the part of The World Bank concerning the legal status of any territory or the endorsement 
+or acceptance of such boundaries. The citation of works authored by others does not mean the World Bank 
+endorses the views expressed by those authors or the content of their works. 
+Nothing herein shall constitute or be construed or considered to be a limitation upon or waiver of the privileges 
+and immunities of The World Bank, all of which are specifically reserved.
+Rights and Permissions 
+The material in this work is subject to copyright. Because The World Bank encourages dissemination of its 
+knowledge, this work may be reproduced, in whole or in part, for noncommercial purposes as long as full 
+attribution to this work is given. 
+Attribution 
+Please cite the work as follows: “World Bank. 2024. Green telecommunications: Policies and practices for more 
+sustainable networks – A practitioner’s guide. © World Bank.” 
+Acknowledgements 
+This report was supported by the Korea Green Growth Trust Fund (KGGTF), a partnership between the World 
+Bank Group (WBG) and the Republic of Korea. KGGTF is a technology-driven and implementation-focused 
+trust fund supporting countries on their innovative and sustainable growth strategies and investments. 
+wbgkggtf.org.
+Sara Ballan and Devvart Poddar led the development of the guide. Deloitte contributed material and research 
+for the guide. The guide benefited greatly from contributions from colleagues within the World Bank including: 
+Thomas Chalumeau, Niccolo Comini, Anne-Elisabeth Costafrolaz, Issam Khayat, Rajendra Singh, Natalija 
+Gelvanovska-Garcia, Ferdinand Van Ingen, Seth Ayers, Casey Torgusson, and Sarah Harper. In addition, the 
+authors thank experts from ITU and GSMA who contributed insights to the guide. 
+Any queries on rights and licenses, including subsidiary rights, should be addressed to World Bank Publications, 
+The World Bank, 1818 H Street NW, Washington, DC 20433, USA; email: pubrights@worldbank.org. 
+Cover photo: https://www.shutterstock.com/image-photo/antenna-mountains-aerial-view-french-polynesia- 
+1290662131
+Design: Duina Reyes. 
+Editor: Aldo Morri. 
+===== PDFPAGE 3 =====
+iii
+Green Telecommunications  
+A Practitioner’s Guide 
+Table of Contents
+Abbreviations 1
+Executive summary 2
+Introduction  4
+The energy and emissions footprint  
+of the telecom sector 7
+Energy and emissions – looking ahead 9
+Greening telecom networks  10
+Materials and circularity 11
+Energy efficiency 14
+Renewable energy 16
+Greening telecom procurement 19
+How to plan for green procurement 19
+How to execute green procurement 21
+Enabling environment for green  
+networks 23
+Telecom policies  23
+Standards, regulation, and guidelines  28
+Taxation, incentives, and financing  29
+Skills, innovation, and measurement  30
+Recommendations 33
+Annex A: Examples of energy efficiency measures  35
+Annex B: Supporting material  40
+===== PDFPAGE 4 =====
+iv
+Green Telecommunications  
+A Practitioner’s Guide 
+List of Figures
+Figure 1: The telecom network value chain 4
+Figure 2: GHG emissions from the ICT sector 7
+Figure 3: GHG emissions distribution in the telecom sector 8
+Figure 4: GHG contribution within the ICT sector 9
+Figure 5: Levers for greening telecom networks 10
+Figure 6: Total cellular site CO2 emissions by infrastructure sharing strategy and country income group 12
+Figure 7: Total cost of ownership ($ thousands) of bad-grid and off-grid site power solutions in Asia 17
+Figure B1: GSMA sustainability KPI for the mobile industry 40
+List of Tables
+Table 1: Steps and resources to support “green” procurement 20
+Table A1: Summary of energy efficiency measures for hardware design and deployment 36
+Table A2: Examples of energy efficiency measures for sustainable cooling 37
+Table A3: Summary of energy efficiency measures for network optimization 39 
+List of Case Studies
+Case 1: Democratic Republic of Congo (DRC), Infrastructure sharing 12
+Case 2: Egypt, Refurbished network equipment 13
+Case 3: Kenya, Recycling e-waste 14
+Case 4: Canada, Free-cooling telecom shelters 15
+Case 5: Orange and Nokia, Extreme sleep mode 15
+Case 6: DRC, ABC mini-grid model 16
+Case 7: Uganda, Solar for telecom 17
+Case 8: Bangladesh, Solar for cell sites 18
+Case 9: Brazil, Chile, and Peru, Telefónica renewable energy 18
+Case 10: South Africa, Green procurement  19
+Case 11: Spain, Green procurement  22
+Case 12: Kenya, Greening digital policies 24
+Case 13: Mozambique, Infrastructure sharing 25
+Case 14: Colombia, Infrastructure sharing 25
+Case 15: Sweden, Dark fiber 25
+Case 16: Jordan, Wheeling schemes  27
+Case 17: Madagascar, Renewable energy for cell sites 27
+Case 18: Uganda, Green telecom standards 28
+Case 19: European Commission, Green telecom Code of Conduct 29
+Case 20: South Africa, Tax incentives for solar 29
+Case 21: IFC, Sustainable financing for green telecom 30
+Case 22: Finland, Energy storage for mobile networks 31
+Case 23: France, Monitoring digital emissions 32
+===== PDFPAGE 5 =====
+1
+Green Telecommunications  
+A Practitioner’s Guide 
+Abbreviations
+2G second generation mobile networks
+4G fourth generation mobile networks
+5G fifth generation mobile networks
+6G sixth generation mobile networks
+ABC Anchor Business Community
+AI artificial intelligence
+ARCEP Regulatory Authority for Electronic Communications, Postal Affairs and Print Media 
+ Distribution, France
+CapEx capital expenditure
+CO2 carbon dioxide
+DRC Democratic Republic of Congo
+EDM Electricidade de Moçambique
+ESCO Energy Service Companies
+ESG environmental, social, and governance
+ETSI European Telecommunications Standards Institute
+EU European Union
+GEO geosynchronous Earth orbit
+GHG greenhouse gases
+GPP green public procurement
+GWh gigawatt hours
+ICT information and communication technology
+IFC International Finance Corporation
+IoT internet of things
+IPP independent power producers
+ISO International Organization for Standardization
+ITU International Telecommunication Union
+KPI key performance indicators
+LED light-emitting diode
+LEO low Earth orbit
+ML machine learning
+MWh megawatt-hour
+OpEx operating expenditures
+PPA power purchase agreements 
+PPP public-private partnership
+RAN radio access network
+RE renewable energy
+TCO total cost of ownership
+TESCO Tower Energy Service Companies
+TWh terawatt-hour
+USAF Universal Service and Access Fund
+WB World Bank
+===== PDFPAGE 6 =====
+2
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Executive summary
+The public and private sectors each play a role driving development of a “green” digital sector. This 
+guide provides inspiration for practitioners on ways to promote greener telecommunications (telecom) 
+services. Telecom networks interact with their surroundings in diverse ways. In the context of this guide, 
+greening mainly relates to managing the energy consumption and carbon footprint of the sector. While 
+these efforts are largely driven by the private sector, governments can shape the enabling environment for 
+green telecom and invest in greener service delivery. This guide is designed for public practitioners, such 
+as policy makers and regulators, in low- and middle-income countries. Many of the fundamental principles, 
+however, apply to a wider range of global stakeholders engaged in the sector. 
+Digital transformation is driving development gains across the world, but also comes at an environ-
+mental cost. Access to connectivity means access to services, information, and jobs. To meet growing 
+demand, telecom networks across the world are being extended and upgraded. This means rolling out 
+cables, deploying masts, and launching satellites, all of which require resources to build, operate, and 
+decommission. The energy demand from telecom and other digital infrastructure is increasing and adding 
+to global greenhouse gas (GHG) emissions. As a result, countries need to contend with two challenges: 
+expanding digital access, while at the same time managing energy resources and the associated climate 
+footprint. This guide provides inspiration on how to achieve these interlinked goals. 
+Efforts to green networks should focus on last mile service delivery. While only some countries pro-
+duce devices or host hyperscale data centers, the energy demands of the telecom sector are distributed in 
+each country. Across the telecom lifecycle, the operational phase accounts for 90 percent of energy con-
+sumption, while the manufacturing and decommissioning phases make up smaller shares. This sets tele-
+com apart from data centers and devices, where the manufacturing phase is more energy intensive. When 
+looking at the telecom value chain, the last mile is the most energy-intensive, accounting for an estimated 
+70 to 80 percent of all emissions. 
+Materials and circularity, energy efficiency measures, and use of renewable energy are the main 
+levers for greening telecom networks. The energy performance of different types of telecom networks 
+varies significantly. Technology choices for telecom networks are, however, often determined by technical 
+and geographical needs, rather than energy performance. As a result, it is not always viable to pick the 
+most energy efficient transmission mode. In these cases, focus should be on the range of energy savings 
+options within the selected transmission category. The use of renewable energy in the telecom sector is 
+also constrained by geographic and demographic considerations. While it is possible to place a data center 
+near a hydropower plant, telecom networks need to be located where people are. Fortunately, the busi-
+ness case for decentralized renewable energy solutions is growing in off-grid or bad-grid areas. 
+Using renewables and managing energy consumption is good for business. Most telecom operators 
+are already working toward greening their networks, though the pace and commitment varies. Energy can 
+be among the highest operating costs, and energy efficiency measures are prudent for operators to man-
+age and lower these costs. Globally, the digital sector is also the largest purchaser of renewable energy, 
+reflecting business needs and ambitious climate commitments of many telecom companies and technol-
+ogy firms. On-site renewables are, for example, being used in rural locations but are not suitable across 
+sites. These solutions need to go hand in hand with public efforts to expand and green national grids. 
+Besides a pull from industry, a green telecom sector requires a push from governments. Several 
+countries have chosen to incorporate environmental targets in their digital transformation strategies, 
+while others incentivize decommissioning of ineffective legacy technology or include green requirements 
+as criteria to access public funding mechanisms for expanding service to remote and underserved areas. 
+===== PDFPAGE 7 =====
+3
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Additionally, governments play an important role removing barriers, such as those hindering the adoption 
+of renewable energy. In some countries with expensive or limited grid access, allowing telecom operators 
+to produce and sell surplus renewable energy to the grid has enhanced service reliability and affordability. 
+Other countries are exploring models where telecom operators, communities, and public institutions pool 
+their energy needs to make off-grid energy projects economically viable. Governments are also leveraging 
+their purchasing power through green procurement practices, which may involve including green stan-
+dards in tenders or enabling bidders for public contracts to propose innovative solutions that meet certain 
+criteria. 
+Developing countries face distinct challenges and opportunities when implementing green telecom 
+measures. Many developing countries are in hot and humid parts of the world, requiring more cooling for 
+certain infrastructure, such as cable landing stations or equipment shelters, than other regions. This factor 
+calls for technology research and development targeting hot and humid climate zones (similar efforts are 
+underway for data centers). In addition, population density and purchasing power is often low in remote 
+areas, straining business models and profit margins, even before adding green considerations. On the 
+positive side, many developing economies have ample supply of renewable energy sources. 
+Opportunities to green telecom networks are context specific, and strategies and policies should 
+consider local conditions. Public investment decisions should be based on a holistic cost-benefit analysis 
+that considers social and environmental factors, technical feasibility, and objectives such as digital inclu-
+sion. Often the choice is easy. Many technology companies compete on energy efficiency as part of their 
+technical excellence. The greenest solution may also be the most competitively priced and/or technically 
+appropriate. In other cases, lower operating costs can offset the higher investment costs associated with 
+greener technologies. To ensure that greening does not come at the expense of digital inclusion, technical 
+support and tailored financing mechanisms are important to offset the upfront cost premium of green 
+choices and mitigate financial risks associated with the adoption of newer, more sustainable technologies. 
+Last mile subsidies in underserved areas and other financing schemes can, for example, incentivize oper-
+ators to use renewable energy sources where connection with the grid is not possible. 
+RENEWABLE ENERGY
+M
+ATERIALS AND CIRCULARITY
+ENERGY EFFICIENCY
+INFRASTRUCTURE SHARING
+SUSTAINABLE DESIGN
+CIRCULARITY PRINCIPLES
+ENERGY FROMTHE GRID
+ENERGY FROM
+ 
+THIRD PARTIES
+SELF-
+GENERATION
+SUSTAINABLE COOLING
+NETWORK OPTIMIZATION
+EFFICIENT
+HARDWARE
+===== PDFPAGE 8 =====
+4
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Introduction 
+Bridging the digital divide requires investments across the telecom value chain. Access to connectiv-
+ity is transforming lives and advancing economic development around the world. One-third of the world's 
+population, however, remains unconnected.1 For them, the digital divide is also a development divide, 
+holding back service delivery, growth, and opportunities. A well-functioning telecom sector is critical for 
+enhancing digital service delivery. To meet growing demand and ensure digital inclusion, telecom networks 
+are being extended and upgraded across the value chain. The telecom value chain can be separated into 
+three distinct and interlocking “miles”:
+• The “first mile” is the main point of entry of data from international networks. Most of the data flows 
+into countries by way of submarine cables, although terrestrial connections and satellites are also 
+used in remote and land-locked regions. 
+• The “middle mile” consists of infrastructure for transporting data within a given country. These nor-
+mally include fiber optic backbone networks, although microwave links and satellites are also used 
+where fiber deployment is not feasible. 
+• Finally, the “last mile” comprises fixed and mobile access networks. Fixed access networks provide 
+services to fixed locations such as homes and government offices using diverse technologies.2 In 
+comparison, mobile access networks provide services to users and internet of things (IoT) devices 
+through cellular technologies (2G to 5G and beyond). 
+Figure 1: The telecom network value chain
+Fiber
+DSL
+COAX
+Wireless
+Wi-Fi, 3G-5G, 
+TV White Space
+Satellite link (DTH)
+     Wireless
+    Balloons
+     & drones
+Subsea cable
+Terrestrial ﬁber
+Fiber
+Fiber
+Fiber
+Fiber
+Fiber or Microwave
+Satellite link
+Earth station
+INTERNATIONAL LINKS
+FIRST MILE MIDDLE MILE LAST MILE
+DISTRIBUTIONNATIONAL BACKBONE ACCESS
+Source: Adapted from Innovative business models for expanding fiber-optic networks and closing the access gaps. World Bank. 2019.
+1  ITU. 2023. Measuring digital development: Facts and Figures 2023 
+2  including FTTX (Fibre to The Home, Fibre to The Building, etc.), Hybrid Fiber Coaxial (HFC), Digital Subscriber Line (DSL), Worldwide 
+Interoperability for Microwave Access (WIMAX). Source: World Bank. 2018. Innovative Business Models for expanding fiber-optic net-
+works and closing the access gap
+===== PDFPAGE 9 =====
+5
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Telecom networks interact with their natural surroundings across their lifecycle. From mining raw 
+materials to digging trenches for cables and managing e-waste, the lifecycle of telecom networks can have 
+direct impacts on communities and environments. 
+Manufacturing phase: The production of telecom equipment relies on a wide range of mate-
+rials and critical minerals, including cobalt, lithium, copper, and rare earth elements. Processes 
+to extract, refine, and assemble raw materials into equipment contributes to the emissions the 
+sector generates and can be environmentally harmful. Environmental strains and emissions 
+are expected to increase as materials become more scarce.3  
+Operations phase: Cables, masts, satellites and other telecom infrastructure cut across sea-
+beds, cities, rural areas, country borders, and even space. Deployment and use of telecom 
+infrastructure are energy-intensive processes, and networks and radio waves interact with 
+natural environments, wildlife habitats, and human settlements. 
+Decommissioning phase: Telecom networks and connected energy solutions, such as battery 
+storage system, generate waste, including e-waste, which requires safe disposal options or 
+reuse. Waste management facilities require energy, but the greater risk from telecom waste is 
+to human health and natural environments. Exposure to e-waste for workers without proper 
+protection and training can, for example, result in severe, and irreversible health consequences. 
+Similarly, hazardous materials, if not properly disposed of, can leach into the environment, 
+posing serious risks to local ecosystems.4 
+The body of social and environmental standards and recommendations is maturing. While individual 
+companies have taken steps to manage environmental, social, and governance (ESG) risks, there is no 
+clear definition of what constitutes a green telecom network, nor metrics to compare performance across 
+networks. Some telecom operators, for instance, measure energy use per unit of data, while others mea-
+sure per subscriber or cell site. New standards and standardization efforts are helping regulators and 
+telecom operators to define good practices. For example:
+• The global mobile organization GSMA has proposed ESG issues for operators to consider and associ-
+ated key performance indicators (KPIs).5 
+• The European Commission is developing a Code of Conduct and associated indicators for sustainable 
+telecom networks (see Annex B for ranked indicators).6 
+• The International Telecommunication Union (ITU) has developed the L series Recommendations 
+addressing, among other things, the environmental performance of telecom networks, including 
+issues such as efficient power feeding, energy storage, and circularity.7 
+• The European telecom standards organization ETSI has developed standards for lifecycle assessments 
+of network equipment and methodologies to assess energy efficiency of equipment.
+• Other organizations, such as the International Organization for Standardization (ISO), have defined 
+cross-industry standards for energy management (50001) and sustainable practices (14000 series). 
+Some telecom operators, including Telefónica, Orange, and Vodafone, are already choosing to certify 
+their businesses or assets with ISO. 
+3  Bordage, F., de Montenay, L., Benqassem, S., Delmas-Orgelet, J., Domon, F., Prunel, D., Vateau, C. et Lees Perasso, E. Green IT.fr. 
+2021. Behind the figures: understanding the environmental impacts of ICT and taking action 
+4  World Health Organization. 2023. Fact sheet: Electronic Waste
+5  GSMA. 2024. ESG Metrics for Mobile 
+6  European Commission Joint Research Center. 2024. Green and sustainable telecom networks
+7  ITU website with green ICT standards: L-Series 
+===== PDFPAGE 10 =====
+6
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+While sustainable telecom networks span many topics, including repercussions on nature and wildlife, the 
+main focus of this guide is on enhancing the sustainability and performance of telecom service delivery 
+through energy related measures. 
+The digital divide is interlinked with the energy and climate crisis. The telecom sector hinges on 
+energy to power networks and consumer devices. Unfortunately, in many developing economies, increas-
+ing energy prices, intermittent or low energy supply, and reliance on fossil fuels hamper both digital 
+inclusion and the environmental sustainability of networks. To bridge the digital divide, private and public 
+sector actors must not only invest in and support efficient telecom network upgrades and expansion, but 
+also increase access to reliable, affordable energy sources. Governments play an important role in ensur-
+ing energy access, enabling and promoting deployment of renewable energy resources, and regulating 
+use of scarce energy resources.
+This guide helps public practitioners shape the enabling environment for green telecom and invest 
+in green service delivery. In the following chapters, greening relates to managing the energy consump-
+tion and carbon footprint of the sector with a focus on material resources, energy efficiency, and renewable 
+energy. The guide first provides an overview of the energy and emissions footprint of the sector before 
+delving into recommended measures for telecom deployment, operations, and decommissioning. Some 
+measures presented can reduce costs, while others might involve a green premium. Some are proven, 
+while others are at the forefront of technological development. Some require changes in policy and regu-
+latory environments, while others make use of existing mechanisms, such as public procurement. The 
+guide therefore also looks broadly at the enabling environment for the sector and provides recommenda-
+tions on ways to incentivize and de-risk green digital transformation.
+FURTHER RESOURCES 
+Environmental and social sustainability should be viewed through a lifecycle lens across the telecom 
+value chain. It is recommended to consult additional resources to develop a holistic green digital strat-
+egy. This guide is complemented by a technical note, Standards for Green Telecommunications Networks, 
+designed to help practitioners navigate green standards and labelling, as well as Resilient 
+Telecommunications Infrastructure - A Practitioner’s Guide, World Bank, 2024, which provides an overview 
+of the impacts of climate and natural hazards on telecom infrastructure and associated resilience 
+measures. For other parts of the digital value chain, see Green Data Centers: Towards a Sustainable Digital 
+Transformation, World Bank and ITU, 2024.
+===== PDFPAGE 11 =====
+7
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+RESILIENCE MEASURES
+The energy and emissions 
+footprint of the telecom sector
+Telecom networks have been rapidly expanding globally as more people get 
+connected and served. Network expansions and upgrades also lead to growing 
+material and energy consumption and a larger carbon footprint.
+Energy usage has increased along with the rapid advance of digital services provision. The number of 
+global internet users has soared from 1 billion in 2005 to 5.4 billion in 2023.8 This surge in internet users, 
+including in low- and middle-income countries, is expected to continue fueling the expansion of telecom 
+services.9 In 2022, telecom networks accounted for about 1 percent of total world electricity use, consum-
+ing approximately 258 terawatt-hours (TWh) of electricity, a nearly 7 percent increase from 2020.10 Growth 
+in energy consumption is not directly mirrored by growth in emissions thanks to energy efficiency efforts 
+and increasing use of renewable energy in the sector. Emissions, however, need to come further down to 
+meet the sector’s climate targets.11 Country-level data on emissions from the digital sector is limited. Global 
+estimates range from 1.5 to 4 percent of global emissions which is similar to emissions from the airline 
+industry.12 Of these emissions, between 16 and 40 percent can be linked to fixed and mobile access net-
+works (Figure 1).13 While telecom networks make up a considerable share of sector emissions, most of the 
+global discourse has focused on data centers. 
+Figure 2: GHG emissions from the ICT sector
+Consumer devices:
+24–40%
+Data centers:
+20–48%
+Other
+Smartphones
+Computers
+Connectivity networks:
+16–40%
+Source: World Bank. 2023. Green Digital Transformation. Note: The midpoint of the range of the subsector’s contribution to total emissions in the 
+sector is reflected in the size of the boxes. “Other” includes routers and connected devices. 
+8 ITU. 2023. New global connectivity data shows growth, but divides persist
+9 World Bank. 2023. Digital Progress and Trends Report
+10 ITU and World Bank. 2023. Measuring the Emissions and Energy Footprint of the ICT Sector
+11 GSMA. 2024. Mobile Net Zero 2024, State of the Industry on Climate Action
+12 World Bank. 2023. Green Digital Transformation
+13 World Bank. 2023. Green Digital Transformation
+SECTOR CONTEXT
+===== PDFPAGE 12 =====
+8
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Compared to other parts of the digital value chain, telecom operators have been better at reporting 
+emissions. The GHG Protocol classifies emissions in three different categories: Scope 1, direct emissions; 
+Scope 2, purchased electricity; and Scope 3, indirect emissions from the value chain.14 Operators widely 
+use this classification to publish emissions data, although not all report on Scope 3.15 While 96 percent of 
+mobile operators reported Scope 1 and 2 emissions, only 60 percent reported Scope 3 emissions, and only 
+about half reported on renewable energy consumption in 2021.16 Telecom operators in the Asia Pacific 
+region represented the largest share (69 percent) of global emissions reported by the sector, due to the 
+quantity of mobile and broadband subscriptions, coupled with electrical grids primarily powered by fossil 
+fuels. Three operators from China contributed to almost half of these emissions.17
+Fuel use is a small but potentially growing part of emissions. While the bulk of the carbon footprint 
+stems from direct electricity consumption, operators also rely on diesel and other fossil fuels to power 
+vehicles and generate electricity for backup power, which creates additional emissions. In 2022, emissions 
+from fuel use accounted for 5 percent of the total emissions.18 Further, if satellite connectivity grows, use 
+of highly energy-intensive rocket fuel may increase (see the next section on Energy and emissions – looking 
+ahead).
+The operations phase drives energy consumption and carbon emissions. Network operations account 
+for 90.3 percent of energy consumption and 86.6 percent of emissions during the lifecycle of telecom 
+infrastructure (Figure 2).19 This stands in contrast to the distribution of emissions across the digital sector, 
+where manufacturing processes on average account for nearly 40 percent of all emissions.20
+Figure 3: GHG emissions distribution in the telecom sector
+0% 100%
+GHG emissions (kg CO2e)
+Energy consumption (MJ)
+Manufacturing Use (operations) End of life (Decommissioning)
+Use (operations)
+Core network 
+(ﬁrst and middle miles)
+20-30%
+Access
+(last mile)
+70-80%
+12.6% 86.6%
+0.8%
+90.3%
+0.1%
+9.6%
+Source: BEREC. 2021. Environmental Impact of Electronic Communications
+During service delivery, last mile access generates the bulk of emissions. Zooming into the geographic 
+value chain, last mile access networks account for an estimated 70 to 80 percent of emissions. This is due 
+to their high energy usage and geographical breadth and coverage (Figure 3). The first and middle miles 
+account for only 20 to 30 percent of emissions generated, driven partly by the higher data transfer band-
+width for the energy used.21
+14 Scope 1, 2, and 3 are commonly accepted designations to categorize the source of greenhouse emissions. Scope 1 emissions refer 
+to emissions directly generated by firms in service delivery. Scope 2 emissions refer to emissions generated from consumption of 
+electricity. Scope 3 emissions include all other emissions associated by a firm’s activity, including across its supply chain. Source: GHG 
+Protocol Standards and Guidance
+15 ITU and World Bank. 2023. Measuring the Emissions and Energy Footprint of the ICT Sector
+16 GSMA. 2024. ESG Metrics for Mobile
+17 ITU and World Bank. 2023. Measuring the Emissions and Energy Footprint of the ICT Sector To calculate country-level data the re-
+port collected publicly available company data to estimate emissions and energy data for operators from the 30 largest GHG emitting 
+economies accounting for 95 percent of global telecommunication revenues in 2022. 
+18 ITU and World Bank. 2023. Measuring the Emissions and Energy Footprint of the ICT Sector 
+19 BEREC. 2021. Environmental Impact of Electronic Communications
+20 Bordage, F., de Montenay, L., Benqassem, S., Delmas-Orgelet, J., Domon, F., Prunel, D., Vateau, C. and Lees Perasso, E. GreenIT.fr. 
+2021. Digital technologies in Europe: an environmental life cycle approach
+21 BEREC. 2021. Environmental Impact of Electronic Communications
+SECTOR CONTEXT
+===== PDFPAGE 13 =====
+9
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Figure 4: GHG contribution within the ICT sector
+0% 100%
+GHG emissions (kg CO2e)
+Energy consumption (MJ)
+Manufacturing Use (operations) End of life (Decommissioning)
+Use (operations)
+Core network 
+(ﬁrst and middle miles)
+20-30%
+Access
+(last mile)
+70-80%
+12.6% 86.6%
+0.8%
+90.3%
+0.1%
+9.6%
+Source: BEREC. 2021. Environmental Impact of Electronic Communications
+Energy and emissions – looking ahead
+The energy consumption of networks is expected to continue to rise. As networks expand and new 
+people gain internet access, their energy consumption will naturally grow. The types of applications people 
+use are also becoming more data- and energy-intensive. This ranges from individual apps that use big 
+data, streaming, blockchain, or artificial intelligence (AI), to industrial applications such as IoT and digital 
+twins, all of which increase data transfer in networks. To meet growing demand, the sector has shifted 
+focus from coverage to upgrading to higher-speed networks, and a substantial portion of investment is 
+now directed towards new generation technologies, such as 5G networks. The GSMA projects telecom 
+operators’ investments at over US$600 billion between 2022 and 2025, with 85 percent of the investment 
+allocated to 5G.22 
+The newest generations of cellular networks are more efficient but can increase data consumption. 
+Compared to older generations, 4G and 5G telecom technologies are more energy efficient per unit of data 
+and can support applications, such as “smart” energy meters, that accelerate climate action in other sec-
+tors. The GSMA estimates that delays, restrictions, or fragmentations to spectrum allocation could increase 
+cumulative carbon emissions by 0.3 to 2.6 MtCO2e in a medium-sized country.23 However, others argue 
+that newer generations of networks may lead to rebound effects, wherein increased data use cancels out 
+efficiency gains and ultimately drives up total energy consumption and emissions from the sector. New 
+networks may also require the manufacturing of new types of 5G-enabled devices, increasing embodied 
+emissions from material and energy use, and may add to energy consumption of telecom operations in 
+countries where legacy networks are not yet decommissioned.
+Carbon-intensive satellite technology is increasingly used to extend broadband connectivity. 
+Satellites provide a cost-effective way to bring services to very rural or remote areas where traditional 
+terrestrial options, such as fixed fiber broadband or mobile 4G combined with microwave backhaul, are 
+not viable. New satellite constellations provide a massive increase in capacity in hard-to-reach places. The 
+commercial space sector supplying satellites has shifted from large, expensive geosynchronous Earth 
+orbit (GEO) satellites to small, less expensive and plentiful low Earth orbit (LEO) satellites. While LEO satel-
+lites can enable broadband speeds of up to four times faster than GEO constellations, they are also esti-
+mated to be nine to 12 times more emissions intensive.24 Existing legislative frameworks often address 
+satellites, but there is limited discussion of green aspects, such as types of rocket fuel used and prioritizing 
+reusable launchers. 
+22  GSMA. 2022. The mobile economy
+23  GSMA. 2023. Spectrum: the climate connection.
+24  Internal background note. Oughton and Comini (2024) Sustainability Assessment of Broadband Infrastructure in the Amazon
+SECTOR CONTEXT
+===== PDFPAGE 14 =====
+10
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Green considerations can be factored into network expansions and upgrades. For brownfield proj-
+ects, the purpose is often to upgrade to a newer network generation. Network upgrades, such as switching 
+from energy-intensive copper cables to fiber, can lead to significant energy efficiency gains. However, 
+when planning upgrades, interoperability with existing parts of the network may influence technology 
+choices. Greenfield projects, by contrast, are not limited by legacy technology, but by default will add to the 
+energy and carbon footprint of the network. Understanding the range of design, technology, and opera-
+tional options for different types of telecom projects represents the first step towards more sustainable 
+networks. 
+This chapter presents three levers for influencing the energy use and emissions from telecom networks:
+Materials and circularity: 
+Material consumption can be 
+reduced in many ways, includ-
+ing through product design 
+and procurement (e.g. hard-
+ware, software, cables); 
+dimensioning of networks; 
+and following circularity prin-
+ciples (reusability, recyclability, 
+and refurbishment). 
+Energy efficiency: The three 
+broad categories of energy 
+efficiency measures include 
+sustainable cooling and ther-
+mal management, efficient 
+network optimization, and 
+energy efficient hardware 
+design and deployment. 
+Renewable energy: Telecom 
+operators can use renewable 
+energy from the grid (when 
+available), buy from third party 
+suppliers, or self-generate. 
+The following sections explore measures related to materials, energy efficiency, and renewable energy. 
+The measures cut across the telecom lifecycle, but only address the manufacturing phase through green 
+design and procurement practices. Most measures are relevant to consider for both network upgrades 
+and greenfield projects.
+RENEWABLE ENERGY
+M
+ATERIALS AND CIRCULARITY
+ENERGY EFFICIENCY
+INFRASTRUCTURE SHARING
+SUSTAINABLE DESIGN
+CIRCULARITY PRINCIPLES
+ENERGY FROMTHE GRID
+ENERGY FROM
+ 
+THIRD PARTIES
+SELF-
+GENERATION
+SUSTAINABLE COOLING
+NETWORK OPTIMIZATION
+EFFICIENT
+HARDWARE
+Figure 5: Levers for greening telecom networks
+Greening telecom networks 
+GREENING  
+TELECOM
+ENERGY EFFICIENCY
+ENERGY EFFICIENCY
+ENERGY EFFICIENCY
+Materials and circularity, energy efficiency measures, and use of renewable 
+energy are the main levers for influencing the energy use and emissions from 
+telecom networks. The green profile of the network is largely determined by 
+choices made in the planning phase.
+===== PDFPAGE 15 =====
+11
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+ENERGY EFFICIENCY
+As mentioned above, raw materials, including critical minerals, present a unique set of challenges for the 
+telecom sector, including those related to mining practices, resource depletion, and material toxicity. Here 
+the focus is on the energy consumption and embodied emissions released during extraction, manufactur-
+ing, transport, construction, and disposal of materials. This section addresses measures to decrease 
+material consumption of telecom networks.
+Network design 
+Dimensioning and routing are critical, as these choices set the boundaries for material require-
+ments. An underutilized network wastes materials and sinks emissions. When possible, networks should 
+be built as modular as possible to allow for flexibility and future upgrades. The choice of network route 
+also has significant material implications. Making geospatial data available to public and private network 
+planners is an important way to enable topology optimization and reduce material consumption. 
+Network design involves tradeoffs between resilience and material consumption. Enhancing net-
+work redundancy is an important reason to invest in additional network routes and active equipment. 
+Often cost is the main limiting factor for telecom service providers when considering redundancy. Certain 
+strategies can cut costs and emissions and enhance resilience. Rather than building proprietary additional 
+links, for example, governments can establish must-carry rules or agreements that require all telecom 
+operators to carry network traffic, including traffic from other providers, in the event of a service 
+incident.
+Infrastructure sharing 
+Infrastructure sharing can reduce emissions. Infrastructure sharing refers to dual use of active or 
+passive network elements. Active elements, such as network equipment, are powered by electricity, while 
+passive elements, such as the tower structure, are unpowered. Multiple mobile operators can share both 
+active and passive elements to promote more sustainable and cost-effective outcomes.25 Helios Towers, 
+which operates in several African countries, estimates that two tenants reduce average emissions per 
+tenant by 37 percent, three tenants by 44 percent, and four tenants by 53 percent.26 Estimates completed 
+for the World Bank also indicate that infrastructure sharing of active elements can reduce emissions 
+(Figure 6). The baseline carbon footprint for 4G sites using a wireless backhaul is an estimated 5.2 kt for 30 
+gigabytes (GB) per month per user, but the amount can be reduced by 37 percent when using an active 
+sharing approach.27 The impact of infra-sharing is even more pronounced when utilizing fiber for back-
+hauling traffic from mobile towers, as opposed to microwave or other. Much of the cost of fiber rollout 
+relates to trenching, which creates a financial incentive for operators to share existing ducts or poles.
+25  World Bank. 2017. Toolkit on Cross-sector Infrastructure Sharing
+26  Helios Towers. 2021. Sustainable Business Impact Report
+27  World Bank. 2023. Green Digital Transformation
+GREENING  
+TELECOM
+Materials and circularity
+===== PDFPAGE 16 =====
+12
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+421 5 76 8 9 10
+0
+10
+120
+20
+70
+60
+90
+40
+80
+50
+100
+110
+3
+30
+130
+Diesel + battery
+Diesel only
+Diesel + battery + solar
+Battery + solar
+Time (years)
+Cost of ownership ($ thousands)
+Lower-middle-income countries
+High-income countries
+Low-income countries
+Upper-middle-income countries
+Baseline Passive
+0
+5
+10
+15
+20
+4G (F)
+14
+17
+7 7
+4G (W) 5G (F) 5G (W)
+Emissions (MtCO2)
+0
+5
+10
+15
+20
+4G (F)
+14
+17
+7 7
+4G (W) 5G (F) 5G (W)
+Emissions (MtCO2)
+Active SRN
+0
+5
+10
+15
+20
+4G (F)
+9
+11
+5 6
+4G (W) 5G (F) 5G (W)
+Emissions (MtCO2)
+0
+5
+10
+15
+20
+4G (F)
+11
+13
+7 8
+4G (W) 5G (F) 5G (W)
+Emissions (MtCO2)
+Source: World Bank. 2023. Green digital Transformation28
+Telecom networks may also be co-deployed with infrastructure for utilities, such as electricity lines 
+and railway systems. This requires far less capital expenditure, as such infrastructure is usually already 
+developed. By leveraging existing buildup, and thereby reusing infrastructure and reducing civil works, 
+co-deployments avoid emissions associated with expansion of network coverage. However, the opera-
+tional energy savings are more marginal, usually between 5 and 10 percent.29
+28  Interval bars reflect low and high adoption scenarios (0.5 percent and 6 percent adoption CAGR [compound annual growth rate] 
+depending on country income group and scenario, respectively) for 30 gigabytes per month of data consumption by subscription. Ac-
+tive refers to active radio access network (RAN) sharing. F = fiber backhaul; MtCO2 = megatonnes of carbon dioxide; SRN = single rural 
+network; W = wireless backhaul. The emission effects of deployment and operation of passive infrastructure are not simulated.
+29  BEREC. 2021. Environmental Impact of Electronic Communications 
+Case 1: Democratic Republic of Congo (DRC), Infrastructure 
+sharinga
+The World Bank is investing nearly US$370 million to support the DRC Government in designing and 
+modernizing nearly 440 km of national roads. In addition, fiber-optic cables will be installed along-
+side ducts within the road right-of-way to improve access to broadband network services and expand 
+geographic reach. A public-private partnership (PPP) will also encourage companies to install addi-
+tional ducts.
+a World Bank. 2022. DRC Transport and Connectivity Support Project
+Figure 6: Total cellular site CO2 emissions by infrastructure sharing strategy and country income group
+GREENING  
+TELECOM
+===== PDFPAGE 17 =====
+13
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Circularity and e-waste 
+Refurbished network equipment can be a cost-effective alternative to new equipment. The market 
+for secondary equipment is growing. The secondary market deals in used equipment but also includes 
+new, never-used equipment that operators may sell back to dealers or manufacturers. Repaired or refur-
+bished power modules and transceivers are examples of equipment that some fixed-line operators are 
+procuring used. For mobile operators, examples include basebands, radio modules, batteries, rectifiers, 
+and power equipment.30 Smaller operators dominate the demand side in secondary markets; these oper-
+ators are often considered lower priority for equipment manufacturers, compared to larger companies, 
+and face longer wait times and constrained budgets. Larger operators often cite service level agreements, 
+rather than technical issues, as barriers to purchasing pre-owned equipment.31 
+Use of refurbished equipment is an important strategy to bring down the sector’s carbon footprint 
+but comes with a set of tradeoffs. The energy efficiency of older generations of equipment, for example, 
+needs to be considered for each type of equipment. Further research is required to understand the 
+tradeoffs between reduced costs and emissions, and lower durability and/or quality when using refur-
+bished equipment. Even if refurbished equipment is not suitable, it is possible to choose suppliers who 
+design telecom equipment for longevity, reusability, and recyclability. 
+During network decommissioning it is important to reduce e-waste and consider the future lifecycle of 
+materials used. Materials that can be easily recycled or refurbished are preferred to reduce lifetime emis-
+sions of telecom sites. Products that can be easily disassembled also allow for recovery and resale of 
+valuable materials. For components that cannot be recycled or reused, safe monitoring and disposal can 
+reduce environmental harm. As mentioned, operators can generate revenue and reduce e-waste through 
+reselling or recycling old equipment. Specialist intermediaries exist to source buyers and manage resale. 
+Operators are encouraged to not maintain old, inefficient equipment within their networks that use excess 
+power and could otherwise be added to the circular economy. Many operators have equipment that is not 
+catalogued, tracked, or added to inventories, which could be reused, resold or recycled. 
+30  TXO. 2022. Debunking Telcos’ Circular Economy Myths 
+31  TXO. 2022. Debunking Telcos’ Circular Economy Myths
+Case 2: Egypt, Refurbished network equipment
+The United Nations Industrial Development Organization (UNIDO) has partnered with the private 
+sector to pilot a new program to create markets for refurbished mobile phones and radio access 
+network (RAN) equipment in Egypt. The program aims to integrate circular economy principles in the 
+Egyptian ICT electronics value chain. It will support refurbishment centers and capacity building 
+programs to recruit and train technicians, as well as promote new practices that encourage circular 
+transitions in the electronic device sector, including within the informal sector.
+GREENING  
+TELECOM
+===== PDFPAGE 18 =====
+14
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+This section addresses measures to enhance the energy efficiency of telecom networks. Choices related to 
+network type, hardware, cooling solutions, and network optimization are among the most important (see 
+Annex A for more detailed information about energy efficiency measures). 
+Energy efficient hardware 
+Transmission systems vary significantly in terms of energy efficiency. Some evidence suggests that 
+fiber-optic transmission systems are up to ten times more energy efficient compared to radio and copper 
+transmission systems.32 However, transitioning to fiber-optic systems requires higher capital expenditure 
+and may not be suitable in all geographies. Microwave links are still commonly used for 2G backhauling, a 
+lower-cost, last mile access option, and as a backhaul solution in unserved areas where fiber or cabling is 
+not feasible. Satellites, while energy-intensive to launch, increasingly provide coverage in remote areas not 
+easily reached or served by conventional technologies. While energy efficiency should be considered, the 
+choice of transmission medium is often determined more by technical, financial, and geographical needs 
+and limitations. Therefore, how the transmission network is rolled out and operated will often be the most 
+important lever in achieving more sustainable outcomes, rather than the transmission network type.
+Ensuring hardware is energy efficient reduces overall network emissions, while promoting reliabil-
+ity and cost savings for telecom operators. Networks depend on hardware and devices, including net-
+work switches, cables, LED lamps, and more, to manage operations. Choosing energy efficient hardware 
+will often also enhance performance. Measures include prioritizing use of energy efficient processors and 
+hardware components, deploying energy efficient radio frequency components, and employing advanced 
+modulation techniques for efficient data transmission.
+Energy efficiency levels vary across technology providers. Equipment procurement processes can 
+include green requirements alongside other specifications. It can be difficult, however, to assess and 
+compare the energy performance of equipment suppliers. Energy efficiency labelling schemes exist for 
+consumer electronics but are rare for wholesale telecom equipment. You can read more about navigating 
+labelling schemes in the technical note on Standards for Green Telecommunications Networks. Also see the 
+chapter on Greening telecom procurement.
+32  Prysmian group. na. Energy consumption of Telecom networks, Baliga, J., Ayre, R., Hinton, K., & Tucker, R. S. 2011. Energy con-
+sumption in wired and wireless access networks
+Case 3: Kenya, Recycling e-wastea
+In 2018, Safaricom launched an Integrated Waste Management program in partnership with Taka 
+Taka Solutions, a local waste management company. In 2023, Safaricom collected 132 tons of 
+e-waste, 100 percent of which was recovered and refurbished in conjunction with the Waste Electrical 
+and Electronic Equipment Centre, the e-waste handler certified by the National Environment 
+Management Authority of Kenya.b
+a This pilot is part of the global Switch to Circular Economy Value Chains project (SWITCH2CE), co-funded by the European 
+Union and the Government of Finland. It also includes an extensive network of local and international partners, including 
+Nokia. 
+b https://www.safaricom.co.ke/sustainabilityreport_2020/our-material-topics/environmental-stewardship/ and https://www.
+safaricom.co.ke/images/Downloads/Safaricom-2023-Sustainable-Business-Report.pdf
+GREENING  
+TELECOM
+Energy efficiency
+ENERGY EFFICIENCY
+===== PDFPAGE 19 =====
+15
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Sustainable cooling 
+Sustainable cooling can replace high-cost, high-emitting systems. Most current thermal management 
+systems utilize traditional air-based cooling solutions that contribute to high operational costs and emis-
+sions. Traditional cooling systems and refrigerants contain fluorinated gases that can leak, depleting the 
+ozone layer and harming the environment. Sustainable cooling methods, such as liquid cooling replace 
+these gases with more climate-friendly alternatives. When combined with enhanced energy efficiency 
+measures, these methods reduce both direct emissions from refrigerant leakage and indirect emissions 
+from energy used to power the cooling unit. It is important to account for factors such as climate and 
+topology when designing appropriate thermal management measures, especially given hot and humid 
+climates in many low-and-middle income countries. 
+Network optimization 
+Efficient network optimization solutions refer to actions to enhance network performance, speed, 
+and quality, while reducing energy consumption. These measures include implementing intelligent 
+systems that optimize network operations (smart network management); replacing dedicated hardware 
+with software on standard servers (network virtualization); topology optimization of component arrange-
+ment; and smart sleep mode management.33 These approaches optimize resource utilization of network 
+infrastructure, thereby reducing energy consumption and associated emissions (see Annex A for additional 
+details). Operators can also use software or hardware to collect and analyze data. Data on indicators such 
+as bandwidth usage, packet loss, or latency help identify and troubleshoot issues, as well as optimize 
+capacity and allocate energy resources.
+33  Ibhaze, Imozie, and Okoyeigbo. 2022. A Brief Overview of Energy Efficiency Resources in Emerging Wireless Communication Sys-
+tems
+Case 4: Canada, Free-cooling telecom sheltersa
+Rogers, a telecommunication operator in Canada, trialed the use of free-cooling systems to reduce 
+energy consumption across its telecom shelters in Toronto. The system led to 80 percent savings 
+from its heating, ventilation, and air conditioning (HVAC) system, and a 35 percent reduction in 
+overall energy consumption. In addition to significant operational expenditure savings, the free-cool-
+ing system is estimated to have improved equipment service life while also reducing noise 
+pollution. 
+a Akrivis. na. 80 percent energy reduction from telecom shelter HVAC system leads to a 2.5 year payback
+Case 5: Orange and Nokia, Extreme sleep modea
+Nokia and Orange are piloting a new power saving mode to reduce energy consumption on radio 
+access networks. The new power saving method – “extreme deep sleep” – leverages AI and machine 
+learning models to detect periods of low network traffic and temporarily shut down key parts of 
+selected radio hardware to reduce energy costs. Nokia estimates this solution can reduce energy 
+consumption by nearly 12 percent. 
+a https://www.nokia.com/about-us/news/releases/2024/02/20/nokia-and-orange-announce-extreme-deep-sleep-energy-
+power-saving-mode/
+GREENING  
+TELECOM
+===== PDFPAGE 20 =====
+16
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Telecom operators are increasingly looking towards renewable energy to power networks. This 
+section addresses measures to increase the use of renewable energy. The main approaches include sourc-
+ing renewables from the national grid, sourcing from third parties, or investing directly in renewable 
+energy solutions. 
+Renewable energy from the grid 
+Providing renewable energy through the grid is the most effective way to lower the carbon foot-
+print of the telecom sector. Options to leverage renewable energy hinge on many factors, most notably 
+the energy mix in the national electric grid. For operators, relying on renewable energy delivered from the 
+grid will typically be the cheapest and preferred option, where and when available. However, even in 
+countries powering their grids with renewable energy, coverage might not extend to remote regions and 
+grids may be unreliable. 
+Renewable energy from third parties 
+Operators are often concerned with upfront investment costs and will outsource energy supply to 
+third parties, such as tower companies, in order to convert CapEx into OpEx. Operators can enter into 
+PPAs with independent power producers (IPPs) or utilities that guarantee provision of renewable energy. 
+Operators can also procure energy from Energy Service Companies (ESCO) or Telecommunications Energy 
+Service Companies (TESCO). TESCOs are service providers that offer a range of energy-related services to 
+telecom operators, including design, installation, and management of renewable energy systems. These 
+include small, decentralized renewable energy generation systems or “mini-grids.”34 Mobile operators can 
+serve as dependable anchor customers, providing stable, long-term demand to increase the “bankability” 
+of mini-grid projects, while also providing surplus energy to local communities (nicknamed an ABC model, 
+after Anchor Business Community). This model is particularly well suited for countries with weak central-
+ized grid operators and large energy access gaps. 
+34  The scope for TESCOs can include both brownfield and greenfield sites. In the former, TESCOs modernize typically inefficient lega-
+cy sites, while in the latter, TESCOs can deploy new power solutions. Source: IFC. 2021. Investing in Sustainable Access to Communica-
+tions
+Case 6: DRC, ABC mini-grid modela
+Bboxx and Orange have partnered to launch a mini-grid project to accelerate provision of renewable 
+energy access for households across the DRC. Bboxx created a joint venture company to build a 
+hybrid mini-grid plant to supply energy to Orange’s telecom infrastructure, with 85 percent of energy 
+generated through solar panels. The joint venture also connects the local community around the 
+telecom tower to renewable energy solutions and services to power telecom devices and other 
+appliances. Additionally, Bboxx has partnered with Orange to introduce Orange’s smart metering 
+platform to manage customers and performance remotely.
+a GSMA. 2020. Renewable Energy for Mobile Towers: Opportunities for low- and middle-income countries 
+GREENING  
+TELECOM
+Renewable energy
+ENERGY EFFICIENCY
+===== PDFPAGE 21 =====
+17
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Investing in renewable energy solutions 
+A group of operators are investing directly in renewable energy solutions to meet demand. To 
+ensure reliable electricity supply and backup power, telecom service providers are increasingly looking to 
+hybrid renewable energy generation in off-grid areas or during grid outages. Most service providers rely 
+on solar, but other types of renewable energy, such as biogas, are also used. As shown in Figure 7, 
+solar-powered telecom sites can be nearly 50 percent less expensive than fossil fuel-powered sites over 
+their lifetime.35 Nevertheless, data suggests that less than 1 percent of towers currently use only renewable 
+energy for operations.36 Challenges include the high upfront cost of investing in solar-based energy sys-
+tems and space limitations in urban and densely populated areas. 
+Figure 7: Total cost of ownership ($ thousands) of bad-grid and off-grid site power solutions in Asia
+421 5 76 8 9 10
+0
+10
+120
+20
+70
+60
+90
+40
+80
+50
+100
+110
+3
+30
+130
+Diesel + battery
+Diesel only
+Diesel + battery + solar
+Battery + solar
+Time (years)
+Cost of ownership ($ thousands)
+Lower-middle-income countries
+High-income countries
+Low-income countries
+Upper-middle-income countries
+Baseline Passive
+0
+5
+10
+15
+20
+4G (F)
+14
+17
+7 7
+4G (W) 5G (F) 5G (W)
+Emissions (MtCO2)
+0
+5
+10
+15
+20
+4G (F)
+14
+17
+7 7
+4G (W) 5G (F) 5G (W)
+Emissions (MtCO2)
+Active SRN
+0
+5
+10
+15
+20
+4G (F)
+9
+11
+5 6
+4G (W) 5G (F) 5G (W)
+Emissions (MtCO2)
+0
+5
+10
+15
+20
+4G (F)
+11
+13
+7 8
+4G (W) 5G (F) 5G (W)
+Emissions (MtCO2)
+Source: IFC. 2021. Investing in Sustainable Access to Communications: The role of TESCOs
+35 IFC. 2021. Investing in Sustainable Access to Communications: The role of TESCOs
+36 GSMA. 2020. Renewable Energy for Mobile Towers
+Case 7: Uganda, Solar for telecoma
+The World Bank is supporting the Government of Uganda to enhance broadband connectivity 
+through the Regional Communications Infrastructure Program (RCIP) and the ongoing Uganda 
+Digital Acceleration Project (UDAP). Under RCIP, the World Bank facilitated expansion of Uganda’s 
+national broadband infrastructure, focusing on connecting underserved areas and improving 
+network redundancy. The effort included installing solar-powered equipment at 25 transmission 
+stations nationwide, ensuring greater service reliability by minimizing disruptions due to power 
+outages.b The UDAP program is likewise installing off-grid solar devices on masts.
+a World Bank. 2021. Uganda Digital Acceleration Project
+b World Bank. 2023. Regional Communications Infrastructure Program Phase 5
+GREENING  
+TELECOM
+===== PDFPAGE 22 =====
+18
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Case 8: Bangladesh, Solar for cell sitesa
+Robi, the second-largest mobile network operator in Bangladesh, is installing tower-mounted solar 
+panels to power its base stations. As of August 2022, more than 1,600 stations were being powered 
+by solar generators with an output of 8.4 MW, lowering pressure on the grid and allowing Robi to sell 
+excess solar power through the country’s net metering scheme.b Robi estimates it could provide the 
+grid with 4.8 million kWh of renewable electricity each year.
+a Robi. 2021. Integrated Annual Report
+b CRESL. 2018. Net Metering Guidelines—2018
+Case 9: Brazil, Chile, and Peru, Telefónica renewable energya
+Telefónica sources nearly 100 percent of its energy in countries like Brazil, Chile, and Peru from 
+renewable energy. This includes use of long-term PPAs, as well as an increase in self-generation of 
+power. In Brazil, Telefónica commissioned 67 renewable energy plants by 2023, with plans to 
+increase to 85 plants, which will generate more than 700 gigawatt-hours (GWh) per year in the 
+country.
+a https://www.telefonica.com/en/communication-room/press-room/telefonica-makes-progress-in-energy-efficien-
+cy-thanks-to-technology/ 
+FURTHER RESOURCES 
+• 2023, GSMA, Energy Challenges for Mobile Networks in Sub-Saharan Africa: The need for clean 
+and reliable energy for universal connectivity and digital transformation
+• 2023, ITU, From electricity grid to broadband Internet: Sustainable and innovative power solu-
+tions for rural connectivity
+• 2020, GSMA, Renewable Energy for Mobile Towers: Opportunities for low- and middle-income 
+countries
+• 2021, IFC, Investing in Sustainable Access to Communications: The role of Telecom Energy Service 
+Companies 
+• 2020, ITU, The Last-mile Internet Connectivity Solutions Guide: Sustainable Connectivity Options 
+for Unconnected Sites.
+GREEN 
+PROCUREMENT
+Operators can supply surplus energy to the grid. In countries where the grid is unreliable or too expen-
+sive, some operators go further and invest in renewable energy as a complementary or primary energy 
+source for their operations. In some cases, this also includes feeding excess energy into the grid, if national 
+legislation allows (Case 8).
+===== PDFPAGE 23 =====
+19
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Green public procurement (GPP) holds promise for enhancing environmental sustainability, includ-
+ing for telecom networks and services.37 Green procurement can span a range of criteria, starting with 
+selected green priority areas or comprehensive green considerations; it is not a matter of all or nothing. 
+GPP principles should align with broader goals and be adapted to the market context. 
+Adopting GPP might require rethinking procurement principles and planning for the long term. 
+Traditional procurement approaches tend to focus on short-term costs, hampering integration of green 
+considerations. A longer-term perspective is often needed to make the business case for greener choices. 
+Lifecycle costs—that is, the total cost of ownership (TCO), plus externalities—provides a more comprehen-
+sive picture of longer-term costs. TCO includes acquisition, operating, maintenance, and end-of-use costs, 
+whereas lifecycle cost can encompass environmental and social costs. Many countries, such as South 
+Africa, are introducing GPP principles to ensure procurement processes allow for inclusion of environmen-
+tal criteria (see Case 9). 
+How to plan for green procurement
+Needs assessment
+The first phase—determining needs and requirements for telecom investment—is crucial for sus-
+tainable procurement, setting the tone for all subsequent procurement activities. During this stage, 
+organizations must establish criteria (such as performance, scale, and security) for their procurement 
+process. It is also crucial to identify skilling and training needs, to help public procurers make informed 
+decisions and promote sustainable telecom procurement practices.
+37  Green procurement falls within the wider concept of sustainable public procurement including environmental, social, and eco-
+nomic components.
+Greening telecom 
+procurement
+Public institutions can use their purchasing power to encourage environmentally 
+sustainable practices among suppliers. This includes integrating green 
+considerations in procurement as part of technical specifications or award 
+criteria. Making a business case for green procurement may necessitate long-
+term cost-benefit analysis.
+Case 10: South Africa, Green procurement 
+South Africa has taken significant steps towards embracing GPP policies. Although these have not 
+been developed specifically for the telecom sector, they also span the digital sector. South Africa’s 
+GPP programs aim to endorse environmental practices, such as reducing energy and resource use, 
+conserving water and energy, and promoting pollution reduction. Electrical and telecommunications 
+cables represents one of the product categories covered in the country’s GPP regulations.
+GREEN 
+PROCUREMENT
+===== PDFPAGE 24 =====
+20
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+ENABLING ENVIRONMENT
+Goals and regulatory requirements
+Secondly, the procurement team needs to define sustainability goals and targets. For example, is the 
+organization focusing on adoption of renewable energy, more energy efficient equipment, or both? Again, 
+establishing green requirements early in the procurement process ensures that sustainability and circular-
+ity considerations are included alongside cost, security, safety, and maintenance considerations, and not 
+merely treated as a “tiebreaker” between bidders. Environmental laws and regulations may sometimes 
+influence specifications and should be checked for compliance. 
+Market capabilities 
+As demand for sustainable telecom value chains grows, it is important for procurement specialists 
+to engage with the market effectively and gather market intelligence. This is particularly important 
+when introducing new, more advanced circular and sustainable approaches. Information gathered should 
+include environmental performance benchmarks, developments in the telecom sector, and availability of 
+qualified suppliers. 
+Stakeholders 
+Identifying and involving stakeholders to build support is crucial to improve procurement. 
+Governments can conduct stakeholder mapping exercises to identify individuals, organizations, and com-
+munities with interest or influence in the procurement process. They can engage stakeholders through 
+consultations, workshops, and public hearings to gather input, address concerns, build consensus, and 
+demystify green requirements. Table 1 summarizes the steps and key resources available to support 
+stakeholders.
+Table 1: Steps and resources to support “green” procurement
+CORE 
+QUESTIONS APPROACH KEY RESOURCES SUSTAINABLE PROCUREMENT GUIDES 
+1. What are the 
+needs? 
+Define precise requirements 
+for the telecom value chain. 
+Consider capacity, performance, 
+security, and scalability. 
+Internal data analysis, IT 
+infrastructure assessment 
+tools, professional consulting 
+services 
+United Nations Environment 
+Program: Sustainable Public 
+Procurement: How to “Wake 
+the Sleeping Giant” 
+2. What are the 
+sustainability 
+goals? 
+Align the procurement process 
+with the organization’s 
+sustainability objectives. Is the 
+focus on energy efficiency, 
+renewable energy, or other 
+aspects? 
+Sustainability policy 
+documents, environmental 
+impact assessment tools, 
+sustainability consulting 
+services 
+World Bank: Green Public 
+Procurement: An Overview 
+of Green Reforms in 
+Country Procurement 
+Systems
+3. What are 
+the regulatory 
+requirements? 
+Check environmental laws 
+and regulations and ensure 
+the procurement process is 
+compliant. 
+Regulatory bodies’ guidelines 
+and resources, legal advisors, 
+compliance assessment tools 
+4. What are 
+the market 
+capabilities? 
+Understand what the market 
+can offer in terms of sustainable 
+telecom value chains. This 
+can include energy efficient 
+equipment, design innovations, 
+and renewable energy sourcing 
+options.
+Market research reports, 
+vendor presentations and 
+literature, industry trend 
+analyses 
+Make ICT Fair
+GREEN 
+PROCUREMENT
+===== PDFPAGE 25 =====
+21
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+CORE 
+QUESTIONS APPROACH KEY RESOURCES SUSTAINABLE PROCUREMENT GUIDES 
+5. What are the 
+total costs? 
+Consider not just upfront costs 
+but lifecycle TCO, including 
+energy, maintenance, and end-
+of-life disposal costs. 
+Financial analysis tools, 
+lifecycle cost assessment 
+software, financial advisors 
+European Commission: 
+Lifecycle Costing Tools
+Sustainable Public 
+Procurement
+Regions: State of the Art
+Report: Lifecycle Costing
+6. Who are the 
+stakeholders? 
+Identify who will be involved in, 
+or affected by, the procurement 
+process and telecom value chain 
+operations. This can include 
+internal teams, suppliers, 
+customers, and the local 
+community. 
+Stakeholder mapping tools, 
+stakeholder engagement 
+strategies, communication 
+plan templates 
+ICLEI: The Procura+ Manual: 
+A Guide to
+Implementing Sustainable 
+Procurement
+How to execute green procurement
+Green considerations may be incorporated into tender and procurement processes in several ways, 
+including when defining technical specifications and award criteria, as well as when monitoring supplier 
+performance.
+Technical specifications refer to sustainable standards and specifications that suppliers must meet 
+to progress. Examples include:
+• Providers should include solar energy in off-grid regions with suitable weather patterns. 
+• Providers should use energy efficient equipment meeting certain criteria. If a specific label or standard 
+limits the supplier pool, or does not fully apply to telecom networks, consider specifying underlying 
+criteria instead to allow broader participation.
+• Providers should leverage network optimization systems to reduce energy consumption.
+Award criteria are qualitative criteria with a weighted scoring, which can include environmental 
+performance characteristics. Award criteria distinguish between suitable suppliers, encouraging sur-
+passing minimum sustainability standards. Examples include: 
+• Utilization of existing infrastructure.
+• Energy efficiency performance. 
+• It is good practice for procurements to be technology neutral. Here award criteria can prioritize bid-
+ders that suggest green provisions within their chosen technology. 
+Making a distinction between core and comprehensive criteria is essential for effective procure-
+ment. The ITU ICT circular and sustainable procurement standard (ITU-T L.1061) and guide defines and 
+provides an overview of core and comprehensive criteria. Core criteria focus on key environmental perfor-
+mance areas and aim to keep overhead costs low for companies. Comprehensive criteria encompass more 
+aspects or higher levels of environmental performance; these areas require more thorough evaluation 
+and can therefore be more challenging and costly to implement. However, having ambitious criteria can 
+reduce lifecycle costs and drive innovation. When introducing green and circular criteria, it is worth focus-
+ing on requirements with dual gains; for example, reducing longer-term energy costs and the environmen-
+tal footprint. Requiring solar generators can, for example, reduce the need to visit remote sites, thus 
+reducing fuel costs. 
+GREEN 
+PROCUREMENT
+===== PDFPAGE 26 =====
+22
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Case 11: Spain, Green procurement 
+The Government of Spain subsidizes private operators’ investments to extend high-speed broadband 
+in scarcely populated, rural areas with limited economic potential for companies. Operators receive 
+a direct subsidy to cover a portion of the project’s CapEx. As part of procurement, point system 
+operators are rewarded for using existing infrastructures, such as ducts or poles, for deploying the 
+broadband network, hence reducing environmental damage.a Spain also uses the EU Taxonomy 
+Regulation to promote green procurement of telecom infrastructure. To comply with the taxonomy, 
+a proposed telecommunications infrastructure project must contribute to at least one of six environ-
+mental objectives, including climate change mitigation. The taxonomy also provides an energy effi-
+ciency threshold for each type of communication network (Technical Global KPIs for Fixed Access 
+Networks [ETSI OEU 012] and Assessment of mobile network energy efficiency [ETSI 203 228]). The 
+recommended threshold is the top 10 percent, meaning that only networks belonging to the top 
+decile for energy efficiency qualify.
+a Ministry of economic affairs and digital transformation, Spain. 2021. Resolution (call 1/2021)
+FURTHER RESOURCES 
+• World Bank. 2021. GovTech Procurement Practice Note
+• World Bank. 2021. An Overview of Green Reforms in Country Procurement Systems 
+• Circular and Sustainable Public Procurement for ICTs Guide and Recommendation (ITU-T L.1061) 
+GREEN 
+PROCUREMENT
+Green procurement practices should include contract management and monitoring. Once a contract 
+is awarded, implementation of explicit green measures should be monitored, including for equipment 
+choices and other areas. However, other factors also affect environmental performance, including ade-
+quate equipment maintenance to extend long-term durability and thereby reduce emissions. It is often 
+useful to include green performance metrics in the contract, including reporting ongoing energy consump-
+tion or documenting e-waste practices. Performing third-party audits is sometimes necessary to verify 
+supplier claims. 
+     Integrating PPAs 
+Telecom procurement can include PPAs to facilitate renewable energy provision in countries where 
+they are available. PPAs are contracts between the operator and renewable energy providers that 
+guarantee a stable supply of renewable energy at a fixed price. To incorporate PPAs into a tender, a 
+public authority can specify sustainability goals and express the intention to procure renewable 
+energy through PPAs. Supplier proposals can be evaluated based on their experience facilitating 
+PPAs and renewable energy procurement. The PPA arrangement can exist as an evaluation criterion 
+alongside other factors, with defined contractual provisions to ensure compliance.
+===== PDFPAGE 27 =====
+23
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Governments can influence the enabling environment through various instruments. These include 
+laws, regulations, incentives, and services to help guide telecom operators toward greener outcomes; for 
+example, enforcing environmental standards and motivating operators to adopt green technologies. 
+Other parts of the enabling environment require more complex stakeholder relationships; for example, to 
+build skills or encourage innovation or financing. Cross-government collaboration is needed to create a 
+conducive enabling environment for green telecom sector development. Enabling renewable energy usage 
+might require changes in energy regulations or tax incentives managed by a Ministry of Finance, while 
+provisions to handle telecom equipment waste often require close collaboration with environmental 
+agencies. 
+The enabling environment reflects the maturity of the digital sector and other country-specific 
+factors. Measures to influence the enabling environment should consider these factors. In a country with 
+a weak telecom market, efforts should focus on strengthening the overall market and inspiring and attract-
+ing green investment. In a crowded market, measures might focus on protecting scarce resources, such as 
+energy, and encouraging sustainable market development. 
+This chapter covers: 
+• Policies;
+• Standards, regulation, and guidelines;
+• Taxation, incentives, and financing; and
+• Skills, innovation, and measurement.
+Telecom policies 
+Governments can influence the design and development of telecom networks by including green 
+considerations in relevant policies. Some countries are integrating green requirements in national dig-
+ital strategies and policies, as in Kenya (Case 12). In addition, policies outline how telecom can support 
+broader development goals related to the environment and climate change. 
+Enabling environment for 
+green networks
+Governments have several tools to influence green telecom development, 
+including through policies and regulations. It is also crucial to work with the 
+private sector and other stakeholders to encourage innovation and support skill 
+and capacity building.
+ENABLING  
+ENVIRONMENT
+===== PDFPAGE 28 =====
+24
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Green digital policies are not yet mainstream. In its 2021 review of publicly available national broad-
+band plans for 100 developing countries, the Alliance for Affordable Internet found only a few mentions of 
+environmental themes, most of which did also not refer to substantive objectives or plans for broadband 
+policies.38 Energy represented one of the most common environmental themes in the broadband plans. 
+According to the report, the countries with the most environmental references, such as Nepal and Peru, 
+linked their ambitions to expand access to connectivity and electricity services. 
+Infrastructure sharing policies
+Governments can encourage infrastructure while protecting competition. As described in the previ-
+ous chapter on Greening telecom networks, infrastructure sharing can lower the climate and environmen-
+tal footprint of telecom networks. However, public and private commitment to infra-sharing requires 
+coordination, regulation, and incentives. Private sector infra-sharing can refer to dual use of active ele-
+ments or passive equipment between multiple mobile operators. In this case, radio frequency licensing 
+conditions can either support or hamper the ability of operators to share infrastructure. “Dig-once” policies 
+and clear public right-of-way provisions can reduce construction redundancies across sectors and encour-
+age efficient infrastructure deployment. Regulations to support both passive and active infrastructure 
+sharing—as well as technology- and service-neutral licensing regimes and flexible, technology-neutral 
+spectrum management—can enable more networks to rely on the same built infrastructure without sacri-
+ficing competition. 
+Commercializing excess fiber capacity on transmission lines, also called dark fiber, represents an 
+additional opportunity for broadband and utility revenue. Utilities often run fiber along linear infra-
+structure to power control systems but may utilize only a small fraction of this fiber capacity. Utilities can 
+benefit from incremental revenue by leasing fiber to the broadband sector or by adopting an agreement 
+with a telecom operator to get passive revenue. Exploring the use of excess fiber should be based on a 
+whole-of-government approach that considers both energy and digital service targets. Joint public deploy-
+ment hence hinges on coordination between the energy and digital sector, including cross-sector sharing 
+of information on expansion plans and data sharing.
+ 
+38  A4AI. 2021. Sustainable, Universal Access to the internet
+Case 12: Kenya, Greening digital policies 
+The Kenyan National ICT Policy envisions ICT as a tool for adaptation, monitoring, and mitigation. It 
+states that the government will “promote the use of ICT to mitigate the impact of climate change and 
+broaden the use of technologies for natural disaster and emergency monitoring, prevention, mitiga-
+tion and response.”a This message is repeated in the National Adaptation Plan, which cites the need 
+to climate-proof physical ICT infrastructure among its priority actions. Recognizing the environmental 
+repercussions of the telecom sector, the ICT Policy also states the intention to “ensure that ICT players 
+and consumers minimize the effect of infrastructure, appliances, machines, devices and tools on the 
+environment.” Kenya’s Digital Economy Blueprint also emphasizes the need to reduce e-waste and 
+increase ICT equipment efficiency.
+b  Ministry of Information, Communications and Technology, Kenya. 2019. National Information, Communications and Tech-
+nology (ICT) Policy
+ENABLING  
+ENVIRONMENT
+===== PDFPAGE 29 =====
+25
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Case 13: Mozambique, Infrastructure sharinga 
+In Mozambique, a legacy of operators investing in proprietary network deployments still prevents 
+efficient infrastructure sharing and open access wholesale, despite recent regulations. In addition, 
+the state-owned power utility, Electricidade de Moçambique (EDM), has nationwide power transmis-
+sion networks with spare fiber-optic capacity that could carry commercial data traffic and reduce 
+trenches to extend the backbone across the country. The World Bank-financed project Sustainable 
+Access to Energy and Broadband in Rural Mozambique (ProEnergia+) supports the government in its 
+efforts to increase infra-sharing within the sector, as well as between the telecom and energy sectors. 
+Key initiatives include: 1) Advisory services for EDM to better manage and commercialize its fiber-op-
+tic network on an open access and wholesale basis, 2) Technical assistance for development of an 
+enabling environment that encourages telecom operators to share existing infrastructure, such as 
+cell towers and fiber-optic networks, and offers incentives for private sector investment in shared 
+infrastructure, 3) Integrated infrastructure mapping, feasibility studies, and consultations, followed 
+by pilot projects to facilitate telecom and energy sector collaboration on co-location of infrastructure. 
+These initiatives should reduce the need to duplicate infrastructure, cutting both CapEx and OpEx, 
+while reducing the energy required to power these facilities and the carbon footprint associated with 
+building and maintaining telecom networks.
+a  https://projects.worldbank.org/en/projects-operations/project-detail/P165453
+Case 14: Colombia, Infrastructure sharinga 
+In 2020, the Communications Regulation Commission enacted Resolution 5890, which reduces the 
+fees that telecom operators are charged for accessing shared infrastructure provided by the public 
+electric utility. This measure is designed to incentivize telecom operators to expand their networks 
+into rural areas.
+a  https://a4ai.org/research/good-practices/encouraging-shared-infrastructure/
+Case 15: Sweden, Dark fibera 
+When pursuing strategies to support broadband, governments and local authorities may consider 
+the role municipal networks can play. Stockholm has leveraged the city’s dark fiber network to sup-
+port smart transport and building solutions, as well as reuse of waste energy. Stockholm did this by 
+operating a neutral passive fiber network as a utility to benefit the city, its businesses, and workers. 
+Service and application providers have used the neutral dark fiber infrastructure for innovations in 
+data warehousing and monitoring of air and water pollution, smart buildings, e-health services, and 
+other areas. 
+a  2020. WIK Consult. Neutral fibre and the European Green Deal
+ENABLING  
+ENVIRONMENT
+===== PDFPAGE 30 =====
+26
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Open networks
+Governments can prioritize open policy, procurement, and licensing principles. Traditional RAN 
+solutions generally require telecommunications operators to work with single suppliers across an entire 
+mobile site, while open architecture promotes horizontal interoperability and allows multiple vendors. 
+Open architectures make it easier to mix and match vendors, share network infrastructure, and avoid 
+redundant equipment due to vendor lock-ins and other incompatibility issues. 39
+E-waste
+Governments play a crucial role in addressing increasing e-waste from telecom equipment and 
+solar products. To address these difficulties, governments must understand the e-waste challenges spe-
+cific to telecom networks and implement regulatory policies for electronic waste stewardship. ITU has 
+published extensive country guidance material on good practices for e-waste policy frameworks spanning 
+planning, implementation, and monitoring. This effort also includes establishing public e-waste manage-
+ment facilities or supporting private sector-led e-waste management services, as well as credible IT asset 
+resellers. Governments can also promote circularity in product design and incentivize use of refurbished 
+equipment to reduce e-waste.40 
+Green policies for Universal Service and Access Funds 
+Many countries deploy Universal Service and Access Funds (USAFs) to finance network expansion 
+in areas not commercially viable for operators. Given the close linkages between providing energy and 
+digital services to remote areas, attempts have been made to integrate energy requirements in USAF pol-
+icies. For example, Pakistan required USAF-funded base stations to use renewable energy, and Senegal 
+required the energy sector to contribute to its USAF. 41 In areas where lack of power compromises delivery 
+of meaningful connectivity, governments can consider expanding the USAF’s remit to support electricity 
+provision. Zambia, for example, allowed use of USAFs to power renewable energy projects to enable joint 
+service delivery. 42
+39  Analysys Mason. 2024. Open Network Index: evaluating operators’ progress and attitudes to ‘openness’ across core, RAN and 
+edge
+40 ITU. na. E-waste Policies and Regulatory Frameworks. https://www.itu.int/en/ITU-D/Climate-Change/Pages/ewaste/Ewaste_Poli-
+cies_and_Regulatory_Frameworks.aspx
+41  Oghia, Michael. 2023. Filling the Gap Between Energy and Internet Access: The case for action by Universal Service and Access 
+Funds. Note: The report references an ITU report from 2013 with the mentioned country examples. There is a need to collect more 
+recent data to assess experiences with USAF and energy linkages. See ITU. 2013. Universal Service Funds and GSMA. 2013. Universal 
+Service Fund Study
+42  Oghia, Michael. 2023. Filling the Gap Between Energy and Internet Access: The case for action by Universal Service and Access 
+Funds. Note: The report references an ITU report from 2013 with the mentioned country examples. There is a need to collect more 
+recent data to assess experiences with USAF and energy linkages. See ITU. 2013. Universal Service Funds and GSMA. 2013. Universal 
+Service Fund Study
+FURTHER RESOURCES 
+• ITU-T Recommendations on e-waste 
+• Global E-waste Monitor 2024 
+ENABLING  
+ENVIRONMENT
+===== PDFPAGE 31 =====
+27
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Energy policies 
+Increasing renewable energy to the grid is the most direct way for governments to enable a green 
+digital transformation. This is possible in some countries through the national grid. Governments can 
+promote the use of renewable energy by enabling PPAs with utilities or IPPs, or by allowing operators that 
+invest in renewable energy generation to feed surplus energy into the grid through wheeling and feed-in 
+tariffs. 
+Enabling power “wheeling” is crucial to promote PPAs and use of renewable energy. Wheeling refers 
+to the delivery of electric power to a remote end user using the national grid. Several countries do not 
+allow IPPs to leverage the national grid to deliver electricity, limiting how operators can procure energy 
+from alternate renewable sources. Lack of wheeling and the complexities involved with on-site renewable 
+energy generation perpetuate dependence on fossil fuel-based generators in the telecom sector. 
+Supporting net metering can promote adoption of renewable energy. Net metering allows operators 
+to offset energy consumption by generating renewable energy on-site, with excess energy being fed back 
+into the grid for corresponding credits. Net metering policies incentivize investments in renewable energy 
+and promote energy self-sufficiency. (For other energy-related levers, see the following section on Taxation, 
+incentives, and financing.)
+Case 16: Jordan, Wheeling schemesa 
+Jordan’s Electricity Regulations Commission introduced a wheeling regime that allows large enter-
+prises to generate electricity for their own use through renewable energy sources. The ICT sector 
+played a role in this process, subsequently investing in solar farms to offset high energy costs. Orange, 
+a large telecom operator, has invested deeply in solar energy, leveraging the new wheeling regime. 
+Orange has a wheeling agreement with Kawar Energy using three solar farms, which in 2020 provided 
+over 60 percent of the company’s energy needs, reducing carbon emissions by 50 percent.
+a  GSMA. 2019. Case study on Orange Jordan
+Case 17: Madagascar, Renewable energy for cell sitesa 
+The World Bank is helping Madagascar move towards more sustainable energy practices in the tele-
+com sector. The Digital and Energy Connectivity for Inclusion in Madagascar (DECIM) project includes 
+measures to ensure the use of renewable energy solutions to power digital infrastructure. This 
+involves developing business models for renewable energy investments and advising on policy 
+frameworks to encourage deployment in the telecom sector.
+a  Conversations with the World Bank MDAP team
+ENABLING  
+ENVIRONMENT
+===== PDFPAGE 32 =====
+28
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Standards, regulation, and guidelines 
+Standards and regulation 
+Standards and regulation can help relevant parties understand how to develop green telecom 
+projects. Standards can, for example, help governments define rules for telecom network construction 
+and management. As in Uganda, governments can set minimum requirements for green telecom net-
+works, which allows the sector to demonstrate adherence to good practices and ensures comparability 
+and consistency. 
+Spectrum management can play a role in energy conservation. Radio frequencies are a limited natural 
+resource. How this resource is managed affects both network deployment and operations in the mobile 
+industry. Only a certain amount of data can be transmitted per unit of radio frequency over a given time. 
+As the availability of radio frequencies increases, so too does the maximum data throughput per base 
+station. If spectrum is limited, operators require more base stations to serve the same amount of traffic, 
+increasing the footprint in terms of equipment, construction, and transport.
+Spectrum fragmentation reduces efficiency. Fragmentation refers to the assignment of narrow and 
+scattered spectrum bands. Fragmented spectrum forces network operators to rely on carrier aggregation, 
+which uses up some of the bandwidth to transmit data, and ultimately reduces network throughput and 
+increases the number of base stations required for the same level of service.43
+The spectrum band in which a network operates can affect energy efficiency. GSMA data indicates 
+the energy efficiency of a network can be affected by the band in which it operates. However, there are 
+other differences between higher and lower spectrum bands. Low- and high-band spectrum are therefore 
+not direct substitutes but rather complementary resources that will need to be used together.44 Access to 
+ample, connected spectrum is favorable for green telecom service delivery; however, public choices on 
+how to assign spectrum hinges on many factors beyond the scope of this report, which should be taken 
+into consideration. In any case, governments should consider measures to expand institutional capacity of 
+telecom regulators to manage new spectrum bands and promote reuse of underutilized bands. 
+43  GSMA. 2023. Spectrum: the climate connection
+44  GSMA. 2023. Spectrum: the climate connection
+Case 18: Uganda, Green telecom standardsa 
+The Uganda Communications Commission contributes to development of international standards 
+through groups such as the ITU-T Study group 5 on green telecom (Environment, EMF, and Circular 
+Economy), and through formulation of national guidelines and methodologies guided by existing 
+standards. The commission has identified several relevant standards for telecom operators in 
+Uganda, including ITU standards on circular economy, e-waste management, and methodologies for 
+assessing the environmental impact and GHG emission trajectory for the ICT sector. Uganda will 
+apply these standards based on robust consultations with other national stakeholders, including the 
+Uganda Revenue Authority, Uganda National Bureau of Standards, national telecom operators, and 
+local academia, communities, and governments.
+a  Information from interview with UCC. December 2023
+ENABLING  
+ENVIRONMENT
+===== PDFPAGE 33 =====
+29
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Guidelines
+Guidelines and voluntary schemes can help inspire operators, define good practices, and support 
+implementation through step-by-step instructions. Development of these supporting instruments 
+should be tailored to solve country-specific challenges and barriers to green telecom development. 
+Taxation, incentives, and financing 
+Taxation and incentives 
+Limited capital to invest in renewable energy and energy efficiency are among the obstacles to 
+promoting green digital infrastructure development. In addition, customs and taxes sometimes 
+impede operators from importing and deploying renewable energy equipment to power their networks. 
+In background interviews for this report, several operators mentioned that it is easier to buy diesel-pow-
+ered generators than solar-powered generators in many markets due to import duties and regulatory 
+barriers. 
+Governments may explore financial and fiscal incentives to address these barriers. These include 
+measures such as lowering import duties and providing financial incentives for adoption of energy efficient 
+equipment. For example, South Africa provided tax rebates for investments in solar energy systems.
+Case 19: European Commission, Green telecom Code of 
+Conducta 
+The European Commission has developed indicators for measuring the environmental footprint of 
+electronic communications networks. The indicators are based on research examining the sustain-
+ability of fixed and wireless telecom networks in terms of environmental and climate impacts and 
+energy consumption. This work will also lead to the preparation of a Code of Conduct for the telecom 
+sector by 2025, similar to the Code of Conduct already established for data centers.
+a   EU JRC. 2023. Identifying common indicators for measuring the environmental footprint of electronic communications 
+networks (ECNs) for the provision of electronic communications services (ECSs)
+Case 20: South Africa, Tax incentives for solara 
+South Africa implemented new, short-term tax incentives in 2023 to promote solar energy use. As 
+part of the program, businesses (including telecom operators) will be able to reduce their taxable 
+income by 125 percent of the cost of an investment in renewables. There will be no threshold on the 
+size of the projects that qualify, and the incentive will be available for two years to stimulate 
+investment.
+a   CleanTechnica. 2023. South Africa Introduces Solar Panel Tax Incentives For Homes, Adds New Incentives For Businesses to 
+Adopt Renewable 
+ENABLING  
+ENVIRONMENT
+===== PDFPAGE 34 =====
+30
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Financing 
+Although countries are investing in telecom and the digital economy, a financing gap for greening 
+efforts persists. Capital investments in green solutions can come at a premium that is not always offset 
+by lower operating costs. Effective financing mechanisms are important to ensure greener telecom does 
+not come at the expense of digital inclusion. Globally, and especially in developing countries, there is a 
+need to de-risk and lower financing costs related to the introduction of new, sustainable solutions and 
+incentivizing greener investments. Governments and development financing institutions should consider 
+financing models and incentives that factor in the costs and expertise needed to build and operate green 
+telecom networks. IFC’s Sustainability Linked Financing provides a helpful example of how to support 
+operators using renewable energy. 
+Skills, innovation, and measurement 
+Skills
+Highly technical skills are needed to design and operate energy efficient telecom networks. Demand 
+for skilled staff outweighs supply worldwide. Including green modules in engineering and other relevant 
+curricula is an important first step, but wider investments are needed to build technical expertise among 
+private and public practitioners in areas such as climate resilience and energy efficiency. By implementing 
+sustainable standardized designs, telecom operators can also streamline the construction and deployment 
+process, reducing the need for highly specialized skills and labor.
+Innovation
+Global innovations need to be adapted to suit the specific needs of low- and middle-income coun-
+tries and support development of local solutions. These include advanced cooling technologies and the 
+use of AI to optimize networks. This will require the support of local and global innovation ecosystems. 
+Policy makers should encourage innovative, affordable technologies suitable for their regions. Global ini-
+tiatives and alliances are useful starting points for inspiration and potential collaboration on innovation.
+Case 21: IFC, Sustainable financing for green telecoma 
+IFC is developing new investment models to drive the energy transition. Sustainability-linked finance 
+refers to a series of financing instruments that incentivize companies, including those within the 
+telecom sector, to pursue ambitious climate goals. IFC recently invested US$99 million in a sustain-
+ability-linked bond issued by Polsat, Poland’s largest media and telecom operator. The investment 
+will support the company’s shift to renewable power, with the goal of sourcing 30 percent of its 
+energy from renewable sources by 2026. IFC also provided a US$70 million financing package for 
+communication and renewable energy infrastructure in the Philippines. In addition to securing better 
+coverage and optimal allocation of high-speed mobile networks, the investment will lead to signifi-
+cant GHG savings.
+a  Sofrecom. Na. Digital and Decarbonation: Towards a winning duo
+ENABLING  
+ENVIRONMENT
+===== PDFPAGE 35 =====
+31
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+In some cases, such as Finland, innovative solutions require a cross-sector approach and support 
+from national utilities.
+Measurement 
+Some efforts are underway to standardize sector-specific methodologies and reporting frame-
+works. Access to country data on energy usage and emissions is important for governments to make 
+informed policy decisions on energy supply, set realistic emission reduction targets, and monitor progress. 
+Collaboration across government entities, such as ICT and energy sector regulators and environmental 
+agencies, can maximize synergies to collect ICT emissions data and manage energy resource 
+sustainability.45
+45  The ITU is currently working on the development of a database on energy consumption and GHG emissions from the ICT sector. A 
+first draft of the methodology is being developed by ITU-T Study Group 5.
+     Global initiatives and alliances for innovation
+• ITU, with the World Bank and other partners, has launched the Green Digital Action initiative to 
+convene partners around green digital sustainability efforts. 
+• The Global e-Sustainability Initiative (GeSI) is a global multi-stakeholder organization promoting 
+ICT sustainability. Their members include 40 of the world’s leading ICT companies and global 
+businesses as well as UN bodies and other international stakeholders.
+• The Sustainable Digital Infrastructure Alliance (SDIA) brings together stakeholders from the ICT 
+sector, government, and civil society to promote sustainable practices in digital infrastructure, 
+including telecom networks.
+• RE100 is the global corporate renewable energy initiative bringing together hundreds of busi-
+nesses, including telecom operators, committed to 100 percent renewable electricity.
+Case 22: Finland, Energy storage for mobile networksa 
+Finnish company Elisa has developed a business case for making its mobile network part of the 
+national virtual power plant (VPP) infrastructure. A VPP is a cloud-based power plant that helps bal-
+ance supply and demand of intermittent renewable energy sources. It works by aggregating power 
+from distributed and fluctuating sources—such as wind, solar or hydro—and stores it in batteries to 
+release when energy production dips or demand rises. Mobile operators can leverage the distributed 
+network of power batteries to back up their base stations since most regulators require RANs to 
+maintain backup power. Elisa’s AI-driven distributed energy storage is reducing costs. One of the 
+main financial benefits of the system is its facilitation of network “load-balancing,” optimizing energy 
+consumption by buying electricity at night when it is cheaper and using it during peak times when 
+prices are higher. Elisa is also reducing electricity bills for Finnish consumers. Since mobile operators 
+are heavy users of electricity, a large national operator making intelligent use of energy storage 
+during peak times reduces costs for everyone while saving grid capacity. The open structure of the 
+Finnish electricity market helped facilitate Elisa’s ability to develop this innovative model. 
+a  TMforum. 2023. Elisa turns RAN assets into virtual power plant
+ENABLING  
+ENVIRONMENT
+===== PDFPAGE 36 =====
+32
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+France is the only country with a regulator that compiles telecom sector emissions and energy use 
+data.46 This contrasts with other key economic sectors, such as energy, where governments are mandated 
+to submit national GHG inventories, including assessments of both emissions and emissions reductions, 
+to international bodies such as the United Nations Framework Convention on Climate Change (UNFCCC).47 
+46  Interview with ARCEP. 2024
+47  ITU and World Bank. 2023. Measuring the Emissions and Energy Footprint of the ICT Sector 
+Case 23: France, Monitoring digital emissionsa 
+In 2022, France’s electronic communications regulator—the Regulatory Authority for Electronic 
+Communications, Postal Affairs and Print Media Distribution (ARCEP)—became the first in the world 
+to publish climate and energy data for the telecom sector. A key finding is that French mobile net-
+works use twice the energy of fixed networks, and copper networks use four times more than 
+fiber-optic. ARCEP published its second report covering climate and energy use among the country’s 
+four telecom operators in 2023. The data showed that GHG emissions increased 5.4 percent from 
+2017 to 2021, while energy consumption grew 26 percent. The data is expected to help identify 
+greening measures and drive national policy making to promote sustainable ICT practices. 
+a  World Bank. 2023. Measuring the Emissions and Energy Footprint of the ICT Sector
+FURTHER RESOURCES 
+This report summarizes methods for collecting digital sector data and examples of how countries are 
+doing this. ITU and World Bank. 2023. Measuring the Emissions and Energy Footprint of the ICT Sector: 
+Implications for Climate Action.
+ENABLING  
+ENVIRONMENT
+===== PDFPAGE 37 =====
+33
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+Include energy and climate considerations in digital transformation policies and practices. This 
+guide shows the close linkages between digital inclusion and energy access. Digital strategies should factor 
+energy access into efforts to expand digital infrastructure and other enablers. Strategies can, for example, 
+highlight current and projected energy demand and approaches to power the sector. This includes working 
+across government to enhance data sharing between energy and digital ministries and institutions to 
+inform joint and separate planning efforts. Equally, national broadband strategies, and associated pro-
+curements, can define requirements for energy efficiency and use of renewable energy in public digital 
+investments. 
+Focus on last mile service delivery to decrease the carbon footprint of telecom infrastructure. 
+Telecom networks are responsible for one-third of emissions from the digital sector. The bulk of emissions 
+happen during the operational phase at the point of last-mile service delivery. As this guide shows, initial 
+design choices are critical to set boundaries for the operational footprint of the network. Topology optimi-
+zation during the network routing phase may, for example, drive efficiency gains. Governments can make 
+relevant geospatial data available and include good practices in licensing guidelines to inform optimization. 
+This guide includes other levers that may drive operational efficiency, ranging from sleep modes to infra-
+structure sharing. As shown in the previous chapter, governments can shape these levers and nurture 
+green practices in many ways. 
+Support the transition to renewable energy. Shifting to renewable energy is the single most effective 
+measure to reduce the telecom sector’s carbon footprint. With increasing energy prices and advancements 
+in renewable energy solutions, the business case for renewable energy is improving for off-grid or bad-grid 
+areas. In addition, many operators have set ambitious climate targets and are willing partners for energy 
+transition plans. Governments can support deployment of renewables by prioritizing and implementing 
+renewable energy policies, such as wheeling policies, as well as specific policy enablers for the digital sec-
+tors. More can also be done to develop, learn from, and scale business models to tackle last mile connec-
+tivity and renewable energy access. This includes raising awareness of both operators and energy service 
+providers on business model synergies, creating opportunities for regional matchmaking between opera-
+tors and energy service providers, and when necessary, considering how subsidy and incentive schemes 
+for last mile service delivery can support joint business models.
+Balance tradeoffs while considering local contexts. Opportunities to green telecom networks are con-
+text specific. Weather zones, technology availability on the market, and many other factors influence what 
+is feasible and desirable in a given country or region. Public and private practitioners need to consider 
+their local context and balance a range of tradeoffs when making decisions. Examples of these tradeoffs 
+include: 
+Recommendations
+This guide lays out why green telecom networks are necessary and presents 
+good practices to consider for telecom network planning, procurement, and 
+implementation. The recommendations outline policy interventions to underpin 
+these efforts.
+CONCLUSION
+===== PDFPAGE 38 =====
+34
+Green Telecommunications  
+A Practitioner’s Guide 
+SECTOR CONTEXT
+GREEN 
+PROCUREMENT
+GREENING  
+TELECOM
+CONCLUSION
+ENABLING  
+ENVIRONMENT
+• Cost, performance, and sustainability: This guide shows the complex relationship between key 
+parameters. Energy efficient equipment might not be the most expensive and can also drive perfor-
+mance gains. Annex B includes a high-level assessment of energy efficiency measures and their relative 
+climate and cost impacts. 
+• OpEx versus CapEx: Energy efficient equipment may save energy and costs over time but require 
+higher upfront investment. This calls for consideration of lifecycle costs in tenders and planning.
+• Material versus energy footprint: Refurbished equipment can lower the material footprint but be 
+less energy efficient. As in Egypt, governments can support secondary markets and promote partner-
+ships to help stakeholders navigate choices. 
+• Durability versus performance: Advanced, bespoke solutions can optimize energy consumption, 
+while off-the-shelf technologies are typically easier to repair, replace, and combine. While the best 
+solution in a given situation will differ, governments are encouraged to think ahead and consider 
+repairability and upgrades. 
+Combine “carrots” and “sticks” to drive change. To a large extent, the private sector is well-equipped to 
+evaluate tradeoffs. Energy, for instance, is a cost driver, and using more efficient equipment is prudent if 
+the price point is reasonable. However, moving from incremental to transformational changes in the sector 
+may not happen on its own. Governments play an important role in shaping the sector through partner-
+ships, incentives, legislation, and regulation. National standards or licensing requirements can set the bar 
+for public expectations, while PPPs and tailored financial products can help reduce the green premium by, 
+for example, de-risking use of novel energy efficient technologies. 
+Enhance the knowledge base to help countries manage the energy demands and climate impacts 
+of the digital sector. Most countries do not collect data on energy consumption from the digital sector, 
+which makes it difficult to design targeted measures to address energy use and emissions. Governments 
+are encouraged to start collecting this data, similar to the approach for many other sectors.48 In addition, 
+more research is needed to qualify green choices and develop guidance and regulation. This includes 
+better understanding the net lifecycle effects of different universal broadband strategies, network gener-
+ations, and satellite connectivity versus terrestrial options. International organizations, as well as global 
+and regional standards bodies, play an important role in defining good practices and standards. While the 
+European Union (EU) is developing guidance for the telecom sector, most other regions lack locally relevant 
+standards. Governments can and should influence these bodies to ensure standards are implementable 
+and reflect local needs. 
+48  See here for inspiration on approaches: ITU and World Bank. 2023. Measuring the Emissions and Energy Footprint of the ICT 
+Sector
+===== PDFPAGE 39 =====
+35
+Green Telecommunications  
+A Practitioner’s Guide 
+Annex A: Examples of energy 
+efficiency measures 
+Energy efficiency is a key operational concern for operators due to the cost and scarcity of energy. 
+There are three broad categories of energy efficiency measures that can be implemented in fixed and 
+wireless networks to reduce energy consumption and improve network efficiency. 
+• Energy efficient hardware design and deployment: Refers to building or upgrading legacy equip-
+ment with energy efficient hardware. Activities can include use of energy efficient processors and 
+hardware components, deployment of energy efficient radio frequency components, and advanced 
+modulation techniques for efficient data transmission.
+• Sustainable cooling and thermal management: Refers to actions to reduce cooling needs or reduc-
+ing the energy consumption of cooling solutions used. Measures include 5G liquid cooling systems, 
+geo-cooling, and climate airflow optimization.
+• Efficient network optimization: Refers to design and use of virtual solutions that manage and opti-
+mize network usage while reducing the energy required. Measures include smart network manage-
+ment, virtualization, and topology optimization.
+Each of these measures is detailed further below.
+Energy efficient hardware design and deployment
+Networks depend on hardware and devices to manage operations that consume energy but do not 
+directly support managing network traffic. Such hardware ranges from network switches and cables to 
+generators (to ensure continual power supply), batteries (in areas leveraging solar or renewable energy 
+sources), LED lamps, and a great deal more. Ensuring these devices are energy efficient reduces the overall 
+emissions of the network, while promoting reliability and cost savings for the operators. 
+Efficient hardware design and deployment solutions include:
+• Replacing legacy direct current (DC) equipment that does not meet energy efficiency standards 
+with more energy efficient alternatives. DC equipment, operating on continuous electrical flow, 
+includes various devices like power supplies, converters, and electronic components. Replacing out-
+dated components enhances overall energy efficiency, reduces power consumption, and aligns with 
+contemporary energy efficiency standards.
+• Replacing legacy network equipment, such as obsolete routers and switches, that are part of 
+the telecommunications network and add significantly to emissions. This measure improves 
+operational efficiency while offering new and advanced features. Additionally, it is important to 
+emphasize that locally sourcing equipment is crucial to avoid additional and unnecessary costs in 
+replacement tasks, thus achieving an effective transition towards sustainable infrastructure.
+• Use of LED lamps atop telecom towers. LED lamps require 75 percent49 less electricity to produce 
+the same amount of light as an incandescent lamp, thus are nearly 80 percent more energy efficient 
+49  DEWEsoft. 2023. LED Testing - Efficiency and Power Quality Analysis Note: Other studies have found energy savings near 80 per-
+cent due to the use of LED lamps (See: https://nabaliaenergia.com/blog/por-que-utilizar-luces-led-para-consumir-menos-energia/)
+===== PDFPAGE 40 =====
+36
+Green Telecommunications  
+A Practitioner’s Guide 
+than other lighting alternatives. This is a simple and quick initiative, but its effect on global energy 
+consumption of telecom towers is limited.
+Nevertheless, it is essential to consider potential challenges in obtaining fuels like natural gas or 
+hydrogen. This could present logistical and infrastructure hurdles, potentially impeding effective imple-
+mentation of these solutions. Additionally, hydrogen generators are still in an early development stage 
+and, therefore, costs tend to be higher than other technologies.
+• Replace lead batteries with lithium-based energy storage. Lithium batteries are preferred for their 
+better performance, extended lifespan, and higher energy density compared to lead batteries. 
+Additionally, they demonstrate lower energy consumption and increased efficiency compared to lead 
+batteries, promoting greener and more sustainable energy storage.
+However, it is crucial to note that the recycling process of lithium batteries presents challenges. 
+These batteries contain potentially harmful materials, underscoring the importance of responsible dis-
+posal and recycling practices to minimize environmental harm.
+Table A1: Summary of energy efficiency measures for hardware design and deployment
+FIRST MILE MIDDLE MILE LAST MILE STEPS TO ENHANCE  ENERGY EFFICIENCY COST CLIMATE  BENEFIT
+Replace legacy DC equipment M M
+Replace legacy network equipment H M
+Use LED lamps
+ L
+ L
+Replace diesel generators with natural gas/
+green hydrogen H M
+Replace lead batteries with lithium M
+ L
+Note: A check in the first three columns indicates relevance of an EE measure for that mile of the telecom value chain. 
+Symbols and colors in the table if the costs and climate benefits are either high (H /pink), medium (M/yellow), or low (L/green)
+Sustainable cooling and thermal management
+Cooling is required primarily in the first and last miles in telecom networks. Within the first mile, 
+cooling is required at satellite gateways and cable landing stations. At the last mile, cooling is required at 
+end-user equipment, telecommunications towers, and telecom equipment shelters, which are specially 
+designed structures that house critical telecommunication equipment and infrastructure. Within the mid-
+dle mile, cooling is required at switching stations, regional data centers, mobile networks base stations 
+and strategic distributed points of presence within the network infrastructure that serve as connection 
+points between the first and last mile networks. Many developing countries are in climate zones with high 
+temperature and humidity, such as humid subtropical and monsoon regions, which requires extra cooling 
+that increases energy requirements.
+Most current cooling and thermal management systems utilize traditional, inefficient air-based 
+cooling solutions. These contribute to high operational costs and GHG emissions, making them one of 
+the less energy efficient solutions available. Sustainable cooling and thermal management measures refer 
+to actions oriented towards reducing cooling needs or reducing the energy consumption of cooling solu-
+tions used. Cooling solutions for telecom networks include:
+===== PDFPAGE 41 =====
+37
+Green Telecommunications  
+A Practitioner’s Guide 
+• Liquid cooling systems: Innovative cooling technologies such as liquid cooling systems use less 
+energy than air-based cooling, representing the cutting edge in cooling solutions.50 However, they 
+require additional support in terms of wastewater management. 
+• Geothermal cooling: Leverage topology to implement geothermal cooling systems,51 which utilize 
+underground heat sinks to manage thermal needs. Considerations for geothermal cooling include: 
+  Assessing subsurface conditions to avoid potential issues such as ground shifting or instability, 
+which could decrease the effectiveness and safety of the geothermal cooling system.
+  Geothermal cooling often involves the circulation of water, and it is crucial to ensure a sustainable 
+and reliable water supply without adverse environmental impacts.
+• Climate airflow optimization: This refers to maximizing natural air circulation and minimizing air 
+obstructions. This involves designing the layout of infrastructure to facilitate efficient flow of natural 
+air circulation, reducing reliance on energy-intensive mechanical cooling systems, and enhancing 
+cooling efficiency. Simultaneously, minimizing air obstructions entails identifying and mitigating fac-
+tors such as obstacles or improper equipment placement that could impede smooth airflow. It is 
+important to ensure that the airflow at equipment level is not in opposition to others.52
+In regions with high pollution levels, natural airflow optimization may expose equipment to dust 
+and contamination, potentially affecting long-term equipment performance. Regular maintenance 
+and air quality monitoring are required to manage the risk and ensure optimal performance.
+• Free-cooling equipment: This refers to leveraging ambient environmental conditions, such as low 
+external temperatures or favorable climate conditions, to cool data centers or telecom equipment 
+without the need for mechanical refrigeration.53 This approach typically involves using outside air or 
+other natural cooling methods to dissipate heat generated by the equipment, reducing reliance on 
+traditional, energy-intensive cooling systems.
+However, these methods are highly dependent on the local weather. In regions with extreme climates, 
+such as extremely hot or humid regions, there may be periods when ambient air is not cold enough to 
+provide efficient cooling. Backup systems or supplementary cooling methods may be necessary to ensure 
+consistent performance during adverse weather conditions.
+Table A2: Examples of energy efficiency measures for sustainable cooling
+FIRST MILE MIDDLE MILE LAST MILE STEPS TO ENHANCE ENERGY EFFICIENCY COST CLIMATE  BENEFIT
+Geothermal cooling M
+ L
+Liquid cooling system H H
+Climate airflow optimization
+ L M
+Free cooling equipment M H
+Note: A check in the first three columns indicates relevance of an EE measure for that mile of the telecom value chain. 
+Symbols and colors in the table if the costs and climate benefits are either high (H /pink), medium (M/yellow), or low (L/green)
+50  ZTE. 2022. ZTE helps Ningxia Cable TV Network build high-quality 5G transport network
+51  Zurmuhl et. Al. 2018. Hybrid Geothermal Heat Pumps for Cooling Telecommunications Data Centers
+52  ETSI TR 102 489 Environmental Engineering (EE). European telecommunications standard for equipment practice; Thermal Man-
+agement Guidance for equipment and its deployment 
+53  Orange. 2023. From free cooling to iquid cooling and heat reuse
+===== PDFPAGE 42 =====
+38
+Green Telecommunications  
+A Practitioner’s Guide 
+Efficient network optimization
+Telecom networks require software and hardware solutions to manage and allocate traffic and 
+scarce data bandwidths while balancing reliability and consumer experience. Currently, most tech-
+nologies manage networks using traditional routing algorithms. However, they are less energy efficient 
+per unit of data transferred compared to new advanced ML-based optimization algorithms. Excessive use 
+of energy to manage networks also increases operating costs and carbon emissions from the networks. 
+Efficient network optimization solutions refer to actions that enhance network performance, 
+speed, and quality while reducing energy consumed. These measures include monitoring network 
+traffic and tuning network parameters. When monitoring traffic, operators can use software or hardware 
+to collect and analyze data such as bandwidth usage, packet loss, or latency. This can help identify and 
+troubleshoot issues, as well as optimize capacity and allocation of energy resources. Similarly, tuning 
+parameters with software or commands can help improve throughput, efficiency, and reliability, while 
+reducing energy consumption.
+Network optimization solutions for telecom networks include:
+• Smart network management: This refers to implementing intelligent systems that optimize network 
+operations. These systems use advanced algorithms and analytics to dynamically allocate resources, 
+identify issues, and adapt to changing conditions. For example, a “smart” network analyzes traffic 
+patterns in real-time, allowing for efficient load balancing and proactive problem resolution. This 
+proactive and data-driven approach enhances network performance, responsiveness, and overall 
+reliability.54
+• Network function virtualization (NFV)55: This refers to measures that restructure networks by 
+replacing dedicated hardware with software on standard servers. Functions like firewalls and load 
+balancing become virtualized, boosting flexibility and scalability. This approach optimizes resource 
+utilization, as functions can adapt dynamically to network demands. NFV enhances efficiency by reduc-
+ing dependency on physical devices, promoting a more agile and cost-effective network 
+infrastructure.
+Implementation of both smart network management and NFV may be affected by their technological 
+complexity as they require deep integration with existing infrastructures and adoption of advanced 
+technologies.
+• Topology optimization: This refers to strategically configuring network layout and connections to 
+improve energy efficiency. This approach optimizes component arrangement, reduces latency, and 
+improves data transfer speeds. In a well-optimized topology, data travels through direct and efficient 
+paths, minimizing delays. Proactively structuring network topology ensures optimal performance and 
+resource utilization, contributing to a more responsive and reliable network.
+These measures are usually applied in greenfield projects due to the ease of deploying an optimized 
+topology on a new network compared to already operational infrastructure.
+• Sleep mode management: This refers to measures that idle or “sleep” core network nodes or base 
+stations based on traffic, reducing energy consumption of the network. Sleep windows can be increased 
+for energy saving purposes and decreased to reduce response delay.56
+54  Elmirghani, Klein & Hinton. 2018. GreenTouch GreenMeter Core Network Energy Efficiency Improvement Measures and Optimiza-
+tion
+55  Z. Xu, X. Zhang, S. Yu and J. Zhang. 2018. Energy-Efficient Virtual Network Function Placement in Telecom Networks
+56  Nokia. na. Nokia and Orange announce extreme deep sleep energy power saving mode
+===== PDFPAGE 43 =====
+39
+Green Telecommunications  
+A Practitioner’s Guide 
+Table A3: Summary of energy efficiency measures for network optimization
+FIRST MILE MIDDLE MILE LAST MILE STEPS TO ENHANCE ENERGY EFFICIENCY COST CLIMATE  BENEFIT
+Smart network management M H
+Network function virtualization H H
+Topology optimization
+ L H
+Sleep mode management
+ L M
+Note: A check in the first three columns indicates relevance of an EE measure for that mile of the telecom value chain. 
+Symbols and colors in the table if the costs and climate benefits are either high (H /pink), medium (M/yellow), or low (L/green)
+===== PDFPAGE 44 =====
+40
+Green Telecommunications  
+A Practitioner’s Guide 
+Annex B: Supporting material 
+Figure B1: GSMA sustainability KPI for the mobile industry
+INDICATOR CLASSIFICATION
+Energy consumption Must Have
+Energy efficiency Must Have
+Use of renewable energy (rate) Must Have
+GHG scope 1, 2, 3 emissions Must Have
+E-waste production Must Have
+Distribution or utilization of recycled/ refurbished/ reused products Must Have
+Recycled/refurbished/ reused components (also the excavate mass) used in products Should Have
+Recyclability Should Have
+Reparability Should Have
+Expected lifetime Should Have
+Raw materials depletion (mineral) Should Have
+Water usage/ consumption Should Have
+Waste heat recovery/ reuse Nice To Have
+Land use Nice To Have
+Eco toxicity (including incidence on biodiversity, water pollution, etc.) Nice To Have
+Human toxicity (including air pollution) Nice To Have
+Eutrophication (terrestrial, freshwater, marine) Nice To Have
+===== PDFPAGE 45 =====

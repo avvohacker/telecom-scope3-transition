@@ -1,0 +1,6 @@
+faq double|double count
+faq avoided|avoided emissions
+faq upstream|upstream and downstream
+sup57 cat3 head|Category 3:
+sup57 cat11 head|Category 11:
+ngmn cooling only|cooling

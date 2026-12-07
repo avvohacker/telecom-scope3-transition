@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <style>
+        body {
+            font-family: "Arial";
+        }
+    </style>
+    <script type="text/javascript">
+    window.awsWafCookieDomainList = [];
+    window.gokuProps = {
+"key":"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg96AGFNbyjpVLUsccdEoURUqOnAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMD5GNfeWiKi0NxmawAgEQgDulSdsNP7rEtlLv3PomCRZOmndBk1FYOhd8ObYVm18X/3j9VbQkK3LlZC8nP5V1cIZLjfGWJmtJR77QHA==",
+          "iv":"D57XRAAJCQAA0wbC",
+          "context":"90Cg05P5UzTthyIdL11HGk3AqjnjMTPWs6k+Z5h1iWFfQ2NnND2I9E6o8HMl3yTqhpkBtK3LV8rB83rFfRuuSSIEISes4fRE9+4f8J41Am7Tl3qjDGfTfWxogOv0JHqe6cBornkYapiR6MWC5OTi9sLQrZudNDoFgMt1JAucJNE7ZhACv3baXwOVloLjH4pmx2IuDGfyEmYA1qTQT1gELwcD0tedP7GrbnI6CdGvRs5BeFiUjnHruzeyDtup6isQKq3ejLccRV3Wh9LX1xkKcmYp5QNGX9hH5V91HqGO4KzUJe3RHGM2ciObEvxjc1RIx9m/hrl10rEcovWTKDONdHkf4V8SPBi24HPvfWfGaUXDN6s/sm+jzO0eXJKyNSpZ4nZUHEG187TXE9t689WYmR7RBQyozIWP2A=="
+};
+    </script>
+    <script src="https://3e3378af7cd0.299dfecb.us-east-1.token.awswaf.com/3e3378af7cd0/b8f8ae018166/c9ffa032f402/challenge.js"></script>
+</head>
+<body>
+    <div id="challenge-container"></div>
+    <script type="text/javascript">
+        AwsWafIntegration.saveReferrer();
+        AwsWafIntegration.checkForceRefresh().then((forceRefresh) => {
+            if (forceRefresh) {
+                AwsWafIntegration.forceRefreshToken().then(() => {
+                    window.location.reload(true);
+                });
+            } else {
+                AwsWafIntegration.getToken().then(() => {
+                    window.location.reload(true);
+                });
+            }
+        });
+    </script>
+    <noscript>
+        <h1>JavaScript is disabled</h1>
+        In order to continue, we need to verify that you're not a robot.
+        This requires JavaScript. Enable JavaScript and then reload the page.
+    </noscript>
+</body>
+</html>

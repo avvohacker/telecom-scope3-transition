@@ -1,0 +1,22 @@
+sbti v2 five|5%
+sbti v2 category|Category
+sbti v2 scope2|scope 2
+sbti v2 nearterm|near-term targets
+sbti v2 intensity|intensity
+ghgp s2 quality|Scope 2 Quality Criteria
+ghgp s2 eight word|eight
+itu sup57 priorit|priorit
+eco 74|74%
+eco 19|19%
+oecd 57|57%
+unctad 80|80 per cent
+itu l1024 160|160 Mt|80 to 160
+itu ewaste 81|81 countries
+connect 80|80% of a telecoms operator|80-90%
+worldbank refurbished|refurbished network equipment
+ckh control|operational control
+ifrs 14a|14\(a\)\(iv\)
+itu l1480 second|second order effect
+desnz natural gas|0.1823|natural gas
+desnz diesel|2.5835|Diesel
+desnz car|0.1659|Average car

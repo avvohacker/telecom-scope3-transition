@@ -1,0 +1,21 @@
+ghgp 15 categories|15 distinct categories
+ghgp table 5.4|Table 5.4
+ghgp mutually exclusive|mutually exclusive
+ghgp cat2 depreciation|depreciat
+ghgp year of acquisition|year of acquisition
+ghgp table 7.6|Table 7.6
+ghgp box 7.2|Box 7.2
+ghgp cat11 direct|direct use-phase emissions
+ghgp cat11 minimum|Category 11: Use of sold products
+ghgp cat8 minimum|Category 8: Upstream leased assets
+ghgp cat2 minimum|Category 2: Capital goods
+ghgp relevance criteria|size, influence, risk
+ghgp report by category|report scope 3 emissions by scope 3 category
+ghgp primary secondary share|percentage of emissions calculated using primary
+ghgp consolidation disclose|consolidation approach
+sbti 40 percent|40% or more of total
+sbti 67 percent|67% of scope 3
+sbti 90 percent|90% of scope 3
+sbti 4.2|4.2%
+sbti 2015 base|no earlier than 2015
+sbti 5-10|5-10 years

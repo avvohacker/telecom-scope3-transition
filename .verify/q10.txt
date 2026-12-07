@@ -1,0 +1,10 @@
+sup57 fuel|Upstream fuel
+sup57 sold|Use of sold products
+sup57 cat12|Category 12
+sup57 eol|End-of-life treatment
+ngmn 40|40%
+ngmn air|air condition
+ngmn thermal|thermal
+ngmn energy share|energy use
+pcaf dq|data quality
+pcaf score|Score 1

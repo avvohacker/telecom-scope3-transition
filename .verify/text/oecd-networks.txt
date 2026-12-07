@@ -1,0 +1,2918 @@
+
+===== PDFPAGE 1 =====
+OECD DIGITAL ECONOMY 
+PAPERS
+February 2025  No. 372
+THE ENVIRONMENTAL 
+SUSTAINABILITY OF 
+COMMUNICATION 
+NETWORKS
+===== PDFPAGE 2 =====
+2  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+ 
+Foreword 
+This report was prepared by the Working Party on Connectivity Services and Infrastructures (WPCSI). It 
+discusses the alignment of digital and green transitions, focussing on the environmental sustainability of 
+communication networks and highlighting the need to minimise their environmental footprint while 
+leveraging their potential to reduce environmental impacts in other sectors. 
+This report was drafted by Robert Dawson, Alexia González Fanfalone, and Hokuto Nakagawa of the 
+OECD Secretariat. It benefitted from contributions of the OECD Secretariat and WPCSI delegates 
+regarding their country experiences. The report was prepared under the supervision of 
+Alexia González Fanfalone. 
+This report was approved and declassified by the Digital Policy Committee (DPC) on 21 November 2024 
+and prepared for publication by the OECD Secretariat. 
+ 
+Note to Delegations:  
+This document is also available on O.N.E Members & Partners under the reference code:  
+DSTI/CDEP/CISP(2023)7/FINAL 
+ 
+This document, as well as any data and map included herein, are without prejudice to the status of or 
+sovereignty over any territory, to the delimitation of international frontiers and boundaries and to the name 
+of any territory, city or area.  
+ 
+The statistical data for Israel are supplied by and under the responsibility of the relevant Israeli authorities. 
+The use of such data by the OECD is without prejudice to the status of the Golan Heights, East Jerusalem 
+and Israeli settlements in the West Bank under the terms of international law. 
+ 
+© OECD 2025  
+ 
+ 
+ 
+ Attribution 4.0 International (CC BY 4.0) 
+
+===== PDFPAGE 3 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  3 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+This work is made available under the Creative Commons Attribution 4.0 International licence. By using 
+this work, you accept to be bound by the terms of this licence 
+(https://creativecommons.org/licenses/by/4.0/). 
+Attribution – you must cite the work. 
+Translations – you must cite the original work, identify changes to the original and add the following text: 
+In the event of any discrepancy between the original work and the translation, only the text of original work 
+should be considered valid. 
+Adaptations – you must cite the original work and add the following text: This is an adaptation of an 
+original work by the OECD. The opinions expressed and arguments employed in this adaptation should 
+not be reported as representing the official views of the OECD or of its Member countries. 
+Third-party material – the licence does not apply to third-party material in the work. If using such material, 
+you are responsible for obtaining permission from the third party and for any claims of infringement. 
+You must not use the OECD logo, visual identity or cover image without express permission or suggest 
+the OECD endorses your use of the work. 
+Any dispute arising under this licence shall be settled by arbitration in accordance with the Permanent 
+Court of Arbitration (PCA) Arbitration Rules 2012. The seat of arbitration shall be Paris (France). The 
+number of arbitrators shall be one. 
+ 
+ 
+ 
+===== PDFPAGE 4 =====
+4  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+Executive summary  
+Aligning the digital and green transitions requires an understanding of how digital technologies 
+and their underlying infrastructure affect the environment. The idea that the transition to a green and 
+digital future must go hand in hand is a central part of the international policy agenda. Aligning digital 
+transformation with environmental sustainability goals means minimising the environmental footprint of 
+digital technologies and fostering their potential to enable the mitigation of environmental impacts in other 
+sectors. Broadband connectivity, as a foundational pillar of digital transformation, is at the heart of the twin 
+transitions. This report assesses the positive and negative environmental effects of communication 
+networks. These include both the enabling effects of connectivity to reduce the negative environmental 
+impacts in other sectors, as well as the environmental footprint of communication networks.  
+Countries and sector stakeholders are taking measures to minimise the negative direct effects of 
+communication networks on the environment. The direct environmental footprint of connectivity 
+depends on how networks are rolled out, operated and decommissioned. Regulators and different 
+stakeholders in the connectivity ecosystem have joined forces to address the environmental sustainability 
+of connectivity. These actions include adopting new technologies in networks, such as artificial intelligence 
+(AI), fostering the transition to “future-proof” broadband networks (e.g. fibre or next generation wireless 
+networks), reducing electronic waste and commitments to reach environmental sustainability goals.  
+Connectivity can have indirect positive effects on the environment by reducing the multifactorial 
+environmental footprint in other sectors, such as energy, transport and agriculture. For example, the use 
+of connected digital technologies, including Internet of Things (IoT)  and AI systems, can have a positive 
+impact on the environment through a wide range of applications, including smart electrical grids, fleet 
+automation, precision agriculture, predictive maintenance, connected forests or traffic management 
+systems that reduce transport congestion in smart cities, among others. 
+To assess and further improve the environmental sustainability of communication networks, 
+harmonised methodologies to measure the environmental impact of digital technologies and 
+communication infrastructures are needed. Several frameworks currently exist to assess the 
+environmental impacts of information communication technologies (ICTs), such as the life cycle 
+assessment (LCA) and the Greenhouse Gas (GHG) emissions Protocol. However, measurement 
+standards focused on the impacts of ICTs on the environment are yet to be widely implemented in a 
+harmonised manner. Some recent studies assessing the impact of digital technologies on the environment 
+focus on the importance of certain indicators such as energy and GHG emissions, as well as other 
+environmental indicators related to recycling/reuse, e-waste and water consumption. They have also 
+emphasised a circular economy perspective (i.e. production and consumption models that focus on reusing, 
+repairing, refurbishing and recycling existing materials and products for as long as possible). To inform 
+policymakers and formulate evidence-based policies, it is key to harmonise methodologies that measure 
+the environmental effects of digital technologies and their enabling infrastructure. 
+Communication regulators can play a role in fostering the environmental sustainability of networks 
+either directly or through a whole-of-government approach. While more than half of OECD 
+communication regulators reported partial or full responsibilities on environmental sustainability of 
+===== PDFPAGE 5 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  5 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+networks in 2023, many do not have a direct mandate. Further, while it is relatively common to have the 
+authority to integrate some environmental aspects into a portion of their work, communication regulators 
+with environmental sustainability woven into their fundamental objectives are few. On the one hand, the 
+lack of a clear mandate could have implications for the ability of regulators to effectively assess and 
+implement measures to improve the environmental sustainability of communication networks. On the other 
+hand, some regulators are increasingly being asked by sector stakeholders to include environmental 
+sustainability considerations in their decision-making, for example in spectrum management. Governments 
+and legislators should consider how to achieve an appropriate balance in the institutional framework to 
+pursue national policy objectives. For communication regulators, adding policy considerations to their 
+purview comes with increased complexity and a corresponding need to ensure sufficient capacity and the 
+right skills within the regulator. As regulators increasingly consider issues that implicate environmental 
+sustainability, they may find that these issues raise potential trade-offs with other policy objectives, such 
+as network resilience or competition. Given the importance of assessing the environmental impacts of 
+digital technologies and their underlying infrastructure, regulators should collect data to inform their 
+decision-making. To do so, depending on the institutional framework of the country, they may need 
+additional authority and capacity to collect and analyse such data. 
+===== PDFPAGE 6 =====
+6  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+Table of contents 
+Foreword 2 
+Executive summary 4 
+Environmental sustainability of communication networks 8 
+Introduction: The role of connectivity in the digital and green transitions 8 
+Section 1: Towards environmental sustainability: Minimising the environmental footprint of 
+connectivity and leveraging its enabling effects 9 
+Measures taken by OECD countries to minimise the negative environmental impact of 
+communication networks and devices 10 
+Enabling effects of connectivity to meet climate goals 18 
+Section 2: Measuring the environmental impact of connectivity 20 
+General approaches to assessing impact of ICTs 20 
+Measurement frameworks to assess the environmental impact of ICTs on the environment 22 
+Public sector initiatives to gauge the environmental impact of digital technologies and 
+communication infrastructure 24 
+Private sector’s initiatives on environmental impact assessment 27 
+Section 3: Aligning green and digital policies: The role of connectivity 29 
+Regulators with direct mandate on environmental issues 29 
+Adopting sectoral environmental sustainability action from a whole-of-government approach 31 
+Spectrum management increasingly includes environmental policy considerations 33 
+Going forward: Challenges for communication regulators in their journey to reach 
+environmental sustainability goals 34 
+Conclusion 36 
+References 38 
+ 
+FIGURES 
+Figure 1. Digital technologies and their underlying infrastructure can have direct, enabling, and systemic 
+effects on the environment, with positive and negative impacts 9 
+Figure 2. Communication networks and devices have their own environmental footprint throughout their life 
+cycle 10 
+Figure 3. Boundaries in environmental impact assessment of ICTs 21 
+Figure 4. Result of the European Commission's survey and ranking on sustainability indicators for measuring 
+the environmental footprint of communication networks 27 
+ 
+===== PDFPAGE 7 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  7 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+TABLES 
+Table 1. Data collection of environmental indicators by communication regulators in OECD countries 25 
+ 
+Table A.1. Measurement frameworks exist to quantify the environmental impacts of ICT sector 53 
+ 
+BOXES 
+Box 1. Communication operators are setting targets and making progress to achieve net zero by 2050, or 
+even sooner 14 
+Box 2. Actions by tower companies to reduce GHG emissions 15 
+Box 3. IoT applications for smart cities to reduce road transport congestion and pollution 19 
+Box 4. Arcep’s initiatives regarding environmental impact assessment of digital technologies 24 
+Box 5. BEREC’s survey on environmental assessment indicators collected by ICT companies 28 
+ 
+ 
+ 
+===== PDFPAGE 8 =====
+8  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+Introduction: The role of connectivity in the digital and green transitions 
+Environmental sustainability is a top policy priority globally with many countries viewing climate change as 
+a fundamental and existential challenge to tackle. The idea that the transition to a green and digital future 
+must go hand in hand, commonly referred to as the “twin transitions”, is a central part of the international 
+policy agenda. Connectivity, as a foundational pillar of digital transformation, is at the heart of the twin 
+transitions. 
+International agreement on the importance of environmental protection and sustainability has long existed 
+and has specified that the responsibility is inclusive of all industries, including the ICT1 sector.2 This sector, 
+which includes digital technologies and their enabling infrastructure, has a growing impact on the 
+environment. 
+Ensuring that digital transformation is aligned with efforts to minimise the environmental impact of digital 
+technologies is at the core of country policies seeking to promote an environmentally sustainable future. 
+Such policies help not only to align digital transformation with environmental sustainability targets, but also 
+to increase the benefits from their application across sectors (OECD, 2024[1]). 
+OECD Member countries have recognised the importance of fostering the environmental sustainability of 
+connectivity, notably through the 2021 OECD Council Recommendation on Broadband Connectivity 
+(OECD, 2021[2]).3 Analysing and addressing the environmental sustainability of communication networks 
+includes understanding how they affect the environment, how connectivity can help other sectors reduce 
+their carbon footprint (i.e. enabling effects) and what actions can be taken by all stakeholders involved to 
+reach environmental sustainability goals in a systemic way. 
+Leveraging broadband connectivity to achieve environmental sustainability goals presents both challenges 
+and opportunities. Some questions that may arise include the following. What measures are currently taken 
+by countries to minimise the effect of communication networks on the environment? What measures are 
+countries taking to foster connectivity solutions across sectors to mitigate environmental impacts? How 
+can methodologies to measure the impact of connectivity on the environment be harmonised? What are 
+the main policy considerations for a coherent approach to digital and green transitions from the viewpoint 
+of the communication sector?  
+This report aims to shed light on these questions to support countries in their journey towards green and 
+digital transitions. Section 1 presents an overview of the measures to minimise the negative impact of 
+communication networks and devices on the environment, as well as a summary of the enabling effects of 
+connectivity. Section 2 focuses on measurement frameworks of the environmental impact of ICTs and 
+connectivity. Section 3 highlights the role of communication regulators in aligning green and digital policies. 
+Environmental sustainability of 
+communication networks 
+===== PDFPAGE 9 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  9 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+Section 1: Towards environmental sustainability: Minimising the environmental 
+footprint of connectivity and leveraging its enabling effects  
+The OECD pioneered work more than a decade ago on the intersection between digital and environmental 
+policies, notably through the 2010 OECD Council Recommendation on Information Communication 
+Technologies and the Environment (OECD, 2010[3]; Mickoleit, 2010[4]). It highlights the importance of 
+examining the direct effects of ICTs, the enabling effects of ICT applications in other sectors, and the 
+systemic effects that are changes to social and cultural behaviour through the use of ICTs (Figure 1). The 
+recommendation also encourages the development of comparable indicators assessing the impacts, as 
+well the adoption of “life cycle perspectives”.4 Furthermore, the 2021 OECD Council Recommendation on 
+Broadband Connectivity calls on countries to minimise the negative environmental impacts of 
+communication networks by fostering smart and sustainable networks and devices, and by encouraging 
+operators to periodically report on their environmental impacts and on the positive environmental effects 
+of connectivity (OECD, 2021[2]).5 
+Figure 1. Digital technologies and their underlying infrastructure can have direct, enabling, and 
+systemic effects on the environment, with positive and negative impacts 
+   
+Note: Examples given are for illustrative purposes and not exhaustive. This figure informed OECD work on the “Review of Relevance of the 
+OECD Recommendation on ICTs and the Environment,”  and Chapter 3 of the Digital Economy Outlook 2024 Volume 2 on “Digital technologies 
+and the environment” (OECD, 2024[1]; OECD, 2024[5]). 
+Source: OECD adapted from Figure 3.1 of the Digital Economy Outlook Volume 2 (OECD, 2024[1]) and based on OECD (2011[6]) OECD Guide 
+to Measuring the Information Society 2011, https://doi.org/10.1787/9789264113541-en; OECD (2022[7]) “Measuring the environmental impacts 
+of artificial intelligence compute and applications: The AI footprint”, OECD Digital Economy Papers, https://doi.org/10.1787/7babf571-en; Hilty 
+and Aebischer (2014[8]), “ICT for Sustainability: An Emerging Research Field”, in Advances in Intelligent Systems and Computing, ICT 
+Innovations for Sustainability, https://doi.org/10.1007/978-3-319-09228-7_1; European Commission (2023[9]), ICT task force study – Final report, 
+https://data.europa.eu/doi/10.2760/486253; IEA (2023[10]), Energy Technology Perspectives, https://www.iea.org/reports/energy-technology-
+perspectives-2023; Kaacket al. (2022[11]), “Aligning artificial intelligence with climate change mitigation”, Nature Climate Change, 
+https://doi.org/10.1038/s41558-022-01377-7.  
+The environmental sustainability of networks relates to how networks are rolled out, operated and 
+decommissioned (Figure 2), as well as the effects of connectivity enabling telework, smart devices and 
+other behavioural changes that may affect the environmental footprint in other sectors. For example, digital 
+technologies can help to manage energy systems and achieve emissions cuts needed to meet climate 
+targets, while on the other hand they can accelerate emission intensive activities through rebound effects 
+(OECD, 2024[1]).  
+
+===== PDFPAGE 10 =====
+10  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+Environmental considerations extend beyond a focus on GHG emissions and include assessing, for 
+example, the impact of the raw materials used in the production and operation of network devices and 
+equipment and impacts on water and biodiversity. This concept is referred to in this report as “multifactorial 
+environmental impacts”. 
+The direct environmental impacts of network rollout and operation depend on: 1) the type and amount of 
+infrastructure and equipment (e.g. ducts, cables, switches, base stations, modems and satellites) deployed 
+and shared, and their energy consumption; 2) the energy efficiency and pollution of the technologies used 
+to deploy and to run networks when providing in- and outdoor or space-based connectivity; and 3) the use 
+of other digital technologies, such as AI, to enhance energy management of networks. The end-of-life of 
+communication networks and devices, i.e. the way legacy infrastructure is decommissioned and the waste 
+of electrical and electronic equipment (WEEE, commonly referred to as e-waste) stemming from network 
+equipment and terminal devices, also has an environmental footprint (Figure 2).6  
+Figure 2. Communication networks and devices have their own environmental footprint 
+throughout their life cycle 
+ 
+ 
+Source: OECD elaboration adapted from Figure 2 in OECD (2024[5]), “OECD Recommendation on Information and Communication Technologies 
+and the Environment: review of relevance”. 
+This section presents an overview of the measures taken by OECD Member countries to minimise the 
+negative impact of communication networks and devices on the environment, examples of enabling effects 
+of connectivity across other sectors, as well as actions taken by communication service providers and 
+other stakeholders towards environmental sustainability goals. 
+Measures taken by OECD countries to minimise the negative environmental impact of 
+communication networks and devices  
+At a broader level, countries increasingly view fostering digital technologies and their enabling 
+infrastructure as a key component to reach policy objectives of the green transition. For example, the 
+European Commission regards digital technologies as the cornerstone of the European Green Deal to 
+make the European Union climate neutral by 2050, counting on AI and IoT to enable the green transition 
+in agriculture, buildings and construction, electricity systems, energy-intensive industries, and transport 
+Production & transportation: 
+Network equipment & terminal 
+devices
+• Toxicity/pollution from mining 
+and  transport (e.g. GHG 
+emissions, water pollution, 
+wildlife disruption);
+• Extraction of rare earth metals;
+• Energy, water, and land use.
+ Operating communication networks 
+consumes energy and resources
+• Toxicity/pollution (e.g. GHG emissions, 
+water pollution, wildlife disruption); 
+• Energy, water, and land use.
+• Environmental footprint depends on:
+o Use of digital technologies, e.g. AI, 
+to optimise network performance 
+and increase energy efficiency.
+Operation & maintenance 
+of networks
+• Energy, water, and land use for recycling 
+and end-of-life processing;
+• Earth, air and water pollution from e-
+waste.
+• Environmental footprint depends on:
+o Extending life, re-use/re-purposing, 
+and recycling of e-waste.
+End-of- Life: 
+Decommissioning of networks and 
+disposal/recycling of devices
+Network deployment
+Where and how networks are 
+deployed and choice of access 
+technologies
+• Digging and trenching and resource 
+consumption (energy, water, and land 
+use).
+• Environmental footprint depends on: 
+o Type of Infrastructure deployed and 
+shared and their energy use.
+o Energy efficiency of access 
+technologies employed.
+
+===== PDFPAGE 11 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  11 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+and mobility (Muench et al., 2022[12]). In November 2023, Korea established a plan to promote carbon 
+neutrality through digital transformation, including by fostering the adoption of digital technologies to reduce 
+emissions in carbon-intensive industries, promoting energy efficiency in digital technologies (e.g. 5G and 
+6G equipment) and establishing a pan-ministerial body to develop consistent policies and a data collection 
+and sharing platform (Presidential Commission on Carbon Neutrality and Green Growth, 2023[13]). In the 
+United States, the 2022 Inflation Reduction Act (IRA), along with the Infrastructure Investment and Jobs 
+Act (IIJA) of 2021, and the “CHIPS and Science Act” of 2022, jointly allocated USD 2 trillion in public funds 
+to connectivity, digital technologies and climate change-related initiatives (White House, 2022[14]; Cox, 
+2022[15]). 
+Concerning the communication sector, environmentally responsible objectives and practices for 
+communication networks include: 
+• reduction of energy consumption of network operations by adopting more efficient equipment and 
+adjusting radio-power to demand, 
+• usage of renewable energy sources through procurement or self-production, 
+• reduction of pollution through corporate and maintenance activities, 
+• management of non-ionising radiation and other possible environmental hazards of networks, 
+• adoption of environmentally responsible policies for network, cell tower and data centre 
+construction, such as land use policies, 
+• management of e-waste of electronic equipment and terminals by adopting proper recycling and 
+safe disposal practices, 
+• creation of more sustainable products, by using a minimum of hazardous materials, privileging the 
+use of recycled materials and producing recyclable materials, allowing for longer useful lives rather 
+than planned obsolescence and using renewable energy for manufacturing, and 
+• research of unintended impacts and rebound effects, development of mitigation techniques and 
+avoiding overconsumption (i.e. “sufficiency”7) (OECD, 2022[16]; OECD, 2024[1]). 
+Infrastructure sharing may also increase the sustainability of communication networks, and as such, 
+wholesale-only infrastructure companies and tower companies may become increasingly relevant. 
+Moreover, regulators may be adding environmental policy objectives to their assessments in the 
+competitive reviews of radio access network (RAN) sharing agreements, as was done in Latvia, or may 
+actively promote infrastructure sharing for its environmental benefits, as in Slovenia. 
+In recent years, different actors in the communication sector and value chain, including operators and 
+communication regulators, have joined forces to address the environmental sustainability of 
+communication networks based on multistakeholder cooperation. These actions are implementing some 
+of the practices above, including the adoption of new technologies, upgrading to “future-proof” broadband 
+networks (e.g. fibre or next generation wireless networks) with sustainability considerations in mind, 
+reducing e-waste and prolonging the lifespan of devices. Additionally, some industry stakeholders are 
+committing to reach environmental sustainability goals. 
+Adoption and diffusion of technologies to mitigate the impact of broadband connectivity on 
+the environment 
+The adoption of new technologies may help mitigate some environmental effects of communication 
+networks. In the context of increasing demand for connectivity, efficiency (including cost savings) and 
+innovations are two technical directions for the development of sustainable, modern, software-driven, 
+automated and intelligent broadband networks, which will help to overcome challenges operators currently 
+face. 
+===== PDFPAGE 12 =====
+12  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+According to the GSM Association (GSMA), energy consumption of networks represents 20-40% of 
+operators’ network operational expenditures (OPEX), with the RAN representing the vast share of energy 
+use in mobile networks (GSMA, 2019[17]). Based on a GSMA survey conducted in 2023, the RAN 
+constituted around three-quarters of energy consumed of mobile networks. The network core and owned 
+data centres represented 19% of energy use, and other operations represented 5% (GSMA, 2024[18]). The 
+International Energy Agency (IEA) has found that, despite rapidly growing demand for data and digital 
+services – in the order of 600% growth globally from 2015 to 2022 – data transmission network energy use 
+has risen an estimated range of 18 to 64% (IEA, 2024[19]). 
+Equipment vendors and operators are finding new ways of making networks more energy efficient without 
+impacting network performance with the use of AI and machine learning (ML). For example, the use of AI 
+in wireless networks, enabling massive multiple-input and multiple-output (MIMO) sleeping mode, may 
+optimise energy consumption of networks (OECD, 2022[16]). The network equipment vendor Ericsson 
+highlights that energy consumption of the RAN can account for about 80-85% of overall energy 
+consumption of wireless networks, and claims that their AI-enabled RAN solution can attain 10-12% energy 
+savings for operators (Ericsson, 2023[20]). In February 2024, Nokia and Orange announced a partnership 
+that leverages software in Nokia’s radio units to optimise energy consumption of radio access networks 
+with AI and ML through a power saving mode called “extreme deep sleep” (Nokia, 2024[21]). 
+Elisa, the Finnish operator, developed a ML solution called Intelligent Energy Saver to reduce the energy 
+consumption of the RAN, generating OPEX savings of up to 14% without reducing network quality (Elisa 
+Automate, 2020[22]). The same company commissioned a liquid-cooled 5G station developed by Nokia, in 
+which waste heat produced by the base station can be redirected to heat water in the facilities, reducing 
+energy consumption by 30% and CO2 emissions by 80% (Elisa, 2020[23]). In February 2024, Nokia and 
+Intel announced a collaboration to achieve greater energy efficiency improvements in 5G networks by 
+using advanced semiconductors and power management software from Intel for Nokia’s cloud-native 5G 
+Core solutions (Nokia, 2024[24]). 
+When not connected to an electricity grid – whether in remote regions without grids, for resilience 
+considerations or in locations with unreliable energy grids as may occur in emerging economies – mobile 
+base stations are often powered by on-site fuel-powered generators (i.e. diesel or other) that produce 
+significant GHG emissions. While eventual connection to an electricity grid with cleaner power may be the 
+ideal solution, operators are leveraging emissions-free on-site power generation technologies, where 
+feasible, to mitigate negative effects. The largest mobile operators in the Republic of Türkiye (hereafter 
+"Türkiye"), for example, are investing in solar energy to displace more carbon-emitting power sources.8 
+Where there is adequate sun, solar panel solutions can synergistically increase resiliency to power grid 
+outages and reduce emissions with renewable energy. 
+Deutsche Telekom is also testing deployments of mobile base-stations based on hydrogen fuel with zero-
+emissions (SFC Energy, 2023[25]). In one case, Deutsche Telekom ran a mobile base station continuously 
+for 14 days to provide coverage to a festival, displacing the use of a diesel-generator to provide power 
+(TelecomTalk, 2023[26]). 
+When assessing future developments, the increased openness and virtualisation of networks could be 
+considered. For example, the technological standards of next generation wireless networks may bring 
+important energy efficiency gains. At the same time, the next evolution of networks may also garner more 
+“data intensive” applications with their own environmental footprint, a rebound effect. In a 2022 study, 
+Arcep, the French communication regulator, found that the energy efficiency gains achieved from 5G 
+deployment will begin in 2023 and materialise by 2028 in the most densely populated areas but will be far 
+more modest in more sparsely populated areas (Arcep, 2022[27]).9 In Portugal, the government plans to 
+develop initiatives to promote energy efficiency and environmental sustainability in the installation of 5G 
+systems as part of its 5G strategy (OECD, 2022[16]). Current discussions around the development of 6G 
+===== PDFPAGE 13 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  13 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+networks are considering environmental sustainability as a key feature with some stakeholders even calling 
+this network generation the “green G” (OECD, 2024[28]). 
+Transition to future-proof networks to reach environmental goals 
+The transition to fibre is being promoted and hailed not only because of the “future-proof” aspects of 
+symmetrical broadband speeds and the scalability of networks, but also for environmental sustainability 
+considerations. Several reports suggest that FTTH technology is more energy efficient than traditional 
+copper connections (OECD, 2022[16]). 
+Communication operators across Europe have categorised fibre rollout as part of their environmental 
+sustainability agenda and leveraged “green” funds for such deployments. For example, in 2019, Telefónica 
+issued its first green bond (EUR 1 billion over 5 years) to upgrade its network to fibre together with the use 
+of renewable energy and other energy efficiency initiatives. The company claimed that it was 85% more 
+energy efficient than the copper network and that the use of fibre in its place had already reduced power 
+consumption by 208 gigawatts hour (GWh) in three years, equivalent to 56 500 tons of CO2 (Telefónica, 
+2019[29]). In 2021, Telefónica issued its first “sustainable perpetual hybrid” bond amounting to EUR 1 billion 
+(USD 1.183 billion)10 to finance environmental projects in Brazil, Germany and Spain, focusing on the 
+transformation of copper networks to more reliable and energy-efficient fibre (Telefónica, 2021[30]). At the 
+end of 2023, Telefónica’s sustainable finance activity amounted to about EUR 18.8 billion 
+(USD 20.328 billion)11 (Telefónica, 2023[31]). In a similar way, the Swedish operator Telia used two “Green 
+Bonds” to fund fibre investments, given that the company sees fibre rollout as saving energy and enabling 
+IoT solutions that help reduce carbon emissions (Telecoms.com, 2021[32]). 
+OECD Key Partner and accession candidate Brazil introduced innovative public funding to expand 
+broadband in extremely remote areas with environmental considerations in mind. The Connected North 
+Programme, partially funded by the proceeds of the 5G spectrum auction held in 2021, aims to extend sub-
+fluvial fibre in the Amazon region, reducing the environmental impact of deploying fibre inland. The 
+programme will extend 12 000 km of sub-fluvial fibre to connect broadband in 59 municipalities (10 million 
+people) in the Amazon region. The investment includes an open consortium of operators that will ensure 
+the environmental sustainability of the project by preserving around 68 million trees compared to a 
+communication network requiring inland deployment with ducts and posts. As of mid-2024, three of eight 
+segments were complete with the remainder expected to be finalised by 2025 (Ministério das 
+Comunicações, 2024[33]). 
+The environmental impact of shutting down legacy networks 
+The environmental impact of shutting down legacy communication infrastructure is also a key aspect to 
+consider by policymakers and stakeholders in the sector. By the end of November 2023, the Global Mobile 
+Suppliers Association (GSA) identified 177 operators that have announced the forthcoming or completed 
+shutdown of their 2G and/or 3G networks (GSA, 2023[34]). Telefónica Germany reported that switching off 
+its 3G network saved 60 GWh per year (Telefónica, 2022[35]). In France, Arcep published a report in 2023 
+that assessed the net effects in terms of carbon footprint of shutting down 2G/3G networks given the need 
+to upgrade devices to work with 4G/5G networks. The study found that though the migration would cause 
+a carbon footprint from the premature replacement of terminal devices rendered obsolete by the network 
+upgrade, it would enable energy savings to offset this from the first year of implementation (Arcep, 2023[36]). 
+The shutdown of copper fixed networks after investments in newer technologies like fibre have been made 
+is also a significant opportunity to reduce energy usage. Arcep found in 2022 that copper access networks 
+consumed an average of around 35 kilowatts hour (kWh) per subscription in 2020, compared to under 
+10 kWh on fibre networks (Arcep, 2022[37]). As part of its copper shutdown plan, Telefónica indicates 
+savings of 41 GWh from the shutdown copper plants, after only 49% of the plants have closed (Telefónica, 
+2023[31]). 
+===== PDFPAGE 14 =====
+14  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+Private sector efforts to achieve net zero goals 
+In recent years, mobile industry associations and communication operators have pledged to reach net-
+zero by 2050 at the latest (Box 1). One key challenge is addressing the environmental impacts within the 
+connectivity supply chain – for example, the so-called “Scope 3” emissions (i.e. the GHG emissions 
+resulting from activities of assets not owned or controlled by the reporting entity but that the reporting entity 
+indirectly affects in its value chain). As an example of a multistakeholder effort to address the connectivity 
+sector’s supply chain, Ofcom, the United Kingdom communication regulator, alongside the consulting firm 
+Accenture, in May 2023 invited the largest communication operators in the United Kingdom to collaborate 
+to reduce GHG emissions from their supply chain. The group of companies pledged to work together to 
+build industry consensus and deliver actions. It is made clear in the statement of commitment that the 
+group is focussed on ensuring that they remain in compliance with competition law (Digital Connectivity 
+Forum, 2023[38]). The potential tension between ensuring competition and fostering coordinated 
+collaboration among competitors in the market to achieve environmental goals is one that policymakers 
+might increasingly begin to consider. 
+Box 1. Communication operators are setting targets and making progress to achieve net zero by 
+2050, or even sooner 
+Industry is aiming for net zero targets 
+The GSMA, the global mobile industry association, has collected and published information in a series 
+of annual reports called “Mobile Net Zero: State of the Industry on Climate Action”. The reports track 
+operators’ commitments to achieve climate targets, including near-term science-based targets (SBTs) 
+to rapidly reduce emissions and net-zero targets (i.e. to achieve climate neutrality). It also tracks 
+validated net-zero targets, which are those that have been validated by the Science Based Targets 
+initiative (SBTi), a climate action organisation. As of February 2024, 70 operators collectively 
+representing 46% of global mobile subscriptions in 2023 have committed to near-term SBTs. Of these, 
+53 operators representing 41% of total mobile subscriptions have net-zero targets. Among those with 
+net-zero targets, 16 operators representing 11% of total mobile subscriptions have these targets 
+validated by SBTi. 
+Most of the validated net-zero targets are for 2040 (eight operators), while three are for earlier. 
+Swisscom and Tele2 aim for net zero by 2035 while TDC Net aims for 2030. All the non-validated 
+targets are for 2040 or later, with a large majority aiming for net zero by 2050. GSMA estimates that 
+around three-quarters of the industry's overall emissions are value chain Scope 3 emissions. For this 
+reason, engagement with suppliers is key (GSMA, 2024[39]). 
+Who is the most ambitious? 
+TDC Net, the largest Danish communication operator, has several initiatives to achieve its ambitious 
+goal of net zero by 2030. In terms of energy, it has 10-year power purchase agreements with the Danish 
+renewable energy company, Better Energy. Through these agreements, 71% of TDC Net’s energy is 
+solar as of 2023 (TDC Net, 2024[40]). For Scope 3 emissions, it has a multifaceted approach with a 
+proactive supplier engagement programme that includes a Supplier Code of Conduct for all new 
+contracts, audits of suppliers, clear governance and responsibility for sustainability, and training for 
+procurement staff. Further, the company has a Sustainability-Linked Finance Framework where bond 
+returns are affected by the achievement of its climate objectives. As of its annual reporting for 2023 the 
+company had EUR 1.5 billion (USD 1.62 billion) in outstanding sustainability-linked bonds (TDC Net, 
+2024[40]). 
+===== PDFPAGE 15 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  15 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+In the wider connectivity ecosystem, players such as tower companies can play an important role in 
+reducing the environmental footprint of the ICT sector. These companies play a growing role in global 
+mobile networks, which includes providing power used by the hosted communication operator’s radio 
+access networks. They also allow passive infrastructure sharing of mobile sites, which may be considered 
+environmentally friendly. Tower companies are also working towards curbing their emissions with important 
+investments to achieve net-zero targets (Box 2).  
+Box 2. Actions by tower companies to reduce GHG emissions  
+A comprehensive assessment of the communication networks sector must cover the broad connectivity 
+ecosystem, which includes actors such as tower companies (OECD, 2024[43]). The GSMA’s 2024 “State 
+of the Industry on Climate Action” report notes actions taken by tower companies to reduce GHG 
+emissions (GSMA, 2024[39]). Scope 1 GHG emissions refer to direct emissions from sources that are 
+controlled or owned by the reporting entity, while Scope 2 relate to indirect emissions associated with 
+the purchase of electricity, steam, heat or cooling. 
+American Tower states that most of their direct, on-site primary power generation from diesel generators 
+takes place in India and Africa, “due to the unreliable nature of electric grids and the rural nature of sites 
+in some regions”. In 2022, American Tower’s Scope 1 and 2 GHG emissions per site were 15 tonnes 
+of carbon dioxide equivalent (tCO2e) in Africa and 9.1 tCO2e in Asia Pacific. This compares with just 
+0.1 to 0.7 tCO2e in Europe, Latin America and the United States and Canada regions (American Tower, 
+2023[44]). 
+Positive progress with regional differences as per measurements of GHG emissions using a market-
+based approach 
+GSMA’s analysis of the operational emissions disclosed and reported by the mobile industry, which 
+include those from Scope 1 and 2, shows that from 2019 to 2022 there has been overall positive 
+progress, namely a reduction of 6%, with regional variation (GSMA, 2024[39]). GHG Protocol Scope 2 
+guidance includes two methods for accounting of emissions, noting that both are useful. One is the 
+market-based approach. The other method is the location-based method, which reflects the emissions 
+intensity of grids where energy consumption occurs (Greenhouse Gas Protocol, 2015[41]).This finding 
+uses the market-based approach to measure Scope 2 emissions, which reflects the emissions intensity 
+of renewable energy in contracts for the purchase of energy by operators instead of emissions intensity 
+of grids where energy consumption occurs. Since renewable energy has a lower emissions intensity 
+than the emissions intensity of grids, which are not distributing exclusively renewable energy, reported 
+emissions tend to be lower. At the same time, companies are supporting the production of renewable 
+energy. 
+Using the market-based approach, operational emissions in Europe declined by half, in North America 
+(Canada and United States) by 30%, in Latin America by 22%, and in the Middle East and North Africa 
+by about 20%. According to the same study, emissions in Asia Pacific rose 10% (GSMA, 2024[39]). 
+Note: Mobile subscriptions figures are OECD calculation based on GSMA report and GSMA Intelligence. An exchange rate of 0.924840 
+EUR/USD for the year 2023 from OECD Data Explorer has been used for the above conversion. 
+Sources: GSMA (2024[39]), Mobile Net Zero 2024 State of the Industry on Climate Action, https://www.gsma.com/betterfuture/wp-
+content/uploads/2024/02/Mobile-Net-Zero-2024-State-of-the-Industry-on-Climate-Action.pdf; GSMA Intelligence (2024[42]), (Database) 
+https://www.gsmaintelligence.com/; TDC Net (2024[40]), We empower green digital connections Annual Report 2023, 
+https://tdcnet.com/media/goyh0bhh/tdc-net-annual-report-2023.pdf; Greenhouse Gas Protocol (2015[41]),  GHG Protocol Scope 2 Guidance,  
+https://ghgprotocol.org/sites/default/files/2023-03/Scope%202%20Guidance.pdf; ©GSMA Intelligence 2024. 
+===== PDFPAGE 16 =====
+16  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+Tower companies are engaging in efforts to address these emissions, including by connecting the 
+towers to electricity grids, using solar power generation alongside generators or employing various 
+forms of hybrid and battery systems. American Tower reports investing approximately USD 345 million 
+in GHG emissions and energy reduction initiatives in Africa since 2018, estimating that this has 
+mitigated 117 000 tons of CO2 (American Tower, 2023[44]). IHS Towers is planning a USD 214 million 
+investment between 2022-2024 on carbon reduction, while Helios Tower’s Project 100 invests 
+USD 100 million from 2022-2030 with ambition to be net zero by 2040 (IHS Towers, 2023[45]; Helios 
+Towers, 2021[46]). 
+Tower companies, such as Crown Castle, also stress that their business model is “inherently 
+sustainable” compared to single-tenant infrastructure models given fewer resources overall are required 
+to build and maintain the infrastructure (Crown Castle, 2023[47]). 
+In Norway, the tower companies together with the Norwegian Communications Authority (Nkom), have 
+established a forum to collaborate on sustainability projects. The main goal of the forum is knowledge 
+sharing regarding solutions that help reduce the environmental footprint of tower companies and 
+enhance their enabling effects.1 
+Sources: OECD (2024[43]), Financing broadband networks of the future, https://www.oecd.org/en/publications/financing-broadband-
+networks-of-the-future_eafc728b-en.html; GSMA (2024[39]) Mobile Net Zero 2024 State of the Industry on Climate Action, 
+https://www.gsma.com/betterfuture/wp-content/uploads/2024/02/Mobile-Net-Zero-2024-State-of-the-Industry-on-Climate-Action.pdf; 
+American Tower (2023[44]) Sustainability Report 2022, https://pardot.americantower.com/l/25692/2023-07-
+19/7l27l4/25692/1704409610oPhsMlfz/atc_responsibility_american_tower_2022_sustainability_report.pdf; IHS Towers (2023[45]) 2022 
+Sustainability Report, https://www.ihstowers.com/content/dam/ihs/corporate/documents/sustainability/Sustainability-reports/2022-
+Sustainability-Report.pdf; Helios Towers (2021[46]) Carbon Reduction Roadmap 2021, https://www.heliostowers.com/media/xxehvof3/ht-
+carbon-reduction-roadmap-presentation.pdf; Crown Castle (2023[47]) Environmental, Social & Governance Report 2022, 
+https://www.crowncastle.com/esg/resources/2022-environmental-social-governance-report.pdf.1 Information shared by Nkom. 
+Data centre and cloud computing operators are also players in the wider connectivity ecosystem, 
+increasingly so as the move towards virtualisation and the integration of cloud services into broadband 
+networks becomes more prevalent (OECD, 2022[16]). These players have made their own environmental 
+commitments. The hyperscale model of data centres with greater cooling and power efficiency compared 
+to smaller or simply older centres can displace less efficient processing, for example, replacing functions 
+in communication operators which have smaller scale operations (OECD, 2024[1]). The IEA expects global 
+electricity demand for data centres to increase significantly in the next decade driven in part by increased 
+use of AI. However, such projections remain highly uncertain. They depend on the “pace of deployment, 
+range of efficiency improvements” and other technological trends (IEA, 2024[48]). The growth of generative 
+AI systems and their impact on energy usage and demand for digital infrastructure such as dedicated AI 
+data centres also raise environmental sustainability questions (OECD, 2024[1]). For a broader discussion 
+of data centres and their energy and environmental impact trends, see the forthcoming chapter 3 “Digital 
+technologies and the environment” in the Digital Economy Outlook 2024, Volume 2 (OECD, 2024[1]). 
+Measures to reduce e-waste and extend the lifespan of connectivity equipment and devices 
+OECD work has highlighted the need to further explore circular economy model12 for digital transformation 
+with a particular emphasis on the whole life cycle approach to assess the environmental impact of networks 
+and devices (OECD, 2022[49]). Communication network equipment and terminal devices in their production 
+phase have important multifactorial environmental impacts (e.g. consumption of water, electricity 
+consumption, depletion of mineral and metal resources and the challenge of the future availability of scarce 
+resources, etc.). For example, the ICT sector is estimated to use over 80% of the world’s indium, gallium 
+and germanium, contributing significantly to the material resource depletion potential of these critical 
+minerals and raising questions around future sustainability (Malmodin et al., 2018[50]; OECD, 2024[1]). 
+===== PDFPAGE 17 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  17 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+End-user devices (e.g. smartphones), through their personal nature and short consumer purchase and 
+replacement cycles, have a significant environmental footprint. For example, the production and use of 
+end-user devices has been assessed in a global context to represent about 57% of the annual carbon 
+footprint of the ICT sector compared to 26% for networks and 16% data centres (Malmodin et al., 2024[51]). 
+In France, where the electricity mix is less GHG-polluting compared to the global average, a 2022 study 
+by Arcep and ADEME, the French Environment and Energy Management Agency, found that end-user 
+devices constituted about 79% of the carbon footprint of ICTs compared to 16% for data centres and 5% 
+for networks (ADEME and Arcep, 2022[52]). The production of terminal devices requires a range of critical 
+minerals, including rare earth elements (REE), which increases the importance of responsible recycling to 
+recover valuable and scarce mineral resources. GSMA analysis estimates that there are over 5 billion 
+inactive used mobile phones globally as of 2023 (GSMA, 2023[53]). A recent academic study found that on 
+average, one mobile phone is composed of 40% plastics, 35% metals and 25% ceramic, and that one 
+tonne of end-of-life mobile phones can contain up to 53 kg of copper, 141 g of gold, 270 g of silver, 10 g of 
+platinum, 18 g of palladium and 3.3 kg of rare earth elements (REEs), among other valuable metals 
+(Gómez et al., 2023[54]). 
+Past OECD work on mobile handset acquisition models underscored the need to properly reflect the 
+societal cost of extraction and waste disposal of rare earth metals used in mobile handsets (OECD, 
+2013[55]). The OECD report “Case Study on Critical Metals in Mobile Devices” provides a valuable set of 
+recommendations for the management of critical metals in mobile phones through their life cycle (OECD, 
+2012[56]). This report put forward a number of measures that decision makers should consider for achieving 
+two main goals: i) to increase collection of mobile devices, instead of generating waste, and ii) to develop 
+environmentally sound management (ESM) systems for waste in developing countries with large informal 
+sectors (OECD, 2012[56]; OECD, 2013[55]). 
+The introduction of digital product passports (DPPs) is an example of a solution that ties sustainability of 
+consumer equipment together with that of the wider communication network, and in doing so, supports the 
+reduction and management of e-waste. DPPs provide information about a product’s complete value chain, 
+increasing transparency, facilitating recycling, helping consumers to make greener choices and supporting 
+the verification of compliance with green standards (Muench et al., 2022[12]). While DPPs are most relevant 
+for end-user equipment, they may also be extended to parts of communication networks, e.g. network 
+equipment and various connected devices. DPPs make production and supply chains more traceable and 
+can facilitate the reuse and recycling of, for example, rare earth metals when network components and 
+end-user equipment are purchased and replaced. The widespread implementation of DPPs would be a 
+welcome way forward to reduce e-waste. 
+Countries are introducing measures to manage e-waste stemming from digital technologies. For example, 
+France’s Law No. 1 485 of 2021, seeks to reduce the environmental footprint of digital technology through 
+several measures including prohibiting the planned obsolescence of devices, requiring the distribution of 
+information to consumers about methods to optimise the performance of their equipment to expand its 
+lifespan and promoting annual national campaigns to return electronic equipment (République Française, 
+2021[57]; OECD, 2024[5]). In implementation of this law, Arcep and Arcom, the French Regulatory Authority 
+for Audiovisual and Digital Communications, together with ADEME, defined a general policy framework to 
+foster “green-by-design” digital services. The goal of such a framework is to ensure that digital services 
+brought to market do not contribute to end-user device obsolescence but rather extend their lifespans 
+(Arcep and Arcom, 2024[58]). 
+Companies are also making efforts to increase the longevity of end-user devices, such as smartphones. 
+For example, Google and Samsung increased the software support for smartphones (operating systems) 
+for longer periods (up to seven years), which has a strong impact on expanding the lifespan of devices 
+(Google, 2024[59]; Samsung, 2024[60]). Apple is working to increase repairability of its smartphones without 
+compromising on durability for longevity (Apple, 2024[61]). 
+===== PDFPAGE 18 =====
+18  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+Enabling effects of connectivity to meet climate goals 
+Connectivity can have positive enabling effects on the environment by reducing the multifactorial 
+environmental footprint in other sectors, such as energy, transport, manufacturing and agriculture. These 
+indirect enabling effects may outweigh their negative direct environmental impacts. Enabling effects also 
+include the role of connectivity to monitor climate and environmental goals. 
+Sectoral use cases of connectivity-enabled smart devices 
+The adoption of digital technologies, such as IoT13 combined with data analytics, the use of AI and 
+behavioural changes, can have a positive impact on the environment through a wide range of applications. 
+These include smart electrical grids, fleet automation, precision agriculture, predictive maintenance, 
+connected forests or traffic management systems that reduce transport congestion in smart cities, among 
+others. For instance, machine-to-machine (M2M) and massive machine-type communication (mMTC), a 
+subset of IoT, comprises the vast amount of sensors used in “smart” cities (e.g. electrical grids and 
+highways), in industry (e.g. sensors within manufacturing plants), as well as in the agricultural sector 
+(e.g. sensors measuring humidity levels to improve water efficiency or better predict crop yields), among 
+others (OECD, 2018[62]).  
+The energy sector is one of the key areas where communication networks can contribute to reduce the 
+environmental footprint. The combination of smart sensors and devices with AI may help in greening 
+electricity grids, by both increasing energy efficiency and reducing energy consumption through the 
+integration of variable renewables and enabling demand-response techniques, hence reducing GHG 
+emissions. Such smart grids are being fostered in many countries. For example, Germany and Ireland 
+have assigned the 400 MHz and 450 MHz spectrum frequency bands for smart electrical grids (OECD, 
+2022[49]). 
+One notable technology use case for green energy grids includes the deployment of smart meters in 
+distribution networks, which can increase service quality and enable the introduction of innovative demand-
+side response measures by allowing customers to manage their energy consumption (OECD, 2024[1]). 
+Around 1.1 billion smart meters had been installed globally at the end of 2021 – representing almost 40% 
+of all residential meters (IEA, 2023[10]). Digital remote control and advanced protection devices are also 
+capable of managing bidirectional energy flows and identifying grid faults quickly. For example, Virtual 
+Power Plants (VPPs) integrate energy supply and demand by leveraging AI and IoT sensors (Nafkha-
+Tayari et al., 2022[63]; OECD, 2024[1]). 
+As the energy sector transitions towards renewable energy, the complexity of energy network management 
+increases requirements for new monitoring and management capabilities, which can be assisted by IoT 
+and AI applications. Moreover, given the critical nature of energy grids, fibre-connected sensors may help 
+with regards to digital security, low latency and stable transmission properties. Mobile networks might also 
+be leveraged as a platform for battery energy storage solutions which can strengthen the power grid and 
+enable use of more renewable energy. In Norway, the mobile network operators and tower companies 
+have explored their potential to use base station batteries as decentralised energy storage. However, 
+challenges remain for the implementation and diffusion of these technological solutions such as the 
+development of standards and ensuring their cost effectiveness (Telenor, 2024[64]; Telia, 2024[65]). 
+Fibre-connected sensors can help optimise energy use in buildings and cities, resulting in a reduction of 
+GHG emissions. For example, in Sweden, Sisab, the entity responsible for maintaining Stockholm’s 
+schools, was able to reduce energy use by 35% between 2012 and 2019 by using “smart building” solutions 
+supported by fibre connectivity (WIK-Consult, 2020[66]). 
+Precision agriculture is another use case where connectivity-enabled IoT devices may have a positive 
+enabling environmental impact. Several studies have found that IoT modules applied to smart irrigation 
+systems, for example in the form of soil moisture sensor controllers and rain sensors, can translate into 
+===== PDFPAGE 19 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  19 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+water savings ranging from 20-92% compared to traditional irrigation techniques (Nawandar and Satpute, 
+2019[67]; Touil et al., 2022[68]). 
+Another sectoral application of smart devices is the transport sector. IoT sensors in streets (smart cities) 
+as well as connected and automated vehicles (including platooning) may help reduce road congestion, 
+and hence reduce air pollution (Box 3). 
+Box 3. IoT applications for smart cities to reduce road transport congestion and pollution 
+According to the IEA, the transport sector accounted for more than a third of CO2 emissions from end‐
+use sectors in 2022. Within transport, road transport accounted for 74% of emissions (IEA, 2023[69]). 
+Connected transport using smart city sensors designed to reduce road congestion may have important 
+environmental effects by reducing GHG emissions. Digital transformation can also provide data 
+necessary to support intermodal transport efficiencies by reducing dwell times, which can enable 
+adoption of less carbon-intensive modes of transport (OECD/ITF, 2023[70]). A reduction in pollution in 
+the transport sector by using digital technologies can have important health benefits, given that road 
+transport can be a leading cause for air pollution-related deaths in some countries (Roy and Braathen, 
+2017[71]). In 2019, the welfare cost of air pollution in the OECD represented 2.9% of the GDP of OECD 
+Member countries and 5.8% of world GDP (OECD, 2020[72]).*  
+Fully automated vehicles, also commonly referred to as “self-driving” cars or “autonomous vehicles”, 
+are a “critical” IoT application requiring low latency and high reliability of networks (OECD, 2018[62]). 
+Automated vehicles (OECD/ITF, 2015[73]) may help reduce road congestion, and hence air pollution, 
+through traffic management techniques. This is particularly important due to the contribution of road 
+congestion to GHG emissions. At the same time, fully automated vehicles (AVs) using advanced 
+wireless networks are expected to produce massive amounts of data, which has its own environmental 
+footprint. Moreover, a body of research has indicated potential rebound effects (i.e. indirect impacts 
+derived from behavioural shifts) of AVs, for example by inducing more usage and hence traffic. As such, 
+the operational efficiencies of AVs could result in an increase in overall emissions if not combined with 
+ultra-low or zero-emission transport technologies (OECD/ITF, 2023[74]; IEA, 2017[75]). 
+The logistics sector can also take advantage of techniques like truck platooning (i.e. where a truck 
+travels close enough behind another to benefit from the wind break created by the leader) or vehicle to 
+infrastructure (V2I) communication which can provide green light priority for heavy vehicles to reduce 
+carbon emissions from both fuel burn and reduced congestion (OECD, 2018[62]). For example, the 
+platooning vendor Peloton estimates two trucks save an average of 7.5% fuel usage from operating 
+safely in an aerodynamic platoon together. (Parliament of the Commonwealth of Australia, 2017[76]).  
+Note: *OECD (2020[72]), "Air quality and health: Mortality and welfare cost from exposure to air pollution (Edition 2019)", OECD Environment 
+Statistics (database), https://doi.org/10.1787/73028839-en (accessed on 16 April 2024). Welfare cost of premature deaths from exposure 
+to ambient PM2.5, GDP equivalent. Cost estimates represent only the cost of premature mortalities. They are calculated using estimates 
+of the “Value of a Statistical Life” (VSL) and the number of premature deaths attributable to each environmental risk.  
+Source: IEA (2023[69]), Tracking Clean Energy Progress 2023 – Analysis – IEA, https://www.iea.org/reports/tracking-clean-energy-
+progress-2023; OECD/ITF (2023[70]) ITF Transport Outlook 2023, https://doi.org/10.1787/b6cc9ad5-en; Roy and Braathen (2017[71]) The 
+Rising Cost of Ambient Air Pollution thus far in the 21st Century: Results from the BRIICS and the OECD Countries, 
+https://dx.doi.org/10.1787/d1b2b844-en;  OECD (2020[72]), "Air quality and health: Mortality and welfare cost from exposure to air pollution 
+(Edition 2019)", OECD Environment Statistics (database), https://doi.org/10.1787/73028839-en; OECD elaboration based on OECD 
+(2018[62]) IoT Measurement and Applications, https://doi.org/10.1787/35209dbf-en; OECD/ITF (2015[73]) Automated and Autonomous 
+Driving, https://www.itf-oecd.org/sites/default/files/docs/15cpb_autonomousdriving.pdf; OECD/ITF (2023[74]) How governments can bring 
+low-emission trucks to our roads – and fast, https://doi.org/10.1787/80680242-en; IEA (2017[75]) The Future of Trucks: Implications for 
+energy and the environment, https://iea.blob.core.windows.net/assets/a4710daf-9cd2-4bdc-b5cf-
+===== PDFPAGE 20 =====
+20  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+5141bf9020d1/TheFutureofTrucksImplicationsforEnergyandtheEnvironment.pdf; Parliament of the Commonwealth of Australia (2017[76]) 
+Social issues relating to land-based automated vehicles in Australia, 
+https://www.aph.gov.au/Parliamentary_Business/Committees/House/Former_Committees/Industry_Innovation_Science_and_Resources/
+Driverless_vehicles/Report.  
+Connectivity to monitor environmental impacts 
+Communication policy and regulation has an important role to play regarding Earth observation, which is 
+important to support climate mitigation efforts. For example, spectrum policy can enable Earth observation 
+satellites that support several use cases in agriculture, as well as disaster preparedness and weather and 
+climate monitoring. Data from such satellites is expected to play an even greater role as countries grapple 
+with the impact of climate change (OECD, 2022[49]).14 In addition, the International Telecommunication 
+Union (ITU) is currently discussing the role that “smart” submarine cables (i.e. equipped with scientific 
+sensors) could play in providing real-time data for ocean climate monitoring and disaster mitigation 
+(e.g. tsunamis) (ITU-T, 2023[77]). 
+Section 2: Measuring the environmental impact of connectivity  
+Only what can be measured can be improved. Therefore, assessing the environmental impact of 
+communication networks and services, albeit a complex task, is essential in the efforts towards the twin 
+transitions. This section provides an overview of actions taken by OECD countries to gauge the impact of 
+communication networks on the environment, including different methodologies to assess the 
+environmental impact of connectivity and ICTs more broadly. It also provides examples of private sector 
+and civil society efforts to assess the impact of communication networks and services on the environment.  
+While digital technologies can support decarbonising economies and advancing environmental 
+sustainability goals, they have their own environmental footprints along their life cycle. For example, ICTs 
+have been estimated to account for 1.5-4% of global GHG emissions (Bieser et al., 2023[78]; OECD, 
+2024[1]). A recent study estimated that they accounted for 4% of global electricity consumption and 1.4% 
+of global GHG emissions in 2020, an increase of about 5% compared to 2015 (Malmodin et al., 2024[51]). 
+Out of this total, a report commissioned by BEREC, the group of European communication regulators, 
+highlighted that communication networks account for 12-24% of ICT emissions (i.e. 0.25-1% of total global 
+GHG emissions) (WIK, 2021[79]). 
+General approaches to assessing impact of ICTs 
+There are various approaches to assessing the environmental impact of ICTs, including connectivity. One 
+of the general approaches is to focus on the effects. As noted above, the OECD Recommendation on ICTs 
+and the Environment, states that ICTs can have: i) direct effects on the environment, ii) enabling effects in 
+other sectors and iii) systemic effects changing social and cultural behaviour (OECD, 2010[3]; OECD, 
+2024[1]) (Figure 1 in Section 1). These effects are sometimes referred to as the first, second and third (or 
+higher) order effects of ICTs (ITU-T, 2023[80]; Bremer et al., 2023[81]). 
+Another key aspect of assessing environmental impact is determining the target that should be evaluated 
+and its boundaries, or the definition of what is considered “ICTs”. Regarding the scope of the "ICT sector," 
+some methodologies including ITU-T’s recommendations refer to the OECD definition (OECD, 2002[82]; 
+OECD, 2007[83]).15 Generally, evaluations can be conducted at the product level or organisational level. 
+The boundaries of evaluation vary depending on the individual methodology, but in general, the product 
+level in the ICT context often refers to end-user devices, networks, data centres and communication 
+services (Figure 3).  
+===== PDFPAGE 21 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  21 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+Figure 3. Boundaries in environmental impact assessment of ICTs 
+ 
+Note: The Digital services box is a different colour (grey) as this category is not always included in studies measuring the environmental impact 
+of ICTs. 
+Source: OECD based on the methodologies mentioned in this section. 
+Within the connectivity ecosystem, communication networks and devices include mobile wireless or fixed 
+broadband networks, including core and access components. End-user devices can include a variety of 
+devices. Computers and mobile devices are often included, however peripheral equipment, such as 
+screens, are sometimes excluded. Many measurement methods place data centres in a separate category. 
+End-to-end digital services or applications running over networks (e.g. streaming, teleconferencing 
+services, e-health applications, procurement software, supply chain management systems, Voice over IP, 
+M2M services, etc.), are also an important component of the footprint of ICTs. However, the boundary 
+between these and the use of equipment is ambiguous, and digital services are often excluded from 
+measurement methodologies. The ITU-T L.1410 standard, which classifies its assessment targets into ICT 
+goods, ICT networks and ICT services, is one of the few methodologies to assess the environmental 
+footprint of ICT products, including services, using the life cycle assessment (LCA) approach.16 The Arcep 
+and ADEME Technical expert committee on measuring the environmental impact of digital technologies 
+has highlighted the importance and challenges of setting boundaries when assessing the environmental 
+impact of ICTs at a sectoral level (Arcep/ADEME Technical Experts Committee, 2023[84]). The committee 
+has also developed guidance about the classification of IoT devices (see Box 4 further below) 
+(Arcep/ADEME Technical Experts Committee, 2024[85]). 
+When measuring the direct impacts at the product level, an evaluation that considers the product's life 
+cycle is widely acknowledged as most appropriate, and this approach is advocated by the OECD 
+Recommendation on ICTs and the Environment (OECD, 2010[3]). Life cycle assessments (LCAs) consider 
+the “life” of a product “cradle to grave”, including its distinct stages such as production, transport, operations 
+and disposal. There are internationally recognised standards for LCA, such as the International 
+Organisation for Standardization’s (ISO) 14040:2006 and ISO 14044:2006 (Benqassem et al., 2021[86]). 
+Environmental impacts for ICTs including connectivity networks derive from their “physical existence” and 
+“processes associated with its full life cycle, such as the consumption of energy and natural resources and 
+generation of waste” (ITU-T, 2023[80]). 
+An organisational-level environmental assessment framework is also an influential method for assessing 
+the environmental impact for an ICT company, such as a communication network operator. The GHG 
+Protocol is a widely used comprehensive framework for measuring GHG emissions from the perspective 
+of an organisation’s entire value chain. The GHG Protocol includes guidance for three types of emissions: 
+Scope 1, i.e. direct from sources owned or controlled by the entity; Scope 2, i.e. from purchased or 
+acquired electricity, steam, heat and cooling; and Scope 3, i.e. from the entity’s activities from sources they 
+do not own or control (Greenhouse Gas Protocol, 2004[87]). The Scope 2 guidance includes two methods 
+for accounting of emissions, noting that both are useful. The first one is a location-based method, reflecting 
+the emissions intensity of grids where energy consumption occurs. The second one is a market-based 
+method, reflecting emissions intensity of contracts for the purchase and sale of energy (Greenhouse Gas 
+Protocol, 2015[41]). 
+End-user devices Networks Data centres Digital services
+• Computers
+• Mobile devices
+• Customer premises 
+equipment (CPE)
+• IoT devices
+• Peripheral equipment
+• Fixed access network
+• Mobile access network
+• Backbone (core 
+network)
+• IT equipment 
+(e.g. server, network)
+• Non-IT equipment 
+(e.g. cooling equipment)
+• E-health apps
+• Teleconference apps
+• Procurement software
+• Over-the-top (OTT) 
+services
+===== PDFPAGE 22 =====
+22  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+Many companies measure GHG emissions in the context of their Environmental, Social and Governance 
+(ESG) reporting. Several large companies began voluntarily publishing sustainability reports in the 1990s 
+and the Global Reporting Initiative (GRI), beginning in 1997, developed guidelines for sustainability 
+reporting. The GRI publishes standards for environmental indicators, including GHG emissions, energy, 
+raw materials, water and effluents, biodiversity and waste (GRI, 2024[88]). Some jurisdictions (e.g. in the 
+European Union and in the United States), have introduced obligations and standards to disclose non-
+financial information, including environmental sustainability information as part of financial corporate 
+reporting. In the European Union, this has been implemented through Directives on Corporate Reporting 
+(European Union, 2014[89]; European Union, 2022[90]), while in the United States, similar rules were 
+adopted in 2024 by the United States Securities and Exchange Commission (SEC, 2024[91]). 
+Looking at the specific indicators used for evaluation, environmental measurement frameworks in the ICT 
+sector have mainly focused on GHG emissions and energy consumption. However, the impact on the 
+environment is multifaceted and other indicators include ozone depletion, human toxicity, particulate 
+matter,17 ionising radiation,18 eutrophication,19 acidification, ecotoxicity, land use and resource depletion 
+(water, raw materials). In addition, energy consumption and hazardous waste generation are also common 
+indicators to quantify inputs and outputs for processes within a product’s life cycle (ITU-T, 2023[80]). 
+Measurement frameworks to assess the environmental impact of ICTs on the 
+environment 
+Some environmental measurement frameworks for the ICT sector have been developed that comply with 
+and complement general approaches such as LCA and the GHG Protocol. Annex Table A.1 provides an 
+overview of the different measurement frameworks to quantify the environmental impacts of ICTs.  
+The set of assessment methodologies developed in the International Telecommunication Union (ITU) 
+Standardization Sector (ITU-T) within its L.1400 series are essential examples of such methodologies. 
+These methodologies focus on assessing the impact of ICTs on the environment from various perspectives, 
+including for products (networks and services), organisations or at the societal level. For example, the ITU-
+T Recommendation L.1410, which plays a central role in the series, is a product-level evaluation method 
+for ICT products, networks and services, using LCA. Recommendation L.1450 focuses on the ICT sector 
+collectively and Recommendation L.1480 provides guidance on second order and higher order effects. 
+ITU-T has also published several guidelines for measurement methods that focus on energy efficiency for 
+communication networks (ITU-T, 2023[80]; ITU-T, 2014[92]; ITU-T, 2018[93]; ITU-T, 2022[94]). The European 
+Telecommunications Standards Institute (ETSI) has also developed some guidelines for environmental 
+assessment methods in the ICT sector (ETSI, 2015[95]; ETSI, 2018[96]). 
+While there are measurement frameworks that are well-established, these are yet to be widely 
+implemented in a harmonised way (ADEME and Arcep, 2022[97]; LVM, 2020[98]). Moreover, as digital 
+technologies continue to evolve at a rapid pace, harmonising methodologies and indicators to assess their 
+impact on the environment is paramount considering the increased importance of the green and digital 
+transitions. 
+In addition to measuring GHG emissions and energy consumption related to climate change goals, recent 
+studies have focused on energy efficiency which, if increased, can reduce the negative effects of GHG 
+emissions and energy consumption.20 New environmental indicators such as for e-waste, water usage or 
+use of materials (e.g. recycle/reuse of products) are also gaining increased attention from a circular 
+economy perspective. For example, GSMA's latest report recommends environmental key performance 
+indicators (KPIs) metrics for mobile operators that include circular economy indicators (e.g. measures of 
+the re-use of equipment, e-waste management, etc.) alongside GHG emissions and energy indicators 
+(GSMA, 2024[99]). However, according to a report from the European Commission, indicators such as 
+energy efficiency and recycling/reusing are still perceived by stakeholders as having standardisation gaps 
+for data analysis (European Commission: Joint Research Centre, 2024[100]). There is also a recent trend 
+===== PDFPAGE 23 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  23 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+to broaden the scope of measurement further than traditional networks, to include data centres that have 
+become increasingly important in recent years or end-user devices for whom recycling is attracting 
+attention from the perspective of a circular economy. In addition, while some new methodologies for digital 
+services are being developed, many methodologies still exclude it from their boundary. 
+Although the GHG Protocol is a major reporting standard for an organisation’s GHG footprint and is used 
+by many companies, until recently not many companies in the ICT sector reported Scope 3 emissions with 
+their results because it has been challenging to measure emissions across the entire value chain. In 
+addition, reporting Scope 3 emissions, that often represents the largest source of emissions, is optional 
+under the GHG Corporate Standard (Greenhouse Gas Protocol, 2011[101]). To support operators, GSMA, 
+the Global Enabling Sustainability Initiative (GeSI)21 and ITU jointly developed and published Scope 3 
+Guidance for communication operators in 2023 (GSMA, GeSI and ITU, 2023[102]). Companies are now 
+increasingly reporting Scope 3 emissions. According to a GSMA report, 97% of 70 mobile operators 
+worldwide in 2023 disclosed environmental impacts to the Carbon Disclosure Platform (CDP) related to 
+Scope 3 emissions (GSMA, 2024[39]). The GHG Protocol also has a reporting standard that focuses on 
+products rather than organisations (Greenhouse Gas Protocol, 2011[103]). Based on that standard, GeSI 
+published the ICT Sector Guidance in 2017 (GeSI, 2017[104]). By leveraging both organisational and 
+product level guidelines, communication operators may be able to take a comprehensive approach to 
+measuring their GHG emissions, including Scope 3 emissions. 
+The Next Generation Mobile Networks Alliance (NGMN), an association of mobile operators, launched the 
+NGNM Green Future Networks project in 2020 as a commitment to communication network sustainability 
+(NGMN, 2021[105]). A white paper released by NGMN in 2021 presents a LCA methodology for assessing 
+the environmental footprint of network equipment, with reference to ITU-L1410. It also focuses on the 
+material footprint and depletion of raw materials and incorporates reuse and recycling into its assessment 
+method (NGMN, 2021[106]). Additionally, a 2023 NGMN report outlines a set of KPIs, including energy 
+efficiency, and a framework for consolidating the key performance indicators (KPIs) into an overall measure 
+(NGMN, 2023[107]). Further, a 2024 NGMN report shows how operators can assess the environmental 
+impact of their network infrastructure over its life cycle in terms of material, energy and water usage (NGMN, 
+2024[108]). 
+With digital services’ importance today, there is a growing desire to measure their environmental footprint. 
+The NGMN's 2021 report presented several methodologies for measuring the footprint of end-to-end 
+services (NGMN, 2021[105]). Further, Carbon Trust, the United Kingdom-based consultancy, published a 
+white paper based on a collaborative effort of experts in 2021 on the operational electricity use of streaming 
+video. This report presents two methodologies: the conventional approach based on average energy usage 
+per data volume and a novel power model approach that includes fixed and marginal components, which 
+more closely recognises that networks have a high fixed power baseload and only marginal increases in 
+power consumption in response to data consumption (Carbon Trust, 2021[109]). 
+Moreover, a report published by the European Commission in 2023 estimated the energy footprint of digital 
+actions and services. Based on the LCA approach, this report quantitatively evaluated the energy 
+consumption associated with digital actions such as watching video streaming and using social networking, 
+targeting end-user devices, networks and data centres (European Commission, 2023[110]). 
+With respect to the environmental impact of sectors highly dependent on ICTs, the OECD has a measure 
+of air pollution22 in digital intensive sectors23 per USD of value added. This provides one indication of the 
+environmental impacts of goods and services produced by sectors that are characterised by high and 
+medium-high digital intensity relative to low and medium-low digital intensity sectors (OECD, 2024[111]). 
+In addition to the above-mentioned ITU’s L. 1480, several methodologies have also been developed to 
+measure the enabling effects of digital technologies. A report published by GeSI in 2015 was the first to 
+quantify the environmental enabling effects of mobile communications in the United States and Europe, 
+focusing on ten categories, including connected agriculture and connected cities (GeSI and Carbon Trust, 
+===== PDFPAGE 24 =====
+24  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+2015[112]). GSMA’s 2019 report on the enabling effects of mobile communications technology expanded its 
+scope to the entire world and presented a more updated analysis (GSMA, 2019[113]). This report estimated 
+that the enabling impact of mobile communication technologies globally in 2018 was around 
+2 135 million tonnes of CO2 emissions, as a result of electricity, gas, and fuel consumption savings (GSMA, 
+2019[113]) The enabling effects (second order effects) of ICT are accompanied by the systemic effects 
+(third-order effects), including rebound effects, but assessments have often excluded rebound effects due 
+to the difficulty of measuring them. In this point, both reports considered the rebound effect for some 
+categories like teleworking. 
+Public sector initiatives to gauge the environmental impact of digital technologies and 
+communication infrastructure 
+Communication regulators in several OECD countries have begun new initiatives regarding the 
+assessment of the environmental impact of networks and devices. Some communication regulators have 
+started collecting data on environmental indicators from communication operators or proceeded with 
+research into environmental indicators and assessment methods. In France, Arcep is actively conducting 
+environmental assessments of the ICT sector. In 2020, Arcep began collecting data on GHG emissions 
+and energy consumption from leading communication operators and, following an expansion of its authority 
+in 2021, Arcep now collects data from a wider range of stakeholders in the ICT sector (Arcep, 2024[114]). In 
+parallel with data collection, Arcep conducts research to assess environmental impact and has published 
+several reports (Box 4). 
+Box 4. Arcep’s initiatives regarding environmental impact assessment of digital technologies 
+In August 2020, the French Government tasked Arcep and ADEME, the French Environment and 
+Energy Management Agency (Agence de la transition écologique), to carry out a study developing 
+methodologies to quantify the current and future environmental footprint of digital technologies. 
+In 2022, the two agencies published two reports assessing the current impact of ICTs on the 
+environment. The first report reviewed previous methodologies (ADEME and Arcep, 2022[97]), and the 
+second report considered the formulation of specific methodologies. The second report targeted 
+networks, digital equipment and data centres, excluding software, and adopted the LCA approach. 
+Eleven multi-criteria environmental indicators were used. It concluded that among all the environmental 
+impacts, the depletion of fossil energy resources, the carbon footprint, ionising radiation linked to energy 
+consumption, as well as the depletion of abiotic resources (minerals and metals) emerge as the 
+predominant impacts of digital technology (ADEME and Arcep, 2022[52]). 
+The third report, published in 2023, provided projections for the environmental footprint of digital 
+technologies out to 2030 and 2050. It presented scenarios based on a LCA approach using indicators 
+such as CO2 emissions, energy consumption, and consumption of resources, metals and minerals. The 
+agencies estimated that CO2 emissions from the ICT sector in France (consisting of three categories: 
+user equipment, networks and data centres) were 17.2 million tonnes as of 2020, accounting for 2.5% 
+of France's total emissions, and were expected to increase by around 45% by 2030 and almost triple 
+by 2050 (ADEME and Arcep, 2023[115]). 
+In addition, Arcep and ADEME have jointly created a committee of technical experts on measuring the 
+environmental impact of digital technologies. The committee published a first report in 2023 on existing 
+methodological gaps among studies assessing the environmental impact of the ICT sector, which aims 
+at a common and improved approach to assess the environmental impact of digital technologies by 
+addressing the challenges posed by the definition of the ICT sector with the increasing pace of 
+digitalisation. Specifically, the report proposes improvements to the ITU-T L.1450 standard 
+===== PDFPAGE 25 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  25 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+(Arcep/ADEME Technical Experts Committee, 2023[84]). The committee furthered this work by 
+developing guidance about the classification of IoT devices, with respect to ICT and entertainment and 
+media goods and other connected products, which can then permit allocation of environmental impact, 
+such as carbon emissions, into appropriate sectoral divisions (Arcep/ADEME Technical Experts 
+Committee, 2024[85]). 
+Sources: ADEME and Arcep : (2022[97]) ,"Évaluation de l'impact environnemental du numérique en France et analyse prospective, État des 
+lieux et pistes d’action 1er volet de l’étude" [Assessment of the environmental impact of digital technology in France and prospective analysis, 
+Inventory and courses of action 1, first part of the study],  https://www.arcep.fr/uploads/tx_gspublication/etude-numerique-environnement-
+ademe-arcep-volet01_janv2022.pdf; (2022[52]), Évaluation de l'impact environnemental du numérique en France et analyse prospective, 
+Évaluation environnementale des équipements et infrastructures numériques en France,  2ème volet de l’étude [Assessment of the 
+environmental impact of digital technology in France, Environmental assessment of digital equipment and infrastructure in France, 2nd part 
+of the study] https://www.arcep.fr/uploads/tx_gspublication/etude-numerique-environnement-ademe-arcep-volet02_janv2022.pdf; 
+(2023[115]), Évaluation de l'impact environnemental du numérique en France et analyse prospective, Analyse prospective à 2030 et 2050 
+[Assessment of the environmental impact of digital technology in France and prospective analysis, Prospective analysis for 2030 and 2050], 
+https://www.arcep.fr/uploads/tx_gspublication/etude-prospective-2030-2050_mars2023.pdf;  
+Arcep/ADEME Technical Experts Committee: (2023[84]), Assessment of the environmental impact of the ICT sector: Methodological gap 
+analysis, https://en.arcep.fr/uploads/tx_gspublication/environment-impact-ICT-sector-methdological-gap-analysis_april2023.pdf; (2024[85]), 
+The Scope of Internet of Things (IoT) with respect to Information and Communication Technologies (ICT), 
+https://www.arcep.fr/uploads/tx_gspublication/report-technical-experts_The-Scope-of-IoT-wrt-to-ICT_july2024.pdf.  
+Other OECD countries also collect environmental assessment indicators as shown in Table 1. According 
+to a recent report by the Body of European Electronic Communications Regulators (BEREC), Belgium, 
+Finland and Spain's communication regulators have collected data from their main operators (BEREC, 
+2023[116]). 
+Furthermore, in 2022, the Belgian Institute for Postal Services and Telecommunications (BIPT), the 
+Belgian communication regulator, commissioned a study on the sustainability of communication networks 
+and operators. The study focused on energy consumption, GHG emissions, water consumption, waste 
+and recycling, and surveyed the main operators (Deloitte, 2022[117]). 
+In Finland, the Ministry of Transport and Communications (LVM) published a climate and environmental 
+strategy for the ICT sector in 2021. The strategy includes a goal related to impact assessment, aiming to 
+improve the compilation of statistics on data centres and networks (LVM, 2021[118]). Traficom, the Finnish 
+communication regulator, is measuring the energy usage by operators and shows that they are mostly 
+purchasing electricity from renewable resources (Traficom, 2024[119]). 
+The Norwegian communication regulator (Nkom) commissioned an analysis of climate and environmental 
+footprint of the entire digital infrastructure in Norway for 2024, with additional scenarios for 2030 and 2050. 
+This will serve as a benchmark for identifying and prioritising sustainability measures and activities for 
+policymakers, regulators and companies. It will also serve as a point of reference for legal assessments 
+and decisions. The methodology, knowledge and experience gained from the project may be developed 
+into an index of the footprint of digital infrastructure (Nkom, 2024[120]). 
+Table 1. Data collection of environmental indicators by communication regulators in OECD 
+countries 
+Country Target Main indicators 
+Belgium Networks operators (largest 
+three operators)  
+Electricity consumption of different parts of the network (data centres, network, offices, retail, 
+modems/set top boxes), production and use of renewable energy, total energy consumption, energy 
+efficiency (consumption in function of data/clients/revenue), CO2-emission (Scope 1 and 2, if 
+available Scope 3), carbon neutrality, water consumption, reuse of water, waste, efforts on recycling 
+===== PDFPAGE 26 =====
+26  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+and refurbishment, number of items recycled/refurbished (Deloitte, 2022[117]). 
+Finland Network operators Energy consumption of networks (collected divided into fixed access networks, mobile radio access 
+networks and other network elements), use of renewable energy (Traficom, 2024[119]). 
+France Network operators (largest four 
+operators) 
+GHG emissions (Scope 1 and 2), energy consumption, mobile phone sales, mobile phones 
+collected for recycling or reconditioning, number of recycled or reconditioned TV boxes and 
+decoders, and power consumption of internet boxes, TV decoders and Wi-Fi repeaters. 
+Equipment manufacturers GHG emissions, volume of REE metals used for the manufacture of terminals, sales volumes of 
+terminals, number of terminals used by customers and the total duration of use of the terminals, 
+number of mobile phones collected for reconditioning and recycling, number of sales volume of 
+reconditioned mobile phones, electricity consumption of TVs and computer screens in operation 
+and on standby (Arcep, 2024[114]). 
+Data centre providers Number and location of data centres, GHG emissions, total floor area and floor area for IT 
+equipment, maximum allowable electrical power of IT equipment in data centres’ computer rooms, 
+energy and electricity consumption, water usage depending on the type of water, conditions and 
+areas of water discharge, the cooling systems, quantity of refrigerants that they emit into the 
+atmosphere. 
+Mobile network equipment 
+suppliers 
+GHG emissions, the volume of rare earths and precious metals used for the manufacture of mobile 
+network equipment, sales volumes of equipment, and sales volume of components reinjected into 
+equipment. 
+Norway The entire digital infrastructure 
+(data centres, fixed and mobile 
+networks, satellites and end-
+user devices.   
+Environmental indicators will, at minimum, include GHG emissions (Scope 1,2 and 3) and indicators 
+for the circular economy. More indicators will be included dependent on data availability. The 
+methodology will be aligned to established standards and, as far as possible, to forthcoming EU 
+regulations and codes of conduct. The assessment will include both life cycle analysis (LCA) and 
+environmentally extended input-output (EEIO) analysis. The use and corresponding footprint of 
+digital infrastructure outside Norwegian borders will be estimated and included in the study. 
+Spain  Main network operators (one-
+time ad-hoc questionnaire) 
+Electricity consumption per data unit, Global CO2 emissions, consumption per user, power usage 
+effectiveness for data centres. 
+Source: OECD based on the responses to the CISP DEO 2024 Regulatory Questionnaire, further comments by OECD Member countries and 
+BEREC (2023[116]), BEREC Report on Sustainability Indicators for Electronic Communications Networks and Services, 
+https://www.berec.europa.eu/en/document-categories/berec/reports/berec-report-on-sustainability-indicators-for-electronic-communications-
+networks-and-services. 
+Bundesnetzagentur (BNetzA), the German communication regulator, has commissioned a research 
+project on environmental assessment by Ramboll Management Consulting and WIK Consult, and a report 
+was published in 2023. The project aims to identify and develop suitable indicators to measure the 
+environmental impact of communication infrastructure throughout its life cycle (Ramboll and WIK, 2023[121]). 
+BNetzA also participated in a study led and funded by the German Environment Agency (UBA) on the 
+environmental impact of the mobile networks in Germany (UBA, 2024[122]). UBA commissioned the 
+independent Fraunhofer IZM to conduct a life cycle analysis, make forecasts and provide 
+recommendations to private and public sector decision makers about domestic mobile networks 
+(Fraunhofer-Institut für Zuverlässigkeit und Mikrointegration, IZM, 2023[123]). 
+BEREC commissioned a study by WIK to assess the environmental sustainability of communication 
+networks (WIK, 2021[79]). BEREC then published two reports in 2022 and 2023. The first report provides 
+an overview of BEREC's assessment of ways it can contribute to environmental sustainability, while the 
+second report proposed a set of relevant indicators for assessing sustainability based on the WIK report 
+(BEREC, 2022[124]; BEREC, 2023[116]). 
+Based on various studies on sustainability indicators in recent years, the European Commission undertook 
+work to develop a common set of indicators to quantify the environmental impact of communication 
+networks and published a comprehensive report in 2023 (European Commission: Joint Research Centre, 
+2024[100]). The report proposes 19 indicators within three categories: energy, climate and environment. 
+They were also classified according to their importance: essential (i.e. “must have”), optional (i.e. “should 
+have”) and preferable (i.e. “nice to have”). In addition to energy consumption and GHG emissions, 
+indicators classified as “must have” included energy efficiency, use of renewable energy, e-waste 
+production, distribution or utilisation of recycled/refurbished/reused products (Figure 4). However, for 
+===== PDFPAGE 27 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  27 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+energy efficiency, GHG Scope 3 emissions and distribution or utilisation of recycled/refurbished/reused 
+products, many stakeholders evaluated that significant standardisation gaps for data analysis exist 
+compared to other “must have” indicators. Thus, further methodological development and dissemination is 
+required. Additionally, indicators ranked from “should have” and “nice to have” were both evaluated to have 
+significant standardisation gaps regarding data collection and data analysis (European Commission: Joint 
+Research Centre, 2024[100]). 
+Figure 4. Result of the European Commission's survey and ranking on sustainability indicators for 
+measuring the environmental footprint of communication networks 
+  
+Source: OECD adapted from European Commission, Joint Research Centre (2024[100]), Identifying common indicators for measuring the 
+environmental footprint of electronic communications networks (ECNs) for the provision of electronic communications services (ECSs), 
+https://op.europa.eu/publication-detail/-/publication/f20d6915-e029-11ee-a5fe-01aa75ed71a1. 
+The European Commission also published a study in 2024, which estimates the energy consumption of 
+data centres and communication networks in the European Union. The report finds that country-level data 
+and studies are lacking across the European Union and that standardised definitions and classifications 
+are needed (Kamiya and Bertoldi, 2024[125]). 
+Private sector’s initiatives on environmental impact assessment 
+Many ICT companies, including network operators, data centre providers and equipment vendors, conduct 
+environmental impact assessments and publish sustainability reports as a part of their ESG initiatives. 
+There have also been studies by private sector officials published academically measuring the 
+environmental impact of the ICT sector. For example, studies led by Ericsson and Telia researchers 
+implementing ITU methodologies are widely cited and find that the ICT sector represented 1.4% of global 
+GHG emissions and about 4% of global electricity consumption in 2020 and its emissions had increased 
+by about 5% from 2015 (Malmodin and Lundén, 2018[126]; Malmodin et al., 2024[51]). 
+Some companies focus on indicators related to circular economy perspectives in addition to climate 
+change factors or use LCA approaches to measure the environmental impact of their products and services 
+
+===== PDFPAGE 28 =====
+28  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+including their enabling effects. BEREC’s report on environmental assessment indicators presented the 
+results of a survey showing ICT companies’ efforts in this regard (Box 5) (BEREC, 2023[116]). 
+Box 5. BEREC’s survey on environmental assessment indicators collected by ICT companies 
+BEREC conducted a survey of sustainability indicators to know what indicators are currently used by 
+ICT companies (i.e. network operators and service providers, data centre providers and communication 
+equipment vendors) to get an overview of challenges in data collection and reporting. This survey had 
+81 respondents comprised of communication network operators, service providers, data centre 
+operators and device vendors. Out of 81 respondents, 56 replied that they report data on environmental 
+impacts and 48 replied that they publish such data. 
+A large majority (62) responded that they use a variety of standards, protocols and guidelines to monitor 
+sustainability. The survey shows that ISO Standards (46), GHG Protocol Standards (42), GRI Standards 
+(31), ITU-T Standards (9) and ETSI Standards (7) are commonly used. Many stakeholders use GHG 
+Protocol Standards, but respondents often preferred the use of standards that are not specific to the 
+ICT sector. 
+Looking at the indicators which stakeholders collect or report to evaluate their environmental footprint, 
+the most used indicator is energy consumption (61), followed by carbon emissions (direct emissions 
+[52], energy indirect emissions [52] and other indirect emissions [40]). E-waste production (41) and 
+water usage/consumption are also often used (35). As for the specific environmental and circular 
+economy performance indicators, use of renewable energy (51) and energy efficiency (50) are most 
+used. They are followed by distribution or utilisation of recycled/refurbished/reused products (26), 
+recyclability (23) and recycled/refurbished/reused components (also excavated masses) used in 
+products (22) (BEREC, 2023[116]). 
+Source: BEREC (2023[116]), BEREC Report on Sustainability Indicators for Electronic Communications Networks 
+and Services, https://www.berec.europa.eu/en/document-categories/berec/reports/berec-report-on-sustainability-
+indicators-for-electronic-communications-networks-and-services.  
+In terms of some specific examples of major operators’ initiatives, BT has published detailed reporting of 
+the company value chain GHG emissions (Scope 3) by category, as well as a detailed methodology (BT 
+Group, 2023[127]). BT is also making efforts to calculate enabling effects of ICTs. Furthermore, BT published 
+the carbon emissions saved by its customers using BT’s products and services with its detailed 
+methodology referring to the various methodologies, such as GeSI, GSMA and ITU (BT Group, 2024[128]). 
+Likewise, Verizon measures the CO2 equivalent emissions avoided by its customers through its products 
+and services, cooperating with The Carbon Trust. The assessment model, which was reviewed and refined 
+in 2023, targets six categories such as commuting and transportation (Verizon, 2023[129]). 
+The Nippon Telegraph and Telephone Group (NTT) has established a target for 2030 to contribute to 
+reducing societal GHG emissions by at least 10 times more than the NTT's own emissions through its 
+services and technologies. NTT has quantified its energy savings effects obtained through ICT services 
+with reference to ITU-T L.1410 (NTT, 2021[130]). 
+Telefónica monitors and publishes the environmental impact of communication networks throughout their 
+life cycle focusing on a variety of indicators including the circular economy perspective. In 2022, Telefónica 
+published the report “Connectivity Solutions’ Life Cycle Assessment,” which examined the environmental 
+impact of legacy networks versus new generation networks based on LCA based on the ETSI ES 203 199 
+standard, comparing fibre to copper and 4G/5G to 2G/3G. The report found fibre networks to have 
+significantly lower environmental impacts compared to copper networks, while 4G/5G had more efficient 
+and lower energy consumption during the transport and processing of data (Telefónica, 2022[131]). 24 
+===== PDFPAGE 29 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  29 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+Telefónica is one of the few companies that has set a corporate waste goal of achieving “zero waste” by 
+2030, through eco-design, circular purchasing, reuse, and recycling. In 2022, they reported to have 
+recycled 98% of their waste (Telefónica, 2022[132]).  
+Section 3: Aligning green and digital policies: The role of connectivity 
+As the previous two sections of this report have shown, the environmental sustainability of communication 
+networks depends on a variety of factors. The energy and ICT equipment used are certainly strongly 
+determining factors, making the issue multi-sectoral and international in scope given that ICT equipment 
+is produced through multinational supply chains for global markets. Communication regulators are 
+therefore one important agent, among others, that have influence on the environmental sustainability of 
+networks. Throughout the OECD, these bodies are actively engaging in environmental sustainability of 
+connectivity, such as through direct supervision and reporting requirements, working groups or by 
+conducting or commissioning analyses. 
+Just over half of communication regulators (52.5%) among the OECD Member countries, Brazil and 
+Singapore reported having at least partial responsibility for issues related to the sustainability of networks 
+or ICTs more generally in 2023, while one-fifth (22.5%) reported to have an explicit mandate in this area 
+(OECD, 2024[133]). This has increased compared to 2021, where 47.5% of regulators among the OECD 
+Member countries, Brazil and Singapore reported to have at least partial responsibilities in this area 
+(OECD, 2022[134]). 
+The type and form of mandate under which they are acting is heterogeneous, reflecting the different 
+institutional frameworks as well as political and organisational choices countries make. Some 
+communication regulators in OECD countries have a direct mandate related to the environment, while 
+others are acting within a whole-of-government approach. 
+Other OECD research has compared the status of policy mandates for environmental sustainability 
+between different types of economic regulators, including regulators for air and rail transport, water, 
+energy, and communication networks. This research shows that, among these different types of regulators, 
+communication is the sector with the lowest proportion of regulators directly given environmental objectives 
+or authority to consider environmental sustainability in their decisions (OECD, 2024[135]). 
+To provide an overview of different approaches taken across a variety of institutional frameworks, this 
+section analyses the responsibilities of communication regulators with respect to environmental 
+sustainability and communication networks. While not necessarily exhaustive, it attempts to broadly survey 
+OECD countries to provide an overview of the status of developments, where visible to the public or 
+reported upon through third-party reports. 
+Regulators with direct mandate on environmental issues 
+Environmental sustainability as a key principle of the regulatory framework impacting all 
+activities of the communication regulator 
+A small number of regulators have environmental sustainability as an overarching objective or regulatory 
+principle that applies through all their powers and duties as mentioned in sectoral legislation. Countries 
+where a comprehensive obligation has been clearly given include Costa Rica and France. Colombia also 
+has a regulatory principle in this sense, but in a more limited way. 
+In Costa Rica, environmental sustainability is a guiding principle of the law alongside principles which may 
+be more commonly seen as traditional communication policy objectives such as universality, benefits for 
+users and effective competition. Further, the Minister and communication regulator (Superintendencia de 
+===== PDFPAGE 30 =====
+30  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+Telecomunicaciones, SUTEL for its acronym in Spanish) have an explicit obligation and mandate for 
+environmental protection, sustainability and waste management set out in the 2009 communication 
+network law (Government of Costa Rica, 2008[136]). 
+For a 2016 spectrum auction and for a draft tender process for the upcoming 5G spectrum auction, SUTEL 
+included "Environmental sustainability" in the specific goals of the auction. The 2023 draft tender rules 
+require operators to seek the maximum environmental benefit from technological advancement, for 
+example by configuring networks to moderate power consumption according to demand; by using 
+intelligent antenna systems; by using renewable energy; by assessing the environmental footprint and 
+planning mitigation strategies; by acting on specifications from 3GPP25, ETSI and ITU on improvements to 
+reduce energy consumption of networks; and by putting in place an e-waste plan (SUTEL, 2023[137]). 
+Costa Rica also has established a strategy to manage e-waste, the National System for the 
+Comprehensive Management of Electronic Waste (SINAGIRE). This system has an executive committee 
+that includes representatives from communication and environmental administrations (Wagner et al., 
+2022[138]). While a sectoral impact measurement exercise has not been conducted, operators benefit in 
+that the country’s electricity is 100% renewable, and therefore they are already more advanced than other 
+OECD Member countries in terms of meeting a net zero goal (IEA, 2024[139]). 
+In France, the Minister for electronic communication and Arcep have had environmental protection as a 
+general objective since the 2010 Law on National Commitment for the Environment or “Grenelle 2” law, 
+though the focus in the communication space at that time was primarily on the effects of electromagnetic 
+waves on humans and the environment (République Française, 2010[140]). Like in Costa Rica, 
+environmental sustainability is an objective alongside matters such as competition, investment, net 
+neutrality and consumer protection (République Française, 2024[141]). 
+In December 2019, Arcep and seven other French regulatory bodies began a cooperative effort to 
+acknowledge their common responsibilities for climate change and deepen their collaboration (Arcep, 
+2019[142]). Together they published a document recognising, among other things, that no matter their 
+legislated responsibilities, regulators have the potential to draw attention to issues affecting their sectors, 
+including climate change (Autorité de la concurrence et al., 2020[143]). In 2021, the Government of France 
+strengthened Arcep’s powers to include the clear authority to gather environmental impact information, not 
+just over network operators, but also over online communication service providers, data centre operators, 
+consumer device manufacturers, network equipment suppliers and operating system providers. A policy 
+conclusion in Arcep’s work to date has been that action is needed to adopt “digital sobriety policies” 
+including the reduction of the number of digital devices in circulation by extending their usable lives (Arcep, 
+2022[144]; ADEME and Arcep, 2023[115]). 
+Colombia has in its ICT law the guiding principle of technological neutrality, where the law specifies in its 
+definition that technologies adopted should be “in harmony with sustainable environmental development” 
+(Government of Colombia, 2009[145]). 
+Consideration of environmental sustainability in specific areas 
+In multiple OECD Member countries, even where the regulator is not given a comprehensive objective for 
+environmental sustainability for all its activities, there is a mandate stemming from legislation to consider 
+environmental perspectives in certain areas of the communication regulator’s work, such as network 
+sharing or spectrum management. The example of network sharing is the case in Australia, Croatia, 
+Estonia, Germany, Greece, Norway, Poland and Türkiye. 
+===== PDFPAGE 31 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  31 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+Adopting sectoral environmental sustainability action from a whole-of-government 
+approach 
+Communication regulators are also acting as part of a whole-of-government approach. This may stem from 
+general legislation requiring their contribution to environmental sustainability goals or from environmental 
+commitments made by their governments, domestic strategies or other executive statements. Regulators 
+within this category of partial responsibility are often acting within their direct legal mandates already in 
+place to address changes in the wider sphere in which they operate. 
+Action based on horizontal government legislation 
+In Ireland, the Climate Action and Low Carbon Development (Amendment) Act 2021 is a whole-of-
+government legislation that establishes a legally binding framework with clear targets and commitments 
+and requires the Government and public bodies, including the communication regulator ComReg, to 
+perform their functions in a manner consistent with overall government plans and objectives for climate 
+action (Government of Ireland, 2021[146]). ComReg had already begun exploring the linkages between 
+decarbonisation of the economy and the communication sector in 2019 by issuing a call for inputs on this 
+topic and related questions (ComReg, 2019[147]). Further, in 2022, ComReg commissioned and published 
+a study on climate change and resilience of communication networks, which explored energy efficiency 
+(Frontier Economics, 2022[148]). ComReg is also deliberating on actions, as noted in the country’s overall 
+Climate Plan for 2023. These include working on climate change and resilience, reviewing and promoting 
+the harmonisation of the different measurement methodologies, and considering actions to inform 
+consumers about the environmental impact of their choices (ComReg, 2023[149]). 
+In Poland, environmental protection sits at a different level than many countries as it appears within several 
+articles of the country’s constitution, adopted in 1997. The constitution includes several obligations on the 
+Republic of Poland, such as that all public authorities protect the environment and ensure the ecological 
+security of future generations (Parliament of Poland, 1997[150]).  
+In Spain, the 2021 law on climate change and energy transition established a national obligation that all 
+sectors should contribute to the decarbonisation of the economy. More specifically, the law stated that the 
+government would take actions to further the digitalisation of the economy to promote decarbonisation 
+(Government of Spain, 2021[151]). Beginning with its revised 2020 Action Plan, Spain’s communication 
+regulator, the National Commission on Markets and Competition (CNMC), which also regulates other 
+sectors, has set out to identify how it can contribute to the 2030 Agenda for Sustainable Development, 
+which includes management of the ecological transition. CNMC established a working group on 
+competition and sustainability made up of members from different divisions and, as mentioned above, has 
+done at least one collection of data on environmental sustainability for the communication sector (CNMC, 
+2020[152]; CNMC, 2021[153]). 
+Action based on executive commitments and strategies 
+In Belgium, sustainability is a regional competence in which BIPT, the communication regulator, cannot 
+interfere directly. Nevertheless, BIPT notes in its strategic plan 2020-22, under the category of encouraging 
+innovation, that it is engaged to support any innovative initiatives that stimulate the sustainability of 
+communications networks (BIPT, 2019[154]). BIPT commissioned and published a study on environmental 
+impact, has begun monitoring the market and is examining what can be done further (Deloitte, 2022[117]; 
+BIPT, 2022[155]).  
+In Finland, to support achieving a carbon-neutral Finland by 2035, the Ministry of Transport and 
+Communications appointed a working group in November 2019 to devise a climate and environmental 
+strategy for the ICT sector, as noted previously in the measurement section. The strategy included 
+recommendations specifically focused on communication network regulators (Finland Ministry of Transport 
+===== PDFPAGE 32 =====
+32  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+and Communications, 2021[156]). As is common throughout OECD countries, Finnish authorities have a 
+general right under the legislation to access information necessary to carry out their duties from 
+communication operators, and on that basis, Traficom has been collecting environmental data. 
+In New Zealand, the Ministry of Business, Innovation and Employment (MBIE) issued a connectivity 
+strategy statement, “Lifting Connectivity in Aotearoa”, in December 2022 which foregrounds environmental 
+considerations in its vision for 2032 (MBIE, 2022[157]). The communication regulator, the Commerce 
+Commission, which is also the regulator for several other industries, has noted the importance of a “whole-
+of-system” approach towards addressing climate change, and published that it had taken stock of how it 
+can support efforts to mitigate and adapt to the effects of climate change (Commerce Commission, 
+2023[158]). 
+In Norway, the Ministry of Digitalisation and Public Governance, by letter of allocation, assigned the 
+communication regulator Nkom to "[…] work towards reducing the carbon footprint of the digital 
+infrastructure on climate and environment, and to increase the sector's contribution to achieving 
+sustainability goals in other sectors” (Digitaliserings- og forvaltningsdepartementet, 2024[159]). Nkom is 
+acting by undertaking the measurement analysis noted above. 
+In Slovenia, the Agency for Communication Networks and Services of the Republic of Slovenia (AKOS), 
+the communication regulator, has issued a “Sustainability commitment” statement indicating that one of 
+the pillars of its contribution to a sustainable future is regulation for sustainability. It indicates that it can 
+contribute to reducing the environmental impacts of communication infrastructure through regulatory 
+supervision and obligations (AKOS, 2022[160]). 
+In Türkiye, the 12th Development Plan emphasised that ICT should be provided through an infrastructure 
+that respects sustainability principles. Article 576 sets out a policy priority that the competitiveness and 
+sustainability of communication infrastructures operated by the public and private sectors should be 
+ensured alongside technological developments (Government of Türkiye, 2023[161]). Türkiye’s Information 
+Technologies and Communication Authority (BTK) published a research report in March 2024 which 
+recognised some actions taken by the main national operations toward environmental sustainability (BTK, 
+2024[162]). 
+In the United Kingdom, sustainability featured in a 2023 strategy from the ministry responsible for 
+communication services. The government states that it would “work with the sector to develop a net zero 
+strategy” and made sustainability a priority within the United Kingdom’s vision for 6G. The government also 
+hopes to harness the enabling nature of connectivity, stating that it would “assess the role 5G and 
+advanced wireless connectivity can play in delivering net zero to the UK” (DIST, 2023[163]).  
+Ofcom, the communication regulator, for the first time included in 2023 a section on climate change and 
+communication networks in its annual “Connected Nations” report. Ofcom recognises that while its 
+statutory responsibilities do not explicitly include climate change objectives, they do include the long-term 
+sustainability of the sector. It considers that this includes preparing the sector for net zero and climate 
+change impacts as well as ensuring it meets the expectations of investors. The report notes that Ofcom 
+began discussions with operators and other regulators, cites the climate-related commitments of domestic 
+providers and indicates Ofcom’s expectation that this area will remain important into the future (Ofcom, 
+2023[164]). 
+There is also action in the form of soft policy at the European level. The European Commission’s guidelines 
+for state aid for broadband networks allow for competitive assessment procedures with environmental 
+criteria, for example by favouring projects for climate-neutral networks. It also allows for obligations for 
+measures mitigating environmental impact on selected bidders (European Commission, 2022[165]). In 
+addition, the Commission’s Joint Research Centre (JRC) has already established voluntary “Codes of 
+Conduct” on data centres and broadband equipment that encourage adherence to certain standards. 
+Further, the JRC in 2024 published a report, based on the multistakeholder survey noted in the 
+===== PDFPAGE 33 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  33 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+measurement section above, which is intended to lead towards another code for sustainable 
+communication networks (European Commission, 2024[166]). While these guidelines are not legally binding, 
+the multistakeholder consultation and rigorous analysis underpinning this activity provides a strong basis 
+for future harmonised legal adoption. Since 2020, BEREC also has an expert working group on 
+sustainability and is building knowledge about the topic to increase expertise and contribute to policy 
+development (BEREC, 2022[124]). 
+Spectrum management increasingly includes environmental policy considerations 
+In the area of spectrum management, environmental sustainability considerations are being increasingly 
+raised. This has been upon the initiative of spectrum managers, but also at the request of the executive 
+branch of government or by communication operators. The 2022 OECD report on “Developments in 
+spectrum management for communication services” included a discussion on this development and 
+surveyed countries as of that time. The report found that out of 39 countries (37 OECD Member countries, 
+Brazil and Singapore), 49% were at least partially considering environmental matters when managing 
+spectrum as of 2021 (OECD, 2022[49]). 
+For many countries, the main considerations regarding environmental issues have been measuring electric 
+and magnetic fields (EMFs) in co-ordination with domestic and international agencies, including the 
+International Commission on Non-Ionizing Radiation Protection, and facilitating access to relevant 
+frequencies for environmental monitoring and measurement including earth observation satellites, 
+meteorological radars and IoT devices for agriculture and farming.  
+More recently, there has been debate and consideration of the environmental impact of spectrum policies. 
+These could include deployment conditions that may require parallel networks in the interests of 
+competition, coverage and resilience. In this respect, some regulators are analysing the environmental 
+impact of the use of different spectrum bands, the impact of deploying thousands of additional base stations 
+and the technology trends in the development of more energy-efficient networks. This is being done 
+alongside the ever-increasing demand for increased coverage and capacity to meet quality and bandwidth 
+requirements of applications as the digital transformation continues to progress.  
+The objectives of coverage, capacity, resilience and environmental sustainability have interrelated impacts 
+and can be in tension. Where their spectrum licensing framework permits, some spectrum managers have 
+used spectrum assignment methods that may foster the deployment of more energy-efficient generations 
+of technology and equipment, such as the principle of technology neutrality in spectrum assignment 
+procedures, which may allow operators to use the most energy-efficient combinations of spectrum per type 
+of use requirement and adopt new energy-efficient technologies (OECD, 2022[49]). Another policy being 
+adopted is to introduce flexibility in deployment conditions. For example, in April 2024 the Austrian 
+communication regulator, the Telekom Control Commission (TKK), awarded spectrum unsold at auction in 
+the 3 600 MHz range and spectrum in the 26 GHz range. For the first time, TKK is allowing operators to 
+switch off network coverage over these frequencies during low usage hours (midnight until 5:00 in the 
+morning) while still being considered compliant with coverage deployment obligations provided there is no 
+reduction in performance compared to daytime operation (Telekom Control Commission, 2024[167]). 
+In Canada, Innovation, Science and Economic Development Canada (ISED), the spectrum manager, does 
+not have direct legislative objectives for environmental sustainability. However, it acted on other whole-of-
+government commitments by taking first steps to consult upon and then include considerations of 
+environmental impact in its most recent Spectrum Outlook, saying it would “continue to address the 
+inclusion of environmental sustainability as appropriate when setting spectrum policies” (ISED, 2023[168]).  
+In the United Kingdom, Ofcom in its 2021 Spectrum Management Strategy, highlighted that environmental 
+considerations are one of the factors changing the external context for spectrum management, with 
+environmental considerations changing how people, businesses and the economy behave. Ofcom noted 
+===== PDFPAGE 34 =====
+34  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+that as the United Kingdom collectively moves towards its 2050 greenhouse gas net zero target, there will 
+be an increasing focus on low-power communications services to reduce overall energy consumption. It 
+considered that manufacturers will be looking to make equipment more durable and recyclable, and that 
+spectrum will become more important in enabling other industries to reduce their environmental impact 
+such as through asset monitoring, smart utilities management or climate monitoring. Ofcom noted that, 
+although it did not have specific legislative duties in relation to environmental issues, work was ongoing to 
+consider the wider implications and what role Ofcom could play as part of a “whole of UK” approach in 
+addressing sustainability issues within the communication sector (Ofcom, 2021[169]). This work continued, 
+notably with Ofcom playing a convening role, as noted earlier, within the Digital Connectivity Forum 
+resulting in many major communication network operators pledging to take action to foster sustainability in 
+their supply chain (Ofcom, 2024[170]). 
+At the European Union level, the Radio Spectrum Policy Group (RSPG), the administration-led advisory 
+group to the European Commission, surveyed network operators and regulators about the role of spectrum 
+policy to help counter climate change and published the results in a 2023 report (RSPG, 2023[171]). 
+In the context of consultations before each of these bodies, operators have argued that policies should be 
+adapted with the goal of environmental sustainability to encourage the use of existing sites and networks, 
+rather than those that favour or require additional deployment. For example, operators argue for spectrum 
+policies to be more flexible with respect to site requirements in deployment obligations and with EMF 
+restrictions, i.e. permitting higher power output. In addition, there are calls to release more spectrum, 
+particularly low-band spectrum which travels long distances well, for environmental reasons. Combined, 
+these could enable areas to be served by fewer sites and base stations than otherwise. Spectrum 
+managers may be open to these considerations but must also weigh against possible tensions with the 
+provision of higher quality services, ubiquitously. This example highlights a trend in how environmental 
+considerations are entering into spectrum policy debates and the potential impact on the attainment of 
+other key communications policy objectives. 
+Going forward: Challenges for communication regulators in their journey to reach 
+environmental sustainability goals 
+The above sections show that communication regulators throughout the OECD are actively engaging in 
+the work on a greener future, such as through direct responsibilities, convening working groups or 
+channelling their knowledge and experience in analyses. Environmental sustainability stands as a larger 
+collective imperative, broader than the communication sector. Going forward, as communication regulators 
+act to ensure the environmental sustainability of connectivity, they may encounter some of the challenges 
+outlined in this section. Legislators and policymakers at the governmental or ministerial level should also 
+be aware of these challenges given their principal role in setting the institutional framework. 
+Lack of clear mandates to intervene in the pursuit of environmental sustainability goals 
+While communication regulators may infer environmental responsibilities from more general objectives, 
+and can thus, for example, engage in measurement initiatives or awareness raising, the lack of direct legal 
+mandates for the communication regulator can be a constraint to further action (OECD, 2022[134]). 
+Given that environmental sustainability is a multi-sectoral and multi-faceted challenge, policymakers may 
+decide a multi-agency whole-of-government approach is most conducive to their administration given that 
+progress in the communications sector is dependent on other sectors, for example energy and 
+manufacturing. Regulators may require legislative authority to participate in multi-agency efforts or share 
+information in the context of decision-making processes. In this sense, enhancing inter-agency co-
+ordination mechanisms and regulatory co-operation within a whole-of-government approach is key (OECD, 
+2022[134]). A clear understanding of whether and which institutions have the remit to consider and promote 
+===== PDFPAGE 35 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  35 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+environmental sustainability objectives is required. In addition, assessing whether sufficient incentives and 
+co-ordination mechanisms are in place can help countries ensure the public sector is positioned to drive 
+progress in this area. 
+Need for resources and skills to manage a complex topic 
+Communication regulators need sufficient capacity and capabilities to perform effectively as they address 
+environmental sustainability. This could include greater fiscal resources as well as skills in sustainable ICT 
+measurement, technology and policy. The OECD report “Communication Regulators of the Future” 
+addressed this question and its conclusions about the needs and possible solutions remain relevant 
+(OECD, 2022[134]). Examples such as the co-operation between Arcep and ADEME show that regulatory 
+co-operation, such as with environmental or energy agencies, can be one way to ensure that 
+multidimensional expertise is available to address environmental sustainability for communication 
+networks, though agencies may require legislative authority to share information, particularly in the context 
+of a decision-making process. 
+From local rules to national objectives and support 
+Across most if not all OECD countries, there is horizontally applied legislation for environmental protection 
+on a project-by-project basis, such as laws or regulations that mandate environmental impact assessments 
+before civil works are undertaken. An example of this type of policy is the National Environmental Policy 
+Act and related environmental assessments in the United States, for which the FCC provides guidance to 
+communication operators (FCC, 2022[172]). These types of rules, while not specific to communication 
+infrastructure, can address the effects of the deployment of communication networks on sensitive natural 
+or cultural geographic areas (e.g. wildlife preserves, burial areas or religious spaces), aesthetic concerns 
+and disruption to movement patterns, but were likely not designed to account for the full scope of effects 
+associated with longer-term sustainability. Countries may want to assess the links between existing 
+project-focussed environmental protection practices – often at a local level – and broader environmental 
+sustainability goals at a national level. 
+For local authorities, guidance and support of other levels of government may also become increasingly 
+important as climate variability, hazards and extreme events increase. Other OECD work has shown that 
+local authorities are the frontline in terms of adaptation to a world beset by climate impacts and have 
+important roles in managing climate risk through their local land use zoning and permitting decisions. 
+Through these decisions, they can promote climate-resilient infrastructure but will need co-operation from 
+other levels of government in terms of technical capacity, fiscal support and co-ordination through broader 
+processes (OECD, 2023[173]). In the connectivity ecosystem, communication regulators often have the 
+technical capacity and could be well-positioned to contribute to addressing environmental sustainability 
+from both a mitigation and adaptation perspective. The resilience of communication networks more 
+generally is the subject of another OECD report currently being developed. 
+Balancing policy considerations 
+Pursuing regulatory action to foster the environmental sustainability of networks raises additional policy 
+considerations to those that have been the “traditional” areas for communication or spectrum regulators 
+such as infrastructure-based competition, investment and innovation. This can affect the balancing 
+exercises that regulators undertake when making decisions. The different types of questions that can arise 
+include infrastructure sharing and competition concerns; promoting “green technologies” (e.g. fibre) and 
+the principle of technology neutrality; the tensions between network performance, legacy ecosystems and 
+energy consumption; and balancing between environmental sustainability and network resilience, among 
+others. 
+===== PDFPAGE 36 =====
+36  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+The area of potential conflict between sharing for environmental purposes and the traditional promotion of 
+infrastructure-based competition deserves particular attention, given competition’s role as a key 
+mechanism to achieve most policy objectives for communication regulators. The OECD’s Competition 
+Committee has analysed the integration of environmental considerations into general application 
+competition law and policy, demonstrating that the question of their integration is not unique to the 
+communication sector. An overall conclusion of that initial work is that competition authorities must 
+integrate environmental goals into their work given the imperative of the climate emergency. Further, 
+despite the complexity of this integration, it should be possible to include it in their legal competition 
+frameworks under the promotion of general welfare, though tools for its assessment may require further 
+development (OECD, 2021[174]). 
+Some competition authorities are offering guidance about how they would assess collective efforts to 
+respond to climate change, such as when a sector establishes an environmentally-friendly supplier list 
+(Commerce Commission, 2023[175]). This type of guidance may be useful for industry and even for 
+communication regulators who are considering collective action by companies normally in competition to 
+address the environmental impacts of the supply chain. Communication regulators may have a role to play 
+in ensuring their stakeholder and sector’s interests are properly considered and appropriate data is 
+available on which to make decisions. 
+Specific to the communication sector, recent research by WIK, a research consultancy, has delved directly 
+into this topic by undertaking a model-based analysis of the demand for connectivity and the deployment 
+of networks in a German state. They argue that their findings call into question whether, from an 
+environmental sustainability perspective, symmetrical deployment obligations in rural areas are 
+appropriate (Sörries et al., 2023[176]). This type of analysis is of course dependent on the specific 
+assumptions made and may not fully consider the long-term benefits of competition and future demand 
+growth that could arise in areas determined to have excess capacity when served by multiple networks. 
+Other policy considerations include the interplay between resilience and environmental sustainability of 
+networks. Network resilience is increasingly important for countries, especially as climate and conflict 
+related shocks increase. Building in resilience in communication network design requires redundancy and 
+power backups, which usually requires more infrastructure and equipment, and therefore increases the 
+consumption of resources required to operate networks. Solar-powered solutions, where feasible, could 
+bring synergetic benefits as compared to carbon-emitting alternative power generation solutions, such as 
+diesel generators in mobile sites. As such, this policy objective may be at times at odds with measures 
+seeking to reduce the direct environmental footprint of networks, although there may be ways to manage 
+this tension. 
+In terms of performing the analysis necessary to effectively integrate environmental sustainability 
+considerations into decision making, most communication regulators in OECD countries are already 
+practiced at performing polycentric balancing exercises. For example, regulators already weigh investment 
+concerns against competition benefits when making economic policy. For environmental considerations, 
+where these are to be included in decision making, regulators should ensure, as with any decision, that 
+they use their powers to obtain the necessary evidence base to be able to perform objective decision 
+making, share it as open data to enable broader societal analysis and maximise the achievement of 
+positive outcomes.  
+Conclusion 
+OECD countries clearly expressed the importance of environmental sustainability of communication 
+networks in the 2021 OECD Council Recommendation on Broadband Connectivity and have prioritised 
+analysis of the issue in their plans of work.  
+===== PDFPAGE 37 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  37 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+Countries and sector stakeholders are developing and implementing measures to minimise negative 
+environmental impacts and the enabling possibilities of connected digital technologies to help meet climate 
+goals. Of note among these are the energy efficiency and decarbonisation of networks, the transition to 
+future-proof networks and the advancement of ecological considerations within the devices market on both 
+industry and consumer sides.  
+Measurement is critical to ensure progress. Methods and frameworks exist to understand the 
+environmental footprint of connectivity and ensure improvement, though there is a need for enhancement 
+of harmonisation in the implementation of those methods and reporting. 
+Finally, communication regulators are facing challenges as they go forward aligning green and digital 
+policies within the scope of their purview. Communication regulators are one important agent, among 
+others, that have influence on the environmental sustainability of networks. As countries advance in the 
+pursuit of aligning the green and digital transitions, governments and legislators should assess their 
+existing institutional framework. It is important that countries have an institutional framework that is well-
+adapted to foster the co-ordination mechanisms and regulatory co-operation needed to ensure the 
+environmental sustainability of this sector and the maximisation of its enabling effects. 
+ 
+ 
+===== PDFPAGE 38 =====
+38  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+References 
+ 
+ADEME and Arcep (2023), Évaluation de l’impact environnemental du numérique en France et 
+analyse prospective, Analyse prospective à 2030 et 2050, 
+https://www.arcep.fr/uploads/tx_gspublication/etude-prospective-2030-2050_mars2023.pdf 
+(accessed on 3 April 2024). 
+[115] 
+ADEME and Arcep (2022), Évaluation de l’impact environnemental du numérique en France et 
+analyse prospective, État des lieux et pistes d’action 1, er volet de l’étude, 
+https://www.arcep.fr/uploads/tx_gspublication/etude-numerique-environnement-ademe-arcep-
+volet01_janv2022.pdf (accessed on 3 April 2024). 
+[97] 
+ADEME and Arcep (2022), Évaluation de l’impact environnemental du numérique en France et 
+analyse prospective, Évaluation environnementale des équipements et infrastructures 
+numériques en France, 2 ème volet de l’étude, 
+https://www.arcep.fr/uploads/tx_gspublication/etude-numerique-environnement-ademe-arcep-
+volet02_janv2022.pdf (accessed on 21 March 2024). 
+[52] 
+AKOS (2022), “Trajnostna zaveza”, https://www.akos-
+rs.si/fileadmin/user_upload/dokumenti/Brosure_in_publikacije/AKOS_trajnostna-zaveza.pdf 
+(accessed on 29 March 2024). 
+[160] 
+American Tower (2023), “Sustainability Report 2022”, 
+https://pardot.americantower.com/l/25692/2023-07-
+19/7l27l4/25692/1704409610oPhsMlfz/atc_responsibility_american_tower_2022_sustainabilit
+y_report.pdf (accessed on 12 April 2024). 
+[44] 
+Apple (2024), Longevity, by Design, 
+https://support.apple.com/content/dam/edam/applecare/images/en_US/otherassets/programs/
+Longevity_by_Design.pdf. 
+[61] 
+Arcep (2024), Enquête « Pour un numérique soutenable » : l’Arcep élargit sa collecte de 
+données environnementales aux équipementiers de réseaux mobiles, 
+https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/environnement-
+220224.html (accessed on 4 March 2024). 
+[114] 
+Arcep (2023), Assessing the carbon footprint of shutting down 2G and 3G networks and 
+migrating their services to 4G/5G, https://en.arcep.fr/uploads/tx_gspublication/2G-3G-
+shutdown-carbon_footprint_detailed-report_sept2023.pdf. 
+[36] 
+Arcep (2022), Enquête annuelle “Pour un numérique soutenable” - édition 2022, 
+https://www.arcep.fr/actualites/actualites-et-communiques/detail/n/environnement-enquete-
+[37] 
+===== PDFPAGE 39 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  39 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+annuelle-arcep-250422.html. 
+Arcep (2022), The digital environmental footprint in France: ADEME and Arcep submit their first 
+report to the Government, Press Release, 19 January 2022, https://en.arcep.fr/news/press-
+releases/view/n/the-environment-190122.html. 
+[144] 
+Arcep (2022), The Environment: 5G and networks’ environmental footprint: Arcep engages in 
+new work to inform the debate and identify levers of action, https://en.arcep.fr/news/press-
+releases/view/n/the-environment-140122.html (accessed on 31 January 2022). 
+[27] 
+Arcep (2019), Independent public and administrative authorities develop their collaboration to 
+tackle climate change challenges, https://en.arcep.fr/fileadmin/cru-
+1677573101/user_upload/61-19-version-anglaise.pdf (accessed on 4 March 2024). 
+[142] 
+Arcep and Arcom (2024), General policy framework for the ecodesign of digital services, 
+https://en.arcep.fr/uploads/tx_gspublication/general_policy_framework_for_the_ecodesign_of
+_digital_services_version_2024.pdf. 
+[58] 
+Arcep/ADEME Technical Experts Committee (2024), The Scope of Internet of Things (IoT) with 
+respect to Information and Communication Technologies (ICT), 
+https://www.arcep.fr/uploads/tx_gspublication/report-technical-experts_The-Scope-of-IoT-wrt-
+to-ICT_july2024.pdf (accessed on  2024). 
+[85] 
+Arcep/ADEME Technical Experts Committee (2023), Assessment of the environmental impact of 
+the ICT sector: Methodological gap analysis, 
+https://en.arcep.fr/uploads/tx_gspublication/environment-impact-ICT-sector-methdological-
+gap-analysis_april2023.pdf (accessed on 23 March 2024). 
+[84] 
+Autorité de la concurrence et al. (2020), Accord de Paris et urgence climatique : Enjeux de 
+régulation, https://www.arcep.fr/fileadmin/user_upload/publications/cooperation-
+AAI/publication_AAI-API_Accord_de_Paris_052020.pdf (accessed on 4 March 2024). 
+[143] 
+Benqassem, S. et al. (2021), Digital Technologies in Europe: an environmental life cycle 
+approach, Study commissioned by the European Parliamentary group of the Greens/EFA, 
+https://www.greenit.fr/wp-content/uploads/2021/12/EU-Study-LCA-7-DEC-EN.pdf. 
+[86] 
+BEREC (2023), BEREC Report on Sustainability Indicators for Electronic Communications 
+Networks and Services, https://www.berec.europa.eu/en/document-
+categories/berec/reports/berec-report-on-sustainability-indicators-for-electronic-
+communications-networks-and-services. 
+[116] 
+BEREC (2022), BEREC Report on Sustainability: Assessing BEREC’s contribution to limiting the 
+impact of the digital sector on the environment, 
+https://www.berec.europa.eu/system/files/2022-07/10282-berec-report-on-sustainability-
+assessing_0_3.pdf (accessed on 3 April 2024). 
+[124] 
+Bhagowati, B. and K. Ahamad (2019), “A review on lake eutrophication dynamics and recent 
+developments in lake modeling”, Ecohydrology & Hydrobiology, Vol. 19/1, pp. 155-166, 
+https://doi.org/10.1016/J.ECOHYD.2018.03.002. 
+[191] 
+Bieser et al., J. (2023), A review of assessments of the greenhouse gas footprint and abatement 
+potential of information and communication technology, 
+https://www.zora.uzh.ch/id/eprint/228892/1/2023_A%20review%20of%20assessments%20of
+%20the%20greenhouse%20gas%20footprint%20and%20abatement%20potential%20of%20i
+[78] 
+===== PDFPAGE 40 =====
+40  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+nformation%20and%20c.pdf. 
+BIPT (2022), Communication of 29 November 2022 on the study regarding the sustainability of 
+the telecom networks in Belgium, https://www.bipt.be/consumers/publication/communication-
+of-29-november-2022-on-the-study-regarding-the-sustainability-of-the-telecom-networks-in-
+belgium (accessed on 17 January 2024). 
+[155] 
+BIPT (2019), Strategic Plan 2020-2022, 
+https://www.bipt.be/file/cc73d96153bbd5448a56f19d925d05b1379c7f21/425348345ee55f90c
+a0b2b6870780e8730b3fc5d/Strategic_plan_2020-2022.pdf (accessed on 10 January 2022). 
+[154] 
+Bremer et al. (2023), Assessing Energy and Climate Effects of Digitalization: Methodological 
+Challenges and Key Recommendations, http://dx.doi.org/10.2139/ssrn.4459526. 
+[81] 
+BT Group (2024), BT Group Carbon Abatement Methodology, https://www.bt.com/bt-
+plc/assets/documents/digital-impact-and-sustainability/tackling-climate-change/bt-group-
+carbon-abatement-methodology.pdf (accessed on 2 April 2024). 
+[128] 
+BT Group (2023), BT Group Value Chain: Greenhouse Gas Protocol accounting and, 
+https://www.bt.com/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-
+archive/2023/2023-bt-group-value-chain-scope3.pdf (accessed on 2 April 2024). 
+[127] 
+BTK (2024), Sürdürülebiliryesil Bilişim Teknolojinin, 
+https://www.btk.gov.tr/uploads/pages/arastirma-raporlari/surdurulebilir-yesil-bilisim-raporu-20-
+mart.pdf. 
+[162] 
+Calvino, F. et al. (2018), “A taxonomy of digital intensive sectors”, OECD Science, Technology 
+and Industry Working Papers, No. 2018/14, OECD Publishing, Paris, 
+https://doi.org/10.1787/f404736a-en. 
+[196] 
+Carbon Trust (2021), Carbon impact of video streaming, https://www.carbontrust.com/our-work-
+and-impact/guides-reports-and-tools/carbon-impact-of-video-streaming (accessed on 
+18 June 2024). 
+[109] 
+CNMC (2021), “Plan de Actuaciones 2021-2022”, 
+https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/20210507_Plan%20de%20A
+ctuaciones_def.pdf (accessed on 29 March 2024). 
+[153] 
+CNMC (2020), “Plan de Actuación 2020 de la Comisión Nacional de los Mercados y la 
+Competencia”, 
+https://www.cnmc.es/sites/default/files/editor_contenidos/CNMC/202005_Plan_Actuaci%C3%
+B3n_2020_revisadoCOVID19.pdf (accessed on 29 March 2024). 
+[152] 
+Commerce Commission (2023), “Collaboration and Sustainability Guidelines”, 
+https://comcom.govt.nz/__data/assets/pdf_file/0033/335985/Collaboration-and-Sustainability-
+Guidelines-30-November-2023.pdf (accessed on 10 April 2024). 
+[175] 
+Commerce Commission (2023), “Tauākī Whakamaunga Atu Statement of Intent”, 
+https://comcom.govt.nz/__data/assets/pdf_file/0016/321721/Statement-of-Intent-2023-
+2027.pdf (accessed on 9 April 2024). 
+[158] 
+ComReg (2023), “Electronic Communications Strategy Statement 2023-2025”, 
+https://www.comreg.ie/media/2023/08/ComReg-ECS-Strategy-Statement-English-Final-for-
+Web.pdf (accessed on 11 March 2024). 
+[149] 
+===== PDFPAGE 41 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  41 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+ComReg (2019), Call for Inputs – Connectivity and Decarbonisation | Commission for 
+Communications Regulation, https://www.comreg.ie/?dlm_download=call-for-inputs-
+connectivity-and-decarbonisation (accessed on 11 March 2024). 
+[147] 
+Cox, J. (2022), McKinsey: The Inflation Reduction Act: Here’s what’s in it. [15] 
+Crown Castle (2023), “Environmental, Social & Governance Report 2022”, 
+https://www.crowncastle.com/esg/resources/2022-environmental-social-governance-report.pdf 
+(accessed on 12 April 2024). 
+[47] 
+Deloitte (2022), “Sustainability of telecommunication networks and operators in Belgium”, 
+https://www.bipt.be/file/cc73d96153bbd5448a56f19d925d05b1379c7f21/d1377c384b31c28f0
+7f51639854fe52eb96adf2e/sustainability_bipt-ibpt_report.pdf (accessed on 17 January 2024). 
+[117] 
+Digital Connectivity Forum (2023), UK’s largest connectivity providers commit to working together 
+to reduce greenhouse gas (GHG) emissions, https://www.connectivityuk.org/2023/07/13/uks-
+largest-connectivity-providers-commit-to-working-together-to-reduce-greenhouse-gas-ghg-
+emissions/ (accessed on 28 February 2024). 
+[38] 
+Digitaliserings- og forvaltningsdepartementet (2024), Tildelingsbrev for 2024 til Nasjonal 
+kommunikasjonsmyndighet, https://nkom.no/om-nkom/kva-gjer-
+nkom/_/attachment/download/3442e98a-07d9-420e-ab62-
+9a50c894514b:86b83330b78b8ed961094e3bc5190c31477650a7/Tildelingsbrev%20for%202
+024%20til%20Nasjonal%20kommunikasjonsmyndighet.pdf. 
+[159] 
+DIST (2023), “UK Wireless Infrastructure Strategy”, 
+https://assets.publishing.service.gov.uk/media/64357c81877741001368d7fd/uk_wireless_infr
+astructure_strategy.pdf (accessed on 28 February 2024). 
+[163] 
+Elisa (2020), Reducing the carbon footprint of base stations – Elisa wins the world’s first liquid-
+cooled 5G base station, Press release, ePressi, 6 March 2020, 
+https://www.epressi.com/tiedotteet/telekommunikaatio/tukiasemien-hiilijalanjalkea-
+pienemmaksi-elisalle-maailman-ensimmainen-nestejaahdytteinen-5g-tukiasema.html. 
+[23] 
+Elisa Automate (2020), A Decade of Experience in Automation, https://elisaautomate.com/elisa-
+story/ (accessed on 9 December 2020). 
+[22] 
+Ericsson (2023), Why AI-powered RAN is an energy efficiency breakthrough, 12 January 2023, 
+https://www.ericsson.com/en/blog/2023/1/ai-powered-ran-energy-efficiency. 
+[20] 
+ETSI (2018), ETSI EN 303 472 V1.1.1 (2018-10) Energy Efficiency measurement methodology 
+and metrics for RAN equipment, 
+https://cdn.standards.iteh.ai/samples/50094/2e7899752ef04d8983aea102e24590fe/ETSI-EN-
+303-472-V1-1-1-2018-10-.pdf (accessed on 22 March 2024). 
+[96] 
+ETSI (2015), ETSI EN 303 215 V1.3.1 Measurement methods and limits for power consumption 
+in broadband telecommunication networks equipment, 
+https://cdn.standards.iteh.ai/samples/42481/41b6c7de3e8046bba8df9089613d4fcf/ETSI-EN-
+303-215-V1-3-1-2015-04-.pdf (accessed on 22 March 2024). 
+[95] 
+European Commission (2024), Green and sustainable telecom networks, https://joint-research-
+centre.ec.europa.eu/scientific-activities-z/green-and-sustainable-telecom-networks_en 
+(accessed on 2 April 2024). 
+[166] 
+===== PDFPAGE 42 =====
+42  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+European Commission (2023), ICT task force study – Final report, Publications Office of the 
+European Union, https://data.europa.eu/doi/10.2760/486253. 
+[9] 
+European Commission (2022), “Communication From The Commission Guidelines on State aid 
+for broadband networks 2023/C 36/01”, https://eur-lex.europa.eu/legal-
+content/EN/TXT/?uri=CELEX:52023XC0131(01) (accessed on 10 April 2024). 
+[165] 
+European Commission: Joint Research Centre (2024), Identifying common indicators for 
+measuring the environmental footprint of electronic communications networks (ECNs) for the 
+provision of electronic communications services (ECSs), Publications Office of the European 
+Union, https://doi.org/10.2760/093662 (accessed on 8 April 2024). 
+[100] 
+European Information Technology Observatory (2002), The Impact of ICT on Sustainable 
+Development. 
+[177] 
+European Parliament (2023), Circular economy: definition, importance and benefits, 
+https://www.europarl.europa.eu/topics/en/article/20151201STO05603/circular-economy-
+definition-importance-and-benefits (accessed on 23 April 2024). 
+[187] 
+European Union (2022), Directive (EU) 2022/2464 of the European Parliament and of the Council 
+of 14 December 2022 amending Regulation (EU) No 537/2014, Directive 2004/109/EC, 
+Directive 2006/43/EC and Directive 2013/34/EU, as regards corporate sustainability reporting 
+(Text with, https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32022L2464 
+(accessed on 8 April 2024). 
+[90] 
+European Union (2014), Directive 2014/95/EU of the European Parliament and of the Council of 
+22 October 2014 amending Directive 2013/34/EU as regards disclosure of non-financial and 
+diversity information by certain large undertakings and groups Text with EEA relevance, 
+https://eur-lex.europa.eu/eli/dir/2014/95/oj (accessed on 8 April 2024). 
+[89] 
+FCC (2022), NEPA FAQ, https://www.fcc.gov/general/nepa-faq (accessed on 3 April 2024). [172] 
+Finland Ministry of Transport and Communications (2021), “Climate and Environmental Strategy 
+for the ICT Sector”. 
+[156] 
+Fraunhofer-Institut für Zuverlässigkeit und Mikrointegration, IZM (2023), Environmental 
+technology assessment of mobile communication in Germany (UTAMO), 
+https://www.umweltbundesamt.de/sites/default/files/medien/479/publikationen/texte_26-
+2023_umweltbezogene_technikfolgenabschaetzung_mobilfunk_in_deutschland.pdf 
+(accessed on 13 March 2024). 
+[123] 
+Frontier Economics (2022), Climate Change and its Effect on Network Resilience - A study by 
+Frontier Economics, https://www.comreg.ie/publication/climate-change-and-its-effect-on-
+network-resilience-a-study-by-frontier-economics (accessed on 11 March 2024). 
+[148] 
+G20 (2021), G20 Guidelines for Financing and Fostering High-Quality Broadband Connectivity 
+for a Digital World, Italian G20 Presidency for the G20 Infrastructure Working Group, October 
+2021, http://www.g20.utoronto.ca/2021/G20-Guidelines-for-Financing-and-Fostering-High-
+Quality-Broadband-Connectivity-for-a-Digital-World.pdf. 
+[185] 
+GeSI (2017), ICT Sector Guidance built on the GHG Protocol Product Life Cycle Accounting and 
+Reporting Standard, https://ghgprotocol.org/sites/default/files/2023-03/GHGP-ICTSG%20-
+%20ALL%20Chapters.pdf (accessed on 22 March 2023). 
+[104] 
+===== PDFPAGE 43 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  43 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+GeSI and Carbon Trust (2015), GeSI Mobile Carbon Impact, https://www.gesi.org/research/gesi-
+mobile-carbon-impact (accessed on 2 April 2024). 
+[112] 
+Gómez, M. et al. (2023), “Critical and strategic metals in mobile phones: A detailed 
+characterisation of multigenerational waste mobile phones and the economic drivers for 
+recovery of metal value”, Journal of Cleaner Production, Vol. 419, p. 138099, 
+https://doi.org/10.1016/J.JCLEPRO.2023.138099. 
+[54] 
+Google (2024), Learn when you’ll get software updates on Google Pixel phones, 
+https://support.google.com/pixelphone/answer/4457705. 
+[59] 
+Government of Colombia (2009), LEY 1341 DE 2009, 
+https://normograma.legislacionarl.co/arl/compilacion/docs/ley_1341_2009.htm#40 (accessed 
+on 4 March 2024). 
+[145] 
+Government of Costa Rica (2008), Fortalecimiento y Modernización de las Entidades Públicas 
+del Sector Telecomunicaciones, 
+http://www.pgrweb.go.cr/scij/Busqueda/Normativa/Normas/nrm_texto_completo.aspx?param1
+=NRTC&nValor1=1&nValor2=63786&nValor3=133728&strTipM=TC (accessed on 
+1 February 2024). 
+[136] 
+Government of Ireland (2021), Climate Action and Low Carbon Development (Amendment) Bill 
+2021, https://www.gov.ie/en/publication/984d2-climate-action-and-low-carbon-development-
+amendment-bill-2020/ (accessed on 8 February 2022). 
+[146] 
+Government of Spain (2021), Ley 7/2021, de 20 de mayo, de cambio climático y transición 
+energética, https://www.boe.es/eli/es/l/2021/05/20/7 (accessed on 28 March 2024). 
+[151] 
+Government of Türkiye (2023), Twelfth Development Plan (2024-2028), 
+https://www.sbb.gov.tr/wp-content/uploads/2023/12/On-Ikinci-Kalkinma-Plani_2024-
+2028_11122023.pdf. 
+[161] 
+Greenhouse Gas Protocol (2015), GHG Protocol Scope 2 Guidance, 
+https://ghgprotocol.org/sites/default/files/2023-03/Scope%202%20Guidance.pdf. 
+[41] 
+Greenhouse Gas Protocol (2011), Corporate Value Chain (Scope 3) Accounting and Reporting 
+Standard, https://ghgprotocol.org/corporate-value-chain-scope-3-standard (accessed on 
+18 June 2024). 
+[101] 
+Greenhouse Gas Protocol (2011), Greenhouse Gas Protocol Product Life Cycle Accounting and 
+Reporting Standard, https://ghgprotocol.org/product-standard. 
+[103] 
+Greenhouse Gas Protocol (2004), GHG Protocol Revised, 
+https://ghgprotocol.org/sites/default/files/standards/ghg-protocol-revised.pdf. 
+[87] 
+GRI (2024), GRI Standards, https://www.globalreporting.org/how-to-use-the-gri-standards/gri-
+standards-english-language/ (accessed on 8 April 2024). 
+[88] 
+GSA (2023), 2G-3G Switch-Off December-2023 Member Report, https://gsacom.com/paper/2g-
+3g-switch-off-december-2023-member-report/. 
+[34] 
+GSMA (2024), ESG Metrics for Mobile White Paper, https://www.gsma.com/solutions-and-
+impact/connectivity-for-good/external-affairs/esg-metrics-for-mobile/ (accessed on 
+18 June 2024). 
+[99] 
+===== PDFPAGE 44 =====
+44  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+GSMA (2024), Going green: measuring the energy efficiency of mobile networks, 
+https://data.gsmaintelligence.com/api-web/v2/research-file-
+download?id=79791160&file=270224-Measuring-energy-efficiency-of-mobile-networks.pdf. 
+[18] 
+GSMA (2024), “Mobile Net Zero 2024 State of the Industry on Climate Action”, 
+https://www.gsma.com/betterfuture/wp-content/uploads/2024/02/Mobile-Net-Zero-2024-State-
+of-the-Industry-on-Climate-Action.pdf (accessed on 9 April 2024). 
+[39] 
+GSMA (2023), Methodology: Estimating the number of dormant phones worldwide, 
+https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-
+content/uploads/2023/06/Research-Methodology-2023.pdf. 
+[53] 
+GSMA (2019), Energy Efficiency: An Overview, 
+https://www.gsma.com/futurenetworks/wiki/energy-efficiency-2/. 
+[17] 
+GSMA (2019), The Enablement Effect, https://www.gsma.com/betterfuture/climate-
+action/enablement-effect (accessed on 1 April 2024). 
+[113] 
+GSMA Intelligence (2024), GSMA Intelligence, https://www.gsmaintelligence.com/ (accessed on 
+10 April 2024). 
+[42] 
+GSMA, GeSI and ITU (2023), Scope 3 Guidance for Telecommunications Operators, 
+https://www.gsma.com/betterfuture/resources/scope-3-guidance (accessed on 
+22 March 2023). 
+[102] 
+Helios Towers (2021), “Carbon Reduction Roadmap 2021”, 
+https://www.heliostowers.com/media/xxehvof3/ht-carbon-reduction-roadmap-presentation.pdf 
+(accessed on 12 April 2024). 
+[46] 
+Hertin, F. and J. Berkhout (2001), Impacts of Information and Communication Technologies on 
+Environmental Sustaimability: spectualations and evidence. 
+[178] 
+Hilty, L. and B. Aebischer (2014), “ICT for Sustainability: An Emerging Research Field”, in 
+Advances in Intelligent Systems and Computing, ICT Innovations for Sustainability, Springer 
+International Publishing, Cham, https://doi.org/10.1007/978-3-319-09228-7_1. 
+[8] 
+IEA (2024), Data Centres and Data Transmission Networks. [19] 
+IEA (2024), Electricity 2024, IEA, Paris, https://iea.blob.core.windows.net/assets/6b2fd954-2017-
+408e-bf08-952fdd62118a/Electricity2024-Analysisandforecastto2026.pdf. 
+[48] 
+IEA (2024), Renewable Energy Progress Tracker, https://www.iea.org/data-and-statistics/data-
+tools/renewable-energy-progress-tracker (accessed on 1 March 2024). 
+[139] 
+IEA (2023), Energy Technology Perspectives, IEA, Paris, https://www.iea.org/reports/energy-
+technology-perspectives-2023. 
+[10] 
+IEA (2023), Tracking Clean Energy Progress 2023 – Analysis - IEA, 
+https://www.iea.org/reports/tracking-clean-energy-progress-2023 (accessed on 16 April 2024). 
+[69] 
+IEA (2017), The Future of Trucks: Implications for energy and the environment, 
+https://iea.blob.core.windows.net/assets/a4710daf-9cd2-4bdc-b5cf-
+5141bf9020d1/TheFutureofTrucksImplicationsforEnergyandtheEnvironment.pdf. 
+[75] 
+IHS Towers (2023), “2022 Sustainability Report”, [45] 
+===== PDFPAGE 45 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  45 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+https://www.ihstowers.com/content/dam/ihs/corporate/documents/sustainability/Sustainability-
+reports/2022-Sustainability-Report.pdf (accessed on 12 April 2024). 
+IPCC (2022), Climate Change 2022: Mitigation of Climate Change, 
+https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_FullReport.pdf. 
+[193] 
+ISED (2023), Spectrum Outlook 2023 to 2027, https://ised-isde.canada.ca/site/spectrum-
+management-telecommunications/en/spectrum-allocation/spectrum-outlook-2023-2027 
+(accessed on 27 February 2024). 
+[168] 
+ISO (2006), ISO 14040:2006, Environmental management — Life cycle assessment — Principles 
+and framework, https://www.iso.org/standard/37456.html. 
+[179] 
+ISO (2006), ISO 14044:2006, Environmental management — Life cycle assessment — 
+Requirements and guidelines, https://www.iso.org/standard/38498.html. 
+[180] 
+ISO/TC 207/SC 1 (2006), Life cycle perspective - what ISO 14001 includes, 
+https://committee.iso.org/sites/tc207sc1/home/projects/published/iso-14001---environmental-
+manage/life-
+cycle.html#:~:text=Stages%20in%20a%20life%20cycle,life%20treatment%2C%20and%20fina
+l%20disposal. 
+[181] 
+ITU-T (2023), ITU/WMO/UNESCO IOC Joint Task Force to investigate the use of submarine 
+telecommunications cables for ocean and climate monitoring and disaster warning, 
+https://www.itu.int/en/ITU-T/climatechange/task-force-sc/Pages/default.aspx. 
+[77] 
+ITU-T (2023), L.1400: Overview and general principles of methodologies for assessing the 
+environmental impact of information and communication technologies, 
+https://www.itu.int/rec/T-REC-L.1400. 
+[80] 
+ITU-T (2022), L.1480 : Enabling the Net Zero transition: Assessing how the use of information 
+and communication technology solutions impact greenhouse gas emissions of other sectors, 
+https://www.itu.int/rec/T-REC-L.1480-202212-I (accessed on 19 June 2024). 
+[94] 
+ITU-T (2020), L.1470 : Greenhouse gas emissions trajectories for the information and 
+communication technology sector compatible with the UNFCCC Paris Agreement, 
+https://www.itu.int/rec/T-REC-L.1470-202001-I/en (accessed on 18 June 2024). 
+[183] 
+ITU-T (2018), L.1450 : Methodologies for the assessment of the environmental impact of the 
+information and communication technology sector, https://www.itu.int/rec/T-REC-L.1450-
+201809-I/en (accessed on 22 March 2024). 
+[93] 
+ITU-T (2014), L.1410 : Methodology for environmental life cycle assessments of information and 
+communication technology goods, networks and services, https://www.itu.int/rec/T-REC-
+L.1410-201412-I/en (accessed on 21 March 2024). 
+[92] 
+ITU-T (2012), L.1420 : Methodology for energy consumption and greenhouse gas emissions 
+impact assessment of information and communication technologies in organizations, 
+https://www.itu.int/rec/T-REC-L.1420-201202-I/en (accessed on 22 March 2024). 
+[182] 
+Jungell-Michelsson, J. and P. Heikkurinen (2022), “Sufficiency: A systematic literature review”, 
+Ecological Economics, Vol. 195/May, https://doi.org/10.1016/j.ecolecon.2022.107380. 
+[192] 
+Kaack, L. et al. (2022), “Aligning artificial intelligence with climate change mitigation”, Nature [11] 
+===== PDFPAGE 46 =====
+46  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+Climate Change, Vol. 12, pp. 518-527, https://doi.org/10.1038/s41558-022-01377-7. 
+Kamiya, G. and P. Bertoldi (2024), Energy Consumption in Data Centres and Broadband 
+Communication Networks in the EU, Publications Office of the European Union, 
+https://publications.jrc.ec.europa.eu/repository/handle/JRC135926 (accessed on 
+18 June 2024). 
+[125] 
+Louguet, A. (ed.) (2023), Assessment of the energy footprint of digital actions and services, 
+Publications Office of the European Union, https://data.europa.eu/doi/10.2833/478689 
+(accessed on 3 April 2024). 
+[110] 
+LVM (2021), Climate and Environmental Strategy for the ICT Sector, 
+https://julkaisut.valtioneuvosto.fi/handle/10024/162912 (accessed on 23 March 2024). 
+[118] 
+LVM (2020), The ICT sector, climate and the environment, Interim report of the working group 
+preparing a climate and environmental strategy for the ICT sector in Finland, 
+https://julkaisut.valtioneuvosto.fi/bitstream/handle/10024/162473/LVM_2020_14.pdf. 
+[98] 
+Malmodin et al., J. (2018), “A high-level estimate of the material footprints of the ICT and E&M 
+sector”, ICT for Sustainability, EPiC Series in Computing, Vol. 52, pp. 168-186. 
+[50] 
+Malmodin, J. et al. (2024), “ICT sector electricity consumption and greenhouse gas emissions – 
+2020 outcome”, Telecommunications Policy, p. 102701, 
+https://doi.org/10.1016/J.TELPOL.2023.102701. 
+[51] 
+Malmodin, J. and D. Lundén (2018), “The energy and carbon footprint of the global ICT and E & 
+M sectors 2010-2015”, Sustainability (Switzerland), Vol. 10/9, p. 3027, 
+https://doi.org/10.3390/su10093027. 
+[126] 
+MBIE (2022), “Lifting Connectivity in Aotearoa New Zealand”, 
+https://www.mbie.govt.nz/assets/lifting-connectivity-in-aotearoa-new-zealand-december-
+22.pdf (accessed on 29 March 2024). 
+[157] 
+Mickoleit, A. (2010), Greener and Smarter: ICTs, the Environment and Climate Change, OECD 
+Publishing, https://doi.org/10.1787/5k9h3635kdbt-en. 
+[4] 
+Ministério das Comunicações (2024), Norte Conectado, https://www.gov.br/mcom/pt-br/acesso-
+a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/norte-
+conectado. 
+[33] 
+Muench et al., S. (2022), Towards a green & digital future, European Commission, 
+https://publications.jrc.ec.europa.eu/repository/handle/JRC129319. 
+[12] 
+Nafkha-Tayari et al., W. (2022), “Virtual Power Plants Optimization Issue: A Comprehensive 
+Review on Methods, Solutions, and Prospects”, Energies, Vol. 15. 
+[63] 
+Nawandar, N. and V. Satpute (2019), “IoT based low cost and intelligent module for smart 
+irrigation system”, Computers and Electronics in Agriculture, Vol. 162, pp. 979-990, 
+https://doi.org/10.1016/J.COMPAG.2019.05.027. 
+[67] 
+NGMN (2024), Reducing Environmental Impact: Best Practices and Recommendations, 
+https://www.ngmn.org/highlight/ngmn-enables-mnos-to-reduce-their-environmental-impact-
+publishes-new-report.html (accessed on 22 March 2024). 
+[108] 
+===== PDFPAGE 47 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  47 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+NGMN (2023), Green Future Networks: KPIs and Target Values for Green Network Assessment, 
+https://www.ngmn.org/publications/green-future-networks-kpis-and-target-values-for-green-
+network-assessment.html (accessed on 18 June 2024). 
+[107] 
+NGMN (2021), Green Future Networks Network Equipment Eco-Design and End to End Service 
+Footprint, https://www.ngmn.org/publications/network-equipment-eco-design-and-end-to-end-
+service-footprint.html (accessed on 22 March 2024). 
+[106] 
+NGMN (2021), NGMN Green Future Networks Project Demands Network Circularity and 
+Increased Efforts in Global Sustainability Standardization, 
+https://www.ngmn.org/highlight/ngmn-green-future-networks-project-publishes-first-two-white-
+papers.html (accessed on 22 March 2024). 
+[105] 
+Nkom (2024), Analysis of the environmental footprint from the Norwegian digital infrastructure, 
+https://doffin.no/notices/2024-105544. 
+[120] 
+Nokia (2024), Nokia and Orange announce extreme deep sleep energy power saving mode, 
+Press release, 20 February 2024, https://www.nokia.com/about-
+us/news/releases/2024/02/20/nokia-and-orange-announce-extreme-deep-sleep-energy-
+power-saving-mode/. 
+[21] 
+Nokia (2024), Nokia utilizes Intel technology to drive greater 5G network energy savings through 
+software innovations and new chips #MWC24, Press Release, 21 February 2024, 
+https://www.nokia.com/about-us/news/releases/2024/02/21/nokia-utilizes-intel-technology-to-
+drive-greater-5g-network-energy-savings-through-software-innovations-and-new-chips-
+mwc24/. 
+[24] 
+NTT (2021), Progress on environmental targets, https://group.ntt/en/environment/data/strategy/. [130] 
+OECD (2024), “Digital Technologies and the Environment”, in OECD Digital Economy Outlook 
+2024 (Volume 2): Strengthening Connectivity, Innovation and Trust, OECD Publishing, Paris, 
+https://doi.org/10.1787/3adf705b-en. 
+[1] 
+OECD (2024), Financing broadband networks of the future, OECD Publishing, Paris, 
+https://doi.org/10.1787/eafc728b-en. 
+[43] 
+OECD (2024), Going Digital Toolkit, Indicator 56, https://goingdigital.oecd.org/en/indicator/56. [111] 
+OECD (2024), “Next generation wireless networks and the connectivity ecosystem”, in OECD 
+Digital Economy Outlook 2024 (Volume 1): Embracing the Technology Frontier, OECD 
+Publishing, Paris, https://doi.org/10.1787/45ba765d-en. 
+[28] 
+OECD (2024), Review of relevance of the OECD Recommendation on ICTs and the 
+Environment, OECD Publishing, Paris, https://doi.org/10.1787/216766c6-en. 
+[5] 
+OECD (2024), The Role of Economic Regulators in the Green Transition: Driving Sustainable 
+Change in Network Sectors, OECD Publishing, Paris, https://doi.org/10.1787/7d4704c9-en. 
+[135] 
+OECD (2024), Trends in access and connectivity, OECD Publishing, Paris, 
+https://doi.org/10.1787/3adf705b-en. 
+[133] 
+OECD (2023), “Climate adaptation: Why local governments cannot do it alone”, OECD 
+Environment Policy Papers, No. 38, OECD Publishing, Paris, 
+https://doi.org/10.1787/be90ac30-en. 
+[173] 
+===== PDFPAGE 48 =====
+48  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+OECD (2022), “Broadband networks of the future”, OECD Digital Economy Papers, No. 327, 
+OECD Publishing, Paris, https://doi.org/10.1787/755e2d0c-en. 
+[16] 
+OECD (2022), “Communication regulators of the future”, OECD Digital Economy Papers, 
+No. 333, OECD Publishing, Paris, https://doi.org/10.1787/f02209e6-en. 
+[134] 
+OECD (2022), “Developments in spectrum management for communication services”, OECD 
+Digital Economy Papers, No. 332, OECD Publishing, Paris, https://doi.org/10.1787/175e7ce5-
+en. 
+[49] 
+OECD (2022), “Measuring the environmental impacts of artificial intelligence compute and 
+applications: The AI footprint”, OECD Digital Economy Papers, No. 341, OECD Publishing, 
+Paris, https://doi.org/10.1787/7babf571-en. 
+[7] 
+OECD (2021), Environmental considerations in competition enforcement, 
+https://www.oecd.org/daf/competition/environmental-considerations-in-competition-
+enforcement.htm. 
+[174] 
+OECD (2021), Recommendation of the Council on Broadband Connectivity, 
+https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0322. 
+[2] 
+OECD (2020), Air quality and health: Mortality and welfare cost from exposure to air pollution 
+(Edition 2019), OECD Environment Statistics (database), https://doi.org/10.1787/73028839-en 
+(accessed on 16 April 2024). 
+[72] 
+OECD (2018), “IoT measurement and applications”, OECD Digital Economy Papers, No. 271, 
+OECD Publishing, Paris, https://doi.org/10.1787/35209dbf-en. 
+[62] 
+OECD (2013), “Mobile Handset Acquisition Models”, OECD Digital Economy Papers, No. 224, 
+OECD Publishing, Paris, https://doi.org/10.1787/5k43n203mlbr-en. 
+[55] 
+OECD (2012), Case Study on Critical Metals in Mobile Devices, OECD Publishing, Paris, 
+https://www.oecd.org/environment/waste/Case%20Study%20on%20Critical%20Metals%20i. 
+[56] 
+OECD (2011), OECD Guide to Measuring the Information Society 2011, OECD Publishing, Paris, 
+https://doi.org/10.1787/9789264113541-en. 
+[6] 
+OECD (2010), Recommendation of the Council on Information and Communication Technologies 
+and the Evironment, OECD/LEGAL/0380, 
+https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0380. 
+[3] 
+OECD (2007), Information Economy – Sector definitions based on the international standard 
+industry classification (ISIC 4), https://web-archive.oecd.org/2012-06-15/172386-
+38217340.pdf. 
+[83] 
+OECD (2002), Measuring the Information Economy, OECD Publishing, Paris, 
+https://www.oecd.org/content/dam/oecd/en/publications/reports/2002/11/measuring-the-
+information-economy-2002_g1gh2e2a/9789264099012-en.pdf (accessed on 8 April 2024). 
+[82] 
+OECD (forthcoming), Revisiting OECD’s definitions of the ICT sector, the Content and Media 
+sector, and Information Industries – proposed revisions based on ISIC Rev. 5. 
+[197] 
+OECD/ITF (2023), How governments can bring low-emission trucks to our roads – and fast, 
+OECD Publishing, https://doi.org/10.1787/80680242-en. 
+[74] 
+===== PDFPAGE 49 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  49 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+OECD/ITF (2023), ITF Transport Outlook 2023, https://doi.org/10.1787/b6cc9ad5-en. [70] 
+OECD/ITF (2015), Automated and Autonomous Driving, https://www.itf-
+oecd.org/sites/default/files/docs/15cpb_autonomousdriving.pdf. 
+[73] 
+Ofcom (2024), Ofcom’s Plan of Work 2024/25. [170] 
+Ofcom (2023), Connected Nations UK Report 2023, 
+https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-
+sector/infrastructure-research/connected-nations-2023/connected-nations-2023-uk-report/ 
+(accessed on 28 February 2024). 
+[164] 
+Ofcom (2021), Supporting the UK’s wireless future: Our spectrum management strategy for the 
+2020s, https://www.ofcom.org.uk/__data/assets/pdf_file/0017/222173/spectrum-strategy-
+statement.pdf (accessed on 4 March 2024). 
+[169] 
+Parliament of Poland (1997), The Constitution of the Republic of Poland, Sejm Rzeczypospolitej 
+Polskiej (SEJM), https://www.sejm.gov.pl/prawo/konst/angielski/kon1.htm (accessed on 
+12 March 2024). 
+[150] 
+Parliament of the Commonwealth of Australia (2017), Social issues relating to land-based 
+automated vehicles in Australia, 
+https://www.aph.gov.au/Parliamentary_Business/Committees/House/Former_Committees/Ind
+ustry_Innovation_Science_and_Resources/Driverless_vehicles/Report (accessed on 
+10 December 2018). 
+[76] 
+Presidential Commission on Carbon Neutrality and Green Growth (2023), Carbon Neutral Green 
+Growth Committee to Create New Growth Engines for Korea by Fostering New Green 
+Industries, 
+https://2050cnc.go.kr/base/board/read?boardManagementNo=3&boardNo=2670&searchCate
+gory=&page=3&searchType=&searchWord=&menuLevel=3&menuNo=9. 
+[13] 
+Ramboll and WIK (2023), Forschungsvorhaben Indikatoren Nachhaltigkeit, 
+https://www.bundesnetzagentur.de/DE/Fachthemen/Digitalisierung/Nachhaltigkeit/Indikatoren
+studie/Indikatorenstudie.pdf?__blob=publicationFile&v=1 (accessed on 23 March 2023). 
+[121] 
+République Française (2024), “Code des postes et des communications électroniques”, 
+https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070987/2024-04-09 
+(accessed on 9 April 2024). 
+[141] 
+République Française (2021), LOI n° 2021-1485 du 15 novembre 2021 visant à réduire 
+l’empreinte environnementale du numérique en France, 
+https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000044327272. 
+[57] 
+République Française (2010), LOI n° 2010-788 du 12 juillet 2010 portant engagement national 
+pour l’environnement (1), https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000022470434/ 
+(accessed on 29 February 2024). 
+[140] 
+Roy, R. and N. Braathen (2017), “The Rising Cost of Ambient Air Pollution thus far in the 21st 
+Century: Results from the BRIICS and the OECD Countries”, OECD Environment Working 
+Papers, No. 124, OECD Publishing, Paris, https://dx.doi.org/10.1787/d1b2b844-en. 
+[71] 
+RSPG (2023), “Report on the role of radio spectrum policy to help combat climate change”, 
+https://radio-spectrum-policy-group.ec.europa.eu/document/download/6ca7b0dc-e9c6-4757-
+[171] 
+===== PDFPAGE 50 =====
+50  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+9949-14f94689aa71_en?filename=RSPG23-038final-RSPG_Report_on_Climate_Change.pdf 
+(accessed on 3 April 2024). 
+Samsung (2024), Samsung Electronics Sustainability Report 2024: A Journey Towards A 
+Sustainable Future, 
+https://www.samsung.com/global/sustainability/media/pdf/Samsung_Electronics_Sustainabilit
+y_Report_2024_ENG.pdf. 
+[60] 
+SEC (2024), SEC Adopts Rules to Enhance and Standardize Climate-Related Disclosures for 
+Investors, https://www.sec.gov/news/press-release/2024-31 (accessed on 19 April 2024). 
+[91] 
+SFC Energy (2023), Deutsche Telekom subsidiary Power & Air Solutions secures communication 
+technology in a pilot project with emission-free fuel cells by SFC Energy, 
+https://www.sfc.com/news/deutsche-telekom-subsidiary-power-air-solutions-secures-
+communication-technology-with-emission-free-fuel-cells-by-sfc-energy/. 
+[25] 
+Shehab, M. et al. (2022), 5G Networks Towards Smart and Sustainable Cities: A Review of 
+Recent Developments, Applications and Future Perspectives, IEEE Access, 
+https://doi.org/10.1109/ACCESS.2021.3139436. (accessed on 8 April 2024). 
+[184] 
+Sörries, B. et al. (2023), “Nachhaltigkeit als Parameter”, WIK, 
+https://www.wik.org/fileadmin/user_upload/Unternehmen/Veroeffentlichungen/Diskus/2023/WI
+K_Diskussionsbeitrag_Nr_508.pdf (accessed on 3 April 2024). 
+[176] 
+SUTEL (2023), Licitación Pública No2023Lx-00000x-SUTEL, https://www.crhoy.com/wp-
+content/uploads/2023/07/borrador_pliego_condiciones_subasta_imt.pdf. 
+[137] 
+TDC Net (2024), “We empower green digital connections Annual Report 2023”, 
+https://tdcnet.com/media/goyh0bhh/tdc-net-annual-report-2023.pdf (accessed on 
+9 April 2024). 
+[40] 
+Telecoms.com (2021), KPN links €1 billion credit facility to sustainability goals - Telecoms.com, 
+https://telecoms.com/510827/kpn-links-e1-billion-credit-facility-to-sustainability-goals/ 
+(accessed on 10 August 2021). 
+[32] 
+TelecomTalk (2023), Telekom Trials New Mobile Tower Tech and Hydrogen Power at Nibirii 
+Fest, https://telecomtalk.info/telekom-trials-new-mobile-tower-tech-hydrogen/866964/. 
+[26] 
+Telefónica (2023), Consolidated Management Report, https://www.telefonica.com/en/wp-
+content/uploads/sites/5/2024/03/management-sustainability-report-2023.pdf. 
+[31] 
+Telefónica (2022), Connectivity solutions’ Life Cycle Assessment, 
+https://www.telefonica.com/en/wp-content/uploads/sites/5/2022/03/connectivity-solutions-life-
+cycle-assessment.pdf (accessed on 2 April 2024). 
+[131] 
+Telefónica (2022), Consolidated management report 2022, https://www.telefonica.com/en/wp-
+content/uploads/sites/5/2023/03/management-and-sustainability-esg-report-2022.pdf 
+(accessed on 2 April 2024). 
+[132] 
+Telefónica (2022), Telefónica Q4 2021 Financial Results, https://www.telefonica.com/en/wp-
+content/uploads/sites/5/2022/01/rdos21t4-eng.pdf. 
+[35] 
+Telefónica (2021), Telefónica issues the first sustainable hybrid bond of the telco sector, 
+amounting to 1 Billion euros, https://www.telefonica.com/en/web/press-office/-/telefonica-
+[30] 
+===== PDFPAGE 51 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  51 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+issues-the-first-sustainable-hybrid-bond-of-the-telco-sector-amounting-to-1-billion-euros 
+(accessed on 4 November 2021). 
+Telefónica (2019), Telefónica issues the first green bond of the telco sector, amounting to 1 
+billion euros, Press release, 28 January 2019, https://www.telefonica.com/en/communication-
+room/press-room/telefonica-issues-the-first-green-bond-of-the-telco-sector-amounting-to-1-
+billion-euros/. 
+[29] 
+Telekom Control Commission (2024), Annex to Decision F 1/22-125 of the Telekom Control 
+Commission 29.04.2024, 
+https://www.rtr.at/TKP/was_wir_tun/telekommunikation/spectrum/procedures/26G_3600M_20
+24/Anlage_zu_F_1_22_Zuteilungbescheid.pdf. 
+[167] 
+Telenor (2024), Avoided Emissions Opportunities for ICT Solutions in the Nordics, 
+https://www.telenor.com/binaries/sustainability/climate-and-environment/telenor-launches-its-
+first-climate-enablement-report/5075%20Telenor%20Enablement%20Report_Final.pdf. 
+[64] 
+Telia (2024), Annual and sustainability report: 2023, 
+https://www.teliacompany.com/assets/u5c1v3pt22v8/sdSKIw4u0YrvJ6N6vxNQ7/cc6658c289
+7abd8b497db54fe0241a44/telia-company-annual-and-sustainability-report-2023.pdf. 
+[65] 
+Touil, S. et al. (2022), “A review on smart irrigation management strategies and their effect on 
+water savings and crop yield”, Irrigation and Drainage, Vol. 71/5, pp. 1396-1416, 
+https://doi.org/10.1002/IRD.2735. 
+[68] 
+Traficom (2024), Energy consumption in communications networks, 
+https://tieto.traficom.fi/en/statistics/energy-consumption-communications-networks (accessed 
+on 29 February 2024). 
+[119] 
+Turk Telecom (2023), 2022 Sustainability Report: Sustainable Transformation with 
+Communication, https://www.ttyatirimciiliskileri.com.tr/media/2u2oqxv0/en-turk-telekom-
+surdurulebilirlik-raporu-h-rv3.pdf. 
+[189] 
+Turkcell (2022), Turkcell stores its energy with an environmentalist approach, 
+https://medya.turkcell.com.tr/bulletins/turkcell-cevreci-yaklasimla-enerjisini-depoluyor/. 
+[188] 
+UBA (2024), About us, https://www.umweltbundesamt.de/en/the-uba/about-us (accessed on 
+13 March 2024). 
+[122] 
+UN (1992), UNITED NATIONS FRAMEWORK CONVENTION ON CLIMATE CHANGE, 
+https://unfccc.int/files/essential_background/background_publications_htmlpdf/application/pdf/
+conveng.pdf (accessed on 1 March 2024). 
+[186] 
+United States Environmental Protection Agency (2024), Particulate Matter (PM) Basics, 
+https://www.epa.gov/pm-pollution/particulate-matter-pm-basics. 
+[194] 
+Verizon (2023), Verizon ESG Report 2023, 
+https://www.verizon.com/about/sites/default/files/Verizon-2023-ESG-Report.pdf (accessed on 
+3 April 2024). 
+[129] 
+Vodafone Türkiye (2023), Çevresel, Sosyal ve Yönetişim (ÇSY) Raporu, 
+https://cms.vodafone.com.tr/static/files/24-01/11/vodafone-turkiye-2023-cevre-sosyal-
+yonetisim-raporu_final.pdf. 
+[190] 
+===== PDFPAGE 52 =====
+52  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+Wagner, M. et al. (2022), Regional E-waste Monitor for Latin America: Results for the 13 
+countries participating in project UNIDO-GEF 5554, https://ewastemonitor.info/wp-
+content/uploads/2022/01/REM_LATAM_2022_ENG_Final.pdf. 
+[138] 
+White House (2022), Inflation Reduction Act Guidebook. [14] 
+WHO (2023), Ionizing radiation and health effects, https://www.who.int/news-room/fact-
+sheets/detail/ionizing-radiation-and-health-effects (accessed on 23 August 2024). 
+[195] 
+WIK (2021), Environmental impact of electronic communications, Study for BEREC, 
+https://www.berec.europa.eu/sites/default/files/files/document_register_store/2022/3/BoR%20
+%2822%29%2034_External%20Sustainability%20Study%20on%20Environmental%20impact
+%20of%20EC.pdf. 
+[79] 
+WIK-Consult (2020), Neutral fibre and the European Green Deal, October 2020, Study for 
+Stokab, 
+https://stokab.se/download/18.15d457b6178eff38ee02ed/1619701526100/Neutral%20fibre%2
+0and%20the%20European%20Green%20Deal%20,%20WIK-Consult.pdf. 
+[66] 
+ 
+ 
+  
+===== PDFPAGE 53 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  53 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+Annex A. Overview of methodologies assessing 
+the environmental impact of ICTs 
+Table A.1. Measurement frameworks exist to quantify the environmental impacts of ICT sector 
+Year Framework name 
+and source 
+Target and scope Direct 
+environmental 
+impacts 
+Indirect environmental  
+impacts 
+2001 Greenhouse Gas 
+(GHG) Protocol 
+(Greenhouse Gas 
+Protocol, 2004[87]) 
+Organisation level, 
+sector in general 
+Scope 1 
+Direct emissions from 
+sources 
+owned or controlled by 
+the entity 
+ 
+Scope 2* 
+Emissions from 
+purchased or 
+acquired 
+electricity, 
+steam, heat, 
+and cooling 
+ 
+Scope 3 
+Emissions from the entity’s 
+activities from sources they do 
+not own or control (optional 
+reporting category) 
+Approx. 2001 Three levels of 
+environmental 
+impact of ICTs 
+(European Information 
+Technology 
+Observatory, 2002[177]) 
+and appearing in 
+various reports such 
+as (Hertin and 
+Berkhout, 2001[178]) 
+ICT sector First order effects 
+Direct impacts of the 
+production and use of 
+ICTs 
+ 
+Second order 
+effects 
+Indirect impacts 
+related to the 
+effects of ICTs: 
+production of 
+related products 
+and distribution  
+Third order effects 
+Indirect effects on the 
+environment through increased 
+consumption and higher 
+economic growth by ICTs 
+(‘rebound effect’) 
+2006 
+Previous 
+editions 
+published in 
+1997, 1998 and 
+2000 
+Environmental 
+management - Life 
+cycle assessment 
+ISO 14044:2006, ISO 
+14040:2006 (ISO, 
+2006[179]) (ISO, 
+2006[180]) (ISO/TC 
+207/SC 1, 2006[181]) 
+Product level, 
+sector in general  
+Life cycle stages 
+Including acquisition of 
+raw materials, design, 
+production, 
+transportation/delivery, 
+use, end-of-life 
+treatment, and final 
+disposal. 
+  
+2010 2010 
+Recommendation on 
+ICTs and the 
+Environment 
+(Mickoleit, 2010[4]) 
+ICT sector Direct effects 
+Technology 
+Enabling 
+effects 
+Application 
+Systemic effects 
+Change in behaviour 
+2011 Greenhouse Gas 
+Protocol Product 
+Life Cycle 
+Accounting and 
+Reporting Standard 
+(Greenhouse Gas 
+Protocol, 2011[103]) 
+Product level, 
+sector in general  
+Life cycle stages 
+GHG emission 
+  
+2012 ITU-T 
+Recommendation 
+L.1420 (02/12) (ITU-T, 
+2012[182]) 
+Organisation level, 
+ICT sector 
+Intended to allow organisations to assess their direct (Scope 1),  
+indirect (Scope 2), and other indirect GHG emissions (Scope 3) of ICTs. 
+ 
+2014 ITU-T 
+Recommendation 
+Product level, ICT 
+sector 
+Life cycle stages 
+Part I: The 
+Second order 
+effects 
+ 
+===== PDFPAGE 54 =====
+54  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+Year Framework name 
+and source 
+Target and scope Direct 
+environmental 
+impacts 
+Indirect environmental  
+impacts 
+Previous 
+editions 
+published in 
+2012 
+L.1410 (12/2014) 
+(ITU-T, 2014[92]) 
+(Technically-
+equivalent with ETSI 
+ES 203 199 V1.3.1 
+(2015-02)) 
+methodology for 
+quantifying the first 
+order effects of ICT 
+products, networks, 
+and services, using 
+Life Cycle 
+Assessments (LCA 
+Part II: the 
+method for 
+quantifying 
+second order 
+effects by 
+comparing LCA 
+results 
+2015 GeSI Mobile Carbon 
+Impact (GeSI and 
+Carbon Trust, 
+2015[112]) 
+Product level, ICT 
+sector 
+ Enabling 
+effects 
+Mobile 
+communication 
+technologies 
+Covered 
+(rebound effect for home 
+working) 
+2017 ICT Sector Guidance 
+built on the GHG 
+Protocol Product 
+Life Cycle 
+Accounting and 
+Reporting Standard 
+(GeSI, 2017[104]) 
+Product level, ICT 
+sector 
+Life cycle stages 
+GHG emissions 
+Enabling 
+effects 
+Transport 
+Substitution 
+ 
+2018 ITU-T 
+Recommendation 
+L.1450 (09/2018) 
+(ITU-T, 2018[93]) 
+Product level, ICT 
+sector 
+Part I: The 
+methodology for 
+calculating the ICT 
+sector footprint with 
+respect to  
+life cycle GHG 
+emissions 
+Part II: The 
+methodology for 
+defining a GHG 
+emissions budget for 
+the ICT sector 
+considering a 2ºC or 
+lower trajectory 
+This 2018 Recommendation builds from the 2012 
+ITU-T L.1420 standard. 
+2019 The Enablement 
+Effect (GSMA, 
+2019[113]) 
+Product level, ICT 
+sector 
+ Enabling 
+effects 
+Mobile 
+communication 
+technologies 
+Covered  
+(rebound effect for home 
+working and ride hailing) 
+2020 ITU-T 
+Recommendation 
+L.1470 (01/20) (ITU-T, 
+2020[183]) 
+Product level, ICT 
+sector 
+Detailed trajectories of 
+GHG emissions for the 
+global ICT sector and 
+sub-sectors 
+  
+2022 ITU-T 
+Recommendation 
+L.1480 (12/22) (ITU-T, 
+2022[94]) 
+Product (solution) 
+level, ICT sector 
+ Guidance on the assessment of the use of ICT 
+solutions covering the net second order effect and 
+the higher order effects. 
+2023 Scope 3 Guidance 
+for 
+Telecommunications 
+Operators (GSMA, 
+GeSI and ITU, 
+2023[102]) 
+Organisation level, 
+ICT sector 
+  Scope 3 
+guidance for telecommunication 
+industry 
+Note: Examples given are for illustrative purposes to map the various measurement frameworks and are not exhaustive. *For the purposes of 
+this analysis, Scope 2 emissions are categorised as having indirect impacts because emissions are released where the electricity is produced. 
+It should be noted that sometimes Scope 2 emissions are categorised as direct impacts, since they are directly related to the emitting entity. 
+Blue coloured cells are methodologies specific to the ICT sector.  
+Source: Compiled by OECD, based on OECD (2024[5]) and the sources indicated. 
+===== PDFPAGE 55 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  55 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+End notes 
+ 
+1 The OECD’s current definition of information and communication technology (ICT) is goods and services 
+primarily intended to fulfil or enable the function of information processing and communication by electronic 
+means, including transmission and display (OECD, 2007[83]). The OECD’s Working Party on Digital 
+Economics, Measurement, and Analysis (WPDEMA) has a work item ongoing to update this definition, see 
+“Revisiting OECD’s definitions of the ICT sector, the Content and Media sector, and Information Industries 
+– proposed revisions based on ISIC Rev. 5” (OECD, forthcoming[197]). 
+2 The United Nations Framework Convention on Climate Change from 1992 encouraged parties to “take 
+precautionary measures to anticipate, prevent or minimise the causes of climate change and mitigate its 
+adverse effects” and that such policies and measures should “comprise all economic sectors” (UN, 
+1992[186]).  
+3  The OECD Council Recommendation on Broadband Connectivity [OECD/LEGAL/0322] states the 
+following:  
+“IV. RECOMMENDS that Adherents minimise negative environmental impacts of communication networks, by:   
+1. Supporting and promoting smart and sustainable networks and devices. 
+ 2. Encouraging communication network operators to periodically report on their environmental impacts and 
+initiatives. 
+4 See OECD “Review of Relevance of the OECD Recommendation on ICTs and the Environment” (OECD, 
+2024[5]). 
+5 The Recommendation was a building block to the “G20 Guidelines for Financing and Fostering High-
+Quality Broadband Connectivity for a Digital World”, developed with the support of the OECD (G20, 
+2021[185]). The G20 Guidelines recommend incentivising “communication network operators and other 
+sectors, such as the transportation and energy sectors, to cooperate in network development and financing 
+activities in order to minimise costs, disruption, and environmental impacts” (G20, 2021[185]). 
+6 Communication service satellites placed into orbit around the Earth have the generic types of impacts as 
+terrestrial networks but also other impacts that are challenging to assess. These include cleanliness of the 
+orbital environment in the context of the end-of-life of satellites and creation of hazardous debris as well 
+as light pollution disrupting astronomical observation. A deeper consideration of the impacts of satellites is 
+beyond the scope of this report and left for future work. 
+7 “Sufficiency”, or the similar “eco-sufficiency”, are concepts referring to an “adequate” state or level that is 
+sometimes used to refer to bringing consumption and production within ecological limits or taking actions 
+that “avoid demand for energy, materials, land and water while delivering human well-being for all within 
+planetary boundaries” (Jungell-Michelsson and Heikkurinen, 2022[192]; IPCC, 2022[193]) 
+8 Turk Telecom has 4 megawatts (MW) of solar energy installed capacity as of 2022, with plans for further 
+investment (Turk Telecom, 2023[189]). Turkcell is deploying base stations with solar panels, lithium batteries 
+and an AI-based energy management system. The energy needs of the stations are met by electricity 
+produced from solar panels and lithium batteries charged with solar energy and the energy source in use 
+is calculated and determined by the management system based on analysis of data obtained from field 
+conditions (Turkcell, 2022[188]). Vodafone Türkiye recently made a start into self-generation using solar 
+ 
+===== PDFPAGE 56 =====
+56  ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+ 
+panels after having changed its company energy procurement to 100% renewables (Vodafone Türkiye, 
+2023[190]).  
+9 The study identifies two scenarios based on identical traffic growth: a 4G-only network and a network 
+that combines 4G and a 5G deployment. Initially, 5G will generate an increase in energy consumption – 
+for a length of time that depends on different 5G rollout scenarios. After that, 5G deployment will enable 
+total energy savings of up to ten times 2020 consumption levels by 2028, compared to a scenario of 4G-
+only network densification, as well as a corresponding decrease of greenhouse gas (GHG) emissions of 
+up to eight times 2020 GHG emissions. In less densely populated areas, however, where traffic density is 
+lower, virtually non-existent gains will not be seen until 2025 at the earliest, and by 2028 at the latest. 
+10 An exchange rate of 0.845494 EUR/USD for the year 2021 from OECD Data Explorer has been used. 
+11 An exchange rate of 0.924840 EUR/USD for the year 2023 from OECD Data Explorer has been used. 
+12 The circular economy is a model of production and consumption, which involves sharing, leasing, 
+reusing, repairing, refurbishing and recycling existing materials and products for as long as possible. This 
+leads to extending the life cycle of products and reducing waste to a minimum (European Parliament, 
+2023[187]). 
+13 The OECD defines IoT as “all devices and objects whose state can be altered via the Internet, with or 
+without the active involvement of individuals”. While connected objects may require the involvement of 
+devices considered part of the “traditional Internet”, this definition excludes laptops, tablets and 
+smartphones already accounted for in current OECD broadband metrics. IoT can be categorised into Wide 
+Area IoT (devices connected through cellular technology and through Low Power Wide Area Networks) 
+and Short Area IoT (devices using unlicensed spectrum with a typical range up to 100 metres) (OECD, 
+2018[62]). 
+14 Spectrum managers seek to guarantee spectrum availability for science services, such as Earth 
+Exploration Satellite Services, which are important to monitor climate change, deforestation, etc. This 
+includes frequency and time signal, space research (SRS), space operation, earth exploration-satellite 
+(EESS), meteorological-satellite (MetSat), meteorological aids (MetAids) and radio astronomy (RAS) 
+services. See Science Services, International Telecommunications Union: 
+(https://www.itu.int/dms_pub/itu-r/opb/gen/R-GEN-SGB-2020-PDF-E.pdf#page=49&pagemode=none) . 
+15 The OECD is currently working on revising the definition of the ICT sector (OECD, forthcoming[197]). 
+16 The ITU-T L.1410, which classifies its assessment targets into ICT goods, ICT networks and ICT 
+services, is one of the important and few methodologies to assess the environmental footprint of ICT 
+products, including services, using the LCA approach. In this regard, L.1410 states the following notes on 
+the boundaries of assessment. "ICT networks and ICT services are not physical entities but logical 
+concepts which are built upon ICT goods. For this reason, it could be difficult to define their assessment 
+boundaries in detail. Consequently, it is important that their boundaries do not overlap to avoid any double 
+counting effect when an ICT service is assessed with both ICT goods and networks". 
+17 “Particulate matter contains microscopic solids or liquid droplets that are so small that they can be 
+inhaled and cause serious health problems” (United States Environmental Protection Agency, 2024[194]). 
+ 
+===== PDFPAGE 57 =====
+ENVIRONMENTAL SUSTAINABILITY OF COMMUNICATION NETWORKS  57 
+ 
+OECD DIGITAL ECONOMY PAPERS 
+      
+ 
+18 “Ionizing radiation is a type of energy released by atoms in the form of electromagnetic waves or 
+particles” (WHO, 2023[195]). 
+19 Eutrophication is a process in which a water body is increasingly enriched with essential nutrients of the 
+aquatic plants resulting in an increase of photosynthesis (Bhagowati and Ahamad, 2019[191]). 
+20 A report on sustainability indicators for 5G reported that the recent studies focused on energy 
+efficiency (20%), power consumption (17%), carbon footprint (9%) and pollution (6%) (Shehab et al., 
+2022[184]).  
+21  Global Enabling Sustainability Initiative (GeSI) is a multi-stakeholder organisation focussed on 
+sustainability for the ICT sector. 
+22 See indicator 56 of the Going Digital Toolkit (i.e. https://goingdigital.oecd.org/en/indicator/56). The 
+indicator is based on the OECD Air Emissions Accounts, https://oe.cd/ds/aea, and the OECD Structural 
+Analysis (STAN) Database, http://oe.cd/stan. Air pollution includes different air pollutants impact humans 
+and the environment in varied ways. Fine particulates (PM2.5) are smaller than 2.5 microns in diameter 
+and can penetrate deep into the respiratory tract causing severe health effects. They are potentially more 
+toxic than small particulates (PM10) and include heavy metals and toxic organic substances. PM2.5 and 
+PM10 refer to national man-made emissions only. Emissions from international transport (aviation, marine) 
+are excluded.  
+23 Digital intensity is defined according to the taxonomy described in: Calvino, F., C. Criscuolo, L. Marcolin 
+and M. Squicciarini (2018[196]), “A taxonomy of digital intensive sectors”, OECD Science, Technology and 
+Industry Working Papers, No. 2018/14, OECD Publishing, Paris, https://doi.org/10.1787/f404736a-en. 
+24 Tangible estimates of ICT’s GHG abatement potential and enabling effects are less robust due to 
+reasons such as the uncertainty about actual use case impacts in a real-life setting, and the types and 
+sizes of economy-wide rebound effects. A report indicates that the results of the studies of enabling effects 
+by communication operators should be seen as theoretical potentials (Bieser et al., 2023[78]). 
+25  3GPP is the 3rd Generation Partnership Project, which is an organisation uniting seven 
+telecommunications standard development organisations. 

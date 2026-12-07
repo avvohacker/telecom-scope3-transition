@@ -1,0 +1,6 @@
+v2 five percent|5%
+v2 category a|Category A
+v2 scope2|location-based
+v2 nearterm|near-term targets
+v2 optional|optional
+v2 coverage|coverage
