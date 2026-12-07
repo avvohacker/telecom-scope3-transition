@@ -3,9 +3,9 @@
 | Measure | Value |
 |---|---|
 | Keys cited | 87 |
-| Keys covered | 62 |
-| Keys missing | 25 |
-| Share of citations covered | 71.3% |
+| Keys covered | 65 |
+| Keys missing | 22 |
+| Share of citations covered | 74.7% |
 
 | Key | Citations | Card | Card status | Domain |
 |---|---|---|---|---|
@@ -61,9 +61,9 @@
 | ITU-L1410 | 3 | itu-l1410 | metadata-only | standards |
 | IHS-2025 | 3 | ihs-towers-sustainability-report-2025 | downloaded | net-zero |
 | ESRS-VC-2026-1560 | 3 | esrs-vc-2026-1560 | metadata-only | standards |
-| IEA-KEY-AI-2026 | 3 | missing | ? | ? |
-| VODAFONE-ESG-2025 | 3 | missing | ? | ? |
-| TELEFONICA-AENOR-2025 | 3 | missing | ? | ? |
+| IEA-KEY-AI-2026 | 3 | iea-key-ai-2026 | metadata-only | estimates |
+| VODAFONE-ESG-2025 | 3 | vodafone-esg-2025 | metadata-only | net-zero |
+| TELEFONICA-AENOR-2025 | 3 | telefonica-aenor-2025 | metadata-only | net-zero |
 | BT-CRP-2025 | 3 | missing | ? | ? |
 | ATT-GHG-2025 | 3 | att-ghg-2025 | downloaded | net-zero |
 | CONNECT-EUROPE-2026 | 2 | missing | ? | ? |
