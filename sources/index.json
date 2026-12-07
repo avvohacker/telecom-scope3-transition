@@ -59,8 +59,8 @@
   }
  ],
  "totals": {
-  "sources": 76,
-  "downloaded": 64,
+  "sources": 77,
+  "downloaded": 65,
   "metadata_only": 12,
   "domains": 7
  },
@@ -81,6 +81,7 @@
 {"id": "american-tower-sustainability-report-2025", "title": "2025 Sustainability Executive Report", "domain": "net-zero", "host": "americantower.com", "publisher": "American Tower Corporation", "year": 2025, "url": "https://www.americantower.com/sustainability/reporting-hub/supplemental-data", "sha256": "f2bc63521badb6a8f876dd1bc481de0aaec2a2d40331c9f3ae728f2e9487f9cb", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/americantower/american-tower-sustainability-report-2025.md"},
 {"id": "bt-cdp-climate-response-2025", "title": "BT Group 2025 CDP Corporate Questionnaire 2025", "domain": "net-zero", "host": "bt.com", "publisher": "BT Group plc", "year": 2025, "url": "https://www.bt.com/about/digital-impact-and-sustainability/our-approach", "sha256": "cc17ab3c05a5764a3b62becbe6b2c0b2cc9118ef07063422431f793ff7cf0b0a", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/bt/bt-cdp-climate-response-2025.md"},
 {"id": "bt-climate-transition-plan-2025", "title": "BT Group plc Climate Transition Plan 2025", "domain": "net-zero", "host": "bt.com", "publisher": "BT Group plc", "year": 2025, "url": "https://www.bt.com/about/digital-impact-and-sustainability/our-approach/our-policies-and-report/climate-transition-plan", "sha256": "bbdf1bd131e83a0064f9d2b67e42276e88018e428031c3670233e00569da76f3", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/bt/bt-climate-transition-plan-2025.md"},
+{"id": "cellnex-2024", "title": "Cellnex Telecom, S.A. 2024 Integrated Annual Report", "domain": "net-zero", "host": "informeanualintegrado.cellnex.com", "publisher": "Cellnex Telecom, S.A.", "year": 2025, "url": "https://informeanualintegrado.cellnex.com/files/2024/Informe_Anual_Integrado_2024_EN.pdf", "sha256": "34f0e67e141d562095f368a7373d0948c2a4f731195b5303a7d09701fe2aede8", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/cellnex/cellnex-2024.md"},
 {"id": "cellnex-integrated-annual-report-2025", "title": "Integrated Annual Report 2025", "domain": "net-zero", "host": "informeanualintegrado.cellnex.com", "publisher": "Cellnex Telecom, S.A.", "year": 2025, "url": "https://informeanualintegrado.cellnex.com/files/2025/Informe%20Anual%20Integrado%202025_EN.pdf", "sha256": "cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/cellnex/cellnex-integrated-annual-report-2025.md"},
 {"id": "gsma-mnz-2025", "title": "Mobile Net Zero 2025: State of the Industry on Climate Action", "domain": "net-zero", "host": "gsma.com", "publisher": "GSMA", "year": 2025, "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2025/07/The_GSMA-Mobile-Net-Zero-2025-State-of-the-Industry-on-Climate-Action.pdf", "sha256": "4dc1fa012ed6169c029f1bd8056f1324a970f5a01c1c90a1024c9cb820bd766b", "accessed": "2026-12-06", "status": "downloaded", "card": "sources/gsma/gsma-mnz-2025.md"},
 {"id": "ihs-towers-sustainability-report-2025", "title": "2025 Sustainability Report", "domain": "net-zero", "host": "ihstowers.com", "publisher": "IHS Holding Limited", "year": 2025, "url": "https://www.ihstowers.com/sustainability/our-reports", "sha256": "82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/ihs/ihs-towers-sustainability-report-2025.md"},
