@@ -62,7 +62,7 @@
 | IHS-2025 | 3 | ihs-towers-sustainability-report-2025 | downloaded | net-zero |
 | ESRS-VC-2026-1560 | 3 | esrs-vc-2026-1560 | metadata-only | standards |
 | IEA-KEY-AI-2026 | 3 | iea-key-ai-2026 | metadata-only | estimates |
-| VODAFONE-ESG-2025 | 3 | vodafone-esg-2025 | metadata-only | net-zero |
+| VODAFONE-ESG-2025 | 3 | vodafone-esg-2025 | downloaded | net-zero |
 | TELEFONICA-AENOR-2025 | 3 | telefonica-aenor-2025 | metadata-only | net-zero |
 | BT-CRP-2025 | 3 | bt-crp-2025 | downloaded | net-zero |
 | ATT-GHG-2025 | 3 | att-ghg-2025 | downloaded | net-zero |
@@ -70,7 +70,7 @@
 | OECD-NETWORKS | 2 | oecd-networks | downloaded | net-zero |
 | ADEME-ARCEP | 2 | adem-arcep | downloaded | net-zero |
 | GSMA-MNZ-2024 | 2 | gsma-mnz-2024 | downloaded | net-zero |
-| ITU-L1450 | 2 | itu-l1450 | metadata-only | estimates |
+| ITU-L1450 | 2 | itu-l1450 | downloaded | estimates |
 | CKH-GHG | 2 | missing | ? | ? |
 | CORDELLA-2021 | 2 | missing | ? | ? |
 | JRC-2020 | 2 | missing | ? | ? |
