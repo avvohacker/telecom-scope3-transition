@@ -9,6 +9,7 @@ url: https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-af
 file_url: https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2026/07/MobileNetZero2026.pdf
 accessed: 2026-12-06
 status: downloaded
+link_status: "2026-12-07 403 bot-blocked"
 sha256: e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30
 bytes: 6885906
 pages: 71

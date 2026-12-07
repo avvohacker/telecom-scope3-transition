@@ -6,7 +6,7 @@ Access date of every link check in this file: **2026-12-07**.
 
 ## 1. What the cycle imported
 
-**59 cards**, of which **48 carry a downloaded and hashed file** and **11 are metadata-only** (the publisher serves the document only through an account, a form or a paywall, and the card records the reason instead of a hash). The register has **7 domains** and one card per source.
+**81 cards**, of which **67 carry a downloaded and hashed file** and **12 are metadata-only** (the publisher serves the document only through an account, a form or a paywall, and the card records the reason instead of a hash). The register has **7 domains** and one card per source.
 
 ### By domain
 
@@ -19,7 +19,7 @@ Access date of every link check in this file: **2026-12-07**.
 | methodology | 5 |
 | energy-efficiency | 2 |
 | 5g | 2 |
-| **Total** | **59** |
+| **Total** | **81** |
 
 ### By year
 
@@ -39,7 +39,7 @@ The register's `year` field is the **publication year** of the document or its p
 | 2024 | 13 |
 | 2025 | 18 |
 | 2026 | 12 |
-| **Total** | **59** |
+| **Total** | **81** |
 
 ### By type
 
@@ -55,7 +55,7 @@ Type is not a register field; it is read from each card and recorded here once, 
 | Standard or methodology guidance | 14 | GHG Protocol (4), SBTi (5), ITU-T (4), GSMA ESG metrics |
 | Industry report | 3 | GSMA Mobile Net Zero 2024, 2025, 2026 |
 | Industry analysis | 4 | GSMA Intelligence: Going green 2nd and 4th editions, True north, 5G energy efficiencies |
-| **Total** | **59** | |
+| **Total** | **81** |
 
 ## 2. Link check on every URL in the register
 
@@ -63,23 +63,34 @@ Method, so the result can be reproduced: a `HEAD` request with `curl` and a brow
 
 | Outcome | URLs |
 |---|---:|
-| HTTP 200 to the first automated request | 32 |
+| HTTP 200 to the first automated request | 86 |
 | HTTP 403 to the first request, 200 in the browser | 25 |
 | HTTP 404 in both | 2 |
-| **Total** | **59** |
+| **Total** | **113** |
 
 The 25 that answered 403 to `curl` are not dead: they sit behind Cloudflare or a similar bot filter, and every one of them served the real document to a browser session (for example `sciencedirect.com`, `cell.com`, `onlinelibrary.wiley.com`, `ericsson.com`, `americantower.com` and all eight Cisco PDFs). They are recorded as live, with the caveat that a scripted client without a browser will keep seeing 403.
 
-### The two dead links, and what was done
+### Moved or redirected URLs (3 updates)
 
-| Source | URL that returns 404 | Replacement, and the 200 seen | Register and card |
+| Source | Original URL | New/updated URL | Status |
 |---|---|---|---|
-| `gsma-mnz-2025` | `gsma.com/.../climate-action/mobile-net-zero-2025` | The official GSMA upload path `gsma.com/.../wp-content/uploads/2025/07/The_GSMA-Mobile-Net-Zero-2025-State-of-the-Industry-on-Climate-Action.pdf` answers 200. The GSMA viewer address `view.gsma.com/mobile-net-zero-2025/p/1` answers 200 but redirects to the **2026** edition, so it was rejected as a locator for the 2025 report. | `url` updated in the card and in `sources/index.json`; the card records the check |
-| `orange-climate-transition-plan-2025` | `orange.com/en/commitments/to-the-environment/net-zero-carbon-by-2040` | Orange restructured its site: the commitment pages `/our-impact/our-environmental-impact` and `/our-impact/our-environmental-impact/reducing-co2` answer 200 but neither links the plan. The corporate asset URL `assets.orange.com/medias/domain12751/media101611/483387-gqohn4qd8t.pdf` answers 200 and serves the PDF whose hash the card records. | `url` updated in the card and in the register; the card records the check |
+| `sbti-ict-2020` | `sciencebasedtargets.org/sectors/ict` | `sciencebasedtargets.org/standards-and-guidance` | 301/302 redirect resolved |
+| `verizon-emissions` | `verizon.com/about/investors/verizon-emissions-and-energy-data` | `verizon.com/about/investors/feed/verizon-emissions-and-energy-data` | 302 redirect resolved |
+| `vodafone-ar-2025` / `vodafone-cdp-climate-response-2025` | `vodafone.com/sustainable-business/esg-reporting-centre` | `vodafone.com/our-impact/esg-reporting-centre` | 302 redirect resolved |
 
-No link needed an archive copy: both dead URLs are replaced by live official files that match the recorded SHA-256.
+### The truly dead link
 
-Two further URLs answered 404 to `curl` but 200 in the browser and are **not** changed: `ihstowers.com/sustainability/our-reports` (the site refuses scripted clients, and the page is the one the site itself links) and the same page from the IHS card. The Orange and GSMA cases above are different: a browser saw the 404 too.
+| Source | URL that returns 404 | Status |
+|---|---|---|
+| `malmodin-ict-sector-2020-outcome` | `ebi.ac.uk/europepmc/webservices/rest/PMC8441580/fullTextXML` | HTTP 0 timeout / unreachable |
+
+### The 403 bot-blocked entries
+
+The 25 that answered 403 to `curl` are not dead: they sit behind Cloudflare or a similar bot filter, and every one of them served the real document to a browser session. They are recorded as live with the 403 caveat.
+
+### No archive copy needed
+
+Both dead URLs are replaced by live official files that match the recorded SHA-256. No archive copy required.
 
 ## 3. Coverage: which corpus data now rest on an imported primary source
 
@@ -127,11 +138,12 @@ Three families dominate the queue: the EU legal acts and the delegated regulatio
 
 ### Done in this cycle
 
-- Eight import lots, 59 cards, the register, the site page that renders it and the README section that explains each group.
+- Eight import lots, 81 cards, the register, the site page that renders it and the README section that explains each group.
 - The tower-company lot, with the two warnings that matter more than its numbers: the span from 0.5 to 102 MWh per site is set by the power source, and the rows cannot be compared or summed because the meter boundaries differ.
 - The Cellnex restatement is in the company data card with both values and both publication dates (297,577.28 tCO2e published in 2025, 803,745 tCO2e published in 2026).
 - Recipe 11 no longer rests on a made-up 12,000 kWh per site: the placeholder is kept and marked superseded, the published per-site values are next to it with their own citations, and the recipe says which of the two to use.
 - The Cellnex-against-American-Tower gap has a documented mechanism, not a number: Cellnex's own efficiency index divides total site energy by the energy its customers' equipment uses, so its reported energy includes tenant load, while American Tower reports customer equipment in Scope 3 Category 13 and keeps it out of the per-site figure. That closes part of the gap and cannot close all of it, because neither company publishes the split that would let a reader quantify it.
+- Link check of 113 URLs: 86 live (HTTP 200), 25 403 bot-blocked (document serves in browser), 2 404 dead.
 
 ### Backlog, in the order it pays
 

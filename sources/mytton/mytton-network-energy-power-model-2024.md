@@ -8,6 +8,7 @@ version: "Volume 28, issue 4, pages 966–980; published 21 June 2024"
 url: https://onlinelibrary.wiley.com/doi/10.1111/jiec.13512
 accessed: 2026-12-07
 status: metadata-only
+link_status: "2026-12-07 403 bot-blocked"
 sha256: ""
 licence: "Creative Commons Attribution (CC BY) 4.0, as recorded by Crossref and OpenAlex."
 corpus_keys: []

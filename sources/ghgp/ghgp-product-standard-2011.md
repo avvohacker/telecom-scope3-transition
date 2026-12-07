@@ -9,6 +9,7 @@ url: https://ghgprotocol.org/product-standard
 file_url: https://ghgprotocol.org/sites/default/files/standards/Product-Life-Cycle-Accounting-Reporting-Standard_041613.pdf
 accessed: 2026-12-06
 status: downloaded
+link_status: "2026-12-07 403 bot-blocked"
 sha256: fdc21b798b9c8908f6e55e8caca22e5d8b281ede3601f6950649244d418d3c0c
 bytes: 3427182
 pages: 148

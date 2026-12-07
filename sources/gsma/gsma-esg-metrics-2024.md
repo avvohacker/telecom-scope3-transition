@@ -9,6 +9,7 @@ url: https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-af
 file_url: https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2024/06/ESG-Metrics-for-Mobile-June-2024.pdf
 accessed: 2026-12-06
 status: downloaded
+link_status: "2026-12-07 403 bot-blocked"
 sha256: 5b80120e7ee290574af305c0070565068cea4a9b6757f213b72fbdb853bab74f
 bytes: 3442403
 pages: 45

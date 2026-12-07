@@ -5,10 +5,11 @@ publisher: "Verizon Communications Inc."
 domain: net-zero
 year: 2026
 version: "Verizon Emissions Reporting, accessed 2026-12-05"
-url: https://www.verizon.com/about/investors/verizon-emissions-and-energy-data
+url: https://www.verizon.com/about/investors/feed/verizon-emissions-and-energy-data
 file_url: 
 accessed: 2026-12-07
 status: metadata-only
+link_status: "2026-12-07 moved (redirect resolved, URL updated)"
 sha256: 
 bytes: 
 pages: 
@@ -22,7 +23,7 @@ corpus_keys: [VERIZON-EMISSIONS]
 
 **Year and version.** Verizon Emissions Reporting, accessed 2026-12-05. Enterprise-wide targets: net-zero operational emissions by 2035, a 53% Scope 1+2 reduction by 2030 and a 40% Scope 3 reduction by 2035, all against a 2019 baseline; 2025 progress is reported on the same page.
 
-**Official URL.** <https://www.verizon.com/about/investors/verizon-emissions-and-energy-data>
+**Official URL.** <https://www.verizon.com/about/investors/feed/verizon-emissions-and-energy-data>
 
 **Accessed.** 2026-12-07.
 
@@ -38,7 +39,7 @@ corpus_keys: [VERIZON-EMISSIONS]
 
 ## Links
 
-- Emissions reporting page: <https://www.verizon.com/about/investors/verizon-emissions-and-energy-data>
+- Emissions reporting page: <https://www.verizon.com/about/investors/feed/verizon-emissions-and-energy-data>
 - Corpus bibliography entry: `VERIZON-EMISSIONS`.
 
 ## Note on PDF access

@@ -9,6 +9,7 @@ url: https://www.vodafone.com/~/media/Files/V/vodafone/corp/documents/performanc
 file_url: https://www.vodafone.com/~/media/Files/V/vodafone/corp/documents/performance/financial-results/2025/form-20-f-2025.pdf
 accessed: 2026-12-07
 status: downloaded
+link_status: "2026-12-07 moved (redirect resolved, URL updated)"
 sha256: 4bcd1269fd96f56bf8080387869f3650c7c8f5e0ce0d9d069795fe127e9a11bb
 bytes: 5710423
 pages: 497
@@ -45,5 +46,5 @@ Vodafone publishes two documents that carry climate data: the Annual Report 2025
 ## Links
 
 - PDF: <https://www.vodafone.com/~/media/Files/V/vodafone/corp/documents/performance/financial-results/2025/form-20-f-2025.pdf>
-- Vodafone sustainable business ESG reporting centre: <https://www.vodafone.com/sustainable-business/esg-reporting-centre>
+- Vodafone sustainable business ESG reporting centre: <https://www.vodafone.com/our-impact/esg-reporting-centre>
 - Corpus bibliography entry: `VODAFONE-AR-2025`.

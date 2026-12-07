@@ -9,6 +9,7 @@ url: https://www.cell.com/patterns/fulltext/S2666-3899(21)00188-4
 file_url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8441580/fullTextXML
 accessed: 2026-12-07
 status: downloaded
+link_status: "2026-12-07 403 cell.com; 2026-12-07 europepmc timeout/dead"
 sha256: 7218b8fa65c3c401c0d913d174f019ffd29cd6a60a649a9056480e356bd73b64
 bytes: 190570
 licence: "Creative Commons Attribution (CC BY) 4.0, recorded by Crossref and by the publisher; the article also carries a correction published 12 August 2022."

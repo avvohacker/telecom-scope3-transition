@@ -9,6 +9,7 @@ url: https://ghgprotocol.org/scope-3-technical-calculation-guidance
 file_url: https://ghgprotocol.org/sites/default/files/standards/Scope3_Calculation_Guidance_0.pdf
 accessed: 2026-12-06
 status: downloaded
+link_status: "2026-12-07 403 bot-blocked"
 sha256: d231248e0d64a9b500164ca45bba1509020e54de813a9fb97439d5ee02265432
 bytes: 2134603
 pages: 182

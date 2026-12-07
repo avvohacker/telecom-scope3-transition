@@ -8,6 +8,7 @@ version: "Volume 98, pages 361–375; December 2018"
 url: https://www.sciencedirect.com/science/article/pii/S136403211830666X
 accessed: 2026-12-07
 status: metadata-only
+link_status: "2026-12-07 403 bot-blocked"
 sha256: ""
 licence: "No open licence. The article is published by Elsevier under its TDM and user licences, and the publisher's copyright notice applies; no file was obtained."
 corpus_keys: []

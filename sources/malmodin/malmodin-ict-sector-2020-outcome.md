@@ -8,6 +8,7 @@ version: "Volume 48, issue 3, article 102701; published online 9 January 2024, A
 url: https://www.sciencedirect.com/science/article/pii/S0308596123002124
 accessed: 2026-12-07
 status: metadata-only
+link_status: "2026-12-07 403 bot-blocked"
 sha256: ""
 licence: "The article is published by Elsevier under its TDM and user licences; the article page offers no Creative Commons licence. A submitted version is deposited in SSRN as DOI 10.2139/ssrn.4424264."
 corpus_keys: []

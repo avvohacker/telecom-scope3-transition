@@ -8,6 +8,7 @@ version: "PAIA Version 1.4.7, report generated May 2025"
 url: https://www.cisco.com/c/dam/en_us/about/csr/environmental-sustainability/paia-report-cisco-mds-9148v-switch.pdf
 accessed: 2026-12-07
 status: downloaded
+link_status: "2026-12-07 403 bot-blocked"
 sha256: d5d1ee29f1d6c7c694679180f8503aa18a09ab1ea41a4a850baf2cfeea48b3b6
 bytes: 154108
 pages: 3

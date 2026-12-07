@@ -9,6 +9,7 @@ url: https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-af
 file_url: https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2024/02/Mobile-Net-Zero-2024-State-of-the-Industry-on-Climate-Action.pdf
 accessed: 2026-12-06
 status: downloaded
+link_status: "2026-12-07 403 bot-blocked"
 sha256: 551f39b05e5743545e87796920aaf3ec25c0d3913d848776b7cec5032f7d55f4
 bytes: 7737292
 pages: 51

@@ -8,6 +8,7 @@ version: "Checked on Ericsson's public product pages, 2026-12-07"
 url: https://www.ericsson.com/en/ran/accelerate-5g-everywhere
 accessed: 2026-12-07
 status: metadata-only
+link_status: "2026-12-07 403 bot-blocked"
 sha256: ""
 licence: "No document was obtained. The pages read are Ericsson's own, which carry Ericsson's copyright and reserve all rights."
 corpus_keys: []

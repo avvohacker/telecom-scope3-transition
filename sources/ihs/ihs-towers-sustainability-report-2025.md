@@ -9,6 +9,7 @@ url: https://www.ihstowers.com/sustainability/our-reports
 file_url: https://www.ihstowers.com/content/dam/ihs/corporate/documents/sustainability/Sustainability-reports/2025-Sustainability-Report.pdf
 accessed: 2026-12-07
 status: downloaded
+link_status: "2026-12-07 403 bot-blocked"
 sha256: 82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75
 bytes: 8925517
 pages: 67

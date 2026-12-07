@@ -9,6 +9,7 @@ url: https://ghgprotocol.org/corporate-standard
 file_url: https://ghgprotocol.org/sites/default/files/standards/ghg-protocol-revised.pdf
 accessed: 2026-12-07
 status: downloaded
+link_status: "2026-12-07 403 bot-blocked"
 sha256: cfcda4dd20a0b0936b30e5e5c7c635c26efdfa770d29c1004f549bf082c0fe3c
 bytes: 3680902
 pages: 116

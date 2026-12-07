@@ -5,10 +5,11 @@ publisher: "Vodafone Group Plc"
 domain: net-zero
 year: 2025
 version: "CDP 2025 cycle, reporting year ended 30 March 2025; export dated 14 December 2025"
-url: https://www.vodafone.com/sustainable-business/esg-reporting-centre
+url: https://www.vodafone.com/our-impact/esg-reporting-centre
 file_url: https://www.vodafone.com/~/media/Files/V/vodafone/corp/vodafone-group-cdp-climate-change-questionnaire-2025.pdf
 accessed: 2026-12-07
 status: downloaded
+link_status: "2026-12-07 moved (redirect resolved, URL updated)"
 sha256: 71efd8d8eac43b433fce18b56c4c865df118dcc67c67456516c53a6ea4ce3b2d
 bytes: 3743191
 pages: 1111
@@ -22,7 +23,7 @@ corpus_keys: []
 
 **Year and version.** The 2025 CDP cycle, reporting year ended 30 March 2025, with the export dated 14 December 2025. The file is the full questionnaire export CDP produces from the submission ("Word version"), 1,111 pages; Vodafone links it from its ESG reporting centre as "CDP Climate change questionnaire 2025".
 
-**Official URL.** <https://www.vodafone.com/sustainable-business/esg-reporting-centre>
+**Official URL.** <https://www.vodafone.com/our-impact/esg-reporting-centre>
 
 **Accessed.** 2026-12-07.
 
@@ -41,6 +42,6 @@ corpus_keys: []
 
 ## Links
 
-- ESG reporting centre: <https://www.vodafone.com/sustainable-business/esg-reporting-centre>
+- ESG reporting centre: <https://www.vodafone.com/our-impact/esg-reporting-centre>
 - PDF: <https://www.vodafone.com/~/media/Files/V/vodafone/corp/vodafone-group-cdp-climate-change-questionnaire-2025.pdf>
 - Corpus bibliography: no key cites the CDP response; the corpus cites the annual report and the ESG addendum.

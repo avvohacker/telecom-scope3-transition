@@ -9,6 +9,7 @@ url: https://ghgprotocol.org/corporate-value-chain-scope-3-standard
 file_url: https://ghgprotocol.org/sites/default/files/standards/Corporate-Value-Chain-Accounting-Reporing-Standard_041613_2.pdf
 accessed: 2026-12-06
 status: downloaded
+link_status: "2026-12-07 403 bot-blocked"
 sha256: c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91
 bytes: 6177981
 pages: 152

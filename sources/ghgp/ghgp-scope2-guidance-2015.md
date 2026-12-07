@@ -9,6 +9,7 @@ url: https://ghgprotocol.org/scope-2-guidance
 file_url: https://ghgprotocol.org/sites/default/files/2023-03/Scope%202%20Guidance.pdf
 accessed: 2026-12-07
 status: downloaded
+link_status: "2026-12-07 403 bot-blocked"
 sha256: b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a
 bytes: 3446578
 pages: 120

@@ -9,6 +9,7 @@ url: https://www.americantower.com/sustainability/reporting-hub/supplemental-dat
 file_url: https://www.coresite.com/hubfs/-website-documents/reports/atc_2025_sustainability_executive_report.pdf
 accessed: 2026-12-07
 status: downloaded
+link_status: "2026-12-07 403 bot-blocked"
 sha256: f2bc63521badb6a8f876dd1bc481de0aaec2a2d40331c9f3ae728f2e9487f9cb
 bytes: 3598123
 pages: 14

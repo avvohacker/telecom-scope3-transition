@@ -9,6 +9,7 @@ url: https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-c
 file_url: https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-corporate-responsibility-data-tables.pdf
 accessed: 2026-12-07
 status: metadata-only
+link_status: "2026-12-07 403 bot-blocked"
 sha256: ""
 bytes: 0
 pages: 0

@@ -9,6 +9,7 @@ url: https://www.americantower.com/sustainability/reporting-hub/supplemental-dat
 file_url: https://storage.pardot.com/25692/17828217331gZWmsT2/atc_sustainability_2025_energy_and_greenhouse_gas_emissions_data_supple.pdf
 accessed: 2026-12-07
 status: downloaded
+link_status: "2026-12-07 403 bot-blocked"
 sha256: 686ebc9ee091a613580e52d837e40dba5e9781a3d09f00fbc37eca6ad76bf922
 bytes: 155679
 pages: 5
