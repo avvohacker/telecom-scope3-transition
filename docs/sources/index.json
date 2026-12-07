@@ -59,8 +59,8 @@
   }
  ],
  "totals": {
-  "sources": 71,
-  "downloaded": 59,
+  "sources": 72,
+  "downloaded": 60,
   "metadata_only": 12,
   "domains": 7
  },
@@ -71,6 +71,7 @@
 {"id": "orange-cdp-climate-response-2026", "title": "CDP Climate Change response: no public file published", "domain": "net-zero", "host": "cdp.net", "publisher": "Orange S.A.", "year": 2026, "url": "https://www.cdp.net/en/data/scores", "sha256": "", "accessed": "2026-12-07", "status": "metadata-only", "card": "sources/orange/orange-cdp-climate-response-2026.md"},
 {"id": "telefonica-cdp-climate-response-2026", "title": "Telefónica S.A. CDP Corporate Questionnaire 2026", "domain": "net-zero", "host": "telefonica.com", "publisher": "Telefónica, S.A.", "year": 2026, "url": "https://www.telefonica.com/en/communication-room/reports/cdp-climate-change-telefonica-responses", "sha256": "cd1532fe3e013927f2ff3e2b55ad6ceffcb5d0b559504f8c144cfcd43095c82e", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/telefonica/telefonica-cdp-climate-response-2026.md"},
 {"id": "telefonica-climate-action-plan-2026", "title": "Climate Action Plan, July 2026", "domain": "net-zero", "host": "telefonica.com", "publisher": "Telefónica, S.A.", "year": 2026, "url": "https://www.telefonica.com/en/communication-room/reports/climate-action-plan", "sha256": "2ccc3f5d8a7fa18e30d575d0aed32689d618ce6d176043f2ff8000894e9ee962", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/telefonica/telefonica-climate-action-plan-2026.md"},
+{"id": "tim-ar-2025", "title": "TIM Annual Report 2025", "domain": "net-zero", "host": "gruppotim.it", "publisher": "TIM S.p.A.", "year": 2026, "url": "https://www.gruppotim.it/content/dam/gt/investitori/doc---report-finanziari/2025/Annual%20report%202025.pdf", "sha256": "45e328ae6253ce5ee00b4399ca557272443f5685f7bfa046430686479aa335ee", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/tim/tim-ar-2025.md"},
 {"id": "tim-brasil-cdp-climate-response-2026", "title": "TIM Brasil CDP Corporate Questionnaire 2026", "domain": "net-zero", "host": "tim.com.br", "publisher": "TIM S.A. (TIM Brasil), subsidiary of TIM S.p.A.", "year": 2026, "url": "https://www.tim.com.br/sobre-a-tim/sustentabilidade/ambiental", "sha256": "ba150aa88155d659436ac964e4ea8ec22b6b48a61824c58dc1fc3fcb0b2c2f29", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/tim/tim-brasil-cdp-climate-response-2026.md"},
 {"id": "tim-climate-transition-plan-2026", "title": "Il Piano di Transizione Climatica del Gruppo TIM", "domain": "net-zero", "host": "gruppotim.it", "publisher": "TIM S.p.A.", "year": 2026, "url": "https://www.gruppotim.it/en/sustainability/Climate-Transition-Plan.html", "sha256": "17da66f71d290660ec3709243669993d1da2b78276b7ec290ab6250fc0e8c804", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/tim/tim-climate-transition-plan-2026.md"},
 {"id": "tmobile-2025", "title": "2025 Corporate Responsibility Data Tables", "domain": "net-zero", "host": "t-mobile.com", "publisher": "T-Mobile US, Inc.", "year": 2026, "url": "https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-corporate-responsibility-data-tables.pdf", "sha256": "", "accessed": "2026-12-07", "status": "metadata-only", "card": "sources/tmobile/tmobile-2025.md"},
