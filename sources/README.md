@@ -11,7 +11,7 @@ The register is machine-readable as [`index.json`](index.json), which declares i
 | `id` | Stable identifier; also the file name. Prefix it with the publisher (`gsma-`, `sbti-`) so two archives cannot collide. |
 | `title` | Title as printed on the document or its official page, not a paraphrase. |
 | `publisher` | Organisation that published it. For joint publications, all of them. |
-| `domain` | Thematic domain: `net-zero`, `estimates`, `products`, `methodology`, `standards`, `energy-efficiency` or `5g`. `estimates` covers the academic literature that estimates sector or operator emissions; `products` covers product-level carbon footprint and life-cycle declarations for network equipment. |
+| `domain` | Thematic domain: `net-zero`, `estimates`, `products`, `methodology`, `standards`, `energy-efficiency` or `5g`. `net-zero` covers company climate disclosures, including the tower companies' sustainability reports; `estimates` covers the academic literature that estimates sector or operator emissions; `products` covers product-level carbon footprint and life-cycle declarations for network equipment. |
 | `year` | Publication year stated by the document or its page. Not the access year. |
 | `version` | Edition, revision or effective date, when the document states one. |
 | `url` | Official landing page, or the file itself when the publisher offers no page. |
@@ -128,3 +128,30 @@ Reading the table:
 - **The PAIA report is not comparable with the others.** It uses a streamlined screening model rather than a full ISO 14040/14044 assessment, models the use in Europe rather than the United States, publishes two configurations with a wide uncertainty band, and states that its results are not intended for comparison. Putting its 2.9–3.6 tCO2e next to the 5.0 tCO2e of the ISO-aligned switch would be a method error, not a finding.
 - **A product footprint tracks the use-stage assumption.** The N9324C's 16.6 tCO2e follows from 6,832.8 kWh a year, not from a different boundary; change the grid or the lifetime and the number moves. That is why the declaration must travel with its assumptions.
 - **No public declaration exists for the two vendors the lot started from.** Nokia supplies EPDs to customers and Ericsson publishes relative reductions against an unpublished baseline. An operator's Category 2 for their hardware cannot be built from a public figure today, and the archive records the absence rather than substituting a model.
+
+## Tower and passive-infrastructure disclosures
+
+Five tower companies' reports, imported on 2026-12-07, are the first sources in this archive that put a number on the site rather than on the company: they are the other half of the boundary problem, because a mobile operator's site energy is a tower company's Scope 1-2 and the operator's Category 8. Every value below was read in the document named; the values marked *derived* are this archive's arithmetic on two figures the company publishes, not a company metric.
+
+| Company | Sites declared | Energy per site (MWh/yr) | Renewable electricity | Year | What the per-site figure covers |
+|---|---|---|---|---|---|
+| American Tower | ~150,000 communications sites | **11.0 company-wide, published**; Africa and Asia-Pacific 53.1, Europe 2.0, Latin America 0.5, United States and Canada 1.9 | No share stated; 58,775 MWh on-site renewable and 38,246 MWh purchased renewable within a 2,031,394 MWh total | 2025 | American Tower-metered operational energy, customer equipment excluded; data centres outside the per-site table |
+| Cellnex | 113,801 sites | 12.5 *derived* (1,421,442 MWh / 113,801); the company publishes emissions instead: **5 tCO2e/site**, whole footprint, market-based | 100% since FY25, from 77% in 2019 and 91% in 2024 | 2025 | Group energy total; the report gives no per-site energy and no meter boundary |
+| IHS Towers | 37,590 towers | 102.0 *derived* (3,833,903 MWh / 37,590); tower diesel and tower electricity alone 99.5 | No share stated; 43% of African sites excluding South Africa on hybrid diesel-solar-battery, 38% with solar | 2025 | Group energy total, about 89% of it diesel burnt at towers |
+| SBA Communications | 46,328 towers | 1.2 *derived*, electricity only (54.5 GWh / 46,328); fuel 35.5 GWh not split by asset | 41% of electricity (22.3 of 54.5 GWh) | 2025 | Company electricity, customer consumption excluded |
+| Vantage Towers | 48,167 towers | 3.4 *derived* (164,315 MWh / 48,167) | About 97% (159,686 of 164,315 MWh) | FY25 | Group energy total, grid-dominated |
+
+Reading the table:
+
+- **The span is two orders of magnitude, and it is the power source that sets it.** A grid-connected European site is 2.0 to 3.4 MWh a year; an African site on diesel is about 53 MWh at American Tower and about 102 MWh at IHS. The same table gives the reason in emissions terms: American Tower reports 0.07 tCO2e per MWh in Europe and 0.53 in Africa and Asia-Pacific.
+- **The per-site figures are not comparable across rows without the meter boundary.** Only American Tower states what the boundary excludes (customer equipment) and only IHS states what dominates it (its own diesel). Cellnex's 12.5 MWh per site sits in the European range by location and above it by value, and no document in the lot settles whether that is tenant load, cooling or a different site mix.
+- **The published emissions intensities have different perimeters too.** American Tower's 2.7 tCO2e per site is Scope 1 and 2; Cellnex's 5 tCO2e per site is the whole market-based footprint; SBA's 0.5 tCO2e per tower is Scope 1 and 2. They answer different questions and must not be ranked.
+- **Vantage and Cellnex put the tower's own weight in Category 2, not at the meter.** Capital goods are 141,161 tCO2e of Vantage's 342,014 total, and Cellnex's Categories 1 and 2 are 73% of its footprint. A tower company's per-site electricity can approach zero while its footprint grows with construction, which is the opposite of a diesel portfolio's profile.
+- **No total is additive.** The five portfolios overlap in what they count (Data centres at American Tower, small cells at Vantage, managed power at IHS) and no two use the same boundary, so the rows cannot be summed into a tower-sector energy figure.
+
+What the archive can say about a tower, and what it cannot:
+
+- It can say, with a published figure, that a communications site's operational energy ranges from 0.5 MWh a year on a grid-connected Latin American site to 53 MWh on an African one, and that a diesel-powered tower portfolio averages about 102 MWh per tower.
+- It can say that in Europe the site's electricity is a small number and the embodied emissions are the large one, and it can show the Category 2 shares that say so.
+- It cannot give a per-tower embodied figure: no company in the lot publishes tonnes of CO2e per tower constructed. Capital goods are reported as a portfolio total, which mixes new build, upgrades and equipment.
+- It cannot give a per-tenant or per-antenna figure, and it cannot convert any of these site numbers into a mobile operator's Category 8 without the contract that says who meters the site.
