@@ -3,9 +3,9 @@
 | Measure | Value |
 |---|---|
 | Keys cited | 87 |
-| Keys covered | 43 |
-| Keys missing | 44 |
-| Share of citations covered | 49.4% |
+| Keys covered | 45 |
+| Keys missing | 42 |
+| Share of citations covered | 51.7% |
 
 | Key | Citations | Card | Card status | Domain |
 |---|---|---|---|---|
@@ -35,10 +35,10 @@
 | SBTI-CNZS | 10 | sbti-cnzs-2026 | downloaded | standards |
 | PCAF | 10 | pcaf-2025 | downloaded | methodology |
 | GHGP-ICT | 10 | ghgp-ict-sector-guidance-2017 | downloaded | methodology |
-| TELEFONICA-AR-2025 | 10 | missing | ? | ? |
+| TELEFONICA-AR-2025 | 10 | telefonica-ar-2025 | downloaded | net-zero |
 | EQUINIX-2025 | 10 | equinix-2025 | downloaded | net-zero |
 | GHGP-ISO-2026 | 9 | missing | ? | ? |
-| ITU-L1480 | 9 | missing | ? | ? |
+| ITU-L1480 | 9 | itu-l1480 | downloaded | net-zero |
 | IFRS-S2 | 8 | ifrs-s2 | downloaded | standards |
 | IEA-ENERGY-AI | 8 | missing | ? | ? |
 | ISO-IEC-30134-2 | 7 | missing | ? | ? |

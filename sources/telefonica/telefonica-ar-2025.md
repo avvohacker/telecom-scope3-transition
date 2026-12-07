@@ -1,0 +1,40 @@
+---
+id: telefonica-ar-2025
+title: "Telefónica Consolidated Annual Report 2025: Management and Sustainability Report"
+publisher: "Telefónica"
+domain: net-zero
+year: "2026"
+url: "https://www.telefonica.com/en/wp-content/uploads/sites/5/2025/03/consolidated-management-report.pdf"
+accessed: "2026-12-07"
+status: downloaded
+sha256: b68e120db966bca8030fa59c7ea556a00edd089683e30cb753006e752a774450
+licence: "© Telefónica, 2026. All rights reserved."
+corpus_keys: [TELEFONICA-AR-2025]
+---
+
+# Telefónica — Consolidated Annual Report 2025: Management and Sustainability Report
+
+**Publisher.** Telefónica.
+
+**Year and version.** 2026 (fiscal year 2025).
+
+**Official URL.** <https://www.telefonica.com/en/wp-content/uploads/sites/5/2025/03/consolidated-management-report.pdf>
+
+**Accessed.** 2026-12-07.
+
+**File.** `consolidated-management-report.pdf`, 26,661,873 bytes, 394 pages, SHA-256 `b68e120db966bca8030fa59c7ea556a00edd089683e30cb753006e752a774450`. Downloaded directly from the publisher's URL; the hash was computed locally.
+
+**Rights.** `© Telefónica, 2026. All rights reserved.` This card records metadata and the link; it does not reproduce the data.
+
+**What it contains that the corpus needs**
+
+- GHG emissions table on p. 103; Scope 1, Scope 2 (location-based and market-based) and Scope 3 emissions for fiscal year 2025 and restated 2024, values in tCO2e.
+- Category analysis on pp. 100-104, detailing Scope 3 by category.
+- The 2025 Consolidated Annual Report is the primary source for the Telefónica operator row in the corpus; it provides the printed totals that other operator cards reference.
+- Emission breakdown by gas and by scope, enabling verification of the arithmetic shown in the corpus summary.
+- Reporting perimeter and boundary notes, defining the organisational scope and what is included in Scope 3 categories.
+
+**Links**
+
+- PDF (direct download): <https://www.telefonica.com/en/wp-content/uploads/sites/5/2025/03/consolidated-management-report.pdf>
+- Corpus bibliography entry: `TELEFONICA-AR-2025`.
