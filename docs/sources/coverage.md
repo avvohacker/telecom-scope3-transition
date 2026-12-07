@@ -3,9 +3,9 @@
 | Measure | Value |
 |---|---|
 | Keys cited | 87 |
-| Keys covered | 75 |
-| Keys missing | 12 |
-| Share of citations covered | 86.2% |
+| Keys covered | 80 |
+| Keys missing | 7 |
+| Share of citations covered | 92.0% |
 
 | Key | Citations | Card | Card status | Domain |
 |---|---|---|---|---|
@@ -78,11 +78,11 @@
 | GSMAI-EE | 2 | gsmai-going-green-2e-2023 | metadata-only | energy-efficiency |
 | ITU-L1390 | 2 | itu-l1390 | metadata-only | estimates |
 | GSMA-MNZ-2025 | 2 | gsma-mnz-2025 | downloaded | net-zero |
-| GSMA-CIRC | 2 | missing | ? | ? |
-| DT-CR-2025 | 2 | missing | ? | ? |
-| ITU-L1024 | 2 | missing | ? | ? |
-| ITU-EWASTE-2025 | 2 | missing | ? | ? |
-| ITU-L1037 | 2 | missing | ? | ? |
+| GSMA-CIRC | 2 | gsma-circ | metadata-only | net-zero |
+| DT-CR-2025 | 2 | dt-cr-2025 | metadata-only | net-zero |
+| ITU-L1024 | 2 | itu-l1024 | metadata-only | estimates |
+| ITU-EWASTE-2025 | 2 | itu-e-2025 | downloaded | net-zero |
+| ITU-L1037 | 2 | itu-l1037 | metadata-only | estimates |
 | SBTI-ICT | 2 | sbti-ict-2020 | downloaded | standards |
 | ITU-L1470 | 2 | itu-l1470-2020 | downloaded | standards |
 | AMERICAN-TOWER-2025 | 2 | american-tower-energy-ghg-data-supplement-2025 | downloaded | net-zero |
