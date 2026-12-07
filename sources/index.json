@@ -59,8 +59,8 @@
   }
  ],
  "totals": {
-  "sources": 72,
-  "downloaded": 60,
+  "sources": 73,
+  "downloaded": 61,
   "metadata_only": 12,
   "domains": 7
  },
@@ -75,6 +75,7 @@
 {"id": "tim-brasil-cdp-climate-response-2026", "title": "TIM Brasil CDP Corporate Questionnaire 2026", "domain": "net-zero", "host": "tim.com.br", "publisher": "TIM S.A. (TIM Brasil), subsidiary of TIM S.p.A.", "year": 2026, "url": "https://www.tim.com.br/sobre-a-tim/sustentabilidade/ambiental", "sha256": "ba150aa88155d659436ac964e4ea8ec22b6b48a61824c58dc1fc3fcb0b2c2f29", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/tim/tim-brasil-cdp-climate-response-2026.md"},
 {"id": "tim-climate-transition-plan-2026", "title": "Il Piano di Transizione Climatica del Gruppo TIM", "domain": "net-zero", "host": "gruppotim.it", "publisher": "TIM S.p.A.", "year": 2026, "url": "https://www.gruppotim.it/en/sustainability/Climate-Transition-Plan.html", "sha256": "17da66f71d290660ec3709243669993d1da2b78276b7ec290ab6250fc0e8c804", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/tim/tim-climate-transition-plan-2026.md"},
 {"id": "tmobile-2025", "title": "2025 Corporate Responsibility Data Tables", "domain": "net-zero", "host": "t-mobile.com", "publisher": "T-Mobile US, Inc.", "year": 2026, "url": "https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-corporate-responsibility-data-tables.pdf", "sha256": "", "accessed": "2026-12-07", "status": "metadata-only", "card": "sources/tmobile/tmobile-2025.md"},
+{"id": "verizon-2025", "title": "Independent Accountants' Review Report: Verizon Communications Inc.", "domain": "net-zero", "host": "verizon.com", "publisher": "Ernst & Young LLP", "year": 2026, "url": "https://www.verizon.com/about/sites/default/files/Verizon-EY-independent-Accountants-Report-2025.pdf", "sha256": "8ddb98911eec4c358628b7798472098dcc9290089fd3e68e586d16de898365bf", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/verizon/verizon-2025.md"},
 {"id": "american-tower-energy-ghg-data-supplement-2025", "title": "Energy and Greenhouse Gas Emissions Data: 2025 Sustainability Report supplement", "domain": "net-zero", "host": "americantower.com", "publisher": "American Tower Corporation", "year": 2025, "url": "https://www.americantower.com/sustainability/reporting-hub/supplemental-data", "sha256": "686ebc9ee091a613580e52d837e40dba5e9781a3d09f00fbc37eca6ad76bf922", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/americantower/american-tower-energy-ghg-data-supplement-2025.md"},
 {"id": "american-tower-sustainability-report-2025", "title": "2025 Sustainability Executive Report", "domain": "net-zero", "host": "americantower.com", "publisher": "American Tower Corporation", "year": 2025, "url": "https://www.americantower.com/sustainability/reporting-hub/supplemental-data", "sha256": "f2bc63521badb6a8f876dd1bc481de0aaec2a2d40331c9f3ae728f2e9487f9cb", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/americantower/american-tower-sustainability-report-2025.md"},
 {"id": "bt-cdp-climate-response-2025", "title": "BT Group 2025 CDP Corporate Questionnaire 2025", "domain": "net-zero", "host": "bt.com", "publisher": "BT Group plc", "year": 2025, "url": "https://www.bt.com/about/digital-impact-and-sustainability/our-approach", "sha256": "cc17ab3c05a5764a3b62becbe6b2c0b2cc9118ef07063422431f793ff7cf0b0a", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/bt/bt-cdp-climate-response-2025.md"},
