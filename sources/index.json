@@ -59,14 +59,15 @@
   }
  ],
  "totals": {
-  "sources": 80,
-  "downloaded": 66,
+  "sources": 81,
+  "downloaded": 67,
   "metadata_only": 14,
   "domains": 7
  },
  "rows": [
 {"id": "att-2025", "title": "2025 Sustainability Update", "domain": "net-zero", "host": "sustainability.att.com", "publisher": "AT&T Inc.", "year": 2026, "url": "https://sustainability.att.com/Media/2025SustainabilityUpdate.pdf", "sha256": "12d7782269f6c69433f5cbb1a34ef1f2a0c8878a71a7e663b8ec9c32eaed5862", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/att/att-2025.md"},
 {"id": "att-ghg-2025", "title": "Basis of Calculations for Greenhouse Gas Emissions Data: 2025", "domain": "net-zero", "host": "sustainability.att.com", "publisher": "AT&T Inc.", "year": 2026, "url": "https://sustainability.att.com/Media/ATT-GHG-Basis-of-Calculations-2025.pdf", "sha256": "eabc39f970de6cfcf911d1291e4f12a309b4dd1ac44b12861635f8344198b460", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/att/att-ghg-2025.md"},
+{"id": "cellnex-2025", "title": "Cellnex Telecom, S.A. 2025 Integrated Annual Report", "domain": "net-zero", "host": "informeanualintegrado.cellnex.com", "publisher": "Cellnex Telecom, S.A.", "year": 2026, "url": "https://informeanualintegrado.cellnex.com/files/2025/Informe%20Anual%20Integrado%202025_EN.pdf", "sha256": "cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/cellnex/cellnex-2025.md"},
 {"id": "cellnex-climate-transition-plan-2026", "title": "Climate Transition Plan", "domain": "net-zero", "host": "cellnex.com", "publisher": "Cellnex Telecom, S.A.", "year": 2026, "url": "https://www.cellnex.com/app/uploads/2026/10/Cellnex-Climate-Transition-Plan.pdf", "sha256": "45756675c0febecb24a035a017c62c2560c9a06c7004de25d51ffe367295df99", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/cellnex/cellnex-climate-transition-plan-2026.md"},
 {"id": "gsma-mnz-2026", "title": "Mobile Net Zero 2026: State of the Industry on Climate Action", "domain": "net-zero", "host": "gsma.com", "publisher": "GSMA", "year": 2026, "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/gsma_resources/mobile-net-zero-2026", "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30", "accessed": "2026-12-06", "status": "downloaded", "card": "sources/gsma/gsma-mnz-2026.md"},
 {"id": "orange-cdp-climate-response-2026", "title": "CDP Climate Change response: no public file published", "domain": "net-zero", "host": "cdp.net", "publisher": "Orange S.A.", "year": 2026, "url": "https://www.cdp.net/en/data/scores", "sha256": "", "accessed": "2026-12-07", "status": "metadata-only", "card": "sources/orange/orange-cdp-climate-response-2026.md"},
