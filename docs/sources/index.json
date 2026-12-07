@@ -59,9 +59,9 @@
   }
  ],
  "totals": {
-  "sources": 63,
+  "sources": 64,
   "downloaded": 51,
-  "metadata_only": 12,
+  "metadata_only": 13,
   "domains": 7
  },
  "rows": [
@@ -114,6 +114,7 @@
 {"id": "csrd-2026-470", "title": "Directive (EU) 2026/470", "domain": "standards", "host": "eur-lex.europa.eu", "publisher": "European Union", "year": 2026, "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_20260470", "sha256": "be724496b7f1d8775578689026636e2c4e4d643b67caafa62cacba3df31c575f", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/eu/csrd-2026-470.md"},
 {"id": "esrs-2026-1563", "title": "Commission Delegated Regulation (EU) 2026/1563", "domain": "standards", "host": "eur-lex.europa.eu", "publisher": "European Commission", "year": 2026, "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202601563", "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/eu/esrs-2026-1563.md"},
 {"id": "ifrs-s2", "title": "IFRS S2 Climate-related Disclosures", "domain": "standards", "host": "ifrs.org", "publisher": "IFRS Foundation", "year": 2026, "url": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate-related-disclosures/", "sha256": "", "accessed": "2026-12-07", "status": "metadata-only", "card": "sources/eu/ifrs-s2.md"},
+{"id": "ifrs-transition-guidance", "title": "IFRS Transition Guidance", "domain": "standards", "host": "ifrs.org", "publisher": "IFRS Foundation", "year": 2026, "url": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate-related-disclosures/", "sha256": "", "accessed": "2026-12-07", "status": "metadata-only", "card": "sources/eu/ifrs-transition-guidance.md"},
 {"id": "sbti-cnzs-2026", "title": "SBTi Corporate Net-Zero Standard, version 1.3.2", "domain": "standards", "host": "sciencebasedtargets.org", "publisher": "Science Based Targets initiative (SBTi)", "year": 2026, "url": "https://sciencebasedtargets.org/standards-and-guidance", "sha256": "883b048989ff8e738d4b40f4595652c9e02a0bfff7df6fd5f6e9343e417533fd", "accessed": "2026-12-06", "status": "downloaded", "card": "sources/sbti/sbti-cnzs-2026.md"},
 {"id": "sbti-cnzs-criteria-2026", "title": "SBTi Corporate Net-Zero Standard Criteria, version 1.3.1", "domain": "standards", "host": "sciencebasedtargets.org", "publisher": "Science Based Targets initiative (SBTi)", "year": 2026, "url": "https://sciencebasedtargets.org/standards-and-guidance", "sha256": "a809cbd84ea01e4ab02cad9e4fbf65c1fe1420b9157d072948a2a5ca313c54e9", "accessed": "2026-12-06", "status": "downloaded", "card": "sources/sbti/sbti-cnzs-criteria-2026.md"},
 {"id": "sbti-cnzs-v2-2026", "title": "SBTi Corporate Net-Zero Standard, version 2.0", "domain": "standards", "host": "sciencebasedtargets.org", "publisher": "Science Based Targets initiative (SBTi)", "year": 2026, "url": "https://sciencebasedtargets.org/corporate-net-zero-standard-v2", "sha256": "3f61766aa5c0411de8b09106aecfd549dcf075bf59bec3e47fdb59db64af0a1d", "accessed": "2026-12-06", "status": "downloaded", "card": "sources/sbti/sbti-cnzs-v2-2026.md"},
