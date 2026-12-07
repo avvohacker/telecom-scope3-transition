@@ -36,6 +36,7 @@ corpus_keys: []
 - Near-term targets on the same bases: −90% for scopes 1 and 2, and −42% for scope 3 supply chain emissions (categories 1-8), both by the end of March 2031.
 - Base year: FY17, April 2016 to March 2017, for every target in the plan.
 - Declared values, p. 21: FY17 total 5,414,038 tCO2e against 3,687,035 tCO2e in FY24 (−32%), with the components given as estate and network 549,907 tCO2e, fleet 136,255 tCO2e, supply chain 2,424,820 tCO2e and customer use of products 576,053 tCO2e in FY24.
+- Two years, two documents: this plan reports FY24 as its latest year, while the separate *BT Group Carbon Reduction Plan 2026* reports FY26 (523,132 tCO2e for scopes 1 and 2, 2,504,064 tCO2e for scope 3). The two sets of figures cover different financial years, so they differ; neither document replaces the other, and this card does not choose between them.
 - Supply chain: scope 3 categories 1-8 are about 65% of total emissions and 25% below the FY17 base by FY24; the plan sets supplier climate requirements, contract clauses and a supplier engagement programme as the route to the 42% target.
 - Method point the corpus can use: BT states that it rebased its operational target on the location-based method for scope 2 and is scaling back renewable energy certificates to those sourced directly from its own power purchase agreements.
 - Structure: the plan is organised as ambition, action and accountability, with the financial planning implications of net zero given separately from the emissions pathway.
