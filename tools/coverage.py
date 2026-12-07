@@ -99,7 +99,7 @@ def generate_coverage_md(citation_counts, key_cards, all_keys):
     total_uncovered = len(uncovered_keys)
     percentage = round(total_covered / total_cited * 100, 1) if total_cited > 0 else 0
 
-    # Build rows: for each key, we need citation count, card covering it (or "scoperta"),
+    # Build rows: for each key, we need citation count, card covering it (or "missing"),
     # card status, domain. Sort by citations descending.
     rows = []
     for key in sorted(citation_counts.keys(), key=lambda k: citation_counts[k], reverse=True):
@@ -111,7 +111,7 @@ def generate_coverage_md(citation_counts, key_cards, all_keys):
             card_status = card_info["status"]
             card_domain = card_info["domain"]
         else:
-            card_ref = "scoperta"
+            card_ref = "missing"
             card_status = "?"
             card_domain = "?"
 
@@ -119,16 +119,16 @@ def generate_coverage_md(citation_counts, key_cards, all_keys):
 
     # Header lines
     lines = [
-        "# Copertura delle chiavi di citazione",
+        "# Citation key coverage",
         "",
-        "| Misura | Valore |",
+        "| Measure | Value |",
         "|---|---|",
-        f"| Chiavi citate nel corpus | {total_cited} |",
-        f"| Chiavi coperte (have a card with `corpus_keys`) | {total_covered} |",
-        f"| Chiavi scoperte (no card with `corpus_keys`) | {total_uncovered} |",
-        f"| Percentuale di citazioni coperte | {percentage}% |",
+        f"| Keys cited | {total_cited} |",
+        f"| Keys covered | {total_covered} |",
+        f"| Keys missing | {total_uncovered} |",
+        f"| Share of citations covered | {percentage}% |",
         "",
-        "| Chiave | Citazioni | Scheda | Stato scheda | Dominio |",
+        "| Key | Citations | Card | Card status | Domain |",
         "|---|---|---|---|---|",
     ]
 
