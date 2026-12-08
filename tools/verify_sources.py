@@ -67,17 +67,17 @@ def parse_front_matter(filepath):
         fields["file_url"] = m.group(1) or m.group(2)
 
     # bytes: unquoted integer
-    m = re.search(r'bytes\s*:(\d+)', fm_text)
+    m = re.search(r'bytes\s*:\s*(\d+)', fm_text)
     if m:
         fields["bytes"] = int(m.group(1))
 
     # sha256: may have surrounding quotes or not
-    m = re.search(r'sha256\s*:?"([a-f0-9]+)"?', fm_text)
+    m = re.search(r'sha256\s*:\s*"?([a-f0-9]{64})"?', fm_text)
     if m:
         fields["sha256"] = m.group(1)
 
     # pages: unquoted integer
-    m = re.search(r'pages\s*:(\d+)', fm_text)
+    m = re.search(r'pages\s*:\s*(\d+)', fm_text)
     if m:
         fields["pages"] = int(m.group(1))
 
@@ -137,28 +137,54 @@ def find_pdf_in_html(html_data, base_url):
     return None
 
 
+def find_card_file(key_name):
+    """Locate the card that declares this key.
+
+    Search order:
+      1. the card whose front matter holds `id: <key_name>` on its own line
+         (body text and indexes that merely mention the key are ignored);
+      2. a file named `<key_name>.md` anywhere under sources/.
+    Returns the path, or None when neither exists.
+    """
+    md_files = []
+    for root, dirs, fn in os.walk(SOURCES_DIR):
+        dirs.sort()
+        for f in sorted(fn):
+            if f.endswith(".md"):
+                md_files.append(os.path.join(root, f))
+
+    id_pattern = re.compile(
+        r"^id\s*:\s*[\"']?" + re.escape(key_name) + r"[\"']?\s*$",
+        re.MULTILINE,
+    )
+    for fp in md_files:
+        with open(fp, "r", encoding="utf-8", errors="replace") as fh:
+            content = fh.read()
+        mm = re.search(r"^---\n(.*?)\n---", content, re.DOTALL)
+        if not mm:
+            continue
+        if id_pattern.search(mm.group(1)):
+            return fp
+
+    target = key_name + ".md"
+    for fp in md_files:
+        if os.path.basename(fp) == target:
+            return fp
+
+    return None
+
+
 def verify_key(key_name):
     """Verify a single source key. Returns dict with verdict per new rules."""
-    # Find .md file
-    md_file = None
-    for root, dirs, fn in os.walk(SOURCES_DIR):
-        for f in fn:
-            if not f.endswith(".md"):
-                continue
-            fp = os.path.join(root, f)
-            with open(fp, "r", encoding="utf-8", errors="replace") as fh:
-                c = fh.read()
-            if re.search(key_name, c, re.IGNORECASE):
-                md_file = fp
-                break
-        if md_file:
-            break
+    # Find the card whose front matter declares this id
+    md_file = find_card_file(key_name)
 
     if md_file is None:
+        # No card declares this id and no <key_name>.md exists
         return {"key": key_name, "title": key_name, "url": None,
                 "declared_sha": None, "declared_bytes": None, "declared_pages": None,
                 "computed_sha": None, "computed_bytes": None, "computed_pages": None,
-                "verdict": "not-found"}
+                "verdict": "no-frontmatter"}
 
     fm = parse_front_matter(md_file)
     if fm is None:
