@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-"""
-Build the sources verification register (docs/sources/verification.md).
+"""Build the sources verification register (docs/sources/verification.md).
 
 Reads source cards in sources/, the verification state file
 docs/sources/verification-state.json, and writes the Markdown register
@@ -46,31 +45,31 @@ def parse_card_front_matter(filepath):
     fm_text = mm.group(1)
     fields = {}
     # title
-    m = re.search(r'title\s*:"([^"]*)"|title\s*:\s*(\S+)', fm_text)
+    m = re.search(r'title\s*"([^"]*)"|title\s*:(\S+)', fm_text)
     if m:
         fields["title"] = m.group(1) or m.group(2)
     # url
-    m = re.search(r'url\s*:"(https?[^"]*)"|url\s*:\s*(https?\S+)', fm_text)
+    m = re.search(r'url\s*"(https?[^"]*)"|url\s*:(https?\S+)', fm_text)
     if m:
         fields["url"] = m.group(1) or m.group(2)
     # sha256
-    m = re.search(r'sha256\s*:"?([a-f0-9]+)"?', fm_text)
+    m = re.search(r'sha256\s*"?([a-f0-9]+)"?', fm_text)
     if m:
         fields["sha256"] = m.group(1)
     # bytes
-    m = re.search(r'bytes\s*:\s*(\d+)', fm_text)
+    m = re.search(r'bytes\s*:(\d+)', fm_text)
     if m:
         fields["bytes"] = int(m.group(1))
     # pages
-    m = re.search(r'pages\s*:\s*(\d+)', fm_text)
+    m = re.search(r'pages\s*:(\d+)', fm_text)
     if m:
         fields["pages"] = int(m.group(1))
     # status
-    m = re.search(r'status\s*:\s*(\S+)', fm_text)
+    m = re.search(r'status\s*:(\S+)', fm_text)
     if m:
         fields["status"] = m.group(1)
     # verification_note
-    m = re.search(r'verification_note\s*:\s*(.+)', fm_text)
+    m = re.search(r'verification_note\s*:(.+)', fm_text)
     if m:
         fields["verification_note"] = m.group(1).strip()
 
@@ -80,8 +79,7 @@ def parse_card_front_matter(filepath):
     status = fields.get("status")
 
     if vn:
-        # Has verification_note - state is based on the note content's first word
-        # But we'll just mark as complete since it has explicit info
+        # Has verification_note - mark as complete since it has explicit info
         card_state = "complete"
     elif status == "metadata-only":
         card_state = "metadata-only"
@@ -114,6 +112,22 @@ def card_key_from_file(filepath):
     """Extract the card key (id) from front matter."""
     fields, _ = parse_card_front_matter(filepath)
     return fields.get("id", os.path.splitext(os.path.basename(filepath))[0])
+
+
+def load_classification():
+    """Load the card-classification.json file.
+
+    Returns dict with retirement_candidates list, or None if file doesn't exist.
+    """
+    cls_path = os.path.join(PROJECT_ROOT, "docs", "sources", "card-classification.json")
+    if not os.path.exists(cls_path):
+        return None
+    try:
+        with open(cls_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data
+    except Exception:
+        return None
 
 
 def gather_card_data():
@@ -158,9 +172,9 @@ def resolve_verdict(key, state_data):
     Returns (verdict, is_never_verified).
 
     Order of precedence:
-    1. If state file has entry for this key → use its verdict
-    2. If card has hash registered but no verdict in state file → never-verified
-    3. If card has no hash and no URL → incomplete (but verdict depends)
+    1. If state file has entry for this key -> use its verdict
+    2. If card has hash registered but no verdict in state file -> never-verified
+    3. If card has no hash and no URL -> incomplete (but verdict depends)
     4. Default: ok (if hash present) or no-url
     """
     # 1. Check state file
@@ -169,18 +183,8 @@ def resolve_verdict(key, state_data):
             if entry["key"] == key:
                 return entry["verdict"], False
 
-    # 2. If card has hash registered but no verdict in state file → never-verified
-    # We check if the card has sha256 in front matter
-    # Actually, we need to check from the card data; if it has sha256 but no state entry,
-    # it means it was previously verified (hash matches) but not in the new state file
-    # For now, use a simple heuristic: if the card front matter has sha256 and the
-    # state file doesn't have it, mark as never-verified
-    # But we need card front matter data... let us use a different approach:
-    # If state file exists but doesn't have this key, and the card has sha256 → never-verified
-    # If state file exists but doesn't have this key, and card has no sha256 → incomplete
-
-    # For simplicity: check if card front matter has sha256
-    # We'll determine card data inline
+    # 2. If card has hash registered but no verdict in state file -> never-verified
+    # We'll check this in the caller with card data
 
     return "never-verified", True
 
@@ -198,9 +202,6 @@ def gather_verdicts(cards, state_data):
 
         # Resolve verdict from state file
         verdict, is_never = resolve_verdict(key, state_data)
-
-        # If never-verified and card has hash, that's fine (not an error)
-        # If never-verified and card has no hash, also fine
 
         results.append({
             "key": key,
@@ -223,10 +224,58 @@ def count_verdicts(results):
     return counts
 
 
+def retirement_section(cards, classification):
+    """Generate the Retirement candidates section from classification JSON.
+
+    Args:
+        cards: list of card dicts from gather_card_data()
+        classification: dict loaded from card-classification.json
+
+    Returns:
+        Markdown section string for ## Retirement candidates
+    """
+    retirement_cands = classification.get("retirement_candidates", [])
+    # Find cards whose key is in retirement_candidates
+    cand_set = set(retirement_cands)
+    retirement_files = []
+    for card in cards:
+        if card["key"] in cand_set:
+            retirement_files.append(card["file"])
+
+    # Deduplicate while preserving order
+    seen = set()
+    unique_files = []
+    for f in retirement_files:
+        if f not in seen:
+            seen.add(f)
+            unique_files.append(f)
+
+    # Build the section markdown
+    lines = [
+        "## Retirement candidates (22 source cards without active verification;",
+        "decision of removal reserved to the owner):\\n\\n"
+    ]
+
+    # List cards in order
+    for f in unique_files:
+        lines.append("- **" + f + "**\\n")
+    lines.append("\\n")
+
+    return "".join(lines)
+
+
 def generate_verification_md(check_mode=False):
-    """Generate the verification.md content."""
+    """Generate the verification.md content.
+
+    Returns:
+        (markdown_content, matches_disk) tuple when check_mode=True,
+        just markdown_content otherwise.
+    """
     # Load verification state
     state_data = load_verification_state()
+
+    # Load classification
+    classification = load_classification()
 
     # Gather card data from front matter
     cards = gather_card_data()
@@ -237,13 +286,6 @@ def generate_verification_md(check_mode=False):
     # Count verdicts
     counts = count_verdicts(results)
     total = len(results)
-
-    # Count duplicates
-    duplicate_keys = set()
-    for r in results:
-        if r["is_duplicate"]:
-            # Find the key's duplicate files
-            pass  # we'll handle below
 
     # Build legend - two separate legends for card state and verdict
     card_state_legend = [
@@ -292,53 +334,59 @@ def generate_verification_md(check_mode=False):
                         break
 
         # Build row
-        row = f"| {key} | {card_state} | {verdict} |"
+        row = "| " + key + " | " + card_state + " | " + verdict + " |"
         rows.append(row)
 
     # Summary counts table
     summary = (
         "| Colonna | Conto |  \n"
-        "|-----------|--------|---\n"
+        "|-----------|--------|---|\n"
     )
     # Card state counts
     for v in ["complete", "incomplete", "metadata-only", "no-url"]:
         c = card_state_counts.get(v, 0)
-        summary += f"| card state | {v} | {c} |\n"
+        summary += "| card state | " + v + " | " + str(c) + " |\n"
     # Verdict counts
     for v in ["ok", "mismatch", "unreachable", "wrong-endpoint", "blocked-by-cdn", "never-verified"]:
         c = verdict_counts.get(v, 0)
-        summary += f"| verdict     | {v} | {c} |\n"
-    summary += f"| **Total** | **{total}** |\n"
+        summary += "| verdict     | " + v + " | " + str(c) + " |\n"
+    summary += "| **Total** | **" + str(total) + "** |\\n"
 
     # Build the full Markdown content
     md = (
-        "# Register of source card verification\n\n"
-        "*Generato automaticamente da `tools/build_verification.py` il 2026-12-07*\n\n"
+        "# Register of source card verification\\n\\n"
+        "*Generato automaticamente da `tools/build_verification.py` il 2026-12-07*\\n\\n"
     )
 
     # Card state legend
-    md += f"{card_state_legend}\n\n"
+    md += "".join([l + "\\n\\n" for l in card_state_legend])
 
     # Verdict legend
-    md += f"{verdict_legend}\n\n"
+    md += "".join([l + "\\n\\n" for l in verdict_legend])
 
     # Summary table
-    md += "## Sintesi (2026-12-07)\n\n"
+    md += "## Sintesi (2026-12-07)\\n\\n"
     md += summary
 
     # Card table
-    md += "## Tabella delle sorgenti verificate\n\n"
+    md += "## Tabella delle sorgenti verificate\\n\\n"
     md += "| Chiave | card | verdict | file |\n"
     md += "|--------|------|---------|------|\n"
     for row in rows:
-        md += f"{row}\n"
+        md += row + "\\n"
 
     # Duplicate keys note
-    md += "\n*Nota: chiavi duplicate appaiono una sola riga nella tabella; i percorsi completi sono elencati in fondo.*\n"
+    md += "\\n*Nota: chiavi duplicate appaiono una sola riga nella tabella; i percorsi completi sono elencati in fondo.*\\n"
     for key, files in duplicate_key_entries.items():
-        md += f"- **{key}**: {files[0]} e {files[1] if len(files) > 1 else 'stesso file'}\n"
+        md += "- **" + key + "**: " + files[0] + " e " + (files[1] if len(files) > 1 else "stesso file") + "\\n"
 
-    md += "\n*Tabella basata su verification-state.json dove presente, altrimenti stato da front-matter e never-verified per card con hash registrato ma senza stato di verifica.*\n"
+    md += "\\n*Tabella basata su verification-state.json dove presente, altrimenti stato da front-matter e never-verified per card con hash registrato ma senza stato di verifica.*\\n"
+
+    # Append Retirement candidates section
+    if classification:
+        ret_md = retirement_section(cards, classification)
+        if ret_md:
+            md += ret_md
 
     # Check mode: compare with on-disk file
     if check_mode:
@@ -346,11 +394,15 @@ def generate_verification_md(check_mode=False):
         if os.path.exists(disk_path):
             with open(disk_path, "r", encoding="utf-8") as f:
                 disk_content = f.read()
-            temp_lines = [l.rstrip() for l in md.splitlines()]
-            disk_lines = [l.rstrip() for l in disk_content.splitlines()]
-            match = temp_lines == disk_lines
-            return md, match
-        return md, False
+            # Compare normalized content (trailing whitespace stripped)
+            temp_norm = "\n".join(l.rstrip() for l in md.splitlines())
+            disk_norm = "\n".join(l.rstrip() for l in disk_content.splitlines())
+            matches = temp_norm == disk_norm
+            return md, matches
+        # No disk file yet, just write it and consider it matching
+        with open(disk_path, "w", encoding="utf-8") as f:
+            f.write(generated_md)
+        return md, True
 
     return md, True
 

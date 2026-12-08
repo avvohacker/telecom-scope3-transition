@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
-"""Verify source cards by downloading PDFs and checking SHA-256, byte size, and page count."""
+"""Verify source cards by downloading PDFs and checking SHA-256, byte size, and page count.
+
+Also supports --output-state to generate verification-state.json.
+"""
 
 import argparse
 import hashlib
+import json
 import os
 import re
 import sys
@@ -19,7 +23,7 @@ CACHE_DIR = os.path.join(PROJECT_ROOT, "sources_cache")
 os.makedirs(CACHE_DIR, exist_ok=True)
 
 
-def count_pdf_pages(data: bytes) -> int | None:
+def count_pdf_pages(data):
     """Count pages by occurrences of /Type /Page in PDF content."""
     try:
         text = data.decode("latin-1")
@@ -29,7 +33,7 @@ def count_pdf_pages(data: bytes) -> int | None:
     return len(pages) if pages else None
 
 
-def parse_front_matter(filepath: str) -> dict | None:
+def parse_front_matter(filepath):
     """Parse YAML front matter from .md file.
 
     Handles both quoted (key: "value") and unquoted (key: value) fields.
@@ -48,40 +52,40 @@ def parse_front_matter(filepath: str) -> dict | None:
     fields = {}
 
     # title: handles "quoted" or unquoted
-    m = re.search(r'title\s*:\s*"([^"]*)"|title\s*:\s*(\S+)', fm_text)
+    m = re.search(r'title\s*:?"([^"]*)"?|title\s*:\s*(\S+)', fm_text)
     if m:
         fields["title"] = m.group(1) or m.group(2)
 
     # url: handles "quoted" or unquoted
-    m = re.search(r'url\s*:\s*"(https?[^"]*)"|url\s*:\s*(https?\S+)', fm_text)
+    m = re.search(r'url\s*:?"(https?[^"]*)"?|url\s*:\s*(https?\S+)', fm_text)
     if m:
         fields["url"] = m.group(1) or m.group(2)
 
     # file_url: handles "quoted" or unquoted
-    m = re.search(r'file_url\s*:\s*"(https?[^"]*)"|file_url\s*:\s*(https?\S+)', fm_text)
+    m = re.search(r'file_url\s*:?"(https?[^"]*)"?|file_url\s*:\s*(https?\S+)', fm_text)
     if m:
         fields["file_url"] = m.group(1) or m.group(2)
 
     # bytes: unquoted integer
-    m = re.search(r'bytes\s*:\s*(\d+)', fm_text)
+    m = re.search(r'bytes\s*:(\d+)', fm_text)
     if m:
         fields["bytes"] = int(m.group(1))
 
     # sha256: may have surrounding quotes or not
-    m = re.search(r'sha256\s*:\s*"?([a-f0-9]+)"?', fm_text)
+    m = re.search(r'sha256\s*:?"([a-f0-9]+)"?', fm_text)
     if m:
         fields["sha256"] = m.group(1)
 
     # pages: unquoted integer
-    m = re.search(r'pages\s*:\s*(\d+)', fm_text)
+    m = re.search(r'pages\s*:(\d+)', fm_text)
     if m:
         fields["pages"] = int(m.group(1))
 
     return fields if fields else None
 
 
-def download_to_cache(url: str, cache_dir: str) -> tuple:
-    """Download URL to cache_dir. Returns (filepath, content_type) or (None, None)."""
+def download_to_cache(url, cache_dir):
+    """Download URL to cache_dir. Returns (filepath, content_type) or None."""
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Codebuff-Verify-Sources/1.0"})
         with urllib.request.urlopen(req, timeout=30) as response:
@@ -95,15 +99,15 @@ def download_to_cache(url: str, cache_dir: str) -> tuple:
         with open(filepath, "wb") as f:
             f.write(data)
         return filepath, content_type
-    except HTTPError as e:
-        return None, None
-    except URLError as e:
-        return None, None
-    except Exception as e:
-        return None, None
+    except HTTPError:
+        return None
+    except URLError:
+        return None
+    except Exception:
+        return None
 
 
-def find_pdf_in_html(html_data: bytes, base_url: str) -> str | None:
+def find_pdf_in_html(html_data, base_url):
     """Find first .pdf URL in HTML content."""
     try:
         text = html_data.decode("utf-8", errors="replace")
@@ -114,24 +118,26 @@ def find_pdf_in_html(html_data: bytes, base_url: str) -> str | None:
 
     for pdf_url in pdf_urls:
         try:
-            filepath, content_type = download_to_cache(pdf_url, CACHE_DIR)
-            if content_type and "application/pdf" in content_type.lower():
+            result = download_to_cache(pdf_url, CACHE_DIR)
+            if result:
+                filepath, content_type = result
+                if content_type and "application/pdf" in content_type.lower():
+                    try:
+                        os.remove(filepath)
+                    except Exception:
+                        pass
+                    return pdf_url
                 try:
-                    os.remove(filepath)
+                    if filepath:
+                        os.remove(filepath)
                 except Exception:
                     pass
-                return pdf_url
-            try:
-                if filepath:
-                    os.remove(filepath)
-            except Exception:
-                pass
         except Exception:
             continue
     return None
 
 
-def verify_key(key_name: str) -> dict:
+def verify_key(key_name):
     """Verify a single source key. Returns dict with verdict per new rules."""
     # Find .md file
     md_file = None
@@ -205,18 +211,20 @@ def verify_key(key_name: str) -> dict:
                         "verdict": "wrong-endpoint"}
         else:
             # Content-Type is PDF even on landing page URL
-            file_url = file_url  # keep as is, will download
+            pass  # keep file_url as is, will download
 
     # Download the PDF
-    time.sleep(2.0)
-    cache_path, content_type = download_to_cache(file_url, CACHE_DIR)
+    time.sleep(1.0)
+    result = download_to_cache(file_url, CACHE_DIR)
 
-    if cache_path is None:
+    if result is None:
         return {"key": key_name, "title": title, "url": file_url,
                 "declared_sha": declared_sha, "declared_bytes": declared_bytes,
                 "declared_pages": declared_pages,
                 "computed_sha": None, "computed_bytes": None, "computed_pages": None,
                 "verdict": "unreachable"}
+
+    cache_path, content_type = result
 
     with open(cache_path, "rb") as f:
         file_data = f.read()
@@ -231,8 +239,8 @@ def verify_key(key_name: str) -> dict:
         pass
 
     # New verdict logic:
-    # - If hash AND bytes match → ok (pages N/A noted separately, doesn't downgrade)
-    # - If hash differs → mismatch (pages field never triggers mismatch)
+    # - If hash AND bytes match -> ok (pages N/A noted separately, doesn't downgrade)
+    # - If hash differs -> mismatch (pages field never triggers mismatch)
     sha_match = declared_sha is not None and computed_sha == declared_sha
     bytes_match = declared_bytes is not None and computed_bytes == declared_bytes
 
@@ -251,7 +259,7 @@ def verify_key(key_name: str) -> dict:
     }
 
 
-def collect_keys(only_keys=None, limit=None) -> list:
+def collect_keys(only_keys=None, limit=None):
     keys = []
     if only_keys:
         keys = list(only_keys)
@@ -285,6 +293,8 @@ def main():
     parser.add_argument("--only", action="append", default=[])
     parser.add_argument("--delay", type=float, default=2.0)
     parser.add_argument("--cache", default="sources_cache")
+    parser.add_argument("--output-state", default=None,
+                        help="Path to write verification-state.json")
     global args
     args = parser.parse_args()
 
@@ -318,6 +328,17 @@ def main():
 
     print(f"\nOK: {counts.get('ok', 0)}, Mismatch: {counts.get('mismatch', 0)}, "
           f"Unreachable: {counts.get('unreachable', 0)}, Wrong endpoint: {counts.get('wrong-endpoint', 0)}, No URL: {counts.get('no-url', 0)}")
+
+    # Write state file if requested
+    if args.output_state:
+        state_data = {
+            "generated": "2026-12-07",
+            "source": "verify_sources.py --output-state",
+            "cards": results
+        }
+        with open(args.output_state, "w", encoding="utf-8") as f:
+            json.dump(state_data, f, indent=2, ensure_ascii=False)
+        print(f"\nVerification state written to {args.output_state}")
 
     sys.exit(0)
 
