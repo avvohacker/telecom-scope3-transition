@@ -1,6 +1,6 @@
 # Integrity Audit of 133 Source Cards (Updated with Full Coverage)
 
-**Audit date:** 2026-12-07
+**Audit date:** 2026-12-08
 **Total cards:** 133 (all source Markdown files under `sources/`, found via recursive walk)
 **Note:** The previous version of this audit covered only 87 cards as cited in `coverage.md`. This updated version includes all 133 source cards in the repository, providing complete coverage.
 
@@ -25,7 +25,7 @@ The verification register (`docs/sources/verification.md`) uses two distinct col
 | **card** | Front-matter | State derived from card front-matter: complete, incomplete, metadata-only, no-url |
 | **verdict** | `verification-state.json` | Verdict from verification state file: ok, mismatch, unreachable, wrong-endpoint, never-verified |
 
-Verdict counts (2026-12-07): ok: 26, mismatch: 1, wrong-endpoint: 6, unreachable: 17, never-verified: 83, total: 133.
+Verdict counts (2026-12-08): ok: 16, mismatch: 27, wrong-endpoint: 8, unreachable: 28, never-verified: 37, total: 133.
 
 ## Citation Key Coverage (`coverage.md`)
 
