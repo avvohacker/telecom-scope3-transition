@@ -8,6 +8,9 @@ url: "https://www.telefonica.com/en/wp-content/uploads/sites/5/2024/03/managemen
 accessed: 2026-12-07
 status: downloaded
 sha256: b5f8cc583e41898211de2a23d712d0ec1b266be271573095f9fc39b81df15837
+link_status: "2026-12-09 downloaded from the card address: HTTP 200, application/pdf, 42553866 bytes, 620 pages, SHA-256 b5f8cc583e41898211de2a23d712d0ec1b266be271573095f9fc39b81df15837 (matches the card)."
+pages: 620
+bytes: 42553866
 licence: "© Telefónica, 2024. All rights reserved."
 corpus_keys: [TELEFONICA-AR-2023]
 ---

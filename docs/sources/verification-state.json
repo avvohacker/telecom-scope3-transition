@@ -131,15 +131,16 @@
     },
     {
       "key": "world-bank-greentel",
-      "title": "\"World",
-      "url": null,
+      "title": "World Bank. Green telecommunications: Policies and practices for more sustainable networks – A practitioner's guide",
+      "url": "https://documents1.worldbank.org/curated/en/099121824172031430/pdf/P178597-4fa8526f-09b8-490f-ae9a-4d7c63fcf649.pdf",
       "declared_sha": "4cbac1bc4e55e5a57935516e8eec052554b3d5bf02a36c5ae2e1f1df3ef7026b",
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
-      "computed_pages": null,
-      "verdict": "no-url"
+      "declared_bytes": 7615379,
+      "declared_pages": 45,
+      "computed_sha": "4cbac1bc4e55e5a57935516e8eec052554b3d5bf02a36c5ae2e1f1df3ef7026b",
+      "computed_bytes": 7615379,
+      "computed_pages": 45,
+      "verdict": "ok",
+      "pages_missing": false
     },
     {
       "key": "radonjic-tompa-telecom-scope3-2018",
@@ -220,15 +221,16 @@
     },
     {
       "key": "equinix-report-2025",
-      "title": "\"Equinix,",
-      "url": null,
+      "title": "Equinix, Inc. 2025 Sustainability Report",
+      "url": "https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/urn:aaid:aem:116e6fc1-6217-4132-8fcf-1dc7096396df/Equinix-Inc_2025_Sustainability-Report.pdf",
       "declared_sha": "65220ceaf02f0bbd5b4a443495d4dc9ac6eaff8b96d123ddae0af230a8934dca",
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
+      "declared_bytes": 17677510,
+      "declared_pages": 70,
+      "computed_sha": "65220ceaf02f0bbd5b4a443495d4dc9ac6eaff8b96d123ddae0af230a8934dca",
+      "computed_bytes": 17677510,
       "computed_pages": null,
-      "verdict": "no-url"
+      "verdict": "ok",
+      "pages_missing": false
     },
     {
       "key": "sba-sustainability-report-2025",
@@ -245,27 +247,29 @@
     },
     {
       "key": "telefonica-ar-2023",
-      "title": "\"Telefónica",
-      "url": null,
+      "title": "Telefónica Consolidated Annual Report 2023: Management and Sustainability Report",
+      "url": "https://www.telefonica.com/en/wp-content/uploads/sites/5/2024/03/management-sustainability-report-2023.pdf",
       "declared_sha": "b5f8cc583e41898211de2a23d712d0ec1b266be271573095f9fc39b81df15837",
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
+      "declared_bytes": 42553866,
+      "declared_pages": 620,
+      "computed_sha": "b5f8cc583e41898211de2a23d712d0ec1b266be271573095f9fc39b81df15837",
+      "computed_bytes": 42553866,
       "computed_pages": null,
-      "verdict": "no-url"
+      "verdict": "ok",
+      "pages_missing": false
     },
     {
       "key": "telefonica-ar-2025",
-      "title": "\"Telefónica",
-      "url": null,
+      "title": "Telefónica Consolidated Annual Report 2025: Management and Sustainability Report",
+      "url": "https://www.telefonica.com/en/wp-content/uploads/sites/5/2025/03/consolidated-management-report.pdf",
       "declared_sha": "b68e120db966bca8030fa59c7ea556a00edd089683e30cb753006e752a774450",
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
+      "declared_bytes": 26661873,
+      "declared_pages": 394,
+      "computed_sha": "b68e120db966bca8030fa59c7ea556a00edd089683e30cb753006e752a774450",
+      "computed_bytes": 26661873,
       "computed_pages": null,
-      "verdict": "no-url"
+      "verdict": "ok",
+      "pages_missing": false
     },
     {
       "key": "telefonica-climate-action-plan-2026",
@@ -295,15 +299,16 @@
     },
     {
       "key": "dt-ar-2024",
-      "title": "\"Telefónica",
-      "url": null,
+      "title": "Telefónica Consolidated Annual Report 2024",
+      "url": "https://www.telefonica.com/en/wp-content/uploads/sites/5/2025/02/Consolidated-Annual-Accounts-2024.pdf",
       "declared_sha": "b6c56d0a447abeab9026a293b238f55ce6c5b3f4b22f2ae5b99785a1603ba02d",
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
-      "computed_pages": null,
-      "verdict": "no-url"
+      "declared_bytes": 41273417,
+      "declared_pages": 638,
+      "computed_sha": "b6c56d0a447abeab9026a293b238f55ce6c5b3f4b22f2ae5b99785a1603ba02d",
+      "computed_bytes": 41273417,
+      "computed_pages": 638,
+      "verdict": "ok",
+      "pages_missing": false
     },
     {
       "key": "telefonica-aenor-2025",
@@ -435,15 +440,16 @@
     },
     {
       "key": "tim-sr-2023",
-      "title": "\"TIM",
-      "url": null,
+      "title": "TIM S.p.A. Sustainability Report 2023",
+      "url": "https://www.gruppotim.it/content/dam/gt/sostenibilit%c3%a0/doc-bilanci/2023/TIM-Sustainability-Report-2023-ENG.pdf",
       "declared_sha": "d4f68a7ac6186577df23af40314726ecbfb1815ae93884861440ec3da858422c",
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
+      "declared_bytes": 10146074,
+      "declared_pages": 230,
+      "computed_sha": "d4f68a7ac6186577df23af40314726ecbfb1815ae93884861440ec3da858422c",
+      "computed_bytes": 10146074,
       "computed_pages": null,
-      "verdict": "no-url"
+      "verdict": "ok",
+      "pages_missing": false
     },
     {
       "key": "tim-climate-transition-plan-2026",
@@ -526,15 +532,16 @@
     },
     {
       "key": "iea-energy-ai",
-      "title": "\"International",
-      "url": null,
-      "declared_sha": null,
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
+      "title": "International Energy Agency (IEA). Energy and AI",
+      "url": "https://iea.blob.core.windows.net/assets/de9dea13-b07d-42c5-a398-d1b3ae17d866/EnergyandAI.pdf",
+      "declared_sha": "3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4",
+      "declared_bytes": 8213160,
+      "declared_pages": 304,
+      "computed_sha": "3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4",
+      "computed_bytes": 8213160,
       "computed_pages": null,
-      "verdict": "no-url"
+      "verdict": "ok",
+      "pages_missing": false
     },
     {
       "key": "iea-2025",
@@ -565,15 +572,16 @@
     },
     {
       "key": "ngmn-esr",
-      "title": "\"NGMN",
-      "url": null,
+      "title": "NGMN Alliance. Environmental Sustainability and Reporting",
+      "url": "https://www.ngmn.org/wp-content/uploads/Environmental-sustainability-and-reporting_V1.0.pdf",
       "declared_sha": "acccba65fc21e87b6d334400c80abfce227cb89a51c2285137fb8014fa026487",
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
+      "declared_bytes": 1784341,
+      "declared_pages": 29,
+      "computed_sha": "acccba65fc21e87b6d334400c80abfce227cb89a51c2285137fb8014fa026487",
+      "computed_bytes": 1784341,
       "computed_pages": null,
-      "verdict": "no-url"
+      "verdict": "ok",
+      "pages_missing": false
     },
     {
       "key": "gsmai-5g-energy-2020",
@@ -703,27 +711,28 @@
     },
     {
       "key": "ericsson-ran",
-      "title": "\"Ericsson.",
-      "url": null,
+      "title": "Ericsson. Breaking the Energy Curve in RAN",
+      "url": "https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/breaking-the-energy-curve-in-ran",
       "declared_sha": null,
       "declared_bytes": null,
       "declared_pages": null,
       "computed_sha": null,
       "computed_bytes": null,
       "computed_pages": null,
-      "verdict": "no-url"
+      "verdict": "unreachable"
     },
     {
       "key": "itu-l1480",
-      "title": "\"ITU-T",
-      "url": null,
+      "title": "ITU-T Recommendation L.1480: Enabling the Net Zero transition — Assessing how the use of ICT solutions impacts greenhouse gas emissions of other sectors",
+      "url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-L.1480-202507-I!!PDF-E&type=items",
       "declared_sha": "92e65a410460ca080607cfaa3f26d9963ef91c0ce05e607e6e05364fdbedf83f",
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
+      "declared_bytes": 6110757,
+      "declared_pages": 144,
+      "computed_sha": "92e65a410460ca080607cfaa3f26d9963ef91c0ce05e607e6e05364fdbedf83f",
+      "computed_bytes": 6110757,
       "computed_pages": null,
-      "verdict": "no-url"
+      "verdict": "ok",
+      "pages_missing": false
     },
     {
       "key": "itu-l1410",
@@ -831,15 +840,16 @@
     },
     {
       "key": "itu-sup64",
-      "title": "\"ITU-T",
-      "url": null,
-      "declared_sha": null,
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
+      "title": "ITU-T Supplement L.1420, Suppl. 64 (06/2026) — Carbon emission accounting and allocation methods for shared infrastructure base station sites",
+      "url": "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-L.Sup64-202606-I!!PDF-E&type=items",
+      "declared_sha": "431e6ca18251c9a4c27e824dc9b14a23bdcad8585292e856c22308fbd452a4c8",
+      "declared_bytes": 1168410,
+      "declared_pages": 24,
+      "computed_sha": "431e6ca18251c9a4c27e824dc9b14a23bdcad8585292e856c22308fbd452a4c8",
+      "computed_bytes": 1168410,
       "computed_pages": null,
-      "verdict": "no-url"
+      "verdict": "ok",
+      "pages_missing": false
     },
     {
       "key": "itu-l1037",
@@ -895,15 +905,15 @@
     },
     {
       "key": "esrs-vc-2026-1560",
-      "title": "\"Commission",
-      "url": null,
+      "title": "Commission Delegated Regulation (EU) 2026/1560 — Voluntary sustainability reporting standard for undertakings protected by the value chain cap",
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2026/1560/oj/eng",
       "declared_sha": null,
       "declared_bytes": null,
       "declared_pages": null,
       "computed_sha": null,
       "computed_bytes": null,
       "computed_pages": null,
-      "verdict": "no-url"
+      "verdict": "wrong-endpoint"
     },
     {
       "key": "cisco-n9324c-se1u-lca-2025",
@@ -1116,27 +1126,29 @@
     },
     {
       "key": "iso-30134-2",
-      "title": "\"ISO/IEC",
-      "url": null,
+      "title": "ISO/IEC 30134-2:2026 Information technology — Data centres — Key performance indicators — Part 2: Power usage effectiveness (PUE)",
+      "url": "https://www.iso.org/obp/ui#iso:std:iso-iec:30134:-2:ed-2:v1:en",
       "declared_sha": null,
-      "declared_bytes": null,
-      "declared_pages": null,
+      "declared_bytes": 0,
+      "declared_pages": 0,
       "computed_sha": null,
       "computed_bytes": null,
       "computed_pages": null,
-      "verdict": "no-url"
+      "verdict": "no-file",
+      "pages_missing": false
     },
     {
       "key": "ecorating-methodology",
-      "title": "\"Eco",
-      "url": null,
+      "title": "Eco Rating — Methodology overview (Release 05, 2024)",
+      "url": "https://www.ecoratingdevices.com/Eco-Rating-2024-Methodology-R05.pdf",
       "declared_sha": "d7fd6e9aead77207ee50a68d41da0df6ec9c91bcb2bfe7a993115de6878655af",
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
+      "declared_bytes": 907587,
+      "declared_pages": 23,
+      "computed_sha": "d7fd6e9aead77207ee50a68d41da0df6ec9c91bcb2bfe7a993115de6878655af",
+      "computed_bytes": 907587,
       "computed_pages": null,
-      "verdict": "no-url"
+      "verdict": "ok",
+      "pages_missing": false
     },
     {
       "key": "ihs-towers-sustainability-report-2025",
@@ -1272,15 +1284,18 @@
     },
     {
       "key": "bt-ar-2025",
-      "title": "\"BT",
-      "url": null,
+      "title": "BT Group plc. Annual Report 2025",
+      "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/annual-reports/2025/2025-bt-group-plc-annual-report.pdf",
       "declared_sha": "e1e998ed07023eb6e148ef9a39eb0e45365d7b84b8ccbdbc19066cef7bc4b1cc",
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
-      "computed_pages": null,
-      "verdict": "no-url"
+      "declared_bytes": 21588863,
+      "declared_pages": 234,
+      "computed_sha": "e1e998ed07023eb6e148ef9a39eb0e45365d7b84b8ccbdbc19066cef7bc4b1cc",
+      "computed_bytes": 21588863,
+      "computed_pages": 234,
+      "verdict": "ok-external",
+      "method": "automated-fetch",
+      "observed": "2026-12-09",
+      "pages_missing": false
     },
     {
       "key": "bt-cdp-climate-response-2025",
@@ -1467,15 +1482,16 @@
     },
     {
       "key": "ghgp-iso-2026",
-      "title": "\"GHG",
-      "url": null,
+      "title": "GHG Protocol Announces Key Standard Development Updates",
+      "url": "https://ghgprotocol.org/sites/default/files/2026-07/Consolidated-StandardDevelopmentPlan%28SDP%29-2026.07.29.pdf",
       "declared_sha": "46c27c7dab0980c831de7f7175034d975278e1081b0ea4519362ffb2f31d5184",
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
+      "declared_bytes": 678721,
+      "declared_pages": 30,
+      "computed_sha": "46c27c7dab0980c831de7f7175034d975278e1081b0ea4519362ffb2f31d5184",
+      "computed_bytes": 678721,
       "computed_pages": null,
-      "verdict": "no-url"
+      "verdict": "ok",
+      "pages_missing": false
     },
     {
       "key": "ghgp-s3-p1-2026",
@@ -1492,15 +1508,16 @@
     },
     {
       "key": "ghgp-faq",
-      "title": "\"GHG",
-      "url": null,
+      "title": "GHG Protocol Scope 3 Frequently Asked Questions",
+      "url": "https://ghgprotocol.org/sites/default/files/2022-12/Scope%203%20Detailed%20FAQ.pdf",
       "declared_sha": "474031895097f7d374fc0e28c95c09455035b395fb84b6bb89219c2408d49cd0",
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
+      "declared_bytes": 1401235,
+      "declared_pages": 22,
+      "computed_sha": "474031895097f7d374fc0e28c95c09455035b395fb84b6bb89219c2408d49cd0",
+      "computed_bytes": 1401235,
       "computed_pages": null,
-      "verdict": "no-url"
+      "verdict": "ok",
+      "pages_missing": false
     },
     {
       "key": "ghgp-product-standard-2011",
@@ -1530,15 +1547,16 @@
     },
     {
       "key": "ghgp-cs-p1-2025",
-      "title": "\"GHG",
-      "url": null,
-      "declared_sha": null,
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
+      "title": "GHG Protocol Corporate Standard Revisions: Phase 1 Progress Update",
+      "url": "https://ghgprotocol.org/sites/default/files/2025-12/CS-Phase1-ProgressUpdate.pdf",
+      "declared_sha": "6e62af0dcddcd3fd9e6f6daee182dd691a0c6c012989eedd5dc0655481d5b834",
+      "declared_bytes": 569089,
+      "declared_pages": 55,
+      "computed_sha": "6e62af0dcddcd3fd9e6f6daee182dd691a0c6c012989eedd5dc0655481d5b834",
+      "computed_bytes": 569089,
       "computed_pages": null,
-      "verdict": "no-url"
+      "verdict": "ok",
+      "pages_missing": false
     },
     {
       "key": "sbti-cnzs-v2-2026",

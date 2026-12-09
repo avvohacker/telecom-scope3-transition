@@ -4,6 +4,16 @@
   "note": "A scripted client gets HTTP 403 from these publishers; the files were taken in a real browser session. The card is ok-external when it declares the same SHA-256 and byte count.",
   "observations": [
     {
+      "key": "bt-ar-2025",
+      "observed": "2026-12-09",
+      "method": "automated-fetch",
+      "address": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/annual-reports/2025/2025-bt-group-plc-annual-report.pdf",
+      "sha256": "e1e998ed07023eb6e148ef9a39eb0e45365d7b84b8ccbdbc19066cef7bc4b1cc",
+      "bytes": 21588863,
+      "pages": 234,
+      "card": "bt/bt-ar-2025.md"
+    },
+    {
       "key": "cisco-8011-lca-2023",
       "observed": "2026-12-09",
       "method": "browser-session",
@@ -84,6 +94,16 @@
       "card": "cisco/cisco-n9324c-se1u-lca-2025.md"
     },
     {
+      "key": "iea-key-ai-2026",
+      "observed": "2026-12-09",
+      "method": "browser-session",
+      "address": "https://www.iea.org/files/3179f7f8-01f6-4dd6-bffa-c9f7b73f1dc9/KeyQuestionsonEnergyandAI.pdf",
+      "sha256": "a3a47f07b35420e74b243878f631192b04788110db3c75275feb0fbdee7f4858",
+      "bytes": 6135548,
+      "pages": 138,
+      "card": "iea/iea-key-ai-2026.md"
+    },
+    {
       "key": "ihs-towers-sustainability-report-2025",
       "observed": "2026-12-09",
       "method": "browser-session",
@@ -112,16 +132,6 @@
       "bytes": 7082955,
       "pages": 48,
       "card": "tmobile/tmobile-crr-2025.md"
-    },
-    {
-      "key": "iea-key-ai-2026",
-      "observed": "2026-12-09",
-      "method": "browser-session",
-      "address": "https://www.iea.org/files/3179f7f8-01f6-4dd6-bffa-c9f7b73f1dc9/KeyQuestionsonEnergyandAI.pdf",
-      "sha256": "a3a47f07b35420e74b243878f631192b04788110db3c75275feb0fbdee7f4858",
-      "bytes": 6135548,
-      "pages": 138,
-      "card": "iea/iea-key-ai-2026.md"
     }
   ]
 }

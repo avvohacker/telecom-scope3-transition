@@ -8,6 +8,9 @@ url: "https://documents1.worldbank.org/curated/en/099121824172031430/pdf/P178597
 accessed: 2026-12-07
 status: downloaded
 sha256: 4cbac1bc4e55e5a57935516e8eec052554b3d5bf02a36c5ae2e1f1df3ef7026b
+link_status: "2026-12-09 downloaded from the card address: HTTP 200, application/pdf, 7615379 bytes, 45 pages, SHA-256 4cbac1bc4e55e5a57935516e8eec052554b3d5bf02a36c5ae2e1f1df3ef7026b (matches the card)."
+pages: 45
+bytes: 7615379
 licence: "© World Bank, 2024. All rights reserved."
 corpus_keys: [WORLD-BANK-GREENTEL]
 ---

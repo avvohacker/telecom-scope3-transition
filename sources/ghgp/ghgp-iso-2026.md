@@ -8,6 +8,10 @@ url: "https://ghgprotocol.org/blog/ghg-protocol-announces-key-standard-developme
 accessed: 2026-12-07
 status: downloaded
 sha256: 46c27c7dab0980c831de7f7175034d975278e1081b0ea4519362ffb2f31d5184
+file_url: "https://ghgprotocol.org/sites/default/files/2026-07/Consolidated-StandardDevelopmentPlan%28SDP%29-2026.07.29.pdf"
+link_status: "2026-12-09 downloaded from https://ghgprotocol.org/sites/default/files/2026-07/Consolidated-StandardDevelopmentPlan%28SDP%29-2026.07.29.pdf: HTTP 200, application/pdf, 678721 bytes, 30 pages, SHA-256 46c27c7dab0980c831de7f7175034d975278e1081b0ea4519362ffb2f31d5184 (matches the card). The blog page named in the card is the announcement; the hash belongs to the Standard Development Plan it links."
+pages: 30
+bytes: 678721
 licence: "© World Resources Institute and World Business Council for Sustainable Development, 2026. All rights reserved."
 corpus_keys: [GHGP-ISO-2026]
 ---

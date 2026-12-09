@@ -331,7 +331,7 @@ def generate_verification_md(check_mode=False):
     verdict_legend = [
         "Legenda colonna 'verdict' (dalla stato verifica):",
         "  ok               — hash + byte size match re-download PDF; pages N/A non degrado",
-        "  ok-external      — hash + byte size match a download recorded in external-observations.json (browser session; the automated fetcher gets 403)",
+        "  ok-external      — hash + byte size match a download recorded in external-observations.json (a browser session, or a fetch the host later answers with 403)",
         "  mismatch         — hash differisce da PDF scaricato",
         "  unreachable      — Cloudflare 403 downloader automatizzato; retry con UA browser",
         "  wrong-endpoint   — landing page HTML; PDF link non scaricabile direttamente",

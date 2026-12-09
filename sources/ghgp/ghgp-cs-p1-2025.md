@@ -5,13 +5,15 @@ publisher: "World Resources Institute (WRI) and World Business Council for Susta
 domain: methodology
 year: 2025
 url: "https://ghgprotocol.org/corporate-standard-phase-1-progress-update"
-file_url: "https://ghgprotocol.org/sites/default/files/standards/Corporate-Value-Chain-Accounting-Reporing-Standard_041613_2.pdf"
+file_url: "https://ghgprotocol.org/sites/default/files/2025-12/CS-Phase1-ProgressUpdate.pdf"
 accessed: 2026-12-07
-status: metadata-only
-sha256: ""
+status: downloaded
+sha256: 6e62af0dcddcd3fd9e6f6daee182dd691a0c6c012989eedd5dc0655481d5b834
+pages: 55
+bytes: 569089
 licence: "© World Resources Institute and World Business Council for Sustainable Development, 2025. All rights reserved."
 corpus_keys: [GHGP-CS-P1-2025]
-link_status: "403 bot-blocked"
+link_status: "2026-12-09 downloaded from https://ghgprotocol.org/sites/default/files/2025-12/CS-Phase1-ProgressUpdate.pdf: HTTP 200, application/pdf, 569089 bytes, 55 pages, SHA-256 6e62af0dcddcd3fd9e6f6daee182dd691a0c6c012989eedd5dc0655481d5b834. The earlier card pointed at the 2011 Corporate Value Chain Standard, a different document."
 ---
 
 # GHG Protocol — Corporate Standard Revisions: Phase 1 Progress Update (2025)
@@ -24,7 +26,7 @@ link_status: "403 bot-blocked"
 
 **Accessed.** 2026-12-07.
 
-**File.** Metadata-only: the publisher's webpage is live but returns HTTP 403 (Cloudflare bot challenge); PDF not obtainable by automated downloader. The document exists and is valid, but cannot be downloaded without human interaction (JavaScript-enabled browser required).
+**File.** `CS-Phase1-ProgressUpdate.pdf`, 569,089 bytes, 55 pages, SHA-256 `6e62af0dcddcd3fd9e6f6daee182dd691a0c6c012989eedd5dc0655481d5b834`. Downloaded from the publisher on 2026-12-09 without account. The earlier card recorded the publication page and a file address that belonged to the 2011 Corporate Value Chain Standard, a different document; the page names the progress update as a 555.75 KB document dated December 2025, and this is that file.
 
 **Rights.** `© World Resources Institute and World Business Council for Sustainable Development, 2025. All rights reserved.` This card records metadata and the exact blockage reason; it does not reproduce the data.
 

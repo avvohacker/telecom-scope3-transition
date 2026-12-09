@@ -8,6 +8,9 @@ url: "https://www.ecoratingdevices.com/Eco-Rating-2024-Methodology-R05.pdf"
 accessed: 2026-12-07
 status: downloaded
 sha256: d7fd6e9aead77207ee50a68d41da0df6ec9c91bcb2bfe7a993115de6878655af
+link_status: "2026-12-09 downloaded from the card address: HTTP 200, application/pdf, 907587 bytes, 23 pages, SHA-256 d7fd6e9aead77207ee50a68d41da0df6ec9c91bcb2bfe7a993115de6878655af (matches the card)."
+pages: 23
+bytes: 907587
 licence: "© Eco Rating Consortium, 2024. All rights reserved."
 corpus_keys: [ECO-RATING]
 ---

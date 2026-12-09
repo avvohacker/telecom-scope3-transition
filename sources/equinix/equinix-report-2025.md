@@ -8,6 +8,9 @@ url: "https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/u
 accessed: 2026-12-07
 status: downloaded
 sha256: 65220ceaf02f0bbd5b4a443495d4dc9ac6eaff8b96d123ddae0af230a8934dca
+link_status: "2026-12-09 downloaded from the card address: HTTP 200, application/pdf, 17677510 bytes, 70 pages, SHA-256 65220ceaf02f0bbd5b4a443495d4dc9ac6eaff8b96d123ddae0af230a8934dca (matches the card)."
+pages: 70
+bytes: 17677510
 licence: "© Equinix, Inc., 2026. All rights reserved."
 corpus_keys: [EQUINIX-REPORT-2025]
 ---

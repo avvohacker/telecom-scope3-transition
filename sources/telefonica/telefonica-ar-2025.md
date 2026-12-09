@@ -8,6 +8,9 @@ url: "https://www.telefonica.com/en/wp-content/uploads/sites/5/2025/03/consolida
 accessed: "2026-12-07"
 status: downloaded
 sha256: b68e120db966bca8030fa59c7ea556a00edd089683e30cb753006e752a774450
+link_status: "2026-12-09 downloaded from the card address: HTTP 200, application/pdf, 26661873 bytes, 394 pages, SHA-256 b68e120db966bca8030fa59c7ea556a00edd089683e30cb753006e752a774450 (matches the card)."
+pages: 394
+bytes: 26661873
 licence: "© Telefónica, 2026. All rights reserved."
 corpus_keys: [TELEFONICA-AR-2025]
 ---

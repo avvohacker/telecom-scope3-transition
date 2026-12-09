@@ -70,7 +70,12 @@ class RecordedObservationsTest(unittest.TestCase):
             self.assertEqual(fields["sha256"], observation["sha256"], key + " hash must equal the recorded download")
             self.assertEqual(fields["bytes"], observation["bytes"], key + " byte count must equal the recorded download")
             self.assertEqual(fields["pages"], observation["pages"], key + " page count must equal the recorded download")
-            self.assertEqual(fields.get("verification_method"), "browser-session", key + " must name the method")
+            self.assertTrue(fields.get("verification_method"), key + " must name the method")
+            self.assertEqual(
+                fields.get("verification_method"),
+                observation.get("method"),
+                key + " must name the method recorded in external-observations.json",
+            )
 
     def test_state_marks_recorded_cards_ok_external(self):
         with open(STATE, "r", encoding="utf-8") as handle:

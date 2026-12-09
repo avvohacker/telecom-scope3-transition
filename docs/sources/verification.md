@@ -16,7 +16,7 @@ Legenda colonna 'verdict' (dalla stato verifica):
 
   ok               — hash + byte size match re-download PDF; pages N/A non degrado
 
-  ok-external      — hash + byte size match a download recorded in external-observations.json (browser session; the automated fetcher gets 403)
+  ok-external      — hash + byte size match a download recorded in external-observations.json (a browser session, or a fetch the host later answers with 403)
 
   mismatch         — hash differisce da PDF scaricato
 
@@ -36,27 +36,28 @@ Legenda colonna 'verdict' (dalla stato verifica):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 98 |
-| card state | incomplete | 14 |
-| card state | metadata-only | 23 |
+| card state | complete | 113 |
+| card state | incomplete | 2 |
+| card state | metadata-only | 20 |
 | card state | no-url | 0 |
-| verdict     | ok | 86 |
-| verdict     | ok-external | 12 |
+| verdict     | ok | 100 |
+| verdict     | ok-external | 13 |
 | verdict     | mismatch | 0 |
-| verdict     | unreachable | 10 |
-| verdict     | wrong-endpoint | 7 |
+| verdict     | unreachable | 11 |
+| verdict     | wrong-endpoint | 8 |
 | verdict     | blocked-by-cdn | 0 |
-| verdict     | no-file | 2 |
-| verdict     | no-url | 18 |
+| verdict     | no-file | 3 |
+| verdict     | no-url | 0 |
 | verdict     | never-verified | 0 |
 | **Total** | **135** |
 
-## Downloads recorded outside the automated fetcher (12)
+## Downloads recorded outside the automated fetcher (13)
 
 The publishers below answer a scripted client with HTTP 403 and serve the file to a real browser session. The file was downloaded that way, and the hash, byte count and page count were measured on it. The card is `ok-external` when it declares the same hash and byte count: the tools in this repository can check that match, but cannot repeat the download.
 
 | Chiave | Data | Metodo | Byte | Pagine | SHA-256 |
 |---|---|---|---:|---:|---|
+| bt-ar-2025 | 2026-12-09 | automated-fetch | 21588863 | 234 | `e1e998ed07023eb6e148ef9a39eb0e45365d7b84b8ccbdbc19066cef7bc4b1cc` |
 | cisco-8011-lca-2023 | 2026-12-09 | browser-session | 644178 | 41 | `658408cf5eb86c5215b145fef2df4036d26801bdc2c21274daf20adb49176d20` |
 | cisco-8201-sys-lca-2024 | 2026-12-09 | browser-session | 618280 | 38 | `447cbb80803f2b1a6661ef54a5f64ceb3dc36daf9b25f4841dd1899dc2db42cd` |
 | cisco-c8300-1n1s-6t-lca-2024 | 2026-12-09 | browser-session | 586124 | 37 | `4047e830b8e64e1101ff0001a117b24563b6ba054d29e77a9237817313ad2ada` |
@@ -81,7 +82,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | att-ghg-2025 | complete | ok | att/att-ghg-2025.md |
 | belkhir-elmeligi-ict-footprint-2018 | metadata-only | unreachable | belkhir/belkhir-elmeligi-ict-footprint-2018.md |
 | bieser-2024 | metadata-only | unreachable | bieser/bieser-2024.md |
-| bt-ar-2025 | incomplete | no-url | bt/bt-ar-2025.md |
+| bt-ar-2025 | complete | ok-external | bt/bt-ar-2025.md |
 | bt-ar-2026 | complete | ok | bt/bt-ar-2026.md |
 | bt-cdp-climate-response-2025 | complete | ok | bt/bt-cdp-climate-response-2025.md |
 | bt-climate-transition-plan-2025 | complete | ok | bt/bt-climate-transition-plan-2025.md |
@@ -109,24 +110,24 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | csrd-2022-2464 | metadata-only | wrong-endpoint | eu/csrd-2022-2464.md |
 | csrd-2026-470 | complete | wrong-endpoint | eu/csrd-2026-470.md |
 | desnz-2026 | incomplete | ok | desnz/desnz-2026.md |
-| dt-ar-2024 | incomplete | no-url | telefonica/dt-ar-2024.md |
+| dt-ar-2024 | complete | ok | telefonica/dt-ar-2024.md |
 | dt-ar-2025 | complete | ok | dt/dt-ar-2025.md |
 | dt-cr-2025 | complete | ok | dt/dt-cr-2025.md |
-| ecorating-methodology | incomplete | no-url | ecorating/ecorating-methodology.md |
+| ecorating-methodology | complete | ok | ecorating/ecorating-methodology.md |
 | equinix-2025 | complete | ok | equinix/equinix-2025.md |
-| equinix-report-2025 | incomplete | no-url | equinix/equinix-report-2025.md |
+| equinix-report-2025 | complete | ok | equinix/equinix-report-2025.md |
 | ericsson-no-public-product-pcf | metadata-only | unreachable | ericsson/ericsson-no-public-product-pcf.md |
-| ericsson-ran | metadata-only | no-url | ericsson/ericsson-ran.md |
+| ericsson-ran | metadata-only | unreachable | ericsson/ericsson-ran.md |
 | esrs-2023-2772 | complete | ok | eu/esrs-2023-2772.md |
 | esrs-2026-1563 | complete | wrong-endpoint | eu/esrs-2026-1563.md |
-| esrs-vc-2026-1560 | metadata-only | no-url | esrs/esrs-vc-2026-1560.md |
+| esrs-vc-2026-1560 | metadata-only | wrong-endpoint | esrs/esrs-vc-2026-1560.md |
 | eu-dc-2024 | complete | ok | eu/eu-dc-2024.md |
 | freitag-ict-climate-critique-2021 | incomplete | ok | freitag/freitag-ict-climate-critique-2021.md |
 | ghgp-corp-2004 | complete | ok | ghgp/ghgp-corp-2004.md |
-| ghgp-cs-p1-2025 | metadata-only | no-url | ghgp/ghgp-cs-p1-2025.md |
-| ghgp-faq | incomplete | no-url | ghgp/ghgp-faq.md |
+| ghgp-cs-p1-2025 | complete | ok | ghgp/ghgp-cs-p1-2025.md |
+| ghgp-faq | complete | ok | ghgp/ghgp-faq.md |
 | ghgp-ict-sector-guidance-2017 | complete | ok | ghgp/ghgp-ict-sector-guidance-2017.md |
-| ghgp-iso-2026 | incomplete | no-url | ghgp/ghgp-iso-2026.md |
+| ghgp-iso-2026 | complete | ok | ghgp/ghgp-iso-2026.md |
 | ghgp-product-standard-2011 | complete | ok | ghgp/ghgp-product-standard-2011.md |
 | ghgp-s3-p1-2026 | complete | ok | ghgp/ghgp-s3-p1-2026.md |
 | ghgp-scope2-guidance-2015 | complete | ok | ghgp/ghgp-scope2-guidance-2015.md |
@@ -142,12 +143,12 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | gsmai-going-green-4e-2025 | metadata-only | wrong-endpoint | gsma/gsmai-going-green-4e-2025.md |
 | gsmai-true-north-2024 | complete | ok | gsma/gsmai-true-north-2024.md |
 | iea-2025 | metadata-only | unreachable | iea/iea-2025.md |
-| iea-energy-ai | metadata-only | no-url | iea/iea-energy-ai.md |
+| iea-energy-ai | complete | ok | iea/iea-energy-ai.md |
 | iea-key-ai-2026 | complete | ok-external | iea/iea-key-ai-2026.md |
 | ifrs-s2 | complete | ok | eu/ifrs-s2.md |
 | ifrs-transition-guidance | complete | ok | eu/ifrs-transition-guidance.md |
 | ihs-towers-sustainability-report-2025 | complete | ok-external | ihs/ihs-towers-sustainability-report-2025.md |
-| iso-30134-2 | metadata-only | no-url | iso/iso-30134-2.md |
+| iso-30134-2 | metadata-only | no-file | iso/iso-30134-2.md |
 | itu-e-2025 | complete | ok | itu/itu-e-2025.md |
 | itu-l1024 | complete | ok | itu/itu-l1024.md |
 | itu-l1037 | complete | ok | itu/itu-l1037.md |
@@ -157,9 +158,9 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | itu-l1450 | complete | ok | itu/itu-l1450.md |
 | itu-l1450-2025 | complete | ok | itu/itu-l1450-2025.md |
 | itu-l1470-2020 | complete | ok | itu/itu-l1470-2020.md |
-| itu-l1480 | incomplete | no-url | itu/itu-l1480.md |
+| itu-l1480 | complete | ok | itu/itu-l1480.md |
 | itu-sup57-2023 | complete | ok | itu/itu-sup57-2023.md |
-| itu-sup64 | metadata-only | no-url | itu/itu-sup64.md |
+| itu-sup64 | complete | ok | itu/itu-sup64.md |
 | jrc-2020 | complete | ok | jrc/jrc-2020.md |
 | kddi-2025 | complete | ok | kddi/kddi-2025.md |
 | lovehagen-user-devices-embodied-2023 | metadata-only | unreachable | lovehagen/lovehagen-user-devices-embodied-2023.md |
@@ -167,7 +168,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | malmodin-ict-sector-2020-outcome | metadata-only | unreachable | malmodin/malmodin-ict-sector-2020-outcome.md |
 | malmodin-lunden-ict-em-2018 | complete | ok | malmodin/malmodin-lunden-ict-em-2018.md |
 | mytton-network-energy-power-model-2024 | metadata-only | unreachable | mytton/mytton-network-energy-power-model-2024.md |
-| ngmn-esr | incomplete | no-url | ngmn/ngmn-esr.md |
+| ngmn-esr | complete | ok | ngmn/ngmn-esr.md |
 | nokia-epd-no-public-declaration | metadata-only | no-file | nokia/nokia-epd-no-public-declaration.md |
 | oecd-networks | complete | ok | oecd/oecd-networks.md |
 | orange-cdp-climate-response-2026 | metadata-only | no-file | orange/orange-cdp-climate-response-2026.md |
@@ -183,8 +184,8 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | sbti-near-term-criteria-2026 | complete | ok | sbti/sbti-near-term-criteria-2026.md |
 | tele2-2025 | complete | ok | tele2/tele2-2025.md |
 | telefonica-aenor-2025 | metadata-only | unreachable | telefonica/telefonica-aenor-2025.md |
-| telefonica-ar-2023 | incomplete | no-url | telefonica/telefonica-ar-2023.md |
-| telefonica-ar-2025 | incomplete | no-url | telefonica/telefonica-ar-2025.md |
+| telefonica-ar-2023 | complete | ok | telefonica/telefonica-ar-2023.md |
+| telefonica-ar-2025 | complete | ok | telefonica/telefonica-ar-2025.md |
 | telefonica-cdp-climate-response-2026 | complete | ok | telefonica/telefonica-cdp-climate-response-2026.md |
 | telefonica-climate-action-plan-2026 | complete | ok | telefonica/telefonica-climate-action-plan-2026.md |
 | telekom-cdp-climate-response-2025 | complete | ok | telekom/telekom-cdp-climate-response-2025.md |
@@ -195,7 +196,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | tim-ar-2025 | complete | ok | tim/tim-ar-2025.md |
 | tim-brasil-cdp-climate-response-2026 | complete | ok | tim/tim-brasil-cdp-climate-response-2026.md |
 | tim-climate-transition-plan-2026 | complete | ok | tim/tim-climate-transition-plan-2026.md |
-| tim-sr-2023 | incomplete | no-url | tim/tim-sr-2023.md |
+| tim-sr-2023 | complete | ok | tim/tim-sr-2023.md |
 | tmobile-2025 | complete | ok-external | tmobile/tmobile-2025.md |
 | tmobile-crr-2025 | complete | ok-external | tmobile/tmobile-crr-2025.md |
 | tpt-disclosure-framework-2023 | complete | ok | tpt/tpt-disclosure-framework-2023.md |
@@ -208,7 +209,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | vodafone-cdp-climate-response-2025 | complete | ok | vodafone/vodafone-cdp-climate-response-2025.md |
 | vodafone-climate-transition-plan-2025-2027 | complete | ok | vodafone/vodafone-climate-transition-plan-2025-2027.md |
 | vodafone-esg-2025 | complete | ok | vodafone/vodafone-esg-2025.md |
-| world-bank-greentel | incomplete | no-url | worldbank/world-bank-greentel.md |
+| world-bank-greentel | complete | ok | worldbank/world-bank-greentel.md |
 
 *Nota: una chiave duplicata appare una sola riga nella tabella; i percorsi completi sono elencati qui.*
 

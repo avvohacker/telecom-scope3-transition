@@ -10,7 +10,7 @@ status: metadata-only
 sha256: ""
 licence: "© Ericsson, 2026. All rights reserved."
 corpus_keys: [ERICSSON-RAN]
-link_status: "403 bot-blocked"
+link_status: "2026-12-09 the article page https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/breaking-the-energy-curve-in-ran answers a scripted client with HTTP 403 and 5553 bytes, with three header sets tried. The page is a Technology Review article with a Download PDF control; no file measured, no hash recorded."
 ---
 
 # Ericsson — Breaking the Energy Curve in RAN (June 2026)

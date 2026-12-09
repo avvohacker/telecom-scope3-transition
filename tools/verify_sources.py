@@ -15,6 +15,7 @@ download, and the register says so.
 import argparse
 import datetime
 import hashlib
+import http.cookiejar
 import json
 import os
 import re
@@ -77,19 +78,29 @@ def parse_front_matter(filepath):
     fm_text = mm.group(1)
     fields = {}
 
-    # title: handles "quoted" or unquoted
-    m = re.search(r'title\s*:?"([^"]*)"?|title\s*:\s*(\S+)', fm_text)
+    # title: quoted or unquoted, with or without a space after the colon.
+    m = re.search(r'^title\s*:\s*"([^"]*)"', fm_text, re.MULTILINE)
     if m:
-        fields["title"] = m.group(1) or m.group(2)
+        fields["title"] = m.group(1)
+    else:
+        m = re.search(r'^title\s*:\s*(\S+)', fm_text, re.MULTILINE)
+        if m:
+            fields["title"] = m.group(1)
 
-    # url: handles "quoted" or unquoted
-    m = re.search(r'url\s*:?"(https?[^"]*)"?|url\s*:\s*(https?\S+)', fm_text)
+    # url: quoted or unquoted, anchored to the line so that `file_url` is not
+    # read as `url`. Several cards quote their URL, and the old pattern dropped
+    # a quoted value with a space after the colon, which reported `no-url`.
+    m = re.search(r'^url\s*:\s*"(https?[^"]*)"', fm_text, re.MULTILINE)
     if m:
-        fields["url"] = m.group(1) or m.group(2)
+        fields["url"] = m.group(1)
+    else:
+        m = re.search(r'^url\s*:\s*(https?\S+)', fm_text, re.MULTILINE)
+        if m:
+            fields["url"] = m.group(1)
 
     # file_url: quoted or unquoted, with or without a space after the colon.
     # ITU download links carry "!!" in the query, so their cards quote them.
-    m = re.search(r'file_url\s*:?\s*"?(https?[^\s"]+)"?', fm_text)
+    m = re.search(r'^file_url\s*:\s*"?(https?[^\s"]+)"?', fm_text, re.MULTILINE)
     if m:
         fields["file_url"] = m.group(1)
 
@@ -117,11 +128,23 @@ def parse_front_matter(filepath):
     return fields if fields else None
 
 
+def browser_opener():
+    """Return an opener that keeps cookies across redirects.
+
+    Some hosts (BT among them, behind Incapsula) answer the first request with
+    a 302 to the same URL and a pair of cookies; the second request with those
+    cookies returns the file. urllib stops on a redirect to the same URL, which
+    made a reachable PDF look unreachable.
+    """
+    jar = http.cookiejar.CookieJar()
+    return urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
+
+
 def download_to_cache(url, cache_dir):
     """Download URL to cache_dir. Returns (filepath, content_type) or None."""
     try:
         req = urllib.request.Request(url, headers=DOWNLOAD_HEADERS)
-        with urllib.request.urlopen(req, timeout=30) as response:
+        with browser_opener().open(req, timeout=30) as response:
             data = response.read()
             content_type = response.headers.get("Content-Type", "")
         filename = os.path.basename(url)

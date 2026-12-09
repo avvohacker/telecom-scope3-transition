@@ -9,6 +9,9 @@ pdf_url: "https://ghgprotocol.org/sites/default/files/2022-12/Scope%203%20Detail
 accessed: 2026-12-07
 status: downloaded
 sha256: 474031895097f7d374fc0e28c95c09455035b395fb84b6bb89219c2408d49cd0
+link_status: "2026-12-09 downloaded from the card address: HTTP 200, application/pdf, 1401235 bytes, 22 pages, SHA-256 474031895097f7d374fc0e28c95c09455035b395fb84b6bb89219c2408d49cd0 (matches the card)."
+pages: 22
+bytes: 1401235
 licence: "© World Resources Institute and World Business Council for Sustainable Development, 2022. All rights reserved."
 corpus_keys: [GHGP-FAQ]
 ---

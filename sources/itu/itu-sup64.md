@@ -6,11 +6,14 @@ domain: estimates
 year: 2026
 url: "https://www.itu.int/epublications/publication/itu-t-l-suppl-64-2026-06-itu-t-l-1420-supplement-on-carbon-emission-accounting-and-allocation-methods-for-shared-infrastructure-base-station-sites"
 accessed: 2026-12-07
-status: metadata-only
-sha256: ""
+status: downloaded
+sha256: 431e6ca18251c9a4c27e824dc9b14a23bdcad8585292e856c22308fbd452a4c8
+file_url: "https://www.itu.int/rec/dologin_pub.asp?lang=e&id=T-REC-L.Sup64-202606-I!!PDF-E&type=items"
+pages: 24
+bytes: 1168410
 licence: "© ITU, 2026. All rights reserved."
 corpus_keys: [ITU-SUP64]
-link_status: "JS interaction required for PDF"
+link_status: "2026-12-09 downloaded from the ITU download script: HTTP 200, application/pdf, 1168410 bytes, 24 pages, SHA-256 431e6ca18251c9a4c27e824dc9b14a23bdcad8585292e856c22308fbd452a4c8. The e-publications page was the wrong address; the file is served by the recommendation database as T-REC-L.Sup64-202606-I."
 ---
 
 # ITU-T Supplement L.1420, Supp. 64 (06/2026) — Carbon emission accounting and allocation methods for shared infrastructure base station sites
@@ -23,7 +26,7 @@ link_status: "JS interaction required for PDF"
 
 **Accessed.** 2026-12-07.
 
-**File.** Metadata-only: the ITU-T e-publications page is accessible (HTTP 200) and provides the full descriptive content, including the KPI definitions, sharing modes, and GHG accounting methods for shared base station sites. However, the actual PDF document requires JavaScript-enabled browser interaction (Cloudflare challenge / login) to download; automated downloader cannot obtain the file. The page contains the complete specification for carbon emission accounting and allocation for shared base station sites (scopes 1–3), sharing modes (passive, active, mixed), and operator responsibilities.
+**File.** `T-REC-L.Sup64-202606-I.pdf`, 1,168,410 bytes, 24 pages, SHA-256 `431e6ca18251c9a4c27e824dc9b14a23bdcad8585292e856c22308fbd452a4c8`. Downloaded from the ITU recommendation database on 2026-12-09 without account. The earlier card used the e-publications page, which is a catalogue entry and serves no file; the catalogue item names the recommendation identifier `T-REC-L.Sup64-202606-I`, and the download script with that identifier returns the PDF.
 
 **Rights.** `© ITU, 2026. All rights reserved.` This card records metadata and the access restriction reason; it does not reproduce the data.
 

@@ -25,7 +25,7 @@
 | TMOBILE-2025 | 13 | tmobile-2025 | downloaded | net-zero |
 | ATT-2025 | 12 | att-2025 | downloaded | net-zero |
 | VERIZON-2025 | 12 | verizon-2025 | downloaded | net-zero |
-| GHGP-CS-P1-2025 | 11 | ghgp-cs-p1-2025 | metadata-only | methodology |
+| GHGP-CS-P1-2025 | 11 | ghgp-cs-p1-2025 | downloaded | methodology |
 | GHGP-S3-GUIDE | 11 | ghgp-scope3-calculation-guidance-2013 | downloaded | methodology |
 | TPT | 11 | tpt-disclosure-framework-2023 | downloaded | standards |
 | DT-AR-2025 | 11 | dt-ar-2025 | downloaded | net-zero |
@@ -40,10 +40,10 @@
 | GHGP-ISO-2026 | 9 | ghgp-iso-2026 | downloaded | methodology |
 | ITU-L1480 | 9 | itu-l1480 | downloaded | net-zero |
 | IFRS-S2 | 8 | ifrs-s2 | downloaded | standards |
-| IEA-ENERGY-AI | 8 | iea-energy-ai | metadata-only | estimates |
+| IEA-ENERGY-AI | 8 | iea-energy-ai | downloaded | estimates |
 | ISO-IEC-30134-2 | 7 | iso-30134-2 | metadata-only | estimates |
 | GHGP-FAQ | 6 | ghgp-faq | downloaded | methodology |
-| ITU-SUP64 | 6 | itu-sup64 | metadata-only | estimates |
+| ITU-SUP64 | 6 | itu-sup64 | downloaded | estimates |
 | NGMN-ESR | 6 | ngmn-esr | downloaded | net-zero |
 | GHGP-PRODUCT | 6 | ghgp-product-standard-2011 | downloaded | methodology |
 | EQUINIX-REPORT-2025 | 6 | equinix-report-2025 | downloaded | net-zero |

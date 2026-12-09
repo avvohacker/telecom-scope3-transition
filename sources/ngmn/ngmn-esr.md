@@ -8,6 +8,9 @@ url: "https://www.ngmn.org/wp-content/uploads/Environmental-sustainability-and-r
 accessed: 2026-12-07
 status: downloaded
 sha256: acccba65fc21e87b6d334400c80abfce227cb89a51c2285137fb8014fa026487
+link_status: "2026-12-09 downloaded from the card address: HTTP 200, application/pdf, 1784341 bytes, 29 pages, SHA-256 acccba65fc21e87b6d334400c80abfce227cb89a51c2285137fb8014fa026487 (matches the card)."
+pages: 29
+bytes: 1784341
 licence: "© Next Generation Mobile Networks (NGMN) Alliance, 2025. All rights reserved."
 corpus_keys: [NGMN-ESR]
 ---
