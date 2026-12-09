@@ -71,6 +71,18 @@ class CheckValueTest(unittest.TestCase):
         entry = dict(ENTRY, value=999999)
         self.assertEqual(check_value(entry, TEXT)["verdict"], "mismatch")
 
+    def test_nonexistent_declared_page_is_mismatch(self):
+        entry = dict(ENTRY, pdf_page=9999)
+        self.assertEqual(check_value(entry, TEXT)["verdict"], "mismatch")
+
+    def test_substring_of_a_printed_number_is_mismatch(self):
+        # 109757 is a prefix of the printed 1,097,573 on page 94; a
+        # substring search would wrongly report ok.
+        entry = dict(ENTRY, value=109757)
+        self.assertEqual(check_value(entry, TEXT)["verdict"], "mismatch")
+        entry = dict(ENTRY, value=97573)
+        self.assertEqual(check_value(entry, TEXT)["verdict"], "mismatch")
+
     def test_no_text_is_never_verified(self):
         self.assertEqual(check_value(ENTRY, None)["verdict"], "never-verified")
 
