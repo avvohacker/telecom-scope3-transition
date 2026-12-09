@@ -35,7 +35,7 @@
 
     <section>
       <h2>Result for this chapter</h2>
-      <p>Checked on 2026-12-09 against the five report pages quoted in <code>docs/numbers/scope3-totals.evidence.json</code>, each taken from the file whose hash the card declares. 5 rows: 5 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.</p>
+      <p>Checked on 2026-12-09 against the five report pages quoted in <code>docs/numbers/scope3-totals.evidence.json</code>, each taken from the file whose hash the card declares. 23 rows: 21 match the source, 2 differ, 0 cannot be verified. 18 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
       <p class="small">The reports are not republished here: they stay with the publisher, and each card records the hash of the file read. The quoted lines are the printed table rows, and the page text around them is kept in the evidence file, so a reader can see which column carries the figure.</p>
     </section>
 
@@ -100,6 +100,168 @@
           <td>matches</td>
           <td>The four decimals are printed by the source, not computed here: the page states 1,706,690.1409 tCO2e, next to 18,253.1898 for Scope 1 and 578,527.4177 for Scope 2. The line does not name the reporting year; 2025 comes from docs/values.json and from the report year, and the same page reports reductions &#x27;achieved in 2025&#x27; in another block.</td>
         </tr>
+        <tr data-verdict="matches">
+          <td><code>9.00687</code></td>
+          <td>kgCO2e per tonne</td>
+          <td><code>9.00687</code></td>
+          <td>Workbook &#x27;Waste disposal&#x27;, row 59, WEEE - mixed, column I (Landfill)<br><span class="small">&ldquo;Waste disposal!I59 9.00687&rdquo;</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>9.00687</code></td>
+          <td>kgCO2e per tonne</td>
+          <td><code>9.00687</code></td>
+          <td>Workbook &#x27;Waste disposal&#x27;, row 59, WEEE - mixed, column I (Landfill)<br><span class="small">&ldquo;Waste disposal!I59 9.00687&rdquo;</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>9.00687</code></td>
+          <td>kgCO2e per tonne</td>
+          <td><code>9.00687</code></td>
+          <td>Workbook &#x27;Waste disposal&#x27;, row 59, WEEE - mixed, column I (Landfill)<br><span class="small">&ldquo;Waste disposal!I59 9.00687&rdquo;</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.13096</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.13096</code></td>
+          <td>Workbook &#x27;UK electricity&#x27;, row 25, UK electricity, column E<br><span class="small">&ldquo;UK electricity!E25 0.13096&rdquo;</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.13096</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.13096</code></td>
+          <td>Workbook &#x27;UK electricity&#x27;, row 25, UK electricity, column E<br><span class="small">&ldquo;UK electricity!E25 0.13096&rdquo;</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
+        </tr>
+        <tr data-verdict="differs">
+          <td><code>520.58</code></td>
+          <td>kgCO2e per tonne</td>
+          <td><code>520.58</code></td>
+          <td>Workbook &#x27;Waste disposal&#x27;, row 52, Commercial and industrial waste, column I (Landfill)<br><span class="small">&ldquo;Waste disposal!I52 520.58023&rdquo;</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>differs</td>
+          <td>The workbook cell Waste disposal!I52 holds 520.58023000000003 (display format 0.00000), shown in the evidence as 520.58023. The ledger and docs/values.json record 520.58, which is that value rounded to two decimals. verify_values.py reports: mismatch - value 520.58 not found in page 52. The number was not adjusted.</td>
+        </tr>
+        <tr data-verdict="differs">
+          <td><code>520.58</code></td>
+          <td>kgCO2e per tonne</td>
+          <td><code>520.58</code></td>
+          <td>Workbook &#x27;Waste disposal&#x27;, row 52, Commercial and industrial waste, column I (Landfill)<br><span class="small">&ldquo;Waste disposal!I52 520.58023&rdquo;</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>differs</td>
+          <td>The workbook cell Waste disposal!I52 holds 520.58023000000003 (display format 0.00000), shown in the evidence as 520.58023. The ledger and docs/values.json record 520.58, which is that value rounded to two decimals. verify_values.py reports: mismatch - value 520.58 not found in page 52. The number was not adjusted.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.13096</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.13096</code></td>
+          <td>Workbook &#x27;UK electricity&#x27;, row 25, UK electricity, column E<br><span class="small">&ldquo;UK electricity!E25 0.13096&rdquo;</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.13096</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.13096</code></td>
+          <td>Workbook &#x27;UK electricity&#x27;, row 25, UK electricity, column E<br><span class="small">&ldquo;UK electricity!E25 0.13096&rdquo;</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.13096</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.13096</code></td>
+          <td>Workbook &#x27;UK electricity&#x27;, row 25, UK electricity, column E<br><span class="small">&ldquo;UK electricity!E25 0.13096&rdquo;</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.13096</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.13096</code></td>
+          <td>Workbook &#x27;UK electricity&#x27;, row 25, UK electricity, column E<br><span class="small">&ldquo;UK electricity!E25 0.13096&rdquo;</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.13096</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.13096</code></td>
+          <td>Workbook &#x27;UK electricity&#x27;, row 25, UK electricity, column E<br><span class="small">&ldquo;UK electricity!E25 0.13096&rdquo;</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.13096</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.13096</code></td>
+          <td>Workbook &#x27;UK electricity&#x27;, row 25, UK electricity, column E<br><span class="small">&ldquo;UK electricity!E25 0.13096&rdquo;</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.07835</code></td>
+          <td>kgCO2e per tonne-kilometre</td>
+          <td><code>0.07835</code></td>
+          <td>Workbook &#x27;Freighting goods&#x27;, row 57, Articulated (&gt;33t), column D<br><span class="small">&ldquo;Freighting goods!D57 0.07835&rdquo;</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.17265</code></td>
+          <td>kgCO2e per vehicle-kilometre</td>
+          <td><code>0.17265</code></td>
+          <td>Workbook &#x27;Passenger vehicles&#x27;, row 54, Average car, column D (diesel)<br><span class="small">&ldquo;Passenger vehicles!D54 0.17265&rdquo;</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.17265</code></td>
+          <td>kgCO2e per vehicle-kilometre</td>
+          <td><code>0.17265</code></td>
+          <td>Workbook &#x27;Passenger vehicles&#x27;, row 54, Average car, column D (diesel)<br><span class="small">&ldquo;Passenger vehicles!D54 0.17265&rdquo;</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.17265</code></td>
+          <td>kgCO2e per vehicle-kilometre</td>
+          <td><code>0.17265</code></td>
+          <td>Workbook &#x27;Passenger vehicles&#x27;, row 54, Average car, column D (diesel)<br><span class="small">&ldquo;Passenger vehicles!D54 0.17265&rdquo;</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.15282</code></td>
+          <td>kgCO2e per passenger-kilometre</td>
+          <td><code>0.15282</code></td>
+          <td>Workbook &#x27;Business travel- air&#x27;, row 27, Long-haul, Average passenger, column E (with radiative forcing)<br><span class="small">&ldquo;Business travel- air!E27 0.15282&rdquo;</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
+        </tr>
           </tbody>
         </table>
       </div>
@@ -108,7 +270,8 @@
     <section>
       <h2>What does not match</h2>
       <ul>
-
+        <li><strong>Differs</strong> — <code>520.58</code> kgCO2e per tonne: The workbook cell Waste disposal!I52 holds 520.58023000000003 (display format 0.00000), shown in the evidence as 520.58023. The ledger and docs/values.json record 520.58, which is that value rounded to two decimals. verify_values.py reports: mismatch - value 520.58 not found in page 52. The number was not adjusted.</li>
+        <li><strong>Differs</strong> — <code>520.58</code> kgCO2e per tonne: The workbook cell Waste disposal!I52 holds 520.58023000000003 (display format 0.00000), shown in the evidence as 520.58023. The ledger and docs/values.json record 520.58, which is that value rounded to two decimals. verify_values.py reports: mismatch - value 520.58 not found in page 52. The number was not adjusted.</li>
       </ul>
       <p class="small">The chapter is not edited to make these rows agree. A figure that differs stays in the corpus with the correction recorded here, so a reader can see both the claim and the evidence, and the next release can carry the change with its own note.</p>
     </section>

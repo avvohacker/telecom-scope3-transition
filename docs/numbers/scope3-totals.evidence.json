@@ -43,6 +43,54 @@
       "header": "Disclose Scope 1, Scope 2, and, if appropriate, Scope 3 greenhouse gas (GHG) emissions, and the related risks",
       "quoted_line": "Scope 3 GHG emissions: 1,706,690.1409 tCO2e",
       "text": "Disclose Scope 1, Scope 2, and, if appropriate, Scope 3 greenhouse gas (GHG) emissions, and the related risks\nScope 1 GHG emissions: 18,253.1898 tCO2e\nScope 2 GHG emissions: 578,527.4177 tCO2e\nScope 3 GHG emissions: 1,706,690.1409 tCO2e\nScope 1 and Scope 2 GHG emissions"
+    },
+    "desnz-2026-i59": {
+      "file": ".verify/desnz-2026.xlsx",
+      "sha256": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205",
+      "page": 59,
+      "header": "row 59, WEEE - mixed, column I (Landfill)",
+      "quoted_line": "Waste disposal!I59 = 9.00687",
+      "text": "row 59, WEEE - mixed, column I (Landfill)\nWaste disposal!I59 9.00687"
+    },
+    "desnz-2026-e25": {
+      "file": ".verify/desnz-2026.xlsx",
+      "sha256": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205",
+      "page": 25,
+      "header": "row 25, UK electricity, column E",
+      "quoted_line": "UK electricity!E25 = 0.13096",
+      "text": "row 25, UK electricity, column E\nUK electricity!E25 0.13096"
+    },
+    "desnz-2026-i52": {
+      "file": ".verify/desnz-2026.xlsx",
+      "sha256": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205",
+      "page": 52,
+      "header": "row 52, Commercial and industrial waste, column I (Landfill)",
+      "quoted_line": "Waste disposal!I52 = 520.58023",
+      "text": "row 52, Commercial and industrial waste, column I (Landfill)\nWaste disposal!I52 520.58023"
+    },
+    "desnz-2026-d57": {
+      "file": ".verify/desnz-2026.xlsx",
+      "sha256": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205",
+      "page": 57,
+      "header": "row 57, Articulated (>33t), column D",
+      "quoted_line": "Freighting goods!D57 = 0.07835",
+      "text": "row 57, Articulated (>33t), column D\nFreighting goods!D57 0.07835"
+    },
+    "desnz-2026-d54": {
+      "file": ".verify/desnz-2026.xlsx",
+      "sha256": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205",
+      "page": 54,
+      "header": "row 54, Average car, column D (diesel)",
+      "quoted_line": "Passenger vehicles!D54 = 0.17265",
+      "text": "row 54, Average car, column D (diesel)\nPassenger vehicles!D54 0.17265"
+    },
+    "desnz-2026-e27": {
+      "file": ".verify/desnz-2026.xlsx",
+      "sha256": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205",
+      "page": 27,
+      "header": "row 27, Long-haul, Average passenger, column E (with radiative forcing)",
+      "quoted_line": "Business travel- air!E27 = 0.15282",
+      "text": "row 27, Long-haul, Average passenger, column E (with radiative forcing)\nBusiness travel- air!E27 0.15282"
     }
   }
 }
