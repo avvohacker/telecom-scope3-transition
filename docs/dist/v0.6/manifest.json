@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "corpus_version": "0.6",
-  "generated_at": "2026-12-09T09:54:49+00:00",
+  "generated_at": "2026-12-09T12:42:33+00:00",
   "canonical_url": "https://avvohacker.github.io/telecom-scope3-transition/",
   "license": "All rights reserved.",
   "document_count": 28,
@@ -591,9 +591,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 9,
-      "words": 860,
-      "tokens_est": 1143,
-      "sha256": "015039b2950498babd5185ac16e2e4e660eeb90310243e3acf78bae40923d668"
+      "words": 862,
+      "tokens_est": 1146,
+      "sha256": "d60fedf1fc65f375a19c92f1ded2b63fc2d0fce81655ee39d6cd2c0f5567aaac"
     },
     {
       "id": "S3-TEL-13",
@@ -679,9 +679,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 11,
-      "words": 1077,
-      "tokens_est": 1432,
-      "sha256": "e1cfed9c215f3ce714deef3dfd1349601bbe8e22e76b5cf3a888376927bce442"
+      "words": 1081,
+      "tokens_est": 1438,
+      "sha256": "7ccf827440bb6ca31799f2fddd893adb324c6a5fe38379d5a556797911aa203d"
     },
     {
       "id": "S3-TEL-15",
@@ -913,9 +913,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 14,
-      "words": 1540,
-      "tokens_est": 2048,
-      "sha256": "86f899242a8ee60e01e4bd317f9ea7b2fc6504673b827ba0aa9c5eaa49e48bd1"
+      "words": 1539,
+      "tokens_est": 2046,
+      "sha256": "4ec9b34457ac0196e4ce5ce381ce0e81d9b4e5c1a6d4a5d06fef1562462d6956"
     },
     {
       "id": "S3-TEL-20",

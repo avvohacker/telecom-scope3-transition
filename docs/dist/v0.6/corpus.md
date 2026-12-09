@@ -1638,7 +1638,7 @@ This matches the order of magnitude of the GSMA Intelligence benchmark, which is
 | Renewable electricity | Decarbonise the kWh that remains | Does not reduce energy use; instrument quality matters |
 | Decommissioning legacy | Remove 2G/3G equipment | Service migration and customer impact |
 
-ITU-T L.1390 describes 5G RAN energy-saving technologies, including dynamic scaling of resources to demand and AI-based control. `[ITU-L1390, §6]`
+ITU-T L.1390 describes 5G RAN energy-saving technologies, including dynamic scaling of resources to demand and AI-based control. `[ITU-L1390, §7.1, §8, §9]`
 
 ## The efficiency paradox
 
@@ -1839,7 +1839,7 @@ GSMA's circularity commitment, signed by 17 leading operators as of December 202
 
 These targets define the metrics. The emissions benefit comes from the devices that are refurbished and resold rather than newly manufactured.
 
-Deutsche Telekom reports 2,451,124 fixed-line devices refurbished and 224,077 mobile devices refurbished in 2025, and operates an internal marketplace, the Telekom Equipment Exchange, for reusable network technology across the group. `[DT-CR-2025, "Circular economy"]`
+Deutsche Telekom reports 2,451,124 fixed-line devices refurbished and 224,077 mobile devices refurbished in 2025, and operates an internal marketplace, the Telekom Equipment Exchange, for reusable network technology across the group. `[DT-CR-2025, "Circular economy", p. 58]`
 
 ## Network equipment
 
@@ -1854,7 +1854,7 @@ Practical requirements:
 
 ## Lifetime extension
 
-ITU-T L.1024 estimates that extending the lifetime of desktops, laptops and Wi-Fi modems by five years could avoid 80–160 MtCO2e globally, and that reusing all Wi-Fi modems produced could avoid around 10–20 MtCO2e per year. `[ITU-L1024, Tables 29-30]` The numbers are global estimates, not operator-specific, but the direction is robust: for energy-efficient devices, manufacturing dominates the lifecycle, so lifetime is the main lever.
+ITU-T L.1024 estimates that extending the lifetime of desktops, laptops and Wi-Fi modems by five years could avoid 80–160 MtCO2e globally, and that reusing all Wi-Fi modems produced could avoid around 10–20 MtCO2e per year. `[ITU-L1024, Tables 29-30, p. 26]` The numbers are global estimates, not operator-specific, but the direction is robust: for energy-efficient devices, manufacturing dominates the lifecycle, so lifetime is the main lever.
 
 Eco Rating data show that raw materials and manufacturing account for about 74% of a smartphone's global warming potential, with use and maintenance at about 19%, transport at 6% and end-of-life at 1%. `[ECO-RATING, p. 21]` Longer life therefore reduces annualised emissions even if the device becomes slightly less efficient with age.
 
@@ -2558,9 +2558,9 @@ ITU-T L.1420 provides an organizational ICT methodology that supplements ISO 140
 
 ## Life cycle assessment of goods, networks and services
 
-A Scope 3 inventory measures a company; a life cycle assessment (LCA) measures a product system: one item of equipment, one network or one service. ITU-T L.1410 is the method for the second. It sets the four phases (goal and scope, inventory, impact assessment, interpretation), the boundary that decides which processes belong to the system, and the allocation between a network and the services it carries. `[ITU-L1410, §1 Scope, p. 1]`
+A Scope 3 inventory measures a company; a life cycle assessment (LCA) measures a product system: one item of equipment, one network or one service. ITU-T L.1410 is the method for the second. It sets the four phases (goal and scope, inventory, impact assessment, interpretation), the boundary that decides which processes belong to the system, and the allocation between a network and the services it carries. `[ITU-L1410, cl. 7.2-7.3, p. 19]`
 
-An operator needs it twice: to build a supplier's cradle-to-gate figure from components rather than take an industry average, and to state its own network footprint per unit of service. Part II of the recommendation covers the comparison with a reference product system, which is the framework behind any claim that a service avoids emissions elsewhere. `[ITU-L1410, §1 Scope, p. 1]`
+An operator needs it twice: to build a supplier's cradle-to-gate figure from components rather than take an industry average, and to state its own network footprint per unit of service. Part II of the recommendation covers the comparison with a reference product system, which is the framework behind any claim that a service avoids emissions elsewhere. `[ITU-L1410, Introduction, p. viii]`
 
 L.1420 aggregates LCA results at organisational level, so per-network results can be summed under the organisational boundary and period instead of being re-estimated at each site. `[ITU-L1420, §8]`
 

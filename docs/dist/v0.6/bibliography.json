@@ -171,8 +171,8 @@
       "key": "DT-CR-2025",
       "section": "Telecom sector",
       "year": 2025,
-      "url": "https://report.telekom.com/cr-report/2025/environment/circular-economy.html",
-      "citation": "Deutsche Telekom. *Corporate Responsibility Report 2025: Circular Economy*, 2025.\n<https://report.telekom.com/cr-report/2025/environment/circular-economy.html>"
+      "url": "https://report.telekom.com/cr-report/2025/_assets/downloads/entire-dtag-cr25.pdf",
+      "citation": "Deutsche Telekom. *Corporate Responsibility Report 2025*, 2025. The circular-economy chapter starts on p. 53; the refurbishment figures are on p. 58 and the Telekom Equipment Exchange on p. 59.\n<https://report.telekom.com/cr-report/2025/_assets/downloads/entire-dtag-cr25.pdf>"
     },
     "DT-AR-2024": {
       "key": "DT-AR-2024",
@@ -452,7 +452,7 @@
       "section": "Telecom sector",
       "year": 2024,
       "url": "https://www.itu.int/rec/T-REC-L.1410",
-      "citation": "ITU-T. *Recommendation L.1410: Methodology for environmental life cycle assessments of information and communication technology goods, networks and services*, ITU-T L.1410 (11/2024), approved November 2024. Part I sets out the life cycle assessment framework for goods, networks and services; Part II covers the comparative analysis against a reference product system (Summary, p. 2).\n<https://www.itu.int/rec/T-REC-L.1410>"
+      "citation": "ITU-T. *Recommendation L.1410: Methodology for environmental life cycle assessments of information and communication technology goods, networks and services*, ITU-T L.1410 (11/2024), approved November 2024. Part I (clauses 6-11) sets out the life cycle assessment framework for goods, networks and services; Part II (clauses 12-15) covers the comparative analysis against a reference product system (Introduction, p. viii).\n<https://www.itu.int/rec/T-REC-L.1410>"
     },
     "ITU-L1450": {
       "key": "ITU-L1450",

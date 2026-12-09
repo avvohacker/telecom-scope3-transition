@@ -2,7 +2,7 @@
 
 All notable changes to the telecom Scope 3 transition corpus are recorded in this file. The project uses a versioned corpus and a versioned export snapshot. Corrections are listed in [`corpus/reference/verification.md`](corpus/reference/verification.md) and, in machine-readable form, in `dist/corrections.json`.
 
-## 0.6 — 2026-12-04, updated 2026-12-05
+## 0.6 — 2026-12-04, updated 2026-12-09
 
 ### Added
 
@@ -24,6 +24,7 @@ All notable changes to the telecom Scope 3 transition corpus are recorded in thi
 
 - The Pages workflow uploaded the site artifact and deployed it from the same job, so the deployment could list the run's artifacts before the upload had become visible; a re-run then left two `github-pages` artifacts in the run and the deployment stopped. The upload moved to a `build` job that deletes any earlier `github-pages` artifact before uploading, and `deploy` now needs it.
 - The `v0.6` snapshot's `checksums.sha256` was regenerated with bare file names, which the workflow's `sha256sum -c` cannot resolve from the repository root: the check failed after the push and the deployment was skipped. The file now carries the `docs/dist/v0.6/` paths produced by the README recipe, and `tests/test_site_checksums.py` pins the prefix, the coverage of the snapshot and every digest, so the same slip fails in the test suite instead of in the deployment.
+- The `v0.6` snapshot was refreshed on 2026-12-09 after three citation locators were corrected by reading the files: `ITU-L1390` now cites §7.1, §8 and §9 instead of §6, `ITU-L1410` cites clause 7.2-7.3 and the Introduction at p. viii instead of §1 at p. 1, and `DT-CR-2025` and `ITU-L1024` carry the page that holds each figure (p. 58 and p. 26). `docs/data.html` now says 87 bibliography keys, the number in the export.
 
 ## 0.5 — 2026-12-04
 
