@@ -744,6 +744,90 @@ mark {
   font-variant-numeric: tabular-nums;
 }
 
+/* A SHA-256 is one unbroken run of 64 characters: let it wrap, or it pushes
+   the page wider than a phone. */
+.source-list code {
+  overflow-wrap: anywhere;
+}
+
+/* The substitution tables carry eight columns and long addresses. They fit the
+   page at every width: fixed layout on a wide screen, one block per row with
+   its label on a narrow one, so no column is cut off. */
+.company-table.wide-table {
+  min-width: 0;
+  width: 100%;
+  table-layout: fixed;
+  font-size: 0.78rem;
+}
+
+.company-table.wide-table th,
+.company-table.wide-table td {
+  padding: 0.4rem 0.4rem;
+}
+
+.company-table.wide-table th {
+  font-size: 0.62rem;
+  letter-spacing: 0.02em;
+}
+
+.company-table.wide-table th,
+.company-table.wide-table td {
+  overflow-wrap: break-word;
+  word-break: normal;
+  vertical-align: top;
+}
+
+.company-table.wide-table th:first-child,
+.company-table.wide-table td:first-child {
+  width: auto;
+}
+
+#substitution-table th:nth-child(1) { width: 15%; }
+#substitution-table th:nth-child(2) { width: 10%; }
+#substitution-table th:nth-child(3) { width: 13%; }
+#substitution-table th:nth-child(4) { width: 13%; }
+#substitution-table th:nth-child(5) { width: 13%; }
+#substitution-table th:nth-child(6) { width: 9%; }
+#substitution-table th:nth-child(7) { width: 15%; }
+#substitution-table th:nth-child(8) { width: 12%; }
+
+@media (max-width: 900px) {
+  .wide-table thead {
+    display: none;
+  }
+
+  .wide-table,
+  .wide-table tbody,
+  .wide-table tr,
+  .wide-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .wide-table tr {
+    border: 1px solid var(--rule);
+    background: #fffefb;
+    padding: 0.2rem 0.7rem 0.4rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .wide-table td {
+    border: 0;
+    padding: 0.4rem 0;
+    text-align: left;
+  }
+
+  .wide-table td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.66rem;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.1rem;
+  }
+}
+
 .text-button {
   border: 0;
   background: transparent;

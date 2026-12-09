@@ -19,6 +19,14 @@
       "title": "American Tower, Energy and Greenhouse Gas Emissions Data, 2025 supplement",
       "url": "https://storage.pardot.com/25692/17828217331gZWmsT2/atc_sustainability_2025_energy_and_greenhouse_gas_emissions_data_supple.pdf",
       "sha256": "686ebc9ee091a613580e52d837e40dba5e9781a3d09f00fbc37eca6ad76bf922"
+    },
+    {
+      "id": "iea-energy-ai",
+      "kind": "report",
+      "card": "iea-energy-ai",
+      "title": "IEA, Energy and AI (2025)",
+      "url": "https://www.iea.org/reports/energy-and-ai",
+      "sha256": "3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4"
     }
   ],
   "candidates": [
@@ -443,6 +451,48 @@
         "ledger": "docs/numbers/calculation-recipes.json",
         "row": "cr-57"
       }
+    },
+    {
+      "ledger": "docs/numbers/data-centres.json",
+      "row": "dc-05",
+      "quantity": "power usage effectiveness",
+      "example": "PUE in the data-centre worked example",
+      "real": {
+        "source": "iea-energy-ai",
+        "evidence": "iea-p62",
+        "page": 62,
+        "line": 37,
+        "quote": "PUE is projected to improve, decreasing from 1.41 to 1.29 on average, saving around",
+        "value": "1.41",
+        "unit": "ratio",
+        "note": "the average PUE the IEA projects for today"
+      },
+      "recompute": "10000 * CAND",
+      "result": {
+        "ledger": "docs/numbers/data-centres.json",
+        "row": "dc-15"
+      }
+    },
+    {
+      "ledger": "docs/numbers/data-centres.json",
+      "row": "dc-21",
+      "quantity": "power usage effectiveness",
+      "example": "Lower PUE in the data-centre worked example",
+      "real": {
+        "source": "iea-energy-ai",
+        "evidence": "iea-p62",
+        "page": 62,
+        "line": 37,
+        "quote": "PUE is projected to improve, decreasing from 1.41 to 1.29 on average, saving around",
+        "value": "1.29",
+        "unit": "ratio",
+        "note": "the average PUE the IEA projects for 2030"
+      },
+      "recompute": "10000 * CAND",
+      "result": {
+        "ledger": "docs/numbers/data-centres.json",
+        "row": "dc-22"
+      }
     }
   ],
   "without": [
@@ -680,13 +730,6 @@
     },
     {
       "ledger": "docs/numbers/data-centres.json",
-      "row": "dc-05",
-      "status": "published, not registered",
-      "reason": "Operators and benchmarking bodies publish PUE values; none is registered.",
-      "missing": "a published PUE value"
-    },
-    {
-      "ledger": "docs/numbers/data-centres.json",
       "row": "dc-08",
       "status": "published, not registered",
       "reason": "Server footprints are published in vendor declarations; none is registered.",
@@ -722,13 +765,6 @@
       "row": "dc-17",
       "status": "no published value",
       "reason": "A modelling assumption for the example, not a measured rate."
-    },
-    {
-      "ledger": "docs/numbers/data-centres.json",
-      "row": "dc-21",
-      "status": "published, not registered",
-      "reason": "Operators and benchmarking bodies publish PUE values; none is registered.",
-      "missing": "a published PUE value"
     },
     {
       "ledger": "docs/numbers/data-centres.json",

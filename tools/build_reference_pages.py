@@ -80,7 +80,7 @@ def page(filename: str, title: str, description: str, kicker: str, heading: str,
   <meta property="og:description" content="{html.escape(description)}">
   <meta property="og:url" content="{canonical}">
   <meta name="twitter:card" content="summary">
-  <link rel="stylesheet" href="assets/style.css?v=20261204b">
+  <link rel="stylesheet" href="assets/style.css?v=20261209a">
 </head>
 <body>
   <header class="site-header">

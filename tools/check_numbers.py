@@ -634,7 +634,7 @@ def render(ledger):
         "  <meta property=\"og:type\" content=\"website\">\n"
         "  <meta property=\"og:title\" content=\"Number check · Emission factors\">\n"
         "  <meta property=\"og:url\" content=\"https://avvohacker.github.io/telecom-scope3-transition/numbers.html\">\n"
-        "  <link rel=\"stylesheet\" href=\"assets/style.css?v=20261204b\">\n"
+        "  <link rel=\"stylesheet\" href=\"assets/style.css?v=20261209a\">\n"
         "</head>\n"
         "<body>\n"
         "  <header class=\"site-header\">\n"
@@ -889,7 +889,7 @@ def render_coverage(rows):
         "  <meta property=\"og:type\" content=\"website\">\n"
         "  <meta property=\"og:title\" content=\"Number coverage\">\n"
         "  <meta property=\"og:url\" content=\"https://avvohacker.github.io/telecom-scope3-transition/numbers-coverage.html\">\n"
-        "  <link rel=\"stylesheet\" href=\"assets/style.css?v=20261204b\">\n"
+        "  <link rel=\"stylesheet\" href=\"assets/style.css?v=20261209a\">\n"
         "</head>\n"
         "<body>\n"
         "  <header class=\"site-header\">\n"
@@ -1001,6 +1001,10 @@ GAP_STATUS = ("no published value", "published, not registered")
 def rate_of(unit):
     """Return the dimensions and factors of a unit such as `kgCO2e per kWh`."""
     key = canonical_unit(unit)
+    if key == "ratio":
+        # A dimensionless ratio, such as a power usage effectiveness, is a
+        # quantity in its own right: both sides carry the same empty dimension.
+        return "ratio", Decimal(1), "ratio", Decimal(1)
     if not key or " per " not in key:
         raise ValueError("unit %r is not a rate" % unit)
     numerator, _, denominator = key.partition(" per ")
@@ -1178,7 +1182,7 @@ def substitution_rows(data, ledgers, evidence, root=None):
                         continue
         else:
             quote = real.get("quote") or ""
-            page = (evidence.get(entry.get("ledger")) or {}).get(real.get("evidence"))
+            page = evidence.get(real.get("evidence"))
             if page is None:
                 problems.append("%s: evidence %r is not recorded for that ledger"
                                 % (name, real.get("evidence")))
@@ -1317,14 +1321,14 @@ def render_substitutions(data, rows, gaps):
                       .replace("CAND", row["real_exact"]))
         table.append(
             "        <tr data-ratio=\"%s\" data-source=\"%s\">\n"
-            "          <td><code>%s</code><br><span class=\"small\">%s</span></td>\n"
-            "          <td><code>%s</code> %s</td>\n"
-            "          <td><code>%s</code> %s<br><span class=\"small\">%s</span></td>\n"
-            "          <td><strong>%s</strong><br><span class=\"small\">%s</span></td>\n"
-            "          <td>%s<br><span class=\"small\">%s</span></td>\n"
-            "          <td><strong%s>%s×</strong><br><span class=\"small\">%s</span></td>\n"
-            "          <td><code>%s</code> → <strong>%s</strong> %s<br><span class=\"small\">%s</span></td>\n"
-            "          <td><strong>yes</strong><br><code>%s</code></td>\n"
+            "          <td data-label=\"Chapter and example\"><code>%s</code><br><span class=\"small\">%s</span></td>\n"
+            "          <td data-label=\"Figure today\"><code>%s</code> %s</td>\n"
+            "          <td data-label=\"Published value\"><code>%s</code> %s<br><span class=\"small\">%s</span></td>\n"
+            "          <td data-label=\"Source\"><strong>%s</strong><br><span class=\"small\">%s</span></td>\n"
+            "          <td data-label=\"Where\">%s<br><span class=\"small\">%s</span></td>\n"
+            "          <td data-label=\"Difference\"><strong%s>%s×</strong><br><span class=\"small\">%s</span></td>\n"
+            "          <td data-label=\"Example result\"><code>%s</code> → <strong>%s</strong> %s<br><span class=\"small\">%s</span></td>\n"
+            "          <td data-label=\"Reproducible\"><strong>yes</strong><br><code>%s</code></td>\n"
             "        </tr>" % (
                 e(row["factor"]), e(row["source_kind"]),
                 e(row["chapter"]), e(row["example"]),
@@ -1340,10 +1344,10 @@ def render_substitutions(data, rows, gaps):
     for gap in gaps:
         gap_rows.append(
             "        <tr data-status=\"%s\">\n"
-            "          <td><code>%s</code></td>\n"
-            "          <td><code>%s</code> %s</td>\n"
-            "          <td>%s</td>\n"
-            "          <td>%s%s</td>\n"
+            "          <td data-label=\"Chapter\"><code>%s</code></td>\n"
+            "          <td data-label=\"Figure\"><code>%s</code> %s</td>\n"
+            "          <td data-label=\"Status\">%s</td>\n"
+            "          <td data-label=\"Why, and what is missing\">%s%s</td>\n"
             "        </tr>" % (
                 e(gap["status"]), e(gap["chapter"]),
                 e(gap["printed"]), e(gap["unit"]),
@@ -1370,7 +1374,7 @@ def render_substitutions(data, rows, gaps):
         "  <meta property=\"og:type\" content=\"website\">\n"
         "  <meta property=\"og:title\" content=\"Substitutions\">\n"
         "  <meta property=\"og:url\" content=\"https://avvohacker.github.io/telecom-scope3-transition/substitutions.html\">\n"
-        "  <link rel=\"stylesheet\" href=\"assets/style.css?v=20261204b\">\n"
+        "  <link rel=\"stylesheet\" href=\"assets/style.css?v=20261209a\">\n"
         "</head>\n"
         "<body>\n"
         "  <header class=\"site-header\">\n"
@@ -1410,7 +1414,7 @@ def render_substitutions(data, rows, gaps):
         "    <section>\n"
         "      <h2>Figures with a published value</h2>\n"
         "      <div class=\"table-scroll\">\n"
-        "        <table class=\"company-table\" id=\"substitution-table\">\n"
+        "        <table class=\"company-table wide-table\" id=\"substitution-table\">\n"
         "          <thead>\n"
         "            <tr>\n"
         "              <th scope=\"col\">Chapter and example</th>\n"
@@ -1434,7 +1438,7 @@ def render_substitutions(data, rows, gaps):
         "      <h2>Figures with no candidate</h2>\n"
         "      <p>Two reasons, and only one of them can be closed by this corpus. <strong>No published value</strong> means no document can state the figure: it is a unit identity, such as 1,000 kWh to a megawatt-hour, or an input chosen for a worked example, such as the number of routers a hypothetical buyer purchases. <strong>Published, not registered</strong> means a value of that kind is published in the world — a factor per euro, per cubic metre, per device or per site — and the source register holds no document that states it. The second is work that can be done: find the source, record the page, and the figure becomes a candidate.</p>\n"
         "      <div class=\"table-scroll\">\n"
-        "        <table class=\"company-table\" id=\"substitution-gaps\">\n"
+        "        <table class=\"company-table wide-table\" id=\"substitution-gaps\">\n"
         "          <thead>\n"
         "            <tr>\n"
         "              <th scope=\"col\">Chapter</th>\n"
@@ -1453,7 +1457,7 @@ def render_substitutions(data, rows, gaps):
         "    <section>\n"
         "      <h2>How the page is built</h2>\n"
         "      <p>The values come from these documents, each held by a card whose SHA-256 the page records:</p>\n"
-        "      <ul>\n"
+        "      <ul class=\"source-list\">\n"
         "%s\n"
         "      </ul>\n"
         "      <p>The choice of value and the arithmetic of each example are recorded in <code>docs/numbers/substitutions.json</code>; <code>tools/check_numbers.py --substitutions</code> builds this page from that file and from the ledgers. It reads a workbook cell when the file is present and fails if the cell holds another value. It reads a report page from the text recorded for it, checks the quotation against the card's hash, the page and the line, and fails if the line does not carry the value. It fails when an example's arithmetic does not reproduce the printed result with the printed figure, so the new number cannot come from a formula that never worked. And it fails when an invented figure has neither a candidate nor a line below, so the page cannot quietly drop one.</p>\n"
@@ -1556,12 +1560,12 @@ def run_substitutions(args):
     data = load_json(os.path.join(args.root, "docs", "numbers", "substitutions.json"))
     registry = load_json(os.path.join(args.root, "docs", "numbers", "ledgers.json"))
     ledgers = {}
-    evidence = {}
+    evidence = load_evidence(os.path.join(args.root, "docs", "numbers", "substitutions.evidence.json"))
     for item in registry["ledgers"]:
         ledger = load_json(os.path.join(args.root, item["ledger"]))
         ledgers[item["ledger"]] = ledger
         if ledger.get("evidence"):
-            evidence[item["ledger"]] = load_evidence(os.path.join(args.root, ledger["evidence"]))
+            evidence.update(load_evidence(os.path.join(args.root, ledger["evidence"])))
 
     rows, gaps, problems = substitution_rows(data, ledgers, evidence, args.root)
     if problems:
