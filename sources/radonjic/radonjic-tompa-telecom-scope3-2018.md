@@ -8,7 +8,7 @@ version: "Volume 98, pages 361–375; December 2018"
 url: https://www.sciencedirect.com/science/article/pii/S136403211830666X
 accessed: 2026-12-07
 status: metadata-only
-link_status: "2026-12-07 403 bot-blocked"
+link_status: "2026-12-09 the ScienceDirect address answers HTTP 200 in a browser and is the Radonjic and Tompa article: title, authors and abstract of Renewable and Sustainable Energy Reviews 98:361-375, December 2018, with the full text behind the subscription. A scripted client gets HTTP 403. Address correct and kept."
 sha256: ""
 licence: "No open licence. The article is published by Elsevier under its TDM and user licences, and the publisher's copyright notice applies; no file was obtained."
 corpus_keys: []

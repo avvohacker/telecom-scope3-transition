@@ -8,7 +8,7 @@ version: "Volume 28, issue 4, pages 966–980; published 21 June 2024"
 url: https://onlinelibrary.wiley.com/doi/10.1111/jiec.13512
 accessed: 2026-12-07
 status: metadata-only
-link_status: "2026-12-07 403 bot-blocked"
+link_status: "2026-12-09 the Wiley address answers HTTP 200 in a browser and is the Mytton, Lunden and Malmodin article: title of Journal of Industrial Ecology 28(4):966-980, 2024, marked Open Access. A scripted client gets HTTP 403. Address correct and kept."
 sha256: ""
 licence: "Creative Commons Attribution (CC BY) 4.0, as recorded by Crossref and OpenAlex."
 corpus_keys: []

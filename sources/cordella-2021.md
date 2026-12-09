@@ -7,6 +7,7 @@ year: 2021
 url: https://doi.org/10.1111/jiec.13119
 accessed: 2026-12-07
 status: metadata-only
+link_status: "2026-12-09 the DOI resolves through doi.org (HTTP 200, Crossref metadata) to Cordella, Alfieri and Sanfelix, Journal of Industrial Ecology 25(2):448-464, 2021. The Wiley page opens in a browser and marks the article Open Access; a scripted client gets HTTP 403. Address correct and kept; no file taken."
 sha256: 
 bytes: 
 pages: 

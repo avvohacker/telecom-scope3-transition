@@ -8,7 +8,7 @@ version: "Volume 48, issue 3, article 102701; published online 9 January 2024, A
 url: https://www.sciencedirect.com/science/article/pii/S0308596123002124
 accessed: 2026-12-07
 status: metadata-only
-link_status: "2026-12-07 403 bot-blocked"
+link_status: "2026-12-09 the ScienceDirect address answers HTTP 200 in a browser and is the Malmodin, Lovehagen, Bergmark and Lunden article: title and abstract of Telecommunications Policy 48(3):102701, April 2024. A scripted client gets HTTP 403. Address correct and kept; the SSRN submitted version stays the only open copy."
 sha256: ""
 licence: "The article is published by Elsevier under its TDM and user licences; the article page offers no Creative Commons licence. A submitted version is deposited in SSRN as DOI 10.2139/ssrn.4424264."
 corpus_keys: []

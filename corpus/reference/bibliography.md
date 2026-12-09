@@ -103,9 +103,9 @@ European Commission. *Commission Delegated Regulation (EU) 2024/1364 of 14 March
 Published: 2026.
 
 International Organization for Standardization and International Electrotechnical Commission. *ISO/IEC 30134-2:2026 Information technology — Data centres — Key performance indicators — Part 2: Power usage effectiveness (PUE)*, 2026.
-<https://www.iso.org/obp/ui#iso:std:iso-iec:30134:-2:ed-2:v1:en>
+<https://www.iso.org/standard/30134-2>
 
-Access: sold — ISO serves the standard through its webstore, and the Online Browsing Platform shows a preview; the full text needs a purchase, and no copy is public.
+Access: sold — the ISO catalogue records ISO/IEC 30134-2:2026, edition 2, at CHF 159 with a sample; the full text needs a purchase, and no copy is public.
 
 ## Target setting
 
@@ -450,10 +450,8 @@ GSMA. *Circularity Targets: Definitions and Terminology*, 2025, and the Reuse, R
 
 Published: 2023.
 
-GSMA Intelligence. *Going green: benchmarking the energy efficiency of mobile networks*, second edition, February 2023. The 87% RAN share and 0.13 kWh/GB figure are on p. 11.
+GSMA Intelligence. *Going green: benchmarking the energy efficiency of mobile networks*, second edition, February 2023. The 87% RAN share and 0.13 kWh/GB figure are on p. 11. GSMA Intelligence serves the report to signed-in users; the public page carries the summary only.
 <https://www.gsmaintelligence.com/research/going-green-benchmarking-the-energy-efficiency-of-mobile-networks-second-edition>
-
-Access: account wall — GSMA Intelligence asks for a free account or a sign-in before it serves the report; the public page shows the summary only, and no file is served to a visitor who is not signed in.
 
 ### ITU-L1390
 

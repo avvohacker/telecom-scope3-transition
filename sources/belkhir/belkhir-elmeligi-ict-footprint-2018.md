@@ -8,7 +8,7 @@ version: "Volume 177, pages 448–463; March 2018"
 url: https://www.sciencedirect.com/science/article/pii/S095965261733233X
 accessed: 2026-12-07
 status: metadata-only
-link_status: "2026-12-07 403 bot-blocked"
+link_status: "2026-12-09 the ScienceDirect address answers HTTP 200 in a browser and is the Belkhir and Elmeligi article: title, authors and abstract of Journal of Cleaner Production 177:448-463, March 2018, with the full text behind the subscription. A scripted client gets HTTP 403. Address correct and kept."
 sha256: ""
 licence: "No open licence. The article is published by Elsevier under its TDM and user licences, and the publisher's copyright notice applies; no file was obtained."
 corpus_keys: []

@@ -8,7 +8,7 @@ version: "Checked on Ericsson's public product pages, 2026-12-07"
 url: https://www.ericsson.com/en/ran/accelerate-5g-everywhere
 accessed: 2026-12-07
 status: metadata-only
-link_status: "2026-12-07 403 bot-blocked"
+link_status: "2026-12-09 https://www.ericsson.com/en/ran/accelerate-5g-everywhere answers HTTP 200 in a browser and its title is 'Ericsson radios for capacity and energy efficiency': the page gives relative embodied-carbon reductions (Radio 4485 50%, Radio 4461HP 42%) and publishes no environmental product declaration and no product carbon footprint, which is this card's claim. A scripted client gets HTTP 403. Address correct and kept."
 sha256: ""
 licence: "No document was obtained. The pages read are Ericsson's own, which carry Ericsson's copyright and reserve all rights."
 corpus_keys: []

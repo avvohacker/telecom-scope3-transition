@@ -9,6 +9,8 @@ url: https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-
 file_url: ""
 accessed: 2026-12-06
 status: metadata-only
+source_type: web-page
+link_status: "2026-12-09 the research page answers HTTP 200 and its title is 'Going green: measuring the energy efficiency of mobile networks (fourth edition) | GSMA Intelligence', the report this card names; the report file needs a GSMA Intelligence account, so the page is the source. The earlier wrong-endpoint verdict is withdrawn."
 sha256: ""
 bytes: 0
 pages: 22

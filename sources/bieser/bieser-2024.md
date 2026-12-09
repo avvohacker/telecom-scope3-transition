@@ -7,6 +7,7 @@ year: 2024
 url: https://doi.org/10.1111/jiec.13524
 accessed: 2026-12-07
 status: metadata-only
+link_status: "2026-12-09 the DOI resolves through doi.org (HTTP 200, Crossref metadata) to Bieser, Coroama and Bergmark, Journal of Industrial Ecology, 2024. The Wiley page opens in a browser with that title; a scripted client gets HTTP 403. Address correct and kept; no file taken."
 sha256: ""
 bytes: N/A
 pages: N/A

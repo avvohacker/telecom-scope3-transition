@@ -9,7 +9,7 @@ url: https://www.nokia.com/about-us/sustainability/decarbonization-circular-tran
 accessed: 2026-12-07
 status: metadata-only
 file_status: no-public-document
-link_status: "2026-12-09 no public file exists: Nokia releases an environmental product declaration to customers, not to the public. The card declares no file, so the register records no-file and no download is attempted."
+link_status: "2026-12-09 the circularity page answers HTTP 200 and says 'We provide an environmental product declaration (EPD) to our customers for most of our products', so the declaration is customer-only and no public product carbon footprint exists. The card declares no file, so the register records no-file and no download is attempted."
 sha256: ""
 bytes: 0
 pages: 0

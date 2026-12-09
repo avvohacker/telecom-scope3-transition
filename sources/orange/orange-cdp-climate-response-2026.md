@@ -9,7 +9,7 @@ url: https://www.cdp.net/en/data/scores
 accessed: 2026-12-07
 status: metadata-only
 file_status: no-public-document
-link_status: "2026-12-09 no public file exists: CDP serves corporate responses through an account, and Orange publishes none on its own site. The earlier card also carried a PDF link to a CDP Cyber Essentials Plus certificate, which is not a climate response; the link is removed. The register records no-file and no download is attempted."
+link_status: "2026-12-09 https://www.cdp.net/en/data/scores answers HTTP 200 and is CDP's public scores page, not an Orange disclosure; the older responses path https://www.cdp.net/en/responses answers HTTP 404 after CDP moved to a new site. CDP serves corporate responses through an account and Orange publishes none on its own site, so no Orange climate response is public. The register records no-file and no download is attempted."
 sha256: ""
 bytes: 0
 pages: 0

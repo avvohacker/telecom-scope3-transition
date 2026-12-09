@@ -601,27 +601,29 @@
     },
     {
       "key": "gsmai-5g-energy-2020",
-      "title": "\"5G",
+      "title": "5G energy efficiencies: green is the new black",
       "url": "https://www.gsmaintelligence.com/research/5g-energy-efficiencies-green-is-the-new-black",
       "declared_sha": null,
       "declared_bytes": 0,
       "declared_pages": 26,
       "computed_sha": null,
-      "computed_bytes": null,
+      "computed_bytes": 188049,
       "computed_pages": null,
-      "verdict": "wrong-endpoint"
+      "verdict": "ok-page",
+      "pages_missing": false
     },
     {
       "key": "gsmai-going-green-4e-2025",
-      "title": "\"Going",
+      "title": "Going green: measuring the energy efficiency of mobile networks (fourth edition)",
       "url": "https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition",
       "declared_sha": null,
       "declared_bytes": 0,
       "declared_pages": 22,
       "computed_sha": null,
-      "computed_bytes": null,
+      "computed_bytes": 189112,
       "computed_pages": null,
-      "verdict": "wrong-endpoint"
+      "verdict": "ok-page",
+      "pages_missing": false
     },
     {
       "key": "gsmai-true-north-2024",
@@ -638,15 +640,16 @@
     },
     {
       "key": "gsmai-going-green-2e-2023",
-      "title": "\"Going",
+      "title": "Going green: benchmarking the energy efficiency of mobile networks (second edition)",
       "url": "https://www.gsmaintelligence.com/research/going-green-benchmarking-the-energy-efficiency-of-mobile-networks-second-edition",
       "declared_sha": null,
       "declared_bytes": 0,
       "declared_pages": 25,
       "computed_sha": null,
-      "computed_bytes": null,
+      "computed_bytes": 184437,
       "computed_pages": null,
-      "verdict": "wrong-endpoint"
+      "verdict": "ok-page",
+      "pages_missing": false
     },
     {
       "key": "gsma-esg-metrics-2024",

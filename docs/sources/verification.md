@@ -44,10 +44,10 @@ Legenda colonna 'verdict' (dalla stato verifica):
 | card state | no-url | 0 |
 | verdict     | ok | 101 |
 | verdict     | ok-external | 19 |
-| verdict     | ok-page | 1 |
+| verdict     | ok-page | 4 |
 | verdict     | mismatch | 0 |
 | verdict     | unreachable | 9 |
-| verdict     | wrong-endpoint | 3 |
+| verdict     | wrong-endpoint | 0 |
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
@@ -147,9 +147,9 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | gsma-mnz-2024 | complete | ok | gsma/gsma-mnz-2024.md |
 | gsma-mnz-2025 | complete | ok | gsma/gsma-mnz-2025.md |
 | gsma-mnz-2026 | complete | ok | gsma/gsma-mnz-2026.md |
-| gsmai-5g-energy-2020 | metadata-only | wrong-endpoint | gsma/gsmai-5g-energy-2020.md |
-| gsmai-going-green-2e-2023 | metadata-only | wrong-endpoint | gsma/gsmai-going-green-2e-2023.md |
-| gsmai-going-green-4e-2025 | metadata-only | wrong-endpoint | gsma/gsmai-going-green-4e-2025.md |
+| gsmai-5g-energy-2020 | metadata-only | ok-page | gsma/gsmai-5g-energy-2020.md |
+| gsmai-going-green-2e-2023 | metadata-only | ok-page | gsma/gsmai-going-green-2e-2023.md |
+| gsmai-going-green-4e-2025 | metadata-only | ok-page | gsma/gsmai-going-green-4e-2025.md |
 | gsmai-true-north-2024 | complete | ok | gsma/gsmai-true-north-2024.md |
 | iea-2025 | metadata-only | unreachable | iea/iea-2025.md |
 | iea-energy-ai | complete | ok | iea/iea-energy-ai.md |
