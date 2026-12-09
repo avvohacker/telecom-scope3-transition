@@ -31,6 +31,21 @@
       "chapter": "corpus/reference/company-data-cards.md",
       "ledger": "docs/numbers/company-data-cards.json",
       "page": "docs/numbers-company-cards.html"
+    },
+    {
+      "chapter": "corpus/05-cat1-purchased-goods-services.md",
+      "ledger": "docs/numbers/cat1.json",
+      "page": "docs/numbers-cat1.html"
+    },
+    {
+      "chapter": "corpus/07-cat3-fuel-energy-related.md",
+      "ledger": "docs/numbers/cat3.json",
+      "page": "docs/numbers-cat3.html"
+    },
+    {
+      "chapter": "corpus/reference/verification.md",
+      "ledger": "docs/numbers/verification.json",
+      "page": "docs/numbers-verification.html"
     }
   ]
 }

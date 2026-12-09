@@ -21,6 +21,9 @@ The tool checks the ledger against the chapter and the register:
     so the file read here is the file the register hashed;
   * a `matches` row must agree with its source value, or with the arithmetic
     formula it declares, so a figure cannot be quietly adjusted;
+  * a row that quotes a printed line also names the line of the page text, and
+    the tool checks that this line carries the quotation, so a locator becomes
+    a proof a reader can follow without opening the document;
   * when the evidence file is in the workspace, the cell named by a `matches`
     row is read out of the workbook and compared with the row, so the value is
     not only copied from the ledger.
@@ -186,6 +189,16 @@ def decimals_of(text):
     if "e" in text.lower():
         text = format(Decimal(text), "f")
     return len(text.split(".")[1]) if "." in text else 0
+
+
+def page_line_of(text, quote):
+    """Return the 1-based line of a page text that carries a quotation, or None."""
+    if not text or not quote:
+        return None
+    for number, line in enumerate(text.split("\n"), 1):
+        if quote in line:
+            return number
+    return None
 
 
 def same_at_printed_precision(cell_value, printed):
@@ -421,6 +434,21 @@ def validate(ledger, chapter_text, card_digests, root=None, evidence=None, recor
             if str(entry.get("page")) != str(row.get("pdf_page")):
                 problems.append("%s: the row names page %s but the evidence was taken from page %s"
                                 % (rid, row.get("pdf_page"), entry.get("page")))
+            # The line of the page, where the ledger claims one, must be the
+            # line that carries the quotation. A locator that points at the
+            # wrong line is worse than no locator: it looks checked.
+            if row.get("page_line") is not None:
+                expected = page_line_of(entry.get("text") or "", quote or "")
+                if expected is None:
+                    problems.append("%s: the page text holds no line that carries the quotation" % rid)
+                elif str(row.get("page_line")) != str(expected):
+                    problems.append("%s: the row names line %s of the page but the quotation is on line %s"
+                                    % (rid, row.get("page_line"), expected))
+            elif ledger.get("require_page_line"):
+                problems.append("%s: the ledger requires the page line of every quotation" % rid)
+
+        if row.get("page_line") is not None and not evidence_id:
+            problems.append("%s: a page line needs a page of recorded text" % rid)
 
         # When the file is here, read the cell: the value must come out of the
         # document, not only out of the ledger.
@@ -542,6 +570,8 @@ def render(ledger):
         detail = e(row.get("row_label") or "")
         if row.get("quoted_line"):
             quoted = "&ldquo;%s&rdquo;" % e(row["quoted_line"])
+            if row.get("page_line") is not None:
+                quoted += ' <span class="small">line %s</span>' % e(row["page_line"])
             detail = quoted + ("<br>" + detail if detail else "")
         table.append(
             "        <tr data-verdict=\"%s\">\n"

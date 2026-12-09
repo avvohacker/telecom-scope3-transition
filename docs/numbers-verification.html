@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  Verification register: every number, with the page line - Scope 3 in Telecommunications
+  <meta name="description" content="Each number of the emission-factors chapter, the value in the source document, the worksheet or page where it sits, and the card that holds the file.">
+  <link rel="canonical" href="https://avvohacker.github.io/telecom-scope3-transition/numbers.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Number check · Emission factors">
+  <meta property="og:url" content="https://avvohacker.github.io/telecom-scope3-transition/numbers.html">
+  <link rel="stylesheet" href="assets/style.css?v=20261204b">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Scope 3 in Telecommunications</a>
+    <nav>
+      <a href="findings.html">Findings</a>
+      <a href="verification.html">Verification</a>
+      <a href="estimates.html">Estimates</a>
+      <a href="method.html">Method</a>
+      <a href="corpus.html">Corpus</a>
+      <a href="sources.html">Sources</a>
+      <a href="data.html">Data</a>
+      <a href="gaps.html">Gaps</a>
+      <a href="search.html">Search</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="kicker">Numbers - Verification register</p>
+    <h1>Every number of the verification register, with the line that carries it</h1>
+    <p class="lede">The register marks each figure V, D, M, I or R. This page reads each figure again: nine factors come out of the DESNZ workbook by cell, six from a named page of the GSMA or IEA reports with the line quoted, and the arithmetic of the examples is rebuilt by formula. Two figures differ from the source, and three cannot be checked.</p>
+
+    <section>
+      <h2>Result for this chapter</h2>
+      <p>Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 46 rows: 24 match the source, 2 differ, 20 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
+      <p class="small">The register&#x27;s own locators use printed pages and sections; this ledger uses the page of the file and the line of its text, and each row says which. The Cordella smartphone figures and the GSMA Intelligence benchmark have no file in this workspace, and the BT absolute values come from a Carbon Reduction Plan the publisher no longer serves: those three rows are declared, not read. A factor that sits in a workbook cell is located by worksheet and cell instead of a line.</p>
+    </section>
+
+    <section>
+      <h2>Rows</h2>
+      <div class="table-scroll">
+        <table class="company-table" id="numbers-table">
+          <thead>
+            <tr>
+              <th scope="col">In the corpus</th>
+              <th scope="col">Unit</th>
+              <th scope="col">In the source</th>
+              <th scope="col">Where</th>
+              <th scope="col">Card</th>
+              <th scope="col">Verdict</th>
+              <th scope="col">Note</th>
+            </tr>
+          </thead>
+          <tbody>
+        <tr data-verdict="matches">
+          <td><code>0.13096</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.13096</code></td>
+          <td>DESNZ 2026 conversion factors, worksheet &#x27;UK electricity&#x27;, cell E25<br><span class="small">UK grid electricity, generated, 2026</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="differs">
+          <td><code>0.14396</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.14395</code></td>
+          <td><br><span class="small">UK grid electricity, consumed, as the register derives it</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>differs</td>
+          <td>The workbook prints no consumed-electricity factor: it prints 0.13096 on the UK electricity worksheet (E25) and 0.01299 on the transmission-and-distribution worksheet (E22), and their sum is 0.14395, one unit in the fifth decimal below the register&#x27;s 0.14396.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.01299</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.01299</code></td>
+          <td>DESNZ 2026 conversion factors, worksheet &#x27;Transmission and distribution&#x27;, cell E22<br><span class="small">Transmission and distribution losses, 2026</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.18231</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.18231</code></td>
+          <td>DESNZ 2026 conversion factors, worksheet &#x27;Fuels&#x27;, cell D42<br><span class="small">Natural gas, gross calorific value, 2026</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>2.58354</code></td>
+          <td>kgCO2e per litre</td>
+          <td><code>2.58354</code></td>
+          <td>DESNZ 2026 conversion factors, worksheet &#x27;Fuels&#x27;, cell D72<br><span class="small">Diesel, average biofuel blend, 2026</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>2.075</code></td>
+          <td>kgCO2e per litre</td>
+          <td><code>2.075</code></td>
+          <td>DESNZ 2026 conversion factors, worksheet &#x27;Fuels&#x27;, cell D96<br><span class="small">Petrol, average biofuel blend, 2026</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.17265</code></td>
+          <td>kgCO2e per vehicle-kilometre</td>
+          <td><code>0.17265</code></td>
+          <td>DESNZ 2026 conversion factors, worksheet &#x27;Passenger vehicles&#x27;, cell D54<br><span class="small">Average diesel car, 2026</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.17265</code></td>
+          <td>kgCO2e</td>
+          <td><code>0.17265</code></td>
+          <td>DESNZ 2026 conversion factors, worksheet &#x27;Passenger vehicles&#x27;, cell D54<br><span class="small">Average diesel car, per kilometre</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="differs">
+          <td><code>0.16591</code></td>
+          <td>kgCO2e per vehicle-kilometre</td>
+          <td><code>0.17265</code></td>
+          <td><br><span class="small">Average car, the value the register replaces</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>differs</td>
+          <td>The 2026 workbook gives 0.17265 kgCO2e per vehicle-kilometre on the Passenger vehicles worksheet at D54; 0.16591 is the value the register corrects, and no cell of the 2026 workbook holds it.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.03682</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.03682</code></td>
+          <td>DESNZ 2026 conversion factors, worksheet &#x27;WTT- UK electricity&#x27;, cell E19<br><span class="small">WTT of UK electricity, 2026</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.61101</code></td>
+          <td>kgCO2e per litre</td>
+          <td><code>0.61101</code></td>
+          <td>DESNZ 2026 conversion factors, worksheet &#x27;WTT- fuels&#x27;, cell D71<br><span class="small">WTT of diesel, average biofuel blend, 2026</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>290</code></td>
+          <td>TWh</td>
+          <td><code>290</code></td>
+          <td>PDF page 6, Executive summary<br><span class="small">&ldquo;Operators consumed around 290 TWh of electricity in&rdquo; <span class="small">line 19</span><br>Electricity use, 2023, GSMA Mobile Net Zero 2025</span></td>
+          <td><a href="sources.html">gsma-mnz-2025</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>300</code></td>
+          <td>TWh</td>
+          <td><code>300</code></td>
+          <td>PDF page 5, Executive summary<br><span class="small">&ldquo;Operators consumed around 300 TWh of electricity&rdquo; <span class="small">line 56</span><br>Electricity use, 2024, GSMA Mobile Net Zero 2026</span></td>
+          <td><a href="sources.html">gsma-mnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>54</code></td>
+          <td>TWh</td>
+          <td><code>54</code></td>
+          <td>PDF page 33, figure on renewable purchases<br><span class="small">&ldquo;Operators collectively purchased 54 TWh of renewable electricity in 2023,&rdquo; <span class="small">line 29</span><br>Renewable electricity purchased, 2023</span></td>
+          <td><a href="sources.html">gsma-mnz-2025</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>415</code></td>
+          <td>TWh</td>
+          <td><code>415</code></td>
+          <td>PDF page 63, chapter 2<br><span class="small">&ldquo;This is more than double the estimated approximately 415 TWh for 2024 (Figure 2.10), which&rdquo; <span class="small">line 20</span><br>Data-centre electricity, 2024, IEA</span></td>
+          <td><a href="sources.html">iea-energy-ai</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>945</code></td>
+          <td>TWh</td>
+          <td><code>945</code></td>
+          <td>PDF page 63, chapter 2<br><span class="small">&ldquo;Global electricity consumption by data centres is projected to reach around 945 TWh by 2030&rdquo; <span class="small">line 18</span><br>Data-centre electricity, 2030 Base Case, IEA</span></td>
+          <td><a href="sources.html">iea-energy-ai</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>485</code></td>
+          <td>TWh</td>
+          <td><code>485</code></td>
+          <td>PDF page 10, executive summary of the 2026 update<br><span class="small">&ldquo;consumption from data centres roughly doubling from 485 TWh in 2025 to 950 TWh in 2030,&rdquo; <span class="small">line 27</span><br>Data-centre electricity, 2025, IEA update</span></td>
+          <td><a href="sources.html">iea-key-ai-2026</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>273970</code></td>
+          <td>tCO2e</td>
+          <td><code>273970</code></td>
+          <td>PDF page 3, Section 1: Environment<br><span class="small">&ldquo;Subtotal Scope 1 + Scope 2 (market-based) 348,314 273,970 273,263 264,179&rdquo; <span class="small">line 12</span><br>Equinix Scope 1+2 subtotal, 2023</span></td>
+          <td><a href="sources.html">equinix-2025</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>273263</code></td>
+          <td>tCO2e</td>
+          <td><code>273263</code></td>
+          <td>PDF page 3, Section 1: Environment<br><span class="small">&ldquo;Subtotal Scope 1 + Scope 2 (market-based) 348,314 273,970 273,263 264,179&rdquo; <span class="small">line 12</span><br>Equinix Scope 1+2 subtotal, 2024</span></td>
+          <td><a href="sources.html">equinix-2025</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>264179</code></td>
+          <td>tCO2e</td>
+          <td><code>264179</code></td>
+          <td>PDF page 3, Section 1: Environment<br><span class="small">&ldquo;Subtotal Scope 1 + Scope 2 (market-based) 348,314 273,970 273,263 264,179&rdquo; <span class="small">line 12</span><br>Equinix Scope 1+2 subtotal, 2025</span></td>
+          <td><a href="sources.html">equinix-2025</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>2087363</code></td>
+          <td>tCO2e</td>
+          <td><span class="small">not stated</span></td>
+          <td>cited: bt-crp-2025; the file was not read<br><span class="small">BT Group absolute category values, FY25</span></td>
+          <td><a href="sources.html">bt-crp-2025</a></td>
+          <td>not verifiable</td>
+          <td>the Carbon Reduction Plan 2025 is cited in the card but the publisher serves the 2026 edition, so the 2025 category table was not read at the review date</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>77.2</code></td>
+          <td>kgCO2e</td>
+          <td><span class="small">not stated</span></td>
+          <td>cited: cordella-2021; the file was not read<br><span class="small">Smartphone footprint, Cordella et al.</span></td>
+          <td><a href="sources.html">cordella-2021</a></td>
+          <td>not verifiable</td>
+          <td>six retrieval attempts on 2026-12-09 failed: the DOI, the Wiley PDF, the open-access Springer PDF and the JRC handle returned HTTP 403 or a stub page, and no archive copy of the PDF exists, so the figure was not read</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>0.13</code></td>
+          <td>kWh</td>
+          <td><span class="small">not stated</span></td>
+          <td>cited: gsmai-going-green-4e-2025; the file was not read<br><span class="small">GSMA Intelligence benchmark, 0.13 kWh per GB</span></td>
+          <td><a href="sources.html">gsmai-going-green-4e-2025</a></td>
+          <td>not verifiable</td>
+          <td>the benchmark comes from a public excerpt of page 11 of the GSMA Intelligence report; the report itself is not on disk and the excerpt carries no readable page, as section 4.5 of the register records</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>100</code></td>
+          <td>tCO2e</td>
+          <td><span class="small">1715200 - 1715100</span></td>
+          <td>PDF page 3, Section 1: Environment<br><span class="small">&ldquo;1,655,800 1,508,100 1,715,200 1,888,100&rdquo; <span class="small">line 15</span><br>Equinix rounding difference, 2024</span></td>
+          <td><a href="sources.html">equinix-2025</a></td>
+          <td>matches</td>
+          <td>The printed total of 1,715,200 tCO2e and the derived total of 1,715,100 tCO2e are 100 tCO2e apart; the formula carries the two printed values.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>172.8</code></td>
+          <td>tCO2e</td>
+          <td><span class="small">157.2 + 15.6</span></td>
+          <td>arithmetic of the example<br><span class="small">Scope 2 plus T&amp;D, worked example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>matches</td>
+          <td>The two addends are printed in the register and carry no unit of their own; the formula carries their values.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>2200</code></td>
+          <td>tCO2e</td>
+          <td><span class="small">(6000000 * 0 + 4000000 * {vr-34}) / 1000</span></td>
+          <td>arithmetic of the example<br><span class="small">Market-based example, renewable and residual mix</span></td>
+          <td><span class="small">no card</span></td>
+          <td>matches</td>
+          <td>Arithmetic on an invented volume and the invented residual-mix row; the formula names that row and carries the volume.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>8100</code></td>
+          <td>tCO2e</td>
+          <td><span class="small">(100000 * {vr-30} + 20000000 * {vr-31}) / 1000</span></td>
+          <td>arithmetic of the example<br><span class="small">Category 1 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>matches</td>
+          <td>Arithmetic on the two invented factor rows, with the counts carried in the formula; the result is in tonnes and the formula converts from kilograms.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>11240</code></td>
+          <td>tCO2e</td>
+          <td><span class="small">500 * {vr-40} + 2000 * {vr-39} + 8000 * {vr-37}</span></td>
+          <td>arithmetic of the example<br><span class="small">Category 2 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>matches</td>
+          <td>Arithmetic on the three invented per-unit factor rows, with the counts carried in the formula.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>87.6</code></td>
+          <td>kgCO2e</td>
+          <td><span class="small">0.008 * 8760 * 5 * {vr-32}</span></td>
+          <td>arithmetic of the example<br><span class="small">Set-top box lifetime energy</span></td>
+          <td><span class="small">no card</span></td>
+          <td>matches</td>
+          <td>Arithmetic on the invented grid-factor row, with the load, hours and life carried in the formula.</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>45</code></td>
+          <td>kgCO2e</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">Router footprint, Doc 05 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the register lists it under invented inputs for the Category 1 example</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>0.18</code></td>
+          <td>kgCO2e</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">Service factor, Doc 05 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the register lists it under invented inputs for the Category 1 example</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>0.25</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">Grid factor, Doc 10 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the register lists it under invented inputs for the set-top box example</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>0.4</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">Grid factor, Doc 13 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the register lists 0.40 kgCO2e/kWh among the invented inputs of Doc 13</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>0.55</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">Residual mix, Doc 13 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the register lists the residual mix among the invented inputs of Doc 13</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>0.15</code></td>
+          <td>tCO2e</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">Waste factor, Doc 20 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the register lists it among the invented inputs of Doc 20</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>0.17</code></td>
+          <td>kgCO2e</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">Average car, Doc 20 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the register lists it among the invented inputs of Doc 20</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>0.28</code></td>
+          <td>tCO2e</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">Concrete factor, Doc 06 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the register lists it among the invented inputs of Doc 06</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>0.5</code></td>
+          <td>tCO2e</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">E-waste factor, Doc 20 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the register lists it among the invented inputs of Doc 20</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>1.5</code></td>
+          <td>tCO2e</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">Fibre factor, Doc 06 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the register lists it among the invented inputs of Doc 06</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>12</code></td>
+          <td>tCO2e</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">Macro-site factor, Doc 06 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the register lists it among the invented inputs of Doc 06</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>20000</code></td>
+          <td>litres</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">Diesel volume, Doc 07 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the register lists the Category 3 volumes as invented, with the factors sourced</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>1000000</code></td>
+          <td>kWh</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">Electricity volume, Doc 07 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the register lists the Category 3 volumes as invented, with the factors sourced</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>10000</code></td>
+          <td>MWh</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">Site energy, Doc 13 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the register lists it among the invented inputs of Doc 13</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>6000</code></td>
+          <td>MWh</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">PPA volume, Doc 13 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the register lists it among the invented inputs of Doc 13</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>260</code></td>
+          <td>GWh</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">Data volume, Doc 12 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the register lists it among the invented inputs of Doc 12</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>260000000</code></td>
+          <td>kWh</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">Network electricity, Doc 12 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the register lists it among the invented inputs of Doc 12</td>
+        </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>What does not match</h2>
+      <ul>
+        <li><strong>Differs</strong> — <code>0.14396</code> kgCO2e per kWh: The workbook prints no consumed-electricity factor: it prints 0.13096 on the UK electricity worksheet (E25) and 0.01299 on the transmission-and-distribution worksheet (E22), and their sum is 0.14395, one unit in the fifth decimal below the register&#x27;s 0.14396.</li>
+        <li><strong>Differs</strong> — <code>0.16591</code> kgCO2e per vehicle-kilometre: The 2026 workbook gives 0.17265 kgCO2e per vehicle-kilometre on the Passenger vehicles worksheet at D54; 0.16591 is the value the register corrects, and no cell of the 2026 workbook holds it.</li>
+        <li><strong>Not verifiable</strong> — <code>2087363</code> tCO2e: the Carbon Reduction Plan 2025 is cited in the card but the publisher serves the 2026 edition, so the 2025 category table was not read at the review date</li>
+        <li><strong>Not verifiable</strong> — <code>77.2</code> kgCO2e: six retrieval attempts on 2026-12-09 failed: the DOI, the Wiley PDF, the open-access Springer PDF and the JRC handle returned HTTP 403 or a stub page, and no archive copy of the PDF exists, so the figure was not read</li>
+        <li><strong>Not verifiable</strong> — <code>0.13</code> kWh: the benchmark comes from a public excerpt of page 11 of the GSMA Intelligence report; the report itself is not on disk and the excerpt carries no readable page, as section 4.5 of the register records</li>
+        <li><strong>Not verifiable</strong> — <code>45</code> kgCO2e: an illustrative input: the register lists it under invented inputs for the Category 1 example</li>
+        <li><strong>Not verifiable</strong> — <code>0.18</code> kgCO2e: an illustrative input: the register lists it under invented inputs for the Category 1 example</li>
+        <li><strong>Not verifiable</strong> — <code>0.25</code> kgCO2e per kWh: an illustrative input: the register lists it under invented inputs for the set-top box example</li>
+        <li><strong>Not verifiable</strong> — <code>0.4</code> kgCO2e per kWh: an illustrative input: the register lists 0.40 kgCO2e/kWh among the invented inputs of Doc 13</li>
+        <li><strong>Not verifiable</strong> — <code>0.55</code> kgCO2e per kWh: an illustrative input: the register lists the residual mix among the invented inputs of Doc 13</li>
+        <li><strong>Not verifiable</strong> — <code>0.15</code> tCO2e: an illustrative input: the register lists it among the invented inputs of Doc 20</li>
+        <li><strong>Not verifiable</strong> — <code>0.17</code> kgCO2e: an illustrative input: the register lists it among the invented inputs of Doc 20</li>
+        <li><strong>Not verifiable</strong> — <code>0.28</code> tCO2e: an illustrative input: the register lists it among the invented inputs of Doc 06</li>
+        <li><strong>Not verifiable</strong> — <code>0.5</code> tCO2e: an illustrative input: the register lists it among the invented inputs of Doc 20</li>
+        <li><strong>Not verifiable</strong> — <code>1.5</code> tCO2e: an illustrative input: the register lists it among the invented inputs of Doc 06</li>
+        <li><strong>Not verifiable</strong> — <code>12</code> tCO2e: an illustrative input: the register lists it among the invented inputs of Doc 06</li>
+        <li><strong>Not verifiable</strong> — <code>20000</code> litres: an illustrative input: the register lists the Category 3 volumes as invented, with the factors sourced</li>
+        <li><strong>Not verifiable</strong> — <code>1000000</code> kWh: an illustrative input: the register lists the Category 3 volumes as invented, with the factors sourced</li>
+        <li><strong>Not verifiable</strong> — <code>10000</code> MWh: an illustrative input: the register lists it among the invented inputs of Doc 13</li>
+        <li><strong>Not verifiable</strong> — <code>6000</code> MWh: an illustrative input: the register lists it among the invented inputs of Doc 13</li>
+        <li><strong>Not verifiable</strong> — <code>260</code> GWh: an illustrative input: the register lists it among the invented inputs of Doc 12</li>
+        <li><strong>Not verifiable</strong> — <code>260000000</code> kWh: an illustrative input: the register lists it among the invented inputs of Doc 12</li>
+      </ul>
+      <p class="small">The chapter is not edited to make these rows agree. A figure that differs stays in the corpus with the correction recorded here, so a reader can see both the claim and the evidence, and the next release can carry the change with its own note.</p>
+    </section>
+
+    <section>
+      <h2>How the check works</h2>
+      <p>The ledger is <code>corpus/reference/verification.md</code>. It holds one row per quantity, and <code>tools/check_numbers.py</code> refuses to pass when a quantity of the chapter has no row, when a row quotes a sentence the chapter does not contain, when a row names a card whose SHA-256 is not the file recorded in the ledger, when a <code>matches</code> row disagrees with its source value or with its own formula, or when a cell read from the workbook disagrees with the row. The page above is generated from the ledger, and <code>--check</code> fails when the committed page and the ledger drift apart.</p>
+      <p class="small">A row marked <em>not verifiable</em> is not a failure of the source: it is a number no source can settle, and the row says which one and why.</p>
+    </section>
+
+    <footer>
+      <p>Version 0.6 · 4 December 2026 · <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/LICENSE">All rights reserved</a>.</p>
+      <p><a href="data.html">Data</a> · <a href="cite.html">Cite</a> · <a href="verification.html">Verification register</a> · <a href="method.html">Method</a></p>
+    </footer>
+  </main>
+</body>
+</html>

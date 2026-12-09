@@ -30,6 +30,9 @@ COMMITTED = [
     ("docs/numbers/data-centres.json", "docs/numbers-data-centres.html"),
     ("docs/numbers/renewables.json", "docs/numbers-renewables.html"),
     ("docs/numbers/company-data-cards.json", "docs/numbers-company-cards.html"),
+    ("docs/numbers/cat3.json", "docs/numbers-cat3.html"),
+    ("docs/numbers/cat1.json", "docs/numbers-cat1.html"),
+    ("docs/numbers/verification.json", "docs/numbers-verification.html"),
 ]
 
 # A chapter with one source value, from which a second number is derived.
@@ -436,6 +439,48 @@ class EvidenceTest(unittest.TestCase):
         problems = self.problems(ledger)
         self.assertTrue(any("not-there" in problem for problem in problems),
                         "a row naming a record that does not exist must fail")
+
+
+class PageLineTest(unittest.TestCase):
+    """A quotation must name the line of the recorded page text that carries it."""
+
+    TEXT = "Header of the page\r\nTotal emissions 1,200 tCO2e for the year\r\nAnother line\r\n"
+
+    def ledger(self, **overrides):
+        row = {"id": "p1", "kind": "source", "origin": "autonomous",
+               "corpus_text": "1,200 tCO2e", "corpus_value": "1200", "unit": "tCO2e",
+               "card": "card-a", "page": "p. 1", "evidence": "e1", "pdf_page": 1,
+               "quoted_line": "Total emissions 1,200 tCO2e for the year",
+               "source_value": "1200", "verdict": "matches"}
+        row.update(overrides)
+        return {"schema_version": "1.0", "chapter": "chapter.md", "checked_on": "2026-12-09",
+                "rows": [row]}
+
+    def problems(self, **overrides):
+        evidence = {"e1": {"page": 1, "sha256": SHA, "text": self.TEXT}}
+        return check_numbers.validate(self.ledger(**overrides), "here 1,200 tCO2e",
+                                      {"card-a": SHA}, evidence=evidence)
+
+    def test_the_line_that_carries_the_quotation_passes(self):
+        self.assertEqual(self.problems(page_line=2), [])
+
+    def test_another_line_fails(self):
+        problems = self.problems(page_line=1)
+        self.assertTrue(any("quotation is on line 2" in problem for problem in problems), problems)
+
+    def test_a_ledger_can_require_the_line_of_every_quotation(self):
+        ledger = self.ledger()
+        ledger["require_page_line"] = True
+        evidence = {"e1": {"page": 1, "sha256": SHA, "text": self.TEXT}}
+        problems = check_numbers.validate(ledger, "here 1,200 tCO2e", {"card-a": SHA},
+                                          evidence=evidence)
+        self.assertTrue(any("page line of every quotation" in problem for problem in problems),
+                        problems)
+
+    def test_a_line_without_a_page_fails(self):
+        problems = self.problems(evidence=None, page_line=2)
+        self.assertTrue(any("needs a page of recorded text" in problem for problem in problems),
+                        problems)
 
 
 class RepositoryTest(unittest.TestCase):
