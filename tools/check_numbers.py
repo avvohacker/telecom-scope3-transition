@@ -249,7 +249,7 @@ def validate(ledger, chapter_text, card_digests, root=None, evidence=None, recor
         return ["ledger has no rows"]
 
     seen_ids = set()
-    covered = set()
+    covered = collections.defaultdict(set)
 
     for row in rows:
         rid = row.get("id") or "<no id>"
@@ -278,7 +278,7 @@ def validate(ledger, chapter_text, card_digests, root=None, evidence=None, recor
         if not unit:
             problems.append("%s: unit is empty" % rid)
         if value is not None and unit:
-            covered.add((value, unit))
+            covered[value].add(unit)
 
         # The card is the evidence. A row that names one must name a card that
         # declares the same digest as the file recorded at the top of the ledger.
@@ -286,12 +286,23 @@ def validate(ledger, chapter_text, card_digests, root=None, evidence=None, recor
         if card:
             if card not in card_digests:
                 problems.append("%s: card %s is not in the register" % (rid, card))
-            elif row.get("file") and card_digests.get(card) != ledger.get("source_file_sha256"):
+            elif row.get("file") and ledger.get("source_file_sha256") \
+                    and card_digests.get(card) != ledger.get("source_file_sha256"):
                 problems.append(
                     "%s: card %s declares %s but the ledger records the file as %s"
                     % (rid, card, card_digests.get(card), ledger.get("source_file_sha256")))
-        elif row.get("kind") in ("source", "arithmetic"):
-            problems.append("%s: a %s row needs a card" % (rid, row.get("kind")))
+            if row.get("file_sha256") and card_digests.get(card) != row.get("file_sha256"):
+                problems.append(
+                    "%s: card %s declares %s but the row records the file as %s"
+                    % (rid, card, card_digests.get(card), row.get("file_sha256")))
+        elif row.get("kind") == "source":
+            problems.append("%s: a source row needs a card" % rid)
+        elif row.get("kind") == "arithmetic" and row.get("basis") != "illustrative":
+            # Arithmetic on invented inputs has no card to name; the row says so
+            # with basis: illustrative and must explain the inputs in its note.
+            problems.append("%s: an arithmetic row needs a card, or basis: illustrative" % rid)
+        if row.get("basis") == "illustrative" and not row.get("note"):
+            problems.append("%s: an arithmetic row on invented inputs must say so in its note" % rid)
 
         places = row.get("round")
 
@@ -355,7 +366,7 @@ def validate(ledger, chapter_text, card_digests, root=None, evidence=None, recor
         # document, not only out of the ledger.
         if root and row.get("file") and row.get("sheet") and row.get("cell"):
             path = os.path.join(root, row["file"])
-            if os.path.exists(path) and row.get("verdict") == "matches":
+            if os.path.exists(path) and row.get("source_value"):
                 try:
                     cell_value = read_xlsx_cell(path, row["sheet"], row["cell"])
                 except (KeyError, zipfile.BadZipFile, ET.ParseError) as exc:
@@ -368,7 +379,11 @@ def validate(ledger, chapter_text, card_digests, root=None, evidence=None, recor
     # Completeness: a quantity of the chapter with no row is a figure nobody
     # checked, which is the defect this tool exists to prevent.
     for (value, unit), count in sorted(scan_tokens(chapter_text).items()):
-        if (value, unit) not in covered:
+        # A row covers the quantity when it records the same value and a unit
+        # that starts with the scanned unit: the scanner cannot see a
+        # denominator written after a comma, as in `11.0 MWh per site`.
+        if not any(row_unit == unit or row_unit.startswith(unit + " per ")
+                   for row_unit in covered.get(value, ())):
             problems.append("the chapter states %s %s %d time(s) and no row checks it"
                             % (value, unit, count))
 

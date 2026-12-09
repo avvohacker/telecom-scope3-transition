@@ -25,6 +25,7 @@ SHA = "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205"
 COMMITTED = [
     ("docs/numbers/emission-factors.json", "docs/numbers.html"),
     ("docs/numbers/scope3-totals.json", "docs/numbers-scope3.html"),
+    ("docs/numbers/calculation-recipes.json", "docs/numbers-recipes.html"),
 ]
 
 PDF_CHAPTER = '"value": 240827'
@@ -201,6 +202,17 @@ class RuleTest(unittest.TestCase):
         problems = self.problems(ledger)
         self.assertTrue(any("needs a card" in problem for problem in problems),
                         "a source row with no card must fail")
+
+    def test_arithmetic_on_invented_inputs_says_so(self):
+        ledger = copy_ledger()
+        ledger["rows"].append({
+            "id": "r4", "kind": "arithmetic", "corpus_text": "an average diesel car 0.17265",
+            "corpus_value": "0.17265", "unit": "kgCO2e per vehicle-kilometre", "basis": "illustrative",
+            "formula": "0.17265", "page": "arithmetic on an invented factor", "verdict": "matches",
+        })
+        problems = self.problems(ledger)
+        self.assertTrue(any("must say so in its note" in problem for problem in problems),
+                        "an arithmetic row on invented inputs must explain itself")
 
     def test_duplicate_ids_fail(self):
         ledger = copy_ledger()

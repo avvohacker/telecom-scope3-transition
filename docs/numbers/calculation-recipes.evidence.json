@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "extracted_on": "2026-12-09",
+  "extracted_with": "pypdfium2, text layer of the PDF; one line per printed line, the header line repeated above the window",
+  "entries": {
+    "at-4": {
+      "file": ".verify/scope3/at-supplement.pdf",
+      "sha256": "686ebc9ee091a613580e52d837e40dba5e9781a3d09f00fbc37eca6ad76bf922",
+      "page": 4,
+      "header": "Regional Property Segment Operational Energy Intensity by Communications Site12,14 (MWh)\nRegion 2023 2024 2025",
+      "quoted_line": "Company-wide 10.9 10.6 11.0",
+      "text": "Regional Property Segment Operational Energy Intensity by Communications Site12,14 (MWh)\nRegion 2023 2024 2025\nEurope 3.2 2.1 2.0\nLatin America 0.6 0.6 0.5\nU.S. and Canada13 2.0 2.2 1.9\nCompany-wide 10.9 10.6 11.0\n12 Operational energy use reflects activities and assets controlled by American Tower, including on-site generators, company vehicles and other American Tower-owned equipment (e.g., common area lighting and cooling)\nat our communications sites, data centers and offices. Energy consumed by customer equipment is not included.\n13 Edge data center assets are included in the U.S. and Canada energy and GHG emissions inventory."
+    },
+    "cellnex-100": {
+      "file": ".verify/lotto8/cellnex-iar-2025.pdf",
+      "sha256": "cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d",
+      "page": 100,
+      "header": "Total energy consumption by source (MWh)16",
+      "quoted_line": "Total energy consumption 1,421,442 1,431,744 1,160,230",
+      "text": "Total energy consumption by source (MWh)16\nDistrict heating/cooling 977 734 —\nGrid electricity 1,402,048 1,285,195 115,392\nTotal energy consumption from renewable sources 1,408,946 1,291,393 115,890\nTotal energy consumption 1,421,442 1,431,744 1,160,230\nTotal energy consumption by country (MWh)\nCountry 2025 2024\nBase year"
+    },
+    "cellnex-12": {
+      "file": ".verify/lotto8/cellnex-iar-2025.pdf",
+      "sha256": "cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d",
+      "page": 12,
+      "header": "",
+      "quoted_line": "portfolio of 113,801 sites - around 120k including",
+      "text": "provider\nCellnex is Europe’s leading operator of wireless\ntelecommunications infrastructures, managing a\nportfolio of 113,801 sites - around 120k including\nplanned roll-outs to 2030 - and operating across\n10 European countries.\nThe Group provides neutral, shared"
+    },
+    "ihs-31": {
+      "file": ".verify/lotto8/ihs-2025-sustainability-report.pdf",
+      "sha256": "82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75",
+      "page": 31,
+      "header": "Energy consumption (MWh) 2021 2022 2023 2024 2025",
+      "quoted_line": "Total 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903",
+      "text": "Energy consumption (MWh) 2021 2022 2023 2024 2025\nElectricity (office) 3,074 4,472 4,828 4,571 4,058\nLPG 16,038 15,987 26,918 38,682 47,664\nNatural gas 135 178 215 225 84\nTotal 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903\nOur carbon footprint18 2021 2022 2023 2024 202519\nScope 1 (tCO2e)20 904,964 921,296 863,846 851,586 873,270\nScope 2 (location-based) (tCO2e)21 52,236 58,451 84,103 99,981 101,554"
+    },
+    "ihs-4": {
+      "file": ".verify/lotto8/ihs-2025-sustainability-report.pdf",
+      "sha256": "82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75",
+      "page": 4,
+      "header": "",
+      "quoted_line": "of 37,590 positions us as one of the largest",
+      "text": "Sam Darwish\nChairman & CEO\nAs of December 31, 2025, our tower count\nof 37,590 positions us as one of the largest\nindependent tower operators in the world\nby tower count. With a footprint across\nseven1"
+    }
+  }
+}
