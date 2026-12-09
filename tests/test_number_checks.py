@@ -26,7 +26,59 @@ COMMITTED = [
     ("docs/numbers/emission-factors.json", "docs/numbers.html"),
     ("docs/numbers/scope3-totals.json", "docs/numbers-scope3.html"),
     ("docs/numbers/calculation-recipes.json", "docs/numbers-recipes.html"),
+    ("docs/numbers/esrs-e1-1.json", "docs/numbers-e1-1.html"),
 ]
+
+# A chapter with one source value, from which a second number is derived.
+DERIVED_CHAPTER = (
+    "the base is 1,895,000 tCO2e on the target boundary\n"
+    "the projection is 1,462,000 tCO2e for 2030\n"
+)
+DERIVED_LEDGER = {
+    "schema_version": "1.0",
+    "chapter": "corpus/23-esrs-e1-1-transition-plan.md",
+    "checked_on": "2026-12-09",
+    "rows": [
+        {
+            "id": "b1",
+            "kind": "illustrative",
+            "origin": "invented",
+            "corpus_text": "the base is 1,895,000 tCO2e on the target boundary",
+            "corpus_value": "1895000",
+            "unit": "tCO2e",
+            "page": "no source: an invented example",
+            "verdict": "not verifiable",
+            "reason": "the chapter declares these figures invented",
+        },
+        {
+            "id": "b2",
+            "kind": "illustrative",
+            "origin": "invented",
+            "corpus_text": "the projection is 1,462,000 tCO2e for 2030",
+            "corpus_value": "433000",
+            "unit": "tCO2e",
+            "page": "no source: an invented example",
+            "verdict": "not verifiable",
+            "reason": "the chapter declares these figures invented",
+        },
+    ],
+}
+
+
+def derived_ledger(corpus_value="1462000", formula="{b1} - {b2}"):
+    ledger = json.loads(json.dumps(DERIVED_LEDGER))
+    ledger["rows"].append({
+        "id": "b3",
+        "kind": "arithmetic",
+        "origin": "derived",
+        "corpus_text": "1,462,000 tCO2e for 2030",
+        "corpus_value": corpus_value,
+        "unit": "tCO2e",
+        "formula": formula,
+        "page": "arithmetic of the example",
+        "verdict": "matches",
+    })
+    return ledger
 
 PDF_CHAPTER = '"value": 240827'
 PDF_EVIDENCE = {
@@ -213,6 +265,40 @@ class RuleTest(unittest.TestCase):
         problems = self.problems(ledger)
         self.assertTrue(any("must say so in its note" in problem for problem in problems),
                         "an arithmetic row on invented inputs must explain itself")
+
+    def test_derived_value_is_rebuilt_from_the_rows_it_names(self):
+        ledger = derived_ledger()
+        self.assertEqual(self.problems(ledger, chapter=DERIVED_CHAPTER), [])
+
+    def test_a_wrong_derived_value_fails(self):
+        ledger = derived_ledger(corpus_value="1463000")
+        problems = self.problems(ledger, chapter=DERIVED_CHAPTER)
+        self.assertTrue(any("the rows it names give 1462000" in problem for problem in problems),
+                        problems)
+
+    def test_a_derived_formula_must_name_rows(self):
+        ledger = derived_ledger(formula="1895000 - 433000")
+        problems = self.problems(ledger, chapter=DERIVED_CHAPTER)
+        self.assertTrue(any("must name the rows it uses" in problem for problem in problems),
+                        problems)
+
+    def test_a_derived_formula_cannot_name_a_missing_row(self):
+        ledger = derived_ledger(formula="{b1} - {b9}")
+        problems = self.problems(ledger, chapter=DERIVED_CHAPTER)
+        self.assertTrue(any("which is not in the ledger" in problem for problem in problems),
+                        problems)
+
+    def test_an_autonomous_row_needs_a_source(self):
+        ledger = derived_ledger()
+        ledger["rows"].append({
+            "id": "b4", "kind": "source", "origin": "autonomous",
+            "corpus_text": "the base is 1,895,000 tCO2e on the target boundary",
+            "corpus_value": "1895000", "unit": "tCO2e", "page": "a page",
+            "verdict": "matches", "source_value": "1895000",
+        })
+        problems = self.problems(ledger, chapter=DERIVED_CHAPTER)
+        self.assertTrue(any("must name the source it was read in" in problem for problem in problems),
+                        problems)
 
     def test_duplicate_ids_fail(self):
         ledger = copy_ledger()

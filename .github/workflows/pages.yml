@@ -67,6 +67,9 @@ jobs:
       - name: Check the calculation recipes against the source
         run: python3 tools/check_numbers.py --check --ledger docs/numbers/calculation-recipes.json --page docs/numbers-recipes.html
 
+      - name: Check the E1-1 numbers, autonomous and derived
+        run: python3 tools/check_numbers.py --check --ledger docs/numbers/esrs-e1-1.json --page docs/numbers-e1-1.html
+
       - name: Check the numeric value inventory
         run: python3 tools/inventory_numbers.py --check
 

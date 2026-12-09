@@ -55,6 +55,11 @@ DEFAULT_PAGE = os.path.join("docs", "numbers.html")
 
 VERDICTS = ("matches", "differs", "not verifiable")
 KINDS = ("source", "arithmetic", "illustrative")
+# Where a number comes from: read in a source, calculated by us, or invented for
+# an example. A derived row must carry a formula written in row references, so
+# the tool can rebuild it from the values of the rows it names.
+ORIGINS = ("autonomous", "derived", "invented")
+REFERENCE_RE = re.compile(r"\{([A-Za-z0-9._-]+)\}")
 
 # The units the corpus panel uses. A number counts as a quantity only when one
 # of these follows it, so years, section numbers and category labels are not
@@ -135,6 +140,37 @@ def evaluate_formula(formula):
         raise ValueError("formula uses an operator the checker does not allow: " + formula)
 
     return walk(tree)
+
+
+def resolve_references(formula, rows_by_id, depth=0):
+    """Replace {row-id} with the value that row records, and return the formula.
+
+    An autonomous row contributes its source value, an invented row the value
+    the chapter prints, a derived row the result of its own formula. A cycle or
+    an unknown id is an error, not a zero.
+    """
+    def value_of(rid):
+        if rid not in rows_by_id:
+            raise ValueError("formula names row %r, which is not in the ledger" % rid)
+        row = rows_by_id[rid]
+        origin = row.get("origin")
+        if origin == "derived":
+            if depth > 6:
+                raise ValueError("the formula of %s refers back to itself" % rid)
+            nested = resolve_references(row.get("formula") or "", rows_by_id, depth + 1)
+            return evaluate_formula(nested)
+        if origin == "autonomous":
+            number = canonical_number(row.get("source_value"))
+        else:
+            number = canonical_number(row.get("corpus_value"))
+        if number is None:
+            raise ValueError("row %r records no value to use" % rid)
+        return Decimal(number)
+
+    def replace(match):
+        return format(value_of(match.group(1)), "f")
+
+    return REFERENCE_RE.sub(replace, formula)
 
 
 def round_to(value, places):
@@ -297,12 +333,33 @@ def validate(ledger, chapter_text, card_digests, root=None, evidence=None, recor
                     % (rid, card, card_digests.get(card), row.get("file_sha256")))
         elif row.get("kind") == "source":
             problems.append("%s: a source row needs a card" % rid)
-        elif row.get("kind") == "arithmetic" and row.get("basis") != "illustrative":
+        elif row.get("kind") == "arithmetic" and row.get("basis") != "illustrative" and not row.get("origin"):
             # Arithmetic on invented inputs has no card to name; the row says so
             # with basis: illustrative and must explain the inputs in its note.
             problems.append("%s: an arithmetic row needs a card, or basis: illustrative" % rid)
         if row.get("basis") == "illustrative" and not row.get("note"):
             problems.append("%s: an arithmetic row on invented inputs must say so in its note" % rid)
+
+        # Where the number comes from. An autonomous number rests on a source.
+        # A derived number rests on a formula written in row references. An
+        # invented number rests on nothing, and says so.
+        origin = row.get("origin")
+        if origin is not None:
+            if origin not in ORIGINS:
+                problems.append("%s: unknown origin %r" % (rid, origin))
+            elif origin == "autonomous":
+                if not (row.get("card") or row.get("evidence")):
+                    problems.append("%s: an autonomous row must name the source it was read in" % rid)
+            elif origin == "invented":
+                if row.get("kind") == "source":
+                    problems.append("%s: an invented number cannot be a source row" % rid)
+                if not (row.get("reason") or row.get("note")):
+                    problems.append("%s: an invented row must say where the number comes from" % rid)
+            elif origin == "derived":
+                if not row.get("formula"):
+                    problems.append("%s: a derived row needs a formula" % rid)
+                elif not REFERENCE_RE.search(row["formula"]):
+                    problems.append("%s: a derived formula must name the rows it uses, as {row-id}" % rid)
 
         places = row.get("round")
 
@@ -324,6 +381,8 @@ def validate(ledger, chapter_text, card_digests, root=None, evidence=None, recor
             elif row.get("kind") == "arithmetic":
                 if not row.get("formula"):
                     problems.append("%s: a matches arithmetic row needs a formula" % rid)
+                elif row.get("origin") == "derived":
+                    pass  # rebuilt from the rows it names, after this loop
                 else:
                     try:
                         computed = evaluate_formula(row["formula"])
@@ -386,6 +445,27 @@ def validate(ledger, chapter_text, card_digests, root=None, evidence=None, recor
                    for row_unit in covered.get(value, ())):
             problems.append("the chapter states %s %s %d time(s) and no row checks it"
                             % (value, unit, count))
+
+    # A derived number is rebuilt from the rows its formula names, never taken
+    # from the ledger. An unknown reference or a different result is a failure.
+    rows_by_id = {row.get("id"): row for row in rows if row.get("id")}
+    for row in rows:
+        if row.get("origin") != "derived" or not row.get("formula"):
+            continue
+        rid = row["id"]
+        try:
+            computed = evaluate_formula(resolve_references(row["formula"], rows_by_id))
+        except (ValueError, SyntaxError, InvalidOperation, ZeroDivisionError) as exc:
+            problems.append("%s: cannot rebuild the derived value: %s" % (rid, exc))
+            continue
+        value = canonical_number(row.get("corpus_value"))
+        if row.get("verdict") != "matches" or value is None:
+            continue
+        if row.get("round") is not None:
+            computed = round_to(computed, row["round"])
+        if computed != Decimal(value):
+            problems.append("%s: the rows it names give %s, not %s"
+                            % (rid, computed, row.get("corpus_value")))
 
     # The same rule for a record file: every record needs a row.
     if records is not None:
@@ -652,6 +732,10 @@ def main(argv=None):
     summary = ("%d rows: %d matches, %d differs, %d not verifiable; %d worksheet cells named"
                % (len(ledger["rows"]), counts.get("matches", 0), counts.get("differs", 0),
                   counts.get("not verifiable", 0), cells))
+    origins = collections.Counter(row.get("origin") for row in ledger["rows"] if row.get("origin"))
+    if origins:
+        summary += "; %d autonomous, %d derived, %d invented" % (
+            origins.get("autonomous", 0), origins.get("derived", 0), origins.get("invented", 0))
 
     if args.check:
         if not os.path.exists(page_path):
