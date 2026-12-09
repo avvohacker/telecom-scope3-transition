@@ -5,6 +5,7 @@ Also supports --output-state to generate verification-state.json.
 """
 
 import argparse
+import datetime
 import hashlib
 import json
 import os
@@ -29,7 +30,8 @@ def count_pdf_pages(data):
         text = data.decode("latin-1")
     except Exception:
         return None
-    pages = re.findall(r"/Type\s+/Page", text)
+    # `/Type /Pages` is the page tree, not a page: it must not be counted.
+    pages = re.findall(r"/Type\s+/Page(?!s)", text)
     return len(pages) if pages else None
 
 
@@ -363,7 +365,7 @@ def main():
     # Write state file if requested
     if args.output_state:
         state_data = {
-            "generated": "2026-12-07",
+            "generated": datetime.date.today().isoformat(),
             "source": "verify_sources.py --output-state",
             "cards": results
         }

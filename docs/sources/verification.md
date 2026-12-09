@@ -1,6 +1,6 @@
 # Register of source card verification
 
-*Generato automaticamente da `tools/build_verification.py` il 2026-12-07*
+*Generato automaticamente da `tools/build_verification.py` il 2026-12-09*
 
 Legenda colonna 'card' (stato da front-matter):
 
@@ -28,22 +28,22 @@ Legenda colonna 'verdict' (dalla stato verifica):
 
   never-verified   — card mai verificata (nessun verdetto dallo script, ma hash registrato)
 
-## Sintesi (2026-12-07)
+## Sintesi (2026-12-09)
 
-| Colonna | Conto |
+| Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 84 |
+| card state | complete | 89 |
 | card state | incomplete | 15 |
 | card state | metadata-only | 32 |
 | card state | no-url | 0 |
-| verdict     | ok | 70 |
-| verdict     | mismatch | 8 |
-| verdict     | unreachable | 20 |
+| verdict     | ok | 74 |
+| verdict     | mismatch | 6 |
+| verdict     | unreachable | 23 |
 | verdict     | wrong-endpoint | 15 |
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-url | 18 |
 | verdict     | never-verified | 0 |
-| **Total** | **131** |
+| **Total** | **136** |
 
 ## Tabella delle sorgenti verificate
 
@@ -69,6 +69,7 @@ Legenda colonna 'verdict' (dalla stato verifica):
 | cellnex-climate-transition-plan-2026 | complete | ok | cellnex/cellnex-climate-transition-plan-2026.md |
 | cellnex-integrated-annual-report-2024 | complete | ok | cellnex/cellnex-integrated-annual-report-2024.md |
 | cellnex-integrated-annual-report-2025 | complete | ok | cellnex/cellnex-integrated-annual-report-2025.md |
+| chunghwa-2025 | complete | ok | chunghwa/chunghwa-2025.md |
 | cisco-8011-lca-2023 | complete | unreachable | cisco/cisco-8011-lca-2023.md |
 | cisco-8201-sys-lca-2024 | complete | unreachable | cisco/cisco-8201-sys-lca-2024.md |
 | cisco-c8300-1n1s-6t-lca-2024 | complete | unreachable | cisco/cisco-c8300-1n1s-6t-lca-2024.md |
@@ -95,7 +96,7 @@ Legenda colonna 'verdict' (dalla stato verifica):
 | esrs-2026-1563 | complete | wrong-endpoint | eu/esrs-2026-1563.md |
 | esrs-vc-2026-1560 | metadata-only | no-url | esrs/esrs-vc-2026-1560.md |
 | eu-dc-2024 | complete | wrong-endpoint | eu/eu-dc-2024.md |
-| freitag-ict-climate-critique-2021 | incomplete | mismatch | freitag/freitag-ict-climate-critique-2021.md |
+| freitag-ict-climate-critique-2021 | incomplete | unreachable | freitag/freitag-ict-climate-critique-2021.md |
 | ghgp-corp-2004 | complete | ok | ghgp/ghgp-corp-2004.md |
 | ghgp-cs-p1-2025 | metadata-only | no-url | ghgp/ghgp-cs-p1-2025.md |
 | ghgp-faq | incomplete | no-url | ghgp/ghgp-faq.md |
@@ -136,6 +137,7 @@ Legenda colonna 'verdict' (dalla stato verifica):
 | itu-sup57-2023 | complete | ok | itu/itu-sup57-2023.md |
 | itu-sup64 | metadata-only | no-url | itu/itu-sup64.md |
 | jrc-2020 | complete | ok | jrc/jrc-2020.md |
+| kddi-2025 | complete | ok | kddi/kddi-2025.md |
 | lovehagen-user-devices-embodied-2023 | metadata-only | unreachable | lovehagen/lovehagen-user-devices-embodied-2023.md |
 | lunden-european-telecom-operators-2022 | complete | ok | lunden/lunden-european-telecom-operators-2022.md |
 | malmodin-ict-sector-2020-outcome | metadata-only | unreachable | malmodin/malmodin-ict-sector-2020-outcome.md |
@@ -155,6 +157,7 @@ Legenda colonna 'verdict' (dalla stato verifica):
 | sbti-cnzs-v2-2026 | complete | ok | sbti/sbti-cnzs-v2-2026.md |
 | sbti-ict-2020 | complete | ok | sbti/sbti-ict-2020.md |
 | sbti-near-term-criteria-2026 | complete | ok | sbti/sbti-near-term-criteria-2026.md |
+| tele2-2025 | complete | ok | tele2/tele2-2025.md |
 | telefonica-aenor-2025 | metadata-only | unreachable | telefonica/telefonica-aenor-2025.md |
 | telefonica-ar-2023 | incomplete | no-url | telefonica/telefonica-ar-2023.md |
 | telefonica-ar-2025 | incomplete | no-url | telefonica/telefonica-ar-2025.md |
@@ -162,13 +165,15 @@ Legenda colonna 'verdict' (dalla stato verifica):
 | telefonica-climate-action-plan-2026 | complete | ok | telefonica/telefonica-climate-action-plan-2026.md |
 | telekom-cdp-climate-response-2025 | complete | ok | telekom/telekom-cdp-climate-response-2025.md |
 | telekom-climate-transition-plan-2025 | complete | ok | telekom/telekom-climate-transition-plan-2025.md |
+| telenor-2025 | complete | ok | telenor/telenor-2025.md |
+| telia-ar-2025 | complete | ok | telia/telia-ar-2025.md |
 | tim-ar-2024 | complete | ok | tim/tim-ar-2024.md |
 | tim-ar-2025 | complete | ok | tim/tim-ar-2025.md |
 | tim-brasil-cdp-climate-response-2026 | complete | ok | tim/tim-brasil-cdp-climate-response-2026.md |
 | tim-climate-transition-plan-2026 | complete | ok | tim/tim-climate-transition-plan-2026.md |
 | tim-sr-2023 | incomplete | no-url | tim/tim-sr-2023.md |
-| tmobile-2025 | metadata-only | mismatch | tmobile/tmobile-2025.md |
-| tmobile-crr-2025 | metadata-only | mismatch | tmobile/tmobile-crr-2025.md |
+| tmobile-2025 | metadata-only | unreachable | tmobile/tmobile-2025.md |
+| tmobile-crr-2025 | metadata-only | unreachable | tmobile/tmobile-crr-2025.md |
 | tpt-disclosure-framework-2023 | complete | ok | tpt/tpt-disclosure-framework-2023.md |
 | unctad-der-2024 | complete | ok | unctad/unctad-der-2024.md |
 | vantage-towers-sustainability-report-fy25 | complete | ok | vantage/vantage-towers-sustainability-report-fy25.md |
@@ -178,7 +183,7 @@ Legenda colonna 'verdict' (dalla stato verifica):
 | vodafone-ar-2025 | complete | ok | vodafone/vodafone-ar-2025.md |
 | vodafone-cdp-climate-response-2025 | complete | ok | vodafone/vodafone-cdp-climate-response-2025.md |
 | vodafone-climate-transition-plan-2025-2027 | complete | ok | vodafone/vodafone-climate-transition-plan-2025-2027.md |
-| vodafone-esg-2025 | complete | ok | vodafone/vodafone-esg-2025.md |
+| vodafone-esg-2025 | complete | mismatch | vodafone/vodafone-esg-2025.md |
 | world-bank-greentel | incomplete | no-url | worldbank/world-bank-greentel.md |
 
 *Nota: una chiave duplicata appare una sola riga nella tabella; i percorsi completi sono elencati qui.*

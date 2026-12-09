@@ -1,0 +1,47 @@
+[
+  {
+    "id": "telenor-2025-s3-total",
+    "description": "Telenor total gross indirect (scope 3) GHG emissions, 2025",
+    "value": 1097573,
+    "unit": "tCO2e",
+    "year": 2025,
+    "citation_key": "TELENOR-2025",
+    "pdf_page": 94
+  },
+  {
+    "id": "telia-2025-s3-total",
+    "description": "Telia Company total gross indirect (scope 3) GHG emissions, 2025",
+    "value": 579277,
+    "unit": "tCO2e",
+    "year": 2025,
+    "citation_key": "TELIA-AR-2025",
+    "pdf_page": 86
+  },
+  {
+    "id": "tele2-2025-s3-total",
+    "description": "Tele2 total gross indirect (scope 3) GHG emissions, 2025",
+    "value": 240827,
+    "unit": "tCO2e",
+    "year": 2025,
+    "citation_key": "TELE2-2025",
+    "pdf_page": 74
+  },
+  {
+    "id": "kddi-2025-s3-non-consolidated",
+    "description": "KDDI Scope 3 total, non-consolidated perimeter, FY25.3",
+    "value": 5392175,
+    "unit": "tCO2e",
+    "year": 2025,
+    "citation_key": "KDDI-2025",
+    "pdf_page": 86
+  },
+  {
+    "id": "chunghwa-2025-s3-total",
+    "description": "Chunghwa Telecom Scope 3 total, 2025",
+    "value": 1706690.1409,
+    "unit": "tCO2e",
+    "year": 2025,
+    "citation_key": "CHUNGHWA-2025",
+    "pdf_page": 30
+  }
+]

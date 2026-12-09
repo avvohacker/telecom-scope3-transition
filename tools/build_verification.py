@@ -15,6 +15,7 @@ Usage:
 """
 
 import argparse
+import datetime
 import json
 import os
 import re
@@ -252,6 +253,11 @@ def retirement_section(cards, classification):
     return "".join(lines)
 
 
+def mask_date(text):
+    """Replace ISO dates with a placeholder, for the --check comparison."""
+    return re.sub(r"\d{4}-\d{2}-\d{2}", "DATE", text)
+
+
 def generate_verification_md(check_mode=False):
     """Generate the verification.md content.
 
@@ -317,7 +323,7 @@ def generate_verification_md(check_mode=False):
 
     # Summary counts table
     summary = (
-        "| Colonna | Conto |\n"
+        "| Colonna | Valore | Conto |\n"
         "|-----------|--------|---|\n"
     )
     # Card state counts
@@ -330,10 +336,11 @@ def generate_verification_md(check_mode=False):
         summary += "| verdict     | " + v + " | " + str(c) + " |\n"
     summary += "| **Total** | **" + str(total) + "** |\n"
 
-    # Build the full Markdown content
+    # Build the full Markdown content; the date is the day of the run
+    today = datetime.date.today().isoformat()
     md = (
         "# Register of source card verification\n\n"
-        "*Generato automaticamente da `tools/build_verification.py` il 2026-12-07*\n\n"
+        "*Generato automaticamente da `tools/build_verification.py` il " + today + "*\n\n"
     )
 
     # Card state legend
@@ -343,7 +350,7 @@ def generate_verification_md(check_mode=False):
     md += "\n\n".join(verdict_legend) + "\n\n"
 
     # Summary table
-    md += "## Sintesi (2026-12-07)\n\n"
+    md += "## Sintesi (" + today + ")\n\n"
     md += summary
 
     # Card table
@@ -371,10 +378,11 @@ def generate_verification_md(check_mode=False):
         if os.path.exists(REGISTER_FILE):
             with open(REGISTER_FILE, "r", encoding="utf-8") as f:
                 disk_content = f.read()
-            # Compare normalized content (trailing whitespace stripped)
+            # Compare normalized content: trailing whitespace stripped and the
+            # run date masked, so the check does not fail the day after a build.
             temp_norm = "\n".join(l.rstrip() for l in md.splitlines())
             disk_norm = "\n".join(l.rstrip() for l in disk_content.splitlines())
-            return md, temp_norm == disk_norm
+            return md, mask_date(temp_norm) == mask_date(disk_norm)
         return md, False
 
     return md, True
