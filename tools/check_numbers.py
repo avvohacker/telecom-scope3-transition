@@ -39,6 +39,7 @@ Exit 0 when the ledger and the page are consistent, 1 otherwise.
 import argparse
 import ast
 import collections
+import glob
 import hashlib
 import html
 import json
@@ -692,6 +693,175 @@ def render(ledger):
 
 
 # --------------------------------------------------------------------------
+# Coverage of the whole corpus
+# --------------------------------------------------------------------------
+
+# One row per chapter, so a chapter with no ledger is visible instead of
+# missing. Nothing is covered unless every quantity in the chapter is checked
+# against a source or a formula, and no row of its ledger is unsourced.
+
+def coverage_table(entries):
+    """Return one summary row per chapter.
+
+    entries: list of {chapter, text, ledger} where ledger may be None.
+    A partial chapter is one that has a ledger but still holds a quantity no
+    source settles, invented figures or quantities with no row at all.
+    """
+    out = []
+    for entry in entries:
+        tokens = scan_tokens(entry["text"])
+        row = {
+            "chapter": entry["chapter"],
+            "quantities": len(tokens),
+            "verified": 0,
+            "unverifiable": 0,
+            "missing": 0,
+            "unsourced_rows": 0,
+            "ledger": entry.get("ledger_path"),
+            "page": entry.get("page"),
+        }
+        ledger = entry.get("ledger")
+        if ledger is None:
+            row["verdict"] = "none"
+            out.append(row)
+            continue
+        by_quantity = collections.defaultdict(set)
+        for item in ledger["rows"]:
+            value = canonical_number(item.get("corpus_value"))
+            unit = canonical_unit(item.get("unit"))
+            if value is not None and unit:
+                by_quantity[(value, unit)].add(item.get("verdict"))
+        for key in tokens:
+            verdicts = by_quantity.get(key, set())
+            if verdicts & {"matches", "differs"}:
+                row["verified"] += 1
+            elif verdicts == {"not verifiable"}:
+                row["unverifiable"] += 1
+            else:
+                row["missing"] += 1
+        row["unsourced_rows"] = sum(
+            1 for item in ledger["rows"] if item.get("verdict") == "not verifiable")
+        if row["quantities"] and not row["missing"] and not row["unverifiable"] \
+                and not row["unsourced_rows"]:
+            row["verdict"] = "covered"
+        elif row["verified"] or row["unverifiable"] or row["missing"]:
+            row["verdict"] = "partial"
+        else:
+            row["verdict"] = "none"
+        out.append(row)
+    return out
+
+
+def render_coverage(rows):
+    counts = collections.Counter(row["verdict"] for row in rows)
+    with_ledger = sum(1 for row in rows if row["ledger"])
+    quantities = sum(row["quantities"] for row in rows)
+    verified = sum(row["verified"] for row in rows)
+    unverifiable = sum(row["unverifiable"] for row in rows)
+
+    def e(text):
+        return html.escape("" if text is None else str(text))
+
+    table = []
+    for row in rows:
+        if row["page"]:
+            # The page sits in docs/ beside the ledgers' pages, so the link is a
+            # file name and not a path from the repository root.
+            name = '<a href="%s"><code>%s</code></a>' % (e(os.path.basename(row["page"])), e(row["chapter"]))
+        else:
+            name = "<code>%s</code>" % e(row["chapter"])
+        table.append(
+            "        <tr data-verdict=\"%s\">\n"
+            "          <td>%s</td>\n"
+            "          <td>%d</td>\n"
+            "          <td>%d</td>\n"
+            "          <td>%s</td>\n"
+            "          <td>%s</td>\n"
+            "        </tr>" % (
+                e(row["verdict"]), name, row["quantities"], row["verified"],
+                str(row["unverifiable"]) if row["ledger"] else "&mdash;", e(row["verdict"])))
+
+    return (
+        "<!doctype html>\n"
+        "<html lang=\"en\">\n"
+        "<head>\n"
+        "  <meta charset=\"utf-8\">\n"
+        "  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n"
+        "  <title>Number coverage · Scope 3 in Telecommunications</title>\n"
+        "  <meta name=\"description\" content=\"One row per corpus chapter: how many unit-bearing quantities it holds, how many are checked against a source, and how many no source settles.\">\n"
+        "  <link rel=\"canonical\" href=\"https://avvohacker.github.io/telecom-scope3-transition/numbers-coverage.html\">\n"
+        "  <meta property=\"og:type\" content=\"website\">\n"
+        "  <meta property=\"og:title\" content=\"Number coverage\">\n"
+        "  <meta property=\"og:url\" content=\"https://avvohacker.github.io/telecom-scope3-transition/numbers-coverage.html\">\n"
+        "  <link rel=\"stylesheet\" href=\"assets/style.css?v=20261204b\">\n"
+        "</head>\n"
+        "<body>\n"
+        "  <header class=\"site-header\">\n"
+        "    <a class=\"site-title\" href=\"index.html\">Scope 3 in Telecommunications</a>\n"
+        "    <nav>\n"
+        "      <a href=\"findings.html\">Findings</a>\n"
+        "      <a href=\"verification.html\">Verification</a>\n"
+        "      <a href=\"estimates.html\">Estimates</a>\n"
+        "      <a href=\"method.html\">Method</a>\n"
+        "      <a href=\"corpus.html\">Corpus</a>\n"
+        "      <a href=\"sources.html\">Sources</a>\n"
+        "      <a href=\"data.html\">Data</a>\n"
+        "      <a href=\"gaps.html\">Gaps</a>\n"
+        "      <a href=\"search.html\">Search</a>\n"
+        "      <a href=\"about.html\">About</a>\n"
+        "    </nav>\n"
+        "  </header>\n"
+        "\n"
+        "  <main>\n"
+        "    <p class=\"kicker\">Numbers · Coverage</p>\n"
+        "    <h1>Number coverage, chapter by chapter</h1>\n"
+        "    <p class=\"lede\">Every document of the corpus has a row here, chapters and reference documents alike. It gives the number of unit-bearing quantities the scanner finds, how many of them are checked against a source or a formula, how many no source settles, and the verdict for the chapter. A chapter with no ledger shows zero checked and the verdict <code>none</code>: it is visible, not absent.</p>\n"
+        "\n"
+        "    <section>\n"
+        "      <h2>Result</h2>\n"
+        "      <p>%d documents, %d with a ledger: %d covered, %d partial, %d with no ledger. Across the corpus the scanner finds %d unit-bearing quantities, %d of them checked and %d with no source that settles them.</p>\n"
+        "      <p class=\"small\">A chapter is <code>covered</code> only when every quantity in it is checked and its ledger holds no unsourced row. An invented figure keeps a chapter at <code>partial</code> even when every other number matches, because an example is not evidence.</p>\n"
+        "    </section>\n"
+        "\n"
+        "    <section>\n"
+        "      <h2>Documents</h2>\n"
+        "      <div class=\"table-scroll\">\n"
+        "        <table class=\"company-table\" id=\"coverage-table\">\n"
+        "          <thead>\n"
+        "            <tr>\n"
+        "              <th scope=\"col\">Chapter</th>\n"
+        "              <th scope=\"col\">Quantities</th>\n"
+        "              <th scope=\"col\">Checked</th>\n"
+        "              <th scope=\"col\">No source</th>\n"
+        "              <th scope=\"col\">Verdict</th>\n"
+        "            </tr>\n"
+        "          </thead>\n"
+        "          <tbody>\n"
+        "%s\n"
+        "          </tbody>\n"
+        "        </table>\n"
+        "      </div>\n"
+        "    </section>\n"
+        "\n"
+        "    <section>\n"
+        "      <h2>How the table is built</h2>\n"
+        "      <p>The table is generated by <code>tools/check_numbers.py --coverage</code> from the corpus and from the ledgers listed in <code>docs/numbers/ledgers.json</code>. The quantity count comes from the same scanner the check uses, so the numbers here and the numbers the check counts cannot drift. <code>--check</code> fails when the committed page and the ledgers disagree, and a chapter without a ledger is shown at once instead of staying invisible.</p>\n"
+        "      <p class=\"small\">A chapter with no unit-bearing quantity has nothing to check; it shows zero and the verdict <code>none</code>.</p>\n"
+        "    </section>\n"
+        "\n"
+        "    <footer>\n"
+        "      <p>Version 0.6 · 4 December 2026 · <a href=\"https://github.com/avvohacker/telecom-scope3-transition/blob/main/LICENSE\">All rights reserved</a>.</p>\n"
+        "      <p><a href=\"data.html\">Data</a> · <a href=\"cite.html\">Cite</a> · <a href=\"verification.html\">Verification register</a> · <a href=\"method.html\">Method</a></p>\n"
+        "    </footer>\n"
+        "  </main>\n"
+        "</body>\n"
+        "</html>\n"
+    ) % (
+        len(rows), with_ledger, counts.get("covered", 0), counts.get("partial", 0),
+        counts.get("none", 0), quantities, verified, unverifiable, "\n".join(table))
+
+
+# --------------------------------------------------------------------------
 # Entry point
 # --------------------------------------------------------------------------
 
@@ -701,13 +871,85 @@ def load_json(path):
         return json.load(handle)
 
 
+def run_coverage(args):
+    """Write or check the single table that shows every chapter at once."""
+    registry = load_json(os.path.join(args.root, "docs", "numbers", "ledgers.json"))
+    listed = {}
+    problems = []
+    for item in registry["ledgers"]:
+        chapter = item.get("chapter")
+        if chapter not in listed:
+            listed[chapter] = item
+        else:
+            problems.append("chapter %s is listed twice" % chapter)
+        if not os.path.exists(os.path.join(args.root, item.get("ledger") or "")):
+            problems.append("chapter %s names a ledger that is not there: %s"
+                            % (chapter, item.get("ledger")))
+        if item.get("page") and not os.path.exists(os.path.join(args.root, item["page"])):
+            problems.append("chapter %s names a page that is not there: %s"
+                            % (chapter, item["page"]))
+
+    entries = []
+    # Every document of the corpus, chapters and reference documents alike, so
+    # that a file with figures and no ledger cannot stay out of sight.
+    paths = sorted(glob.glob(os.path.join(args.root, "corpus", "**", "*.md"), recursive=True))
+    for path in paths:
+        chapter = os.path.relpath(path, args.root)
+        with open(path, "r", encoding="utf-8") as handle:
+            text = handle.read()
+        item = listed.get(chapter)
+        ledger = None
+        if item:
+            ledger = load_json(os.path.join(args.root, item["ledger"]))
+        entries.append({"chapter": chapter, "text": text, "ledger": ledger,
+                        "ledger_path": (item or {}).get("ledger"),
+                        "page": (item or {}).get("page")})
+    for chapter in listed:
+        if chapter not in [entry["chapter"] for entry in entries]:
+            problems.append("the register names %s, which is not a chapter" % chapter)
+
+    if problems:
+        for problem in problems:
+            print("FAIL: " + problem, file=sys.stderr)
+        return 1
+
+    rows = coverage_table(entries)
+    rendered = render_coverage(rows)
+    counts = collections.Counter(row["verdict"] for row in rows)
+    summary = "%d documents: %d covered, %d partial, %d with no ledger" % (
+        len(rows), counts.get("covered", 0), counts.get("partial", 0), counts.get("none", 0))
+
+    path = os.path.join(args.root, args.coverage)
+    if args.check:
+        if not os.path.exists(path):
+            print("FAIL: the page is missing: " + args.coverage, file=sys.stderr)
+            return 1
+        with open(path, "r", encoding="utf-8") as handle:
+            committed = handle.read()
+        if committed != rendered:
+            print("FAIL: the coverage page is stale: run python3 tools/check_numbers.py --coverage "
+                  + args.coverage, file=sys.stderr)
+            return 1
+        print("OK: the coverage page matches the ledger register. " + summary)
+        return 0
+    with open(path, "w", encoding="utf-8") as handle:
+        handle.write(rendered)
+    print("OK: wrote %s. %s" % (args.coverage, summary))
+    return 0
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description="Check a chapter's numbers against its source cards.")
     parser.add_argument("--ledger", default=DEFAULT_LEDGER)
     parser.add_argument("--page", default=DEFAULT_PAGE)
     parser.add_argument("--root", default=ROOT)
     parser.add_argument("--check", action="store_true", help="compare the page with the ledger, write nothing")
+    parser.add_argument("--coverage", default=None,
+                        help="write the coverage table of every chapter instead of one page")
     args = parser.parse_args(argv)
+
+    if args.coverage:
+        return run_coverage(args)
 
     ledger_path = os.path.join(args.root, args.ledger)
     page_path = os.path.join(args.root, args.page)

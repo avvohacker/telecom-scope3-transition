@@ -27,6 +27,7 @@ COMMITTED = [
     ("docs/numbers/scope3-totals.json", "docs/numbers-scope3.html"),
     ("docs/numbers/calculation-recipes.json", "docs/numbers-recipes.html"),
     ("docs/numbers/esrs-e1-1.json", "docs/numbers-e1-1.html"),
+    ("docs/numbers/data-centres.json", "docs/numbers-data-centres.html"),
 ]
 
 # A chapter with one source value, from which a second number is derived.
@@ -306,6 +307,50 @@ class RuleTest(unittest.TestCase):
         problems = self.problems(ledger)
         self.assertTrue(any("duplicate id" in problem for problem in problems),
                         "two rows with the same id must fail")
+
+
+class CoverageTest(unittest.TestCase):
+    """The coverage table must show every chapter, and must not overclaim."""
+
+    def row(self, text, rows):
+        entries = [{"chapter": "corpus/x.md", "text": text,
+                    "ledger": None if rows is None else {"rows": rows}}]
+        return check_numbers.coverage_table(entries)[0]
+
+    @staticmethod
+    def item(value, verdict="matches"):
+        return {"id": "r" + value, "kind": "source", "corpus_text": "x",
+                "corpus_value": value, "unit": "kWh", "verdict": verdict}
+
+    def test_a_document_without_a_ledger_is_visible(self):
+        row = self.row("1,200 kWh here", None)
+        self.assertEqual(row["verdict"], "none")
+        self.assertEqual(row["quantities"], 1)
+        self.assertEqual(row["verified"], 0)
+
+    def test_every_quantity_checked_is_covered(self):
+        row = self.row("1,200 kWh here", [self.item("1200")])
+        self.assertEqual(row["verdict"], "covered")
+        self.assertEqual(row["verified"], 1)
+
+    def test_an_unsourced_quantity_keeps_the_chapter_partial(self):
+        row = self.row("1,200 kWh here", [self.item("1200", "not verifiable")])
+        self.assertEqual(row["verdict"], "partial")
+        self.assertEqual(row["unverifiable"], 1)
+        self.assertEqual(row["unsourced_rows"], 1)
+
+    def test_a_quantity_without_a_row_keeps_the_chapter_partial(self):
+        row = self.row("1,200 kWh here", [self.item("999")])
+        self.assertEqual(row["verdict"], "partial")
+        self.assertEqual(row["missing"], 1)
+
+    def test_the_committed_coverage_page_matches_the_register(self):
+        import contextlib
+        import io
+        buffer = io.StringIO()
+        with contextlib.redirect_stdout(buffer):
+            code = check_numbers.main(["--coverage", "docs/numbers-coverage.html", "--check"])
+        self.assertEqual(code, 0, buffer.getvalue())
 
 
 class CellTest(unittest.TestCase):

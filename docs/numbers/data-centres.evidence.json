@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "extracted_on": "2026-12-09",
+  "extracted_with": "pypdfium2, text layer of the PDF; the printed line and two lines either side",
+  "entries": {
+    "iea-63-415": {
+      "file": ".verify/l24/energy-ai.pdf",
+      "sha256": "3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4",
+      "page": 63,
+      "quoted_line": "This is more than double the estimated approximately 415 TWh for 2024 (Figure 2.10), which",
+      "text": "Global electricity consumption by data centres is projected to reach around 945 TWh by 2030\nin the Base Case, representing just under 3% of total global electricity consumption in 2030.\nThis is more than double the estimated approximately 415 TWh for 2024 (Figure 2.10), which\naccounted for around 1.5% of today’s global electricity demand. From 2024 to 2030, data\ncentre electricity consumption grows by around 15% per year, more than four times faster"
+    },
+    "iea-63-945": {
+      "file": ".verify/l24/energy-ai.pdf",
+      "sha256": "3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4",
+      "page": 63,
+      "quoted_line": "Global electricity consumption by data centres is projected to reach around 945 TWh by 2030",
+      "text": "are the increases in the stock and wattage of servers\nGlobal results\nGlobal electricity consumption by data centres is projected to reach around 945 TWh by 2030\nin the Base Case, representing just under 3% of total global electricity consumption in 2030.\nThis is more than double the estimated approximately 415 TWh for 2024 (Figure 2.10), which"
+    }
+  }
+}

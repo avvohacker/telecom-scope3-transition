@@ -70,6 +70,12 @@ jobs:
       - name: Check the E1-1 numbers, autonomous and derived
         run: python3 tools/check_numbers.py --check --ledger docs/numbers/esrs-e1-1.json --page docs/numbers-e1-1.html
 
+      - name: Check the data-centre numbers, autonomous and derived
+        run: python3 tools/check_numbers.py --check --ledger docs/numbers/data-centres.json --page docs/numbers-data-centres.html
+
+      - name: Check the coverage table against the ledger register
+        run: python3 tools/check_numbers.py --check --coverage docs/numbers-coverage.html
+
       - name: Check the numeric value inventory
         run: python3 tools/inventory_numbers.py --check
 
