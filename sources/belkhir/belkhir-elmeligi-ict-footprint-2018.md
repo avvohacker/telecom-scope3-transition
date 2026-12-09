@@ -48,3 +48,5 @@ Abstract, *Journal of Cleaner Production* 177:448–463, 2018.
 - Article page: <https://www.sciencedirect.com/science/article/pii/S095965261733233X>
 - DOI: <https://doi.org/10.1016/j.jclepro.2017.12.239>
 - Corpus bibliography: no key cites this article.
+
+**Access recheck 2026-12-09.** Direct ScienceDirect URL: HTTP 403. Wayback snapshot 2020-02-28 (http://web.archive.org/web/20200228053201/https://www.sciencedirect.com/science/article/pii/S095965261733233X) opened HTTP 200; title and authors match this card. Cite the snapshot.

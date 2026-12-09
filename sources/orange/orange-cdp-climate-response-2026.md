@@ -45,3 +45,5 @@ corpus_keys: []
 - CDP scores and A lists: <https://www.cdp.net/en/data/scores>
 - Orange net zero carbon page: <https://www.orange.com/en/commitments/to-the-environment/net-zero-carbon-by-2040>
 - Corpus bibliography: no key cites a CDP response; the corpus cites the universal registration document and the climate transition plan card.
+
+**Access recheck 2026-12-09.** Direct cdp.net URL opened HTTP 200, title 'Scores and A Lists - CDP' (official CDP scores catalogue). Still no public Orange response file (file_status remains no-public-document); the catalogue is the reachable official route.

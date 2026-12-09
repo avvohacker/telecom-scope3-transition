@@ -50,3 +50,5 @@ Highlights, article page, *Telecommunications Policy* 48(3):102701.
 - SSRN submitted version: <https://doi.org/10.2139/ssrn.4424264>
 - DOI: <https://doi.org/10.1016/j.telpol.2023.102701>
 - Corpus bibliography: no key cites this article.
+
+**Access recheck 2026-12-09.** Direct ScienceDirect URL: HTTP 403. No Wayback snapshot available. Not reachable today; tried: direct URL, Wayback availability API (no snapshot).

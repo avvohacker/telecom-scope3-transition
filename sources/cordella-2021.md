@@ -37,3 +37,5 @@ The document is the Journal of Industrial Ecology article of 2021 (DOI `10.1111/
 The Wayback Machine holds no snapshot of the Wiley PDF, the Springer PDF or the Tecnalia PDF on 2026-12-09; it holds one of the JRC handle page (`web.archive.org/web/20260318202343/https://publications.jrc.ec.europa.eu/repository/handle/JRC124077`, HTTP 200), which carries the bibliographic record only, no file.
 
 The figures attributed to this key therefore stay declared unverifiable until a readable copy is found. The card keeps its metadata-only status; no hash, byte count or page count is claimed.
+
+**Access recheck 2026-12-09.** Direct DOI/Wiley: HTTP 403. No Wayback snapshot available. Not reachable today; tried: direct DOI, Wiley, Wayback availability API (no snapshot).

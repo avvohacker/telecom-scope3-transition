@@ -45,3 +45,5 @@ Ericsson, "Ericsson radios for capacity and energy efficiency", accessed 2026-12
 
 - Ericsson radios page with the embodied-carbon definition: <https://www.ericsson.com/en/ran/accelerate-5g-everywhere>
 - Corpus bibliography: no key cites an Ericsson product footprint.
+
+**Access recheck 2026-12-09.** Direct ericsson.com URL: HTTP 403. Wayback snapshot 2024-06-20 (http://web.archive.org/web/20240620033605/https://www.ericsson.com/en/ran/accelerate-5g-everywhere) opened HTTP 200, title 'Ericsson radios for capacity and energy efficiency' matches. Cite the snapshot.

@@ -51,3 +51,5 @@ Nokia, "Circularity and geodiversity", accessed 2026-12-07.
 - Nokia circularity and geodiversity page: <https://www.nokia.com/about-us/sustainability/decarbonization-circular-transition/circularity-and-geodiversity>
 - Nokia People & Planet 2023: <https://www.nokia.com/sites/default/files/2024-03/nokia_people_and_planet-2023.pdf>
 - Corpus bibliography: no key cites a Nokia product declaration.
+
+**Access recheck 2026-12-09.** Direct nokia.com URL opened HTTP 200, title 'Circularity and geodiversity | Nokia'. The page is the official catalogue page for the claim; still no public EPD file (file_status remains no-public-document).

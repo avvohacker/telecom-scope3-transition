@@ -23,3 +23,5 @@ licence: "© Bieser et al., 2024. All rights reserved."
 ---
 
 **Coverage:** This key is **not covered** — it appears in `sources/index.json` but not in `key_cards` front matter (metadata-only, behind Cloudflare). Having the key in `sources/index.json` is not sufficient; it must appear in both `citation_counts` AND `key_cards`.
+
+**Access recheck 2026-12-09.** Direct DOI/Wiley full text: HTTP 403. Crossref record confirms the DOI resolves to the Wiley article. No Wayback snapshot available. Not reachable today by direct or archived route; tried: direct DOI, Wiley full text, Wayback availability API (no snapshot).

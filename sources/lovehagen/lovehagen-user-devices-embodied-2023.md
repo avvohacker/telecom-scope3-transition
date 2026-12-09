@@ -48,3 +48,5 @@ Abstract, *Renewable and Sustainable Energy Reviews* 183:113422, 2023.
 - Article page: <https://www.sciencedirect.com/science/article/pii/S1364032123002794>
 - DOI: <https://doi.org/10.1016/j.rser.2023.113422>
 - Corpus bibliography: no key cites this article.
+
+**Access recheck 2026-12-09.** Direct ScienceDirect URL: HTTP 403. Wayback snapshot 2024-12-13 (http://web.archive.org/web/20241213123044/https://www.sciencedirect.com/science/article/pii/S1364032123002794) opened HTTP 200, title matches. Cite the snapshot.

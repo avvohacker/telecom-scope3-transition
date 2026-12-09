@@ -42,3 +42,5 @@ corpus_keys: []
 - Article page: <https://onlinelibrary.wiley.com/doi/10.1111/jiec.13512>
 - DOI: <https://doi.org/10.1111/jiec.13512>
 - Corpus bibliography: no key cites this article.
+
+**Access recheck 2026-12-09.** Direct Wiley URL: HTTP 403. No Wayback snapshot available. Not reachable today; tried: direct DOI, Wiley full text, Wayback availability API (no snapshot).
