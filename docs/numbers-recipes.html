@@ -35,7 +35,7 @@
 
     <section>
       <h2>Result for this chapter</h2>
-      <p>Checked on 2026-12-09 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in <code>docs/numbers/calculation-recipes.evidence.json</code> for the tower company figures. 79 rows: 55 match the source, 1 differ, 23 cannot be verified. 6 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
+      <p>Checked on 2026-12-09 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in <code>docs/numbers/calculation-recipes.evidence.json</code> for the tower company figures. 81 rows: 57 match the source, 1 differ, 23 cannot be verified. 6 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
       <p class="small">Recipes 1-3 use the UK 2026 DESNZ factors, which are read from the workbook cells. The tower company figures are read from the page text, quoted in the evidence file with the table header so a reader can see which column carries the figure. Recipes 4-14 use invented factors, and the chapter says so; those rows cannot rest on a source and do not pretend to.</p>
     </section>
 
@@ -765,6 +765,24 @@
           <td><span class="small">no card</span></td>
           <td>not verifiable</td>
           <td>Illustrative input: the joint venture is an example, and the chapter says its examples use invented figures.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>12.5</code></td>
+          <td>MWh</td>
+          <td><span class="small">{cr-63} / {cr-64}</span></td>
+          <td>arithmetic on cr-63 and cr-64<br><span class="small"></span></td>
+          <td><a href="sources.html">cellnex-2025</a></td>
+          <td>matches</td>
+          <td>1,421,442 MWh over 113,801 sites gives 12.4905, printed as 12.5.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>102.0</code></td>
+          <td>MWh</td>
+          <td><span class="small">{cr-66} / {cr-67}</span></td>
+          <td>arithmetic on cr-66 and cr-67<br><span class="small"></span></td>
+          <td><a href="sources.html">ihs-towers-sustainability-report-2025</a></td>
+          <td>matches</td>
+          <td>3,833,903 MWh over 37,590 towers gives 101.994, printed as 102.0.</td>
         </tr>
           </tbody>
         </table>

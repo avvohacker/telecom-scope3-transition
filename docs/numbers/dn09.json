@@ -19,9 +19,9 @@
       "row_label": "Treatment factor for e-waste",
       "kind": "illustrative",
       "origin": "invented",
-      "corpus_text": "0.5 tCO2e",
+      "corpus_text": "0.5 tCO2e per tonne",
       "corpus_value": "0.5",
-      "unit": "tCO2e",
+      "unit": "tCO2e per tonne",
       "verdict": "not verifiable",
       "reason": "an illustrative input: the chapter says the factor is illustrative",
       "page": "no source: an illustrative input"

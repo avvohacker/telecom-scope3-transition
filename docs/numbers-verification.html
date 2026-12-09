@@ -35,7 +35,7 @@
 
     <section>
       <h2>Result for this chapter</h2>
-      <p>Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 46 rows: 24 match the source, 2 differ, 20 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
+      <p>Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 47 rows: 25 match the source, 2 differ, 20 cannot be verified. 10 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
       <p class="small">The register&#x27;s own locators use printed pages and sections; this ledger uses the page of the file and the line of its text, and each row says which. The Cordella smartphone figures and the GSMA Intelligence benchmark have no file in this workspace, and the BT absolute values come from a Carbon Reduction Plan the publisher no longer serves: those three rows are declared, not read. A factor that sits in a workbook cell is located by worksheet and cell instead of a line.</p>
     </section>
 
@@ -120,7 +120,7 @@
         </tr>
         <tr data-verdict="matches">
           <td><code>0.17265</code></td>
-          <td>kgCO2e</td>
+          <td>kgCO2e per vehicle-kilometre</td>
           <td><code>0.17265</code></td>
           <td>DESNZ 2026 conversion factors, worksheet &#x27;Passenger vehicles&#x27;, cell D54<br><span class="small">Average diesel car, per kilometre</span></td>
           <td><a href="sources.html">desnz-2026</a></td>
@@ -327,7 +327,7 @@
         </tr>
         <tr data-verdict="not verifiable">
           <td><code>0.18</code></td>
-          <td>kgCO2e</td>
+          <td>kgCO2e per euro</td>
           <td><span class="small">not stated</span></td>
           <td>no source: an illustrative input<br><span class="small">Service factor, Doc 05 example</span></td>
           <td><span class="small">no card</span></td>
@@ -363,7 +363,7 @@
         </tr>
         <tr data-verdict="not verifiable">
           <td><code>0.15</code></td>
-          <td>tCO2e</td>
+          <td>tCO2e per t</td>
           <td><span class="small">not stated</span></td>
           <td>no source: an illustrative input<br><span class="small">Waste factor, Doc 20 example</span></td>
           <td><span class="small">no card</span></td>
@@ -372,7 +372,7 @@
         </tr>
         <tr data-verdict="not verifiable">
           <td><code>0.17</code></td>
-          <td>kgCO2e</td>
+          <td>kgCO2e per km</td>
           <td><span class="small">not stated</span></td>
           <td>no source: an illustrative input<br><span class="small">Average car, Doc 20 example</span></td>
           <td><span class="small">no card</span></td>
@@ -390,7 +390,7 @@
         </tr>
         <tr data-verdict="not verifiable">
           <td><code>0.5</code></td>
-          <td>tCO2e</td>
+          <td>tCO2e per t</td>
           <td><span class="small">not stated</span></td>
           <td>no source: an illustrative input<br><span class="small">E-waste factor, Doc 20 example</span></td>
           <td><span class="small">no card</span></td>
@@ -399,7 +399,7 @@
         </tr>
         <tr data-verdict="not verifiable">
           <td><code>1.5</code></td>
-          <td>tCO2e</td>
+          <td>tCO2e per km</td>
           <td><span class="small">not stated</span></td>
           <td>no source: an illustrative input<br><span class="small">Fibre factor, Doc 06 example</span></td>
           <td><span class="small">no card</span></td>
@@ -469,6 +469,15 @@
           <td>not verifiable</td>
           <td>an illustrative input: the register lists it among the invented inputs of Doc 12</td>
         </tr>
+        <tr data-verdict="matches">
+          <td><code>0.17265</code></td>
+          <td>kgCO2e per km</td>
+          <td><code>0.17265</code></td>
+          <td>DESNZ 2026 conversion factors, worksheet &#x27;Passenger vehicles&#x27;, cell D54<br><span class="small">Average diesel car, second spelling of the rate</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>The chapter prints the same cell twice: &#x27;per vehicle-kilometre&#x27; in the corrections table and &#x27;/km&#x27; in the factor table. Each spelling has its own row so the scanner sees both.</td>
+        </tr>
           </tbody>
         </table>
       </div>
@@ -483,15 +492,15 @@
         <li><strong>Not verifiable</strong> — <code>77.2</code> kgCO2e: six retrieval attempts on 2026-12-09 failed: the DOI, the Wiley PDF, the open-access Springer PDF and the JRC handle returned HTTP 403 or a stub page, and no archive copy of the PDF exists, so the figure was not read</li>
         <li><strong>Not verifiable</strong> — <code>0.13</code> kWh: the benchmark comes from a public excerpt of page 11 of the GSMA Intelligence report; the report itself is not on disk and the excerpt carries no readable page, as section 4.5 of the register records</li>
         <li><strong>Not verifiable</strong> — <code>45</code> kgCO2e: an illustrative input: the register lists it under invented inputs for the Category 1 example</li>
-        <li><strong>Not verifiable</strong> — <code>0.18</code> kgCO2e: an illustrative input: the register lists it under invented inputs for the Category 1 example</li>
+        <li><strong>Not verifiable</strong> — <code>0.18</code> kgCO2e per euro: an illustrative input: the register lists it under invented inputs for the Category 1 example</li>
         <li><strong>Not verifiable</strong> — <code>0.25</code> kgCO2e per kWh: an illustrative input: the register lists it under invented inputs for the set-top box example</li>
         <li><strong>Not verifiable</strong> — <code>0.4</code> kgCO2e per kWh: an illustrative input: the register lists 0.40 kgCO2e/kWh among the invented inputs of Doc 13</li>
         <li><strong>Not verifiable</strong> — <code>0.55</code> kgCO2e per kWh: an illustrative input: the register lists the residual mix among the invented inputs of Doc 13</li>
-        <li><strong>Not verifiable</strong> — <code>0.15</code> tCO2e: an illustrative input: the register lists it among the invented inputs of Doc 20</li>
-        <li><strong>Not verifiable</strong> — <code>0.17</code> kgCO2e: an illustrative input: the register lists it among the invented inputs of Doc 20</li>
+        <li><strong>Not verifiable</strong> — <code>0.15</code> tCO2e per t: an illustrative input: the register lists it among the invented inputs of Doc 20</li>
+        <li><strong>Not verifiable</strong> — <code>0.17</code> kgCO2e per km: an illustrative input: the register lists it among the invented inputs of Doc 20</li>
         <li><strong>Not verifiable</strong> — <code>0.28</code> tCO2e: an illustrative input: the register lists it among the invented inputs of Doc 06</li>
-        <li><strong>Not verifiable</strong> — <code>0.5</code> tCO2e: an illustrative input: the register lists it among the invented inputs of Doc 20</li>
-        <li><strong>Not verifiable</strong> — <code>1.5</code> tCO2e: an illustrative input: the register lists it among the invented inputs of Doc 06</li>
+        <li><strong>Not verifiable</strong> — <code>0.5</code> tCO2e per t: an illustrative input: the register lists it among the invented inputs of Doc 20</li>
+        <li><strong>Not verifiable</strong> — <code>1.5</code> tCO2e per km: an illustrative input: the register lists it among the invented inputs of Doc 06</li>
         <li><strong>Not verifiable</strong> — <code>12</code> tCO2e: an illustrative input: the register lists it among the invented inputs of Doc 06</li>
         <li><strong>Not verifiable</strong> — <code>20000</code> litres: an illustrative input: the register lists the Category 3 volumes as invented, with the factors sourced</li>
         <li><strong>Not verifiable</strong> — <code>1000000</code> kWh: an illustrative input: the register lists the Category 3 volumes as invented, with the factors sourced</li>

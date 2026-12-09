@@ -969,6 +969,34 @@
       "page": "no source: illustrative input",
       "verdict": "not verifiable",
       "reason": "Illustrative input: the joint venture is an example, and the chapter says its examples use invented figures."
+    },
+    {
+      "id": "cr-82",
+      "kind": "arithmetic",
+      "origin": "derived",
+      "corpus_text": "**12.5 MWh per site**",
+      "corpus_value": "12.5",
+      "unit": "MWh",
+      "card": "cellnex-2025",
+      "formula": "{cr-63} / {cr-64}",
+      "round": 1,
+      "page": "arithmetic on cr-63 and cr-64",
+      "verdict": "matches",
+      "note": "1,421,442 MWh over 113,801 sites gives 12.4905, printed as 12.5."
+    },
+    {
+      "id": "cr-83",
+      "kind": "arithmetic",
+      "origin": "derived",
+      "corpus_text": "**102.0 MWh per tower**",
+      "corpus_value": "102.0",
+      "unit": "MWh",
+      "card": "ihs-towers-sustainability-report-2025",
+      "formula": "{cr-66} / {cr-67}",
+      "round": 1,
+      "page": "arithmetic on cr-66 and cr-67",
+      "verdict": "matches",
+      "note": "3,833,903 MWh over 37,590 towers gives 101.994, printed as 102.0."
     }
   ]
 }

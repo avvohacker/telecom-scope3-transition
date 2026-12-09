@@ -31,9 +31,9 @@
       "row_label": "Fibre factor per kilometre, worked example",
       "kind": "illustrative",
       "origin": "invented",
-      "corpus_text": "1.5 tCO2e",
+      "corpus_text": "1.5 tCO2e per km",
       "corpus_value": "1.5",
-      "unit": "tCO2e",
+      "unit": "tCO2e per km",
       "verdict": "not verifiable",
       "reason": "an illustrative input: the chapter says the factors are invented for illustration",
       "page": "no source: an illustrative input"

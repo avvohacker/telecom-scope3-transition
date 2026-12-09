@@ -69,18 +69,33 @@ REFERENCE_RE = re.compile(r"\{([A-Za-z0-9._-]+)\}")
 # of these follows it, so years, section numbers and category labels are not
 # forced into the ledger.
 UNIT = r"kgCO2e|tCO2e|kWh|MWh|GWh|TWh|litres?|vehicle-kilometres?|tonne-kilometres?"
-PER = r"kWh|MWh|GWh|TWh|litre|vehicle-kilometre|tonne-kilometre"
+# The corpus writes a rate both ways: "kgCO2e per kilowatt-hour" in prose and
+# "kgCO2e/kWh", "kgCO2e/L", "kgCO2e/t-km", "tCO2e/t" in an example. A shortened
+# denominator must read as the same quantity, or the same figure counts twice,
+# once as a row the ledger has and once as a quantity it has not reached.
+PER = (r"kWh|MWh|GWh|TWh|tonne-kilometres?|tonne-km|t-km|tonnes?|t|litres?|litre|L|"
+       r"vehicle-kilometres?|passenger-km|euros?|EUR|km")
 TOKEN_RE = re.compile(
     r"(?P<num>\d[\d,]*(?:\.\d+)?)\s*(?P<unit>" + UNIT + r")"
-    r"(?:\s*(?:per|/)\s*(?P<per>" + PER + r"))?"
+    r"(?:\s*(?:per|/)\s*(?P<per>" + PER + r"))?(?![A-Za-z])"
 )
 SINGULAR = {
     "litres": "litre",
     "litre": "litre",
+    "l": "litre",
     "vehicle-kilometres": "vehicle-kilometre",
     "vehicle-kilometre": "vehicle-kilometre",
     "tonne-kilometres": "tonne-kilometre",
     "tonne-kilometre": "tonne-kilometre",
+    "tonne-km": "tonne-kilometre",
+    "t-km": "tonne-kilometre",
+    "tonnes": "tonne",
+    "tonne": "tonne",
+    "t": "tonne",
+    "km": "kilometre",
+    "kilometre": "kilometre",
+    "passenger-km": "passenger-kilometre",
+    "eur": "euro",
 }
 NS = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
 
@@ -105,10 +120,16 @@ def canonical_unit(unit, per=None):
     """Return a unit key such as `kgco2e per kwh`, singularised and lowercased."""
     if not unit:
         return None
-    head = SINGULAR.get(unit.lower(), unit.lower())
+    text = unit.strip().lower()
     if per:
-        return head + " per " + SINGULAR.get(per.lower(), per.lower())
-    return head
+        return SINGULAR.get(text, text) + " per " + SINGULAR.get(per.lower(), per.lower())
+    # A ledger row writes the whole rate in one string ("kgCO2e per km"), and the
+    # scanner writes it in two parts. Split the string so both reach one key, and
+    # so "km" and "kilometre" are the same denominator.
+    if " per " in text:
+        head, _, tail = text.partition(" per ")
+        return SINGULAR.get(head, head) + " per " + SINGULAR.get(tail, tail)
+    return SINGULAR.get(text, text)
 
 
 def scan_tokens(text):
@@ -750,6 +771,7 @@ def coverage_table(entries):
             "unverifiable": 0,
             "missing": 0,
             "unsourced_rows": 0,
+            "invented": 0,
             "ledger": entry.get("ledger_path"),
             "page": entry.get("page"),
             "reason": "",
@@ -766,12 +788,17 @@ def coverage_table(entries):
             row["verdict"] = "none"
             out.append(row)
             continue
+        def invented_row(item):
+            return item.get("origin") == "invented" or item.get("kind") == "illustrative"
+
         by_quantity = collections.defaultdict(set)
+        rows_by_quantity = collections.defaultdict(list)
         for item in ledger["rows"]:
             value = canonical_number(item.get("corpus_value"))
             unit = canonical_unit(item.get("unit"))
             if value is not None and unit:
                 by_quantity[(value, unit)].add(item.get("verdict"))
+                rows_by_quantity[(value, unit)].append(item)
         for key in tokens:
             verdicts = by_quantity.get(key, set())
             if verdicts & {"matches", "differs"}:
@@ -780,14 +807,18 @@ def coverage_table(entries):
                 row["unverifiable"] += 1
             else:
                 row["missing"] += 1
+            # A quantity stands on an example alone when every row that carries it
+            # is invented. That is the count the reader needs: how much of this
+            # document rests on figures we chose rather than figures we read.
+            holders = rows_by_quantity.get(key, [])
+            if holders and all(invented_row(item) for item in holders) \
+                    and not (verdicts & {"matches", "differs"}):
+                row["invented"] += 1
         row["unsourced_rows"] = sum(
             1 for item in ledger["rows"] if item.get("verdict") == "not verifiable")
         # Why a document is not covered, in a short phrase: a figure the ledger
         # has not reached, a source that could not be opened, or a figure the
         # chapter invents. The last two are different problems for the reader.
-        def invented_row(item):
-            return item.get("origin") == "invented" or item.get("kind") == "illustrative"
-
         invented = sum(1 for item in ledger["rows"] if invented_row(item))
         unread = sum(1 for item in ledger["rows"]
                      if item.get("verdict") == "not verifiable" and not invented_row(item))
@@ -816,6 +847,7 @@ def render_coverage(rows):
     quantities = sum(row["quantities"] for row in rows)
     verified = sum(row["verified"] for row in rows)
     unverifiable = sum(row["unverifiable"] for row in rows)
+    invented_quantities = sum(row["invented"] for row in rows)
 
     def e(text):
         return html.escape("" if text is None else str(text))
@@ -836,9 +868,11 @@ def render_coverage(rows):
             "          <td>%s</td>\n"
             "          <td>%s</td>\n"
             "          <td>%s</td>\n"
+            "          <td>%s</td>\n"
             "        </tr>" % (
                 e(row["verdict"]), name, row["quantities"], row["verified"],
                 str(row["unverifiable"]) if row["ledger"] else "&mdash;",
+                str(row["invented"]) if row["ledger"] else "&mdash;",
                 e(row.get("reason")) if row.get("reason") else "&mdash;", e(row["verdict"])))
 
     return (
@@ -879,7 +913,7 @@ def render_coverage(rows):
         "\n"
         "    <section>\n"
         "      <h2>Result</h2>\n"
-        "      <p>%d documents, %d with a ledger: %d covered, %d partial, %d with no ledger, %d with no unit-bearing quantity. Across the corpus the scanner finds %d unit-bearing quantities, %d of them checked and %d with no source that settles them.</p>\n"
+        "      <p>%d documents, %d with a ledger: %d covered, %d partial, %d with no ledger, %d with no unit-bearing quantity. Across the corpus the scanner finds %d unit-bearing quantities, %d of them checked, %d with no source that settles them, and %d that stand on an example of our own and on nothing else.</p>\n"
         "      <p class=\"small\">A chapter is <code>covered</code> only when every quantity in it is checked and its ledger holds no unsourced row. An invented figure keeps a chapter at <code>partial</code> even when every other number matches, because an example is not evidence. The reason column says what keeps a document short: <code>invented factors</code> is a worked example of our own, <code>unread source</code> is a document no one could open, <code>no row</code> is a figure the ledger has not reached, and <code>mixed</code> is more than one of the three.</p>\n"
         "    </section>\n"
         "\n"
@@ -893,6 +927,7 @@ def render_coverage(rows):
         "              <th scope=\"col\">Quantities</th>\n"
         "              <th scope=\"col\">Checked</th>\n"
         "              <th scope=\"col\">No source</th>\n"
+        "              <th scope=\"col\">Invented</th>\n"
         "              <th scope=\"col\">Reason</th>\n"
         "              <th scope=\"col\">Verdict</th>\n"
         "            </tr>\n"
@@ -920,7 +955,7 @@ def render_coverage(rows):
     ) % (
         len(rows), with_ledger, counts.get("covered", 0), counts.get("partial", 0),
         counts.get("none", 0), counts.get("no figures", 0), quantities, verified,
-        unverifiable, "\n".join(table))
+        unverifiable, invented_quantities, "\n".join(table))
 
 
 # --------------------------------------------------------------------------

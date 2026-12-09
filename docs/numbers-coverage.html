@@ -35,7 +35,7 @@
 
     <section>
       <h2>Result</h2>
-      <p>29 documents, 17 with a ledger: 0 covered, 17 partial, 0 with no ledger, 12 with no unit-bearing quantity. Across the corpus the scanner finds 289 unit-bearing quantities, 165 of them checked and 111 with no source that settles them.</p>
+      <p>29 documents, 17 with a ledger: 0 covered, 17 partial, 0 with no ledger, 12 with no unit-bearing quantity. Across the corpus the scanner finds 288 unit-bearing quantities, 170 of them checked, 117 with no source that settles them, and 72 that stand on an example of our own and on nothing else.</p>
       <p class="small">A chapter is <code>covered</code> only when every quantity in it is checked and its ledger holds no unsourced row. An invented figure keeps a chapter at <code>partial</code> even when every other number matches, because an example is not evidence. The reason column says what keeps a document short: <code>invented factors</code> is a worked example of our own, <code>unread source</code> is a document no one could open, <code>no row</code> is a figure the ledger has not reached, and <code>mixed</code> is more than one of the three.</p>
     </section>
 
@@ -49,6 +49,7 @@
               <th scope="col">Quantities</th>
               <th scope="col">Checked</th>
               <th scope="col">No source</th>
+              <th scope="col">Invented</th>
               <th scope="col">Reason</th>
               <th scope="col">Verdict</th>
             </tr>
@@ -60,12 +61,14 @@
           <td>0</td>
           <td>&mdash;</td>
           <td>&mdash;</td>
+          <td>&mdash;</td>
           <td>no figures</td>
         </tr>
         <tr data-verdict="no figures">
           <td><code>corpus/01-scopes-boundaries-consolidation.md</code></td>
           <td>0</td>
           <td>0</td>
+          <td>&mdash;</td>
           <td>&mdash;</td>
           <td>&mdash;</td>
           <td>no figures</td>
@@ -76,12 +79,14 @@
           <td>0</td>
           <td>&mdash;</td>
           <td>&mdash;</td>
+          <td>&mdash;</td>
           <td>no figures</td>
         </tr>
         <tr data-verdict="no figures">
           <td><code>corpus/03-data-quality-uncertainty.md</code></td>
           <td>0</td>
           <td>0</td>
+          <td>&mdash;</td>
           <td>&mdash;</td>
           <td>&mdash;</td>
           <td>no figures</td>
@@ -91,6 +96,7 @@
           <td>18</td>
           <td>17</td>
           <td>1</td>
+          <td>1</td>
           <td>invented factors</td>
           <td>partial</td>
         </tr>
@@ -98,8 +104,9 @@
           <td><a href="numbers-cat1.html"><code>corpus/05-cat1-purchased-goods-services.md</code></a></td>
           <td>7</td>
           <td>5</td>
-          <td>1</td>
-          <td>mixed</td>
+          <td>2</td>
+          <td>2</td>
+          <td>invented factors</td>
           <td>partial</td>
         </tr>
         <tr data-verdict="partial">
@@ -107,15 +114,17 @@
           <td>7</td>
           <td>4</td>
           <td>3</td>
+          <td>3</td>
           <td>invented factors</td>
           <td>partial</td>
         </tr>
         <tr data-verdict="partial">
           <td><a href="numbers-cat3.html"><code>corpus/07-cat3-fuel-energy-related.md</code></a></td>
           <td>10</td>
-          <td>7</td>
+          <td>8</td>
           <td>2</td>
-          <td>mixed</td>
+          <td>2</td>
+          <td>invented factors</td>
           <td>partial</td>
         </tr>
         <tr data-verdict="no figures">
@@ -124,11 +133,13 @@
           <td>0</td>
           <td>&mdash;</td>
           <td>&mdash;</td>
+          <td>&mdash;</td>
           <td>no figures</td>
         </tr>
         <tr data-verdict="partial">
           <td><a href="numbers-dn09.html"><code>corpus/09-downstream-non-use.md</code></a></td>
           <td>2</td>
+          <td>1</td>
           <td>1</td>
           <td>1</td>
           <td>invented factors</td>
@@ -139,12 +150,14 @@
           <td>7</td>
           <td>5</td>
           <td>2</td>
+          <td>1</td>
           <td>mixed</td>
           <td>partial</td>
         </tr>
         <tr data-verdict="partial">
           <td><a href="numbers-in11.html"><code>corpus/11-cat15-investments.md</code></a></td>
           <td>2</td>
+          <td>1</td>
           <td>1</td>
           <td>1</td>
           <td>invented factors</td>
@@ -155,12 +168,14 @@
           <td>4</td>
           <td>3</td>
           <td>1</td>
+          <td>1</td>
           <td>mixed</td>
           <td>partial</td>
         </tr>
         <tr data-verdict="partial">
           <td><a href="numbers-renewables.html"><code>corpus/13-renewables-self-generation.md</code></a></td>
           <td>12</td>
+          <td>6</td>
           <td>6</td>
           <td>6</td>
           <td>invented factors</td>
@@ -172,12 +187,14 @@
           <td>0</td>
           <td>&mdash;</td>
           <td>&mdash;</td>
+          <td>&mdash;</td>
           <td>no figures</td>
         </tr>
         <tr data-verdict="no figures">
           <td><code>corpus/15-supplier-engagement.md</code></td>
           <td>0</td>
           <td>0</td>
+          <td>&mdash;</td>
           <td>&mdash;</td>
           <td>&mdash;</td>
           <td>no figures</td>
@@ -188,12 +205,14 @@
           <td>0</td>
           <td>&mdash;</td>
           <td>&mdash;</td>
+          <td>&mdash;</td>
           <td>no figures</td>
         </tr>
         <tr data-verdict="no figures">
           <td><code>corpus/17-transition-plan-frameworks.md</code></td>
           <td>0</td>
           <td>0</td>
+          <td>&mdash;</td>
           <td>&mdash;</td>
           <td>&mdash;</td>
           <td>no figures</td>
@@ -204,6 +223,7 @@
           <td>0</td>
           <td>&mdash;</td>
           <td>&mdash;</td>
+          <td>&mdash;</td>
           <td>no figures</td>
         </tr>
         <tr data-verdict="no figures">
@@ -212,19 +232,22 @@
           <td>0</td>
           <td>&mdash;</td>
           <td>&mdash;</td>
+          <td>&mdash;</td>
           <td>no figures</td>
         </tr>
         <tr data-verdict="partial">
           <td><a href="numbers-recipes.html"><code>corpus/20-calculation-recipes.md</code></a></td>
           <td>60</td>
-          <td>41</td>
-          <td>8</td>
+          <td>45</td>
+          <td>14</td>
+          <td>14</td>
           <td>mixed</td>
           <td>partial</td>
         </tr>
         <tr data-verdict="partial">
           <td><a href="numbers-en21.html"><code>corpus/21-enablement-avoided-emissions.md</code></a></td>
           <td>4</td>
+          <td>2</td>
           <td>2</td>
           <td>2</td>
           <td>invented factors</td>
@@ -235,6 +258,7 @@
           <td>2</td>
           <td>1</td>
           <td>1</td>
+          <td>1</td>
           <td>invented factors</td>
           <td>partial</td>
         </tr>
@@ -242,6 +266,7 @@
           <td><a href="numbers-e1-1.html"><code>corpus/23-esrs-e1-1-transition-plan.md</code></a></td>
           <td>23</td>
           <td>8</td>
+          <td>15</td>
           <td>15</td>
           <td>invented factors</td>
           <td>partial</td>
@@ -251,6 +276,7 @@
           <td>19</td>
           <td>14</td>
           <td>5</td>
+          <td>5</td>
           <td>invented factors</td>
           <td>partial</td>
         </tr>
@@ -259,14 +285,16 @@
           <td>2</td>
           <td>0</td>
           <td>2</td>
+          <td>0</td>
           <td>unread source</td>
           <td>partial</td>
         </tr>
         <tr data-verdict="partial">
           <td><a href="numbers-company-cards.html"><code>corpus/reference/company-data-cards.md</code></a></td>
-          <td>64</td>
+          <td>63</td>
           <td>24</td>
-          <td>40</td>
+          <td>39</td>
+          <td>0</td>
           <td>unread source</td>
           <td>partial</td>
         </tr>
@@ -276,6 +304,7 @@
           <td>0</td>
           <td>&mdash;</td>
           <td>&mdash;</td>
+          <td>&mdash;</td>
           <td>no figures</td>
         </tr>
         <tr data-verdict="partial">
@@ -283,6 +312,7 @@
           <td>46</td>
           <td>26</td>
           <td>20</td>
+          <td>17</td>
           <td>mixed</td>
           <td>partial</td>
         </tr>

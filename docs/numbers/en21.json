@@ -19,9 +19,9 @@
       "row_label": "Car factor, teleworking example",
       "kind": "illustrative",
       "origin": "invented",
-      "corpus_text": "0.17 kgCO2e",
+      "corpus_text": "0.17 kgCO2e/km",
       "corpus_value": "0.17",
-      "unit": "kgCO2e",
+      "unit": "kgCO2e per km",
       "verdict": "not verifiable",
       "reason": "an illustrative input: the chapter says the numbers are invented",
       "page": "no source: an illustrative input"
