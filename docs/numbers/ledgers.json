@@ -61,6 +61,21 @@
       "chapter": "corpus/12-network-energy-efficiency.md",
       "ledger": "docs/numbers/net12.json",
       "page": "docs/numbers-net12.html"
+    },
+    {
+      "chapter": "corpus/21-enablement-avoided-emissions.md",
+      "ledger": "docs/numbers/en21.json",
+      "page": "docs/numbers-en21.html"
+    },
+    {
+      "chapter": "corpus/09-downstream-non-use.md",
+      "ledger": "docs/numbers/dn09.json",
+      "page": "docs/numbers-dn09.html"
+    },
+    {
+      "chapter": "corpus/11-cat15-investments.md",
+      "ledger": "docs/numbers/in11.json",
+      "page": "docs/numbers-in11.html"
     }
   ]
 }

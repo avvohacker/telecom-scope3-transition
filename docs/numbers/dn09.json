@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "chapter": "corpus/09-downstream-non-use.md",
+  "chapter_key": "S3-TEL-09",
+  "chapter_title": "Scope 3 downstream emissions outside product use",
+  "checked_on": "2026-12-09",
+  "require_page_line": true,
+  "page": {
+    "kicker": "Numbers - Downstream non-use",
+    "title": "Downstream non-use: every number, autonomous or derived - Scope 3 in Telecommunications",
+    "heading": "Every number of the downstream non-use chapter, with its locator",
+    "lede": "Two numbers, both from the e-waste example: the treatment factor is invented, and the 170 tCO2e follows from it and from the mass of material.",
+    "context": "against the arithmetic of the worked example, which the chapter labels illustrative",
+    "note": "The chapter prints no sourced figure: it says the factor is illustrative. The mass of material is a chapter quantity too, and the formula names it."
+  },
+  "rows": [
+    {
+      "id": "dn-01",
+      "row_label": "Treatment factor for e-waste",
+      "kind": "illustrative",
+      "origin": "invented",
+      "corpus_text": "0.5 tCO2e",
+      "corpus_value": "0.5",
+      "unit": "tCO2e",
+      "verdict": "not verifiable",
+      "reason": "an illustrative input: the chapter says the factor is illustrative",
+      "page": "no source: an illustrative input"
+    },
+    {
+      "id": "dn-02",
+      "row_label": "Mass of material from the returned devices",
+      "kind": "illustrative",
+      "origin": "invented",
+      "corpus_text": "340 t x 0.5",
+      "corpus_value": "340",
+      "unit": "tonnes",
+      "verdict": "not verifiable",
+      "reason": "an illustrative input: the chapter says the numbers are invented",
+      "page": "no source: an illustrative input"
+    },
+    {
+      "id": "dn-03",
+      "row_label": "Treatment emissions, worked example",
+      "kind": "arithmetic",
+      "origin": "derived",
+      "corpus_text": "170 tCO2e",
+      "corpus_value": "170",
+      "unit": "tCO2e",
+      "formula": "{dn-02} * {dn-01}",
+      "verdict": "matches",
+      "page": "arithmetic of the example"
+    }
+  ]
+}

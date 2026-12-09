@@ -36,6 +36,9 @@ COMMITTED = [
     ("docs/numbers/cat2.json", "docs/numbers-cat2.html"),
     ("docs/numbers/cat11.json", "docs/numbers-cat11.html"),
     ("docs/numbers/net12.json", "docs/numbers-net12.html"),
+    ("docs/numbers/en21.json", "docs/numbers-en21.html"),
+    ("docs/numbers/dn09.json", "docs/numbers-dn09.html"),
+    ("docs/numbers/in11.json", "docs/numbers-in11.html"),
 ]
 
 # A chapter with one source value, from which a second number is derived.
