@@ -2,9 +2,30 @@
   "schema_version": "1.0",
   "note": "One entry per chapter that has a number ledger. The coverage table reads this file, so a chapter that is missing here shows no ledger at all.",
   "ledgers": [
-    {"chapter": "corpus/04-emission-factors.md", "ledger": "docs/numbers/emission-factors.json", "page": "docs/numbers.html"},
-    {"chapter": "corpus/20-calculation-recipes.md", "ledger": "docs/numbers/calculation-recipes.json", "page": "docs/numbers-recipes.html"},
-    {"chapter": "corpus/23-esrs-e1-1-transition-plan.md", "ledger": "docs/numbers/esrs-e1-1.json", "page": "docs/numbers-e1-1.html"},
-    {"chapter": "corpus/24-data-centres-ai-demand.md", "ledger": "docs/numbers/data-centres.json", "page": "docs/numbers-data-centres.html"}
+    {
+      "chapter": "corpus/04-emission-factors.md",
+      "ledger": "docs/numbers/emission-factors.json",
+      "page": "docs/numbers.html"
+    },
+    {
+      "chapter": "corpus/13-renewables-self-generation.md",
+      "ledger": "docs/numbers/renewables.json",
+      "page": "docs/numbers-renewables.html"
+    },
+    {
+      "chapter": "corpus/20-calculation-recipes.md",
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "page": "docs/numbers-recipes.html"
+    },
+    {
+      "chapter": "corpus/23-esrs-e1-1-transition-plan.md",
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "page": "docs/numbers-e1-1.html"
+    },
+    {
+      "chapter": "corpus/24-data-centres-ai-demand.md",
+      "ledger": "docs/numbers/data-centres.json",
+      "page": "docs/numbers-data-centres.html"
+    }
   ]
 }

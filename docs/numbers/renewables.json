@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "chapter": "corpus/13-renewables-self-generation.md",
+  "chapter_key": "S3-TEL-13",
+  "chapter_title": "Renewables and self-generation: accounting for electricity",
+  "checked_on": "2026-12-09",
+  "evidence": "docs/numbers/renewables.evidence.json",
+  "page": {
+    "kicker": "Numbers · Renewables",
+    "title": "Renewables and self-generation: every number, autonomous or derived · Scope 3 in Telecommunications",
+    "heading": "Every number of the renewables chapter, autonomous or derived",
+    "lede": "One figure is read in a published report: the 54 TWh that operators bought from renewables in 2023. The rest is the chapter's worked example, invented on purpose, and its results are rebuilt by formula from the inputs.",
+    "context": "against page 33 of the GSMA Mobile Net Zero 2025 report, held by card <code>gsma-mnz-2025</code> with SHA-256 <code>4dc1fa012ed6169c029f1bd8056f1324a970f5a01c1c90a1024c9cb820bd766b</code>",
+    "note": "The worked example is labelled invented by the chapter itself, so its six inputs are recorded as invented and its five results as derived. The 1 MWh in the instruments table is a definition of a certificate, not a measurement."
+  },
+  "rows": [
+    {
+      "id": "rn-01",
+      "kind": "source",
+      "origin": "autonomous",
+      "corpus_text": "purchased 37% of their electricity from renewables, or 54 TWh",
+      "corpus_value": "54",
+      "unit": "TWh",
+      "card": "gsma-mnz-2025",
+      "evidence": "gsma-33",
+      "pdf_page": 33,
+      "quoted_line": "Operators collectively purchased 54 TWh of renewable electricity in 2023,",
+      "page": "PDF page 33, figure on renewable purchases in 2023",
+      "source_value": "54",
+      "verdict": "matches"
+    },
+    {
+      "id": "rn-02",
+      "kind": "illustrative",
+      "origin": "invented",
+      "corpus_text": "| Tradable attribute representing 1 MWh |",
+      "corpus_value": "1",
+      "unit": "MWh",
+      "page": "no source: an illustrative worked example",
+      "verdict": "not verifiable",
+      "reason": "an illustrative input: the chapter says the worked example uses invented numbers, so no source holds it; a definition: one certificate represents one megawatt-hour of generation, so no source states it as a figure"
+    },
+    {
+      "id": "rn-03",
+      "kind": "illustrative",
+      "origin": "invented",
+      "corpus_text": "A site consumes 10,000 MWh.",
+      "corpus_value": "10000",
+      "unit": "MWh",
+      "page": "no source: an illustrative worked example",
+      "verdict": "not verifiable",
+      "reason": "an illustrative input: the chapter says the worked example uses invented numbers, so no source holds it"
+    },
+    {
+      "id": "rn-04",
+      "kind": "illustrative",
+      "origin": "invented",
+      "corpus_text": "The grid factor is 0.40 kgCO2e/kWh.",
+      "corpus_value": "0.4",
+      "unit": "kgCO2e per kWh",
+      "page": "no source: an illustrative worked example",
+      "verdict": "not verifiable",
+      "reason": "an illustrative input: the chapter says the worked example uses invented numbers, so no source holds it"
+    },
+    {
+      "id": "rn-05",
+      "kind": "illustrative",
+      "origin": "invented",
+      "corpus_text": "A PPA covers 6,000 MWh",
+      "corpus_value": "6000",
+      "unit": "MWh",
+      "page": "no source: an illustrative worked example",
+      "verdict": "not verifiable",
+      "reason": "an illustrative input: the chapter says the worked example uses invented numbers, so no source holds it"
+    },
+    {
+      "id": "rn-06",
+      "kind": "illustrative",
+      "origin": "invented",
+      "corpus_text": "the residual mix is 0.55 kgCO2e/kWh",
+      "corpus_value": "0.55",
+      "unit": "kgCO2e per kWh",
+      "page": "no source: an illustrative worked example",
+      "verdict": "not verifiable",
+      "reason": "an illustrative input: the chapter says the worked example uses invented numbers, so no source holds it"
+    },
+    {
+      "id": "rn-07",
+      "kind": "illustrative",
+      "origin": "invented",
+      "corpus_text": "for the remaining 4,000 MWh",
+      "corpus_value": "4000",
+      "unit": "MWh",
+      "page": "no source: an illustrative worked example",
+      "verdict": "not verifiable",
+      "reason": "an illustrative input: the chapter says the worked example uses invented numbers, so no source holds it"
+    },
+    {
+      "id": "rn-08",
+      "kind": "arithmetic",
+      "origin": "derived",
+      "corpus_text": "Location-based = 10,000,000 kWh x 0.40",
+      "corpus_value": "10000000",
+      "unit": "kWh",
+      "formula": "{rn-03} * 1000",
+      "page": "arithmetic of the worked example",
+      "verdict": "matches"
+    },
+    {
+      "id": "rn-09",
+      "kind": "arithmetic",
+      "origin": "derived",
+      "corpus_text": "= 4,000,000 kgCO2e",
+      "corpus_value": "4000000",
+      "unit": "kgCO2e",
+      "formula": "{rn-08} * {rn-04}",
+      "page": "arithmetic of the worked example",
+      "verdict": "matches"
+    },
+    {
+      "id": "rn-10",
+      "kind": "arithmetic",
+      "origin": "derived",
+      "corpus_text": "= 4,000 tCO2e",
+      "corpus_value": "4000",
+      "unit": "tCO2e",
+      "formula": "{rn-09} / 1000",
+      "page": "arithmetic of the worked example",
+      "verdict": "matches"
+    },
+    {
+      "id": "rn-11",
+      "kind": "arithmetic",
+      "origin": "derived",
+      "corpus_text": "= 2,200,000 kgCO2e",
+      "corpus_value": "2200000",
+      "unit": "kgCO2e",
+      "formula": "{rn-09} * {rn-06}",
+      "page": "arithmetic of the worked example",
+      "verdict": "matches"
+    },
+    {
+      "id": "rn-12",
+      "kind": "arithmetic",
+      "origin": "derived",
+      "corpus_text": "= 2,200 tCO2e",
+      "corpus_value": "2200",
+      "unit": "tCO2e",
+      "formula": "{rn-11} / 1000",
+      "page": "arithmetic of the worked example",
+      "verdict": "matches"
+    }
+  ]
+}

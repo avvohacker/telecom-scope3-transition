@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "extracted_on": "2026-12-09",
+  "extracted_with": "pypdfium2, text layer of the PDF; the printed line and two lines either side",
+  "entries": {
+    "gsma-33": {
+      "file": ".verify/sources/gsma-2025.pdf",
+      "sha256": "4dc1fa012ed6169c029f1bd8056f1324a970f5a01c1c90a1024c9cb820bd766b",
+      "page": 33,
+      "quoted_line": "Operators collectively purchased 54 TWh of renewable electricity in 2023,",
+      "text": "33\nFigure 13 Purchased renewable electricity in CDP disclosures\nOperators collectively purchased 54 TWh of renewable electricity in 2023,\nmore than doubling their purchases from 2019\nNote: Analysis based on disclosures of 78 operators to the CDP."
+    }
+  }
+}

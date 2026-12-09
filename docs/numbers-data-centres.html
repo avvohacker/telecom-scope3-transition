@@ -35,8 +35,8 @@
 
     <section>
       <h2>Result for this chapter</h2>
-      <p>Checked on 2026-12-09 against the text layer of <em>Energy and AI</em> (IEA, 2025), page 63, held by card <code>iea-energy-ai</code> with SHA-256 <code>3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4</code>. 27 rows: 14 match the source, 0 differ, 13 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.</p>
-      <p class="small">The 2026 update of the IEA report, which carries the 485 TWh figure for 2025, is served behind a Cloudflare interstitial that answers a scripted client with HTTP 403, as its card records; that row says so rather than guessing the page. The worked example is labelled illustrative in the chapter, so its inputs are recorded as invented and its results as derived.</p>
+      <p>Checked on 2026-12-09 against the text layer of <em>Energy and AI</em> (IEA, 2025), page 63, held by card <code>iea-energy-ai</code> with SHA-256 <code>3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4</code>. 27 rows: 15 match the source, 0 differ, 12 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.</p>
+      <p class="small">The 2026 update of the IEA report is served at iea.org/files only through a browser session; on 2026-12-09 the same file was taken from the IEA storage host, which carries the same GUID, and its hash matches the card. The 485 TWh is read on page 10 of that file. The worked example is labelled illustrative in the chapter, so its inputs are recorded as invented and its results as derived.</p>
     </section>
 
     <section>
@@ -73,14 +73,14 @@
           <td>matches</td>
           <td></td>
         </tr>
-        <tr data-verdict="not verifiable">
+        <tr data-verdict="matches">
           <td><code>485</code></td>
           <td>TWh</td>
-          <td><span class="small">not stated</span></td>
-          <td>executive summary of the 2026 update<br><span class="small"></span></td>
+          <td><code>485</code></td>
+          <td>PDF page 10, executive summary of the 2026 update<br><span class="small">&ldquo;consumption from data centres roughly doubling from 485 TWh in 2025 to 950 TWh in 2030,&rdquo;</span></td>
           <td><a href="sources.html">iea-key-ai-2026</a></td>
-          <td>not verifiable</td>
-          <td>The card records 485 TWh and its locator, but the file sits behind a Cloudflare interstitial that answers a scripted client with HTTP 403, as the card states, so the printed page could not be read in this run.</td>
+          <td>matches</td>
+          <td></td>
         </tr>
         <tr data-verdict="not verifiable">
           <td><code>10000</code></td>
@@ -306,7 +306,6 @@
     <section>
       <h2>What does not match</h2>
       <ul>
-        <li><strong>Not verifiable</strong> — <code>485</code> TWh: The card records 485 TWh and its locator, but the file sits behind a Cloudflare interstitial that answers a scripted client with HTTP 403, as the card states, so the printed page could not be read in this run.</li>
         <li><strong>Not verifiable</strong> — <code>10000</code> MWh: an illustrative input: the chapter says the worked example uses round, explicitly illustrative numbers, so no source holds it</li>
         <li><strong>Not verifiable</strong> — <code>1.4</code> ratio: an illustrative input: the chapter says the worked example uses round, explicitly illustrative numbers, so no source holds it; the power usage effectiveness is a ratio, not a quantity with a unit</li>
         <li><strong>Not verifiable</strong> — <code>0.3</code> tCO2e per MWh: an illustrative input: the chapter says the worked example uses round, explicitly illustrative numbers, so no source holds it; the grid factor is a round figure for an unnamed grid, and the chapter calls it illustrative</li>

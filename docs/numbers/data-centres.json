@@ -11,7 +11,7 @@
     "heading": "Every number of the data-centre chapter, autonomous or derived",
     "lede": "The three market figures come from an agency report and are read on its page. The worked example is invented, and its results are rebuilt from the inputs by formula. Each row says which kind it is, and the checker recalculates every derived number from the rows its formula names.",
     "context": "against the text layer of <em>Energy and AI</em> (IEA, 2025), page 63, held by card <code>iea-energy-ai</code> with SHA-256 <code>3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4</code>",
-    "note": "The 2026 update of the IEA report, which carries the 485 TWh figure for 2025, is served behind a Cloudflare interstitial that answers a scripted client with HTTP 403, as its card records; that row says so rather than guessing the page. The worked example is labelled illustrative in the chapter, so its inputs are recorded as invented and its results as derived."
+    "note": "The 2026 update of the IEA report is served at iea.org/files only through a browser session; on 2026-12-09 the same file was taken from the IEA storage host, which carries the same GUID, and its hash matches the card. The 485 TWh is read on page 10 of that file. The worked example is labelled illustrative in the chapter, so its inputs are recorded as invented and its results as derived."
   },
   "rows": [
     {
@@ -52,9 +52,12 @@
       "corpus_value": "485",
       "unit": "TWh",
       "card": "iea-key-ai-2026",
-      "page": "executive summary of the 2026 update",
-      "verdict": "not verifiable",
-      "reason": "The card records 485 TWh and its locator, but the file sits behind a Cloudflare interstitial that answers a scripted client with HTTP 403, as the card states, so the printed page could not be read in this run."
+      "page": "PDF page 10, executive summary of the 2026 update",
+      "verdict": "matches",
+      "evidence": "iea-10-485",
+      "pdf_page": 10,
+      "quoted_line": "consumption from data centres roughly doubling from 485 TWh in 2025 to 950 TWh in 2030,",
+      "source_value": "485"
     },
     {
       "id": "dc-04",

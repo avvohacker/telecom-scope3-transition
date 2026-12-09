@@ -28,7 +28,7 @@ corpus_keys: [IEA-KEY-AI-2026]
 
 **Accessed.** 2026-12-07.
 
-**File.** `KeyQuestionsonEnergyandAI.pdf`, 6,135,548 bytes, 138 pages, SHA-256 `a3a47f07b35420e74b243878f631192b04788110db3c75275feb0fbdee7f4858`. Served from `iea.org` behind Cloudflare, which answers a scripted client with an HTTP 403 interstitial ("Just a moment..."); taken in a browser session on 2026-12-09 and hashed there.
+**File.** `KeyQuestionsonEnergyandAI.pdf`, 6,135,548 bytes, 138 pages, SHA-256 `a3a47f07b35420e74b243878f631192b04788110db3c75275feb0fbdee7f4858`. Served from `iea.org` behind Cloudflare, which answers a scripted client with an HTTP 403 interstitial ("Just a moment..."); taken in a browser session on 2026-12-09 and hashed there. On 2026-12-09 the same file was fetched again without a browser, from the IEA storage host at <https://iea.blob.core.windows.net/assets/3179f7f8-01f6-4dd6-bffa-c9f7b73f1dc9/KeyQuestionsonEnergyandAI.pdf>, which carries the same identifier as the address the report page links: HTTP 200, 6,135,548 bytes, 138 pages, SHA-256 `a3a47f07b35420e74b243878f631192b04788110db3c75275feb0fbdee7f4858`, identical to the hash above. The figure 485 TWh is printed on page 10 of that file and was read there. Only the `iea.org/files` address refuses a scripted client.
 
 **What the hash covers.** The recorded hash and byte count prove that the address serves this file. They do not prove the figures, which were read in the browser session and are quoted below with their locator.
 
