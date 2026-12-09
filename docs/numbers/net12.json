@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "chapter": "corpus/12-network-energy-efficiency.md",
+  "chapter_key": "S3-TEL-12",
+  "chapter_title": "Network energy efficiency",
+  "checked_on": "2026-12-09",
+  "require_page_line": true,
+  "page": {
+    "kicker": "Numbers - Network efficiency",
+    "title": "Network energy efficiency: every number, autonomous or derived - Scope 3 in Telecommunications",
+    "heading": "Every number of the network-efficiency chapter, with its locator",
+    "lede": "One figure is read on a page: the 300 TWh that operators consumed in 2024. The rest is the worked example, invented on purpose, and its two results are rebuilt from the inputs.",
+    "context": "against page 5 of the GSMA Mobile Net Zero 2026 report, held by card <code>gsma-mnz-2026</code>",
+    "note": "The 0.13 kWh per GB appears twice: once as a GSMA Intelligence benchmark, which has no readable copy in this workspace, and once as the result of the worked example, which the tool rebuilds. The two rows keep the two claims apart, and the benchmark row stays unsourced."
+  },
+  "rows": [
+    {
+      "id": "c12-01",
+      "row_label": "Mobile operator electricity use, 2024",
+      "kind": "source",
+      "origin": "autonomous",
+      "corpus_text": "300 TWh",
+      "corpus_value": "300",
+      "unit": "TWh",
+      "card": "gsma-mnz-2026",
+      "evidence": "g26-5",
+      "pdf_page": 5,
+      "quoted_line": "Operators consumed around 300 TWh of electricity",
+      "source_value": "300",
+      "verdict": "matches",
+      "page": "PDF page 5, Executive summary",
+      "page_line": 56
+    },
+    {
+      "id": "c12-02",
+      "row_label": "Network electricity use, worked example",
+      "kind": "illustrative",
+      "origin": "invented",
+      "corpus_text": "260 GWh",
+      "corpus_value": "260",
+      "unit": "GWh",
+      "verdict": "not verifiable",
+      "reason": "an illustrative input: the chapter labels the worked example illustrative",
+      "page": "no source: an illustrative input"
+    },
+    {
+      "id": "c12-03",
+      "row_label": "Network electricity use in kilowatt-hours",
+      "kind": "arithmetic",
+      "origin": "derived",
+      "corpus_text": "260,000,000 kWh",
+      "corpus_value": "260000000",
+      "unit": "kWh",
+      "formula": "{c12-02} * 1000000",
+      "verdict": "matches",
+      "page": "arithmetic of the example",
+      "note": "One gigawatt-hour is one million kilowatt-hours."
+    },
+    {
+      "id": "c12-04",
+      "row_label": "Energy per gigabyte",
+      "kind": "arithmetic",
+      "origin": "derived",
+      "corpus_text": "0.13 kWh",
+      "corpus_value": "0.13",
+      "unit": "kWh",
+      "formula": "{c12-03} / 2000000000",
+      "verdict": "matches",
+      "page": "arithmetic of the example",
+      "note": "2,000 PB is 2,000,000,000 GB; the denominator is carried in the formula.",
+      "round": 2
+    },
+    {
+      "id": "c12-05",
+      "row_label": "GSMA Intelligence benchmark, energy per gigabyte",
+      "kind": "source",
+      "origin": "autonomous",
+      "corpus_text": "0.13 kWh",
+      "corpus_value": "0.13",
+      "unit": "kWh",
+      "card": "gsmai-going-green-4e-2025",
+      "verdict": "not verifiable",
+      "reason": "the benchmark comes from a public excerpt of page 11 of the GSMA Intelligence report; the report is not on disk and the excerpt carries no readable page",
+      "page": "cited: gsmai-going-green-4e-2025; the file was not read"
+    }
+  ],
+  "evidence": "docs/numbers/net12.evidence.json"
+}

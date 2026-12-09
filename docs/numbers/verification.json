@@ -42,7 +42,8 @@
       "source_value": "0.14395",
       "verdict": "differs",
       "note": "The workbook prints no consumed-electricity factor: it prints 0.13096 on the UK electricity worksheet (E25) and 0.01299 on the transmission-and-distribution worksheet (E22), and their sum is 0.14395, one unit in the fifth decimal below the register's 0.14396.",
-      "card": "desnz-2026"
+      "card": "desnz-2026",
+      "chain": "UK electricity!E25 = 0.13096 plus Transmission and distribution!E22 = 0.01299 gives 0.14395, and no cell of the 2026 workbook holds 0.14396 or sums to it, so the gap of one unit in the fifth decimal is not a rounding of these two cells: it needs a third component or another edition of the workbook."
     },
     {
       "id": "vr-03",
@@ -157,7 +158,8 @@
       "source_value": "0.17265",
       "verdict": "differs",
       "note": "The 2026 workbook gives 0.17265 kgCO2e per vehicle-kilometre on the Passenger vehicles worksheet at D54; 0.16591 is the value the register corrects, and no cell of the 2026 workbook holds it.",
-      "card": "desnz-2026"
+      "card": "desnz-2026",
+      "chain": "Passenger vehicles!D54 = 0.17265 is the Diesel column and Passenger vehicles!X54 = 0.16591 is the Unknown-fuel column of the same average-car row, so the gap is two different columns of one workbook, not a rounding and not a different vintage."
     },
     {
       "id": "vr-10",

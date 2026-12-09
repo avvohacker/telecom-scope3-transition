@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  Network energy efficiency: every number, autonomous or derived - Scope 3 in Telecommunications
+  <meta name="description" content="Each number of the emission-factors chapter, the value in the source document, the worksheet or page where it sits, and the card that holds the file.">
+  <link rel="canonical" href="https://avvohacker.github.io/telecom-scope3-transition/numbers.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Number check · Emission factors">
+  <meta property="og:url" content="https://avvohacker.github.io/telecom-scope3-transition/numbers.html">
+  <link rel="stylesheet" href="assets/style.css?v=20261204b">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Scope 3 in Telecommunications</a>
+    <nav>
+      <a href="findings.html">Findings</a>
+      <a href="verification.html">Verification</a>
+      <a href="estimates.html">Estimates</a>
+      <a href="method.html">Method</a>
+      <a href="corpus.html">Corpus</a>
+      <a href="sources.html">Sources</a>
+      <a href="data.html">Data</a>
+      <a href="gaps.html">Gaps</a>
+      <a href="search.html">Search</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="kicker">Numbers - Network efficiency</p>
+    <h1>Every number of the network-efficiency chapter, with its locator</h1>
+    <p class="lede">One figure is read on a page: the 300 TWh that operators consumed in 2024. The rest is the worked example, invented on purpose, and its two results are rebuilt from the inputs.</p>
+
+    <section>
+      <h2>Result for this chapter</h2>
+      <p>Checked on 2026-12-09 against page 5 of the GSMA Mobile Net Zero 2026 report, held by card <code>gsma-mnz-2026</code>. 5 rows: 3 match the source, 0 differ, 2 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.</p>
+      <p class="small">The 0.13 kWh per GB appears twice: once as a GSMA Intelligence benchmark, which has no readable copy in this workspace, and once as the result of the worked example, which the tool rebuilds. The two rows keep the two claims apart, and the benchmark row stays unsourced.</p>
+    </section>
+
+    <section>
+      <h2>Rows</h2>
+      <div class="table-scroll">
+        <table class="company-table" id="numbers-table">
+          <thead>
+            <tr>
+              <th scope="col">In the corpus</th>
+              <th scope="col">Unit</th>
+              <th scope="col">In the source</th>
+              <th scope="col">Where</th>
+              <th scope="col">Card</th>
+              <th scope="col">Verdict</th>
+              <th scope="col">Note</th>
+            </tr>
+          </thead>
+          <tbody>
+        <tr data-verdict="matches">
+          <td><code>300</code></td>
+          <td>TWh</td>
+          <td><code>300</code></td>
+          <td>PDF page 5, Executive summary<br><span class="small">&ldquo;Operators consumed around 300 TWh of electricity&rdquo; <span class="small">line 56</span><br>Mobile operator electricity use, 2024</span></td>
+          <td><a href="sources.html">gsma-mnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>260</code></td>
+          <td>GWh</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">Network electricity use, worked example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the chapter labels the worked example illustrative</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>260000000</code></td>
+          <td>kWh</td>
+          <td><span class="small">{c12-02} * 1000000</span></td>
+          <td>arithmetic of the example<br><span class="small">Network electricity use in kilowatt-hours</span></td>
+          <td><span class="small">no card</span></td>
+          <td>matches</td>
+          <td>One gigawatt-hour is one million kilowatt-hours.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.13</code></td>
+          <td>kWh</td>
+          <td><span class="small">{c12-03} / 2000000000</span></td>
+          <td>arithmetic of the example<br><span class="small">Energy per gigabyte</span></td>
+          <td><span class="small">no card</span></td>
+          <td>matches</td>
+          <td>2,000 PB is 2,000,000,000 GB; the denominator is carried in the formula.</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>0.13</code></td>
+          <td>kWh</td>
+          <td><span class="small">not stated</span></td>
+          <td>cited: gsmai-going-green-4e-2025; the file was not read<br><span class="small">GSMA Intelligence benchmark, energy per gigabyte</span></td>
+          <td><a href="sources.html">gsmai-going-green-4e-2025</a></td>
+          <td>not verifiable</td>
+          <td>the benchmark comes from a public excerpt of page 11 of the GSMA Intelligence report; the report is not on disk and the excerpt carries no readable page</td>
+        </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>What does not match</h2>
+      <ul>
+        <li><strong>Not verifiable</strong> — <code>260</code> GWh: an illustrative input: the chapter labels the worked example illustrative</li>
+        <li><strong>Not verifiable</strong> — <code>0.13</code> kWh: the benchmark comes from a public excerpt of page 11 of the GSMA Intelligence report; the report is not on disk and the excerpt carries no readable page</li>
+      </ul>
+      <p class="small">The chapter is not edited to make these rows agree. A figure that differs stays in the corpus with the correction recorded here, so a reader can see both the claim and the evidence, and the next release can carry the change with its own note.</p>
+    </section>
+
+    <section>
+      <h2>How the check works</h2>
+      <p>The ledger is <code>corpus/12-network-energy-efficiency.md</code>. It holds one row per quantity, and <code>tools/check_numbers.py</code> refuses to pass when a quantity of the chapter has no row, when a row quotes a sentence the chapter does not contain, when a row names a card whose SHA-256 is not the file recorded in the ledger, when a <code>matches</code> row disagrees with its source value or with its own formula, or when a cell read from the workbook disagrees with the row. The page above is generated from the ledger, and <code>--check</code> fails when the committed page and the ledger drift apart.</p>
+      <p class="small">A row marked <em>not verifiable</em> is not a failure of the source: it is a number no source can settle, and the row says which one and why.</p>
+    </section>
+
+    <footer>
+      <p>Version 0.6 · 4 December 2026 · <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/LICENSE">All rights reserved</a>.</p>
+      <p><a href="data.html">Data</a> · <a href="cite.html">Cite</a> · <a href="verification.html">Verification register</a> · <a href="method.html">Method</a></p>
+    </footer>
+  </main>
+</body>
+</html>

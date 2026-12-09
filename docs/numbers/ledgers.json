@@ -46,6 +46,21 @@
       "chapter": "corpus/reference/verification.md",
       "ledger": "docs/numbers/verification.json",
       "page": "docs/numbers-verification.html"
+    },
+    {
+      "chapter": "corpus/06-cat2-capital-goods.md",
+      "ledger": "docs/numbers/cat2.json",
+      "page": "docs/numbers-cat2.html"
+    },
+    {
+      "chapter": "corpus/10-cat11-use-of-sold-products.md",
+      "ledger": "docs/numbers/cat11.json",
+      "page": "docs/numbers-cat11.html"
+    },
+    {
+      "chapter": "corpus/12-network-energy-efficiency.md",
+      "ledger": "docs/numbers/net12.json",
+      "page": "docs/numbers-net12.html"
     }
   ]
 }

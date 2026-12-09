@@ -573,6 +573,9 @@ def render(ledger):
             if row.get("page_line") is not None:
                 quoted += ' <span class="small">line %s</span>' % e(row["page_line"])
             detail = quoted + ("<br>" + detail if detail else "")
+        note_html = e(row.get("note") or row.get("reason") or "")
+        if row.get("chain"):
+            note_html += '<br><span class="small">Chain: %s</span>' % e(row["chain"])
         table.append(
             "        <tr data-verdict=\"%s\">\n"
             "          <td><code>%s</code></td>\n"
@@ -585,7 +588,7 @@ def render(ledger):
             "        </tr>" % (
                 e(verdict), e(row["corpus_value"]), e(row["unit"]), source_html,
                 e(row.get("page") or ""), detail, card_html,
-                e(verdict), e(row.get("note") or row.get("reason") or "")))
+                e(verdict), note_html))
 
     findings = [row for row in rows if row["verdict"] in ("differs", "not verifiable")]
     finding_items = []
