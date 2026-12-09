@@ -1647,14 +1647,16 @@
     {
       "key": "esrs-2023-2772",
       "title": "\"Commission",
-      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R2772",
-      "declared_sha": "b8e8030ec509596a856924654389497432fe368a70ba6e6b1a60b36efad629b4",
+      "url": "https://publications.europa.eu/resource/celex/32023R2772",
+      "declared_sha": "6ec2d176f65db389a9ff0f29c3dadd92dd9e40903a7e6126d234f3da3cdb37d6",
       "declared_bytes": 6104209,
-      "declared_pages": 131,
-      "computed_sha": null,
-      "computed_bytes": null,
+      "declared_pages": 284,
+      "computed_sha": "6ec2d176f65db389a9ff0f29c3dadd92dd9e40903a7e6126d234f3da3cdb37d6",
+      "computed_bytes": 6104209,
       "computed_pages": null,
-      "verdict": "wrong-endpoint"
+      "verdict": "ok",
+      "pages_missing": false,
+      "date": "2026-12-09"
     },
     {
       "key": "ckh-ghg",

@@ -36,10 +36,10 @@ Legenda colonna 'verdict' (dalla stato verifica):
 | card state | incomplete | 15 |
 | card state | metadata-only | 32 |
 | card state | no-url | 0 |
-| verdict     | ok | 78 |
+| verdict     | ok | 79 |
 | verdict     | mismatch | 5 |
 | verdict     | unreachable | 22 |
-| verdict     | wrong-endpoint | 13 |
+| verdict     | wrong-endpoint | 12 |
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-url | 18 |
 | verdict     | never-verified | 0 |
@@ -92,7 +92,7 @@ Legenda colonna 'verdict' (dalla stato verifica):
 | equinix-report-2025 | incomplete | no-url | equinix/equinix-report-2025.md |
 | ericsson-no-public-product-pcf | metadata-only | unreachable | ericsson/ericsson-no-public-product-pcf.md |
 | ericsson-ran | metadata-only | no-url | ericsson/ericsson-ran.md |
-| esrs-2023-2772 | complete | wrong-endpoint | eu/esrs-2023-2772.md |
+| esrs-2023-2772 | complete | ok | eu/esrs-2023-2772.md |
 | esrs-2026-1563 | complete | wrong-endpoint | eu/esrs-2026-1563.md |
 | esrs-vc-2026-1560 | metadata-only | no-url | esrs/esrs-vc-2026-1560.md |
 | eu-dc-2024 | complete | ok | eu/eu-dc-2024.md |
