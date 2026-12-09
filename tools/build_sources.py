@@ -101,7 +101,9 @@ def read_cards() -> list[dict[str, object]]:
     """Read every card under sources/ and validate its metadata."""
 
     cards: list[dict[str, object]] = []
-    paths = sorted((ROOT / SOURCES).glob("*/*.md"))
+    # Index files at the top of sources/ explain the archive; they are not cards.
+    NOT_CARDS = {"README.md", "cycle-index.md"}
+    paths = sorted(p for p in (ROOT / SOURCES).glob("**/*.md") if p.name not in NOT_CARDS)
     if not paths:
         raise CardError("no cards found under sources/")
     for path in paths:

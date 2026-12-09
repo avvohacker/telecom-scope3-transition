@@ -6,20 +6,20 @@ Access date of every link check in this file: **2026-12-07**.
 
 ## 1. What the cycle imported
 
-**81 cards**, of which **67 carry a downloaded and hashed file** and **12 are metadata-only** (the publisher serves the document only through an account, a form or a paywall, and the card records the reason instead of a hash). The register has **7 domains** and one card per source.
+**131 cards**, of which **99 carry a downloaded and hashed file** and **32 are metadata-only** (the publisher serves the document only through an account, a form or a paywall, and the card records the reason instead of a hash). The register has **7 domains** and one card per source.
 
 ### By domain
 
 | Domain | Cards |
 |---|---:|
-| net-zero | 23 |
+| net-zero | 63 |
 | products | 10 |
-| standards | 9 |
-| estimates | 8 |
-| methodology | 5 |
+| standards | 20 |
+| estimates | 20 |
+| methodology | 14 |
 | energy-efficiency | 2 |
 | 5g | 2 |
-| **Total** | **81** |
+| **Total** | **131** |
 
 ### By year
 
@@ -27,23 +27,26 @@ The register's `year` field is the **publication year** of the document or its p
 
 | Publication year | Cards |
 |---|---:|
+| 2004 | 1 |
 | 2011 | 2 |
 | 2012 | 1 |
 | 2013 | 1 |
+| 2014 | 1 |
+| 2015 | 1 |
 | 2017 | 1 |
 | 2018 | 3 |
-| 2020 | 3 |
-| 2021 | 1 |
-| 2022 | 1 |
-| 2023 | 3 |
-| 2024 | 13 |
-| 2025 | 18 |
-| 2026 | 12 |
-| **Total** | **81** |
+| 2020 | 4 |
+| 2021 | 3 |
+| 2022 | 4 |
+| 2023 | 9 |
+| 2024 | 20 |
+| 2025 | 41 |
+| 2026 | 39 |
+| **Total** | **131** |
 
 ### By type
 
-Type is not a register field; it is read from each card and recorded here once, so that the next session can recount it without re-reading 59 files.
+Type is not a register field; it is read from each card and recorded here once, so that the next session can recount it without re-reading files. The table classifies **59** of the 131 cards; the other 72 are not typed here.
 
 | Type | Cards | Sources |
 |---|---:|---|
@@ -55,7 +58,7 @@ Type is not a register field; it is read from each card and recorded here once, 
 | Standard or methodology guidance | 14 | GHG Protocol (4), SBTi (5), ITU-T (4), GSMA ESG metrics |
 | Industry report | 3 | GSMA Mobile Net Zero 2024, 2025, 2026 |
 | Industry analysis | 4 | GSMA Intelligence: Going green 2nd and 4th editions, True north, 5G energy efficiencies |
-| **Total** | **81** |
+| **Total** | **59** |
 
 ## 2. Link check on every URL in the register
 
@@ -138,7 +141,7 @@ Three families dominate the queue: the EU legal acts and the delegated regulatio
 
 ### Done in this cycle
 
-- Eight import lots, 81 cards, the register, the site page that renders it and the README section that explains each group.
+- Eight import lots, 131 cards, the register, the site page that renders it and the README section that explains each group.
 - The tower-company lot, with the two warnings that matter more than its numbers: the span from 0.5 to 102 MWh per site is set by the power source, and the rows cannot be compared or summed because the meter boundaries differ.
 - The Cellnex restatement is in the company data card with both values and both publication dates (297,577.28 tCO2e published in 2025, 803,745 tCO2e published in 2026).
 - Recipe 11 no longer rests on a made-up 12,000 kWh per site: the placeholder is kept and marked superseded, the published per-site values are next to it with their own citations, and the recipe says which of the two to use.

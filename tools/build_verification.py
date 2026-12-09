@@ -5,7 +5,8 @@ Reads source cards in sources/, the verification state file
 docs/sources/verification-state.json, and writes the Markdown register
 with two distinct columns:
   - card: state derived from front-matter (complete, incomplete, metadata-only, no-url)
-  - verdict: from the verification state file (ok, mismatch, unreachable, wrong-endpoint, blocked-by-cdn, never-verified)
+  - verdict: from the verification state file (ok, mismatch, unreachable,
+    wrong-endpoint, blocked-by-cdn, no-url, never-verified)
 
 Usage:
     python3 tools/build_verification.py      # regenerate verification.md
@@ -19,69 +20,53 @@ import os
 import re
 import sys
 
-# Add tools to path so we can import verify_sources
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-from verify_sources import collect_keys, parse_front_matter
-
 # --- Paths ---
-PROJECT_ROOT = os.path.dirname(os.path.abspath(__file__)).replace("/tools", "")
+PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCES_DIR = os.path.join(PROJECT_ROOT, "sources")
 DOCS_SOURCES_DIR = os.path.join(PROJECT_ROOT, "docs", "sources")
 STATE_FILE = os.path.join(DOCS_SOURCES_DIR, "verification-state.json")
+REGISTER_FILE = os.path.join(DOCS_SOURCES_DIR, "verification.md")
 
-os.makedirs(DOCS_SOURCES_DIR, exist_ok=True)
+# A front-matter field is `name: value` on one line. The value may be quoted.
+FIELD_RE = re.compile(r"^([A-Za-z_][A-Za-z0-9_]*)\s*:\s*(.*?)\s*$", re.MULTILINE)
+FRONT_MATTER_RE = re.compile(r"^---\n(.*?)\n---", re.DOTALL)
 
 
 def parse_card_front_matter(filepath):
-    """Parse front matter from a card file, return dict of fields and card state."""
+    """Parse front matter from a card file, return dict of fields and card state.
+
+    Every field is read from its own line, so `bytes: 1234`, `sha256: <hex>`
+    and `status: downloaded` are read whether the value is quoted or not.
+    """
     try:
         with open(filepath, "r", encoding="utf-8", errors="replace") as f:
             content = f.read()
-    except Exception:
+    except OSError:
         return {}, "incomplete"
-    mm = re.search(r"^---\n(.*?)\n---", content, re.DOTALL)
-    if not mm:
+    match = FRONT_MATTER_RE.search(content)
+    if not match:
         return {}, "incomplete"
-    fm_text = mm.group(1)
+
     fields = {}
-    # title
-    m = re.search(r'title\s*"([^"]*)"|title\s*:(\S+)', fm_text)
-    if m:
-        fields["title"] = m.group(1) or m.group(2)
-    # url
-    m = re.search(r'url\s*"(https?[^"]*)"|url\s*:(https?\S+)', fm_text)
-    if m:
-        fields["url"] = m.group(1) or m.group(2)
-    # sha256
-    m = re.search(r'sha256\s*"?([a-f0-9]+)"?', fm_text)
-    if m:
-        fields["sha256"] = m.group(1)
-    # bytes
-    m = re.search(r'bytes\s*:(\d+)', fm_text)
-    if m:
-        fields["bytes"] = int(m.group(1))
-    # pages
-    m = re.search(r'pages\s*:(\d+)', fm_text)
-    if m:
-        fields["pages"] = int(m.group(1))
-    # status
-    m = re.search(r'status\s*:(\S+)', fm_text)
-    if m:
-        fields["status"] = m.group(1)
-    # verification_note
-    m = re.search(r'verification_note\s*:(.+)', fm_text)
-    if m:
-        fields["verification_note"] = m.group(1).strip()
+    for line in FIELD_RE.finditer(match.group(1)):
+        name, value = line.group(1), line.group(2)
+        if len(value) >= 2 and value[0] == value[-1] == '"':
+            value = value[1:-1]
+        # An empty value is no value at all.
+        fields[name] = value if value else None
+
+    # bytes and pages are integers; any other text means the field is absent.
+    for name in ("bytes", "pages"):
+        value = fields.get(name)
+        if value is not None:
+            number = re.fullmatch(r"\d+", value)
+            fields[name] = int(number.group()) or None if number else None
 
     # Determine card state from front matter
-    # Priority: verification_note > status field > field completeness
-    vn = fields.get("verification_note")
+    # Priority: status field > field completeness
     status = fields.get("status")
 
-    if vn:
-        # Has verification_note - mark as complete since it has explicit info
-        card_state = "complete"
-    elif status == "metadata-only":
+    if status == "metadata-only":
         card_state = "metadata-only"
     elif fields.get("sha256") is None or fields.get("bytes") is None or fields.get("pages") is None:
         card_state = "incomplete"
@@ -109,7 +94,7 @@ def load_verification_state():
 
 
 def card_key_from_file(filepath):
-    """Extract the card key (id) from front matter."""
+    """Extract the card key (id) from front matter, else the file name."""
     fields, _ = parse_card_front_matter(filepath)
     return fields.get("id", os.path.splitext(os.path.basename(filepath))[0])
 
@@ -131,39 +116,40 @@ def load_classification():
 
 
 def gather_card_data():
-    """Gather card state from front matter for all source cards."""
-    cards = []
-    seen_keys = {}  # key -> list of file paths (for duplicate detection)
+    """Gather card state from front matter for all source cards.
 
-    for root, dirs, fn in os.walk(SOURCES_DIR):
-        for f in fn:
-            if not f.endswith(".md"):
+    A card is a Markdown file under sources/ whose front matter declares an
+    `id`. Index files without front matter are not cards and are skipped.
+    """
+    cards = {}
+    for root, dirs, files in os.walk(SOURCES_DIR):
+        dirs.sort()
+        for name in sorted(files):
+            if not name.endswith(".md"):
                 continue
-            fp = os.path.join(root, f)
-            key = card_key_from_file(fp)
+            filepath = os.path.join(root, name)
+            fields, card_state = parse_card_front_matter(filepath)
+            key = fields.get("id")
+            if not key:
+                continue
+            relative = os.path.relpath(filepath, SOURCES_DIR)
+            if key not in cards:
+                cards[key] = {
+                    "key": key,
+                    "file": relative,
+                    "card_state": card_state,
+                    "files": [],
+                    "has_url": fields.get("url") is not None,
+                    "has_sha256": fields.get("sha256") is not None,
+                    "has_bytes": fields.get("bytes") is not None,
+                    "has_pages": fields.get("pages") is not None,
+                }
+            cards[key]["files"].append(relative)
 
-            if key not in seen_keys:
-                seen_keys[key] = []
-            seen_keys[key].append(fp)
-
-            fields, card_state = parse_card_front_matter(fp)
-
-            # If key has multiple files, mark as duplicate
-            file_path = fp if len(seen_keys[key]) == 1 else None
-
-            cards.append({
-                "key": key,
-                "file": os.path.relpath(fp, SOURCES_DIR),
-                "card_state": card_state,
-                "has_url": fields.get("url") is not None,
-                "has_sha256": fields.get("sha256") is not None,
-                "has_bytes": fields.get("bytes") is not None,
-                "has_pages": fields.get("pages") is not None,
-                "is_duplicate": len(seen_keys[key]) > 1,
-                "all_files": seen_keys[key][:2]  # up to two file paths
-            })
-
-    return cards
+    ordered = [cards[key] for key in sorted(cards)]
+    for card in ordered:
+        card["is_duplicate"] = len(card["files"]) > 1
+    return ordered
 
 
 def resolve_verdict(key, state_data):
@@ -209,6 +195,7 @@ def gather_verdicts(cards, state_data):
             "verdict": verdict,
             "is_never_verified": is_never,
             "file": card["file"],
+            "files": card["files"],
             "is_duplicate": card["is_duplicate"],
         })
 
@@ -252,14 +239,15 @@ def retirement_section(cards, classification):
 
     # Build the section markdown
     lines = [
-        "## Retirement candidates (22 source cards without active verification;",
-        "decision of removal reserved to the owner):\\n\\n"
+        "## Retirement candidates (" + str(len(unique_files))
+        + " source cards without active verification; ",
+        "decision of removal reserved to the owner):\n\n"
     ]
 
     # List cards in order
     for f in unique_files:
-        lines.append("- **" + f + "**\\n")
-    lines.append("\\n")
+        lines.append("- **" + f + "**\n")
+    lines.append("\n")
 
     return "".join(lines)
 
@@ -268,8 +256,7 @@ def generate_verification_md(check_mode=False):
     """Generate the verification.md content.
 
     Returns:
-        (markdown_content, matches_disk) tuple when check_mode=True,
-        just markdown_content otherwise.
+        (markdown_content, matches_disk) tuple.
     """
     # Load verification state
     state_data = load_verification_state()
@@ -303,6 +290,7 @@ def generate_verification_md(check_mode=False):
         "  unreachable      — Cloudflare 403 downloader automatizzato; retry con UA browser",
         "  wrong-endpoint   — landing page HTML; PDF link non scaricabile direttamente",
         "  blocked-by-cdn   — Cloudflare CDN blocca accesso anche con User-Agent browser",
+        "  no-url           — card senza URL: nessun download tentato",
         "  never-verified   — card mai verificata (nessun verdetto dallo script, ma hash registrato)",
     ]
 
@@ -313,33 +301,23 @@ def generate_verification_md(check_mode=False):
         card_state_counts[cs] = card_state_counts.get(cs, 0) + 1
 
     # Build verdict counts
-    verdict_counts = counts  # already counted
+    verdict_counts = counts
 
-    # Build table rows
+    # Build table rows and the duplicate note
     rows = []
-    duplicate_key_entries = {}  # key -> list of files
+    duplicate_key_entries = {}
 
-    for r in sorted(results, key=lambda x: x["key"]):
+    for r in results:
         key = r["key"]
-        card_state = r["card_state"]
-        verdict = r["verdict"]
-
-        # Track duplicates
         if r["is_duplicate"]:
-            if key not in duplicate_key_entries:
-                # Find all files for this key
-                for card in cards:
-                    if card["key"] == key:
-                        duplicate_key_entries[key] = [c["file"] for c in cards if c["key"] == key]
-                        break
+            duplicate_key_entries[key] = r["files"]
 
-        # Build row
-        row = "| " + key + " | " + card_state + " | " + verdict + " |"
+        row = "| " + key + " | " + r["card_state"] + " | " + r["verdict"] + " | " + r["file"] + " |"
         rows.append(row)
 
     # Summary counts table
     summary = (
-        "| Colonna | Conto |  \n"
+        "| Colonna | Conto |\n"
         "|-----------|--------|---|\n"
     )
     # Card state counts
@@ -347,62 +325,57 @@ def generate_verification_md(check_mode=False):
         c = card_state_counts.get(v, 0)
         summary += "| card state | " + v + " | " + str(c) + " |\n"
     # Verdict counts
-    for v in ["ok", "mismatch", "unreachable", "wrong-endpoint", "blocked-by-cdn", "never-verified"]:
+    for v in ["ok", "mismatch", "unreachable", "wrong-endpoint", "blocked-by-cdn", "no-url", "never-verified"]:
         c = verdict_counts.get(v, 0)
         summary += "| verdict     | " + v + " | " + str(c) + " |\n"
-    summary += "| **Total** | **" + str(total) + "** |\\n"
+    summary += "| **Total** | **" + str(total) + "** |\n"
 
     # Build the full Markdown content
     md = (
-        "# Register of source card verification\\n\\n"
-        "*Generato automaticamente da `tools/build_verification.py` il 2026-12-07*\\n\\n"
+        "# Register of source card verification\n\n"
+        "*Generato automaticamente da `tools/build_verification.py` il 2026-12-07*\n\n"
     )
 
     # Card state legend
-    md += "".join([l + "\\n\\n" for l in card_state_legend])
+    md += "\n\n".join(card_state_legend) + "\n\n"
 
     # Verdict legend
-    md += "".join([l + "\\n\\n" for l in verdict_legend])
+    md += "\n\n".join(verdict_legend) + "\n\n"
 
     # Summary table
-    md += "## Sintesi (2026-12-07)\\n\\n"
+    md += "## Sintesi (2026-12-07)\n\n"
     md += summary
 
     # Card table
-    md += "## Tabella delle sorgenti verificate\\n\\n"
+    md += "\n## Tabella delle sorgenti verificate\n\n"
     md += "| Chiave | card | verdict | file |\n"
     md += "|--------|------|---------|------|\n"
     for row in rows:
-        md += row + "\\n"
+        md += row + "\n"
 
     # Duplicate keys note
-    md += "\\n*Nota: chiavi duplicate appaiono una sola riga nella tabella; i percorsi completi sono elencati in fondo.*\\n"
+    md += "\n*Nota: una chiave duplicata appare una sola riga nella tabella; i percorsi completi sono elencati qui.*\n"
     for key, files in duplicate_key_entries.items():
-        md += "- **" + key + "**: " + files[0] + " e " + (files[1] if len(files) > 1 else "stesso file") + "\\n"
+        md += "- **" + key + "**: " + " e ".join(files) + "\n"
 
-    md += "\\n*Tabella basata su verification-state.json dove presente, altrimenti stato da front-matter e never-verified per card con hash registrato ma senza stato di verifica.*\\n"
+    md += "\n*Tabella basata su verification-state.json dove presente, altrimenti stato da front-matter e never-verified per card con hash registrato ma senza stato di verifica.*\n"
 
     # Append Retirement candidates section
     if classification:
         ret_md = retirement_section(cards, classification)
         if ret_md:
-            md += ret_md
+            md += "\n" + ret_md
 
     # Check mode: compare with on-disk file
     if check_mode:
-        disk_path = os.path.join(DOCS_SOURCES_DIR, "verification.md")
-        if os.path.exists(disk_path):
-            with open(disk_path, "r", encoding="utf-8") as f:
+        if os.path.exists(REGISTER_FILE):
+            with open(REGISTER_FILE, "r", encoding="utf-8") as f:
                 disk_content = f.read()
             # Compare normalized content (trailing whitespace stripped)
             temp_norm = "\n".join(l.rstrip() for l in md.splitlines())
             disk_norm = "\n".join(l.rstrip() for l in disk_content.splitlines())
-            matches = temp_norm == disk_norm
-            return md, matches
-        # No disk file yet, just write it and consider it matching
-        with open(disk_path, "w", encoding="utf-8") as f:
-            f.write(generated_md)
-        return md, True
+            return md, temp_norm == disk_norm
+        return md, False
 
     return md, True
 
@@ -416,47 +389,15 @@ def main():
     generated_md, matches_disk = generate_verification_md(check_mode=args.check)
 
     if args.check:
-        # Write to temp file for comparison
-        temp_path = os.path.join(PROJECT_ROOT, ".verification_md_tmp")
-        with open(temp_path, "w", encoding="utf-8") as f:
-            f.write(generated_md)
-
-        disk_path = os.path.join(DOCS_SOURCES_DIR, "verification.md")
-        if os.path.exists(disk_path):
-            with open(disk_path, "r", encoding="utf-8") as f:
-                disk_content = f.read()
-            # Compare normalized content
-            temp_norm = "\n".join(l.rstrip() for l in generated_md.splitlines())
-            disk_norm = "\n".join(l.rstrip() for l in disk_content.splitlines())
-
-            if temp_norm == disk_norm:
-                # Content matches - exit 0
-                try:
-                    os.remove(temp_path)
-                except Exception:
-                    pass
-                sys.exit(0)
-            else:
-                # Content differs - exit 1
-                try:
-                    os.remove(temp_path)
-                except Exception:
-                    pass
-                sys.exit(1)
-        else:
-            # No disk file, just write it and exit 0
-            with open(disk_path, "w", encoding="utf-8") as f:
-                f.write(generated_md)
-            try:
-                os.remove(temp_path)
-            except Exception:
-                pass
+        if matches_disk:
+            print("verification.md is up to date")
             sys.exit(0)
-    else:
-        # Regular mode: write the file
-        with open(os.path.join(DOCS_SOURCES_DIR, "verification.md"), "w", encoding="utf-8") as f:
-            f.write(generated_md)
-        print(f"Rigenerato verification.md con {len(generated_md)} caratteri")
+        print("verification.md is out of date: run python3 tools/build_verification.py")
+        sys.exit(1)
+
+    with open(REGISTER_FILE, "w", encoding="utf-8") as f:
+        f.write(generated_md)
+    print(f"Rigenerato verification.md con {len(generated_md)} caratteri")
 
 
 if __name__ == "__main__":

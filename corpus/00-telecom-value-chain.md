@@ -77,7 +77,7 @@ The profile shifts with the business model:
 
 ## Where the numbers come from
 
-Sector-level estimates combine operator disclosures to CDP (formerly the Carbon Disclosure Project), annual reports and GSMA modelling. They are useful for orientation, not for a company inventory. A single operator should use its own activity data and its own boundary. `[GSMA-MNZ-2026, Executive summary, p. 3]` `[ITU-SUP57, §6]` Disclosure coverage has widened: the 2024 edition analysed 70 operators representing about 55% of mobile connections, while the 2026 edition covers 116 operators and 85%. `[GSMA-MNZ-2024, "Annex: Methodology"]` `[GSMA-MNZ-2026, Executive summary, p. 5]`
+Sector-level estimates combine operator disclosures to CDP (formerly the Carbon Disclosure Project), annual reports and GSMA modelling. They are useful for orientation, not for a company inventory. A single operator should use its own activity data and its own boundary. `[GSMA-MNZ-2026, Executive summary, p. 3]` `[ITU-SUP57, §6]` Disclosure coverage has widened: the 2024 edition analysed 70 operators representing about 55% of mobile connections, while the 2026 edition covers 116 operators and 85%. `[GSMA-MNZ-2024, "Annex: Methodology"]` `[GSMA-MNZ-2026, Executive summary, p. 3]`
 
 ITU-T Supplement 57, the sector-specific Scope 3 guidance for telecom operators, prioritises six categories: 1 (purchased goods and services), 2 (capital goods), 3 (fuel- and energy-related activities), 8 (upstream leased assets), 11 (use of sold products) and 13 (downstream leased assets). It is intended to supplement, not replace, the GHG Protocol. `[ITU-SUP57, §6, p. 8]`
 

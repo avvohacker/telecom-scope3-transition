@@ -43,9 +43,9 @@ corpus_keys: [GSMA-MNZ-2026]
 
 ## Quotation
 
-> "This sixth annual assessment report tracks the progress of the mobile industry in reaching its goal to achieve net zero carbon emissions by 2050."
+> "This sixth annual assessment report tracks the progress of the mobile industry in reaching its goal to achieve net zero by 2050, drawing on energy and emissions data from more than 200 mobile network operators and suppliers."
 
-Mobile Net Zero 2026, Executive summary, p. 5.
+Mobile Net Zero 2026, Executive summary, p. 3 (PDF page 5).
 
 ## Links
 

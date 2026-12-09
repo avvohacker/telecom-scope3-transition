@@ -1,20 +1,20 @@
-# Integrity Audit of 133 Source Cards (Updated with Full Coverage)
+# Integrity Audit of 131 Source Cards (Updated with Full Coverage)
 
-**Audit date:** 2026-12-08
-**Total cards:** 133 (all source Markdown files under `sources/`, found via recursive walk)
-**Note:** The previous version of this audit covered only 87 cards as cited in `coverage.md`. This updated version includes all 133 source cards in the repository, providing complete coverage.
+**Audit date:** 2026-12-08, counts refreshed 2026-12-09
+**Total cards:** 131 (all source Markdown files under `sources/` that declare an `id` in their front matter)
+**Note:** The previous version of this audit covered only 87 cards as cited in `coverage.md`. This updated version includes all 131 source cards in the repository, providing complete coverage.
 
-## Key Finding: 133 Source Cards Total
+## Key Finding: 131 Source Cards Total
 
-The repository contains **133 source Markdown files** under `sources/`, organized in subdirectories by vendor/organization. This is the complete set, superseding the prior 87-card audit that only covered keys cited in `coverage.md`.
+The repository contains **131 source cards** under `sources/`, organized in subdirectories by vendor/organization, plus two index files (`README.md`, `cycle-index.md`) that are not cards because they have no front matter. This is the complete set, superseding the prior 87-card audit that only covered keys cited in `coverage.md`.
 
 ## Full Coverage Breakdown
 
-- **Total source cards:** 133
-- **Keys cited in `coverage.md`:** 89 (subset of the 133)
-- **Uncited cards:** 46 (sources present but not referenced in the coverage table)
-  - **Legitimate support cards:** 24 (contain known vendor/organization keywords; these are genuine sources used for data but not explicitly cited in the coverage table)
-  - **Residual cards:** 22 (no obvious vendor keyword match; may require owner review for potential cleanup)
+- **Total source cards:** 131
+- **Keys cited in `coverage.md`:** 87 (subset of the 131)
+- **Uncited cards:** 44 (sources present but not referenced in the coverage table)
+  - **Retirement candidates:** 10 of the 44 appear in `docs/sources/card-classification.json`, a list of 21 cards (one entry, `cycle-index`, is not a card)
+  - **Other uncited cards:** 34
 
 ## Two-Column Verification Register
 
@@ -23,13 +23,13 @@ The verification register (`docs/sources/verification.md`) uses two distinct col
 | Column | Source | Description |
 |--------|--------|-------------|
 | **card** | Front-matter | State derived from card front-matter: complete, incomplete, metadata-only, no-url |
-| **verdict** | `verification-state.json` | Verdict from verification state file: ok, mismatch, unreachable, wrong-endpoint, never-verified |
+| **verdict** | `verification-state.json` | Verdict from verification state file: ok, mismatch, unreachable, wrong-endpoint, no-url, never-verified |
 
-Verdict counts (2026-12-08): ok: 16, mismatch: 27, wrong-endpoint: 8, unreachable: 28, never-verified: 37, total: 133.
+Verdict counts (2026-12-07 run, 131 cards): ok: 70, mismatch: 8, unreachable: 20, wrong-endpoint: 15, no-url: 18, never-verified: 0, total: 131.
 
 ## Citation Key Coverage (`coverage.md`)
 
-`coverage.md` tracks 89 cited keys out of 133 total source cards. The remaining 44 cards are uncited but may represent legitimate source data not included in the citation tracking system.
+`coverage.md` tracks 87 cited keys out of 131 total source cards. The remaining 44 cards are uncited but may represent legitimate source data not included in the citation tracking system.
 
 ## Verification State (`verification-state.json`)
 
@@ -37,7 +37,7 @@ Contains per-card verdicts derived from PDF download verification (or front-matt
 
 ## Recommendations
 
-1. **Review uncited cards:** 46 legitimate support cards may be intentionally unused sources; 85 residual cards should be reviewed by the owner for potential removal or citation.
+1. **Review uncited cards:** the 44 uncited cards are listed for the owner; 10 of them are already named as retirement candidates, the other 34 are not.
 
 2. **Update `coverage.md`:** Consider adding keys for legitimate support cards if they should be tracked, or remove residual cards if they are deemed unnecessary.
 
@@ -53,9 +53,10 @@ Generates `docs/sources/verification.md` from source card front matter and the v
 
 | Verdict | Count |
 |---------|-------|
-| ok | 26 |
-| mismatch | 1 |
-| wrong-endpoint | 6 |
-| unreachable | 17 |
-| never-verified | 83 |
-| **Total** | **133** |
+| ok | 70 |
+| mismatch | 8 |
+| unreachable | 20 |
+| wrong-endpoint | 15 |
+| no-url | 18 |
+| never-verified | 0 |
+| **Total** | **131** |

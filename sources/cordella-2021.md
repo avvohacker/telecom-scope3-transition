@@ -7,9 +7,9 @@ year: 2021
 url: https://doi.org/10.1111/jiec.13119
 accessed: 2026-12-07
 status: metadata-only
-sha256: unavailable
-bytes: N/A
-pages: N/A
+sha256: 
+bytes: 
+pages: 
 corpus_keys: [CORDELLA-2021]
 licence: "© Journal of Industrial Ecology, 2021. All rights reserved."
 ---

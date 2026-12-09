@@ -174,6 +174,17 @@ def find_card_file(key_name):
     return None
 
 
+def decide_verdict(declared_sha, declared_bytes, computed_sha, computed_bytes):
+    """Return the verdict for one download.
+
+    `ok` needs both the declared hash and the declared byte count to match the
+    downloaded file; anything else is `mismatch`. Pages never take part.
+    """
+    sha_match = declared_sha is not None and computed_sha == declared_sha
+    bytes_match = declared_bytes is not None and computed_bytes == declared_bytes
+    return "ok" if sha_match and bytes_match else "mismatch"
+
+
 def verify_key(key_name):
     """Verify a single source key. Returns dict with verdict per new rules."""
     # Find the card whose front matter declares this id
@@ -264,13 +275,7 @@ def verify_key(key_name):
     except Exception:
         pass
 
-    # New verdict logic:
-    # - If hash AND bytes match -> ok (pages N/A noted separately, doesn't downgrade)
-    # - If hash differs -> mismatch (pages field never triggers mismatch)
-    sha_match = declared_sha is not None and computed_sha == declared_sha
-    bytes_match = declared_bytes is not None and computed_bytes == declared_bytes
-
-    verdict = "ok" if sha_match and bytes_match else "mismatch"
+    verdict = decide_verdict(declared_sha, declared_bytes, computed_sha, computed_bytes)
 
     # Track pages-missing separately
     pages_missing = declared_pages is None

@@ -1,15 +1,211 @@
-# Register of source card verification\n\n*Generato automaticamente da `tools/build_verification.py` il 2026-12-07*\n\nLegenda colonna 'card' (stato da front-matter):\n\n  complete         — card completa: ha sha256, bytes e pagine\n\n  incomplete       — card incompleta: manca almeno uno di sha256/bytes/pages\n\n  metadata-only    — stato: metadata-only\n\n  no-url           — card manca campo URL\n\nLegenda colonna 'verdict' (dalla stato verifica):\n\n  ok               — hash + byte size match re-download PDF; pages N/A non degrado\n\n  mismatch         — hash differisce da PDF scaricato\n\n  unreachable      — Cloudflare 403 downloader automatizzato; retry con UA browser\n\n  wrong-endpoint   — landing page HTML; PDF link non scaricabile direttamente\n\n  blocked-by-cdn   — Cloudflare CDN blocca accesso anche con User-Agent browser\n\n  never-verified   — card mai verificata (nessun verdetto dallo script, ma hash registrato)\n\n## Sintesi (2026-12-07)\n\n| Colonna | Conto |  
+# Register of source card verification
+
+*Generato automaticamente da `tools/build_verification.py` il 2026-12-07*
+
+Legenda colonna 'card' (stato da front-matter):
+
+  complete         — card completa: ha sha256, bytes e pagine
+
+  incomplete       — card incompleta: manca almeno uno di sha256/bytes/pages
+
+  metadata-only    — stato: metadata-only
+
+  no-url           — card manca campo URL
+
+Legenda colonna 'verdict' (dalla stato verifica):
+
+  ok               — hash + byte size match re-download PDF; pages N/A non degrado
+
+  mismatch         — hash differisce da PDF scaricato
+
+  unreachable      — Cloudflare 403 downloader automatizzato; retry con UA browser
+
+  wrong-endpoint   — landing page HTML; PDF link non scaricabile direttamente
+
+  blocked-by-cdn   — Cloudflare CDN blocca accesso anche con User-Agent browser
+
+  no-url           — card senza URL: nessun download tentato
+
+  never-verified   — card mai verificata (nessun verdetto dallo script, ma hash registrato)
+
+## Sintesi (2026-12-07)
+
+| Colonna | Conto |
 |-----------|--------|---|
-| card state | complete | 1 |
-| card state | incomplete | 132 |
-| card state | metadata-only | 0 |
+| card state | complete | 84 |
+| card state | incomplete | 15 |
+| card state | metadata-only | 32 |
 | card state | no-url | 0 |
 | verdict     | ok | 70 |
 | verdict     | mismatch | 8 |
 | verdict     | unreachable | 20 |
 | verdict     | wrong-endpoint | 15 |
 | verdict     | blocked-by-cdn | 0 |
-| verdict     | never-verified | 2 |
-| **Total** | **133** |\n## Tabella delle sorgenti verificate\n\n| Chiave | card | verdict | file |
+| verdict     | no-url | 18 |
+| verdict     | never-verified | 0 |
+| **Total** | **131** |
+
+## Tabella delle sorgenti verificate
+
+| Chiave | card | verdict | file |
 |--------|------|---------|------|
-| README | incomplete | never-verified |\n| adem-arcep | incomplete | ok |\n| american-tower-energy-ghg-data-supplement-2025 | incomplete | ok |\n| american-tower-sustainability-report-2025 | incomplete | ok |\n| att-2025 | incomplete | ok |\n| att-ghg-2025 | incomplete | ok |\n| belkhir-elmeligi-ict-footprint-2018 | incomplete | unreachable |\n| bieser-2024 | incomplete | unreachable |\n| bt-ar-2025 | incomplete | no-url |\n| bt-ar-2026 | incomplete | ok |\n| bt-cdp-climate-response-2025 | incomplete | ok |\n| bt-climate-transition-plan-2025 | incomplete | ok |\n| bt-crp-2025 | incomplete | ok |\n| bt-esg-2025 | incomplete | ok |\n| bt-method-2025 | incomplete | ok |\n| bt-scope3-2025 | incomplete | ok |\n| cellnex-2024 | incomplete | ok |\n| cellnex-2025 | incomplete | ok |\n| cellnex-climate-transition-plan-2026 | incomplete | ok |\n| cellnex-integrated-annual-report-2024 | incomplete | ok |\n| cellnex-integrated-annual-report-2025 | incomplete | ok |\n| cisco-8011-lca-2023 | incomplete | unreachable |\n| cisco-8201-sys-lca-2024 | incomplete | unreachable |\n| cisco-c8300-1n1s-6t-lca-2024 | incomplete | unreachable |\n| cisco-c9300-48p-lca-2024 | incomplete | unreachable |\n| cisco-c9500-48y4c-lca-2024 | incomplete | unreachable |\n| cisco-ir1101-k9-lca-2024 | incomplete | unreachable |\n| cisco-mds-9148v-pcf-2025 | incomplete | unreachable |\n| cisco-n9324c-se1u-lca-2025 | incomplete | unreachable |\n| ckh-ghg | incomplete | ok |\n| connect-europe-2026 | incomplete | wrong-endpoint |\n| cordella-2021 | incomplete | unreachable |\n| csrd-2022-2464 | incomplete | wrong-endpoint |\n| csrd-2026-470 | incomplete | wrong-endpoint |\n| cycle-index | incomplete | never-verified |\n| desnz-2026 | incomplete | mismatch |\n| dt-ar-2024 | incomplete | no-url |\n| dt-ar-2025 | incomplete | ok |\n| dt-cr-2025 | incomplete | wrong-endpoint |\n| ecorating-methodology | incomplete | no-url |\n| equinix-2025 | incomplete | ok |\n| equinix-report-2025 | incomplete | no-url |\n| ericsson-no-public-product-pcf | incomplete | unreachable |\n| ericsson-ran | incomplete | no-url |\n| esrs-2023-2772 | incomplete | wrong-endpoint |\n| esrs-2026-1563 | incomplete | wrong-endpoint |\n| esrs-vc-2026-1560 | incomplete | no-url |\n| eu-dc-2024 | incomplete | wrong-endpoint |\n| freitag-ict-climate-critique-2021 | incomplete | mismatch |\n| ghgp-corp-2004 | incomplete | ok |\n| ghgp-cs-p1-2025 | incomplete | no-url |\n| ghgp-faq | incomplete | no-url |\n| ghgp-ict-sector-guidance-2017 | incomplete | ok |\n| ghgp-iso-2026 | incomplete | no-url |\n| ghgp-product-standard-2011 | incomplete | ok |\n| ghgp-s3-p1-2026 | incomplete | ok |\n| ghgp-scope2-guidance-2015 | incomplete | ok |\n| ghgp-scope3-calculation-guidance-2013 | incomplete | ok |\n| ghgp-scope3-standard-2011 | incomplete | ok |\n| gsma-circ | incomplete | mismatch |\n| gsma-esg-metrics-2024 | incomplete | ok |\n| gsma-mnz-2024 | incomplete | ok |\n| gsma-mnz-2025 | incomplete | ok |\n| gsma-mnz-2026 | incomplete | ok |\n| gsmai-5g-energy-2020 | incomplete | wrong-endpoint |\n| gsmai-going-green-2e-2023 | incomplete | wrong-endpoint |\n| gsmai-going-green-4e-2025 | incomplete | wrong-endpoint |\n| gsmai-true-north-2024 | incomplete | ok |\n| iea-2025 | incomplete | unreachable |\n| iea-energy-ai | incomplete | no-url |\n| iea-key-ai-2026 | incomplete | unreachable |\n| ifrs-s2 | incomplete | ok |\n| ifrs-transition-guidance | incomplete | ok |\n| ihs-towers-sustainability-report-2025 | incomplete | unreachable |\n| iso-30134-2 | incomplete | no-url |\n| itu-e-2025 | incomplete | ok |\n| itu-l1024 | incomplete | wrong-endpoint |\n| itu-l1037 | incomplete | wrong-endpoint |\n| itu-l1390 | incomplete | wrong-endpoint |\n| itu-l1410 | incomplete | wrong-endpoint |\n| itu-l1410-2024 | incomplete | ok |\n| itu-l1420-2012 | incomplete | ok |\n| itu-l1450 | incomplete | ok |\n| itu-l1450-2025 | incomplete | ok |\n| itu-l1470-2020 | incomplete | ok |\n| itu-l1480 | incomplete | no-url |\n| itu-sup57-2023 | incomplete | ok |\n| itu-sup64 | incomplete | no-url |\n| jrc-2020 | incomplete | ok |\n| lovehagen-user-devices-embodied-2023 | incomplete | unreachable |\n| lunden-european-telecom-operators-2022 | incomplete | ok |\n| malmodin-ict-sector-2020-outcome | incomplete | unreachable |\n| malmodin-lunden-ict-em-2018 | incomplete | ok |\n| mytton-network-energy-power-model-2024 | incomplete | unreachable |\n| ngmn-esr | incomplete | no-url |\n| nokia-epd-no-public-declaration | incomplete | mismatch |\n| oecd-networks | incomplete | ok |\n| orange-cdp-climate-response-2026 | incomplete | mismatch |\n| orange-climate-transition-plan-2025 | incomplete | ok |\n| orange-urd-2025 | incomplete | ok |\n| pcaf-2025 | incomplete | mismatch |\n| radonjic-tompa-telecom-scope3-2018 | incomplete | unreachable |\n| sba-sustainability-report-2025 | incomplete | ok |\n| sbti-cnzs-2026 | incomplete | ok |\n| sbti-cnzs-criteria-2026 | incomplete | ok |\n| sbti-cnzs-v2-2026 | incomplete | ok |\n| sbti-ict-2020 | incomplete | ok |\n| sbti-near-term-criteria-2026 | incomplete | ok |\n| telefonica-aenor-2025 | incomplete | unreachable |\n| telefonica-ar-2023 | incomplete | no-url |\n| telefonica-ar-2025 | incomplete | no-url |\n| telefonica-cdp-climate-response-2026 | incomplete | ok |\n| telefonica-climate-action-plan-2026 | incomplete | ok |\n| telekom-cdp-climate-response-2025 | incomplete | ok |\n| telekom-climate-transition-plan-2025 | incomplete | ok |\n| tim-ar-2024 | incomplete | ok |\n| tim-ar-2025 | incomplete | ok |\n| tim-brasil-cdp-climate-response-2026 | incomplete | ok |\n| tim-climate-transition-plan-2026 | incomplete | ok |\n| tim-sr-2023 | incomplete | no-url |\n| tmobile-2025 | incomplete | mismatch |\n| tmobile-crr-2025 | incomplete | mismatch |\n| tpt-disclosure-framework-2023 | incomplete | ok |\n| unctad-der-2024 | incomplete | ok |\n| vantage-towers-sustainability-report-fy25 | incomplete | ok |\n| verizon-2024 | incomplete | ok |\n| verizon-2025 | incomplete | ok |\n| verizon-emissions | incomplete | wrong-endpoint |\n| vodafone-ar-2025 | incomplete | ok |\n| vodafone-cdp-climate-response-2025 | incomplete | ok |\n| vodafone-climate-transition-plan-2025-2027 | incomplete | ok |\n| vodafone-esg-2025 | complete | ok |\n| world-bank-greentel | incomplete | no-url |\n\n*Nota: chiavi duplicate appaiono una sola riga nella tabella; i percorsi completi sono elencati in fondo.*\n\n*Tabella basata su verification-state.json dove presente, altrimenti stato da front-matter e never-verified per card con hash registrato ma senza stato di verifica.*\n## Retirement candidates (22 source cards without active verification;decision of removal reserved to the owner):\n\n- **cordella-2021.md**\n- **cycle-index.md**\n- **adem/adem-arcep.md**\n- **cisco/cisco-n9324c-se1u-lca-2025.md**\n- **cisco/cisco-c9300-48p-lca-2024.md**\n- **cisco/cisco-c9500-48y4c-lca-2024.md**\n- **cisco/cisco-ir1101-k9-lca-2024.md**\n- **cisco/cisco-8201-sys-lca-2024.md**\n- **cisco/cisco-c8300-1n1s-6t-lca-2024.md**\n- **cisco/cisco-8011-lca-2023.md**\n- **cisco/cisco-mds-9148v-pcf-2025.md**\n- **belkhir/belkhir-elmeligi-ict-footprint-2018.md**\n- **oecd/oecd-networks.md**\n- **ckh/ckh-ghg.md**\n- **bieser/bieser-2024.md**\n- **eu/csrd-2026-470.md**\n- **eu/csrd-2022-2464.md**\n- **att/att-2025.md**\n- **att/att-ghg-2025.md**\n- **connect/connect-europe-2026.md**\n- **americantower/american-tower-energy-ghg-data-supplement-2025.md**\n- **americantower/american-tower-sustainability-report-2025.md**\n\n
+| adem-arcep | complete | ok | adem/adem-arcep.md |
+| american-tower-energy-ghg-data-supplement-2025 | complete | ok | americantower/american-tower-energy-ghg-data-supplement-2025.md |
+| american-tower-sustainability-report-2025 | complete | ok | americantower/american-tower-sustainability-report-2025.md |
+| att-2025 | complete | ok | att/att-2025.md |
+| att-ghg-2025 | complete | ok | att/att-ghg-2025.md |
+| belkhir-elmeligi-ict-footprint-2018 | metadata-only | unreachable | belkhir/belkhir-elmeligi-ict-footprint-2018.md |
+| bieser-2024 | metadata-only | unreachable | bieser/bieser-2024.md |
+| bt-ar-2025 | incomplete | no-url | bt/bt-ar-2025.md |
+| bt-ar-2026 | complete | ok | bt/bt-ar-2026.md |
+| bt-cdp-climate-response-2025 | complete | ok | bt/bt-cdp-climate-response-2025.md |
+| bt-climate-transition-plan-2025 | complete | ok | bt/bt-climate-transition-plan-2025.md |
+| bt-crp-2025 | complete | ok | bt/bt-crp-2025.md |
+| bt-esg-2025 | complete | ok | bt/bt-esg-2025.md |
+| bt-method-2025 | complete | ok | bt/bt-method-2025.md |
+| bt-scope3-2025 | complete | ok | bt/bt-scope3-2025.md |
+| cellnex-2024 | complete | ok | cellnex/cellnex-2024.md |
+| cellnex-2025 | complete | ok | cellnex/cellnex-2025.md |
+| cellnex-climate-transition-plan-2026 | complete | ok | cellnex/cellnex-climate-transition-plan-2026.md |
+| cellnex-integrated-annual-report-2024 | complete | ok | cellnex/cellnex-integrated-annual-report-2024.md |
+| cellnex-integrated-annual-report-2025 | complete | ok | cellnex/cellnex-integrated-annual-report-2025.md |
+| cisco-8011-lca-2023 | complete | unreachable | cisco/cisco-8011-lca-2023.md |
+| cisco-8201-sys-lca-2024 | complete | unreachable | cisco/cisco-8201-sys-lca-2024.md |
+| cisco-c8300-1n1s-6t-lca-2024 | complete | unreachable | cisco/cisco-c8300-1n1s-6t-lca-2024.md |
+| cisco-c9300-48p-lca-2024 | complete | unreachable | cisco/cisco-c9300-48p-lca-2024.md |
+| cisco-c9500-48y4c-lca-2024 | complete | unreachable | cisco/cisco-c9500-48y4c-lca-2024.md |
+| cisco-ir1101-k9-lca-2024 | complete | unreachable | cisco/cisco-ir1101-k9-lca-2024.md |
+| cisco-mds-9148v-pcf-2025 | complete | unreachable | cisco/cisco-mds-9148v-pcf-2025.md |
+| cisco-n9324c-se1u-lca-2025 | complete | unreachable | cisco/cisco-n9324c-se1u-lca-2025.md |
+| ckh-ghg | complete | ok | ckh/ckh-ghg.md |
+| connect-europe-2026 | complete | wrong-endpoint | connect/connect-europe-2026.md |
+| cordella-2021 | metadata-only | unreachable | cordella-2021.md |
+| csrd-2022-2464 | metadata-only | wrong-endpoint | eu/csrd-2022-2464.md |
+| csrd-2026-470 | complete | wrong-endpoint | eu/csrd-2026-470.md |
+| desnz-2026 | incomplete | mismatch | desnz/desnz-2026.md |
+| dt-ar-2024 | incomplete | no-url | telefonica/dt-ar-2024.md |
+| dt-ar-2025 | complete | ok | dt/dt-ar-2025.md |
+| dt-cr-2025 | metadata-only | wrong-endpoint | dt/dt-cr-2025.md |
+| ecorating-methodology | incomplete | no-url | ecorating/ecorating-methodology.md |
+| equinix-2025 | complete | ok | equinix/equinix-2025.md |
+| equinix-report-2025 | incomplete | no-url | equinix/equinix-report-2025.md |
+| ericsson-no-public-product-pcf | metadata-only | unreachable | ericsson/ericsson-no-public-product-pcf.md |
+| ericsson-ran | metadata-only | no-url | ericsson/ericsson-ran.md |
+| esrs-2023-2772 | complete | wrong-endpoint | eu/esrs-2023-2772.md |
+| esrs-2026-1563 | complete | wrong-endpoint | eu/esrs-2026-1563.md |
+| esrs-vc-2026-1560 | metadata-only | no-url | esrs/esrs-vc-2026-1560.md |
+| eu-dc-2024 | complete | wrong-endpoint | eu/eu-dc-2024.md |
+| freitag-ict-climate-critique-2021 | incomplete | mismatch | freitag/freitag-ict-climate-critique-2021.md |
+| ghgp-corp-2004 | complete | ok | ghgp/ghgp-corp-2004.md |
+| ghgp-cs-p1-2025 | metadata-only | no-url | ghgp/ghgp-cs-p1-2025.md |
+| ghgp-faq | incomplete | no-url | ghgp/ghgp-faq.md |
+| ghgp-ict-sector-guidance-2017 | complete | ok | ghgp/ghgp-ict-sector-guidance-2017.md |
+| ghgp-iso-2026 | incomplete | no-url | ghgp/ghgp-iso-2026.md |
+| ghgp-product-standard-2011 | complete | ok | ghgp/ghgp-product-standard-2011.md |
+| ghgp-s3-p1-2026 | complete | ok | ghgp/ghgp-s3-p1-2026.md |
+| ghgp-scope2-guidance-2015 | complete | ok | ghgp/ghgp-scope2-guidance-2015.md |
+| ghgp-scope3-calculation-guidance-2013 | complete | ok | ghgp/ghgp-scope3-calculation-guidance-2013.md |
+| ghgp-scope3-standard-2011 | complete | ok | ghgp/ghgp-scope3-standard-2011.md |
+| gsma-circ | metadata-only | mismatch | gsma/gsma-circ.md |
+| gsma-esg-metrics-2024 | complete | ok | gsma/gsma-esg-metrics-2024.md |
+| gsma-mnz-2024 | complete | ok | gsma/gsma-mnz-2024.md |
+| gsma-mnz-2025 | complete | ok | gsma/gsma-mnz-2025.md |
+| gsma-mnz-2026 | complete | ok | gsma/gsma-mnz-2026.md |
+| gsmai-5g-energy-2020 | metadata-only | wrong-endpoint | gsma/gsmai-5g-energy-2020.md |
+| gsmai-going-green-2e-2023 | metadata-only | wrong-endpoint | gsma/gsmai-going-green-2e-2023.md |
+| gsmai-going-green-4e-2025 | metadata-only | wrong-endpoint | gsma/gsmai-going-green-4e-2025.md |
+| gsmai-true-north-2024 | complete | ok | gsma/gsmai-true-north-2024.md |
+| iea-2025 | metadata-only | unreachable | iea/iea-2025.md |
+| iea-energy-ai | metadata-only | no-url | iea/iea-energy-ai.md |
+| iea-key-ai-2026 | metadata-only | unreachable | iea/iea-key-ai-2026.md |
+| ifrs-s2 | complete | ok | eu/ifrs-s2.md |
+| ifrs-transition-guidance | complete | ok | eu/ifrs-transition-guidance.md |
+| ihs-towers-sustainability-report-2025 | complete | unreachable | ihs/ihs-towers-sustainability-report-2025.md |
+| iso-30134-2 | metadata-only | no-url | iso/iso-30134-2.md |
+| itu-e-2025 | complete | ok | itu/itu-e-2025.md |
+| itu-l1024 | metadata-only | wrong-endpoint | itu/itu-l1024.md |
+| itu-l1037 | metadata-only | wrong-endpoint | itu/itu-l1037.md |
+| itu-l1390 | metadata-only | wrong-endpoint | itu/itu-l1390.md |
+| itu-l1410 | metadata-only | wrong-endpoint | itu/itu-l1410.md |
+| itu-l1410-2024 | complete | ok | itu/itu-l1410-2024.md |
+| itu-l1420-2012 | complete | ok | itu/itu-l1420-2012.md |
+| itu-l1450 | complete | ok | itu/itu-l1450.md |
+| itu-l1450-2025 | complete | ok | itu/itu-l1450-2025.md |
+| itu-l1470-2020 | complete | ok | itu/itu-l1470-2020.md |
+| itu-l1480 | incomplete | no-url | itu/itu-l1480.md |
+| itu-sup57-2023 | complete | ok | itu/itu-sup57-2023.md |
+| itu-sup64 | metadata-only | no-url | itu/itu-sup64.md |
+| jrc-2020 | complete | ok | jrc/jrc-2020.md |
+| lovehagen-user-devices-embodied-2023 | metadata-only | unreachable | lovehagen/lovehagen-user-devices-embodied-2023.md |
+| lunden-european-telecom-operators-2022 | complete | ok | lunden/lunden-european-telecom-operators-2022.md |
+| malmodin-ict-sector-2020-outcome | metadata-only | unreachable | malmodin/malmodin-ict-sector-2020-outcome.md |
+| malmodin-lunden-ict-em-2018 | complete | ok | malmodin/malmodin-lunden-ict-em-2018.md |
+| mytton-network-energy-power-model-2024 | metadata-only | unreachable | mytton/mytton-network-energy-power-model-2024.md |
+| ngmn-esr | incomplete | no-url | ngmn/ngmn-esr.md |
+| nokia-epd-no-public-declaration | metadata-only | mismatch | nokia/nokia-epd-no-public-declaration.md |
+| oecd-networks | complete | ok | oecd/oecd-networks.md |
+| orange-cdp-climate-response-2026 | metadata-only | mismatch | orange/orange-cdp-climate-response-2026.md |
+| orange-climate-transition-plan-2025 | complete | ok | orange/orange-climate-transition-plan-2025.md |
+| orange-urd-2025 | complete | ok | orange/orange-urd-2025.md |
+| pcaf-2025 | incomplete | mismatch | pcaf/pcaf-2025.md |
+| radonjic-tompa-telecom-scope3-2018 | metadata-only | unreachable | radonjic/radonjic-tompa-telecom-scope3-2018.md |
+| sba-sustainability-report-2025 | complete | ok | sba/sba-sustainability-report-2025.md |
+| sbti-cnzs-2026 | complete | ok | sbti/sbti-cnzs-2026.md |
+| sbti-cnzs-criteria-2026 | complete | ok | sbti/sbti-cnzs-criteria-2026.md |
+| sbti-cnzs-v2-2026 | complete | ok | sbti/sbti-cnzs-v2-2026.md |
+| sbti-ict-2020 | complete | ok | sbti/sbti-ict-2020.md |
+| sbti-near-term-criteria-2026 | complete | ok | sbti/sbti-near-term-criteria-2026.md |
+| telefonica-aenor-2025 | metadata-only | unreachable | telefonica/telefonica-aenor-2025.md |
+| telefonica-ar-2023 | incomplete | no-url | telefonica/telefonica-ar-2023.md |
+| telefonica-ar-2025 | incomplete | no-url | telefonica/telefonica-ar-2025.md |
+| telefonica-cdp-climate-response-2026 | complete | ok | telefonica/telefonica-cdp-climate-response-2026.md |
+| telefonica-climate-action-plan-2026 | complete | ok | telefonica/telefonica-climate-action-plan-2026.md |
+| telekom-cdp-climate-response-2025 | complete | ok | telekom/telekom-cdp-climate-response-2025.md |
+| telekom-climate-transition-plan-2025 | complete | ok | telekom/telekom-climate-transition-plan-2025.md |
+| tim-ar-2024 | complete | ok | tim/tim-ar-2024.md |
+| tim-ar-2025 | complete | ok | tim/tim-ar-2025.md |
+| tim-brasil-cdp-climate-response-2026 | complete | ok | tim/tim-brasil-cdp-climate-response-2026.md |
+| tim-climate-transition-plan-2026 | complete | ok | tim/tim-climate-transition-plan-2026.md |
+| tim-sr-2023 | incomplete | no-url | tim/tim-sr-2023.md |
+| tmobile-2025 | metadata-only | mismatch | tmobile/tmobile-2025.md |
+| tmobile-crr-2025 | metadata-only | mismatch | tmobile/tmobile-crr-2025.md |
+| tpt-disclosure-framework-2023 | complete | ok | tpt/tpt-disclosure-framework-2023.md |
+| unctad-der-2024 | complete | ok | unctad/unctad-der-2024.md |
+| vantage-towers-sustainability-report-fy25 | complete | ok | vantage/vantage-towers-sustainability-report-fy25.md |
+| verizon-2024 | complete | ok | verizon/verizon-2024.md |
+| verizon-2025 | complete | ok | verizon/verizon-2025.md |
+| verizon-emissions | metadata-only | wrong-endpoint | verizon/verizon-emissions.md |
+| vodafone-ar-2025 | complete | ok | vodafone/vodafone-ar-2025.md |
+| vodafone-cdp-climate-response-2025 | complete | ok | vodafone/vodafone-cdp-climate-response-2025.md |
+| vodafone-climate-transition-plan-2025-2027 | complete | ok | vodafone/vodafone-climate-transition-plan-2025-2027.md |
+| vodafone-esg-2025 | complete | ok | vodafone/vodafone-esg-2025.md |
+| world-bank-greentel | incomplete | no-url | worldbank/world-bank-greentel.md |
+
+*Nota: una chiave duplicata appare una sola riga nella tabella; i percorsi completi sono elencati qui.*
+
+*Tabella basata su verification-state.json dove presente, altrimenti stato da front-matter e never-verified per card con hash registrato ma senza stato di verifica.*
+
+## Retirement candidates (21 source cards without active verification; decision of removal reserved to the owner):
+
+- **adem/adem-arcep.md**
+- **americantower/american-tower-energy-ghg-data-supplement-2025.md**
+- **americantower/american-tower-sustainability-report-2025.md**
+- **att/att-2025.md**
+- **att/att-ghg-2025.md**
+- **belkhir/belkhir-elmeligi-ict-footprint-2018.md**
+- **bieser/bieser-2024.md**
+- **cisco/cisco-8011-lca-2023.md**
+- **cisco/cisco-8201-sys-lca-2024.md**
+- **cisco/cisco-c8300-1n1s-6t-lca-2024.md**
+- **cisco/cisco-c9300-48p-lca-2024.md**
+- **cisco/cisco-c9500-48y4c-lca-2024.md**
+- **cisco/cisco-ir1101-k9-lca-2024.md**
+- **cisco/cisco-mds-9148v-pcf-2025.md**
+- **cisco/cisco-n9324c-se1u-lca-2025.md**
+- **ckh/ckh-ghg.md**
+- **connect/connect-europe-2026.md**
+- **cordella-2021.md**
+- **eu/csrd-2022-2464.md**
+- **eu/csrd-2026-470.md**
+- **oecd/oecd-networks.md**
+

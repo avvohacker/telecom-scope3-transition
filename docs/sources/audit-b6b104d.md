@@ -123,8 +123,7 @@ verification apparatus that is supposed to police it.
   unreachable 17, never-verified 83) contradicts the headline (16 / 27 / 8 / 28 / 37) in the same
   file.
 - `README.md:60` offers "88 source cards with verdicts" for a register that lists 133.
-- `docs/verification.html:118` locates the GSMA 116-operators / 85%-of-connections sentence at
-  "Executive summary, p. 3"; the sentence is on page 5 of the report.
+- `docs/verification.html:118` locates the GSMA 116-operators / 85%-of-connections sentence at "Executive summary, p. 3". That locator is right: the report's own contents list puts the Executive summary at printed page 3, which is PDF page 5. The source card and `corpus/00-telecom-value-chain.md:80` said "p. 5", mixing the PDF page with the printed page; both were corrected on 2026-12-09.
 - `.verify/` is tracked in Git and contains 3,590 files of a Python virtual environment; the
   working tree is 685 MB.
 

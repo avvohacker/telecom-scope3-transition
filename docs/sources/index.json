@@ -59,9 +59,9 @@
   }
  ],
  "totals": {
-  "sources": 130,
+  "sources": 131,
   "downloaded": 99,
-  "metadata_only": 31,
+  "metadata_only": 32,
   "domains": 7
  },
  "rows": [
@@ -127,6 +127,7 @@
 {"id": "adem-arcep", "title": "ADEME-Arcep Study on Digital Environmental Footprint", "domain": "net-zero", "host": "arcep.fr", "publisher": "ADEME & Arcep", "year": 2023, "url": "https://www.arcep.fr/uploads/tx_gspublication/etude-prospective-2030-2050_mars2023.pdf", "sha256": "b8e8030ec509596a856924654389497432fe368a70ba6e6b1a60b36efad629b4", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/adem/adem-arcep.md"},
 {"id": "telefonica-ar-2023", "title": "Telefónica Consolidated Annual Report 2023: Management and Sustainability Report", "domain": "net-zero", "host": "telefonica.com", "publisher": "Telefónica", "year": 2023, "url": "https://www.telefonica.com/en/wp-content/uploads/sites/5/2024/03/management-sustainability-report-2023.pdf", "sha256": "b5f8cc583e41898211de2a23d712d0ec1b266be271573095f9fc39b81df15837", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/telefonica/telefonica-ar-2023.md"},
 {"id": "tim-sr-2023", "title": "TIM S.p.A. Sustainability Report 2023", "domain": "net-zero", "host": "gruppotim.it", "publisher": "TIM S.p.A.", "year": 2023, "url": "https://www.gruppotim.it/content/dam/gt/sostenibilita/doc-bilanci/2023/TIM-Sustainability-Report-2023-ENG.pdf", "sha256": "d4f68a7ac6186577df23af40314726ecbfb1815ae93884861440ec3da858422c", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/tim/tim-sr-2023.md"},
+{"id": "cordella-2021", "title": "Reducing the carbon footprint of ICT products through material efficiency strategies", "domain": "net-zero", "host": "doi.org", "publisher": "Cordella, Alfieri and Sanfelix", "year": 2021, "url": "https://doi.org/10.1111/jiec.13119", "sha256": "", "accessed": "2026-12-07", "status": "metadata-only", "card": "sources/cordella-2021.md"},
 {"id": "ericsson-ran", "title": "Ericsson. Breaking the Energy Curve in RAN", "domain": "estimates", "host": "ericsson.com", "publisher": "Ericsson", "year": 2026, "url": "https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/breaking-the-energy-curve-in-ran", "sha256": "", "accessed": "2026-12-07", "status": "metadata-only", "card": "sources/ericsson/ericsson-ran.md"},
 {"id": "iea-key-ai-2026", "title": "International Energy Agency (IEA) Key Trends in Energy and AI 2026", "domain": "estimates", "host": "iea.org", "publisher": "International Energy Agency (IEA)", "year": 2026, "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai", "sha256": "", "accessed": "2026-12-07", "status": "metadata-only", "card": "sources/iea/iea-key-ai-2026.md"},
 {"id": "iso-30134-2", "title": "ISO/IEC 30134-2:2026 Information technology — Data centres — Key performance indicators — Part 2: Power usage effectiveness (PUE)", "domain": "estimates", "host": "iso.org", "publisher": "International Organization for Standardization (ISO) and International Electrotechnical Commission (IEC)", "year": 2026, "url": "https://www.iso.org/obp/ui#iso:std:iso-iec:30134:-2:ed-2:v1:en", "sha256": "", "accessed": "2026-12-07", "status": "metadata-only", "card": "sources/iso/iso-30134-2.md"},
