@@ -36,3 +36,5 @@ licence: "No reuse licence stated in the document; all rights reserved by the pu
 
 - PDF: <https://www.cht.com.tw/home/cht/-/media/web/pdf/sustainability/csr-report-download/csr-report-en/2025/2025-esg-report-en.pdf?sc_lang=en>
 - Corpus bibliography entry: `CHUNGHWA-2025`.
+
+**Unverified totals (checked 2026-12-09).** A former local registry listed 1,787,620 tCO2e (Tracenable) and the integer 1,706,690 tCO2e. Searched in this PDF in the forms 1,787,620; 1787620; 1.787.620; 1 787 620; 1,706,690; and 1706690: 1,787,620 never occurs; 1,706,690 occurs only inside the printed decimal 1,706,690.1409 (PDF p. 30 line 27, p. 32 line 103, p. 95 line 90), also rounded there as 1,706,700 (p. 27). The integer form has no source as printed; cite the full decimal or the rounded 1,706,700 with its page.
