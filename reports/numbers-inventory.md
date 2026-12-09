@@ -6,10 +6,10 @@ Corpus release: `0.6`. Schema version: `1`.
 
 ## Headline
 
-- **5339 values** in 30 files.
-- **2342 in tables**, **2766 in prose**, **231 in fenced code blocks**.
+- **5341 values** in 30 files.
+- **2342 in tables**, **2768 in prose**, **231 in fenced code blocks**.
 - 28 indexed corpus documents, the bibliography register (29 Markdown files under `corpus/`) and the export `dist/tables.csv`.
-- 313 values carry a note: an approximation, a range, a separator that can be read two ways or a derived marker.
+- 315 values carry a note: an approximation, a range, a separator that can be read two ways or a derived marker.
 
 ## Ten files with the most values
 
@@ -18,7 +18,7 @@ Corpus release: `0.6`. Schema version: `1`.
 | 1 | `corpus/reference/company-data-cards.md` | 1578 | 579 | 999 | 0 |
 | 2 | `corpus/reference/verification.md` | 622 | 574 | 48 | 0 |
 | 3 | `dist/tables.csv` | 614 | 614 | 0 | 0 |
-| 4 | `corpus/reference/bibliography.md` | 445 | 0 | 445 | 0 |
+| 4 | `corpus/reference/bibliography.md` | 447 | 0 | 447 | 0 |
 | 5 | `corpus/23-esrs-e1-1-transition-plan.md` | 392 | 215 | 177 | 0 |
 | 6 | `corpus/22-csrd-esrs-2026.md` | 218 | 59 | 159 | 0 |
 | 7 | `corpus/20-calculation-recipes.md` | 206 | 8 | 100 | 98 |
@@ -34,7 +34,7 @@ Corpus release: `0.6`. Schema version: `1`.
 | share | 250 | A proportion of a stated whole (a share of a total, in per cent). |
 | percentage | 475 | A percentage that is not a share of a stated whole: a rate, a change or a target. |
 | year | 1070 | A calendar year, a fiscal year, a date or a target year. |
-| count | 764 | A number of things: operators, sites, categories, countries, units of equipment. |
+| count | 766 | A number of things: operators, sites, categories, countries, units of equipment. |
 | intensity | 104 | A quantity per unit: energy per data volume, emissions per connection or per kilometre. |
 | temperature | 16 | A temperature, in practice a climate threshold such as 1.5 C or 2 C. |
 | energy | 73 | An amount of energy or power (kWh, MWh, GWh, TWh, kW, MW). |
@@ -72,12 +72,12 @@ Corpus release: `0.6`. Schema version: `1`.
 | `corpus/22-csrd-esrs-2026.md` | 218 | 59 | 159 | 0 |
 | `corpus/23-esrs-e1-1-transition-plan.md` | 392 | 215 | 177 | 0 |
 | `corpus/24-data-centres-ai-demand.md` | 120 | 0 | 120 | 0 |
-| `corpus/reference/bibliography.md` | 445 | 0 | 445 | 0 |
+| `corpus/reference/bibliography.md` | 447 | 0 | 447 | 0 |
 | `corpus/reference/company-data-cards.md` | 1578 | 579 | 999 | 0 |
 | `corpus/reference/glossary.md` | 27 | 0 | 27 | 0 |
 | `corpus/reference/verification.md` | 622 | 574 | 48 | 0 |
 | `dist/tables.csv` | 614 | 614 | 0 | 0 |
-| **Total** | **5339** | **2342** | **2766** | **231** |
+| **Total** | **5341** | **2342** | **2768** | **231** |
 
 ## Exported table values by source column
 
@@ -101,7 +101,7 @@ A value is never adjusted here. Where the printed form can be read in more than 
 
 | Note | Values |
 |---|---:|
-| printed as a range | 149 |
+| printed as a range | 151 |
 | stated approximately | 141 |
 | marked derived | 14 |
 | dot and three decimals: could be a thousands separator, read as printed | 11 |

@@ -72,7 +72,7 @@ This matches the order of magnitude of the GSMA Intelligence benchmark, which is
 | Renewable electricity | Decarbonise the kWh that remains | Does not reduce energy use; instrument quality matters |
 | Decommissioning legacy | Remove 2G/3G equipment | Service migration and customer impact |
 
-ITU-T L.1390 describes 5G RAN energy-saving technologies, including dynamic scaling of resources to demand and AI-based control. `[ITU-L1390, §6]`
+ITU-T L.1390 describes 5G RAN energy-saving technologies, including dynamic scaling of resources to demand and AI-based control. `[ITU-L1390, §7.1, §8, §9]`
 
 ## The efficiency paradox
 

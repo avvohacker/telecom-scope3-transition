@@ -1,39 +1,48 @@
 ---
 id: iea-key-ai-2026
-title: "International Energy Agency (IEA) Key Trends in Energy and AI 2026"
+title: "Energy and AI: Key Questions — 2026 update"
 publisher: "International Energy Agency (IEA)"
 domain: estimates
 year: 2026
+version: "Key Questions on Energy and AI, 2026"
 url: https://www.iea.org/reports/key-questions-on-energy-and-ai
+file_url: https://www.iea.org/files/3179f7f8-01f6-4dd6-bffa-c9f7b73f1dc9/KeyQuestionsonEnergyandAI.pdf
 accessed: 2026-12-07
-status: metadata-only
-sha256: ""
+verification_method: browser-session
+status: downloaded
+link_status: "2026-12-09 downloaded in a browser session from https://www.iea.org/files/3179f7f8-01f6-4dd6-bffa-c9f7b73f1dc9/KeyQuestionsonEnergyandAI.pdf: 6135548 bytes, 138 pages, SHA-256 a3a47f07b35420e74b243878f631192b04788110db3c75275feb0fbdee7f4858 (matches the card). A scripted client gets HTTP 403 with a Cloudflare interstitial from this host, so the register records ok-external and the run is kept in external-observations.json."
+sha256: a3a47f07b35420e74b243878f631192b04788110db3c75275feb0fbdee7f4858
+bytes: 6135548
+pages: 138
 licence: "© International Energy Agency, 2026. All rights reserved."
 corpus_keys: [IEA-KEY-AI-2026]
-link_status: "HTTP 403 Cloudflare bot-blocked; PDF not obtainable by automated downloader. The document exists and is valid but requires JavaScript-enabled browser and likely IEA account login."
 ---
 
-# International Energy Agency (IEA) Key Trends in Energy and AI 2026
+# IEA — Key Questions on Energy and AI (2026)
 
 **Publisher.** International Energy Agency (IEA).
 
-**Year and version.** 2026.
+**Year and version.** 2026 update of the Key Questions on Energy and AI report.
 
-**Official URL.** <https://www.iea.org/reports/key-questions-on-energy-and-ai>
+**Official URL.** Landing page: <https://www.iea.org/reports/key-questions-on-energy-and-ai>. The report is served as a free PDF at <https://www.iea.org/files/3179f7f8-01f6-4dd6-bffa-c9f7b73f1dc9/KeyQuestionsonEnergyandAI.pdf>, with no account.
 
 **Accessed.** 2026-12-07.
 
-**File.** Metadata-only: the publisher's webpage returns HTTP 403 (Cloudflare bot challenge) for automated downloader; PDF not obtainable without human interaction (JavaScript-enabled browser and likely IEA account login required). The document exists and is valid per publisher, but cannot be downloaded via script.
+**File.** `KeyQuestionsonEnergyandAI.pdf`, 6,135,548 bytes, 138 pages, SHA-256 `a3a47f07b35420e74b243878f631192b04788110db3c75275feb0fbdee7f4858`. Served from `iea.org` behind Cloudflare, which answers a scripted client with an HTTP 403 interstitial ("Just a moment..."); taken in a browser session on 2026-12-09 and hashed there.
 
-**Rights.** `© International Energy Agency, 2026. All rights reserved.` This card records metadata and the exact blockage reason; it does not reproduce the data.
+**What the hash covers.** The recorded hash and byte count prove that the address serves this file. They do not prove the figures, which were read in the browser session and are quoted below with their locator.
 
-**What it contains that the corpus needs** (based on publisher description of IEA Key Questions on Energy and AI reports)
+**Rights.** `© International Energy Agency, 2026. All rights reserved.` This card records metadata, one locator and the link; it does not reproduce the report.
 
-- Analysis of key trends in electricity demand from AI workloads, data centre energy consumption, and projections to 2026-2030.
-- Indirect emissions and critical-mineral concentration related to artificial intelligence.
-- Country-level and global outlooks on electricity consumption by AI workloads, including implications for net-zero pathways.
+## What it contains that the corpus needs
 
-**Links**
+- Data-centre electricity consumption for 2025: **485 TWh**, up 17% year on year, in the executive summary.
+- Consumption by AI-focused data centres: **up 50%** year on year, executive summary, p. 10.
+- Central projection: data-centre consumption roughly doubles by 2030, while consumption by AI-focused data centres triples.
+- Country-level and global outlooks on electricity consumption by AI workloads, with implications for net-zero pathways.
 
-- Landing page: <https://www.iea.org/reports/key-questions-on-energy-and-ai> (HTTP 403 for bot-blocked automated downloader)
+## Links
+
+- Landing page: <https://www.iea.org/reports/key-questions-on-energy-and-ai>
+- PDF (free, Cloudflare-protected against scripted clients): <https://www.iea.org/files/3179f7f8-01f6-4dd6-bffa-c9f7b73f1dc9/KeyQuestionsonEnergyandAI.pdf>
 - Corpus bibliography entry: `IEA-KEY-AI-2026`.

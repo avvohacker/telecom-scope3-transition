@@ -87,10 +87,11 @@ def parse_front_matter(filepath):
     if m:
         fields["url"] = m.group(1) or m.group(2)
 
-    # file_url: handles "quoted" or unquoted
-    m = re.search(r'file_url\s*:?"(https?[^"]*)"?|file_url\s*:\s*(https?\S+)', fm_text)
+    # file_url: quoted or unquoted, with or without a space after the colon.
+    # ITU download links carry "!!" in the query, so their cards quote them.
+    m = re.search(r'file_url\s*:?\s*"?(https?[^\s"]+)"?', fm_text)
     if m:
-        fields["file_url"] = m.group(1) or m.group(2)
+        fields["file_url"] = m.group(1)
 
     # bytes: unquoted integer
     m = re.search(r'bytes\s*:\s*(\d+)', fm_text)

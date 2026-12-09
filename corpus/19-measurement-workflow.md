@@ -91,9 +91,9 @@ ITU-T L.1420 provides an organizational ICT methodology that supplements ISO 140
 
 ## Life cycle assessment of goods, networks and services
 
-A Scope 3 inventory measures a company; a life cycle assessment (LCA) measures a product system: one item of equipment, one network or one service. ITU-T L.1410 is the method for the second. It sets the four phases (goal and scope, inventory, impact assessment, interpretation), the boundary that decides which processes belong to the system, and the allocation between a network and the services it carries. `[ITU-L1410, §1 Scope, p. 1]`
+A Scope 3 inventory measures a company; a life cycle assessment (LCA) measures a product system: one item of equipment, one network or one service. ITU-T L.1410 is the method for the second. It sets the four phases (goal and scope, inventory, impact assessment, interpretation), the boundary that decides which processes belong to the system, and the allocation between a network and the services it carries. `[ITU-L1410, cl. 7.2-7.3, p. 19]`
 
-An operator needs it twice: to build a supplier's cradle-to-gate figure from components rather than take an industry average, and to state its own network footprint per unit of service. Part II of the recommendation covers the comparison with a reference product system, which is the framework behind any claim that a service avoids emissions elsewhere. `[ITU-L1410, §1 Scope, p. 1]`
+An operator needs it twice: to build a supplier's cradle-to-gate figure from components rather than take an industry average, and to state its own network footprint per unit of service. Part II of the recommendation covers the comparison with a reference product system, which is the framework behind any claim that a service avoids emissions elsewhere. `[ITU-L1410, Introduction, p. viii]`
 
 L.1420 aggregates LCA results at organisational level, so per-network results can be summed under the organisational boundary and period instead of being re-estimated at each site. `[ITU-L1420, §8]`
 

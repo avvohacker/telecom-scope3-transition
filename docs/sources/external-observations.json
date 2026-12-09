@@ -112,6 +112,16 @@
       "bytes": 7082955,
       "pages": 48,
       "card": "tmobile/tmobile-crr-2025.md"
+    },
+    {
+      "key": "iea-key-ai-2026",
+      "observed": "2026-12-09",
+      "method": "browser-session",
+      "address": "https://www.iea.org/files/3179f7f8-01f6-4dd6-bffa-c9f7b73f1dc9/KeyQuestionsonEnergyandAI.pdf",
+      "sha256": "a3a47f07b35420e74b243878f631192b04788110db3c75275feb0fbdee7f4858",
+      "bytes": 6135548,
+      "pages": 138,
+      "card": "iea/iea-key-ai-2026.md"
     }
   ]
 }

@@ -11,7 +11,7 @@
   },
   "bibliography": {
     "path": "corpus/reference/bibliography.md",
-    "sha256": "8be5015d4b7164023f73744f408a3f371ef3313a04e5d77f32fe7cb47a84788a"
+    "sha256": "2f4580e4cfd5bb92a151fdfe6b351b7c6ebe9d29ff419d69312d85488da48363"
   },
   "csv": {
     "path": "dist/tables.csv",

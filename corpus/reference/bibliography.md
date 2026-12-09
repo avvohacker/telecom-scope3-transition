@@ -195,8 +195,8 @@ Connect Europe. *State of Digital Communications 2026*, February 2026. The Scope
 
 Published: 2025.
 
-Deutsche Telekom. *Corporate Responsibility Report 2025: Circular Economy*, 2025.
-<https://report.telekom.com/cr-report/2025/environment/circular-economy.html>
+Deutsche Telekom. *Corporate Responsibility Report 2025*, 2025. The circular-economy chapter starts on p. 53; the refurbishment figures are on p. 58 and the Telekom Equipment Exchange on p. 59.
+<https://report.telekom.com/cr-report/2025/_assets/downloads/entire-dtag-cr25.pdf>
 
 ### DT-AR-2024
 
@@ -476,7 +476,7 @@ ITU-T. *Recommendation L.1420: Methodology for energy consumption and greenhouse
 
 Published: 2024.
 
-ITU-T. *Recommendation L.1410: Methodology for environmental life cycle assessments of information and communication technology goods, networks and services*, ITU-T L.1410 (11/2024), approved November 2024. Part I sets out the life cycle assessment framework for goods, networks and services; Part II covers the comparative analysis against a reference product system (Summary, p. 2).
+ITU-T. *Recommendation L.1410: Methodology for environmental life cycle assessments of information and communication technology goods, networks and services*, ITU-T L.1410 (11/2024), approved November 2024. Part I (clauses 6-11) sets out the life cycle assessment framework for goods, networks and services; Part II (clauses 12-15) covers the comparative analysis against a reference product system (Introduction, p. viii).
 <https://www.itu.int/rec/T-REC-L.1410>
 
 ### ITU-L1450

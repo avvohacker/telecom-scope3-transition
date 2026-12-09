@@ -34,21 +34,21 @@ Legenda colonna 'verdict' (dalla stato verifica):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 91 |
+| card state | complete | 96 |
 | card state | incomplete | 15 |
-| card state | metadata-only | 30 |
+| card state | metadata-only | 24 |
 | card state | no-url | 0 |
-| verdict     | ok | 79 |
-| verdict     | ok-external | 11 |
+| verdict     | ok | 83 |
+| verdict     | ok-external | 12 |
 | verdict     | mismatch | 5 |
-| verdict     | unreachable | 11 |
-| verdict     | wrong-endpoint | 12 |
+| verdict     | unreachable | 10 |
+| verdict     | wrong-endpoint | 7 |
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-url | 18 |
 | verdict     | never-verified | 0 |
-| **Total** | **136** |
+| **Total** | **135** |
 
-## Downloads recorded outside the automated fetcher (11)
+## Downloads recorded outside the automated fetcher (12)
 
 The publishers below answer a scripted client with HTTP 403 and serve the file to a real browser session. The file was downloaded that way, and the hash, byte count and page count were measured on it. The card is `ok-external` when it declares the same hash and byte count: the tools in this repository can check that match, but cannot repeat the download.
 
@@ -62,6 +62,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | cisco-ir1101-k9-lca-2024 | 2026-12-09 | browser-session | 666192 | 40 | `03b1ee1f08d5d2055a1ac4707e2329be296c58909dd7f01cfc7ed5d938fc64bc` |
 | cisco-mds-9148v-pcf-2025 | 2026-12-09 | browser-session | 154108 | 3 | `d5d1ee29f1d6c7c694679180f8503aa18a09ab1ea41a4a850baf2cfeea48b3b6` |
 | cisco-n9324c-se1u-lca-2025 | 2026-12-09 | browser-session | 638062 | 42 | `2f101fdd55fbddfcd1a11e58fd4b2b32bc0d1bc689aa2928b4c76422608c38ac` |
+| iea-key-ai-2026 | 2026-12-09 | browser-session | 6135548 | 138 | `a3a47f07b35420e74b243878f631192b04788110db3c75275feb0fbdee7f4858` |
 | ihs-towers-sustainability-report-2025 | 2026-12-09 | browser-session | 8925517 | 67 | `82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75` |
 | tmobile-2025 | 2026-12-09 | browser-session | 219398 | 5 | `9dc3380bcf904ad9973ef8bd586c212f906712a0a94126fc3e840ef52d6144a5` |
 | tmobile-crr-2025 | 2026-12-09 | browser-session | 7082955 | 48 | `0e4b2553171449078831c47c2f13a55f34843ea80200ba8a9f4da1904f194fb1` |
@@ -107,7 +108,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | desnz-2026 | incomplete | mismatch | desnz/desnz-2026.md |
 | dt-ar-2024 | incomplete | no-url | telefonica/dt-ar-2024.md |
 | dt-ar-2025 | complete | ok | dt/dt-ar-2025.md |
-| dt-cr-2025 | metadata-only | wrong-endpoint | dt/dt-cr-2025.md |
+| dt-cr-2025 | complete | ok | dt/dt-cr-2025.md |
 | ecorating-methodology | incomplete | no-url | ecorating/ecorating-methodology.md |
 | equinix-2025 | complete | ok | equinix/equinix-2025.md |
 | equinix-report-2025 | incomplete | no-url | equinix/equinix-report-2025.md |
@@ -139,17 +140,16 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | gsmai-true-north-2024 | complete | ok | gsma/gsmai-true-north-2024.md |
 | iea-2025 | metadata-only | unreachable | iea/iea-2025.md |
 | iea-energy-ai | metadata-only | no-url | iea/iea-energy-ai.md |
-| iea-key-ai-2026 | metadata-only | unreachable | iea/iea-key-ai-2026.md |
+| iea-key-ai-2026 | complete | ok-external | iea/iea-key-ai-2026.md |
 | ifrs-s2 | complete | ok | eu/ifrs-s2.md |
 | ifrs-transition-guidance | complete | ok | eu/ifrs-transition-guidance.md |
 | ihs-towers-sustainability-report-2025 | complete | ok-external | ihs/ihs-towers-sustainability-report-2025.md |
 | iso-30134-2 | metadata-only | no-url | iso/iso-30134-2.md |
 | itu-e-2025 | complete | ok | itu/itu-e-2025.md |
-| itu-l1024 | metadata-only | wrong-endpoint | itu/itu-l1024.md |
-| itu-l1037 | metadata-only | wrong-endpoint | itu/itu-l1037.md |
-| itu-l1390 | metadata-only | wrong-endpoint | itu/itu-l1390.md |
-| itu-l1410 | metadata-only | wrong-endpoint | itu/itu-l1410.md |
-| itu-l1410-2024 | complete | ok | itu/itu-l1410-2024.md |
+| itu-l1024 | complete | ok | itu/itu-l1024.md |
+| itu-l1037 | complete | ok | itu/itu-l1037.md |
+| itu-l1390 | complete | ok | itu/itu-l1390.md |
+| itu-l1410 | complete | ok | itu/itu-l1410.md |
 | itu-l1420-2012 | complete | ok | itu/itu-l1420-2012.md |
 | itu-l1450 | complete | ok | itu/itu-l1450.md |
 | itu-l1450-2025 | complete | ok | itu/itu-l1450-2025.md |
