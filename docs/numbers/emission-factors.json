@@ -159,10 +159,12 @@
       "corpus_value": "130",
       "unit": "kgCO2e per MWh",
       "card": "desnz-2026",
-      "formula": "0.13 * 1000",
+      "formula": "{ef-09} * 1000",
       "page": "arithmetic on ef-09",
       "verdict": "matches",
-      "note": "One MWh is 1,000 kWh, so the factor per MWh is a thousand times the factor per kWh."
+      "note": "One MWh is 1,000 kWh, so the factor per MWh is a thousand times the factor per kWh (ef-09, itself the DESNZ 0.13096 rounded to 2 decimals). Exact, no rounding field needed.",
+      "origin": "derived",
+      "chain": "ef-09 (0.13 kgCO2e per kWh) * 1000 = 130; declared 130; exact at the printed precision (0 decimals). Arithmetic verified 2026-12-09: the row stays as a derived row naming its mother row; the 1000 is the true unit conversion 1 MWh = 1,000 kWh."
     },
     {
       "id": "ef-11",
@@ -171,10 +173,12 @@
       "corpus_value": "130",
       "unit": "tCO2e per GWh",
       "card": "desnz-2026",
-      "formula": "0.13 * 1000000 / 1000",
+      "formula": "{ef-09} * 1000000 / 1000",
       "page": "arithmetic on ef-09",
       "verdict": "matches",
-      "note": "One GWh is one million kWh; 0.13 kg each gives 130,000 kg, which is 130 tonnes."
+      "note": "One GWh is one million kWh; 0.13 kg each gives 130,000 kg, which is 130 tonnes. Exact, no rounding field needed.",
+      "origin": "derived",
+      "chain": "ef-09 (0.13 kgCO2e per kWh) * 1000000 / 1000 = 130; declared 130; exact at the printed precision (0 decimals). Arithmetic verified 2026-12-09: the row stays as a derived row naming its mother row; 1 GWh = 1,000,000 kWh and 1000 kg = 1 t are true conversions."
     }
   ]
 }

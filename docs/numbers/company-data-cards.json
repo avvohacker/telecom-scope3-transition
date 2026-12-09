@@ -659,7 +659,8 @@
       "pdf_page": 9,
       "quoted_line": "Category 1: Purchased Goods & Services 2,836,562 1 36.2% 36.2%",
       "verdict": "matches",
-      "note": "The ten category lines are printed on this page and add to 7,831,938 tCO2e, one tonne above the 7,831,937 the card reports; the addends are not separate quantities of the chapter, so the formula carries their printed values."
+      "note": "The ten category lines are printed on this page and add to 7,831,938 tCO2e, one tonne above the 7,831,937 the card reports; the addends are not separate quantities of the chapter, so the formula carries their printed values.",
+      "chain": "Printed addends on att-9 (PDF page 9): 2,836,562 + 2,214,103 + 989,006 + 745,741 + 463,597 + 325,923 + 105,733 + 78,884 + 54,746 + 17,643 = 7,831,938; declared 7,831,938; exact. Arithmetic verified 2026-12-09: the row stays; the addends are printed lines of the same page, not separate ledger rows, so the formula carries their printed values (origin derived would need row references that do not exist)."
     },
     {
       "id": "vz-01",
@@ -767,7 +768,8 @@
       "pdf_page": 3,
       "quoted_line": "283,397",
       "verdict": "matches",
-      "note": "The schedule prints Scope 1 of 283,397 MTCO2e and Scope 2 market-based of 878,832 MTCO2e and prints no Scope 1+2 total; the card adds them, and the tool evaluates that addition."
+      "note": "The schedule prints Scope 1 of 283,397 MTCO2e and Scope 2 market-based of 878,832 MTCO2e and prints no Scope 1+2 total; the card adds them, and the tool evaluates that addition. Verified: 283397 + 878832 = 1162229, exact.",
+      "chain": "Printed addends on vz-3 (PDF page 3): 283,397 + 878,832 = 1,162,229; declared 1,162,229; exact. Arithmetic verified 2026-12-09: the row stays; the two addends are printed lines of the same page with no ledger rows of their own, so the formula carries their printed values."
     },
     {
       "id": "vz-07",
@@ -784,7 +786,8 @@
       "formula": "{vz-05} + {vz-06}",
       "verdict": "matches",
       "card": "verizon-2025",
-      "note": "The rows it names give 11,999,234 + 1,162,229; the tool rebuilds the total from them."
+      "note": "The rows it names give 11,999,234 + 1,162,229 = 13,161,463; the tool rebuilds the total from them. Exact.",
+      "chain": "vz-05 (11,999,234 tCO2e) + vz-06 (1,162,229 tCO2e) = 13,161,463; declared 13,161,463; exact at the printed precision (0 decimals). Arithmetic verified 2026-12-09: the row stays as a derived row naming its two mother rows."
     },
     {
       "id": "tmus-01",
@@ -1297,7 +1300,8 @@
       "pdf_page": 3,
       "quoted_line": "1,655,800 1,508,100 1,715,200 1,888,100",
       "verdict": "matches",
-      "note": "The printed total and the card's derived total are 100 tCO2e apart; the formula carries the two printed values."
+      "note": "The printed total and the card's derived total are 100 tCO2e apart; the formula carries the two printed values.",
+      "chain": "1715200 - 1715100 = 100; declared 100; exact. Arithmetic verified 2026-12-09: the row stays. The two addends are the printed total (eq-10, source 1,715,200) and the card total (eq-11 corpus 1,715,100), but eq-17 cannot be written as {eq-10} - {eq-11} because an autonomous row contributes its source value and eq-11 source value is 1,715,200, which would give 0; the formula therefore carries the two printed values."
     }
   ]
 }

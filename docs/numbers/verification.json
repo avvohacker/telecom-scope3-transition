@@ -401,8 +401,9 @@
       "evidence": "eq-3",
       "pdf_page": 3,
       "quoted_line": "1,655,800 1,508,100 1,715,200 1,888,100",
-      "note": "The printed total of 1,715,200 tCO2e and the derived total of 1,715,100 tCO2e are 100 tCO2e apart; the formula carries the two printed values.",
-      "page_line": 15
+      "note": "The printed total of 1,715,200 tCO2e and the derived total of 1,715,100 tCO2e are 100 tCO2e apart; the formula carries the two printed values. Verified: 1715200 - 1715100 = 100, exact.",
+      "page_line": 15,
+      "chain": "1715200 - 1715100 = 100; declared 100; exact. Arithmetic verified 2026-12-09: the row stays. The printed total 1,715,200 and the derived total 1,715,100 have no ledger rows in this file, so the formula carries the two printed values; {eq-10} - {eq-11} belongs to the company-cards ledger and would give 0 there because eq-11 contributes its source value 1,715,200."
     },
     {
       "id": "vr-47",

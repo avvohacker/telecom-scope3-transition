@@ -139,20 +139,20 @@
         <tr data-verdict="matches">
           <td><code>130</code></td>
           <td>kgCO2e per MWh</td>
-          <td><span class="small">0.13 * 1000</span></td>
+          <td><span class="small">{ef-09} * 1000</span></td>
           <td>arithmetic on ef-09<br><span class="small"></span></td>
           <td><a href="sources.html">desnz-2026</a></td>
           <td>matches</td>
-          <td>One MWh is 1,000 kWh, so the factor per MWh is a thousand times the factor per kWh.</td>
+          <td>One MWh is 1,000 kWh, so the factor per MWh is a thousand times the factor per kWh (ef-09, itself the DESNZ 0.13096 rounded to 2 decimals). Exact, no rounding field needed.<br><span class="small">Chain: ef-09 (0.13 kgCO2e per kWh) * 1000 = 130; declared 130; exact at the printed precision (0 decimals). Arithmetic verified 2026-12-09: the row stays as a derived row naming its mother row; the 1000 is the true unit conversion 1 MWh = 1,000 kWh.</span></td>
         </tr>
         <tr data-verdict="matches">
           <td><code>130</code></td>
           <td>tCO2e per GWh</td>
-          <td><span class="small">0.13 * 1000000 / 1000</span></td>
+          <td><span class="small">{ef-09} * 1000000 / 1000</span></td>
           <td>arithmetic on ef-09<br><span class="small"></span></td>
           <td><a href="sources.html">desnz-2026</a></td>
           <td>matches</td>
-          <td>One GWh is one million kWh; 0.13 kg each gives 130,000 kg, which is 130 tonnes.</td>
+          <td>One GWh is one million kWh; 0.13 kg each gives 130,000 kg, which is 130 tonnes. Exact, no rounding field needed.<br><span class="small">Chain: ef-09 (0.13 kgCO2e per kWh) * 1000000 / 1000 = 130; declared 130; exact at the printed precision (0 decimals). Arithmetic verified 2026-12-09: the row stays as a derived row naming its mother row; 1 GWh = 1,000,000 kWh and 1000 kg = 1 t are true conversions.</span></td>
         </tr>
           </tbody>
         </table>
