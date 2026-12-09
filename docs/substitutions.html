@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Substitutions · Scope 3 in Telecommunications</title>
-  <meta name="description" content="Every invented figure with a published cell beside it: the cell, the fold difference, and the example result a substitution would produce.">
+  <meta name="description" content="Every invented figure with a published value beside it, and every figure with none: the cell or page, the fold difference, the example result, and the reason a figure has no value.">
   <link rel="canonical" href="https://avvohacker.github.io/telecom-scope3-transition/substitutions.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Substitutions">
@@ -30,30 +30,32 @@
 
   <main>
     <p class="kicker">Numbers · Substitutions</p>
-    <h1>What a published factor would change</h1>
-    <p class="lede">Every invented figure of the corpus that has a published cell measuring the same quantity, side by side. The table gives the cell, the fold difference, and the result the worked example would print with that cell in place of the invented figure. It is a page of choices: it changes no figure, no ledger and no verdict.</p>
+    <h1>What a published value would change</h1>
+    <p class="lede">Every invented figure of the corpus, in one of two lists. The first pairs the figure with a published value for the same quantity, from the DESNZ workbook or from a report the source register holds, and gives the result the worked example would print with that value in place of the invented one. The second lists the figures with no candidate and says why: no document can state them, or a value of that kind is published and no one has registered it. It is a page of choices: it changes no figure, no ledger and no verdict.</p>
 
-    <div class="stats-strip" aria-label="The decision in numbers">
-      <div class="stat"><span class="stat-value">18</span><span class="stat-label">With a real cell</span><span class="stat-note">of 99 invented figures</span></div>
-      <div class="stat"><span class="stat-value">81</span><span class="stat-label">With no real cell</span><span class="stat-note">no published quantity to take</span></div>
-      <div class="stat"><span class="stat-value">6</span><span class="stat-label">Chapters in the decision</span><span class="stat-note">S3-TEL-09, S3-TEL-10, S3-TEL-13, S3-TEL-20, S3-TEL-21, S3-TEL-REF-03</span></div>
+    <div class="stats-strip" aria-label="The candidates and the gaps">
+      <div class="stat"><span class="stat-value">20</span><span class="stat-label">Workbook cells</span><span class="stat-note">a cell of the DESNZ file</span></div>
+      <div class="stat"><span class="stat-value">1</span><span class="stat-label">Register values</span><span class="stat-note">a page of a registered report</span></div>
+      <div class="stat"><span class="stat-value">57</span><span class="stat-label">No published value</span><span class="stat-note">a definition or a hypothetical input</span></div>
+      <div class="stat"><span class="stat-value">21</span><span class="stat-label">Published, not registered</span><span class="stat-note">the value exists; we hold none</span></div>
     </div>
 
     <section>
       <h2>Result</h2>
-      <p>18 of the 99 rows the ledgers mark invented or illustrative have a published cell that measures the same quantity. The other 81 have none: no published document states a factor for that quantity, so the example keeps the figure the chapter chose. The table is ordered by the fold difference, the largest first, so the cases a reader must see come first. Each new result is the example's own arithmetic with the cell in place of the invented figure, and the same arithmetic with the invented figure put back reproduces the result the ledger records.</p>
-      <p class="small">The nearest cell is not a recommendation. Two cells can measure the same quantity at different distances from the invented figure, and the example can name a use the cell does not: a recipe that names no haul, fuel or class cannot be settled by one cell. Read the note in the cell column before deciding.</p>
+      <p>21 of the 99 invented figures have a published value: 20 in the workbook and 1 in a registered report. The other 78 are listed below with a reason. The first table is ordered by the fold difference, the largest first, so the cases a reader must see come first. Each new result is the example's own arithmetic with the published value in place of the invented figure, and the same arithmetic with the invented figure put back reproduces the result the ledger records.</p>
+      <p class="small">The nearest value is not a recommendation. Two values can measure the same quantity at different distances from the invented figure, and the example can name a use the value does not: a recipe that names no haul, fuel or class cannot be settled by one cell. Read the note in the value column before deciding.</p>
     </section>
 
     <section>
-      <h2>Choices</h2>
+      <h2>Figures with a published value</h2>
       <div class="table-scroll">
         <table class="company-table" id="substitution-table">
           <thead>
             <tr>
               <th scope="col">Chapter and example</th>
               <th scope="col">Figure today</th>
-              <th scope="col">Nearest real cell</th>
+              <th scope="col">Published value</th>
+              <th scope="col">Source</th>
               <th scope="col">Where</th>
               <th scope="col">Difference</th>
               <th scope="col">Example result</th>
@@ -61,164 +63,212 @@
             </tr>
           </thead>
           <tbody>
-        <tr data-ratio="55.5">
+        <tr data-ratio="55.5" data-source="Workbook">
           <td><code>S3-TEL-09</code><br><span class="small">Treatment emissions of the returned equipment</span></td>
           <td><code>0.5</code> tCO2e per tonne</td>
           <td><code>9.00687</code> kgCO2e per tonne<br><span class="small">mixed electrical waste to landfill</span></td>
-          <td><code>desnz-2026.xlsx</code> › Waste disposal › <code>I59</code><br><span class="small">row 59, WEEE - mixed, column I (Landfill)</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › Waste disposal › I59<br><span class="small">row 59, WEEE - mixed, column I (Landfill)</span></td>
           <td><strong style="font-size:1.45rem">55.5×</strong><br><span class="small">lower</span></td>
           <td><code>170</code> → <strong>3.06</strong> tCO2e<br><span class="small">dn-03</span></td>
           <td><strong>yes</strong><br><code>340 × 0.00900687</code></td>
         </tr>
-        <tr data-ratio="55.5">
+        <tr data-ratio="55.5" data-source="Workbook">
           <td><code>S3-TEL-20</code><br><span class="small">Recipe 13, end-of-life of sold devices</span></td>
           <td><code>0.5</code> tCO2e per tonne</td>
           <td><code>9.00687</code> kgCO2e per tonne<br><span class="small">mixed electrical waste to landfill</span></td>
-          <td><code>desnz-2026.xlsx</code> › Waste disposal › <code>I59</code><br><span class="small">row 59, WEEE - mixed, column I (Landfill)</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › Waste disposal › I59<br><span class="small">row 59, WEEE - mixed, column I (Landfill)</span></td>
           <td><strong>55.5×</strong><br><span class="small">lower</span></td>
           <td><code>170</code> → <strong>3.06</strong> tCO2e<br><span class="small">cr-77</span></td>
           <td><strong>yes</strong><br><code>340 × 0.00900687</code></td>
         </tr>
-        <tr data-ratio="55.5">
+        <tr data-ratio="55.5" data-source="Workbook">
           <td><code>S3-TEL-REF-03</code><br><span class="small">Restatement of Recipe 13 in the verification register</span></td>
           <td><code>0.5</code> tCO2e per t</td>
           <td><code>9.00687</code> kgCO2e per tonne<br><span class="small">mixed electrical waste to landfill</span></td>
-          <td><code>desnz-2026.xlsx</code> › Waste disposal › <code>I59</code><br><span class="small">row 59, WEEE - mixed, column I (Landfill)</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › Waste disposal › I59<br><span class="small">row 59, WEEE - mixed, column I (Landfill)</span></td>
           <td><strong>55.5×</strong><br><span class="small">lower</span></td>
           <td><code>170</code> → <strong>3.06</strong> tCO2e<br><span class="small">cr-77</span></td>
           <td><strong>yes</strong><br><code>340 × 0.00900687</code></td>
         </tr>
-        <tr data-ratio="4.20">
+        <tr data-ratio="4.20" data-source="Workbook">
           <td><code>S3-TEL-13</code><br><span class="small">Residual mix in the market-based example</span></td>
           <td><code>0.55</code> kgCO2e per kWh</td>
           <td><code>0.13096</code> kgCO2e per kWh<br><span class="small">no published residual mix; the nearest cell is the UK grid average</span></td>
-          <td><code>desnz-2026.xlsx</code> › UK electricity › <code>E25</code><br><span class="small">row 25, UK electricity, column E</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › UK electricity › E25<br><span class="small">row 25, UK electricity, column E</span></td>
           <td><strong>4.20×</strong><br><span class="small">lower</span></td>
           <td><code>2,200</code> → <strong>523.84</strong> tCO2e<br><span class="small">rn-12</span></td>
           <td><strong>yes</strong><br><code>4000000 × 0.13096 ÷ 1000</code></td>
         </tr>
-        <tr data-ratio="4.20">
+        <tr data-ratio="4.20" data-source="Workbook">
           <td><code>S3-TEL-REF-03</code><br><span class="small">Restatement of the residual-mix example in the verification register</span></td>
           <td><code>0.55</code> kgCO2e per kWh</td>
           <td><code>0.13096</code> kgCO2e per kWh<br><span class="small">no published residual mix; the nearest cell is the UK grid average</span></td>
-          <td><code>desnz-2026.xlsx</code> › UK electricity › <code>E25</code><br><span class="small">row 25, UK electricity, column E</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › UK electricity › E25<br><span class="small">row 25, UK electricity, column E</span></td>
           <td><strong>4.20×</strong><br><span class="small">lower</span></td>
           <td><code>2,200</code> → <strong>523.84</strong> tCO2e<br><span class="small">vr-26</span></td>
           <td><strong>yes</strong><br><code>4000000 × 0.13096 ÷ 1000</code></td>
         </tr>
-        <tr data-ratio="3.47">
+        <tr data-ratio="3.47" data-source="Workbook">
           <td><code>S3-TEL-20</code><br><span class="small">Recipe 8, operational waste</span></td>
           <td><code>0.15</code> tCO2e per tonne</td>
           <td><code>520.58</code> kgCO2e per tonne<br><span class="small">commercial and industrial waste to landfill</span></td>
-          <td><code>desnz-2026.xlsx</code> › Waste disposal › <code>I52</code><br><span class="small">row 52, Commercial and industrial waste, column I (Landfill)</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › Waste disposal › I52<br><span class="small">row 52, Commercial and industrial waste, column I (Landfill)</span></td>
           <td><strong>3.47×</strong><br><span class="small">higher</span></td>
           <td><code>180</code> → <strong>624.7</strong> tCO2e<br><span class="small">cr-41</span></td>
           <td><strong>yes</strong><br><code>1200 × 0.52058</code></td>
         </tr>
-        <tr data-ratio="3.47">
+        <tr data-ratio="3.47" data-source="Workbook">
           <td><code>S3-TEL-REF-03</code><br><span class="small">Restatement of Recipe 8 in the verification register</span></td>
           <td><code>0.15</code> tCO2e per t</td>
           <td><code>520.58</code> kgCO2e per tonne<br><span class="small">commercial and industrial waste to landfill</span></td>
-          <td><code>desnz-2026.xlsx</code> › Waste disposal › <code>I52</code><br><span class="small">row 52, Commercial and industrial waste, column I (Landfill)</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › Waste disposal › I52<br><span class="small">row 52, Commercial and industrial waste, column I (Landfill)</span></td>
           <td><strong>3.47×</strong><br><span class="small">higher</span></td>
           <td><code>180</code> → <strong>624.7</strong> tCO2e<br><span class="small">cr-41</span></td>
           <td><strong>yes</strong><br><code>1200 × 0.52058</code></td>
         </tr>
-        <tr data-ratio="3.05">
+        <tr data-ratio="3.05" data-source="Workbook">
           <td><code>S3-TEL-13</code><br><span class="small">Grid factor in the self-generation example</span></td>
           <td><code>0.4</code> kgCO2e per kWh</td>
           <td><code>0.13096</code> kgCO2e per kWh<br><span class="small">the nearest published grid factor</span></td>
-          <td><code>desnz-2026.xlsx</code> › UK electricity › <code>E25</code><br><span class="small">row 25, UK electricity, column E</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › UK electricity › E25<br><span class="small">row 25, UK electricity, column E</span></td>
           <td><strong>3.05×</strong><br><span class="small">lower</span></td>
           <td><code>4,000</code> → <strong>1,309.6</strong> tCO2e<br><span class="small">rn-10</span></td>
           <td><strong>yes</strong><br><code>10000000 × 0.13096 ÷ 1000</code></td>
         </tr>
-        <tr data-ratio="3.05">
+        <tr data-ratio="3.05" data-source="Workbook">
           <td><code>S3-TEL-20</code><br><span class="small">Recipe 11, leased tower energy</span></td>
           <td><code>0.4</code> kgCO2e per kWh</td>
           <td><code>0.13096</code> kgCO2e per kWh<br><span class="small">the nearest published grid factor</span></td>
-          <td><code>desnz-2026.xlsx</code> › UK electricity › <code>E25</code><br><span class="small">row 25, UK electricity, column E</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › UK electricity › E25<br><span class="small">row 25, UK electricity, column E</span></td>
           <td><strong>3.05×</strong><br><span class="small">lower</span></td>
           <td><code>7,200</code> → <strong>2,357.28</strong> tCO2e<br><span class="small">cr-57</span></td>
           <td><strong>yes</strong><br><code>1500 × 12000 × 0.13096 ÷ 1000</code></td>
         </tr>
-        <tr data-ratio="3.05">
+        <tr data-ratio="3.05" data-source="Workbook">
           <td><code>S3-TEL-REF-03</code><br><span class="small">Restatement of Recipe 11 in the verification register</span></td>
           <td><code>0.4</code> kgCO2e per kWh</td>
           <td><code>0.13096</code> kgCO2e per kWh<br><span class="small">the nearest published grid factor</span></td>
-          <td><code>desnz-2026.xlsx</code> › UK electricity › <code>E25</code><br><span class="small">row 25, UK electricity, column E</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › UK electricity › E25<br><span class="small">row 25, UK electricity, column E</span></td>
           <td><strong>3.05×</strong><br><span class="small">lower</span></td>
           <td><code>7,200</code> → <strong>2,357.28</strong> tCO2e<br><span class="small">cr-57</span></td>
           <td><strong>yes</strong><br><code>1500 × 12000 × 0.13096 ÷ 1000</code></td>
         </tr>
-        <tr data-ratio="1.91">
+        <tr data-ratio="2.29" data-source="Workbook">
+          <td><code>S3-TEL-24</code><br><span class="small">Data-centre grid factor in the worked example</span></td>
+          <td><code>0.3</code> tCO2e per MWh</td>
+          <td><code>0.13096</code> kgCO2e per kWh<br><span class="small">0.30 tCO2e/MWh is 0.30 kgCO2e/kWh</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › UK electricity › E25<br><span class="small">row 25, UK electricity, column E</span></td>
+          <td><strong>2.29×</strong><br><span class="small">lower</span></td>
+          <td><code>4,200</code> → <strong>1,833.44</strong> tCO2e<br><span class="small">dc-16</span></td>
+          <td><strong>yes</strong><br><code>14000 × 0.13096</code></td>
+        </tr>
+        <tr data-ratio="1.91" data-source="Workbook">
           <td><code>S3-TEL-10</code><br><span class="small">Grid factor of the set-top box example</span></td>
           <td><code>0.25</code> kgCO2e per kWh</td>
           <td><code>0.13096</code> kgCO2e per kWh<br><span class="small">the nearest published grid factor</span></td>
-          <td><code>desnz-2026.xlsx</code> › UK electricity › <code>E25</code><br><span class="small">row 25, UK electricity, column E</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › UK electricity › E25<br><span class="small">row 25, UK electricity, column E</span></td>
           <td><strong>1.91×</strong><br><span class="small">lower</span></td>
           <td><code>8,760</code> → <strong>4,588.84</strong> tCO2e<br><span class="small">c11-09</span></td>
           <td><strong>yes</strong><br><code>100000 × 0.008 × 8760 × 5 × 0.13096 ÷ 1000</code></td>
         </tr>
-        <tr data-ratio="1.91">
+        <tr data-ratio="1.91" data-source="Workbook">
           <td><code>S3-TEL-20</code><br><span class="small">Recipe 12, device or CPE use</span></td>
           <td><code>0.25</code> kgCO2e per kWh</td>
           <td><code>0.13096</code> kgCO2e per kWh<br><span class="small">the nearest published grid factor</span></td>
-          <td><code>desnz-2026.xlsx</code> › UK electricity › <code>E25</code><br><span class="small">row 25, UK electricity, column E</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › UK electricity › E25<br><span class="small">row 25, UK electricity, column E</span></td>
           <td><strong>1.91×</strong><br><span class="small">lower</span></td>
           <td><code>8,760</code> → <strong>4,588.84</strong> tCO2e<br><span class="small">cr-75</span></td>
           <td><strong>yes</strong><br><code>100000 × 0.008 × 8760 × 5 × 0.13096 ÷ 1000</code></td>
         </tr>
-        <tr data-ratio="1.91">
+        <tr data-ratio="1.91" data-source="Workbook">
           <td><code>S3-TEL-REF-03</code><br><span class="small">Restatement of the set-top box example in the verification register</span></td>
           <td><code>0.25</code> kgCO2e per kWh</td>
           <td><code>0.13096</code> kgCO2e per kWh<br><span class="small">the nearest published grid factor</span></td>
-          <td><code>desnz-2026.xlsx</code> › UK electricity › <code>E25</code><br><span class="small">row 25, UK electricity, column E</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › UK electricity › E25<br><span class="small">row 25, UK electricity, column E</span></td>
           <td><strong>1.91×</strong><br><span class="small">lower</span></td>
           <td><code>87.6</code> → <strong>45.89</strong> kgCO2e<br><span class="small">vr-29</span></td>
           <td><strong>yes</strong><br><code>0.008 × 8760 × 5 × 0.13096</code></td>
         </tr>
-        <tr data-ratio="1.26">
+        <tr data-ratio="1.29" data-source="Workbook">
+          <td><code>S3-TEL-20</code><br><span class="small">Recipe 10, employee commuting (rail share)</span></td>
+          <td><code>0.04</code> kgCO2e per km</td>
+          <td><code>0.03092</code> kgCO2e per passenger-kilometre<br><span class="small">national rail, the nearest rail cell</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › Business travel- land › D87<br><span class="small">row 87, Rail, National rail, column D</span></td>
+          <td><strong>1.29×</strong><br><span class="small">lower</span></td>
+          <td><code>528</code> → <strong>408.14</strong> tCO2e<br><span class="small">cr-50</span></td>
+          <td><strong>yes</strong><br><code>13200000 × 0.03092 ÷ 1000</code></td>
+        </tr>
+        <tr data-ratio="1.26" data-source="Workbook">
           <td><code>S3-TEL-20</code><br><span class="small">Recipe 7, inbound freight</span></td>
           <td><code>0.062</code> kgCO2e per tonne-km</td>
           <td><code>0.07835</code> kgCO2e per tonne-kilometre<br><span class="small">articulated truck, the nearest freight class</span></td>
-          <td><code>desnz-2026.xlsx</code> › Freighting goods › <code>D57</code><br><span class="small">row 57, Articulated (&gt;33t), column D</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › Freighting goods › D57<br><span class="small">row 57, Articulated (&gt;33t), column D</span></td>
           <td><strong>1.26×</strong><br><span class="small">higher</span></td>
           <td><code>198.4</code> → <strong>250.72</strong> tCO2e<br><span class="small">cr-39</span></td>
           <td><strong>yes</strong><br><code>400 × 8000 × 0.07835 ÷ 1000</code></td>
         </tr>
-        <tr data-ratio="1.02">
+        <tr data-ratio="1.09" data-source="Register">
+          <td><code>S3-TEL-20</code><br><span class="small">Recipe 11, leased tower energy</span></td>
+          <td><code>12,000</code> kWh</td>
+          <td><code>11.0</code> MWh per site<br><span class="small">company-wide operational energy per communications site, 2025 column; the example reads 12,000 kWh per site</span></td>
+          <td><strong>Register</strong><br><span class="small">american-tower-energy-ghg-data-supplement-2025</span></td>
+          <td>american-tower-energy-ghg-data-supplement-2025 › p. 4 › line 6<br><span class="small">Company-wide 10.9 10.6 11.0</span></td>
+          <td><strong>1.09×</strong><br><span class="small">lower</span></td>
+          <td><code>7,200</code> → <strong>6,600</strong> tCO2e<br><span class="small">cr-57</span></td>
+          <td><strong>yes</strong><br><code>1500 × 11000 × 0.40 ÷ 1000</code></td>
+        </tr>
+        <tr data-ratio="1.02" data-source="Workbook">
           <td><code>S3-TEL-20</code><br><span class="small">Recipe 9, business travel by air</span></td>
           <td><code>0.15</code> kgCO2e per passenger-km</td>
           <td><code>0.15282</code> kgCO2e per passenger-kilometre<br><span class="small">the recipe names no haul or class; this is the nearest average passenger cell</span></td>
-          <td><code>desnz-2026.xlsx</code> › Business travel- air › <code>E27</code><br><span class="small">row 27, Long-haul, Average passenger, column E (with radiative forcing)</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › Business travel- air › E27<br><span class="small">row 27, Long-haul, Average passenger, column E (with radiative forcing)</span></td>
           <td><strong>1.02×</strong><br><span class="small">higher</span></td>
           <td><code>300</code> → <strong>305.64</strong> tCO2e<br><span class="small">cr-44</span></td>
           <td><strong>yes</strong><br><code>2000000 × 0.15282 ÷ 1000</code></td>
         </tr>
-        <tr data-ratio="1.02">
+        <tr data-ratio="1.02" data-source="Workbook">
           <td><code>S3-TEL-20</code><br><span class="small">Recipe 10, employee commuting</span></td>
           <td><code>0.17</code> kgCO2e per km</td>
           <td><code>0.17265</code> kgCO2e per vehicle-kilometre<br><span class="small">average car, diesel block; the example names no fuel</span></td>
-          <td><code>desnz-2026.xlsx</code> › Passenger vehicles › <code>D54</code><br><span class="small">row 54, Average car, column D (diesel)</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › Passenger vehicles › D54<br><span class="small">row 54, Average car, column D (diesel)</span></td>
           <td><strong>1.02×</strong><br><span class="small">higher</span></td>
           <td><code>3,366</code> → <strong>3,418.47</strong> tCO2e<br><span class="small">cr-48</span></td>
           <td><strong>yes</strong><br><code>33000000 × 0.6 × 0.17265 ÷ 1000</code></td>
         </tr>
-        <tr data-ratio="1.02">
+        <tr data-ratio="1.02" data-source="Workbook">
           <td><code>S3-TEL-21</code><br><span class="small">Car factor of the teleworking example</span></td>
           <td><code>0.17</code> kgCO2e per km</td>
           <td><code>0.17265</code> kgCO2e per vehicle-kilometre<br><span class="small">average car, diesel block; the example names no fuel</span></td>
-          <td><code>desnz-2026.xlsx</code> › Passenger vehicles › <code>D54</code><br><span class="small">row 54, Average car, column D (diesel)</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › Passenger vehicles › D54<br><span class="small">row 54, Average car, column D (diesel)</span></td>
           <td><strong>1.02×</strong><br><span class="small">higher</span></td>
           <td><code>4,392</code> → <strong>4,465.14</strong> tCO2e<br><span class="small">en-05</span></td>
           <td><strong>yes</strong><br><code>27600000 × 0.17265 ÷ 1000 - 300</code></td>
         </tr>
-        <tr data-ratio="1.02">
+        <tr data-ratio="1.02" data-source="Workbook">
           <td><code>S3-TEL-REF-03</code><br><span class="small">Restatement of Recipe 10 in the verification register</span></td>
           <td><code>0.17</code> kgCO2e per km</td>
           <td><code>0.17265</code> kgCO2e per vehicle-kilometre<br><span class="small">average car, diesel block; the example names no fuel</span></td>
-          <td><code>desnz-2026.xlsx</code> › Passenger vehicles › <code>D54</code><br><span class="small">row 54, Average car, column D (diesel)</span></td>
+          <td><strong>Workbook</strong><br><span class="small">desnz-2026</span></td>
+          <td>desnz-2026.xlsx › Passenger vehicles › D54<br><span class="small">row 54, Average car, column D (diesel)</span></td>
           <td><strong>1.02×</strong><br><span class="small">higher</span></td>
           <td><code>3,366</code> → <strong>3,418.47</strong> tCO2e<br><span class="small">cr-48</span></td>
           <td><strong>yes</strong><br><code>33000000 × 0.6 × 0.17265 ÷ 1000</code></td>
@@ -229,108 +279,486 @@
     </section>
 
     <section>
-      <h2>Where the other figures stand</h2>
-      <p>Per document, the invented figures, how many have a published cell, and how many do not.</p>
+      <h2>Figures with no candidate</h2>
+      <p>Two reasons, and only one of them can be closed by this corpus. <strong>No published value</strong> means no document can state the figure: it is a unit identity, such as 1,000 kWh to a megawatt-hour, or an input chosen for a worked example, such as the number of routers a hypothetical buyer purchases. <strong>Published, not registered</strong> means a value of that kind is published in the world — a factor per euro, per cubic metre, per device or per site — and the source register holds no document that states it. The second is work that can be done: find the source, record the page, and the figure becomes a candidate.</p>
       <div class="table-scroll">
-        <table class="company-table" id="substitution-documents">
+        <table class="company-table" id="substitution-gaps">
           <thead>
             <tr>
-              <th scope="col">Document</th>
-              <th scope="col">Invented</th>
-              <th scope="col">With a cell</th>
-              <th scope="col">With none</th>
+              <th scope="col">Chapter</th>
+              <th scope="col">Figure</th>
+              <th scope="col">Status</th>
+              <th scope="col">Why, and what is missing</th>
             </tr>
           </thead>
           <tbody>
-        <tr>
+        <tr data-status="no published value">
           <td><code>S3-TEL-04</code></td>
-          <td>1</td>
-          <td>0</td>
-          <td>1</td>
+          <td><code>1,200,000</code> kWh</td>
+          <td>no published value</td>
+          <td>The annual electricity of a hypothetical site: no document can state it.</td>
         </tr>
-        <tr>
+        <tr data-status="no published value">
           <td><code>S3-TEL-05</code></td>
-          <td>4</td>
-          <td>0</td>
-          <td>4</td>
+          <td><code>100,000</code> routers</td>
+          <td>no published value</td>
+          <td>The number of routers a hypothetical buyer purchases.</td>
         </tr>
-        <tr>
-          <td><code>S3-TEL-06</code></td>
-          <td>3</td>
-          <td>0</td>
-          <td>3</td>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-05</code></td>
+          <td><code>20,000,000</code> EUR</td>
+          <td>no published value</td>
+          <td>The spend of a hypothetical contract.</td>
         </tr>
-        <tr>
+        <tr data-status="no published value">
           <td><code>S3-TEL-07</code></td>
-          <td>2</td>
-          <td>0</td>
-          <td>2</td>
+          <td><code>1,000,000</code> kWh</td>
+          <td>no published value</td>
+          <td>The annual electricity of a hypothetical site: no document can state it.</td>
         </tr>
-        <tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-07</code></td>
+          <td><code>20,000</code> litres</td>
+          <td>no published value</td>
+          <td>The diesel volume of a hypothetical fleet or generator.</td>
+        </tr>
+        <tr data-status="no published value">
           <td><code>S3-TEL-09</code></td>
-          <td>2</td>
-          <td>1</td>
-          <td>1</td>
+          <td><code>340</code> tonnes</td>
+          <td>no published value</td>
+          <td>The mass of material from a hypothetical returned fleet.</td>
         </tr>
-        <tr>
+        <tr data-status="no published value">
           <td><code>S3-TEL-10</code></td>
-          <td>4</td>
-          <td>1</td>
-          <td>3</td>
+          <td><code>8,760</code> h</td>
+          <td>no published value</td>
+          <td>8,760 is 365 x 24 hours: a definition.</td>
         </tr>
-        <tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-10</code></td>
+          <td><code>100,000</code> units</td>
+          <td>no published value</td>
+          <td>The units sold in a hypothetical product example.</td>
+        </tr>
+        <tr data-status="no published value">
           <td><code>S3-TEL-11</code></td>
-          <td>1</td>
-          <td>0</td>
-          <td>1</td>
+          <td><code>40,000</code> tCO2e</td>
+          <td>no published value</td>
+          <td>The investee&#x27;s emissions in a hypothetical joint venture.</td>
         </tr>
-        <tr>
+        <tr data-status="no published value">
           <td><code>S3-TEL-12</code></td>
-          <td>1</td>
-          <td>0</td>
-          <td>1</td>
+          <td><code>260</code> GWh</td>
+          <td>no published value</td>
+          <td>The network electricity of a hypothetical operator.</td>
         </tr>
-        <tr>
+        <tr data-status="no published value">
           <td><code>S3-TEL-13</code></td>
-          <td>6</td>
-          <td>2</td>
-          <td>4</td>
+          <td><code>1</code> MWh</td>
+          <td>no published value</td>
+          <td>A certificate represents 1 MWh by definition, as the chapter says.</td>
         </tr>
-        <tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-13</code></td>
+          <td><code>10,000</code> MWh</td>
+          <td>no published value</td>
+          <td>The annual consumption of a hypothetical site.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-13</code></td>
+          <td><code>6,000</code> MWh</td>
+          <td>no published value</td>
+          <td>A PPA volume in a hypothetical contract.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-13</code></td>
+          <td><code>4,000</code> MWh</td>
+          <td>no published value</td>
+          <td>The remainder of that hypothetical PPA volume.</td>
+        </tr>
+        <tr data-status="no published value">
           <td><code>S3-TEL-20</code></td>
-          <td>23</td>
-          <td>7</td>
-          <td>16</td>
+          <td><code>0.001</code> MWh per kWh</td>
+          <td>no published value</td>
+          <td>A unit identity between prefixes (1,000 of one unit is one of the next): no document states it.</td>
         </tr>
-        <tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-20</code></td>
+          <td><code>0.001</code> GWh per MWh</td>
+          <td>no published value</td>
+          <td>A unit identity between prefixes (1,000 of one unit is one of the next): no document states it.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-20</code></td>
+          <td><code>0.001</code> TWh per GWh</td>
+          <td>no published value</td>
+          <td>A unit identity between prefixes (1,000 of one unit is one of the next): no document states it.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-20</code></td>
+          <td><code>0.001</code> TB per GB</td>
+          <td>no published value</td>
+          <td>A unit identity between prefixes (1,000 of one unit is one of the next): no document states it.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-20</code></td>
+          <td><code>0.001</code> PB per TB</td>
+          <td>no published value</td>
+          <td>A unit identity between prefixes (1,000 of one unit is one of the next): no document states it.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-20</code></td>
+          <td><code>0.001</code> tonne per kg</td>
+          <td>no published value</td>
+          <td>A unit identity between prefixes (1,000 of one unit is one of the next): no document states it.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-20</code></td>
+          <td><code>0.6214</code> miles per km</td>
+          <td>no published value</td>
+          <td>A statute mile is 1.609344 km: a definition, not a measurement.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-20</code></td>
+          <td><code>1,200,000</code> kWh</td>
+          <td>no published value</td>
+          <td>The annual electricity of a hypothetical site: no document can state it.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-20</code></td>
+          <td><code>20,000</code> litre</td>
+          <td>no published value</td>
+          <td>The diesel volume of a hypothetical fleet or generator.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-20</code></td>
+          <td><code>40,000</code> tCO2e</td>
+          <td>no published value</td>
+          <td>The annual emissions of a hypothetical operator.</td>
+        </tr>
+        <tr data-status="no published value">
           <td><code>S3-TEL-21</code></td>
-          <td>3</td>
-          <td>1</td>
-          <td>2</td>
+          <td><code>27,600,000</code> km</td>
+          <td>no published value</td>
+          <td>The avoided distance of a hypothetical teleworking programme.</td>
         </tr>
-        <tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-21</code></td>
+          <td><code>300</code> tCO2e</td>
+          <td>no published value</td>
+          <td>The first-order emissions of that programme.</td>
+        </tr>
+        <tr data-status="no published value">
           <td><code>S3-TEL-22</code></td>
-          <td>2</td>
-          <td>0</td>
-          <td>2</td>
+          <td><code>310,000</code> tCO2e</td>
+          <td>no published value</td>
+          <td>The Scope 2 of a hypothetical operator; a real company&#x27;s total is another perimeter.</td>
         </tr>
-        <tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-22</code></td>
+          <td><code>240,000</code> tCO2e</td>
+          <td>no published value</td>
+          <td>The Scope 2 of a hypothetical operator; a real company&#x27;s total is another perimeter.</td>
+        </tr>
+        <tr data-status="no published value">
           <td><code>S3-TEL-23</code></td>
-          <td>18</td>
-          <td>0</td>
-          <td>18</td>
+          <td><code>1,895,000</code> tCO2e</td>
+          <td>no published value</td>
+          <td>An input of the illustrative transition plan; the plan describes a hypothetical operator.</td>
         </tr>
-        <tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-23</code></td>
+          <td><code>433,000</code> tCO2e</td>
+          <td>no published value</td>
+          <td>An input of the illustrative transition plan; the plan describes a hypothetical operator.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-23</code></td>
+          <td><code>1,260,500</code> tCO2e</td>
+          <td>no published value</td>
+          <td>An input of the illustrative transition plan; the plan describes a hypothetical operator.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-23</code></td>
+          <td><code>191,500</code> tCO2e</td>
+          <td>no published value</td>
+          <td>An input of the illustrative transition plan; the plan describes a hypothetical operator.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-23</code></td>
+          <td><code>135,000</code> tCO2e</td>
+          <td>no published value</td>
+          <td>An input of the illustrative transition plan; the plan describes a hypothetical operator.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-23</code></td>
+          <td><code>20,000</code> tCO2e</td>
+          <td>no published value</td>
+          <td>An input of the illustrative transition plan; the plan describes a hypothetical operator.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-23</code></td>
+          <td><code>30,000</code> tCO2e</td>
+          <td>no published value</td>
+          <td>An input of the illustrative transition plan; the plan describes a hypothetical operator.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-23</code></td>
+          <td><code>120,000</code> tCO2e</td>
+          <td>no published value</td>
+          <td>An input of the illustrative transition plan; the plan describes a hypothetical operator.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-23</code></td>
+          <td><code>25,000</code> tCO2e</td>
+          <td>no published value</td>
+          <td>An input of the illustrative transition plan; the plan describes a hypothetical operator.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-23</code></td>
+          <td><code>94,750</code> tCO2e</td>
+          <td>no published value</td>
+          <td>An input of the illustrative transition plan; the plan describes a hypothetical operator.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-23</code></td>
+          <td><code>197,000</code> tCO2e</td>
+          <td>no published value</td>
+          <td>An input of the illustrative transition plan; the plan describes a hypothetical operator.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-23</code></td>
+          <td><code>773,000</code> tCO2e</td>
+          <td>no published value</td>
+          <td>An input of the illustrative transition plan; the plan describes a hypothetical operator.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-23</code></td>
+          <td><code>970,000</code> tCO2e</td>
+          <td>no published value</td>
+          <td>An input of the illustrative transition plan; the plan describes a hypothetical operator.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-23</code></td>
+          <td><code>108,750</code> tCO2e</td>
+          <td>no published value</td>
+          <td>An input of the illustrative transition plan; the plan describes a hypothetical operator.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-23</code></td>
+          <td><code>97,500</code> tCO2e</td>
+          <td>no published value</td>
+          <td>An input of the illustrative transition plan; the plan describes a hypothetical operator.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-23</code></td>
+          <td><code>6,500</code> tCO2e</td>
+          <td>no published value</td>
+          <td>An input of the illustrative transition plan; the plan describes a hypothetical operator.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-23</code></td>
+          <td><code>310,000</code> tCO2e</td>
+          <td>no published value</td>
+          <td>An input of the illustrative transition plan; the plan describes a hypothetical operator.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-23</code></td>
+          <td><code>240,000</code> tCO2e</td>
+          <td>no published value</td>
+          <td>An input of the illustrative transition plan; the plan describes a hypothetical operator.</td>
+        </tr>
+        <tr data-status="no published value">
           <td><code>S3-TEL-24</code></td>
-          <td>12</td>
-          <td>0</td>
-          <td>12</td>
+          <td><code>10,000</code> MWh</td>
+          <td>no published value</td>
+          <td>The IT energy of a hypothetical data centre.</td>
         </tr>
-        <tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-24</code></td>
+          <td><code>100</code> servers</td>
+          <td>no published value</td>
+          <td>A server count in a hypothetical fit-out.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-24</code></td>
+          <td><code>20</code> accelerators</td>
+          <td>no published value</td>
+          <td>An accelerator count in a hypothetical fit-out.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-24</code></td>
+          <td><code>500</code> tCO2e</td>
+          <td>no published value</td>
+          <td>The construction emissions of a hypothetical fit-out.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-24</code></td>
+          <td><code>10</code> %</td>
+          <td>no published value</td>
+          <td>A modelling assumption for the example, not a measured rate.</td>
+        </tr>
+        <tr data-status="no published value">
           <td><code>S3-TEL-REF-03</code></td>
-          <td>17</td>
-          <td>6</td>
-          <td>11</td>
+          <td><code>20,000</code> litres</td>
+          <td>no published value</td>
+          <td>The diesel volume of a hypothetical fleet or generator.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-REF-03</code></td>
+          <td><code>1,000,000</code> kWh</td>
+          <td>no published value</td>
+          <td>The annual electricity of a hypothetical site: no document can state it.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-REF-03</code></td>
+          <td><code>10,000</code> MWh</td>
+          <td>no published value</td>
+          <td>The same hypothetical site as the renewables example.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-REF-03</code></td>
+          <td><code>6,000</code> MWh</td>
+          <td>no published value</td>
+          <td>The same hypothetical PPA volume as the renewables example.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-REF-03</code></td>
+          <td><code>260</code> GWh</td>
+          <td>no published value</td>
+          <td>The network electricity of a hypothetical operator.</td>
+        </tr>
+        <tr data-status="no published value">
+          <td><code>S3-TEL-REF-03</code></td>
+          <td><code>260,000,000</code> kWh</td>
+          <td>no published value</td>
+          <td>The network electricity of a hypothetical operator.</td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-05</code></td>
+          <td><code>45</code> kgCO2e</td>
+          <td>published, not registered</td>
+          <td>A router footprint is published by vendors; the register holds cradle-to-grave LCAs, not the cradle-to-gate figure the example uses. <span class="small">a cradle-to-gate footprint for a router</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-05</code></td>
+          <td><code>0.18</code> kgCO2e per euro</td>
+          <td>published, not registered</td>
+          <td>Spend-based factor sets publish a value per euro; none is registered. <span class="small">a spend factor per euro, with its year and sector</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-06</code></td>
+          <td><code>12</code> tCO2e</td>
+          <td>published, not registered</td>
+          <td>Average embodied factors per macro site are published; none is registered. <span class="small">an average embodied factor per macro site</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-06</code></td>
+          <td><code>1.5</code> tCO2e per km</td>
+          <td>published, not registered</td>
+          <td>Average factors per kilometre of fibre build are published; none is registered. <span class="small">an average embodied factor per km of fibre</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-06</code></td>
+          <td><code>0.28</code> tCO2e</td>
+          <td>published, not registered</td>
+          <td>Concrete factors per cubic metre are published in national databases; none is registered. <span class="small">a concrete factor per cubic metre</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-10</code></td>
+          <td><code>0.008</code> kW</td>
+          <td>published, not registered</td>
+          <td>Set-top box power is declared in product and ecodesign data; none is registered. <span class="small">a declared power for a set-top box</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-20</code></td>
+          <td><code>45</code> kgCO2e</td>
+          <td>published, not registered</td>
+          <td>A router footprint is published by vendors; the register holds cradle-to-grave LCAs, not the cradle-to-gate figure the example uses. <span class="small">a cradle-to-gate footprint for a router</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-20</code></td>
+          <td><code>0.18</code> kgCO2e per EUR</td>
+          <td>published, not registered</td>
+          <td>Spend-based factor sets publish a value per euro; none is registered. <span class="small">a spend factor per euro, with its year and sector</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-20</code></td>
+          <td><code>12</code> tCO2e</td>
+          <td>published, not registered</td>
+          <td>Average embodied factors per macro site are published; none is registered. <span class="small">an average embodied factor per macro site</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-20</code></td>
+          <td><code>1.5</code> tCO2e per km</td>
+          <td>published, not registered</td>
+          <td>Average factors per kilometre of fibre build are published; none is registered. <span class="small">an average embodied factor per km of fibre</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-24</code></td>
+          <td><code>1.4</code> ratio</td>
+          <td>published, not registered</td>
+          <td>Operators and benchmarking bodies publish PUE values; none is registered. <span class="small">a published PUE value</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-24</code></td>
+          <td><code>1.5</code> tCO2e</td>
+          <td>published, not registered</td>
+          <td>Server footprints are published in vendor declarations; none is registered. <span class="small">a server carbon footprint</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-24</code></td>
+          <td><code>5</code> tCO2e</td>
+          <td>published, not registered</td>
+          <td>Accelerator footprints are published in vendor and academic studies; none is registered. <span class="small">an accelerator carbon footprint</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-24</code></td>
+          <td><code>1.3</code> ratio</td>
+          <td>published, not registered</td>
+          <td>Operators and benchmarking bodies publish PUE values; none is registered. <span class="small">a published PUE value</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-24</code></td>
+          <td><code>4</code> years</td>
+          <td>published, not registered</td>
+          <td>Service lives are published in ICT and LCA studies; none is registered. <span class="small">a published service life for data-centre equipment</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-24</code></td>
+          <td><code>5</code> years</td>
+          <td>published, not registered</td>
+          <td>Service lives are published in ICT and LCA studies; none is registered. <span class="small">a published service life for data-centre equipment</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-REF-03</code></td>
+          <td><code>45</code> kgCO2e</td>
+          <td>published, not registered</td>
+          <td>A router footprint is published by vendors; the register holds cradle-to-grave LCAs, not the cradle-to-gate figure the example uses. <span class="small">a cradle-to-gate footprint for a router</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-REF-03</code></td>
+          <td><code>0.18</code> kgCO2e per euro</td>
+          <td>published, not registered</td>
+          <td>Spend-based factor sets publish a value per euro; none is registered. <span class="small">a spend factor per euro, with its year and sector</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-REF-03</code></td>
+          <td><code>0.28</code> tCO2e</td>
+          <td>published, not registered</td>
+          <td>Concrete factors per cubic metre are published in national databases; none is registered. <span class="small">a concrete factor per cubic metre</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-REF-03</code></td>
+          <td><code>1.5</code> tCO2e per km</td>
+          <td>published, not registered</td>
+          <td>Average factors per kilometre of fibre build are published; none is registered. <span class="small">an average embodied factor per km of fibre</span></td>
+        </tr>
+        <tr data-status="published, not registered">
+          <td><code>S3-TEL-REF-03</code></td>
+          <td><code>12</code> tCO2e</td>
+          <td>published, not registered</td>
+          <td>Average embodied factors per macro site are published; none is registered. <span class="small">an average embodied factor per macro site</span></td>
         </tr>
           </tbody>
         </table>
@@ -338,9 +766,14 @@
     </section>
 
     <section>
-      <h2>How the table is built</h2>
-      <p>The cells come from DESNZ Greenhouse Gas Reporting: Conversion Factors 2026 (workbook), held by card <code>desnz-2026</code> with SHA-256 <code>b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205</code>. The choice of cell and the arithmetic of each example are recorded in <code>docs/numbers/substitutions.json</code>; <code>tools/check_numbers.py --substitutions</code> builds this page from that file and from the ledgers. It reads the workbook when the file is present and fails if a cell holds another value, so a published figure cannot drift. It also fails when an example's arithmetic does not reproduce the printed result with the printed figure, so the new number cannot come from a formula that never worked.</p>
-      <p class="small">No ledger is edited. The invented figure stays exactly as the chapter prints it, and a chapter that is <code>partial</code> on the coverage page stays <code>partial</code>: this page adds a choice, not a verdict. The rule for a candidate is written in the same file: the nearest published cell that measures the same quantity, not the cell that makes the example come out.</p>
+      <h2>How the page is built</h2>
+      <p>The values come from these documents, each held by a card whose SHA-256 the page records:</p>
+      <ul>
+      <li><strong>desnz-2026</strong> (workbook) — DESNZ Greenhouse Gas Reporting: Conversion Factors 2026 (workbook), SHA-256 <code>b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205</code></li>
+      <li><strong>american-tower-energy-ghg-data-supplement-2025</strong> (report) — American Tower, Energy and Greenhouse Gas Emissions Data, 2025 supplement, SHA-256 <code>686ebc9ee091a613580e52d837e40dba5e9781a3d09f00fbc37eca6ad76bf922</code></li>
+      </ul>
+      <p>The choice of value and the arithmetic of each example are recorded in <code>docs/numbers/substitutions.json</code>; <code>tools/check_numbers.py --substitutions</code> builds this page from that file and from the ledgers. It reads a workbook cell when the file is present and fails if the cell holds another value. It reads a report page from the text recorded for it, checks the quotation against the card's hash, the page and the line, and fails if the line does not carry the value. It fails when an example's arithmetic does not reproduce the printed result with the printed figure, so the new number cannot come from a formula that never worked. And it fails when an invented figure has neither a candidate nor a line below, so the page cannot quietly drop one.</p>
+      <p class="small">No ledger is edited. The invented figure stays exactly as the chapter prints it, and a chapter that is <code>partial</code> on the coverage page stays <code>partial</code>: this page adds a choice, not a verdict.</p>
     </section>
 
     <footer>

@@ -1,14 +1,26 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "built_on": "2026-12-09",
-  "source": {
-    "card": "desnz-2026",
-    "file": ".verify/desnz-2026.xlsx",
-    "title": "DESNZ Greenhouse Gas Reporting: Conversion Factors 2026 (workbook)",
-    "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026",
-    "sha256": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205"
-  },
-  "rule": "A candidate is a published cell that measures the same quantity as the invented figure and is the nearest published value for it. The figure the example prints is not changed, and no ledger is edited: this file only records the comparison and the arithmetic that a substitution would produce.",
+  "rule": "A candidate is a published value that measures the same quantity as the invented figure. The figure the example prints is not changed, and no ledger is edited. A figure with no candidate is listed with one of two reasons: no document can state it, or a value of that kind is published and the register holds none.",
+  "sources": [
+    {
+      "id": "desnz-2026",
+      "kind": "workbook",
+      "card": "desnz-2026",
+      "file": ".verify/desnz-2026.xlsx",
+      "title": "DESNZ Greenhouse Gas Reporting: Conversion Factors 2026 (workbook)",
+      "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026",
+      "sha256": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205"
+    },
+    {
+      "id": "american-tower-energy-ghg-data-supplement-2025",
+      "kind": "report",
+      "card": "american-tower-energy-ghg-data-supplement-2025",
+      "title": "American Tower, Energy and Greenhouse Gas Emissions Data, 2025 supplement",
+      "url": "https://storage.pardot.com/25692/17828217331gZWmsT2/atc_sustainability_2025_energy_and_greenhouse_gas_emissions_data_supple.pdf",
+      "sha256": "686ebc9ee091a613580e52d837e40dba5e9781a3d09f00fbc37eca6ad76bf922"
+    }
+  ],
   "candidates": [
     {
       "ledger": "docs/numbers/calculation-recipes.json",
@@ -21,10 +33,14 @@
         "value": "9.00687",
         "unit": "kgCO2e per tonne",
         "line": "row 59, WEEE - mixed, column I (Landfill)",
-        "note": "mixed electrical waste to landfill"
+        "note": "mixed electrical waste to landfill",
+        "source": "desnz-2026"
       },
       "recompute": "340 * CAND",
-      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-77"}
+      "result": {
+        "ledger": "docs/numbers/calculation-recipes.json",
+        "row": "cr-77"
+      }
     },
     {
       "ledger": "docs/numbers/verification.json",
@@ -37,10 +53,14 @@
         "value": "9.00687",
         "unit": "kgCO2e per tonne",
         "line": "row 59, WEEE - mixed, column I (Landfill)",
-        "note": "mixed electrical waste to landfill"
+        "note": "mixed electrical waste to landfill",
+        "source": "desnz-2026"
       },
       "recompute": "340 * CAND",
-      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-77"}
+      "result": {
+        "ledger": "docs/numbers/calculation-recipes.json",
+        "row": "cr-77"
+      }
     },
     {
       "ledger": "docs/numbers/dn09.json",
@@ -53,10 +73,14 @@
         "value": "9.00687",
         "unit": "kgCO2e per tonne",
         "line": "row 59, WEEE - mixed, column I (Landfill)",
-        "note": "mixed electrical waste to landfill"
+        "note": "mixed electrical waste to landfill",
+        "source": "desnz-2026"
       },
       "recompute": "340 * CAND",
-      "result": {"ledger": "docs/numbers/dn09.json", "row": "dn-03"}
+      "result": {
+        "ledger": "docs/numbers/dn09.json",
+        "row": "dn-03"
+      }
     },
     {
       "ledger": "docs/numbers/renewables.json",
@@ -69,10 +93,14 @@
         "value": "0.13096",
         "unit": "kgCO2e per kWh",
         "line": "row 25, UK electricity, column E",
-        "note": "no published residual mix; the nearest cell is the UK grid average"
+        "note": "no published residual mix; the nearest cell is the UK grid average",
+        "source": "desnz-2026"
       },
       "recompute": "4000000 * CAND / 1000",
-      "result": {"ledger": "docs/numbers/renewables.json", "row": "rn-12"}
+      "result": {
+        "ledger": "docs/numbers/renewables.json",
+        "row": "rn-12"
+      }
     },
     {
       "ledger": "docs/numbers/verification.json",
@@ -85,10 +113,14 @@
         "value": "0.13096",
         "unit": "kgCO2e per kWh",
         "line": "row 25, UK electricity, column E",
-        "note": "no published residual mix; the nearest cell is the UK grid average"
+        "note": "no published residual mix; the nearest cell is the UK grid average",
+        "source": "desnz-2026"
       },
       "recompute": "4000000 * CAND / 1000",
-      "result": {"ledger": "docs/numbers/verification.json", "row": "vr-26"}
+      "result": {
+        "ledger": "docs/numbers/verification.json",
+        "row": "vr-26"
+      }
     },
     {
       "ledger": "docs/numbers/calculation-recipes.json",
@@ -101,10 +133,14 @@
         "value": "520.58",
         "unit": "kgCO2e per tonne",
         "line": "row 52, Commercial and industrial waste, column I (Landfill)",
-        "note": "commercial and industrial waste to landfill"
+        "note": "commercial and industrial waste to landfill",
+        "source": "desnz-2026"
       },
       "recompute": "1200 * CAND",
-      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-41"}
+      "result": {
+        "ledger": "docs/numbers/calculation-recipes.json",
+        "row": "cr-41"
+      }
     },
     {
       "ledger": "docs/numbers/verification.json",
@@ -117,10 +153,14 @@
         "value": "520.58",
         "unit": "kgCO2e per tonne",
         "line": "row 52, Commercial and industrial waste, column I (Landfill)",
-        "note": "commercial and industrial waste to landfill"
+        "note": "commercial and industrial waste to landfill",
+        "source": "desnz-2026"
       },
       "recompute": "1200 * CAND",
-      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-41"}
+      "result": {
+        "ledger": "docs/numbers/calculation-recipes.json",
+        "row": "cr-41"
+      }
     },
     {
       "ledger": "docs/numbers/calculation-recipes.json",
@@ -133,10 +173,14 @@
         "value": "0.13096",
         "unit": "kgCO2e per kWh",
         "line": "row 25, UK electricity, column E",
-        "note": "the nearest published grid factor"
+        "note": "the nearest published grid factor",
+        "source": "desnz-2026"
       },
       "recompute": "1500 * 12000 * CAND / 1000",
-      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-57"}
+      "result": {
+        "ledger": "docs/numbers/calculation-recipes.json",
+        "row": "cr-57"
+      }
     },
     {
       "ledger": "docs/numbers/verification.json",
@@ -149,10 +193,14 @@
         "value": "0.13096",
         "unit": "kgCO2e per kWh",
         "line": "row 25, UK electricity, column E",
-        "note": "the nearest published grid factor"
+        "note": "the nearest published grid factor",
+        "source": "desnz-2026"
       },
       "recompute": "1500 * 12000 * CAND / 1000",
-      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-57"}
+      "result": {
+        "ledger": "docs/numbers/calculation-recipes.json",
+        "row": "cr-57"
+      }
     },
     {
       "ledger": "docs/numbers/renewables.json",
@@ -165,10 +213,14 @@
         "value": "0.13096",
         "unit": "kgCO2e per kWh",
         "line": "row 25, UK electricity, column E",
-        "note": "the nearest published grid factor"
+        "note": "the nearest published grid factor",
+        "source": "desnz-2026"
       },
       "recompute": "10000000 * CAND / 1000",
-      "result": {"ledger": "docs/numbers/renewables.json", "row": "rn-10"}
+      "result": {
+        "ledger": "docs/numbers/renewables.json",
+        "row": "rn-10"
+      }
     },
     {
       "ledger": "docs/numbers/calculation-recipes.json",
@@ -181,10 +233,14 @@
         "value": "0.13096",
         "unit": "kgCO2e per kWh",
         "line": "row 25, UK electricity, column E",
-        "note": "the nearest published grid factor"
+        "note": "the nearest published grid factor",
+        "source": "desnz-2026"
       },
       "recompute": "100000 * 0.008 * 8760 * 5 * CAND / 1000",
-      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-75"}
+      "result": {
+        "ledger": "docs/numbers/calculation-recipes.json",
+        "row": "cr-75"
+      }
     },
     {
       "ledger": "docs/numbers/cat11.json",
@@ -197,10 +253,14 @@
         "value": "0.13096",
         "unit": "kgCO2e per kWh",
         "line": "row 25, UK electricity, column E",
-        "note": "the nearest published grid factor"
+        "note": "the nearest published grid factor",
+        "source": "desnz-2026"
       },
       "recompute": "100000 * 0.008 * 8760 * 5 * CAND / 1000",
-      "result": {"ledger": "docs/numbers/cat11.json", "row": "c11-09"}
+      "result": {
+        "ledger": "docs/numbers/cat11.json",
+        "row": "c11-09"
+      }
     },
     {
       "ledger": "docs/numbers/verification.json",
@@ -213,10 +273,14 @@
         "value": "0.13096",
         "unit": "kgCO2e per kWh",
         "line": "row 25, UK electricity, column E",
-        "note": "the nearest published grid factor"
+        "note": "the nearest published grid factor",
+        "source": "desnz-2026"
       },
       "recompute": "0.008 * 8760 * 5 * CAND",
-      "result": {"ledger": "docs/numbers/verification.json", "row": "vr-29"}
+      "result": {
+        "ledger": "docs/numbers/verification.json",
+        "row": "vr-29"
+      }
     },
     {
       "ledger": "docs/numbers/calculation-recipes.json",
@@ -229,10 +293,14 @@
         "value": "0.07835",
         "unit": "kgCO2e per tonne-kilometre",
         "line": "row 57, Articulated (>33t), column D",
-        "note": "articulated truck, the nearest freight class"
+        "note": "articulated truck, the nearest freight class",
+        "source": "desnz-2026"
       },
       "recompute": "400 * 8000 * CAND / 1000",
-      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-39"}
+      "result": {
+        "ledger": "docs/numbers/calculation-recipes.json",
+        "row": "cr-39"
+      }
     },
     {
       "ledger": "docs/numbers/calculation-recipes.json",
@@ -245,10 +313,14 @@
         "value": "0.17265",
         "unit": "kgCO2e per vehicle-kilometre",
         "line": "row 54, Average car, column D (diesel)",
-        "note": "average car, diesel block; the example names no fuel"
+        "note": "average car, diesel block; the example names no fuel",
+        "source": "desnz-2026"
       },
       "recompute": "33000000 * 0.6 * CAND / 1000",
-      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-48"}
+      "result": {
+        "ledger": "docs/numbers/calculation-recipes.json",
+        "row": "cr-48"
+      }
     },
     {
       "ledger": "docs/numbers/verification.json",
@@ -261,10 +333,14 @@
         "value": "0.17265",
         "unit": "kgCO2e per vehicle-kilometre",
         "line": "row 54, Average car, column D (diesel)",
-        "note": "average car, diesel block; the example names no fuel"
+        "note": "average car, diesel block; the example names no fuel",
+        "source": "desnz-2026"
       },
       "recompute": "33000000 * 0.6 * CAND / 1000",
-      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-48"}
+      "result": {
+        "ledger": "docs/numbers/calculation-recipes.json",
+        "row": "cr-48"
+      }
     },
     {
       "ledger": "docs/numbers/en21.json",
@@ -277,10 +353,14 @@
         "value": "0.17265",
         "unit": "kgCO2e per vehicle-kilometre",
         "line": "row 54, Average car, column D (diesel)",
-        "note": "average car, diesel block; the example names no fuel"
+        "note": "average car, diesel block; the example names no fuel",
+        "source": "desnz-2026"
       },
       "recompute": "27600000 * CAND / 1000 - 300",
-      "result": {"ledger": "docs/numbers/en21.json", "row": "en-05"}
+      "result": {
+        "ledger": "docs/numbers/en21.json",
+        "row": "en-05"
+      }
     },
     {
       "ledger": "docs/numbers/calculation-recipes.json",
@@ -293,10 +373,567 @@
         "value": "0.15282",
         "unit": "kgCO2e per passenger-kilometre",
         "line": "row 27, Long-haul, Average passenger, column E (with radiative forcing)",
-        "note": "the recipe names no haul or class; this is the nearest average passenger cell"
+        "note": "the recipe names no haul or class; this is the nearest average passenger cell",
+        "source": "desnz-2026"
       },
       "recompute": "2000000 * CAND / 1000",
-      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-44"}
+      "result": {
+        "ledger": "docs/numbers/calculation-recipes.json",
+        "row": "cr-44"
+      }
+    },
+    {
+      "ledger": "docs/numbers/data-centres.json",
+      "row": "dc-06",
+      "quantity": "grid electricity factor, per kWh",
+      "example": "Data-centre grid factor in the worked example",
+      "real": {
+        "source": "desnz-2026",
+        "sheet": "UK electricity",
+        "cell": "E25",
+        "value": "0.13096",
+        "unit": "kgCO2e per kWh",
+        "line": "row 25, UK electricity, column E",
+        "note": "0.30 tCO2e/MWh is 0.30 kgCO2e/kWh"
+      },
+      "recompute": "14000 * CAND",
+      "result": {
+        "ledger": "docs/numbers/data-centres.json",
+        "row": "dc-16"
+      }
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-53",
+      "quantity": "rail travel, per passenger-km",
+      "example": "Recipe 10, employee commuting (rail share)",
+      "real": {
+        "source": "desnz-2026",
+        "sheet": "Business travel- land",
+        "cell": "D87",
+        "value": "0.03092",
+        "unit": "kgCO2e per passenger-kilometre",
+        "line": "row 87, Rail, National rail, column D",
+        "note": "national rail, the nearest rail cell"
+      },
+      "recompute": "13200000 * CAND / 1000",
+      "result": {
+        "ledger": "docs/numbers/calculation-recipes.json",
+        "row": "cr-50"
+      }
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-54",
+      "quantity": "energy per site",
+      "example": "Recipe 11, leased tower energy",
+      "as": "kWh per site",
+      "real": {
+        "source": "american-tower-energy-ghg-data-supplement-2025",
+        "evidence": "at-4",
+        "page": 4,
+        "line": 6,
+        "quote": "Company-wide 10.9 10.6 11.0",
+        "value": "11.0",
+        "unit": "MWh per site",
+        "note": "company-wide operational energy per communications site, 2025 column; the example reads 12,000 kWh per site"
+      },
+      "recompute": "1500 * CAND * 0.40 / 1000",
+      "result": {
+        "ledger": "docs/numbers/calculation-recipes.json",
+        "row": "cr-57"
+      }
+    }
+  ],
+  "without": [
+    {
+      "ledger": "docs/numbers/emission-factors.json",
+      "row": "ef-12",
+      "status": "no published value",
+      "reason": "The annual electricity of a hypothetical site: no document can state it."
+    },
+    {
+      "ledger": "docs/numbers/renewables.json",
+      "row": "rn-02",
+      "status": "no published value",
+      "reason": "A certificate represents 1 MWh by definition, as the chapter says."
+    },
+    {
+      "ledger": "docs/numbers/renewables.json",
+      "row": "rn-03",
+      "status": "no published value",
+      "reason": "The annual consumption of a hypothetical site."
+    },
+    {
+      "ledger": "docs/numbers/renewables.json",
+      "row": "rn-05",
+      "status": "no published value",
+      "reason": "A PPA volume in a hypothetical contract."
+    },
+    {
+      "ledger": "docs/numbers/renewables.json",
+      "row": "rn-07",
+      "status": "no published value",
+      "reason": "The remainder of that hypothetical PPA volume."
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-01",
+      "status": "no published value",
+      "reason": "A unit identity between prefixes (1,000 of one unit is one of the next): no document states it."
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-02",
+      "status": "no published value",
+      "reason": "A unit identity between prefixes (1,000 of one unit is one of the next): no document states it."
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-03",
+      "status": "no published value",
+      "reason": "A unit identity between prefixes (1,000 of one unit is one of the next): no document states it."
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-04",
+      "status": "no published value",
+      "reason": "A unit identity between prefixes (1,000 of one unit is one of the next): no document states it."
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-05",
+      "status": "no published value",
+      "reason": "A unit identity between prefixes (1,000 of one unit is one of the next): no document states it."
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-06",
+      "status": "no published value",
+      "reason": "A unit identity between prefixes (1,000 of one unit is one of the next): no document states it."
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-07",
+      "status": "no published value",
+      "reason": "A statute mile is 1.609344 km: a definition, not a measurement."
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-14",
+      "status": "no published value",
+      "reason": "The annual electricity of a hypothetical site: no document can state it."
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-17",
+      "status": "no published value",
+      "reason": "The diesel volume of a hypothetical fleet or generator."
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-29",
+      "status": "published, not registered",
+      "reason": "A router footprint is published by vendors; the register holds cradle-to-grave LCAs, not the cradle-to-gate figure the example uses.",
+      "missing": "a cradle-to-gate footprint for a router"
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-32",
+      "status": "published, not registered",
+      "reason": "Spend-based factor sets publish a value per euro; none is registered.",
+      "missing": "a spend factor per euro, with its year and sector"
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-36",
+      "status": "published, not registered",
+      "reason": "Average embodied factors per macro site are published; none is registered.",
+      "missing": "an average embodied factor per macro site"
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-37",
+      "status": "published, not registered",
+      "reason": "Average factors per kilometre of fibre build are published; none is registered.",
+      "missing": "an average embodied factor per km of fibre"
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-80",
+      "status": "no published value",
+      "reason": "The annual emissions of a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "row": "es-01",
+      "status": "no published value",
+      "reason": "An input of the illustrative transition plan; the plan describes a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "row": "es-02",
+      "status": "no published value",
+      "reason": "An input of the illustrative transition plan; the plan describes a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "row": "es-03",
+      "status": "no published value",
+      "reason": "An input of the illustrative transition plan; the plan describes a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "row": "es-07",
+      "status": "no published value",
+      "reason": "An input of the illustrative transition plan; the plan describes a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "row": "es-09",
+      "status": "no published value",
+      "reason": "An input of the illustrative transition plan; the plan describes a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "row": "es-10",
+      "status": "no published value",
+      "reason": "An input of the illustrative transition plan; the plan describes a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "row": "es-11",
+      "status": "no published value",
+      "reason": "An input of the illustrative transition plan; the plan describes a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "row": "es-13",
+      "status": "no published value",
+      "reason": "An input of the illustrative transition plan; the plan describes a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "row": "es-14",
+      "status": "no published value",
+      "reason": "An input of the illustrative transition plan; the plan describes a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "row": "es-15",
+      "status": "no published value",
+      "reason": "An input of the illustrative transition plan; the plan describes a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "row": "es-16",
+      "status": "no published value",
+      "reason": "An input of the illustrative transition plan; the plan describes a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "row": "es-17",
+      "status": "no published value",
+      "reason": "An input of the illustrative transition plan; the plan describes a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "row": "es-18",
+      "status": "no published value",
+      "reason": "An input of the illustrative transition plan; the plan describes a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "row": "es-20",
+      "status": "no published value",
+      "reason": "An input of the illustrative transition plan; the plan describes a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "row": "es-21",
+      "status": "no published value",
+      "reason": "An input of the illustrative transition plan; the plan describes a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "row": "es-22",
+      "status": "no published value",
+      "reason": "An input of the illustrative transition plan; the plan describes a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "row": "es-25",
+      "status": "no published value",
+      "reason": "An input of the illustrative transition plan; the plan describes a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/esrs-e1-1.json",
+      "row": "es-26",
+      "status": "no published value",
+      "reason": "An input of the illustrative transition plan; the plan describes a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/data-centres.json",
+      "row": "dc-04",
+      "status": "no published value",
+      "reason": "The IT energy of a hypothetical data centre."
+    },
+    {
+      "ledger": "docs/numbers/data-centres.json",
+      "row": "dc-05",
+      "status": "published, not registered",
+      "reason": "Operators and benchmarking bodies publish PUE values; none is registered.",
+      "missing": "a published PUE value"
+    },
+    {
+      "ledger": "docs/numbers/data-centres.json",
+      "row": "dc-08",
+      "status": "published, not registered",
+      "reason": "Server footprints are published in vendor declarations; none is registered.",
+      "missing": "a server carbon footprint"
+    },
+    {
+      "ledger": "docs/numbers/data-centres.json",
+      "row": "dc-09",
+      "status": "no published value",
+      "reason": "A server count in a hypothetical fit-out."
+    },
+    {
+      "ledger": "docs/numbers/data-centres.json",
+      "row": "dc-11",
+      "status": "published, not registered",
+      "reason": "Accelerator footprints are published in vendor and academic studies; none is registered.",
+      "missing": "an accelerator carbon footprint"
+    },
+    {
+      "ledger": "docs/numbers/data-centres.json",
+      "row": "dc-12",
+      "status": "no published value",
+      "reason": "An accelerator count in a hypothetical fit-out."
+    },
+    {
+      "ledger": "docs/numbers/data-centres.json",
+      "row": "dc-13",
+      "status": "no published value",
+      "reason": "The construction emissions of a hypothetical fit-out."
+    },
+    {
+      "ledger": "docs/numbers/data-centres.json",
+      "row": "dc-17",
+      "status": "no published value",
+      "reason": "A modelling assumption for the example, not a measured rate."
+    },
+    {
+      "ledger": "docs/numbers/data-centres.json",
+      "row": "dc-21",
+      "status": "published, not registered",
+      "reason": "Operators and benchmarking bodies publish PUE values; none is registered.",
+      "missing": "a published PUE value"
+    },
+    {
+      "ledger": "docs/numbers/data-centres.json",
+      "row": "dc-26",
+      "status": "published, not registered",
+      "reason": "Service lives are published in ICT and LCA studies; none is registered.",
+      "missing": "a published service life for data-centre equipment"
+    },
+    {
+      "ledger": "docs/numbers/data-centres.json",
+      "row": "dc-27",
+      "status": "published, not registered",
+      "reason": "Service lives are published in ICT and LCA studies; none is registered.",
+      "missing": "a published service life for data-centre equipment"
+    },
+    {
+      "ledger": "docs/numbers/cat1.json",
+      "row": "c1-01",
+      "status": "published, not registered",
+      "reason": "A router footprint is published by vendors; the register holds cradle-to-grave LCAs, not the cradle-to-gate figure the example uses.",
+      "missing": "a cradle-to-gate footprint for a router"
+    },
+    {
+      "ledger": "docs/numbers/cat1.json",
+      "row": "c1-02",
+      "status": "published, not registered",
+      "reason": "Spend-based factor sets publish a value per euro; none is registered.",
+      "missing": "a spend factor per euro, with its year and sector"
+    },
+    {
+      "ledger": "docs/numbers/cat1.json",
+      "row": "c1-03",
+      "status": "no published value",
+      "reason": "The number of routers a hypothetical buyer purchases."
+    },
+    {
+      "ledger": "docs/numbers/cat1.json",
+      "row": "c1-04",
+      "status": "no published value",
+      "reason": "The spend of a hypothetical contract."
+    },
+    {
+      "ledger": "docs/numbers/cat3.json",
+      "row": "c3-04",
+      "status": "no published value",
+      "reason": "The annual electricity of a hypothetical site: no document can state it."
+    },
+    {
+      "ledger": "docs/numbers/cat3.json",
+      "row": "c3-05",
+      "status": "no published value",
+      "reason": "The diesel volume of a hypothetical fleet or generator."
+    },
+    {
+      "ledger": "docs/numbers/verification.json",
+      "row": "vr-30",
+      "status": "published, not registered",
+      "reason": "A router footprint is published by vendors; the register holds cradle-to-grave LCAs, not the cradle-to-gate figure the example uses.",
+      "missing": "a cradle-to-gate footprint for a router"
+    },
+    {
+      "ledger": "docs/numbers/verification.json",
+      "row": "vr-31",
+      "status": "published, not registered",
+      "reason": "Spend-based factor sets publish a value per euro; none is registered.",
+      "missing": "a spend factor per euro, with its year and sector"
+    },
+    {
+      "ledger": "docs/numbers/verification.json",
+      "row": "vr-37",
+      "status": "published, not registered",
+      "reason": "Concrete factors per cubic metre are published in national databases; none is registered.",
+      "missing": "a concrete factor per cubic metre"
+    },
+    {
+      "ledger": "docs/numbers/verification.json",
+      "row": "vr-39",
+      "status": "published, not registered",
+      "reason": "Average factors per kilometre of fibre build are published; none is registered.",
+      "missing": "an average embodied factor per km of fibre"
+    },
+    {
+      "ledger": "docs/numbers/verification.json",
+      "row": "vr-40",
+      "status": "published, not registered",
+      "reason": "Average embodied factors per macro site are published; none is registered.",
+      "missing": "an average embodied factor per macro site"
+    },
+    {
+      "ledger": "docs/numbers/verification.json",
+      "row": "vr-41",
+      "status": "no published value",
+      "reason": "The diesel volume of a hypothetical fleet or generator."
+    },
+    {
+      "ledger": "docs/numbers/verification.json",
+      "row": "vr-42",
+      "status": "no published value",
+      "reason": "The annual electricity of a hypothetical site: no document can state it."
+    },
+    {
+      "ledger": "docs/numbers/verification.json",
+      "row": "vr-43",
+      "status": "no published value",
+      "reason": "The same hypothetical site as the renewables example."
+    },
+    {
+      "ledger": "docs/numbers/verification.json",
+      "row": "vr-44",
+      "status": "no published value",
+      "reason": "The same hypothetical PPA volume as the renewables example."
+    },
+    {
+      "ledger": "docs/numbers/verification.json",
+      "row": "vr-45",
+      "status": "no published value",
+      "reason": "The network electricity of a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/verification.json",
+      "row": "vr-46",
+      "status": "no published value",
+      "reason": "The network electricity of a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/cat2.json",
+      "row": "c2-01",
+      "status": "published, not registered",
+      "reason": "Average embodied factors per macro site are published; none is registered.",
+      "missing": "an average embodied factor per macro site"
+    },
+    {
+      "ledger": "docs/numbers/cat2.json",
+      "row": "c2-02",
+      "status": "published, not registered",
+      "reason": "Average factors per kilometre of fibre build are published; none is registered.",
+      "missing": "an average embodied factor per km of fibre"
+    },
+    {
+      "ledger": "docs/numbers/cat2.json",
+      "row": "c2-03",
+      "status": "published, not registered",
+      "reason": "Concrete factors per cubic metre are published in national databases; none is registered.",
+      "missing": "a concrete factor per cubic metre"
+    },
+    {
+      "ledger": "docs/numbers/cat11.json",
+      "row": "c11-01",
+      "status": "published, not registered",
+      "reason": "Set-top box power is declared in product and ecodesign data; none is registered.",
+      "missing": "a declared power for a set-top box"
+    },
+    {
+      "ledger": "docs/numbers/cat11.json",
+      "row": "c11-02",
+      "status": "no published value",
+      "reason": "8,760 is 365 x 24 hours: a definition."
+    },
+    {
+      "ledger": "docs/numbers/cat11.json",
+      "row": "c11-04",
+      "status": "no published value",
+      "reason": "The units sold in a hypothetical product example."
+    },
+    {
+      "ledger": "docs/numbers/net12.json",
+      "row": "c12-02",
+      "status": "no published value",
+      "reason": "The network electricity of a hypothetical operator."
+    },
+    {
+      "ledger": "docs/numbers/en21.json",
+      "row": "en-02",
+      "status": "no published value",
+      "reason": "The avoided distance of a hypothetical teleworking programme."
+    },
+    {
+      "ledger": "docs/numbers/en21.json",
+      "row": "en-03",
+      "status": "no published value",
+      "reason": "The first-order emissions of that programme."
+    },
+    {
+      "ledger": "docs/numbers/dn09.json",
+      "row": "dn-02",
+      "status": "no published value",
+      "reason": "The mass of material from a hypothetical returned fleet."
+    },
+    {
+      "ledger": "docs/numbers/in11.json",
+      "row": "in-01",
+      "status": "no published value",
+      "reason": "The investee's emissions in a hypothetical joint venture."
+    },
+    {
+      "ledger": "docs/numbers/es22.json",
+      "row": "es-01",
+      "status": "no published value",
+      "reason": "The Scope 2 of a hypothetical operator; a real company's total is another perimeter."
+    },
+    {
+      "ledger": "docs/numbers/es22.json",
+      "row": "es-02",
+      "status": "no published value",
+      "reason": "The Scope 2 of a hypothetical operator; a real company's total is another perimeter."
     }
   ]
 }

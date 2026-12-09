@@ -407,53 +407,80 @@ class SubstitutionTest(unittest.TestCase):
              "corpus_value": "170", "unit": "tCO2e", "verdict": "matches"},
         ],
     }
+    SOURCE = {"id": "w", "kind": "workbook", "card": "c", "file": "w.xlsx",
+              "title": "a workbook", "sha256": "0" * 64}
 
-    @staticmethod
-    def data(**overrides):
+    @classmethod
+    def data(cls, **overrides):
         entry = {
             "ledger": "led.json", "row": "f1", "quantity": "waste per tonne",
             "example": "an example",
-            "real": {"sheet": "Waste disposal", "cell": "I59", "value": "9.00687",
-                     "unit": "kgCO2e per tonne", "line": "row 59"},
+            "real": {"source": "w", "sheet": "Waste disposal", "cell": "I59",
+                     "value": "9.00687", "unit": "kgCO2e per tonne", "line": "row 59"},
             "recompute": "340 * CAND",
             "result": {"ledger": "led.json", "row": "r1"},
         }
         entry.update(overrides)
-        return {"source": {"file": "w.xlsx", "title": "t", "card": "c", "sha256": "0" * 64},
-                "candidates": [entry]}
+        return {"sources": [dict(cls.SOURCE)], "candidates": [entry], "without": []}
 
     def build(self, data=None):
-        return check_numbers.substitution_rows(data or self.data(), {"led.json": self.LEDGER})
+        return check_numbers.substitution_rows(data or self.data(), {"led.json": self.LEDGER}, {})
 
     def test_the_row_gives_the_ratio_and_the_new_result(self):
-        rows, problems = self.build()
+        rows, gaps, problems = self.build()
         self.assertEqual(problems, [])
+        self.assertEqual(gaps, [])
         self.assertEqual(str(rows[0]["factor"]), "55.5")
         self.assertEqual(rows[0]["direction"], "lower")
         self.assertEqual(rows[0]["old"], "170")
         self.assertEqual(rows[0]["new"], "3.06")
+        self.assertEqual(rows[0]["source_kind"], "Workbook")
 
     def test_arithmetic_that_does_not_rebuild_the_printed_result_fails(self):
         data = self.data(recompute="350 * CAND")
-        rows, problems = self.build(data)
+        rows, gaps, problems = self.build(data)
         self.assertEqual(rows, [])
         self.assertTrue(any("not 170" in problem for problem in problems), problems)
 
-    def test_a_cell_that_measures_another_unit_fails(self):
-        data = self.data(real={"sheet": "S", "cell": "A1", "value": "9.00687",
+    def test_a_value_that_measures_another_quantity_fails(self):
+        data = self.data(real={"source": "w", "sheet": "S", "cell": "A1", "value": "9.00687",
                                "unit": "kgCO2e per kWh", "line": "row 1"})
-        rows, problems = self.build(data)
+        rows, gaps, problems = self.build(data)
         self.assertEqual(rows, [])
-        self.assertTrue(any("different unit" in problem for problem in problems), problems)
+        self.assertTrue(any("another quantity" in problem for problem in problems), problems)
 
-    def test_a_row_that_is_not_invented_fails(self):
-        ledger = {"chapter_key": "S3-TEL-20", "rows": [dict(self.LEDGER["rows"][0],
-                                                              origin="autonomous",
-                                                              kind="source"),
-                                                        self.LEDGER["rows"][1]]}
-        rows, problems = check_numbers.substitution_rows(self.data(), {"led.json": ledger})
+    def test_a_figure_without_a_line_fails(self):
+        data = self.data()
+        data["candidates"] = []
+        rows, gaps, problems = self.build(data)
         self.assertEqual(rows, [])
-        self.assertTrue(any("not an invented figure" in problem for problem in problems), problems)
+        self.assertTrue(any("neither a candidate nor a line" in problem for problem in problems),
+                        problems)
+
+    def test_a_row_cannot_be_both_a_candidate_and_a_gap(self):
+        data = self.data()
+        data["without"] = [{"ledger": "led.json", "row": "f1",
+                            "status": "no published value", "reason": "an example"}]
+        rows, gaps, problems = self.build(data)
+        self.assertTrue(any("and a line with no candidate" in problem for problem in problems),
+                        problems)
+
+    def test_a_status_outside_the_list_fails(self):
+        data = self.data()
+        data["candidates"] = []
+        data["without"] = [{"ledger": "led.json", "row": "f1",
+                            "status": "not looked at", "reason": "an example"}]
+        rows, gaps, problems = self.build(data)
+        self.assertTrue(any("unknown status" in problem for problem in problems), problems)
+
+    def test_a_published_value_must_say_what_is_missing(self):
+        data = self.data()
+        data["candidates"] = []
+        data["without"] = [{"ledger": "led.json", "row": "f1",
+                            "status": "published, not registered", "reason": "a factor per euro"}]
+        rows, gaps, problems = self.build(data)
+        self.assertTrue(any("must say what is published" in problem for problem in problems),
+                        problems)
 
     def test_the_committed_substitutions_page_matches_the_data_file(self):
         import contextlib
