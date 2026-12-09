@@ -253,6 +253,45 @@ def retirement_section(cards, classification):
     return "".join(lines)
 
 
+def external_observations_section():
+    """List the downloads recorded outside the automated fetcher.
+
+    Returns an empty string when no observation file exists.
+    """
+    path = os.path.join(DOCS_SOURCES_DIR, "external-observations.json")
+    if not os.path.exists(path):
+        return ""
+    try:
+        with open(path, "r", encoding="utf-8") as handle:
+            data = json.load(handle)
+    except (OSError, ValueError):
+        return ""
+    observations = data.get("observations", [])
+    if not observations:
+        return ""
+
+    lines = [
+        "## Downloads recorded outside the automated fetcher (" + str(len(observations)) + ")\n\n",
+        "The publishers below answer a scripted client with HTTP 403 and serve the "
+        "file to a real browser session. The file was downloaded that way, and the "
+        "hash, byte count and page count were measured on it. The card is "
+        "`ok-external` when it declares the same hash and byte count: the tools in "
+        "this repository can check that match, but cannot repeat the download.\n\n",
+        "| Chiave | Data | Metodo | Byte | Pagine | SHA-256 |\n",
+        "|---|---|---|---:|---:|---|\n",
+    ]
+    for entry in sorted(observations, key=lambda item: item.get("key", "")):
+        lines.append(
+            "| " + str(entry.get("key", ""))
+            + " | " + str(entry.get("observed", ""))
+            + " | " + str(entry.get("method", ""))
+            + " | " + str(entry.get("bytes", ""))
+            + " | " + str(entry.get("pages", ""))
+            + " | `" + str(entry.get("sha256", "")) + "` |\n"
+        )
+    return "".join(lines)
+
+
 def mask_date(text):
     """Replace ISO dates with a placeholder, for the --check comparison."""
     return re.sub(r"\d{4}-\d{2}-\d{2}", "DATE", text)
@@ -292,6 +331,7 @@ def generate_verification_md(check_mode=False):
     verdict_legend = [
         "Legenda colonna 'verdict' (dalla stato verifica):",
         "  ok               — hash + byte size match re-download PDF; pages N/A non degrado",
+        "  ok-external      — hash + byte size match a download recorded in external-observations.json (browser session; the automated fetcher gets 403)",
         "  mismatch         — hash differisce da PDF scaricato",
         "  unreachable      — Cloudflare 403 downloader automatizzato; retry con UA browser",
         "  wrong-endpoint   — landing page HTML; PDF link non scaricabile direttamente",
@@ -331,7 +371,7 @@ def generate_verification_md(check_mode=False):
         c = card_state_counts.get(v, 0)
         summary += "| card state | " + v + " | " + str(c) + " |\n"
     # Verdict counts
-    for v in ["ok", "mismatch", "unreachable", "wrong-endpoint", "blocked-by-cdn", "no-url", "never-verified"]:
+    for v in ["ok", "ok-external", "mismatch", "unreachable", "wrong-endpoint", "blocked-by-cdn", "no-url", "never-verified"]:
         c = verdict_counts.get(v, 0)
         summary += "| verdict     | " + v + " | " + str(c) + " |\n"
     summary += "| **Total** | **" + str(total) + "** |\n"
@@ -352,6 +392,11 @@ def generate_verification_md(check_mode=False):
     # Summary table
     md += "## Sintesi (" + today + ")\n\n"
     md += summary
+
+    # Recorded browser downloads, before the card table
+    external = external_observations_section()
+    if external:
+        md += "\n" + external
 
     # Card table
     md += "\n## Tabella delle sorgenti verificate\n\n"

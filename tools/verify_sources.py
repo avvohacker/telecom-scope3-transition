@@ -2,6 +2,14 @@
 """Verify source cards by downloading PDFs and checking SHA-256, byte size, and page count.
 
 Also supports --output-state to generate verification-state.json.
+
+Some publishers serve the file only to a real browser session and answer a
+scripted client with 403. For those cards the repository records the download
+in docs/sources/external-observations.json: the key, the address, the date, the
+method that took the file, its SHA-256, byte count and page count. The verdict
+for such a card is `ok-external` when the card declares the same hash and byte
+count, `mismatch` when it does not. The automated fetcher cannot repeat the
+download, and the register says so.
 """
 
 import argparse
@@ -20,6 +28,7 @@ PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCES_DIR = os.path.join(PROJECT_ROOT, "sources")
 DOCS_SOURCES_DIR = os.path.join(PROJECT_ROOT, "docs", "sources")
 CACHE_DIR = os.path.join(PROJECT_ROOT, "sources_cache")
+OBSERVATIONS_FILE = os.path.join(DOCS_SOURCES_DIR, "external-observations.json")
 
 # Many publishers answer a scripted client with 403 and serve the file to a
 # browser, so the download identifies itself as one. The cards record that.
@@ -202,8 +211,40 @@ def decide_verdict(declared_sha, declared_bytes, computed_sha, computed_bytes):
     return "ok" if sha_match and bytes_match else "mismatch"
 
 
-def verify_key(key_name):
-    """Verify a single source key. Returns dict with verdict per new rules."""
+def load_external_observations(path=OBSERVATIONS_FILE):
+    """Return {key: observation} from the recorded browser downloads."""
+    try:
+        with open(path, "r", encoding="utf-8") as handle:
+            data = json.load(handle)
+    except (OSError, ValueError):
+        return {}
+    observations = {}
+    for entry in data.get("observations", []):
+        key = entry.get("key")
+        if key:
+            observations[key] = entry
+    return observations
+
+
+def verdict_for_observation(declared_sha, declared_bytes, declared_pages, observation):
+    """Compare a card with a recorded download of the same file.
+
+    `ok-external` needs the declared hash and the declared byte count to equal
+    what the recorded download produced; a declared page count must equal it
+    too. A card that disagrees is `mismatch`. None means no observation.
+    """
+    if not observation:
+        return None
+    if observation.get("sha256") != declared_sha or observation.get("bytes") != declared_bytes:
+        return "mismatch"
+    recorded_pages = observation.get("pages")
+    if declared_pages is not None and recorded_pages is not None and declared_pages != recorded_pages:
+        return "mismatch"
+    return "ok-external"
+
+
+def verify_key(key_name, use_observations=True):
+    """Verify a single source key. Returns dict with verdict per the rules."""
     # Find the card whose front matter declares this id
     md_file = find_card_file(key_name)
 
@@ -226,6 +267,23 @@ def verify_key(key_name):
     declared_bytes = fm.get("bytes")
     declared_pages = fm.get("pages")
     file_url = fm.get("file_url") or fm.get("url")
+
+    # A recorded browser download settles the card before any network access.
+    observation = load_external_observations().get(key_name) if use_observations else None
+    observed_verdict = verdict_for_observation(declared_sha, declared_bytes, declared_pages, observation)
+    if observed_verdict:
+        return {
+            "key": key_name, "title": title, "url": file_url,
+            "declared_sha": declared_sha, "declared_bytes": declared_bytes,
+            "declared_pages": declared_pages,
+            "computed_sha": observation.get("sha256"),
+            "computed_bytes": observation.get("bytes"),
+            "computed_pages": observation.get("pages"),
+            "verdict": observed_verdict,
+            "method": observation.get("method"),
+            "observed": observation.get("observed"),
+            "pages_missing": declared_pages is None,
+        }
 
     if not file_url:
         return {"key": key_name, "title": title, "url": fm.get("url"),
@@ -373,6 +431,8 @@ def main():
     parser.add_argument("--cache", default="sources_cache")
     parser.add_argument("--output-state", default=None,
                         help="Path to write verification-state.json")
+    parser.add_argument("--ignore-observations", action="store_true",
+                        help="Try the network even for cards with a recorded browser download")
     global args
     args = parser.parse_args()
 
@@ -388,7 +448,7 @@ def main():
     results = []
     for i, key in enumerate(keys_to_check, 1):
         print(f"\n[{i}/{len(keys_to_check)}] {key}")
-        result = verify_key(key)
+        result = verify_key(key, use_observations=not args.ignore_observations)
         results.append(result)
         v = result["verdict"]
         print(f"  verdict: {v}", end="")
@@ -404,7 +464,8 @@ def main():
     for v in sorted(counts):
         print(f"  {v}: {counts[v]}")
 
-    print(f"\nOK: {counts.get('ok', 0)}, Mismatch: {counts.get('mismatch', 0)}, "
+    print(f"\nOK: {counts.get('ok', 0)}, OK external: {counts.get('ok-external', 0)}, "
+          f"Mismatch: {counts.get('mismatch', 0)}, "
           f"Unreachable: {counts.get('unreachable', 0)}, Wrong endpoint: {counts.get('wrong-endpoint', 0)}, No URL: {counts.get('no-url', 0)}")
 
     # Write state file if requested

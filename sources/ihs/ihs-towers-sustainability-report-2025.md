@@ -8,8 +8,9 @@ version: "Reporting period 1 January to 31 December 2025; published May 2026"
 url: https://www.ihstowers.com/sustainability/our-reports
 file_url: https://www.ihstowers.com/content/dam/ihs/corporate/documents/sustainability/Sustainability-reports/2025-Sustainability-Report.pdf
 accessed: 2026-12-07
+verification_method: browser-session
 status: downloaded
-link_status: "2026-12-09 the PDF URL answers 403 and the report page is a JavaScript challenge; the file cannot be downloaded by a scripted client."
+link_status: "2026-12-09 downloaded in a browser session from https://www.ihstowers.com/content/dam/ihs/corporate/documents/sustainability/Sustainability-reports/2025-Sustainability-Report.pdf: 8925517 bytes, 67 pages, SHA-256 82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75 (matches the card). A scripted client gets HTTP 403 from this host, so the register records ok-external and the run is kept in external-observations.json."
 sha256: 82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75
 bytes: 8925517
 pages: 67

@@ -16,6 +16,8 @@ Legenda colonna 'verdict' (dalla stato verifica):
 
   ok               — hash + byte size match re-download PDF; pages N/A non degrado
 
+  ok-external      — hash + byte size match a download recorded in external-observations.json (browser session; the automated fetcher gets 403)
+
   mismatch         — hash differisce da PDF scaricato
 
   unreachable      — Cloudflare 403 downloader automatizzato; retry con UA browser
@@ -37,13 +39,30 @@ Legenda colonna 'verdict' (dalla stato verifica):
 | card state | metadata-only | 32 |
 | card state | no-url | 0 |
 | verdict     | ok | 79 |
+| verdict     | ok-external | 9 |
 | verdict     | mismatch | 5 |
-| verdict     | unreachable | 22 |
+| verdict     | unreachable | 13 |
 | verdict     | wrong-endpoint | 12 |
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-url | 18 |
 | verdict     | never-verified | 0 |
 | **Total** | **136** |
+
+## Downloads recorded outside the automated fetcher (9)
+
+The publishers below answer a scripted client with HTTP 403 and serve the file to a real browser session. The file was downloaded that way, and the hash, byte count and page count were measured on it. The card is `ok-external` when it declares the same hash and byte count: the tools in this repository can check that match, but cannot repeat the download.
+
+| Chiave | Data | Metodo | Byte | Pagine | SHA-256 |
+|---|---|---|---:|---:|---|
+| cisco-8011-lca-2023 | 2026-12-09 | browser-session | 644178 | 41 | `658408cf5eb86c5215b145fef2df4036d26801bdc2c21274daf20adb49176d20` |
+| cisco-8201-sys-lca-2024 | 2026-12-09 | browser-session | 618280 | 38 | `447cbb80803f2b1a6661ef54a5f64ceb3dc36daf9b25f4841dd1899dc2db42cd` |
+| cisco-c8300-1n1s-6t-lca-2024 | 2026-12-09 | browser-session | 586124 | 37 | `4047e830b8e64e1101ff0001a117b24563b6ba054d29e77a9237817313ad2ada` |
+| cisco-c9300-48p-lca-2024 | 2026-12-09 | browser-session | 623418 | 42 | `249590b71851bacebbb2986d2d504bb96e001b75ee6032ebd1dc21220bf4ba27` |
+| cisco-c9500-48y4c-lca-2024 | 2026-12-09 | browser-session | 535456 | 38 | `3b250483d468cde596868409f50ff86989b5bb05258cdf5dc5a91f279a22143f` |
+| cisco-ir1101-k9-lca-2024 | 2026-12-09 | browser-session | 666192 | 40 | `03b1ee1f08d5d2055a1ac4707e2329be296c58909dd7f01cfc7ed5d938fc64bc` |
+| cisco-mds-9148v-pcf-2025 | 2026-12-09 | browser-session | 154108 | 3 | `d5d1ee29f1d6c7c694679180f8503aa18a09ab1ea41a4a850baf2cfeea48b3b6` |
+| cisco-n9324c-se1u-lca-2025 | 2026-12-09 | browser-session | 638062 | 42 | `2f101fdd55fbddfcd1a11e58fd4b2b32bc0d1bc689aa2928b4c76422608c38ac` |
+| ihs-towers-sustainability-report-2025 | 2026-12-09 | browser-session | 8925517 | 67 | `82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75` |
 
 ## Tabella delle sorgenti verificate
 
@@ -70,14 +89,14 @@ Legenda colonna 'verdict' (dalla stato verifica):
 | cellnex-integrated-annual-report-2024 | complete | ok | cellnex/cellnex-integrated-annual-report-2024.md |
 | cellnex-integrated-annual-report-2025 | complete | ok | cellnex/cellnex-integrated-annual-report-2025.md |
 | chunghwa-2025 | complete | ok | chunghwa/chunghwa-2025.md |
-| cisco-8011-lca-2023 | complete | unreachable | cisco/cisco-8011-lca-2023.md |
-| cisco-8201-sys-lca-2024 | complete | unreachable | cisco/cisco-8201-sys-lca-2024.md |
-| cisco-c8300-1n1s-6t-lca-2024 | complete | unreachable | cisco/cisco-c8300-1n1s-6t-lca-2024.md |
-| cisco-c9300-48p-lca-2024 | complete | unreachable | cisco/cisco-c9300-48p-lca-2024.md |
-| cisco-c9500-48y4c-lca-2024 | complete | unreachable | cisco/cisco-c9500-48y4c-lca-2024.md |
-| cisco-ir1101-k9-lca-2024 | complete | unreachable | cisco/cisco-ir1101-k9-lca-2024.md |
-| cisco-mds-9148v-pcf-2025 | complete | unreachable | cisco/cisco-mds-9148v-pcf-2025.md |
-| cisco-n9324c-se1u-lca-2025 | complete | unreachable | cisco/cisco-n9324c-se1u-lca-2025.md |
+| cisco-8011-lca-2023 | complete | ok-external | cisco/cisco-8011-lca-2023.md |
+| cisco-8201-sys-lca-2024 | complete | ok-external | cisco/cisco-8201-sys-lca-2024.md |
+| cisco-c8300-1n1s-6t-lca-2024 | complete | ok-external | cisco/cisco-c8300-1n1s-6t-lca-2024.md |
+| cisco-c9300-48p-lca-2024 | complete | ok-external | cisco/cisco-c9300-48p-lca-2024.md |
+| cisco-c9500-48y4c-lca-2024 | complete | ok-external | cisco/cisco-c9500-48y4c-lca-2024.md |
+| cisco-ir1101-k9-lca-2024 | complete | ok-external | cisco/cisco-ir1101-k9-lca-2024.md |
+| cisco-mds-9148v-pcf-2025 | complete | ok-external | cisco/cisco-mds-9148v-pcf-2025.md |
+| cisco-n9324c-se1u-lca-2025 | complete | ok-external | cisco/cisco-n9324c-se1u-lca-2025.md |
 | ckh-ghg | complete | ok | ckh/ckh-ghg.md |
 | connect-europe-2026 | complete | ok | connect/connect-europe-2026.md |
 | cordella-2021 | metadata-only | unreachable | cordella-2021.md |
@@ -121,7 +140,7 @@ Legenda colonna 'verdict' (dalla stato verifica):
 | iea-key-ai-2026 | metadata-only | unreachable | iea/iea-key-ai-2026.md |
 | ifrs-s2 | complete | ok | eu/ifrs-s2.md |
 | ifrs-transition-guidance | complete | ok | eu/ifrs-transition-guidance.md |
-| ihs-towers-sustainability-report-2025 | complete | unreachable | ihs/ihs-towers-sustainability-report-2025.md |
+| ihs-towers-sustainability-report-2025 | complete | ok-external | ihs/ihs-towers-sustainability-report-2025.md |
 | iso-30134-2 | metadata-only | no-url | iso/iso-30134-2.md |
 | itu-e-2025 | complete | ok | itu/itu-e-2025.md |
 | itu-l1024 | metadata-only | wrong-endpoint | itu/itu-l1024.md |

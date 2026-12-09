@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "generated": "2026-12-09",
+  "note": "A scripted client gets HTTP 403 from these publishers; the files were taken in a real browser session. The card is ok-external when it declares the same SHA-256 and byte count.",
+  "observations": [
+    {
+      "key": "cisco-8011-lca-2023",
+      "observed": "2026-12-09",
+      "method": "browser-session",
+      "address": "https://www.cisco.com/c/dam/en_us/about/csr/environmental-sustainability/cisco-iso-aligned-lca-report-comparative-8011-public.pdf",
+      "sha256": "658408cf5eb86c5215b145fef2df4036d26801bdc2c21274daf20adb49176d20",
+      "bytes": 644178,
+      "pages": 41,
+      "card": "cisco/cisco-8011-lca-2023.md"
+    },
+    {
+      "key": "cisco-8201-sys-lca-2024",
+      "observed": "2026-12-09",
+      "method": "browser-session",
+      "address": "https://www.cisco.com/c/dam/en_us/about/csr/environmental-sustainability/cisco-iso-aligned-lca-report-8201-sys-public.pdf",
+      "sha256": "447cbb80803f2b1a6661ef54a5f64ceb3dc36daf9b25f4841dd1899dc2db42cd",
+      "bytes": 618280,
+      "pages": 38,
+      "card": "cisco/cisco-8201-sys-lca-2024.md"
+    },
+    {
+      "key": "cisco-c8300-1n1s-6t-lca-2024",
+      "observed": "2026-12-09",
+      "method": "browser-session",
+      "address": "https://www.cisco.com/c/dam/en_us/about/csr/environmental-sustainability/cisco-iso-aligned-lca-report-c8300-1n1s-6t-public.pdf",
+      "sha256": "4047e830b8e64e1101ff0001a117b24563b6ba054d29e77a9237817313ad2ada",
+      "bytes": 586124,
+      "pages": 37,
+      "card": "cisco/cisco-c8300-1n1s-6t-lca-2024.md"
+    },
+    {
+      "key": "cisco-c9300-48p-lca-2024",
+      "observed": "2026-12-09",
+      "method": "browser-session",
+      "address": "https://www.cisco.com/c/dam/en_us/about/csr/environmental-sustainability/c9300-48p-switch-iso-aligned-lca-report-full-report.pdf",
+      "sha256": "249590b71851bacebbb2986d2d504bb96e001b75ee6032ebd1dc21220bf4ba27",
+      "bytes": 623418,
+      "pages": 42,
+      "card": "cisco/cisco-c9300-48p-lca-2024.md"
+    },
+    {
+      "key": "cisco-c9500-48y4c-lca-2024",
+      "observed": "2026-12-09",
+      "method": "browser-session",
+      "address": "https://www.cisco.com/c/dam/en_us/about/csr/environmental-sustainability/c9500-48y4c-iso-aligned-lca-report.pdf",
+      "sha256": "3b250483d468cde596868409f50ff86989b5bb05258cdf5dc5a91f279a22143f",
+      "bytes": 535456,
+      "pages": 38,
+      "card": "cisco/cisco-c9500-48y4c-lca-2024.md"
+    },
+    {
+      "key": "cisco-ir1101-k9-lca-2024",
+      "observed": "2026-12-09",
+      "method": "browser-session",
+      "address": "https://www.cisco.com/c/dam/en_us/about/csr/environmental-sustainability/cisco-iso-aligned-lca-report-ir1101-k9-public.pdf",
+      "sha256": "03b1ee1f08d5d2055a1ac4707e2329be296c58909dd7f01cfc7ed5d938fc64bc",
+      "bytes": 666192,
+      "pages": 40,
+      "card": "cisco/cisco-ir1101-k9-lca-2024.md"
+    },
+    {
+      "key": "cisco-mds-9148v-pcf-2025",
+      "observed": "2026-12-09",
+      "method": "browser-session",
+      "address": "https://www.cisco.com/c/dam/en_us/about/csr/environmental-sustainability/paia-report-cisco-mds-9148v-switch.pdf",
+      "sha256": "d5d1ee29f1d6c7c694679180f8503aa18a09ab1ea41a4a850baf2cfeea48b3b6",
+      "bytes": 154108,
+      "pages": 3,
+      "card": "cisco/cisco-mds-9148v-pcf-2025.md"
+    },
+    {
+      "key": "cisco-n9324c-se1u-lca-2025",
+      "observed": "2026-12-09",
+      "method": "browser-session",
+      "address": "https://www.cisco.com/c/dam/en_us/about/csr/environmental-sustainability/cisco-iso-aligned-lca-report-n9324c-se1u-public.pdf",
+      "sha256": "2f101fdd55fbddfcd1a11e58fd4b2b32bc0d1bc689aa2928b4c76422608c38ac",
+      "bytes": 638062,
+      "pages": 42,
+      "card": "cisco/cisco-n9324c-se1u-lca-2025.md"
+    },
+    {
+      "key": "ihs-towers-sustainability-report-2025",
+      "observed": "2026-12-09",
+      "method": "browser-session",
+      "address": "https://www.ihstowers.com/content/dam/ihs/corporate/documents/sustainability/Sustainability-reports/2025-Sustainability-Report.pdf",
+      "sha256": "82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75",
+      "bytes": 8925517,
+      "pages": 67,
+      "card": "ihs/ihs-towers-sustainability-report-2025.md"
+    }
+  ]
+}

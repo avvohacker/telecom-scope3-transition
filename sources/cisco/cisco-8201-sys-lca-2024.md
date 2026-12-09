@@ -7,8 +7,9 @@ year: 2024
 version: "Version 1, September 2024"
 url: https://www.cisco.com/c/dam/en_us/about/csr/environmental-sustainability/cisco-iso-aligned-lca-report-8201-sys-public.pdf
 accessed: 2026-12-07
+verification_method: browser-session
 status: downloaded
-link_status: "2026-12-09 403 to curl and urllib with three browser User-Agents; the PDF is served to a browser session only."
+link_status: "2026-12-09 downloaded in a browser session from https://www.cisco.com/c/dam/en_us/about/csr/environmental-sustainability/cisco-iso-aligned-lca-report-8201-sys-public.pdf: 618280 bytes, 38 pages, SHA-256 447cbb80803f2b1a6661ef54a5f64ceb3dc36daf9b25f4841dd1899dc2db42cd (matches the card). A scripted client gets HTTP 403 from this host, so the register records ok-external and the run is kept in external-observations.json."
 sha256: 447cbb80803f2b1a6661ef54a5f64ceb3dc36daf9b25f4841dd1899dc2db42cd
 bytes: 618280
 pages: 38

@@ -918,10 +918,14 @@
       "declared_sha": "2f101fdd55fbddfcd1a11e58fd4b2b32bc0d1bc689aa2928b4c76422608c38ac",
       "declared_bytes": 638062,
       "declared_pages": 42,
-      "computed_sha": null,
-      "computed_bytes": null,
-      "computed_pages": null,
-      "verdict": "unreachable"
+      "computed_sha": "2f101fdd55fbddfcd1a11e58fd4b2b32bc0d1bc689aa2928b4c76422608c38ac",
+      "computed_bytes": 638062,
+      "computed_pages": 42,
+      "verdict": "ok-external",
+      "method": "browser-session",
+      "observed": "2026-12-09",
+      "pages_missing": false,
+      "date": "2026-12-09"
     },
     {
       "key": "cisco-mds-9148v-pcf-2025",
@@ -930,10 +934,14 @@
       "declared_sha": "d5d1ee29f1d6c7c694679180f8503aa18a09ab1ea41a4a850baf2cfeea48b3b6",
       "declared_bytes": 154108,
       "declared_pages": 3,
-      "computed_sha": null,
-      "computed_bytes": null,
-      "computed_pages": null,
-      "verdict": "unreachable"
+      "computed_sha": "d5d1ee29f1d6c7c694679180f8503aa18a09ab1ea41a4a850baf2cfeea48b3b6",
+      "computed_bytes": 154108,
+      "computed_pages": 3,
+      "verdict": "ok-external",
+      "method": "browser-session",
+      "observed": "2026-12-09",
+      "pages_missing": false,
+      "date": "2026-12-09"
     },
     {
       "key": "cisco-8201-sys-lca-2024",
@@ -942,10 +950,14 @@
       "declared_sha": "447cbb80803f2b1a6661ef54a5f64ceb3dc36daf9b25f4841dd1899dc2db42cd",
       "declared_bytes": 618280,
       "declared_pages": 38,
-      "computed_sha": null,
-      "computed_bytes": null,
-      "computed_pages": null,
-      "verdict": "unreachable"
+      "computed_sha": "447cbb80803f2b1a6661ef54a5f64ceb3dc36daf9b25f4841dd1899dc2db42cd",
+      "computed_bytes": 618280,
+      "computed_pages": 38,
+      "verdict": "ok-external",
+      "method": "browser-session",
+      "observed": "2026-12-09",
+      "pages_missing": false,
+      "date": "2026-12-09"
     },
     {
       "key": "cisco-8011-lca-2023",
@@ -954,10 +966,14 @@
       "declared_sha": "658408cf5eb86c5215b145fef2df4036d26801bdc2c21274daf20adb49176d20",
       "declared_bytes": 644178,
       "declared_pages": 41,
-      "computed_sha": null,
-      "computed_bytes": null,
-      "computed_pages": null,
-      "verdict": "unreachable"
+      "computed_sha": "658408cf5eb86c5215b145fef2df4036d26801bdc2c21274daf20adb49176d20",
+      "computed_bytes": 644178,
+      "computed_pages": 41,
+      "verdict": "ok-external",
+      "method": "browser-session",
+      "observed": "2026-12-09",
+      "pages_missing": false,
+      "date": "2026-12-09"
     },
     {
       "key": "cisco-ir1101-k9-lca-2024",
@@ -966,10 +982,14 @@
       "declared_sha": "03b1ee1f08d5d2055a1ac4707e2329be296c58909dd7f01cfc7ed5d938fc64bc",
       "declared_bytes": 666192,
       "declared_pages": 40,
-      "computed_sha": null,
-      "computed_bytes": null,
-      "computed_pages": null,
-      "verdict": "unreachable"
+      "computed_sha": "03b1ee1f08d5d2055a1ac4707e2329be296c58909dd7f01cfc7ed5d938fc64bc",
+      "computed_bytes": 666192,
+      "computed_pages": 40,
+      "verdict": "ok-external",
+      "method": "browser-session",
+      "observed": "2026-12-09",
+      "pages_missing": false,
+      "date": "2026-12-09"
     },
     {
       "key": "cisco-c9500-48y4c-lca-2024",
@@ -978,10 +998,14 @@
       "declared_sha": "3b250483d468cde596868409f50ff86989b5bb05258cdf5dc5a91f279a22143f",
       "declared_bytes": 535456,
       "declared_pages": 38,
-      "computed_sha": null,
-      "computed_bytes": null,
-      "computed_pages": null,
-      "verdict": "unreachable"
+      "computed_sha": "3b250483d468cde596868409f50ff86989b5bb05258cdf5dc5a91f279a22143f",
+      "computed_bytes": 535456,
+      "computed_pages": 38,
+      "verdict": "ok-external",
+      "method": "browser-session",
+      "observed": "2026-12-09",
+      "pages_missing": false,
+      "date": "2026-12-09"
     },
     {
       "key": "cisco-c8300-1n1s-6t-lca-2024",
@@ -990,10 +1014,14 @@
       "declared_sha": "4047e830b8e64e1101ff0001a117b24563b6ba054d29e77a9237817313ad2ada",
       "declared_bytes": 586124,
       "declared_pages": 37,
-      "computed_sha": null,
-      "computed_bytes": null,
-      "computed_pages": null,
-      "verdict": "unreachable"
+      "computed_sha": "4047e830b8e64e1101ff0001a117b24563b6ba054d29e77a9237817313ad2ada",
+      "computed_bytes": 586124,
+      "computed_pages": 37,
+      "verdict": "ok-external",
+      "method": "browser-session",
+      "observed": "2026-12-09",
+      "pages_missing": false,
+      "date": "2026-12-09"
     },
     {
       "key": "cisco-c9300-48p-lca-2024",
@@ -1002,10 +1030,14 @@
       "declared_sha": "249590b71851bacebbb2986d2d504bb96e001b75ee6032ebd1dc21220bf4ba27",
       "declared_bytes": 623418,
       "declared_pages": 42,
-      "computed_sha": null,
-      "computed_bytes": null,
-      "computed_pages": null,
-      "verdict": "unreachable"
+      "computed_sha": "249590b71851bacebbb2986d2d504bb96e001b75ee6032ebd1dc21220bf4ba27",
+      "computed_bytes": 623418,
+      "computed_pages": 42,
+      "verdict": "ok-external",
+      "method": "browser-session",
+      "observed": "2026-12-09",
+      "pages_missing": false,
+      "date": "2026-12-09"
     },
     {
       "key": "tpt-disclosure-framework-2023",
@@ -1113,10 +1145,14 @@
       "declared_sha": "82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75",
       "declared_bytes": 8925517,
       "declared_pages": 67,
-      "computed_sha": null,
-      "computed_bytes": null,
-      "computed_pages": null,
-      "verdict": "unreachable"
+      "computed_sha": "82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75",
+      "computed_bytes": 8925517,
+      "computed_pages": 67,
+      "verdict": "ok-external",
+      "method": "browser-session",
+      "observed": "2026-12-09",
+      "pages_missing": false,
+      "date": "2026-12-09"
     },
     {
       "key": "verizon-2025",

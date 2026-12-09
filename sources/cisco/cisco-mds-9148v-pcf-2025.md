@@ -7,8 +7,9 @@ year: 2025
 version: "PAIA Version 1.4.7, report generated May 2025"
 url: https://www.cisco.com/c/dam/en_us/about/csr/environmental-sustainability/paia-report-cisco-mds-9148v-switch.pdf
 accessed: 2026-12-07
+verification_method: browser-session
 status: downloaded
-link_status: "2026-12-09 403 to curl and urllib with three browser User-Agents; the PDF is served to a browser session only."
+link_status: "2026-12-09 downloaded in a browser session from https://www.cisco.com/c/dam/en_us/about/csr/environmental-sustainability/paia-report-cisco-mds-9148v-switch.pdf: 154108 bytes, 3 pages, SHA-256 d5d1ee29f1d6c7c694679180f8503aa18a09ab1ea41a4a850baf2cfeea48b3b6 (matches the card). A scripted client gets HTTP 403 from this host, so the register records ok-external and the run is kept in external-observations.json."
 sha256: d5d1ee29f1d6c7c694679180f8503aa18a09ab1ea41a4a850baf2cfeea48b3b6
 bytes: 154108
 pages: 3
