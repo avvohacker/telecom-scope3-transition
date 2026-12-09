@@ -40,3 +40,7 @@ corpus_keys: [EQUINIX-REPORT-2025]
 
 - PDF (direct download): <https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/urn:aaid:aem:116e6fc1-6217-4132-8fcf-1dc7096396df/Equinix-Inc_2025_Sustainability-Report.pdf>
 - Corpus bibliography entry: `EQUINIX-REPORT-2025`.
+
+## Retrieval, 2026-12-09
+
+Obtained on 2026-12-09 from the Adobe Experience Manager delivery address this card records, with a `Referer` header for `https://www.equinix.com/`: HTTP 200, 17,677,510 bytes, 70 pages, SHA-256 `65220ceaf02f0bbd5b4a443495d4dc9ac6eaff8b96d123ddae0af230a8934dca`, the hash this card declares. PDF page 14, the page the data cards cite, prints `Equinix 2025 Sustainability Report` and the `Tracking our emissions` section.

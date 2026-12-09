@@ -22,3 +22,17 @@ licence: "© Journal of Industrial Ecology, 2021. All rights reserved."
 ---
 
 **Coverage:** This key is **not covered** — it appears in `sources/index.json` but not in `key_cards` front matter (metadata-only, behind paywall/Cloudflare). Having the key in `sources/index.json` is not sufficient; it must appear in both `citation_counts` AND `key_cards`.
+## Retrieval, 2026-12-09
+
+The document is the Journal of Industrial Ecology article of 2021 (DOI `10.1111/jiec.13119`), which the JRC record JRC124077 lists as an `Online PDF`. Six addresses were tried on 2026-12-09 with a browser user agent and a `Referer` header for each publisher's own site. None returned a readable file:
+
+- `https://doi.org/10.1111/jiec.13119` — HTTP 403, 5,351 bytes, text/html.
+- `https://onlinelibrary.wiley.com/doi/pdf/10.1111/jiec.13119` — HTTP 403, 5,371 bytes, text/html.
+- `https://link.springer.com/content/pdf/10.1111/jiec.13119.pdf` — HTTP 200 but 3,038 bytes of text/html, a consent page, not a PDF.
+- `https://publications.jrc.ec.europa.eu/repository/handle/JRC124077` — HTTP 200 but 244 bytes, a stub page.
+- `https://publications.jrc.ec.europa.eu/repository/bitstream/JRC124077/jiec.13119.pdf` — HTTP 200 but 244 bytes, a stub page.
+- `https://scienceportal.tecnalia.com/files/66982359/jiec.13119.pdf` — HTTP 403, 5,439 bytes, text/html.
+
+The Wayback Machine holds no snapshot of the Wiley PDF, the Springer PDF or the Tecnalia PDF on 2026-12-09; it holds one of the JRC handle page (`web.archive.org/web/20260318202343/https://publications.jrc.ec.europa.eu/repository/handle/JRC124077`, HTTP 200), which carries the bibliographic record only, no file.
+
+The figures attributed to this key therefore stay declared unverifiable until a readable copy is found. The card keeps its metadata-only status; no hash, byte count or page count is claimed.

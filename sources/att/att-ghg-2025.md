@@ -47,3 +47,7 @@ AT&T publishes two documents carrying GHG data for the 2023-2025 period: the 202
 - PDF: <https://sustainability.att.com/Media/ATT-GHG-Basis-of-Calculations-2025.pdf>
 - Corporate Responsibility KPIs page: <https://sustainability.att.com/progress/corporate-responsibility-kpis>
 - Corpus bibliography entry: `ATT-GHG-2025`.
+
+## Retrieval, 2026-12-09
+
+Obtained on 2026-12-09 from `https://sustainability.att.com/Media/ATT-GHG-Basis-of-Calculations-2025.pdf` with a `Referer` header for the publisher's own site and a browser user agent: HTTP 200, 254,358 bytes, 10 pages, SHA-256 `eabc39f970de6cfcf911d1291e4f12a309b4dd1ac44b12861635f8344198b460`, the hash this card declares. PDF page 1 prints `Basis of Calculations for Greenhouse Gas Emissions`.

@@ -44,3 +44,7 @@ corpus_keys: [VERIZON-2025]
 - PDF: <https://www.verizon.com/about/sites/default/files/Verizon-EY-independent-Accountants-Report-2025.pdf>
 - Verizon Emissions Reporting page: <https://www.verizon.com/about/investors/verizon-emissions-and-energy-data>
 - Corpus bibliography entry: `VERIZON-2025`.
+
+## Retrieval, 2026-12-09
+
+Obtained on 2026-12-09 from `https://www.verizon.com/about/sites/default/files/Verizon-EY-independent-Accountants-Report-2025.pdf` with a `Referer` header for `https://www.verizon.com/` and a browser user agent, which is the condition the host applies: HTTP 200, 283,941 bytes, 18 pages, SHA-256 `8ddb98911eec4c358628b7798472098dcc9290089fd3e68e586d16de898365bf`, the hash this card declares. PDF page 1 is the Ernst & Young LLP cover letter; PDF page 3 begins `Appendix A` and is numbered `Page 1 of 16` in the document, so the page numbers used in the data cards are the appendix's own printed pages, two less than the PDF page index.
