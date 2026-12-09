@@ -22,7 +22,7 @@
 | DESNZ-2026 | 14 | desnz-2026 | downloaded | methodology |
 | CELLNEX-2025 | 14 | cellnex-2025 | downloaded | net-zero |
 | TIM-AR-2025 | 13 | tim-ar-2025 | downloaded | net-zero |
-| TMOBILE-2025 | 13 | tmobile-2025 | metadata-only | net-zero |
+| TMOBILE-2025 | 13 | tmobile-2025 | downloaded | net-zero |
 | ATT-2025 | 12 | att-2025 | downloaded | net-zero |
 | VERIZON-2025 | 12 | verizon-2025 | downloaded | net-zero |
 | GHGP-CS-P1-2025 | 11 | ghgp-cs-p1-2025 | metadata-only | methodology |
@@ -91,7 +91,7 @@
 | ESRS-2023-2772 | 2 | esrs-2023-2772 | downloaded | standards |
 | TIM-CTP-2026 | 2 | tim-climate-transition-plan-2026 | downloaded | net-zero |
 | VERIZON-EMISSIONS | 2 | verizon-emissions | metadata-only | net-zero |
-| TMOBILE-CRR-2025 | 2 | tmobile-crr-2025 | metadata-only | net-zero |
+| TMOBILE-CRR-2025 | 2 | tmobile-crr-2025 | downloaded | net-zero |
 | BT-METHOD-2025 | 2 | bt-method-2025 | downloaded | net-zero |
 | BT-SCOPE3-2025 | 2 | bt-scope3-2025 | downloaded | net-zero |
 | BT-AR-2026 | 2 | bt-ar-2026 | downloaded | net-zero |

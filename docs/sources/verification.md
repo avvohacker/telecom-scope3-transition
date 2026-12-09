@@ -34,21 +34,21 @@ Legenda colonna 'verdict' (dalla stato verifica):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 89 |
+| card state | complete | 91 |
 | card state | incomplete | 15 |
-| card state | metadata-only | 32 |
+| card state | metadata-only | 30 |
 | card state | no-url | 0 |
 | verdict     | ok | 79 |
-| verdict     | ok-external | 9 |
+| verdict     | ok-external | 11 |
 | verdict     | mismatch | 5 |
-| verdict     | unreachable | 13 |
+| verdict     | unreachable | 11 |
 | verdict     | wrong-endpoint | 12 |
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-url | 18 |
 | verdict     | never-verified | 0 |
 | **Total** | **136** |
 
-## Downloads recorded outside the automated fetcher (9)
+## Downloads recorded outside the automated fetcher (11)
 
 The publishers below answer a scripted client with HTTP 403 and serve the file to a real browser session. The file was downloaded that way, and the hash, byte count and page count were measured on it. The card is `ok-external` when it declares the same hash and byte count: the tools in this repository can check that match, but cannot repeat the download.
 
@@ -63,6 +63,8 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | cisco-mds-9148v-pcf-2025 | 2026-12-09 | browser-session | 154108 | 3 | `d5d1ee29f1d6c7c694679180f8503aa18a09ab1ea41a4a850baf2cfeea48b3b6` |
 | cisco-n9324c-se1u-lca-2025 | 2026-12-09 | browser-session | 638062 | 42 | `2f101fdd55fbddfcd1a11e58fd4b2b32bc0d1bc689aa2928b4c76422608c38ac` |
 | ihs-towers-sustainability-report-2025 | 2026-12-09 | browser-session | 8925517 | 67 | `82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75` |
+| tmobile-2025 | 2026-12-09 | browser-session | 219398 | 5 | `9dc3380bcf904ad9973ef8bd586c212f906712a0a94126fc3e840ef52d6144a5` |
+| tmobile-crr-2025 | 2026-12-09 | browser-session | 7082955 | 48 | `0e4b2553171449078831c47c2f13a55f34843ea80200ba8a9f4da1904f194fb1` |
 
 ## Tabella delle sorgenti verificate
 
@@ -191,8 +193,8 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | tim-brasil-cdp-climate-response-2026 | complete | ok | tim/tim-brasil-cdp-climate-response-2026.md |
 | tim-climate-transition-plan-2026 | complete | ok | tim/tim-climate-transition-plan-2026.md |
 | tim-sr-2023 | incomplete | no-url | tim/tim-sr-2023.md |
-| tmobile-2025 | metadata-only | unreachable | tmobile/tmobile-2025.md |
-| tmobile-crr-2025 | metadata-only | unreachable | tmobile/tmobile-crr-2025.md |
+| tmobile-2025 | complete | ok-external | tmobile/tmobile-2025.md |
+| tmobile-crr-2025 | complete | ok-external | tmobile/tmobile-crr-2025.md |
 | tpt-disclosure-framework-2023 | complete | ok | tpt/tpt-disclosure-framework-2023.md |
 | unctad-der-2024 | complete | ok | unctad/unctad-der-2024.md |
 | vantage-towers-sustainability-report-fy25 | complete | ok | vantage/vantage-towers-sustainability-report-fy25.md |

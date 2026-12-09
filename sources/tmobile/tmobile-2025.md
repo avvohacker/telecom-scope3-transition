@@ -8,11 +8,12 @@ version: "2026 edition"
 url: https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-corporate-responsibility-data-tables.pdf
 file_url: https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-corporate-responsibility-data-tables.pdf
 accessed: 2026-12-07
-status: metadata-only
-link_status: "2026-12-07 403 bot-blocked"
-sha256: ""
-bytes: 0
-pages: 0
+verification_method: browser-session
+status: downloaded
+link_status: "2026-12-09 downloaded in a browser session from https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-corporate-responsibility-data-tables.pdf: HTTP 200, application/pdf, 219398 bytes, 5 pages, SHA-256 9dc3380bcf904ad9973ef8bd586c212f906712a0a94126fc3e840ef52d6144a5 (matches the card). A scripted client gets HTTP 403 from this host, so the register records ok-external and the run is kept in external-observations.json."
+sha256: 9dc3380bcf904ad9973ef8bd586c212f906712a0a94126fc3e840ef52d6144a5
+bytes: 219398
+pages: 5
 licence: "© T-Mobile US, Inc., 2026. All rights reserved."
 corpus_keys: [TMOBILE-2025]
 ---
@@ -27,9 +28,9 @@ corpus_keys: [TMOBILE-2025]
 
 **Accessed.** 2026-12-07.
 
-**Status.** `metadata-only`. The publisher's PDF returns HTTP 403 to automated clients; the URL cannot be downloaded programmatically. The table was read from the publisher's PDF text by the corpus author on 2026-12-05.
+**File.** `t-mobile-2025-corporate-responsibility-data-tables.pdf`, 219,398 bytes, 5 pages, SHA-256 `9dc3380bcf904ad9973ef8bd586c212f906712a0a94126fc3e840ef52d6144a5`. Served from `t-mobile.com`, which answers scripted requests with HTTP 403 (Akamai CDN); retrieved through a browser session on 2026-12-09 and hashed there.
 
-**Reason for metadata-only.** The URL `https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-corporate-responsibility-data-tables.pdf` returns HTTP 403 (Forbidden) with content-type `text/html` and 519 bytes. The Akamai CDN blocks automated downloads. No SHA-256, byte count or page count could be computed. The environmental table (p. 3 of 5) and the recast and renewable-procurement notes on the same page were read from the publisher's PDF text.
+**What the hash covers.** The recorded hash and byte count prove that the address serves this file, and they prove that the table fits in 5 pages. They do not prove the figures. The figures in this card come from the publisher's PDF text read in a browser session on 2026-12-05.
 
 **Rights.** `© T-Mobile US, Inc., 2026. All rights reserved.` This card records metadata and the link; it does not reproduce the data tables.
 
@@ -41,6 +42,6 @@ corpus_keys: [TMOBILE-2025]
 
 ## Links
 
-- Data tables PDF (returns HTTP 403 to automated clients): <https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-corporate-responsibility-data-tables.pdf>
-- Full Corporate Responsibility Report (also returns HTTP 403): <https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/T-Mobile_2025_Corporate_Responsibility_Report.pdf>
+- Data tables PDF (HTTP 403 to scripted clients, HTTP 200 in a browser session): <https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-corporate-responsibility-data-tables.pdf>
+- Full Corporate Responsibility Report (same host and same block): <https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/T-Mobile_2025_Corporate_Responsibility_Report.pdf>
 - Corpus bibliography entry: `TMOBILE-2025`.
