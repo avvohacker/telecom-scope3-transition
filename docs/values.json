@@ -126,7 +126,11 @@
     "workbook_cell": "I52",
     "workbook_line": "row 52, Commercial and industrial waste, column I (Landfill)",
     "ledger_row": "cr-42",
-    "ledger": "docs/numbers/calculation-recipes.json"
+    "ledger": "docs/numbers/calculation-recipes.json",
+    "rounding": {
+      "source_decimals": 5,
+      "declared_decimals": 2
+    }
   },
   {
     "id": "desnz-2026-vr-35-i52",
@@ -140,7 +144,11 @@
     "workbook_cell": "I52",
     "workbook_line": "row 52, Commercial and industrial waste, column I (Landfill)",
     "ledger_row": "vr-35",
-    "ledger": "docs/numbers/verification.json"
+    "ledger": "docs/numbers/verification.json",
+    "rounding": {
+      "source_decimals": 5,
+      "declared_decimals": 2
+    }
   },
   {
     "id": "desnz-2026-cr-55-e25",

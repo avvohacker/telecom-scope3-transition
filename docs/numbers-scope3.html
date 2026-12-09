@@ -35,7 +35,7 @@
 
     <section>
       <h2>Result for this chapter</h2>
-      <p>Checked on 2026-12-09 against the five report pages quoted in <code>docs/numbers/scope3-totals.evidence.json</code>, each taken from the file whose hash the card declares. 23 rows: 21 match the source, 2 differ, 0 cannot be verified. 18 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
+      <p>Checked on 2026-12-09 against the five report pages quoted in <code>docs/numbers/scope3-totals.evidence.json</code>, each taken from the file whose hash the card declares. 23 rows: 23 match the source, 0 differ, 0 cannot be verified. 18 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
       <p class="small">The reports are not republished here: they stay with the publisher, and each card records the hash of the file read. The quoted lines are the printed table rows, and the page text around them is kept in the evidence file, so a reader can see which column carries the figure.</p>
     </section>
 
@@ -145,23 +145,23 @@
           <td>matches</td>
           <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
         </tr>
-        <tr data-verdict="differs">
+        <tr data-verdict="matches">
           <td><code>520.58</code></td>
           <td>kgCO2e per tonne</td>
           <td><code>520.58</code></td>
           <td>Workbook &#x27;Waste disposal&#x27;, row 52, Commercial and industrial waste, column I (Landfill)<br><span class="small">&ldquo;Waste disposal!I52 520.58023&rdquo;</span></td>
           <td><a href="sources.html">desnz-2026</a></td>
-          <td>differs</td>
-          <td>The workbook cell Waste disposal!I52 holds 520.58023000000003 (display format 0.00000), shown in the evidence as 520.58023. The ledger and docs/values.json record 520.58, which is that value rounded to two decimals. verify_values.py reports: mismatch - value 520.58 not found in page 52. The number was not adjusted.</td>
+          <td>matches</td>
+          <td>The workbook cell Waste disposal!I52 holds 520.58023000000003, shown in the evidence as 520.58023 with 5 decimal places (cell format 0.00000). This row and docs/values.json declare the rounding source_decimals 5 -&gt; declared_decimals 2: 520.58023 rounded half-up to 2 places is exactly 520.58, so verify_values.py reports ok by the declared rounding. The check_numbers cell read uses round 2 for the same reason. A different number (for example 521.9) would still fail.</td>
         </tr>
-        <tr data-verdict="differs">
+        <tr data-verdict="matches">
           <td><code>520.58</code></td>
           <td>kgCO2e per tonne</td>
           <td><code>520.58</code></td>
           <td>Workbook &#x27;Waste disposal&#x27;, row 52, Commercial and industrial waste, column I (Landfill)<br><span class="small">&ldquo;Waste disposal!I52 520.58023&rdquo;</span></td>
           <td><a href="sources.html">desnz-2026</a></td>
-          <td>differs</td>
-          <td>The workbook cell Waste disposal!I52 holds 520.58023000000003 (display format 0.00000), shown in the evidence as 520.58023. The ledger and docs/values.json record 520.58, which is that value rounded to two decimals. verify_values.py reports: mismatch - value 520.58 not found in page 52. The number was not adjusted.</td>
+          <td>matches</td>
+          <td>The workbook cell Waste disposal!I52 holds 520.58023000000003, shown in the evidence as 520.58023 with 5 decimal places (cell format 0.00000). This row and docs/values.json declare the rounding source_decimals 5 -&gt; declared_decimals 2: 520.58023 rounded half-up to 2 places is exactly 520.58, so verify_values.py reports ok by the declared rounding. The check_numbers cell read uses round 2 for the same reason. A different number (for example 521.9) would still fail.</td>
         </tr>
         <tr data-verdict="matches">
           <td><code>0.13096</code></td>
@@ -270,8 +270,7 @@
     <section>
       <h2>What does not match</h2>
       <ul>
-        <li><strong>Differs</strong> — <code>520.58</code> kgCO2e per tonne: The workbook cell Waste disposal!I52 holds 520.58023000000003 (display format 0.00000), shown in the evidence as 520.58023. The ledger and docs/values.json record 520.58, which is that value rounded to two decimals. verify_values.py reports: mismatch - value 520.58 not found in page 52. The number was not adjusted.</li>
-        <li><strong>Differs</strong> — <code>520.58</code> kgCO2e per tonne: The workbook cell Waste disposal!I52 holds 520.58023000000003 (display format 0.00000), shown in the evidence as 520.58023. The ledger and docs/values.json record 520.58, which is that value rounded to two decimals. verify_values.py reports: mismatch - value 520.58 not found in page 52. The number was not adjusted.</li>
+
       </ul>
       <p class="small">The chapter is not edited to make these rows agree. A figure that differs stays in the corpus with the correction recorded here, so a reader can see both the claim and the evidence, and the next release can carry the change with its own note.</p>
     </section>

@@ -14,9 +14,22 @@ does, only the entry's `pdf_page` is searched. Without markers the whole file
 is searched and the verdict says so.
 
 Verdicts:
-  ok             - the value is in the declared page's text
-  mismatch       - the page text exists and the value is not in it
+  ok             - the value is in the declared page's text, or (with a
+                   declared `rounding`) the page holds the source number
+                   and rounding it to the declared places gives the value
+  mismatch       - the page text exists and neither holds
   never-verified - no text file, or no `pdf_page` on the entry
+
+Rounding (opt-in, per entry): an entry may declare
+
+    "rounding": {"source_decimals": 5, "declared_decimals": 2}
+
+meaning: the source prints 5 decimal places and this register declares
+2. The check then also accepts a printed number with exactly
+`source_decimals` decimal places whose value, rounded half-up to
+`declared_decimals` places, equals the declared value exactly. A
+printed number with a different count of decimal places never matches
+by this route: that is a different number, not a rounding.
 
 Usage:
     python3 tools/verify_values.py --text-dir /tmp/text
@@ -28,6 +41,7 @@ import json
 import os
 import re
 import sys
+from decimal import Decimal, ROUND_HALF_UP
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS_VALUES_PATH = os.path.join(PROJECT_ROOT, "docs", "values.json")
@@ -88,10 +102,76 @@ def page_text(text, page):
     return ""
 
 
+def _rounding_places(entry):
+    """Return (source_decimals, declared_decimals) or None.
+
+    The declaration must be well formed: two non-negative integers with
+    declared <= source. Anything else is ignored, so a malformed field
+    can never widen a match.
+    """
+    spec = entry.get("rounding")
+    if not isinstance(spec, dict):
+        return None
+    source_places = spec.get("source_decimals")
+    declared_places = spec.get("declared_decimals")
+    if not (isinstance(source_places, int) and isinstance(declared_places, int)):
+        return None
+    if isinstance(source_places, bool) or isinstance(declared_places, bool):
+        return None
+    if source_places < 0 or declared_places < 0 or declared_places > source_places:
+        return None
+    return source_places, declared_places
+
+
+def _printed_decimals(token):
+    """Decimal places as printed in one token, under normalize_number rules.
+
+    Groups of three are thousands (0 decimals, or the tail length when a
+    final group is not three digits); a single separator followed by
+    other digits is a decimal point.
+    """
+    cleaned = re.sub(r"[^\d.,]", "", str(token)).strip(".,")
+    if not cleaned:
+        return None
+    grouped = re.fullmatch(r"(\d{1,3}(?:[.,]\d{3})+)(?:[.,](\d+))?", cleaned)
+    if grouped:
+        return len(grouped.group(2)) if grouped.group(2) else 0
+    if re.fullmatch(r"\d+[.,]\d+", cleaned):
+        sep = max(cleaned.rfind("."), cleaned.rfind(","))
+        return len(cleaned) - sep - 1
+    if re.fullmatch(r"\d+", cleaned):
+        return 0
+    return None
+
+
+def _rounding_hits(text, source_places, declared_places, target):
+    """Printed numbers with exactly `source_places` decimals whose
+    half-up rounding to `declared_places` equals Decimal(target)."""
+    if target is None:
+        return []
+    quantum = Decimal(1).scaleb(-declared_places)
+    wanted = Decimal(str(target))
+    hits = []
+    for token in re.findall(r"\d[\d.,]*\d|\d", text):
+        if _printed_decimals(token) != source_places:
+            continue
+        value = normalize_number(token)
+        if value is None:
+            continue
+        if Decimal(str(value)).quantize(quantum, rounding=ROUND_HALF_UP) == wanted:
+            hits.append(value)
+    return hits
+
+
 def check_value(entry, text):
     """Check one values.json entry against the text of its source.
 
     Returns a dict with the verdict and the evidence behind it.
+
+    Without a `rounding` declaration the match is exact. With one, a
+    printed number with exactly `source_decimals` decimal places also
+    matches when rounding it (half-up) to `declared_decimals` places
+    gives the declared value exactly.
     """
     value = entry["value"]
     page = entry.get("pdf_page")
@@ -113,6 +193,17 @@ def check_value(entry, text):
     if target is not None and target in numbers:
         return {"verdict": "ok", "matched_numbers": [target],
                 "detail": "value " + str(value) + " found in " + scope}
+
+    places = _rounding_places(entry)
+    if places is not None and target is not None:
+        source_places, declared_places = places
+        hits = _rounding_hits(searched, source_places, declared_places, target)
+        if hits:
+            return {"verdict": "ok", "matched_numbers": hits,
+                    "detail": ("value " + str(value) + " is " + str(hits[0])
+                               + " rounded to " + str(declared_places)
+                               + " decimal places (source prints "
+                               + str(source_places) + ") in " + scope)}
     return {"verdict": "mismatch", "matched_numbers": [],
             "detail": "value " + str(value) + " not found in " + scope}
 

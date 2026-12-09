@@ -203,11 +203,12 @@
       "page": "Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill)",
       "quoted_line": "Waste disposal!I52 520.58023",
       "source_value": "520.58",
-      "verdict": "differs",
+      "verdict": "matches",
       "file": ".verify/desnz-2026.xlsx",
       "sheet": "Waste disposal",
       "cell": "I52",
-      "note": "The workbook cell Waste disposal!I52 holds 520.58023000000003 (display format 0.00000), shown in the evidence as 520.58023. The ledger and docs/values.json record 520.58, which is that value rounded to two decimals. verify_values.py reports: mismatch - value 520.58 not found in page 52. The number was not adjusted."
+      "note": "The workbook cell Waste disposal!I52 holds 520.58023000000003, shown in the evidence as 520.58023 with 5 decimal places (cell format 0.00000). This row and docs/values.json declare the rounding source_decimals 5 -> declared_decimals 2: 520.58023 rounded half-up to 2 places is exactly 520.58, so verify_values.py reports ok by the declared rounding. The check_numbers cell read uses round 2 for the same reason. A different number (for example 521.9) would still fail.",
+      "round": 2
     },
     {
       "id": "s3-12",
@@ -222,11 +223,12 @@
       "page": "Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill)",
       "quoted_line": "Waste disposal!I52 520.58023",
       "source_value": "520.58",
-      "verdict": "differs",
+      "verdict": "matches",
       "file": ".verify/desnz-2026.xlsx",
       "sheet": "Waste disposal",
       "cell": "I52",
-      "note": "The workbook cell Waste disposal!I52 holds 520.58023000000003 (display format 0.00000), shown in the evidence as 520.58023. The ledger and docs/values.json record 520.58, which is that value rounded to two decimals. verify_values.py reports: mismatch - value 520.58 not found in page 52. The number was not adjusted."
+      "note": "The workbook cell Waste disposal!I52 holds 520.58023000000003, shown in the evidence as 520.58023 with 5 decimal places (cell format 0.00000). This row and docs/values.json declare the rounding source_decimals 5 -> declared_decimals 2: 520.58023 rounded half-up to 2 places is exactly 520.58, so verify_values.py reports ok by the declared rounding. The check_numbers cell read uses round 2 for the same reason. A different number (for example 521.9) would still fail.",
+      "round": 2
     },
     {
       "id": "s3-13",

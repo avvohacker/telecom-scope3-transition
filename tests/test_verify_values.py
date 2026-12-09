@@ -92,5 +92,62 @@ class CheckValueTest(unittest.TestCase):
         self.assertEqual(check_value(entry, TEXT)["verdict"], "never-verified")
 
 
+ROUNDING_TEXT = """===== PDFPAGE 52 =====
+Waste disposal I52 520.58023
+"""
+ROUNDING_ENTRY = {
+    "id": "desnz-2026-cr-42-i52", "value": 520.58, "unit": "kgCO2e per tonne",
+    "citation_key": "DESNZ-2026", "pdf_page": 52,
+    "rounding": {"source_decimals": 5, "declared_decimals": 2},
+}
+
+
+class RoundingTest(unittest.TestCase):
+    """A declared rounding may bridge 520.58023 -> 520.58, and nothing else."""
+
+    def test_declared_rounding_is_ok(self):
+        result = check_value(ROUNDING_ENTRY, ROUNDING_TEXT)
+        self.assertEqual(result["verdict"], "ok")
+        self.assertEqual(result["matched_numbers"], [520.58023])
+
+    def test_same_entry_without_declaration_is_mismatch(self):
+        entry = dict(ROUNDING_ENTRY)
+        entry.pop("rounding")
+        self.assertEqual(check_value(entry, ROUNDING_TEXT)["verdict"], "mismatch")
+
+    def test_negative_control_altered_value_is_mismatch(self):
+        # Deliberately altered: 521.9 is not the rounding of 520.58023.
+        entry = dict(ROUNDING_ENTRY, value=521.9)
+        self.assertEqual(check_value(entry, ROUNDING_TEXT)["verdict"], "mismatch")
+
+    def test_negative_control_other_rounding_is_mismatch(self):
+        # 520.59 would need a different source number; the page holds
+        # 520.58023, which rounds to 520.58 and to nothing else at 2 places.
+        entry = dict(ROUNDING_ENTRY, value=520.59)
+        self.assertEqual(check_value(entry, ROUNDING_TEXT)["verdict"], "mismatch")
+
+    def test_wrong_decimal_count_never_matches_by_rounding(self):
+        # The page number has 5 decimals; a declaration claiming the
+        # source prints 2 (or 3) must not bridge it.
+        for source_places in (2, 3, 4, 6):
+            entry = dict(ROUNDING_ENTRY,
+                         rounding={"source_decimals": source_places,
+                                   "declared_decimals": 2})
+            self.assertEqual(check_value(entry, ROUNDING_TEXT)["verdict"], "mismatch",
+                             "source_decimals=%s must not match" % source_places)
+
+    def test_malformed_rounding_is_ignored(self):
+        for spec in ({"source_decimals": 2, "declared_decimals": 5},
+                     {"source_decimals": "5", "declared_decimals": 2},
+                     {"declared_decimals": 2}, "5->2", None):
+            entry = dict(ROUNDING_ENTRY, rounding=spec)
+            self.assertEqual(check_value(entry, ROUNDING_TEXT)["verdict"], "mismatch",
+                             "rounding=%r must not match" % (spec,))
+
+    def test_rounding_does_not_cross_pages(self):
+        entry = dict(ROUNDING_ENTRY, pdf_page=53)
+        self.assertEqual(check_value(entry, ROUNDING_TEXT)["verdict"], "mismatch")
+
+
 if __name__ == "__main__":
     unittest.main()
