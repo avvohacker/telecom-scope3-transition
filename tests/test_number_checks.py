@@ -357,6 +357,16 @@ class CoverageTest(unittest.TestCase):
         self.assertEqual(row["verdict"], "partial")
         self.assertEqual(row["missing"], 1)
 
+    def test_a_document_with_no_quantity_is_not_waiting_for_a_ledger(self):
+        row = self.row("No figure with a unit appears here.", None)
+        self.assertEqual(row["verdict"], "no figures")
+        self.assertEqual(row["reason"], "")
+
+    def test_an_illustrative_row_counts_as_invented(self):
+        row = self.row("1,200 kWh here",
+                       [dict(self.item("1200", "not verifiable"), kind="illustrative")])
+        self.assertEqual(row["reason"], "invented factors")
+
     def test_reason_names_invented_figures(self):
         row = self.row("1,200 kWh here",
                        [dict(self.item("1200", "not verifiable"), origin="invented")])
