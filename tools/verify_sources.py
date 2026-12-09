@@ -49,15 +49,37 @@ DOWNLOAD_HEADERS = {
 os.makedirs(CACHE_DIR, exist_ok=True)
 
 
+PAGE_OBJECT = re.compile(r"/Type\s+/Page(?!s)")
+KIDS = re.compile(r"/Kids\s*\[(.*?)\]", re.S)
+REFERENCE = re.compile(r"(\d+)\s+\d+\s+R")
+
+
 def count_pdf_pages(data):
-    """Count pages by occurrences of /Type /Page in PDF content."""
+    """Count the pages the page tree reaches, not the page objects in the file.
+
+    A PDF updated in place can still carry a page object that no /Kids array
+    points to: the object is no longer a page of the document, and counting it
+    overstates the page count. When the tree can be read, only the pages it
+    references are counted; when it cannot, the object scan is the fallback,
+    as it is for PDFs whose objects live in compressed object streams.
+    """
     try:
         text = data.decode("latin-1")
     except Exception:
         return None
+    objects = re.findall(r"(\d+)\s+\d+\s+obj(.*?)endobj", text, re.S)
     # `/Type /Pages` is the page tree, not a page: it must not be counted.
-    pages = re.findall(r"/Type\s+/Page(?!s)", text)
-    return len(pages) if pages else None
+    pages = {int(number) for number, body in objects if PAGE_OBJECT.search(body)}
+    if not pages:
+        return None
+    children = set()
+    for _, body in objects:
+        for kids in KIDS.findall(body):
+            children.update(int(reference) for reference in REFERENCE.findall(kids))
+    reached = pages & children
+    if reached:
+        return len(reached)
+    return len(pages)
 
 
 def front_matter_value(fm_text, name, quoted=r'[^"]*', bare=r'\S+'):

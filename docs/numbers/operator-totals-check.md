@@ -12,7 +12,4 @@ Checked on 2026-12-09. Five card totals had no printed line behind them: they we
 
 No row differs, so no row waits for a decision. Two of the five totals are marked D in the cards and are not printed as totals: for `tef-08` and `vz-07` the source prints the Scope 1, market-based Scope 2 and Scope 3 rows, and the printed rows add to the card value.
 
-Two side findings, not corrected here:
-
-- The `bt-ar-2026` card records 372 pages; the file behind its hash has 222 pages. Bytes and SHA-256 match the card.
-- The `dt-ar-2024` card id belongs to a Telefónica report in `sources/telefonica/dt-ar-2024.md`, so the Deutsche Telekom Annual Report 2024 has no card of its own. Its file was taken on 2026-12-09 from `https://report.telekom.com/annual-report-2024/_assets/downloads/entire-dtag-ar24.pdf`.
+The two side findings seen in this pass were corrected on 2026-12-09: the `bt-ar-2026` card now records 222 pages, and the Deutsche Telekom Annual Report 2024 has its own card, `sources/telekom/dt-ar-2024.md`, built on the file the `dt-01` total was read in. The Telefónica report that held the `dt-ar-2024` id is now the card `telefonica-ar-2024`.

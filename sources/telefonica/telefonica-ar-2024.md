@@ -1,5 +1,5 @@
 ---
-id: dt-ar-2024
+id: telefonica-ar-2024
 title: "Telefónica Consolidated Annual Report 2024"
 publisher: "Telefónica"
 domain: net-zero
@@ -12,7 +12,7 @@ link_status: "2026-12-09 downloaded from the card address: HTTP 200, application
 pages: 638
 bytes: 41273417
 licence: "© Telefónica, 2025. All rights reserved."
-corpus_keys: [DT-AR-2024]
+corpus_keys: []
 ---
 
 # Telefónica — Consolidated Annual Report 2024
@@ -37,4 +37,4 @@ corpus_keys: [DT-AR-2024]
 **Links**
 
 - PDF (direct download): <https://www.telefonica.com/en/wp-content/uploads/sites/5/2025/02/Consolidated-Annual-Accounts-2024.pdf>
-- Corpus bibliography entry: `DT-AR-2024`.
+- Corpus bibliography entry: none. The corpus cites Telefónica's 2023 figures from `TELEFONICA-AR-2023` and its 2025 figures from `TELEFONICA-AR-2025`; this 2024 file is held for the record and backs no key. The id was `dt-ar-2024` until 2026-12-09, which collided with the Deutsche Telekom report of the same year and made the Deutsche Telekom card impossible to file.

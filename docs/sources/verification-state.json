@@ -298,7 +298,7 @@
       "pages_missing": false
     },
     {
-      "key": "dt-ar-2024",
+      "key": "telefonica-ar-2024",
       "title": "Telefónica Consolidated Annual Report 2024",
       "url": "https://www.telefonica.com/en/wp-content/uploads/sites/5/2025/02/Consolidated-Annual-Accounts-2024.pdf",
       "declared_sha": "b6c56d0a447abeab9026a293b238f55ce6c5b3f4b22f2ae5b99785a1603ba02d",
@@ -307,6 +307,19 @@
       "computed_sha": "b6c56d0a447abeab9026a293b238f55ce6c5b3f4b22f2ae5b99785a1603ba02d",
       "computed_bytes": 41273417,
       "computed_pages": 638,
+      "verdict": "ok",
+      "pages_missing": false
+    },
+    {
+      "key": "dt-ar-2024",
+      "title": "Deutsche Telekom Annual Report 2024: The 2024 financial year",
+      "url": "https://report.telekom.com/annual-report-2024/_assets/downloads/entire-dtag-ar24.pdf",
+      "declared_sha": "4062b3a48b145ff91077d99f99e17e0e1f968d493f2b807bb66336340e62fa66",
+      "declared_bytes": 3935632,
+      "declared_pages": 376,
+      "computed_sha": "4062b3a48b145ff91077d99f99e17e0e1f968d493f2b807bb66336340e62fa66",
+      "computed_bytes": 3935632,
+      "computed_pages": 376,
       "verdict": "ok",
       "pages_missing": false
     },

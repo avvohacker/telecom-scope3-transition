@@ -38,11 +38,11 @@ Legenda colonna 'verdict' (dalla stato verifica):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 117 |
+| card state | complete | 118 |
 | card state | incomplete | 2 |
 | card state | metadata-only | 16 |
 | card state | no-url | 0 |
-| verdict     | ok | 100 |
+| verdict     | ok | 101 |
 | verdict     | ok-external | 19 |
 | verdict     | ok-page | 1 |
 | verdict     | mismatch | 0 |
@@ -52,7 +52,7 @@ Legenda colonna 'verdict' (dalla stato verifica):
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
 | verdict     | never-verified | 0 |
-| **Total** | **135** |
+| **Total** | **136** |
 
 ## Downloads recorded outside the automated fetcher (19)
 
@@ -119,7 +119,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | csrd-2022-2464 | complete | ok-external | eu/csrd-2022-2464.md |
 | csrd-2026-470 | complete | ok-external | eu/csrd-2026-470.md |
 | desnz-2026 | incomplete | ok | desnz/desnz-2026.md |
-| dt-ar-2024 | complete | ok | telefonica/dt-ar-2024.md |
+| dt-ar-2024 | complete | ok | telekom/dt-ar-2024.md |
 | dt-ar-2025 | complete | ok | dt/dt-ar-2025.md |
 | dt-cr-2025 | complete | ok | dt/dt-cr-2025.md |
 | ecorating-methodology | complete | ok | ecorating/ecorating-methodology.md |
@@ -194,6 +194,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | tele2-2025 | complete | ok | tele2/tele2-2025.md |
 | telefonica-aenor-2025 | complete | ok-external | telefonica/telefonica-aenor-2025.md |
 | telefonica-ar-2023 | complete | ok | telefonica/telefonica-ar-2023.md |
+| telefonica-ar-2024 | complete | ok | telefonica/telefonica-ar-2024.md |
 | telefonica-ar-2025 | complete | ok | telefonica/telefonica-ar-2025.md |
 | telefonica-cdp-climate-response-2026 | complete | ok | telefonica/telefonica-cdp-climate-response-2026.md |
 | telefonica-climate-action-plan-2026 | complete | ok | telefonica/telefonica-climate-action-plan-2026.md |

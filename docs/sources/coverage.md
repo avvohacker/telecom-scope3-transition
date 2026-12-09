@@ -49,7 +49,7 @@
 | EQUINIX-REPORT-2025 | 6 | equinix-report-2025 | downloaded | net-zero |
 | TIM-SR-2023 | 6 | tim-sr-2023 | downloaded | net-zero |
 | CELLNEX-2024 | 6 | cellnex-2024 | downloaded | net-zero |
-| ERICSSON-RAN | 5 | ericsson-ran | metadata-only | estimates |
+| ERICSSON-RAN | 5 | ericsson-ran | downloaded | estimates |
 | TELEFONICA-AR-2023 | 5 | telefonica-ar-2023 | downloaded | net-zero |
 | VERIZON-2024 | 5 | verizon-2024 | downloaded | net-zero |
 | IEA | 4 | iea-2025 | metadata-only | methodology |
@@ -60,10 +60,10 @@
 | BT-ESG-2025 | 4 | bt-esg-2025 | downloaded | net-zero |
 | ITU-L1410 | 3 | itu-l1410 | downloaded | standards |
 | IHS-2025 | 3 | ihs-towers-sustainability-report-2025 | downloaded | net-zero |
-| ESRS-VC-2026-1560 | 3 | esrs-vc-2026-1560 | metadata-only | standards |
+| ESRS-VC-2026-1560 | 3 | esrs-vc-2026-1560 | downloaded | standards |
 | IEA-KEY-AI-2026 | 3 | iea-key-ai-2026 | downloaded | estimates |
 | VODAFONE-ESG-2025 | 3 | vodafone-esg-2025 | downloaded | net-zero |
-| TELEFONICA-AENOR-2025 | 3 | telefonica-aenor-2025 | metadata-only | net-zero |
+| TELEFONICA-AENOR-2025 | 3 | telefonica-aenor-2025 | downloaded | net-zero |
 | BT-CRP-2025 | 3 | bt-crp-2025 | downloaded | net-zero |
 | ATT-GHG-2025 | 3 | att-ghg-2025 | downloaded | net-zero |
 | CONNECT-EUROPE-2026 | 2 | connect-europe-2026 | downloaded | net-zero |
@@ -87,7 +87,7 @@
 | ITU-L1470 | 2 | itu-l1470-2020 | downloaded | standards |
 | AMERICAN-TOWER-2025 | 2 | american-tower-energy-ghg-data-supplement-2025 | downloaded | net-zero |
 | BIESER-2024 | 2 | bieser-2024 | metadata-only | estimates |
-| CSRD-2022-2464 | 2 | csrd-2022-2464 | metadata-only | standards |
+| CSRD-2022-2464 | 2 | csrd-2022-2464 | downloaded | standards |
 | ESRS-2023-2772 | 2 | esrs-2023-2772 | downloaded | standards |
 | TIM-CTP-2026 | 2 | tim-climate-transition-plan-2026 | downloaded | net-zero |
 | VERIZON-EMISSIONS | 2 | verizon-emissions | metadata-only | net-zero |
