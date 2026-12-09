@@ -6,8 +6,8 @@ Corpus release: `0.6`. Schema version: `1`.
 
 ## Headline
 
-- **5341 values** in 30 files.
-- **2342 in tables**, **2768 in prose**, **231 in fenced code blocks**.
+- **5347 values** in 30 files.
+- **2342 in tables**, **2774 in prose**, **231 in fenced code blocks**.
 - 28 indexed corpus documents, the bibliography register (29 Markdown files under `corpus/`) and the export `dist/tables.csv`.
 - 315 values carry a note: an approximation, a range, a separator that can be read two ways or a derived marker.
 
@@ -18,7 +18,7 @@ Corpus release: `0.6`. Schema version: `1`.
 | 1 | `corpus/reference/company-data-cards.md` | 1578 | 579 | 999 | 0 |
 | 2 | `corpus/reference/verification.md` | 622 | 574 | 48 | 0 |
 | 3 | `dist/tables.csv` | 614 | 614 | 0 | 0 |
-| 4 | `corpus/reference/bibliography.md` | 447 | 0 | 447 | 0 |
+| 4 | `corpus/reference/bibliography.md` | 453 | 0 | 453 | 0 |
 | 5 | `corpus/23-esrs-e1-1-transition-plan.md` | 392 | 215 | 177 | 0 |
 | 6 | `corpus/22-csrd-esrs-2026.md` | 218 | 59 | 159 | 0 |
 | 7 | `corpus/20-calculation-recipes.md` | 206 | 8 | 100 | 98 |
@@ -33,8 +33,8 @@ Corpus release: `0.6`. Schema version: `1`.
 | emission | 810 | A mass of greenhouse gas, in a CO2e unit (tCO2e, ktCO2e, MtCO2e, kgCO2e). |
 | share | 250 | A proportion of a stated whole (a share of a total, in per cent). |
 | percentage | 475 | A percentage that is not a share of a stated whole: a rate, a change or a target. |
-| year | 1070 | A calendar year, a fiscal year, a date or a target year. |
-| count | 766 | A number of things: operators, sites, categories, countries, units of equipment. |
+| year | 1071 | A calendar year, a fiscal year, a date or a target year. |
+| count | 771 | A number of things: operators, sites, categories, countries, units of equipment. |
 | intensity | 104 | A quantity per unit: energy per data volume, emissions per connection or per kilometre. |
 | temperature | 16 | A temperature, in practice a climate threshold such as 1.5 C or 2 C. |
 | energy | 73 | An amount of energy or power (kWh, MWh, GWh, TWh, kW, MW). |
@@ -72,12 +72,12 @@ Corpus release: `0.6`. Schema version: `1`.
 | `corpus/22-csrd-esrs-2026.md` | 218 | 59 | 159 | 0 |
 | `corpus/23-esrs-e1-1-transition-plan.md` | 392 | 215 | 177 | 0 |
 | `corpus/24-data-centres-ai-demand.md` | 120 | 0 | 120 | 0 |
-| `corpus/reference/bibliography.md` | 447 | 0 | 447 | 0 |
+| `corpus/reference/bibliography.md` | 453 | 0 | 453 | 0 |
 | `corpus/reference/company-data-cards.md` | 1578 | 579 | 999 | 0 |
 | `corpus/reference/glossary.md` | 27 | 0 | 27 | 0 |
 | `corpus/reference/verification.md` | 622 | 574 | 48 | 0 |
 | `dist/tables.csv` | 614 | 614 | 0 | 0 |
-| **Total** | **5341** | **2342** | **2768** | **231** |
+| **Total** | **5347** | **2342** | **2774** | **231** |
 
 ## Exported table values by source column
 
@@ -113,7 +113,7 @@ Examples, one per note type:
 |---|---|---|---|---|
 | `corpus/00-telecom-value-chain.md:21` | `27` | % | stated approximately (about) | ...that operational emissions (Scope 1 and Scope 2) were about 27% of the mobile industry's carbon footprint i |
 | `corpus/00-telecom-value-chain.md:21` | `80–90` | % | printed as a range | ...an operators, Scope 3 is around 80% of total emissions, and 80–90% of that Scope 3 sits upstream in the sup |
-| `corpus/reference/bibliography.md:607` | `35` | pp | percentage points, not per cent | ...tal du numérique en France*, 2025 update of the 2022 study, 35 pp. The 2025 update is the edition cited in  |
+| `corpus/reference/bibliography.md:615` | `35` | pp | percentage points, not per cent | ...tal du numérique en France*, 2025 update of the 2022 study, 35 pp. The 2025 update is the edition cited in  |
 | `corpus/reference/company-data-cards.md:120` | `9.13` | - | marked (D) derived | / FY23 / 8.21 / 0.92 / n.d. / 9.13 (D) / 89.9% / [VODAFONE-AR-2025, p. 7] / |
 | `corpus/reference/company-data-cards.md:307` | `8.507` | - | dot and three decimals: could be a thousands separator, read as printed | / Deutsche Telekom / 2025 / 8.507 / 97.3% / 36.0% / 21.6% / 57.6% / 1.3% / |
 

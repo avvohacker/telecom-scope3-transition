@@ -55,6 +55,9 @@ jobs:
       - name: Check that every citation resolves
         run: python3 tools/lint_citations.py
 
+      - name: Check that every bibliography entry has evidence or names its access
+        run: python3 tools/check_bibliography_access.py
+
       - name: Check the numeric value inventory
         run: python3 tools/inventory_numbers.py --check
 

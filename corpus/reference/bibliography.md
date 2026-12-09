@@ -105,6 +105,8 @@ Published: 2026.
 International Organization for Standardization and International Electrotechnical Commission. *ISO/IEC 30134-2:2026 Information technology — Data centres — Key performance indicators — Part 2: Power usage effectiveness (PUE)*, 2026.
 <https://www.iso.org/obp/ui#iso:std:iso-iec:30134:-2:ed-2:v1:en>
 
+Access: sold — ISO serves the standard through its webstore, and the Online Browsing Platform shows a preview; the full text needs a purchase, and no copy is public.
+
 ## Target setting
 
 ### SBTI-CNZS
@@ -451,6 +453,8 @@ Published: 2023.
 GSMA Intelligence. *Going green: benchmarking the energy efficiency of mobile networks*, second edition, February 2023. The 87% RAN share and 0.13 kWh/GB figure are on p. 11.
 <https://www.gsmaintelligence.com/research/going-green-benchmarking-the-energy-efficiency-of-mobile-networks-second-edition>
 
+Access: account wall — GSMA Intelligence asks for a free account or a sign-in before it serves the report; the public page shows the summary only, and no file is served to a visitor who is not signed in.
+
 ### ITU-L1390
 
 Published: 2022.
@@ -586,6 +590,8 @@ Published: 2025.
 International Energy Agency (IEA). *Emissions Factors 2025* database and country-level electricity data.
 <https://www.iea.org/data-and-statistics/data-product/emissions-factors-2025>
 
+Access: licence wall — the International Energy Agency serves the Emissions Factors 2025 as a data product on iea.org/data-and-statistics, and delivers the data through its data services, not as a public file; the product page answers HTTP 403 to a scripted client.
+
 ### JRC-2020
 
 Published: 2020.
@@ -599,6 +605,8 @@ Published: 2021.
 
 Cordella, M., Alfieri, F. and Sanfelix, J. "Reducing the carbon footprint of ICT products through material efficiency strategies: A life cycle analysis of smartphones", *Journal of Industrial Ecology*, 25(2), 2021, pp. 448-464. DOI: 10.1111/jiec.13119.
 <https://doi.org/10.1111/jiec.13119>
+
+Access: paywall — the DOI resolves to Wiley Online Library (onlinelibrary.wiley.com/doi/10.1111/jiec.13119), which serves the abstract to a browser and the full text to subscribers; a scripted client gets HTTP 403.
 
 ### ADEME-ARCEP
 
@@ -641,3 +649,5 @@ Published: 2024.
 
 Bieser, J. C. T. et al. "The greenhouse gas (GHG) reduction potential of ICT: A critical review of telecommunication companies' GHG enablement assessments", *Journal of Industrial Ecology*, 2024.
 <https://doi.org/10.1111/jiec.13524>
+
+Access: paywall — the DOI resolves to Wiley Online Library (onlinelibrary.wiley.com/doi/10.1111/jiec.13524), which serves the abstract to a browser and the full text to subscribers; a scripted client gets HTTP 403.

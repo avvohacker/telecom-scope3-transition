@@ -117,6 +117,13 @@ def parse_front_matter(filepath):
     if file_status is not None:
         fields["file_status"] = file_status
 
+    # source_type: web-page marks a source that is a page, not a file. There is
+    # nothing to hash, so the card is verified by reading the page.
+    source_type = front_matter_value(fm_text, "source_type", quoted=r'[a-z-]+',
+                                     bare=r'[a-z-]+')
+    if source_type is not None:
+        fields["source_type"] = source_type
+
     # bytes: unquoted integer
     m = re.search(r'bytes\s*:\s*(\d+)', fm_text)
     if m:
@@ -314,6 +321,32 @@ def verify_key(key_name, use_observations=True):
             "declared_pages": declared_pages,
             "computed_sha": None, "computed_bytes": None, "computed_pages": None,
             "verdict": "no-file",
+            "pages_missing": declared_pages is None,
+        }
+
+    # A card whose source is a web page, not a file, is checked by reading the
+    # page: the tool asks for it as a browser would and keeps its byte count.
+    # Nothing is hashed, because a page changes without notice.
+    if fm.get("source_type") == "web-page":
+        page_headers = dict(DOWNLOAD_HEADERS)
+        page_headers["Accept"] = "text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.8"
+        try:
+            req = urllib.request.Request(file_url, headers=page_headers)
+            with browser_opener().open(req, timeout=30) as resp:
+                page_data = resp.read()
+                page_ct = (resp.headers.get("Content-Type") or "").lower()
+                page_status = resp.status
+        except Exception:
+            page_data, page_ct, page_status = b"", "", None
+        served = page_status == 200 and ("html" in page_ct or page_ct.startswith("text/plain"))
+        return {
+            "key": key_name, "title": title, "url": file_url,
+            "declared_sha": declared_sha, "declared_bytes": declared_bytes,
+            "declared_pages": declared_pages,
+            "computed_sha": None,
+            "computed_bytes": len(page_data) if served else None,
+            "computed_pages": None,
+            "verdict": "ok-page" if served else "unreachable",
             "pages_missing": declared_pages is None,
         }
 

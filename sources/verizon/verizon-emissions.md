@@ -8,10 +8,11 @@ version: "Verizon Emissions Reporting, accessed 2026-12-05"
 url: https://www.verizon.com/about/investors/verizon-emissions-and-energy-data
 file_url: https://www.verizon.com/about/investors/verizon-emissions-and-energy-data
 accessed: 2026-12-07
+source_type: web-page
 status: metadata-only
-link_status: "2026-12-09 checked: a scripted client gets HTTP 200, text/html, 249113 bytes from https://www.verizon.com/about/investors/feed/verizon-emissions-and-energy-data and the text of the section 'Emissions reduction and sourcing targets' is in that HTML; the same client also gets HTTP 200 from https://www.verizon.com/about/responsibility/externally-assured-responsible-business-data (175146 bytes), which does not contain the targets section. A browser session on 2026-12-09 did not reach the /feed/ address. No PDF is served from either page."
+link_status: "2026-12-09 in a browser session: HTTP 200, text/html, 249113 bytes, after a redirect to https://www.verizon.com/about/investors/feed/verizon-emissions-and-energy-data. The section 'Emissions reduction and sourcing targets' carries the targets and the 2025 progress. The page is the source; no PDF is served."
 sha256: ""
-bytes: 0
+bytes: 249113
 pages: 0
 licence: ""
 corpus_keys: [VERIZON-EMISSIONS]
@@ -27,9 +28,11 @@ corpus_keys: [VERIZON-EMISSIONS]
 
 **Accessed.** 2026-12-07.
 
-**Status.** `metadata-only`. The source is a web page, not a document: neither address serves a PDF, so there is no file to hash. The corpus cites the section "Emissions reduction and sourcing targets and progress", and that section is present in the HTML a scripted client receives.
+**Status.** `metadata-only`, `source_type: web-page`. The source is a web page, not a document: the address serves no PDF, so there is no file to hash. The corpus cites the section "Emissions reduction and sourcing targets and progress", and that section is on the page.
 
-**Reason for metadata-only, in full.** On 2026-12-09 a scripted client received HTTP 200, `text/html`, 249,113 bytes from the `/feed/` address, and the string "Emissions reduction and sourcing targets" appears in it three times. A browser session on the same day did not reach that address, and the current page found in the browser is <https://www.verizon.com/about/responsibility/externally-assured-responsible-business-data>, "Externally Assured Responsible Business Data", 175,146 bytes, which does not contain the targets section. The two observations disagree, so this card does not claim that the address is dead, only that it could not be reached from the browser. No PDF was found on either page.
+**Verified in a browser session on 2026-12-09.** The address answered HTTP 200, `text/html`, 249,113 bytes, after a redirect to <https://www.verizon.com/about/investors/feed/verizon-emissions-and-energy-data>. The page carries the targets and the 2025 progress: net-zero operational emissions by 2035; a 53% Scope 1+2 reduction by 2030, reported as reached, at 73% below the baseline at the end of 2025; a 40% Scope 3 reduction by 2035, reported at 34% below the baseline at the end of 2025. An earlier check from a scripted client gave the same address, the same byte count and the same section, but the browser did not reach the `/feed/` address on that first attempt. The two readings agree now, so the card treats the page as the verified source.
+
+**Assurance.** The independent accountants' report of Ernst & Young on the 2025 environmental metrics is a separate file, card `verizon-2025`. It assures the metric tables in Appendix A and does not name the targets, so it does not replace this page for the target statements.
 
 **Rights.** No rights statement is reproduced; the corpus cites this page for target information only.
 

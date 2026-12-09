@@ -332,6 +332,7 @@ def generate_verification_md(check_mode=False):
         "Legenda colonna 'verdict' (dalla stato verifica):",
         "  ok               — hash + byte size match re-download PDF; pages N/A non degrado",
         "  ok-external      — hash + byte size match a download recorded in external-observations.json (a browser session, or a fetch the host later answers with 403)",
+        "  ok-page          — la scheda dichiara source_type: web-page: la fonte è la pagina, il tool la legge e ne registra i byte; nessun hash",
         "  mismatch         — hash differisce da PDF scaricato",
         "  unreachable      — Cloudflare 403 downloader automatizzato; retry con UA browser",
         "  wrong-endpoint   — landing page HTML; PDF link non scaricabile direttamente",
@@ -372,7 +373,7 @@ def generate_verification_md(check_mode=False):
         c = card_state_counts.get(v, 0)
         summary += "| card state | " + v + " | " + str(c) + " |\n"
     # Verdict counts
-    for v in ["ok", "ok-external", "mismatch", "unreachable", "wrong-endpoint", "blocked-by-cdn", "no-file", "no-url", "never-verified"]:
+    for v in ["ok", "ok-external", "ok-page", "mismatch", "unreachable", "wrong-endpoint", "blocked-by-cdn", "no-file", "no-url", "never-verified"]:
         c = verdict_counts.get(v, 0)
         summary += "| verdict     | " + v + " | " + str(c) + " |\n"
     summary += "| **Total** | **" + str(total) + "** |\n"

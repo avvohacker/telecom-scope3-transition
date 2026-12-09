@@ -6,11 +6,15 @@ domain: estimates
 year: 2026
 url: "https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/breaking-the-energy-curve-in-ran"
 accessed: 2026-12-07
-status: metadata-only
-sha256: ""
+status: downloaded
+sha256: "151e0d77d985c1b846e503444559437e7b9c9386f54592b78d9e52d0520922d9"
 licence: "© Ericsson, 2026. All rights reserved."
 corpus_keys: [ERICSSON-RAN]
-link_status: "2026-12-09 the article page https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/breaking-the-energy-curve-in-ran answers a scripted client with HTTP 403 and 5553 bytes, with three header sets tried. The page is a Technology Review article with a Download PDF control; no file measured, no hash recorded."
+link_status: "2026-12-09 the PDF answers HTTP 200 application/pdf in a browser session; curl gets HTTP 403 from the edge and the article page answers 403 to a scripted client."
+file_url: https://www.ericsson.com/49cbbd/assets/local/reports-papers/ericsson-technology-review/docs/2026/breaking-the-energy-curve-in-ran.pdf
+bytes: 268831
+pages: 8
+verification_method: manual-browser
 ---
 
 # Ericsson — Breaking the Energy Curve in RAN (June 2026)
@@ -23,7 +27,7 @@ link_status: "2026-12-09 the article page https://www.ericsson.com/en/reports-an
 
 **Accessed.** 2026-12-07.
 
-**File.** Metadata-only: the publisher's webpage is live but returns HTTP 403 (Cloudflare bot challenge); PDF not obtainable by automated downloader. The article exists and is valid, but cannot be downloaded without human interaction (JavaScript-enabled browser required).
+**File.** 268,831 bytes, 8 pages, SHA-256 `151e0d77d985c1b846e503444559437e7b9c9386f54592b78d9e52d0520922d9`. The address came from the "Download PDF" link of the article page in a browser session on 2026-12-09. The edge answers HTTP 403 to `curl` on both the page and the file, which is why an automated download fails.
 
 **Rights.** `© Ericsson, 2026. All rights reserved.` This card records metadata and the exact blockage reason; it does not reproduce the data.
 

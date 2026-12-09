@@ -18,6 +18,8 @@ Legenda colonna 'verdict' (dalla stato verifica):
 
   ok-external      — hash + byte size match a download recorded in external-observations.json (a browser session, or a fetch the host later answers with 403)
 
+  ok-page          — la scheda dichiara source_type: web-page: la fonte è la pagina, il tool la legge e ne registra i byte; nessun hash
+
   mismatch         — hash differisce da PDF scaricato
 
   unreachable      — Cloudflare 403 downloader automatizzato; retry con UA browser
@@ -36,22 +38,23 @@ Legenda colonna 'verdict' (dalla stato verifica):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 113 |
+| card state | complete | 117 |
 | card state | incomplete | 2 |
-| card state | metadata-only | 20 |
+| card state | metadata-only | 16 |
 | card state | no-url | 0 |
 | verdict     | ok | 100 |
-| verdict     | ok-external | 13 |
+| verdict     | ok-external | 19 |
+| verdict     | ok-page | 1 |
 | verdict     | mismatch | 0 |
-| verdict     | unreachable | 11 |
-| verdict     | wrong-endpoint | 8 |
+| verdict     | unreachable | 9 |
+| verdict     | wrong-endpoint | 3 |
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
 | verdict     | never-verified | 0 |
 | **Total** | **135** |
 
-## Downloads recorded outside the automated fetcher (13)
+## Downloads recorded outside the automated fetcher (19)
 
 The publishers below answer a scripted client with HTTP 403 and serve the file to a real browser session. The file was downloaded that way, and the hash, byte count and page count were measured on it. The card is `ok-external` when it declares the same hash and byte count: the tools in this repository can check that match, but cannot repeat the download.
 
@@ -66,8 +69,14 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | cisco-ir1101-k9-lca-2024 | 2026-12-09 | browser-session | 666192 | 40 | `03b1ee1f08d5d2055a1ac4707e2329be296c58909dd7f01cfc7ed5d938fc64bc` |
 | cisco-mds-9148v-pcf-2025 | 2026-12-09 | browser-session | 154108 | 3 | `d5d1ee29f1d6c7c694679180f8503aa18a09ab1ea41a4a850baf2cfeea48b3b6` |
 | cisco-n9324c-se1u-lca-2025 | 2026-12-09 | browser-session | 638062 | 42 | `2f101fdd55fbddfcd1a11e58fd4b2b32bc0d1bc689aa2928b4c76422608c38ac` |
+| csrd-2022-2464 | 2026-12-09 | manual-browser | 1172354 | 66 | `75e720eb787db9fb125ae527e1590591e45e4672805848022c5d7bd69e6a349e` |
+| csrd-2026-470 | 2026-12-09 | manual-browser | 1271410 | 35 | `be724496b7f1d8775578689026636e2c4e4d643b67caafa62cacba3df31c575f` |
+| ericsson-ran | 2026-12-09 | manual-browser | 268831 | 8 | `151e0d77d985c1b846e503444559437e7b9c9386f54592b78d9e52d0520922d9` |
+| esrs-2026-1563 | 2026-12-09 | manual-browser | 3905870 | 163 | `cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5` |
+| esrs-vc-2026-1560 | 2026-12-09 | manual-browser | 1097087 | 34 | `3d1d8d1ae8bcbc906a6d1bf22bb01c9b83a0162c2608de1473e52c5291696246` |
 | iea-key-ai-2026 | 2026-12-09 | browser-session | 6135548 | 138 | `a3a47f07b35420e74b243878f631192b04788110db3c75275feb0fbdee7f4858` |
 | ihs-towers-sustainability-report-2025 | 2026-12-09 | browser-session | 8925517 | 67 | `82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75` |
+| telefonica-aenor-2025 | 2026-12-09 | manual-browser | 1979105 | 17 | `3771e46c0ce4332d6e044653a543448151f0ef635ccaa5e71446d6f2a870dd39` |
 | tmobile-2025 | 2026-12-09 | browser-session | 219398 | 5 | `9dc3380bcf904ad9973ef8bd586c212f906712a0a94126fc3e840ef52d6144a5` |
 | tmobile-crr-2025 | 2026-12-09 | browser-session | 7082955 | 48 | `0e4b2553171449078831c47c2f13a55f34843ea80200ba8a9f4da1904f194fb1` |
 
@@ -107,8 +116,8 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | ckh-ghg | complete | ok | ckh/ckh-ghg.md |
 | connect-europe-2026 | complete | ok | connect/connect-europe-2026.md |
 | cordella-2021 | metadata-only | unreachable | cordella-2021.md |
-| csrd-2022-2464 | metadata-only | wrong-endpoint | eu/csrd-2022-2464.md |
-| csrd-2026-470 | complete | wrong-endpoint | eu/csrd-2026-470.md |
+| csrd-2022-2464 | complete | ok-external | eu/csrd-2022-2464.md |
+| csrd-2026-470 | complete | ok-external | eu/csrd-2026-470.md |
 | desnz-2026 | incomplete | ok | desnz/desnz-2026.md |
 | dt-ar-2024 | complete | ok | telefonica/dt-ar-2024.md |
 | dt-ar-2025 | complete | ok | dt/dt-ar-2025.md |
@@ -117,10 +126,10 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | equinix-2025 | complete | ok | equinix/equinix-2025.md |
 | equinix-report-2025 | complete | ok | equinix/equinix-report-2025.md |
 | ericsson-no-public-product-pcf | metadata-only | unreachable | ericsson/ericsson-no-public-product-pcf.md |
-| ericsson-ran | metadata-only | unreachable | ericsson/ericsson-ran.md |
+| ericsson-ran | complete | ok-external | ericsson/ericsson-ran.md |
 | esrs-2023-2772 | complete | ok | eu/esrs-2023-2772.md |
-| esrs-2026-1563 | complete | wrong-endpoint | eu/esrs-2026-1563.md |
-| esrs-vc-2026-1560 | metadata-only | wrong-endpoint | esrs/esrs-vc-2026-1560.md |
+| esrs-2026-1563 | complete | ok-external | eu/esrs-2026-1563.md |
+| esrs-vc-2026-1560 | complete | ok-external | esrs/esrs-vc-2026-1560.md |
 | eu-dc-2024 | complete | ok | eu/eu-dc-2024.md |
 | freitag-ict-climate-critique-2021 | incomplete | ok | freitag/freitag-ict-climate-critique-2021.md |
 | ghgp-corp-2004 | complete | ok | ghgp/ghgp-corp-2004.md |
@@ -183,7 +192,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | sbti-ict-2020 | complete | ok | sbti/sbti-ict-2020.md |
 | sbti-near-term-criteria-2026 | complete | ok | sbti/sbti-near-term-criteria-2026.md |
 | tele2-2025 | complete | ok | tele2/tele2-2025.md |
-| telefonica-aenor-2025 | metadata-only | unreachable | telefonica/telefonica-aenor-2025.md |
+| telefonica-aenor-2025 | complete | ok-external | telefonica/telefonica-aenor-2025.md |
 | telefonica-ar-2023 | complete | ok | telefonica/telefonica-ar-2023.md |
 | telefonica-ar-2025 | complete | ok | telefonica/telefonica-ar-2025.md |
 | telefonica-cdp-climate-response-2026 | complete | ok | telefonica/telefonica-cdp-climate-response-2026.md |
@@ -204,7 +213,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | vantage-towers-sustainability-report-fy25 | complete | ok | vantage/vantage-towers-sustainability-report-fy25.md |
 | verizon-2024 | complete | ok | verizon/verizon-2024.md |
 | verizon-2025 | complete | ok | verizon/verizon-2025.md |
-| verizon-emissions | metadata-only | wrong-endpoint | verizon/verizon-emissions.md |
+| verizon-emissions | metadata-only | ok-page | verizon/verizon-emissions.md |
 | vodafone-ar-2025 | complete | ok | vodafone/vodafone-ar-2025.md |
 | vodafone-cdp-climate-response-2025 | complete | ok | vodafone/vodafone-cdp-climate-response-2025.md |
 | vodafone-climate-transition-plan-2025-2027 | complete | ok | vodafone/vodafone-climate-transition-plan-2025-2027.md |

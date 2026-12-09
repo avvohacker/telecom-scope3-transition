@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "generated": "2026-12-09",
-  "note": "A scripted client gets HTTP 403 from these publishers; the files were taken in a real browser session. The card is ok-external when it declares the same SHA-256 and byte count.",
+  "note": "A scripted client gets HTTP 403 from these publishers, or HTTP 202 from EUR-Lex; the files were read in a real browser session on 2026-12-09 and measured there. The card is ok-external when it declares the same SHA-256, byte count and page count. bt-ar-2025 is the exception: the fetcher downloaded it before the host started to answer 403, so its method is automated-fetch.",
   "observations": [
     {
       "key": "bt-ar-2025",
@@ -94,6 +94,56 @@
       "card": "cisco/cisco-n9324c-se1u-lca-2025.md"
     },
     {
+      "key": "csrd-2022-2464",
+      "observed": "2026-12-09",
+      "method": "manual-browser",
+      "address": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32022L2464",
+      "sha256": "75e720eb787db9fb125ae527e1590591e45e4672805848022c5d7bd69e6a349e",
+      "bytes": 1172354,
+      "pages": 66,
+      "card": "eu/csrd-2022-2464.md"
+    },
+    {
+      "key": "csrd-2026-470",
+      "observed": "2026-12-09",
+      "method": "manual-browser",
+      "address": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32026L0470",
+      "sha256": "be724496b7f1d8775578689026636e2c4e4d643b67caafa62cacba3df31c575f",
+      "bytes": 1271410,
+      "pages": 35,
+      "card": "eu/csrd-2026-470.md"
+    },
+    {
+      "key": "ericsson-ran",
+      "observed": "2026-12-09",
+      "method": "manual-browser",
+      "address": "https://www.ericsson.com/49cbbd/assets/local/reports-papers/ericsson-technology-review/docs/2026/breaking-the-energy-curve-in-ran.pdf",
+      "sha256": "151e0d77d985c1b846e503444559437e7b9c9386f54592b78d9e52d0520922d9",
+      "bytes": 268831,
+      "pages": 8,
+      "card": "ericsson/ericsson-ran.md"
+    },
+    {
+      "key": "esrs-2026-1563",
+      "observed": "2026-12-09",
+      "method": "manual-browser",
+      "address": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32026R1563",
+      "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
+      "bytes": 3905870,
+      "pages": 163,
+      "card": "eu/esrs-2026-1563.md"
+    },
+    {
+      "key": "esrs-vc-2026-1560",
+      "observed": "2026-12-09",
+      "method": "manual-browser",
+      "address": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32026R1560",
+      "sha256": "3d1d8d1ae8bcbc906a6d1bf22bb01c9b83a0162c2608de1473e52c5291696246",
+      "bytes": 1097087,
+      "pages": 34,
+      "card": "esrs/esrs-vc-2026-1560.md"
+    },
+    {
       "key": "iea-key-ai-2026",
       "observed": "2026-12-09",
       "method": "browser-session",
@@ -112,6 +162,16 @@
       "bytes": 8925517,
       "pages": 67,
       "card": "ihs/ihs-towers-sustainability-report-2025.md"
+    },
+    {
+      "key": "telefonica-aenor-2025",
+      "observed": "2026-12-09",
+      "method": "manual-browser",
+      "address": "https://www.telefonica.com/en/wp-content/uploads/sites/5/2026/03/AENOR-verification-statement-2025.pdf",
+      "sha256": "3771e46c0ce4332d6e044653a543448151f0ef635ccaa5e71446d6f2a870dd39",
+      "bytes": 1979105,
+      "pages": 17,
+      "card": "telefonica/telefonica-aenor-2025.md"
     },
     {
       "key": "tmobile-2025",

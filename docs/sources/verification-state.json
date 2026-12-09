@@ -312,15 +312,18 @@
     },
     {
       "key": "telefonica-aenor-2025",
-      "title": "\"Telefónica",
-      "url": "https://www.telefonica.com/aenor-report-2025",
-      "declared_sha": null,
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
-      "computed_pages": null,
-      "verdict": "unreachable"
+      "title": "Telefónica Report AENOR 2025",
+      "url": "https://www.telefonica.com/en/wp-content/uploads/sites/5/2026/03/AENOR-verification-statement-2025.pdf",
+      "declared_sha": "3771e46c0ce4332d6e044653a543448151f0ef635ccaa5e71446d6f2a870dd39",
+      "declared_bytes": 1979105,
+      "declared_pages": 17,
+      "computed_sha": "3771e46c0ce4332d6e044653a543448151f0ef635ccaa5e71446d6f2a870dd39",
+      "computed_bytes": 1979105,
+      "computed_pages": 17,
+      "verdict": "ok-external",
+      "method": "manual-browser",
+      "observed": "2026-12-09",
+      "pages_missing": false
     },
     {
       "key": "freitag-ict-climate-critique-2021",
@@ -712,14 +715,17 @@
     {
       "key": "ericsson-ran",
       "title": "Ericsson. Breaking the Energy Curve in RAN",
-      "url": "https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/breaking-the-energy-curve-in-ran",
-      "declared_sha": null,
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
-      "computed_pages": null,
-      "verdict": "unreachable"
+      "url": "https://www.ericsson.com/49cbbd/assets/local/reports-papers/ericsson-technology-review/docs/2026/breaking-the-energy-curve-in-ran.pdf",
+      "declared_sha": "151e0d77d985c1b846e503444559437e7b9c9386f54592b78d9e52d0520922d9",
+      "declared_bytes": 268831,
+      "declared_pages": 8,
+      "computed_sha": "151e0d77d985c1b846e503444559437e7b9c9386f54592b78d9e52d0520922d9",
+      "computed_bytes": 268831,
+      "computed_pages": 8,
+      "verdict": "ok-external",
+      "method": "manual-browser",
+      "observed": "2026-12-09",
+      "pages_missing": false
     },
     {
       "key": "itu-l1480",
@@ -906,14 +912,17 @@
     {
       "key": "esrs-vc-2026-1560",
       "title": "Commission Delegated Regulation (EU) 2026/1560 — Voluntary sustainability reporting standard for undertakings protected by the value chain cap",
-      "url": "https://eur-lex.europa.eu/eli/reg_del/2026/1560/oj/eng",
-      "declared_sha": null,
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
-      "computed_pages": null,
-      "verdict": "wrong-endpoint"
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32026R1560",
+      "declared_sha": "3d1d8d1ae8bcbc906a6d1bf22bb01c9b83a0162c2608de1473e52c5291696246",
+      "declared_bytes": 1097087,
+      "declared_pages": 34,
+      "computed_sha": "3d1d8d1ae8bcbc906a6d1bf22bb01c9b83a0162c2608de1473e52c5291696246",
+      "computed_bytes": 1097087,
+      "computed_pages": 34,
+      "verdict": "ok-external",
+      "method": "manual-browser",
+      "observed": "2026-12-09",
+      "pages_missing": false
     },
     {
       "key": "cisco-n9324c-se1u-lca-2025",
@@ -1194,15 +1203,16 @@
     },
     {
       "key": "verizon-emissions",
-      "title": "\"Verizon",
+      "title": "Verizon Emissions Reporting",
       "url": "https://www.verizon.com/about/investors/verizon-emissions-and-energy-data",
       "declared_sha": null,
-      "declared_bytes": 0,
+      "declared_bytes": 249113,
       "declared_pages": 0,
       "computed_sha": null,
-      "computed_bytes": null,
+      "computed_bytes": 249270,
       "computed_pages": null,
-      "verdict": "wrong-endpoint"
+      "verdict": "ok-page",
+      "pages_missing": false
     },
     {
       "key": "dt-ar-2025",
@@ -1625,15 +1635,18 @@
     },
     {
       "key": "csrd-2026-470",
-      "title": "\"Directive",
-      "url": "https://publications.europa.eu/resource/celex/32026L0470",
+      "title": "Directive (EU) 2026/470",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32026L0470",
       "declared_sha": "be724496b7f1d8775578689026636e2c4e4d643b67caafa62cacba3df31c575f",
       "declared_bytes": 1271410,
       "declared_pages": 35,
-      "computed_sha": null,
-      "computed_bytes": null,
-      "computed_pages": null,
-      "verdict": "wrong-endpoint"
+      "computed_sha": "be724496b7f1d8775578689026636e2c4e4d643b67caafa62cacba3df31c575f",
+      "computed_bytes": 1271410,
+      "computed_pages": 35,
+      "verdict": "ok-external",
+      "method": "manual-browser",
+      "observed": "2026-12-09",
+      "pages_missing": false
     },
     {
       "key": "ifrs-transition-guidance",
@@ -1663,15 +1676,18 @@
     },
     {
       "key": "esrs-2026-1563",
-      "title": "\"Commission",
-      "url": "https://publications.europa.eu/resource/celex/32026R1563",
+      "title": "Commission Delegated Regulation (EU) 2026/1563",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32026R1563",
       "declared_sha": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
       "declared_bytes": 3905870,
       "declared_pages": 163,
-      "computed_sha": null,
-      "computed_bytes": null,
-      "computed_pages": null,
-      "verdict": "wrong-endpoint"
+      "computed_sha": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
+      "computed_bytes": 3905870,
+      "computed_pages": 163,
+      "verdict": "ok-external",
+      "method": "manual-browser",
+      "observed": "2026-12-09",
+      "pages_missing": false
     },
     {
       "key": "eu-dc-2024",
@@ -1689,15 +1705,18 @@
     },
     {
       "key": "csrd-2022-2464",
-      "title": "\"Directive",
-      "url": "https://eur-lex.europa.eu/eli/dir/2022/2464/oj/eng",
-      "declared_sha": null,
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
-      "computed_pages": null,
-      "verdict": "wrong-endpoint"
+      "title": "Directive (EU) 2022/2464 amending Regulation (EU) No 537/2014, Directive 2004/109/EC, Directive 2006/43/EC and Directive 2013/34/EU as regards corporate sustainability reporting (Corporate Sustainability Reporting Directive – CSRD)",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32022L2464",
+      "declared_sha": "75e720eb787db9fb125ae527e1590591e45e4672805848022c5d7bd69e6a349e",
+      "declared_bytes": 1172354,
+      "declared_pages": 66,
+      "computed_sha": "75e720eb787db9fb125ae527e1590591e45e4672805848022c5d7bd69e6a349e",
+      "computed_bytes": 1172354,
+      "computed_pages": 66,
+      "verdict": "ok-external",
+      "method": "manual-browser",
+      "observed": "2026-12-09",
+      "pages_missing": false
     },
     {
       "key": "esrs-2023-2772",

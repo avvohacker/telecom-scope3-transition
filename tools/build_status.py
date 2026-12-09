@@ -41,7 +41,7 @@ STATE = "docs/sources/verification-state.json"
 BIBLIOGRAPHY = "dist/bibliography.json"
 CORPUS_JSONL = "dist/corpus.jsonl"
 
-VERDICT_ORDER = ["ok", "ok-external", "mismatch", "unreachable", "wrong-endpoint", "blocked-by-cdn", "no-file", "no-url", "never-verified"]
+VERDICT_ORDER = ["ok", "ok-external", "ok-page", "mismatch", "unreachable", "wrong-endpoint", "blocked-by-cdn", "no-file", "no-url", "never-verified"]
 
 
 def card_corpus_keys(card: dict[str, object]) -> list[str]:
@@ -84,6 +84,8 @@ def archive_numbers() -> dict[str, object]:
     state = json.loads((ROOT / STATE).read_text(encoding="utf-8"))
     verdicts = Counter(entry["verdict"] for entry in state["cards"])
 
+    verdict_by_card = {entry["key"]: entry["verdict"] for entry in state["cards"]}
+
     keys = bibliography_keys()
     backed_keys = set()
     keys_with_card = set()
@@ -91,7 +93,8 @@ def archive_numbers() -> dict[str, object]:
     for card in cards:
         listed = {key for key in card_corpus_keys(card) if key in keys}
         keys_with_card |= listed
-        if card["status"] == "downloaded":
+        # A downloaded file is evidence; so is a web page read as a page.
+        if card["status"] == "downloaded" or verdict_by_card.get(str(card["id"])) == "ok-page":
             backed_keys |= listed
         else:
             keys_metadata_only |= listed
@@ -143,7 +146,7 @@ def render_status_block(numbers: dict[str, object]) -> str:
         " the academic estimates and the sector standards. The verification state of "
         + str(numbers["state_date"]) + " records " + verdict_phrase(numbers["verdicts"])
         + ". Of the " + str(numbers["keys"]) + " bibliography keys, "
-        + str(numbers["backed_keys"]) + " rest on a downloaded card, which is "
+        + str(numbers["backed_keys"]) + " rest on a card with evidence, which is "
         + str(numbers["backed_references"]) + " of the " + str(numbers["references"])
         + " citation references in `dist/corpus.jsonl`; the ranked list of the remaining "
         + str(numbers["keys"] - numbers["backed_keys"]) + " and the state of the cycle are in"

@@ -32,7 +32,7 @@ class PublishedNumbersTest(unittest.TestCase):
         block = build_status.render_status_block(numbers)
         self.assertIn(str(numbers["cards"]) + " cards", block)
         self.assertIn(str(numbers["downloaded"]) + " with a downloaded and hashed file", block)
-        self.assertIn(str(numbers["backed_keys"]) + " rest on a downloaded card", block)
+        self.assertIn(str(numbers["backed_keys"]) + " rest on a card with evidence", block)
 
     def test_metadata_only_verdict_class_is_not_lost(self):
         numbers = build_status.archive_numbers()
