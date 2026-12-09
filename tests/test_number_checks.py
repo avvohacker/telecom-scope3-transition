@@ -39,6 +39,8 @@ COMMITTED = [
     ("docs/numbers/en21.json", "docs/numbers-en21.html"),
     ("docs/numbers/dn09.json", "docs/numbers-dn09.html"),
     ("docs/numbers/in11.json", "docs/numbers-in11.html"),
+    ("docs/numbers/es22.json", "docs/numbers-es22.html"),
+    ("docs/numbers/bib.json", "docs/numbers-bib.html"),
 ]
 
 # A chapter with one source value, from which a second number is derived.
@@ -354,6 +356,24 @@ class CoverageTest(unittest.TestCase):
         row = self.row("1,200 kWh here", [self.item("999")])
         self.assertEqual(row["verdict"], "partial")
         self.assertEqual(row["missing"], 1)
+
+    def test_reason_names_invented_figures(self):
+        row = self.row("1,200 kWh here",
+                       [dict(self.item("1200", "not verifiable"), origin="invented")])
+        self.assertEqual(row["reason"], "invented factors")
+
+    def test_reason_names_an_unread_source(self):
+        row = self.row("1,200 kWh here",
+                       [dict(self.item("1200", "not verifiable"), origin="autonomous")])
+        self.assertEqual(row["reason"], "unread source")
+
+    def test_reason_says_mixed_when_both_occur(self):
+        rows = [dict(self.item("1200", "not verifiable"), origin="invented"),
+                dict(self.item("1200", "not verifiable"), origin="autonomous")]
+        self.assertEqual(self.row("1,200 kWh here", rows)["reason"], "mixed")
+
+    def test_reason_names_a_quantity_with_no_row(self):
+        self.assertEqual(self.row("1,200 kWh here", [self.item("999")])["reason"], "no row")
 
     def test_the_committed_coverage_page_matches_the_register(self):
         import contextlib

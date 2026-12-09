@@ -76,6 +76,16 @@
       "chapter": "corpus/11-cat15-investments.md",
       "ledger": "docs/numbers/in11.json",
       "page": "docs/numbers-in11.html"
+    },
+    {
+      "chapter": "corpus/22-csrd-esrs-2026.md",
+      "ledger": "docs/numbers/es22.json",
+      "page": "docs/numbers-es22.html"
+    },
+    {
+      "chapter": "corpus/reference/bibliography.md",
+      "ledger": "docs/numbers/bib.json",
+      "page": "docs/numbers-bib.html"
     }
   ]
 }

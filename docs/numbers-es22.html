@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  CSRD and ESRS: every number, autonomous or derived - Scope 3 in Telecommunications
+  <meta name="description" content="Each number of the emission-factors chapter, the value in the source document, the worksheet or page where it sits, and the card that holds the file.">
+  <link rel="canonical" href="https://avvohacker.github.io/telecom-scope3-transition/numbers.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Number check · Emission factors">
+  <meta property="og:url" content="https://avvohacker.github.io/telecom-scope3-transition/numbers.html">
+  <link rel="stylesheet" href="assets/style.css?v=20261204b">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Scope 3 in Telecommunications</a>
+    <nav>
+      <a href="findings.html">Findings</a>
+      <a href="verification.html">Verification</a>
+      <a href="estimates.html">Estimates</a>
+      <a href="method.html">Method</a>
+      <a href="corpus.html">Corpus</a>
+      <a href="sources.html">Sources</a>
+      <a href="data.html">Data</a>
+      <a href="gaps.html">Gaps</a>
+      <a href="search.html">Search</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="kicker">Numbers - CSRD and ESRS</p>
+    <h1>Every number of the CSRD and ESRS chapter, with its locator</h1>
+    <p class="lede">The chapter has no sourced figure. Its E1-6 and E1-8 example invents the Scope 2 values, and the 70,000 tCO2e gap between the two bases is rebuilt from them.</p>
+
+    <section>
+      <h2>Result for this chapter</h2>
+      <p>Checked on 2026-12-09 against the arithmetic of the illustrative E1-8 table, which the chapter marks as illustrative. 3 rows: 1 match the source, 0 differ, 2 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.</p>
+      <p class="small">No row here rests on a document: the chapter says the values show how the datapoints connect and are not a benchmark. The gap is the only derivation, and the tool rebuilds it from the two rows it names.</p>
+    </section>
+
+    <section>
+      <h2>Rows</h2>
+      <div class="table-scroll">
+        <table class="company-table" id="numbers-table">
+          <thead>
+            <tr>
+              <th scope="col">In the corpus</th>
+              <th scope="col">Unit</th>
+              <th scope="col">In the source</th>
+              <th scope="col">Where</th>
+              <th scope="col">Card</th>
+              <th scope="col">Verdict</th>
+              <th scope="col">Note</th>
+            </tr>
+          </thead>
+          <tbody>
+        <tr data-verdict="not verifiable">
+          <td><code>310000</code></td>
+          <td>tCO2e</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">Scope 2 location-based, E1-8 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the chapter says the numbers are illustrative</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>240000</code></td>
+          <td>tCO2e</td>
+          <td><span class="small">not stated</span></td>
+          <td>no source: an illustrative input<br><span class="small">Scope 2 market-based, E1-8 example</span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>an illustrative input: the chapter says the numbers are illustrative</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>70000</code></td>
+          <td>tCO2e</td>
+          <td><span class="small">{es-01} - {es-02}</span></td>
+          <td>arithmetic of the example<br><span class="small">Gap between the two Scope 2 bases</span></td>
+          <td><span class="small">no card</span></td>
+          <td>matches</td>
+          <td>The chapter states that the market-based figure is 70,000 tCO2e lower than the location-based one; the tool rebuilds the difference.</td>
+        </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>What does not match</h2>
+      <ul>
+        <li><strong>Not verifiable</strong> — <code>310000</code> tCO2e: an illustrative input: the chapter says the numbers are illustrative</li>
+        <li><strong>Not verifiable</strong> — <code>240000</code> tCO2e: an illustrative input: the chapter says the numbers are illustrative</li>
+      </ul>
+      <p class="small">The chapter is not edited to make these rows agree. A figure that differs stays in the corpus with the correction recorded here, so a reader can see both the claim and the evidence, and the next release can carry the change with its own note.</p>
+    </section>
+
+    <section>
+      <h2>How the check works</h2>
+      <p>The ledger is <code>corpus/22-csrd-esrs-2026.md</code>. It holds one row per quantity, and <code>tools/check_numbers.py</code> refuses to pass when a quantity of the chapter has no row, when a row quotes a sentence the chapter does not contain, when a row names a card whose SHA-256 is not the file recorded in the ledger, when a <code>matches</code> row disagrees with its source value or with its own formula, or when a cell read from the workbook disagrees with the row. The page above is generated from the ledger, and <code>--check</code> fails when the committed page and the ledger drift apart.</p>
+      <p class="small">A row marked <em>not verifiable</em> is not a failure of the source: it is a number no source can settle, and the row says which one and why.</p>
+    </section>
+
+    <footer>
+      <p>Version 0.6 · 4 December 2026 · <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/LICENSE">All rights reserved</a>.</p>
+      <p><a href="data.html">Data</a> · <a href="cite.html">Cite</a> · <a href="verification.html">Verification register</a> · <a href="method.html">Method</a></p>
+    </footer>
+  </main>
+</body>
+</html>

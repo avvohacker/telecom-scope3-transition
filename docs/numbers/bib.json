@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "chapter": "corpus/reference/bibliography.md",
+  "chapter_key": "S3-TEL-REF-05",
+  "chapter_title": "Bibliography",
+  "checked_on": "2026-12-09",
+  "require_page_line": true,
+  "page": {
+    "kicker": "Numbers - Bibliography",
+    "title": "Bibliography: every number, autonomous or derived - Scope 3 in Telecommunications",
+    "heading": "Every number of the bibliography, with its locator",
+    "lede": "The bibliography carries two figures in its annotations, and neither can be read here: one sits behind an account wall, the other is a statement about rounding that the cited page does not print.",
+    "context": "against the citations that carry the two figures, both held by the cards named in their rows",
+    "note": "Neither row is a corpus error: the annotation of the GSMA Intelligence report states the access condition, and the Equinix annotation describes the precision of a table whose page prints no figure for it. Both stay declared, and neither is counted as checked."
+  },
+  "rows": [
+    {
+      "id": "bib-01",
+      "row_label": "Energy per gigabyte, GSMA Intelligence annotation",
+      "kind": "source",
+      "origin": "autonomous",
+      "corpus_text": "0.13 kWh",
+      "corpus_value": "0.13",
+      "unit": "kWh",
+      "card": "gsmai-going-green-4e-2025",
+      "verdict": "not verifiable",
+      "reason": "the bibliography records that the publisher asks for a free account or a sign-in before it serves the report, and the public page shows the summary only, so page 11 was not read",
+      "page": "cited: gsmai-going-green-4e-2025; the file was not read"
+    },
+    {
+      "id": "bib-02",
+      "row_label": "Rounding precision of the Equinix Data Summary",
+      "kind": "source",
+      "origin": "autonomous",
+      "corpus_text": "nearest 100 tCO2e",
+      "corpus_value": "100",
+      "unit": "tCO2e",
+      "card": "equinix-2025",
+      "verdict": "not verifiable",
+      "reason": "the cited page prints no figure for the rounding precision; the 100 tCO2e is inferred from values that are all multiples of 100, so no printed line carries it",
+      "page": "cited: equinix-2025; the file was not read"
+    }
+  ]
+}

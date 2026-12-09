@@ -752,6 +752,7 @@ def coverage_table(entries):
             "unsourced_rows": 0,
             "ledger": entry.get("ledger_path"),
             "page": entry.get("page"),
+            "reason": "",
         }
         ledger = entry.get("ledger")
         if ledger is None:
@@ -774,6 +775,20 @@ def coverage_table(entries):
                 row["missing"] += 1
         row["unsourced_rows"] = sum(
             1 for item in ledger["rows"] if item.get("verdict") == "not verifiable")
+        # Why a document is not covered, in a short phrase: a figure the ledger
+        # has not reached, a source that could not be opened, or a figure the
+        # chapter invents. The last two are different problems for the reader.
+        invented = sum(1 for item in ledger["rows"] if item.get("origin") == "invented")
+        unread = sum(1 for item in ledger["rows"]
+                     if item.get("verdict") == "not verifiable" and item.get("origin") != "invented")
+        reasons = []
+        if row["missing"]:
+            reasons.append("no row")
+        if unread:
+            reasons.append("unread source")
+        if invented:
+            reasons.append("invented factors")
+        row["reason"] = "mixed" if len(reasons) > 1 else (reasons[0] if reasons else "")
         if row["quantities"] and not row["missing"] and not row["unverifiable"] \
                 and not row["unsourced_rows"]:
             row["verdict"] = "covered"
@@ -810,9 +825,11 @@ def render_coverage(rows):
             "          <td>%d</td>\n"
             "          <td>%s</td>\n"
             "          <td>%s</td>\n"
+            "          <td>%s</td>\n"
             "        </tr>" % (
                 e(row["verdict"]), name, row["quantities"], row["verified"],
-                str(row["unverifiable"]) if row["ledger"] else "&mdash;", e(row["verdict"])))
+                str(row["unverifiable"]) if row["ledger"] else "&mdash;",
+                e(row.get("reason")) if row.get("reason") else "&mdash;", e(row["verdict"])))
 
     return (
         "<!doctype html>\n"
@@ -853,7 +870,7 @@ def render_coverage(rows):
         "    <section>\n"
         "      <h2>Result</h2>\n"
         "      <p>%d documents, %d with a ledger: %d covered, %d partial, %d with no ledger. Across the corpus the scanner finds %d unit-bearing quantities, %d of them checked and %d with no source that settles them.</p>\n"
-        "      <p class=\"small\">A chapter is <code>covered</code> only when every quantity in it is checked and its ledger holds no unsourced row. An invented figure keeps a chapter at <code>partial</code> even when every other number matches, because an example is not evidence.</p>\n"
+        "      <p class=\"small\">A chapter is <code>covered</code> only when every quantity in it is checked and its ledger holds no unsourced row. An invented figure keeps a chapter at <code>partial</code> even when every other number matches, because an example is not evidence. The reason column says what keeps a document short: <code>invented factors</code> is a worked example of our own, <code>unread source</code> is a document no one could open, <code>no row</code> is a figure the ledger has not reached, and <code>mixed</code> is more than one of the three.</p>\n"
         "    </section>\n"
         "\n"
         "    <section>\n"
@@ -866,6 +883,7 @@ def render_coverage(rows):
         "              <th scope=\"col\">Quantities</th>\n"
         "              <th scope=\"col\">Checked</th>\n"
         "              <th scope=\"col\">No source</th>\n"
+        "              <th scope=\"col\">Reason</th>\n"
         "              <th scope=\"col\">Verdict</th>\n"
         "            </tr>\n"
         "          </thead>\n"

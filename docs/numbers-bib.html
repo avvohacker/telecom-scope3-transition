@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  Bibliography: every number, autonomous or derived - Scope 3 in Telecommunications
+  <meta name="description" content="Each number of the emission-factors chapter, the value in the source document, the worksheet or page where it sits, and the card that holds the file.">
+  <link rel="canonical" href="https://avvohacker.github.io/telecom-scope3-transition/numbers.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Number check · Emission factors">
+  <meta property="og:url" content="https://avvohacker.github.io/telecom-scope3-transition/numbers.html">
+  <link rel="stylesheet" href="assets/style.css?v=20261204b">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Scope 3 in Telecommunications</a>
+    <nav>
+      <a href="findings.html">Findings</a>
+      <a href="verification.html">Verification</a>
+      <a href="estimates.html">Estimates</a>
+      <a href="method.html">Method</a>
+      <a href="corpus.html">Corpus</a>
+      <a href="sources.html">Sources</a>
+      <a href="data.html">Data</a>
+      <a href="gaps.html">Gaps</a>
+      <a href="search.html">Search</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="kicker">Numbers - Bibliography</p>
+    <h1>Every number of the bibliography, with its locator</h1>
+    <p class="lede">The bibliography carries two figures in its annotations, and neither can be read here: one sits behind an account wall, the other is a statement about rounding that the cited page does not print.</p>
+
+    <section>
+      <h2>Result for this chapter</h2>
+      <p>Checked on 2026-12-09 against the citations that carry the two figures, both held by the cards named in their rows. 2 rows: 0 match the source, 0 differ, 2 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.</p>
+      <p class="small">Neither row is a corpus error: the annotation of the GSMA Intelligence report states the access condition, and the Equinix annotation describes the precision of a table whose page prints no figure for it. Both stay declared, and neither is counted as checked.</p>
+    </section>
+
+    <section>
+      <h2>Rows</h2>
+      <div class="table-scroll">
+        <table class="company-table" id="numbers-table">
+          <thead>
+            <tr>
+              <th scope="col">In the corpus</th>
+              <th scope="col">Unit</th>
+              <th scope="col">In the source</th>
+              <th scope="col">Where</th>
+              <th scope="col">Card</th>
+              <th scope="col">Verdict</th>
+              <th scope="col">Note</th>
+            </tr>
+          </thead>
+          <tbody>
+        <tr data-verdict="not verifiable">
+          <td><code>0.13</code></td>
+          <td>kWh</td>
+          <td><span class="small">not stated</span></td>
+          <td>cited: gsmai-going-green-4e-2025; the file was not read<br><span class="small">Energy per gigabyte, GSMA Intelligence annotation</span></td>
+          <td><a href="sources.html">gsmai-going-green-4e-2025</a></td>
+          <td>not verifiable</td>
+          <td>the bibliography records that the publisher asks for a free account or a sign-in before it serves the report, and the public page shows the summary only, so page 11 was not read</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>100</code></td>
+          <td>tCO2e</td>
+          <td><span class="small">not stated</span></td>
+          <td>cited: equinix-2025; the file was not read<br><span class="small">Rounding precision of the Equinix Data Summary</span></td>
+          <td><a href="sources.html">equinix-2025</a></td>
+          <td>not verifiable</td>
+          <td>the cited page prints no figure for the rounding precision; the 100 tCO2e is inferred from values that are all multiples of 100, so no printed line carries it</td>
+        </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>What does not match</h2>
+      <ul>
+        <li><strong>Not verifiable</strong> — <code>0.13</code> kWh: the bibliography records that the publisher asks for a free account or a sign-in before it serves the report, and the public page shows the summary only, so page 11 was not read</li>
+        <li><strong>Not verifiable</strong> — <code>100</code> tCO2e: the cited page prints no figure for the rounding precision; the 100 tCO2e is inferred from values that are all multiples of 100, so no printed line carries it</li>
+      </ul>
+      <p class="small">The chapter is not edited to make these rows agree. A figure that differs stays in the corpus with the correction recorded here, so a reader can see both the claim and the evidence, and the next release can carry the change with its own note.</p>
+    </section>
+
+    <section>
+      <h2>How the check works</h2>
+      <p>The ledger is <code>corpus/reference/bibliography.md</code>. It holds one row per quantity, and <code>tools/check_numbers.py</code> refuses to pass when a quantity of the chapter has no row, when a row quotes a sentence the chapter does not contain, when a row names a card whose SHA-256 is not the file recorded in the ledger, when a <code>matches</code> row disagrees with its source value or with its own formula, or when a cell read from the workbook disagrees with the row. The page above is generated from the ledger, and <code>--check</code> fails when the committed page and the ledger drift apart.</p>
+      <p class="small">A row marked <em>not verifiable</em> is not a failure of the source: it is a number no source can settle, and the row says which one and why.</p>
+    </section>
+
+    <footer>
+      <p>Version 0.6 · 4 December 2026 · <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/LICENSE">All rights reserved</a>.</p>
+      <p><a href="data.html">Data</a> · <a href="cite.html">Cite</a> · <a href="verification.html">Verification register</a> · <a href="method.html">Method</a></p>
+    </footer>
+  </main>
+</body>
+</html>
