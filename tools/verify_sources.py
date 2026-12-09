@@ -60,6 +60,22 @@ def count_pdf_pages(data):
     return len(pages) if pages else None
 
 
+def front_matter_value(fm_text, name, quoted=r'[^"]*', bare=r'\S+'):
+    """Return the value of `name:` from the front matter, or None.
+
+    Reads `name: value` and `name: "value"` alike, with or without a space
+    after the colon. The pattern is anchored to the start of a line, so `url`
+    never matches the `file_url` line. `quoted` is the pattern inside the
+    quotes, `bare` the pattern of an unquoted value.
+    """
+    pattern = r'^%s\s*:\s*"(%s)"|^%s\s*:\s*(%s)' % (
+        re.escape(name), quoted, re.escape(name), bare)
+    m = re.search(pattern, fm_text, re.MULTILINE)
+    if not m:
+        return None
+    return m.group(1) if m.group(1) is not None else m.group(2)
+
+
 def parse_front_matter(filepath):
     """Parse YAML front matter from .md file.
 
@@ -78,37 +94,28 @@ def parse_front_matter(filepath):
     fm_text = mm.group(1)
     fields = {}
 
-    # title: quoted or unquoted, with or without a space after the colon.
-    m = re.search(r'^title\s*:\s*"([^"]*)"', fm_text, re.MULTILINE)
-    if m:
-        fields["title"] = m.group(1)
-    else:
-        m = re.search(r'^title\s*:\s*(\S+)', fm_text, re.MULTILINE)
-        if m:
-            fields["title"] = m.group(1)
+    # title, url and file_url share one reader. A quoted value keeps its
+    # spaces; an unquoted URL stops at the first space. ITU download links carry
+    # "!!" in the query, so their cards quote them.
+    title = front_matter_value(fm_text, "title")
+    if title is not None:
+        fields["title"] = title
 
-    # url: quoted or unquoted, anchored to the line so that `file_url` is not
-    # read as `url`. Several cards quote their URL, and the old pattern dropped
-    # a quoted value with a space after the colon, which reported `no-url`.
-    m = re.search(r'^url\s*:\s*"(https?[^"]*)"', fm_text, re.MULTILINE)
-    if m:
-        fields["url"] = m.group(1)
-    else:
-        m = re.search(r'^url\s*:\s*(https?\S+)', fm_text, re.MULTILINE)
-        if m:
-            fields["url"] = m.group(1)
+    url = front_matter_value(fm_text, "url", quoted=r'https?[^"]*', bare=r'https?\S+')
+    if url is not None:
+        fields["url"] = url
 
-    # file_url: quoted or unquoted, with or without a space after the colon.
-    # ITU download links carry "!!" in the query, so their cards quote them.
-    m = re.search(r'^file_url\s*:\s*"?(https?[^\s"]+)"?', fm_text, re.MULTILINE)
-    if m:
-        fields["file_url"] = m.group(1)
+    file_url = front_matter_value(fm_text, "file_url", quoted=r'https?[^\s"]+',
+                                  bare=r'https?[^\s"]+')
+    if file_url is not None:
+        fields["file_url"] = file_url
 
     # file_status: a marker the card sets when the publisher serves no public
     # document, so no download is attempted and no hash is compared.
-    m = re.search(r'file_status\s*:\s*"?([a-z-]+)"?', fm_text)
-    if m:
-        fields["file_status"] = m.group(1)
+    file_status = front_matter_value(fm_text, "file_status", quoted=r'[a-z-]+',
+                                     bare=r'[a-z-]+')
+    if file_status is not None:
+        fields["file_status"] = file_status
 
     # bytes: unquoted integer
     m = re.search(r'bytes\s*:\s*(\d+)', fm_text)
