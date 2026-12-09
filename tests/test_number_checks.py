@@ -29,6 +29,7 @@ COMMITTED = [
     ("docs/numbers/esrs-e1-1.json", "docs/numbers-e1-1.html"),
     ("docs/numbers/data-centres.json", "docs/numbers-data-centres.html"),
     ("docs/numbers/renewables.json", "docs/numbers-renewables.html"),
+    ("docs/numbers/company-data-cards.json", "docs/numbers-company-cards.html"),
 ]
 
 # A chapter with one source value, from which a second number is derived.

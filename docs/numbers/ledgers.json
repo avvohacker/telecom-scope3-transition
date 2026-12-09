@@ -26,6 +26,11 @@
       "chapter": "corpus/24-data-centres-ai-demand.md",
       "ledger": "docs/numbers/data-centres.json",
       "page": "docs/numbers-data-centres.html"
+    },
+    {
+      "chapter": "corpus/reference/company-data-cards.md",
+      "ledger": "docs/numbers/company-data-cards.json",
+      "page": "docs/numbers-company-cards.html"
     }
   ]
 }

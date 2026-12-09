@@ -76,6 +76,9 @@ jobs:
       - name: Check the renewables numbers, autonomous and derived
         run: python3 tools/check_numbers.py --check --ledger docs/numbers/renewables.json --page docs/numbers-renewables.html
 
+      - name: Check every number of the company data cards
+        run: python3 tools/check_numbers.py --check --ledger docs/numbers/company-data-cards.json --page docs/numbers-company-cards.html
+
       - name: Check the coverage table against the ledger register
         run: python3 tools/check_numbers.py --check --coverage docs/numbers-coverage.html
 
