@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Number check · Emission factors · Scope 3 in Telecommunications</title>
+  <meta name="description" content="Each number of the emission-factors chapter, the value in the source document, the worksheet or page where it sits, and the card that holds the file.">
+  <link rel="canonical" href="https://avvohacker.github.io/telecom-scope3-transition/numbers.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Number check · Emission factors">
+  <meta property="og:url" content="https://avvohacker.github.io/telecom-scope3-transition/numbers.html">
+  <link rel="stylesheet" href="assets/style.css?v=20261204b">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Scope 3 in Telecommunications</a>
+    <nav>
+      <a href="findings.html">Findings</a>
+      <a href="verification.html">Verification</a>
+      <a href="estimates.html">Estimates</a>
+      <a href="method.html">Method</a>
+      <a href="corpus.html">Corpus</a>
+      <a href="sources.html">Sources</a>
+      <a href="data.html">Data</a>
+      <a href="gaps.html">Gaps</a>
+      <a href="search.html">Search</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="kicker">Numbers · Emission factors</p>
+    <h1>Every factor in the emission-factors chapter, against the source</h1>
+    <p class="lede">The register says a document exists and the file is the one described. This page says something else: for each number in <a href="corpus.html">S3-TEL-04, Emission factors: sources, matching and common errors</a>, the value the source states, the worksheet or page where it sits, the unit, and the card that holds the file. A number the source does not state is reported, not corrected in the chapter.</p>
+
+    <section>
+      <h2>Result for this chapter</h2>
+      <p>Checked on 2026-12-09 against the file held by card <code>desnz-2026</code>, SHA-256 <code>b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205</code>. 18 rows: 14 match the source, 3 differ, 1 cannot be verified. 8 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
+      <p class="small">The evidence file is a workbook of 40 worksheets, so the locator is a worksheet and a cell rather than a page number. The workbook is not republished here: it stays with the publisher, and the card records its hash.</p>
+    </section>
+
+    <section>
+      <h2>Rows</h2>
+      <div class="table-scroll">
+        <table class="company-table" id="numbers-table">
+          <thead>
+            <tr>
+              <th scope="col">In the corpus</th>
+              <th scope="col">Unit</th>
+              <th scope="col">In the source</th>
+              <th scope="col">Where</th>
+              <th scope="col">Card</th>
+              <th scope="col">Verdict</th>
+              <th scope="col">Note</th>
+            </tr>
+          </thead>
+          <tbody>
+        <tr data-verdict="matches">
+          <td><code>0.13096</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.13096</code></td>
+          <td>worksheet &#x27;UK electricity&#x27;, row 25 (cell E25)<br><span class="small">Electricity generated | Electricity: UK | kWh | 2026 | 0.13096 kg CO2e</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>The activity is &#x27;Electricity generated&#x27;, the country &#x27;Electricity: UK&#x27;, the reporting year 2026 and the unit kWh, so all four dimensions named in the chapter match.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.01299</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.01299</code></td>
+          <td>worksheet &#x27;Transmission and distribution&#x27;, row 22 (cell E22)<br><span class="small">T&amp;D- UK electricity | Electricity: UK | kWh | 2026 | 0.01299 kg CO2e</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Published as a separate T&amp;D factor for UK electricity, reporting year 2026.</td>
+        </tr>
+        <tr data-verdict="differs">
+          <td><code>0.14396</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><span class="small">not stated</span></td>
+          <td>no cell: the workbook publishes no consumed factor for 2026<br><span class="small">no such row</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>differs</td>
+          <td>No cell in the 40 worksheets holds 0.14396. The two published factors sum to 0.14395 (0.13096 + 0.01299), so the chapter&#x27;s last digit does not come from the source. The chapter calls the figure &#x27;the published consumed figure&#x27;; the 2026 workbook does not publish one, it publishes the two factors and leaves the sum to the reader.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.18231</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.18231</code></td>
+          <td>worksheet &#x27;Fuels&#x27;, row 42 (cell D42)<br><span class="small">Natural gas | kWh (Gross CV) | 0.18231 kg CO2e</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>The row is the gross calorific value, as the chapter says; the net CV factor in row 41 is 0.20199.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>2.58354</code></td>
+          <td>kgCO2e per litre</td>
+          <td><code>2.58354</code></td>
+          <td>worksheet &#x27;Fuels&#x27;, row 72 (cell D72)<br><span class="small">Diesel (average biofuel blend) | litres | 2.58354 kg CO2e</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>The mineral blend, the other diesel row, is 2.66155.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.17265</code></td>
+          <td>kgCO2e per vehicle-kilometre</td>
+          <td><code>0.17265</code></td>
+          <td>worksheet &#x27;Passenger vehicles&#x27;, row 54 (cell D54)<br><span class="small">Average car | km | 0.17265 kg CO2e (diesel block, column D)</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Column D of that block is diesel, so the word diesel is needed and correct: the petrol average car, in column H of the same row, is 0.16152.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.03682</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.03682</code></td>
+          <td>worksheet &#x27;WTT- UK electricity&#x27;, row 19 (cell E19)<br><span class="small">WTT- UK electricity (generation) | Electricity: UK | kWh | 2026 | 0.03682 kg CO2e</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>The chapter files this factor under Category 3, which is where the source puts upstream generation: the worksheet states it is not a Scope 2 factor.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.61101</code></td>
+          <td>kgCO2e per litre</td>
+          <td><code>0.61101</code></td>
+          <td>worksheet &#x27;WTT- fuels&#x27;, row 71 (cell D71)<br><span class="small">Diesel (average biofuel blend) | litres | 0.61101 kg CO2e</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Well-to-tank factor for the same fuel as ef-05, per litre.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>0.13</code></td>
+          <td>kgCO2e per kWh</td>
+          <td><code>0.13096</code></td>
+          <td>worksheet &#x27;UK electricity&#x27;, row 25 (cell E25), rounded<br><span class="small">Electricity generated | Electricity: UK | kWh | 2026 | 0.13096 kg CO2e</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Rounded form of ef-01 to two decimals; the chapter uses it only to show how the unit changes, not as a factor to apply.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>130</code></td>
+          <td>kgCO2e per MWh</td>
+          <td><span class="small">0.13 * 1000</span></td>
+          <td>arithmetic on ef-09<br><span class="small"></span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>One MWh is 1,000 kWh, so the factor per MWh is a thousand times the factor per kWh.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>130</code></td>
+          <td>tCO2e per GWh</td>
+          <td><span class="small">0.13 * 1000000 / 1000</span></td>
+          <td>arithmetic on ef-09<br><span class="small"></span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>One GWh is one million kWh; 0.13 kg each gives 130,000 kg, which is 130 tonnes.</td>
+        </tr>
+        <tr data-verdict="not verifiable">
+          <td><code>1200000</code></td>
+          <td>kWh</td>
+          <td><span class="small">not stated</span></td>
+          <td>none<br><span class="small"></span></td>
+          <td><span class="small">no card</span></td>
+          <td>not verifiable</td>
+          <td>The chapter marks the example illustrative: 1,200,000 kWh is an input chosen for the example, not a figure taken from a source, so no card can confirm it. The defect is small and the chapter discloses it; a reader must not take the number as evidence of any site.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>157152</code></td>
+          <td>kgCO2e</td>
+          <td><span class="small">1200000 * 0.13096</span></td>
+          <td>arithmetic on ef-01 and ef-12<br><span class="small"></span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Exact, no rounding.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>157.2</code></td>
+          <td>tCO2e</td>
+          <td><span class="small">157152 / 1000</span></td>
+          <td>arithmetic on ef-13<br><span class="small"></span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>157.152 tonnes rounded to one decimal, as the chapter prints it.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>15588</code></td>
+          <td>kgCO2e</td>
+          <td><span class="small">1200000 * 0.01299</span></td>
+          <td>arithmetic on ef-02 and ef-12<br><span class="small"></span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>Exact, no rounding.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>15.6</code></td>
+          <td>tCO2e</td>
+          <td><span class="small">15588 / 1000</span></td>
+          <td>arithmetic on ef-15<br><span class="small"></span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>15.588 tonnes rounded to one decimal.</td>
+        </tr>
+        <tr data-verdict="differs">
+          <td><code>172752</code></td>
+          <td>kgCO2e</td>
+          <td><span class="small">1200000 * 0.14396</span></td>
+          <td>arithmetic on ef-03 and ef-12<br><span class="small"></span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>differs</td>
+          <td>The multiplication is right for 0.14396, but that factor is not in the source. The published factors give 1,200,000 x 0.14395 = 172,740, which is exactly the sum of the two lines above (157,152 + 15,588). The 12 kg gap is the false &#x27;rounding aside&#x27; of the chapter: it comes from the wrong last digit in ef-03, not from rounding.</td>
+        </tr>
+        <tr data-verdict="differs">
+          <td><code>172.8</code></td>
+          <td>tCO2e</td>
+          <td><span class="small">172752 / 1000</span></td>
+          <td>arithmetic on ef-17<br><span class="small"></span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>differs</td>
+          <td>Correct rounding of 172,752, but that total carries the error of ef-17. With the source factors the figure is 172,740 kgCO2e, which is 172.7 tCO2e, not 172.8.</td>
+        </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>What does not match</h2>
+      <ul>
+        <li><strong>Differs</strong> — <code>0.14396</code> kgCO2e per kWh: No cell in the 40 worksheets holds 0.14396. The two published factors sum to 0.14395 (0.13096 + 0.01299), so the chapter&#x27;s last digit does not come from the source. The chapter calls the figure &#x27;the published consumed figure&#x27;; the 2026 workbook does not publish one, it publishes the two factors and leaves the sum to the reader.</li>
+        <li><strong>Not verifiable</strong> — <code>1200000</code> kWh: The chapter marks the example illustrative: 1,200,000 kWh is an input chosen for the example, not a figure taken from a source, so no card can confirm it. The defect is small and the chapter discloses it; a reader must not take the number as evidence of any site.</li>
+        <li><strong>Differs</strong> — <code>172752</code> kgCO2e: The multiplication is right for 0.14396, but that factor is not in the source. The published factors give 1,200,000 x 0.14395 = 172,740, which is exactly the sum of the two lines above (157,152 + 15,588). The 12 kg gap is the false &#x27;rounding aside&#x27; of the chapter: it comes from the wrong last digit in ef-03, not from rounding.</li>
+        <li><strong>Differs</strong> — <code>172.8</code> tCO2e: Correct rounding of 172,752, but that total carries the error of ef-17. With the source factors the figure is 172,740 kgCO2e, which is 172.7 tCO2e, not 172.8.</li>
+      </ul>
+      <p class="small">The chapter is not edited to make these rows agree. A figure that differs stays in the corpus with the correction recorded here, so a reader can see both the claim and the evidence, and the next release can carry the change with its own note.</p>
+    </section>
+
+    <section>
+      <h2>How the check works</h2>
+      <p>The ledger is <code>corpus/04-emission-factors.md</code>. It holds one row per quantity, and <code>tools/check_numbers.py</code> refuses to pass when a quantity of the chapter has no row, when a row quotes a sentence the chapter does not contain, when a row names a card whose SHA-256 is not the file recorded in the ledger, when a <code>matches</code> row disagrees with its source value or with its own formula, or when a cell read from the workbook disagrees with the row. The page above is generated from the ledger, and <code>--check</code> fails when the committed page and the ledger drift apart.</p>
+      <p class="small">A row marked <em>not verifiable</em> is not a failure of the source: it is a number no source can settle, and the row says which one and why.</p>
+    </section>
+
+    <footer>
+      <p>Version 0.6 · 4 December 2026 · <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/LICENSE">All rights reserved</a>.</p>
+      <p><a href="data.html">Data</a> · <a href="cite.html">Cite</a> · <a href="verification.html">Verification register</a> · <a href="method.html">Method</a></p>
+    </footer>
+  </main>
+</body>
+</html>

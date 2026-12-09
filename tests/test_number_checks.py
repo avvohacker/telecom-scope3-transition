@@ -1,0 +1,227 @@
+#!/usr/bin/env python3
+"""Guard the number check that joins a chapter to the files its cards hold.
+
+The tool must refuse a ledger that leaves a quantity unchecked, that quotes a
+sentence the chapter does not contain, that records a value different from the
+source, or that names a card whose hash is not the evidence file. These tests
+are offline: the one workbook they read is built in a temporary directory.
+"""
+
+import json
+import os
+import sys
+import tempfile
+import unittest
+import zipfile
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import check_numbers
+
+CHINESE = None  # no non-English text is used in these tests
+SHA = "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205"
+
+CHAPTER = (
+    "The UK set gives grid electricity generated 0.13096 kgCO2e per kWh\n"
+    "and an average diesel car 0.17265 kgCO2e per vehicle-kilometre.\n"
+)
+
+LEDGER = {
+    "schema_version": "1.0",
+    "chapter": "corpus/04-emission-factors.md",
+    "checked_on": "2026-12-09",
+    "source_file": "evidence.xlsx",
+    "source_file_sha256": SHA,
+    "rows": [
+        {
+            "id": "r1",
+            "kind": "source",
+            "corpus_text": "grid electricity generated 0.13096 kgCO2e per kWh",
+            "corpus_value": "0.13096",
+            "unit": "kgCO2e per kWh",
+            "card": "card-a",
+            "file": "evidence.xlsx",
+            "sheet": "UK electricity",
+            "cell": "E25",
+            "page": "worksheet 'UK electricity', cell E25",
+            "source_value": "0.13096",
+            "verdict": "matches",
+        },
+        {
+            "id": "r2",
+            "kind": "source",
+            "corpus_text": "an average diesel car 0.17265 kgCO2e per vehicle-kilometre",
+            "corpus_value": "0.17265",
+            "unit": "kgCO2e per vehicle-kilometre",
+            "card": "card-a",
+            "page": "worksheet 'Passenger vehicles', cell D54",
+            "source_value": "0.17265",
+            "verdict": "matches",
+        },
+    ],
+}
+
+
+def copy_ledger():
+    return json.loads(json.dumps(LEDGER))
+
+
+def workbook_bytes(cell_value="0.13095999999999999"):
+    """Build the smallest .xlsx the cell reader accepts, with one sheet and one cell."""
+    workbook = (
+        '<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"'
+        ' xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">'
+        '<sheets><sheet name="UK electricity" sheetId="1" r:id="rId1"/></sheets></workbook>'
+    )
+    rels = (
+        '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+        '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet"'
+        ' Target="worksheets/sheet1.xml"/></Relationships>'
+    )
+    sheet = (
+        '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData>'
+        '<row r="25"><c r="A25" t="inlineStr"><is><t>Electricity generated</t></is></c>'
+        '<c r="E25"><v>' + cell_value + '</v></c></row></sheetData></worksheet>'
+    )
+    shared = '<sst xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"/>'
+    buffer = tempfile.SpooledTemporaryFile()
+    with zipfile.ZipFile(buffer, "w") as archive:
+        archive.writestr("xl/workbook.xml", workbook)
+        archive.writestr("xl/_rels/workbook.xml.rels", rels)
+        archive.writestr("xl/sharedStrings.xml", shared)
+        archive.writestr("xl/worksheets/sheet1.xml", sheet)
+    buffer.seek(0)
+    return buffer.read()
+
+
+class RuleTest(unittest.TestCase):
+    def problems(self, ledger=None, chapter=CHAPTER, digests=None, root=None):
+        return check_numbers.validate(ledger or copy_ledger(), chapter,
+                                      digests if digests is not None else {"card-a": SHA}, root)
+
+    def test_a_consistent_ledger_passes(self):
+        self.assertEqual(self.problems(), [], "the fixture ledger must pass")
+
+    def test_unchecked_quantity_fails(self):
+        chapter = CHAPTER + "diesel is 2.58354 kgCO2e per litre.\n"
+        problems = self.problems(chapter=chapter)
+        self.assertEqual(len(problems), 1, "a quantity with no row must fail")
+        self.assertIn("2.58354", problems[0])
+
+    def test_row_must_quote_the_chapter(self):
+        ledger = copy_ledger()
+        ledger["rows"][0]["corpus_text"] = "a sentence the chapter does not contain"
+        problems = self.problems(ledger)
+        self.assertTrue(any("not in the chapter" in problem for problem in problems),
+                        "a row that invents its sentence must fail")
+
+    def test_matches_row_must_agree_with_the_source(self):
+        ledger = copy_ledger()
+        ledger["rows"][0]["source_value"] = "0.13095"
+        problems = self.problems(ledger)
+        self.assertTrue(any("does not match source value" in problem for problem in problems),
+                        "a matches row with another value must fail")
+
+    def test_arithmetic_formula_is_evaluated(self):
+        ledger = copy_ledger()
+        ledger["rows"].append({
+            "id": "r3", "kind": "arithmetic", "corpus_text": "an average diesel car 0.17265",
+            "corpus_value": "17265", "unit": "kgCO2e", "card": "card-a",
+            "formula": "10000 * 0.17265", "page": "arithmetic", "verdict": "matches",
+        })
+        problems = self.problems(ledger, chapter=CHAPTER + "")
+        self.assertTrue(any("gives" in problem for problem in problems),
+                        "a formula that does not produce the number must fail")
+
+    def test_differs_row_needs_a_note(self):
+        ledger = copy_ledger()
+        ledger["rows"][1]["verdict"] = "differs"
+        problems = self.problems(ledger)
+        self.assertTrue(any("must say what the source states" in problem for problem in problems),
+                        "a differs row without a note must fail")
+
+    def test_not_verifiable_row_needs_a_reason(self):
+        ledger = copy_ledger()
+        ledger["rows"][1]["verdict"] = "not verifiable"
+        ledger["rows"][1]["card"] = None
+        problems = self.problems(ledger)
+        self.assertTrue(any("must say why" in problem for problem in problems),
+                        "a not verifiable row without a reason must fail")
+
+    def test_card_digest_must_match_the_evidence_file(self):
+        problems = self.problems(digests={"card-a": "a" * 64})
+        self.assertTrue(any("declares" in problem for problem in problems),
+                        "a card with another hash must fail")
+
+    def test_row_needs_a_card(self):
+        ledger = copy_ledger()
+        ledger["rows"][1]["card"] = None
+        problems = self.problems(ledger)
+        self.assertTrue(any("needs a card" in problem for problem in problems),
+                        "a source row with no card must fail")
+
+    def test_duplicate_ids_fail(self):
+        ledger = copy_ledger()
+        ledger["rows"][1]["id"] = "r1"
+        problems = self.problems(ledger)
+        self.assertTrue(any("duplicate id" in problem for problem in problems),
+                        "two rows with the same id must fail")
+
+
+class CellTest(unittest.TestCase):
+    def test_cell_is_read_from_the_workbook(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with open(os.path.join(tmp, "evidence.xlsx"), "wb") as handle:
+                handle.write(workbook_bytes())
+            problems = check_numbers.validate(copy_ledger(), CHAPTER, {"card-a": SHA}, tmp)
+        self.assertEqual(problems, [], "the stored 0.13095999999999999 must equal the printed 0.13096")
+
+    def test_another_value_in_the_cell_fails(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with open(os.path.join(tmp, "evidence.xlsx"), "wb") as handle:
+                handle.write(workbook_bytes("0.14000"))
+            problems = check_numbers.validate(copy_ledger(), CHAPTER, {"card-a": SHA}, tmp)
+        self.assertTrue(any("holds" in problem for problem in problems),
+                        "a cell holding another value must fail")
+
+    def test_printed_precision_comparison(self):
+        self.assertTrue(check_numbers.same_at_printed_precision("1.299E-2", "0.01299"))
+        self.assertFalse(check_numbers.same_at_printed_precision("0.01298", "0.01299"))
+        self.assertEqual(check_numbers.decimals_of("0.13096"), 5)
+
+
+class ScanTest(unittest.TestCase):
+    def test_quantities_are_found_with_their_units(self):
+        tokens = check_numbers.scan_tokens(CHAPTER)
+        self.assertEqual(tokens[("0.13096", "kgco2e per kwh")], 1)
+        self.assertEqual(tokens[("0.17265", "kgco2e per vehicle-kilometre")], 1)
+
+    def test_years_and_section_numbers_are_not_quantities(self):
+        self.assertEqual(check_numbers.scan_tokens("DESNZ 2026, §7.4, AR5 and AR6."), {})
+
+    def test_compact_and_long_units_share_one_key(self):
+        short = check_numbers.scan_tokens("0.13 kgCO2e/kWh")
+        long_form = check_numbers.scan_tokens("0.13 kgCO2e per kWh")
+        self.assertEqual(short, long_form)
+
+
+class RepositoryTest(unittest.TestCase):
+    def test_the_committed_ledger_passes(self):
+        ledger = check_numbers.load_json(os.path.join(ROOT, check_numbers.DEFAULT_LEDGER))
+        with open(os.path.join(ROOT, ledger["chapter"]), "r", encoding="utf-8") as handle:
+            chapter = handle.read()
+        problems = check_numbers.validate(ledger, chapter,
+                                          check_numbers.load_card_digests(ROOT), ROOT)
+        self.assertEqual(problems, [], "the ledger of the repository must be consistent")
+
+    def test_the_page_is_generated_from_the_ledger(self):
+        ledger = check_numbers.load_json(os.path.join(ROOT, check_numbers.DEFAULT_LEDGER))
+        with open(os.path.join(ROOT, check_numbers.DEFAULT_PAGE), "r", encoding="utf-8") as handle:
+            page = handle.read()
+        self.assertEqual(page, check_numbers.render(ledger),
+                         "docs/numbers.html is stale: run python3 tools/check_numbers.py")
+
+
+if __name__ == "__main__":
+    unittest.main()
