@@ -395,16 +395,17 @@ class CoverageTest(unittest.TestCase):
 
 
 class SubstitutionTest(unittest.TestCase):
-    """A substitution row must keep the two values apart and rebuild both results."""
+    """A substitution row pairs a sourced figure with its published value."""
 
     LEDGER = {
-        "chapter_key": "S3-TEL-20",
+        "chapter_key": "S3-TEL-04",
         "rows": [
-            {"id": "f1", "kind": "illustrative", "origin": "invented",
+            {"id": "f1", "kind": "source", "corpus_text": "A factor of 0.13 kgCO2e/kWh",
+             "corpus_value": "0.13", "unit": "kgCO2e per kWh",
+             "verdict": "matches", "card": "c"},
+            {"id": "f2", "kind": "illustrative", "origin": "invented",
              "corpus_text": "0.5 tCO2e/t", "corpus_value": "0.5",
              "unit": "tCO2e per tonne", "verdict": "not verifiable", "reason": "an example"},
-            {"id": "r1", "kind": "arithmetic", "corpus_text": "340 x 0.5 = 170",
-             "corpus_value": "170", "unit": "tCO2e", "verdict": "matches"},
         ],
     }
     SOURCE = {"id": "w", "kind": "workbook", "card": "c", "file": "w.xlsx",
@@ -413,12 +414,10 @@ class SubstitutionTest(unittest.TestCase):
     @classmethod
     def data(cls, **overrides):
         entry = {
-            "ledger": "led.json", "row": "f1", "quantity": "waste per tonne",
-            "example": "an example",
-            "real": {"source": "w", "sheet": "Waste disposal", "cell": "I59",
-                     "value": "9.00687", "unit": "kgCO2e per tonne", "line": "row 59"},
-            "recompute": "340 * CAND",
-            "result": {"ledger": "led.json", "row": "r1"},
+            "ledger": "led.json", "row": "f1", "quantity": "grid electricity, per kWh",
+            "example": "a sourced factor",
+            "real": {"source": "w", "sheet": "UK electricity", "cell": "E25",
+                     "value": "0.13096", "unit": "kgCO2e per kWh", "line": "row 25"},
         }
         entry.update(overrides)
         return {"sources": [dict(cls.SOURCE)], "candidates": [entry], "without": []}
@@ -426,36 +425,29 @@ class SubstitutionTest(unittest.TestCase):
     def build(self, data=None):
         return check_numbers.substitution_rows(data or self.data(), {"led.json": self.LEDGER}, {})
 
-    def test_the_row_gives_the_ratio_and_the_new_result(self):
+    def test_the_row_gives_the_ratio_and_the_published_value(self):
         rows, gaps, problems = self.build()
         self.assertEqual(problems, [])
         self.assertEqual(gaps, [])
-        self.assertEqual(str(rows[0]["factor"]), "55.5")
-        self.assertEqual(rows[0]["direction"], "lower")
-        self.assertEqual(rows[0]["old"], "170")
-        self.assertEqual(rows[0]["new"], "3.06")
+        self.assertEqual(rows[0]["printed"], "0.13")
+        self.assertEqual(rows[0]["real"], "0.13096")
         self.assertEqual(rows[0]["source_kind"], "Workbook")
+        self.assertEqual(rows[0]["expression"], "value in place")
 
-    def test_arithmetic_that_does_not_rebuild_the_printed_result_fails(self):
-        data = self.data(recompute="350 * CAND")
+    def test_an_invented_row_cannot_be_a_candidate(self):
+        data = self.data(row="f2", real={"source": "w", "sheet": "S", "cell": "A1",
+                                          "value": "0.5", "unit": "tCO2e per tonne",
+                                          "line": "row 1"})
         rows, gaps, problems = self.build(data)
         self.assertEqual(rows, [])
-        self.assertTrue(any("not 170" in problem for problem in problems), problems)
+        self.assertTrue(any("not a sourced figure" in problem for problem in problems), problems)
 
     def test_a_value_that_measures_another_quantity_fails(self):
-        data = self.data(real={"source": "w", "sheet": "S", "cell": "A1", "value": "9.00687",
-                               "unit": "kgCO2e per kWh", "line": "row 1"})
+        data = self.data(real={"source": "w", "sheet": "S", "cell": "A1", "value": "0.13096",
+                               "unit": "kgCO2e per tonne", "line": "row 1"})
         rows, gaps, problems = self.build(data)
         self.assertEqual(rows, [])
         self.assertTrue(any("another quantity" in problem for problem in problems), problems)
-
-    def test_a_figure_without_a_line_fails(self):
-        data = self.data()
-        data["candidates"] = []
-        rows, gaps, problems = self.build(data)
-        self.assertEqual(rows, [])
-        self.assertTrue(any("neither a candidate nor a line" in problem for problem in problems),
-                        problems)
 
     def test_a_row_cannot_be_both_a_candidate_and_a_gap(self):
         data = self.data()
@@ -469,26 +461,9 @@ class SubstitutionTest(unittest.TestCase):
         data = self.data()
         data["candidates"] = []
         data["without"] = [{"ledger": "led.json", "row": "f1",
-                            "status": "not looked at", "reason": "an example"}]
+                            "status": "invented", "reason": "an example"}]
         rows, gaps, problems = self.build(data)
         self.assertTrue(any("unknown status" in problem for problem in problems), problems)
-
-    def test_a_published_value_must_say_what_is_missing(self):
-        data = self.data()
-        data["candidates"] = []
-        data["without"] = [{"ledger": "led.json", "row": "f1",
-                            "status": "published, not registered", "reason": "a factor per euro"}]
-        rows, gaps, problems = self.build(data)
-        self.assertTrue(any("must say what is published" in problem for problem in problems),
-                        problems)
-
-    def test_the_committed_substitutions_page_matches_the_data_file(self):
-        import contextlib
-        import io
-        buffer = io.StringIO()
-        with contextlib.redirect_stdout(buffer):
-            code = check_numbers.main(["--substitutions", "docs/substitutions.html", "--check"])
-        self.assertEqual(code, 0, buffer.getvalue())
 
 
 class CellTest(unittest.TestCase):

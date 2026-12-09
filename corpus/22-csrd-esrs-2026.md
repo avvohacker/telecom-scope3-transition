@@ -158,25 +158,11 @@ A company that reports for FY2025 or FY2026 is not automatically applying the 20
 9. **Estimate the gap and label it.** Use the method hierarchy, record the source and assumptions, and explain why direct data were not available. Do not leave a significant category blank.
 10. **Build the assurance file during the year.** Keep the boundary memo, the calculation workbook, the supplier log, the self-declaration register, the target arithmetic and the restatement log together.
 
-## Worked example: reading E1-6 and E1-8 together
+## Reading E1-6 and E1-8 together
 
-The numbers below are illustrative. They show how the two datapoints connect; they are not a benchmark or a company inventory.
+E1-8 reports the gross inventory for the reporting year: Scope 1, Scope 2 on both bases, and each significant Scope 3 category, with a total for the significant categories. E1-6 states the target, its base year, the Scope 2 basis it uses, the share of the inventory it covers and the method. The two are consistent only if the boundary and the Scope 2 basis match.
 
-| E1-8 line | Illustrative value (tCO2e) | Note |
-|---|---:|---|
-| Scope 1 | 90,000 | Fleet, backup generation and refrigerant leakage |
-| Scope 2, location-based | 310,000 | Grid average for networks and owned data centres |
-| Scope 2, market-based | 240,000 | PPAs and certificates; the difference is not a location-based reduction |
-| Scope 3 Category 1 | 1,050,000 | Includes 80,000 for purchased cloud and data-centre services |
-| Scope 3 Category 2 | 260,000 | Network and data-centre capital goods |
-| Scope 3 Category 3 | 55,000 | Fuel- and energy-related activities |
-| Scope 3 Category 11 | 180,000 | Devices and customer premises equipment |
-| Scope 3 Category 15 | 20,000 | Investments |
-| Total Scope 3, significant categories | 1,565,000 | Arithmetic on the rows above; not a target |
-
-An E1-6 target might say: “Reduce absolute Scope 1 and 2 emissions by 50% by 2030 from a 2024 base year, and absolute Scope 3 emissions by 30% by 2030 from the same base year, covering Categories 1, 2, 3, 11 and 15.” The target disclosure would then state the base-year values, the Scope 2 basis, the share of the inventory covered and the method used. The E1-8 table would show the gross inventory for the reporting year. The two tables are consistent only if the boundary and the Scope 2 basis match.
-
-The example also shows why a market-based reduction cannot be used as the whole story. The market-based Scope 2 figure is 70,000 tCO2e lower than the location-based figure, but that difference is an accounting effect of the contractual instruments. The location-based line still reports 310,000 tCO2e. A target that uses the market-based figure must say so, and the inventory still shows both.
+The market-based Scope 2 figure differs from the location-based figure by an accounting effect of the contractual instruments, not by a physical reduction. A target that uses the market-based figure must say so, and the inventory still shows both bases.
 
 ## Common errors
 

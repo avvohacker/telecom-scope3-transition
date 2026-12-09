@@ -30,12 +30,12 @@
 
   <main>
     <p class="kicker">Numbers - Category 3</p>
-    <h1>Every number of the Category 3 chapter, with its locator</h1>
-    <p class="lede">Three factors come from the DESNZ 2026 workbook and are named by worksheet and cell. The electricity and diesel volumes are invented for the worked example, and the four results are rebuilt from them by formula, so a changed input breaks the check.</p>
+    <h1>Every sourced number of the Category 3 chapter</h1>
+    <p class="lede">Three factors come from the DESNZ 2026 workbook and are named by worksheet and cell. The illustrative volumes and their results have been removed; the factors remain for the reporting year&#x27;s metered activity.</p>
 
     <section>
       <h2>Result for this chapter</h2>
-      <p>Checked on 2026-12-09 against the DESNZ 2026 conversion factors, held by card <code>desnz-2026</code>. 10 rows: 8 match the source, 0 differ, 2 cannot be verified. 3 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
+      <p>Checked on 2026-12-09 against the DESNZ 2026 conversion factors, held by card <code>desnz-2026</code>. 3 rows: 3 match the source, 0 differ, 0 cannot be verified. 3 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
       <p class="small">A factor that sits in a cell is located by worksheet and cell, which is more exact than a page line; the three factors are read out of the workbook by the tool at check time. The invented inputs carry no locator, and the page says so.</p>
     </section>
 
@@ -82,69 +82,6 @@
           <td>matches</td>
           <td></td>
         </tr>
-        <tr data-verdict="not verifiable">
-          <td><code>1000000</code></td>
-          <td>kWh</td>
-          <td><span class="small">not stated</span></td>
-          <td>no source: an illustrative input<br><span class="small">Site electricity consumption, worked example</span></td>
-          <td><span class="small">no card</span></td>
-          <td>not verifiable</td>
-          <td>an illustrative input: the chapter says the activity quantities are illustrative, so no source holds them</td>
-        </tr>
-        <tr data-verdict="not verifiable">
-          <td><code>20000</code></td>
-          <td>litres</td>
-          <td><span class="small">not stated</span></td>
-          <td>no source: an illustrative input<br><span class="small">Diesel consumption in backup generators, worked example</span></td>
-          <td><span class="small">no card</span></td>
-          <td>not verifiable</td>
-          <td>an illustrative input: the chapter says the activity quantities are illustrative, so no source holds them</td>
-        </tr>
-        <tr data-verdict="matches">
-          <td><code>36820</code></td>
-          <td>kgCO2e</td>
-          <td><span class="small">{c3-04} * {c3-01}</span></td>
-          <td>arithmetic of the example<br><span class="small">Electricity WTT result</span></td>
-          <td><a href="sources.html">desnz-2026</a></td>
-          <td>matches</td>
-          <td></td>
-        </tr>
-        <tr data-verdict="matches">
-          <td><code>12990</code></td>
-          <td>kgCO2e</td>
-          <td><span class="small">{c3-04} * {c3-02}</span></td>
-          <td>arithmetic of the example<br><span class="small">Transmission and distribution loss result</span></td>
-          <td><a href="sources.html">desnz-2026</a></td>
-          <td>matches</td>
-          <td></td>
-        </tr>
-        <tr data-verdict="matches">
-          <td><code>12220.2</code></td>
-          <td>kgCO2e</td>
-          <td><span class="small">{c3-05} * {c3-03}</span></td>
-          <td>arithmetic of the example<br><span class="small">Diesel WTT result</span></td>
-          <td><a href="sources.html">desnz-2026</a></td>
-          <td>matches</td>
-          <td></td>
-        </tr>
-        <tr data-verdict="matches">
-          <td><code>62030.2</code></td>
-          <td>kgCO2e</td>
-          <td><span class="small">{c3-06} + {c3-07} + {c3-08}</span></td>
-          <td>arithmetic of the example<br><span class="small">Category 3 total in kilograms</span></td>
-          <td><a href="sources.html">desnz-2026</a></td>
-          <td>matches</td>
-          <td></td>
-        </tr>
-        <tr data-verdict="matches">
-          <td><code>62</code></td>
-          <td>tCO2e</td>
-          <td><span class="small">{c3-09} / 1000</span></td>
-          <td>arithmetic of the example<br><span class="small">Category 3 total in tonnes</span></td>
-          <td><a href="sources.html">desnz-2026</a></td>
-          <td>matches</td>
-          <td></td>
-        </tr>
           </tbody>
         </table>
       </div>
@@ -153,8 +90,7 @@
     <section>
       <h2>What does not match</h2>
       <ul>
-        <li><strong>Not verifiable</strong> — <code>1000000</code> kWh: an illustrative input: the chapter says the activity quantities are illustrative, so no source holds them</li>
-        <li><strong>Not verifiable</strong> — <code>20000</code> litres: an illustrative input: the chapter says the activity quantities are illustrative, so no source holds them</li>
+
       </ul>
       <p class="small">The chapter is not edited to make these rows agree. A figure that differs stays in the corpus with the correction recorded here, so a reader can see both the claim and the evidence, and the next release can carry the change with its own note.</p>
     </section>

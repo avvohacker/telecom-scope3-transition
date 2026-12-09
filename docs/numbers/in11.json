@@ -8,36 +8,12 @@
   "page": {
     "kicker": "Numbers - Category 15",
     "title": "Category 15: every number, autonomous or derived - Scope 3 in Telecommunications",
-    "heading": "Every number of the Category 15 chapter, with its locator",
-    "lede": "Two numbers, both from the joint-venture example: the investee's emissions are invented, and the operator's 12,000 tCO2e follows from them and from the stake.",
+    "heading": "No sourced number remains in the Category 15 chapter",
+    "lede": "The joint-venture worked example was built on an invented figure and has been removed. The chapter states the attribution factor in named quantities; no sourced unit-bearing quantity remains.",
     "context": "against the arithmetic of the worked example, which the chapter labels illustrative",
     "note": "The chapter prints no sourced figure: it says the numbers are invented to show the arithmetic. The 30% stake is carried in the formula, not in a row of its own."
   },
-  "rows": [
-    {
-      "id": "in-01",
-      "row_label": "Investee Scope 1+2 emissions, joint-venture example",
-      "kind": "illustrative",
-      "origin": "invented",
-      "corpus_text": "40,000 tCO2e",
-      "corpus_value": "40000",
-      "unit": "tCO2e",
-      "verdict": "not verifiable",
-      "reason": "an illustrative input: the chapter says the numbers are invented",
-      "page": "no source: an illustrative input"
-    },
-    {
-      "id": "in-02",
-      "row_label": "Financed emissions, joint-venture example",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "12,000 tCO2e",
-      "corpus_value": "12000",
-      "unit": "tCO2e",
-      "formula": "{in-01} * 30 / 100",
-      "verdict": "matches",
-      "page": "arithmetic of the example",
-      "note": "The 30% stake is carried in the formula."
-    }
-  ]
+  "rows": [],
+  "no_sourced_quantities": true,
+  "note_empty": "The chapter holds no sourced unit-bearing quantity after the removal of its invented worked example; the ledger is kept empty so the absence is visible, not silent."
 }

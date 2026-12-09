@@ -8,119 +8,12 @@
   "page": {
     "kicker": "Numbers - Category 1",
     "title": "Category 1: every number, autonomous or derived - Scope 3 in Telecommunications",
-    "heading": "Every number of the Category 1 chapter, with its locator",
-    "lede": "The chapter quotes one share from the GSMA report and works a two-line example. The router footprint, the service factor, the quantities and the spend are invented; the four results are rebuilt from them by formula.",
+    "heading": "No sourced number remains in the Category 1 chapter",
+    "lede": "The worked example was built entirely on invented figures and has been removed. The chapter states Category 1 in named quantities; no sourced unit-bearing quantity remains.",
     "context": "against the GSMA Mobile Net Zero 2026 report for the one share, and the arithmetic of the worked example for the rest",
     "note": "The 37% Category 1 share is a percentage, not a unit-bearing quantity, so it has no row; the scanner counts only figures with a unit. Every invented input is labelled I in the chapter, and every result is derived from the rows named in its formula."
   },
-  "rows": [
-    {
-      "id": "c1-01",
-      "row_label": "Router footprint, cradle-to-gate, worked example",
-      "kind": "illustrative",
-      "origin": "invented",
-      "corpus_text": "45 kgCO2e",
-      "corpus_value": "45",
-      "unit": "kgCO2e",
-      "verdict": "not verifiable",
-      "reason": "an illustrative input: the chapter says the numbers are invented to show the arithmetic",
-      "page": "no source: an illustrative input"
-    },
-    {
-      "id": "c1-02",
-      "row_label": "EEIO factor for outsourced field services",
-      "kind": "illustrative",
-      "origin": "invented",
-      "corpus_text": "0.18 kgCO2e",
-      "corpus_value": "0.18",
-      "unit": "kgCO2e per euro",
-      "verdict": "not verifiable",
-      "reason": "an illustrative input: the chapter calls the service factor a spend proxy and says the numbers are invented",
-      "page": "no source: an illustrative input"
-    },
-    {
-      "id": "c1-03",
-      "row_label": "Routers bought for resale",
-      "kind": "illustrative",
-      "origin": "invented",
-      "corpus_text": "100,000 routers",
-      "corpus_value": "100000",
-      "unit": "routers",
-      "verdict": "not verifiable",
-      "reason": "an illustrative input: the chapter says the numbers are invented to show the arithmetic",
-      "page": "no source: an illustrative input"
-    },
-    {
-      "id": "c1-04",
-      "row_label": "Spend on outsourced field services",
-      "kind": "illustrative",
-      "origin": "invented",
-      "corpus_text": "20,000,000 x 0.18",
-      "corpus_value": "20000000",
-      "unit": "EUR",
-      "verdict": "not verifiable",
-      "reason": "an illustrative input: the chapter says the numbers are invented to show the arithmetic",
-      "page": "no source: an illustrative input"
-    },
-    {
-      "id": "c1-05",
-      "row_label": "Router emissions",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "4,500,000 kgCO2e",
-      "corpus_value": "4500000",
-      "unit": "kgCO2e",
-      "formula": "{c1-03} * {c1-01}",
-      "verdict": "matches",
-      "page": "arithmetic of the example"
-    },
-    {
-      "id": "c1-06",
-      "row_label": "Router emissions in tonnes",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "4,500 tCO2e",
-      "corpus_value": "4500",
-      "unit": "tCO2e",
-      "formula": "{c1-05} / 1000",
-      "verdict": "matches",
-      "page": "arithmetic of the example"
-    },
-    {
-      "id": "c1-07",
-      "row_label": "Service emissions in kilograms",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "3,600,000 kgCO2e",
-      "corpus_value": "3600000",
-      "unit": "kgCO2e",
-      "formula": "{c1-04} * {c1-02}",
-      "verdict": "matches",
-      "page": "arithmetic of the example"
-    },
-    {
-      "id": "c1-08",
-      "row_label": "Service emissions in tonnes",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "3,600 tCO2e",
-      "corpus_value": "3600",
-      "unit": "tCO2e",
-      "formula": "{c1-07} / 1000",
-      "verdict": "matches",
-      "page": "arithmetic of the example"
-    },
-    {
-      "id": "c1-09",
-      "row_label": "Category 1 total of the example",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "8,100 tCO2e",
-      "corpus_value": "8100",
-      "unit": "tCO2e",
-      "formula": "{c1-06} + {c1-08}",
-      "verdict": "matches",
-      "page": "arithmetic of the example"
-    }
-  ]
+  "rows": [],
+  "no_sourced_quantities": true,
+  "note_empty": "The chapter holds no sourced unit-bearing quantity after the removal of its invented worked example; the ledger is kept empty so the absence is visible, not silent."
 }

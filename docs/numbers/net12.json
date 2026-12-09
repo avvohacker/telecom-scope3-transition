@@ -8,8 +8,8 @@
   "page": {
     "kicker": "Numbers - Network efficiency",
     "title": "Network energy efficiency: every number, autonomous or derived - Scope 3 in Telecommunications",
-    "heading": "Every number of the network-efficiency chapter, with its locator",
-    "lede": "One figure is read on a page: the 300 TWh that operators consumed in 2024. The rest is the worked example, invented on purpose, and its two results are rebuilt from the inputs.",
+    "heading": "Every sourced number of the network-efficiency chapter",
+    "lede": "The figures read on a page remain, including the 300 TWh consumed in 2024 and the benchmark intensity cited from the excerpt. The worked example built on invented volumes has been removed.",
     "context": "against page 5 of the GSMA Mobile Net Zero 2026 report, held by card <code>gsma-mnz-2026</code>",
     "note": "The 0.13 kWh per GB appears twice: once as a GSMA Intelligence benchmark, which has no readable copy in this workspace, and once as the result of the worked example, which the tool rebuilds. The two rows keep the two claims apart, and the benchmark row stays unsourced."
   },
@@ -30,45 +30,6 @@
       "verdict": "matches",
       "page": "PDF page 5, Executive summary",
       "page_line": 56
-    },
-    {
-      "id": "c12-02",
-      "row_label": "Network electricity use, worked example",
-      "kind": "illustrative",
-      "origin": "invented",
-      "corpus_text": "260 GWh",
-      "corpus_value": "260",
-      "unit": "GWh",
-      "verdict": "not verifiable",
-      "reason": "an illustrative input: the chapter labels the worked example illustrative",
-      "page": "no source: an illustrative input"
-    },
-    {
-      "id": "c12-03",
-      "row_label": "Network electricity use in kilowatt-hours",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "260,000,000 kWh",
-      "corpus_value": "260000000",
-      "unit": "kWh",
-      "formula": "{c12-02} * 1000000",
-      "verdict": "matches",
-      "page": "arithmetic of the example",
-      "note": "One gigawatt-hour is one million kilowatt-hours."
-    },
-    {
-      "id": "c12-04",
-      "row_label": "Energy per gigabyte",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "0.13 kWh",
-      "corpus_value": "0.13",
-      "unit": "kWh",
-      "formula": "{c12-03} / 2000000000",
-      "verdict": "matches",
-      "page": "arithmetic of the example",
-      "note": "2,000 PB is 2,000,000,000 GB; the denominator is carried in the formula.",
-      "round": 2
     },
     {
       "id": "c12-05",

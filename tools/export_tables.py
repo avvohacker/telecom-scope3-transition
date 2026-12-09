@@ -2,8 +2,8 @@
 """Export the quantitative tables in the verification register and company cards.
 
 The verification source is corpus/reference/verification.md. Its export covers
-sections 3.1-3.8 and 4.1-4.4: verified figures, sector estimates, derived
-arithmetic, illustrative inputs and rules. The company source is
+sections 3.1-3.8 and 4.1-4.3: verified figures, sector estimates, derived
+arithmetic and rules. The company source is
 corpus/reference/company-data-cards.md; its eleven three-year tables become one
 normalised table with one row per company and year.
 
@@ -245,17 +245,6 @@ TABLES = {
     "4.3": {
         "table_id": "VER-4.3",
         "family": "verification",
-        "row_type": "illustrative_input",
-        "year": "n/a",
-        "year_basis": "default",
-        "perimeter": "Illustrative calculation; not a company inventory",
-        "method": "Illustrative input",
-        "source": "illustrative",
-        "header": ["Illustrative input", "Where"],
-    },
-    "4.4": {
-        "table_id": "VER-4.4",
-        "family": "verification",
         "row_type": "rule",
         "year": "2026",
         "year_basis": "rule",
@@ -355,7 +344,7 @@ YEAR_BASIS_OVERRIDES = {
     ("3.7", "EU data-centre reporting threshold"): "rule",
     ("3.7", "PUE definition"): "rule",
     ("4.1", "-33% by 2030 vs -45% SBT pathway; around 7%/yr"): "target",
-    ("4.4", "Paris-aligned global reduction"): "target",
+    ("4.3", "Paris-aligned global reduction"): "target",
 }
 
 EXCLUDED_TABLES = [
@@ -371,7 +360,7 @@ EXCLUDED_TABLES = [
     },
     {
         "source": "corpus/reference/verification.md",
-        "section": "4.5 Figures with a known evidence limitation",
+        "section": "4.4 Figures with a known evidence limitation",
         "reason": "Qualitative limitation register, not a row-level estimate.",
     },
     {
@@ -704,8 +693,6 @@ def row_source(
 
     if section == "4.2":
         return "derived", "", locator
-    if section == "4.3":
-        return "illustrative", "", locator
 
     keys = source_keys(locator, known_keys)
     if not keys and default_source:
@@ -918,12 +905,6 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
                 item, value, locator = cells
                 note = ""
                 status = "D"
-            elif row_type == "illustrative_input":
-                item = cells[0]
-                value = cells[0]
-                locator = cells[1]
-                note = ""
-                status = "I"
             elif row_type == "rule":
                 item, value, locator = cells
                 note = ""
@@ -936,7 +917,7 @@ def build_export() -> tuple[bytes, bytes, bytes, int, int]:
             )
             source_key = source.split("; ")[0]
             entry = entries.get(source_key, {})
-            if row_type in {"derived_arithmetic", "illustrative_input"}:
+            if row_type == "derived_arithmetic":
                 year = config["year"]
             else:
                 year = year_from_text(item, value, note, config["year"])

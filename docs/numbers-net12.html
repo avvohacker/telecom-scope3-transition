@@ -30,12 +30,12 @@
 
   <main>
     <p class="kicker">Numbers - Network efficiency</p>
-    <h1>Every number of the network-efficiency chapter, with its locator</h1>
-    <p class="lede">One figure is read on a page: the 300 TWh that operators consumed in 2024. The rest is the worked example, invented on purpose, and its two results are rebuilt from the inputs.</p>
+    <h1>Every sourced number of the network-efficiency chapter</h1>
+    <p class="lede">The figures read on a page remain, including the 300 TWh consumed in 2024 and the benchmark intensity cited from the excerpt. The worked example built on invented volumes has been removed.</p>
 
     <section>
       <h2>Result for this chapter</h2>
-      <p>Checked on 2026-12-09 against page 5 of the GSMA Mobile Net Zero 2026 report, held by card <code>gsma-mnz-2026</code>. 5 rows: 3 match the source, 0 differ, 2 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.</p>
+      <p>Checked on 2026-12-09 against page 5 of the GSMA Mobile Net Zero 2026 report, held by card <code>gsma-mnz-2026</code>. 2 rows: 1 match the source, 0 differ, 1 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.</p>
       <p class="small">The 0.13 kWh per GB appears twice: once as a GSMA Intelligence benchmark, which has no readable copy in this workspace, and once as the result of the worked example, which the tool rebuilds. The two rows keep the two claims apart, and the benchmark row stays unsourced.</p>
     </section>
 
@@ -65,33 +65,6 @@
           <td></td>
         </tr>
         <tr data-verdict="not verifiable">
-          <td><code>260</code></td>
-          <td>GWh</td>
-          <td><span class="small">not stated</span></td>
-          <td>no source: an illustrative input<br><span class="small">Network electricity use, worked example</span></td>
-          <td><span class="small">no card</span></td>
-          <td>not verifiable</td>
-          <td>an illustrative input: the chapter labels the worked example illustrative</td>
-        </tr>
-        <tr data-verdict="matches">
-          <td><code>260000000</code></td>
-          <td>kWh</td>
-          <td><span class="small">{c12-02} * 1000000</span></td>
-          <td>arithmetic of the example<br><span class="small">Network electricity use in kilowatt-hours</span></td>
-          <td><span class="small">no card</span></td>
-          <td>matches</td>
-          <td>One gigawatt-hour is one million kilowatt-hours.</td>
-        </tr>
-        <tr data-verdict="matches">
-          <td><code>0.13</code></td>
-          <td>kWh</td>
-          <td><span class="small">{c12-03} / 2000000000</span></td>
-          <td>arithmetic of the example<br><span class="small">Energy per gigabyte</span></td>
-          <td><span class="small">no card</span></td>
-          <td>matches</td>
-          <td>2,000 PB is 2,000,000,000 GB; the denominator is carried in the formula.</td>
-        </tr>
-        <tr data-verdict="not verifiable">
           <td><code>0.13</code></td>
           <td>kWh</td>
           <td><span class="small">not stated</span></td>
@@ -108,7 +81,6 @@
     <section>
       <h2>What does not match</h2>
       <ul>
-        <li><strong>Not verifiable</strong> — <code>260</code> GWh: an illustrative input: the chapter labels the worked example illustrative</li>
         <li><strong>Not verifiable</strong> — <code>0.13</code> kWh: the benchmark comes from a public excerpt of page 11 of the GSMA Intelligence report; the report is not on disk and the excerpt carries no readable page</li>
       </ul>
       <p class="small">The chapter is not edited to make these rows agree. A figure that differs stays in the corpus with the correction recorded here, so a reader can see both the claim and the evidence, and the next release can carry the change with its own note.</p>

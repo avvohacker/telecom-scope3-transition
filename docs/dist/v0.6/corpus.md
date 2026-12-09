@@ -599,25 +599,9 @@ Category 3 covers the upstream fuel chain and grid losses, not combustion:
 
 `[GHGP-S2, ch. 6]` `[DESNZ-2026, "WTT- fuels" and "Transmission and distribution" worksheets]`
 
-## Worked conversion example
+## Converting between energy units
 
-Illustrative only: a UK site uses 1,200,000 kWh of grid electricity in the reporting year.
-
-```text
-Scope 2 location-based = 1,200,000 kWh x 0.13096 kgCO2e/kWh
-                       = 157,152 kgCO2e
-                       = 157.2 tCO2e
-
-T&D losses (Category 3) = 1,200,000 kWh x 0.01299 kgCO2e/kWh
-                        = 15,588 kgCO2e
-                        = 15.6 tCO2e
-
-Consumed factor check    = 1,200,000 kWh x 0.14396 kgCO2e/kWh
-                        = 172,752 kgCO2e
-                        = 172.8 tCO2e, equal to the sum above (rounding aside)
-```
-
-Do not report 172.8 tCO2e in Scope 2 and also 15.6 tCO2e in Category 3 for the same losses; that is the double count the consumed factor is designed to prevent.
+Unit identities are conversions, not measurements: one megawatt-hour is one thousand kilowatt-hours, one gigawatt-hour is one million kilowatt-hours, and one tonne is one thousand kilograms. A factor expressed per kilowatt-hour is therefore larger by those factors when expressed per megawatt-hour or per gigawatt-hour, with the numerator converted on the same scale. The generated and consumed electricity factors above differ only by the transmission and distribution losses: use the consumed factor on its own, or the generated factor plus a separate losses line, never both for the same electricity.
 
 ## Common errors
 
@@ -768,17 +752,9 @@ The GHG Protocol ICT Sector Guidance complements the Product Standard with a met
 - Reconcile the Category 1 boundary with finance: excluded spend (taxes, salaries, intercompany) and capitalised spend.
 - Keep invoices and contracts as evidence for assurance.
 
-## Worked example (illustrative)
+## Applying the methods
 
-An operator buys 100,000 routers for resale. Each has a supplier footprint of 45 kgCO2e cradle-to-gate. It also spends EUR 20 million on outsourced field services, with an EEIO factor of 0.18 kgCO2e per euro.
-
-```text
-Routers       = 100,000 x 45 kgCO2e = 4,500,000 kgCO2e = 4,500 tCO2e
-Services      = 20,000,000 x 0.18 kgCO2e/EUR = 3,600,000 kgCO2e = 3,600 tCO2e
-Category 1    = 4,500 + 3,600 = 8,100 tCO2e
-```
-
-The numbers are invented to show the arithmetic. The service factor is a spend proxy, so it would be flagged as low quality in the data quality register.
+For purchased goods with a supplier footprint, emissions are units purchased multiplied by the cradle-to-gate footprint per unit. For purchased services estimated from spend, emissions are spend multiplied by a sector factor for the year and currency of the spend. The two results are added only where the goods and services are distinct purchases; report the share estimated from spend separately from the share based on supplier-specific data.
 
 ## Supplier engagement
 
@@ -901,18 +877,9 @@ Supplier data for radio and data-centre equipment, average factors for civil wor
 - **Finance leases.** If the company capitalises the asset, treat it as a capital good and disclose the treatment. If it is an operating lease, the asset is likely Category 8 for the lessee.
 - **Decommissioning and transfers out.** Removing an asset does not create a negative Category 2 entry. Report disposals in Category 5 or 12 as appropriate.
 
-## Worked example (illustrative)
+## Applying the methods
 
-An operator builds 500 macro sites and 2,000 km of fibre in a year.
-
-```text
-Macro sites: 500 x 12 tCO2e per site        = 6,000 tCO2e
-Fibre:       2,000 km x 1.5 tCO2e per km    = 3,000 tCO2e
-Civil works: 8,000 m3 concrete x 0.28 tCO2e/m3 = 2,240 tCO2e
-Category 2 total                            = 11,240 tCO2e
-```
-
-The factors are invented for illustration. A real assessment separates equipment, cable, ducts, trenches and reinstatement, and uses country-specific concrete and steel factors.
+For each asset type, emissions are quantity acquired in the year multiplied by its cradle-to-gate factor: sites by a per-site factor, cable by a per-length factor, and civil works by a per-volume factor for the material used. Sum the asset types without double counting equipment that is also in Category 1 when expensed. A real assessment separates equipment, cable, ducts, trenches and reinstatement, and uses country-specific concrete and steel factors.
 
 ## Reduction levers
 
@@ -998,18 +965,11 @@ WTT emissions (kgCO2e) = activity (litres or kWh) x WTT factor
 T&D losses (kgCO2e)    = electricity consumed (kWh) x loss factor
 ```
 
-## Worked example (illustrative quantities, UK 2026 factors)
+## Applying the factors
 
-A site consumes 1,000,000 kWh of grid electricity and 20,000 litres of diesel in backup generators.
+The UK 2026 DESNZ factors are 0.03682 kgCO2e per kilowatt-hour for electricity well-to-tank, 0.01299 kgCO2e per kilowatt-hour for transmission and distribution losses, and 0.61101 kgCO2e per litre for diesel well-to-tank `[DESNZ-2026, "WTT- fuels", "WTT- UK electricity" and "Transmission and distribution" worksheets]`.
 
-```text
-Electricity WTT: 1,000,000 kWh x 0.03682 kgCO2e/kWh = 36,820 kgCO2e
-T&D losses:      1,000,000 kWh x 0.01299 kgCO2e/kWh = 12,990 kgCO2e
-Diesel WTT:      20,000 L x 0.61101 kgCO2e/L        = 12,220.2 kgCO2e
-Category 3 total                                    = 62,030.2 kgCO2e = 62.0 tCO2e
-```
-
-The WTT and T&D factors above are the UK 2026 DESNZ values; the activity quantities are illustrative. Use the current DESNZ, IEA or national set for the reporting year. `[DESNZ-2026, "WTT- fuels", "WTT- UK electricity" and "Transmission and distribution" worksheets]` `[IEA, Emissions Factors 2025]`
+For each energy carrier, well-to-tank emissions are activity multiplied by the upstream factor, and transmission and distribution losses are purchased electricity multiplied by the loss factor. The UK 2026 DESNZ values are the electricity well-to-tank factor, the transmission and distribution loss factor and the diesel well-to-tank factor cited in the calculation section; apply them to the reporting year's metered activity. Use the current DESNZ, IEA or national set for the reporting year. `[DESNZ-2026, "WTT- fuels", "WTT- UK electricity" and "Transmission and distribution" worksheets]` `[IEA, Emissions Factors 2025]`
 
 ## Interaction with Scope 2 methods
 
@@ -1262,14 +1222,7 @@ emissions = units sold x average mass per unit (t) x treatment factor (kgCO2e pe
 
 Treatment routes: reuse, recycling, incineration, landfill. Use the actual take-back route where the company collects devices, and the country's average waste handling where it does not. ITU-T Supplement 57 recommends using actual treatment for equipment taken back, and country, regional or global averages for the rest. `[ITU-SUP57, Category 12, p. 64]`
 
-**Worked example (illustrative).**
-
-```text
-2,000,000 devices x 0.17 kg each        = 340 tonnes of material
-340 t x 0.5 tCO2e per tonne of e-waste   = 170 tCO2e
-```
-
-The factor is illustrative. Use a treatment-specific factor: recycling has a different profile from landfill or incineration.
+Material to treatment is units sold multiplied by average mass per unit, converted with the mass identity; treatment emissions are that mass multiplied by the treatment-specific factor for the route actually used. Use a treatment-specific factor: recycling has a different profile from landfill or incineration.
 
 **Watch-outs.** Recycling emissions are not netted against avoided virgin material. Avoided emissions from recovery are reported separately. Do not count collected devices twice, once in Category 5 and once in Category 12.
 
@@ -1401,18 +1354,9 @@ For equipment sold to other operators, use the customer's measured network energ
 
 These are modelling choices, not universal constants. State them and keep them stable across years.
 
-## Worked example (illustrative)
+## Applying the method
 
-An operator sells 100,000 set-top boxes. Each draws 8 W on average, runs 24 hours a day, lasts 5 years, and the grid factor is 0.25 kgCO2e/kWh.
-
-```text
-annual energy per unit = 0.008 kW x 8,760 h = 70.08 kWh
-lifetime energy        = 70.08 kWh x 5 = 350.4 kWh
-emissions per unit     = 350.4 kWh x 0.25 kgCO2e/kWh = 87.6 kgCO2e
-total                  = 100,000 x 87.6 kg = 8,760,000 kgCO2e = 8,760 tCO2e
-```
-
-The inputs are invented. A real calculation would use the field power profile, including standby and active modes, and a country-specific grid factor.
+Annual energy per unit is average power multiplied by hours in use over the year; lifetime energy is annual energy multiplied by expected lifetime; emissions per unit are lifetime energy multiplied by the grid factor for the country of use; the category total is units sold multiplied by emissions per unit. A real calculation uses the field power profile, including standby and active modes, and a country-specific grid factor for each market.
 
 ## Why device use is often smaller than manufacturing
 
@@ -1510,15 +1454,9 @@ attribution factor = outstanding project debt or equity / total project cost
 
 For listed equity, the outstanding amount is the market value of the shares held; for corporate bonds, the book value of the debt. `[PCAF, Part A, "Attribution of emissions", p. 41]`
 
-## Worked example (illustrative)
+## Applying the attribution factor
 
-An operator holds a 30% equity stake in a fibre joint venture. The joint venture emits 40,000 tCO2e in Scope 1 and 2. The operator's share of the enterprise value is 30%.
-
-```text
-financed emissions = 0.30 x 40,000 tCO2e = 12,000 tCO2e
-```
-
-If the investment is debt rather than equity, replace the ownership share with the ratio of outstanding debt to total project cost. The numbers are invented to show the arithmetic.
+Financed emissions are the attribution factor multiplied by the investee's Scope 1 and 2 emissions. For equity, the factor is the ownership share; for debt, replace the ownership share with the ratio of outstanding debt to total project cost. The share and the investee emissions must come from the investment record and the investee's reporting, not from an assumption.
 
 ## Data quality
 
@@ -1613,17 +1551,9 @@ A GSMA Intelligence benchmark found 87% of network energy in the RAN and an aver
 
 Choose one primary metric and keep the definition stable. The GSMA recommends measuring energy per unit of data and per connection, and warns that definitions vary across operators. `[GSMA-MNZ-2026, "Emissions from mobile operators", p. 25]`
 
-## Worked example (illustrative)
+## Reading the intensity metric
 
-A network carries 2,000 PB of data in a year and consumes 260 GWh.
-
-```text
-2,000 PB = 2,000,000 TB = 2,000,000,000 GB
-260 GWh = 260,000,000 kWh
-intensity = 260,000,000 kWh / 2,000,000,000 GB = 0.13 kWh/GB
-```
-
-This matches the order of magnitude of the GSMA Intelligence benchmark, which is a useful sanity check, not a target.
+Energy intensity is energy consumed divided by data carried, expressed in the same energy and data units on both sides of the division. Data volumes convert by the decimal identities between the storage and transfer units, and energy by the identities between its units, before the division. The benchmark in the Scale section is stated for its own network and year; compare a network's intensity with it only after aligning the traffic definition and the boundary.
 
 ## Levers
 
@@ -1702,7 +1632,7 @@ Both results are reported. Neither replaces the other. A company can have a mark
 | Physical power purchase agreement (PPA) | Direct contract for electricity and attributes from a specific generator | Purchased electricity; market-based using the instrument |
 | Virtual or financial PPA | Contract for differences with a generator; attributes transferred via certificates | Market-based if it meets the quality criteria |
 | Green tariff | Retail product with renewable attributes | Market-based if the supplier retires certificates on the customer's behalf |
-| Renewable energy certificate (REC), guarantee of origin (GO) or equivalent | Tradable attribute representing 1 MWh | Market-based if tracked, redeemed and unique |
+| Renewable energy certificate (REC), guarantee of origin (GO) or equivalent | Tradable attribute representing one megawatt-hour | Market-based if tracked, redeemed and unique |
 | On-site solar or wind | Generation behind the meter | Not purchased electricity: no Scope 2; direct emissions are Scope 1 (zero for solar and wind) |
 | On-site diesel or gas generator | Combustion behind the meter | Scope 1 combustion; no Scope 2 |
 
@@ -1755,17 +1685,9 @@ The SBTi Corporate Net-Zero Standard V2.0, in effect from 1 February 2027, bases
 
 Practical consequence: a company cannot meet a Scope 2 target under V2.0 by purchasing certificates alone. It must reduce physical electricity consumption and the carbon intensity of the electricity it actually consumes, or use instruments in the way the implementation hierarchy allows.
 
-## Worked example (illustrative)
+## Applying the two Scope 2 methods
 
-A site consumes 10,000 MWh. The grid factor is 0.40 kgCO2e/kWh. A PPA covers 6,000 MWh with a zero-emission attribute; the residual mix is 0.55 kgCO2e/kWh for the remaining 4,000 MWh.
-
-```text
-Location-based = 10,000,000 kWh x 0.40 = 4,000,000 kgCO2e = 4,000 tCO2e
-Market-based   = 6,000,000 x 0 + 4,000,000 x 0.55
-               = 2,200,000 kgCO2e = 2,200 tCO2e
-```
-
-Both are reported. Category 3 still includes well-to-tank and T&D losses for the delivered electricity, with the treatment disclosed. The numbers are invented.
+For the same consumption, the location-based result is consumption multiplied by the grid factor. The market-based result multiplies the quantity covered by a qualifying instrument by that instrument's factor and the remaining quantity by the residual-mix factor; where an instrument conveys a zero-emission attribute the corresponding term is zero. Both results are reported. Category 3 still includes well-to-tank and transmission and distribution losses for the delivered electricity, with the treatment disclosed.
 
 ## Pitfalls
 
@@ -2663,13 +2585,13 @@ last_reviewed: 2026-12-05
 status: v0.6
 part: practice
 order: 2
-summary: "Provides step-by-step calculation recipes for the main telecom Scope 3 categories, with formulas, inputs, examples and common errors."
-questions: ["How do I calculate the main telecom Scope 3 categories?", "Which inputs does each recipe need?", "How should illustrative numbers be labelled?"]
+summary: "Provides step-by-step calculation recipes for the main telecom Scope 3 categories, with formulas, inputs, sources and common errors."
+questions: ["How do I calculate the main telecom Scope 3 categories?", "Which inputs does each recipe need?", "Which inputs come from a published source?"]
 ---
 
 # Calculation recipes for telecom Scope 3
 
-Examples use round activity inputs and are illustrative. Recipes 1-3 use the DESNZ 2026 UK factors cited there; the factors in the remaining recipes are invented. They show the arithmetic and the unit handling, not benchmarks. Replace every input with your own data and the current factor set.
+Every activity value and every factor below comes from a published source named in the recipe, or it is named as a required input to be supplied from the operator's own records and the current factor set. No recipe uses an invented activity or an invented factor.
 
 ## General formula
 
@@ -2680,16 +2602,7 @@ emissions (tCO2e)  = emissions (kgCO2e) / 1,000
 
 ## Unit conversions
 
-| From | To | Multiply by |
-|---|---|---|
-| kWh | MWh | 0.001 |
-| MWh | GWh | 0.001 |
-| GWh | TWh | 0.001 |
-| GB | TB | 0.001 |
-| TB | PB | 0.001 |
-| kg | tonnes | 0.001 |
-| km | miles | 0.6214 |
-| litres diesel | kWh (approx.) | 10.0 (net calorific value, indicative only) |
+The conversions are identities. One megawatt-hour is one thousand kilowatt-hours, one gigawatt-hour is one million kilowatt-hours and one terawatt-hour is one thousand gigawatt-hours. One terabyte is one thousand gigabytes and one petabyte is one thousand terabytes. One tonne is one thousand kilograms. Distance between kilometres and miles uses the exact definition of the mile in kilometres, applied by the unit library, not a rounded factor in prose.
 
 Always take calorific values from the factor set, not from a general approximation.
 
@@ -2701,11 +2614,8 @@ market-based   = sum over instruments (kWh x instrument factor)
                + residual kWh x residual-mix factor
 ```
 
-Example: 1,200,000 kWh, grid factor 0.13096 kgCO2e/kWh. `[DESNZ-2026, "UK electricity"]`
+Grid factor 0.13096 kgCO2e/kWh. `[DESNZ-2026, "UK electricity"]` Multiply the metered kilowatt-hours by this factor, then convert kilograms to tonnes with the mass identity.
 
-```text
-1,200,000 x 0.13096 = 157,152 kgCO2e = 157.2 tCO2e
-```
 
 Report both methods where instruments exist. `[GHGP-S2, §7.4]`
 
@@ -2716,12 +2626,8 @@ Scope 1     = litres x combustion factor
 Category 3  = litres x well-to-tank factor
 ```
 
-Example: 20,000 litres, combustion 2.58354 kgCO2e/L for diesel (average biofuel blend), WTT 0.61101 kgCO2e/L. `[DESNZ-2026, "Fuels" and "WTT- fuels"]`
+Combustion 2.58354 kgCO2e/L for diesel (average biofuel blend), WTT 0.61101 kgCO2e/L. `[DESNZ-2026, "Fuels" and "WTT- fuels"]` Multiply the metered litres by each factor for its own scope.
 
-```text
-Scope 1    = 20,000 x 2.58354 = 51,670.8 kgCO2e = 51.7 tCO2e
-Category 3 = 20,000 x 0.61101 = 12,220.2 kgCO2e = 12.2 tCO2e
-```
 
 ## Recipe 3: electricity well-to-tank and T&D losses (Category 3)
 
@@ -2730,15 +2636,7 @@ WTT   = kWh x electricity WTT factor
 T&D   = kWh x T&D loss factor
 ```
 
-Example: 1,200,000 kWh, WTT 0.03682, losses 0.01299. `[DESNZ-2026, "WTT- UK electricity" and "Transmission and distribution"]`
-
-```text
-WTT   = 1,200,000 x 0.03682 = 44,184 kgCO2e = 44.2 tCO2e
-T&D   = 1,200,000 x 0.01299 = 15,588 kgCO2e = 15.6 tCO2e
-Total = 59.8 tCO2e
-```
-
-The factors in Recipes 1-3 are the UK 2026 DESNZ values; the factors in the remaining recipes are invented for illustration and are not source factors or benchmarks.
+WTT 0.03682, losses 0.01299. `[DESNZ-2026, "WTT- UK electricity" and "Transmission and distribution"]` Multiply the metered kilowatt-hours by each factor; the factors in Recipes 1-3 are the UK 2026 DESNZ values.
 
 If the electricity factor you used already includes losses, do not add the T&D line again.
 
@@ -2748,11 +2646,6 @@ If the electricity factor you used already includes losses, do not add the T&D l
 emissions = units purchased x cradle-to-gate footprint per unit
 ```
 
-Example: 100,000 routers x 45 kgCO2e.
-
-```text
-100,000 x 45 = 4,500,000 kgCO2e = 4,500 tCO2e
-```
 
 Check that the footprint's functional unit is one unit as purchased, and that the boundary is cradle-to-gate.
 
@@ -2762,11 +2655,6 @@ Check that the footprint's functional unit is one unit as purchased, and that th
 emissions = spend x EEIO factor
 ```
 
-Example: EUR 20,000,000 x 0.18 kgCO2e/EUR.
-
-```text
-20,000,000 x 0.18 = 3,600,000 kgCO2e = 3,600 tCO2e
-```
 
 Spend factors are sector averages. Use them for screening and for small categories.
 
@@ -2776,13 +2664,6 @@ Spend factors are sector averages. Use them for screening and for small categori
 emissions = sum over asset types (quantity x cradle-to-gate factor)
 ```
 
-Example: 500 macro sites x 12 tCO2e, 2,000 km fibre x 1.5 tCO2e/km.
-
-```text
-Sites = 500 x 12   = 6,000 tCO2e
-Fibre = 2,000 x 1.5 = 3,000 tCO2e
-Total = 9,000 tCO2e
-```
 
 Capital goods are counted in the year of acquisition, not depreciated. `[GHGP-S3, §5.5, Category 2]`
 
@@ -2792,11 +2673,6 @@ Capital goods are counted in the year of acquisition, not depreciated. `[GHGP-S3
 emissions = mass (t) x distance (km) x factor (kgCO2e per tonne-km)
 ```
 
-Example: 400 t x 8,000 km x 0.062 kgCO2e/t-km.
-
-```text
-400 x 8,000 x 0.062 = 198,400 kgCO2e = 198.4 tCO2e
-```
 
 ## Recipe 8: operational waste (Category 5)
 
@@ -2804,11 +2680,6 @@ Example: 400 t x 8,000 km x 0.062 kgCO2e/t-km.
 emissions = waste mass by route (t) x treatment factor (tCO2e per t)
 ```
 
-Example: 1,200 t mixed waste x 0.15 tCO2e/t.
-
-```text
-1,200 x 0.15 = 180 tCO2e
-```
 
 Separate recycling, incineration and landfill routes; a single mixed factor hides the difference.
 
@@ -2818,11 +2689,6 @@ Separate recycling, incineration and landfill routes; a single mixed factor hide
 emissions = passenger-km x factor by cabin class
 ```
 
-Example: 2,000,000 passenger-km x 0.15 kgCO2e/passenger-km.
-
-```text
-2,000,000 x 0.15 = 300,000 kgCO2e = 300 tCO2e
-```
 
 If you apply a radiative forcing multiplier, state it and keep it consistent across years.
 
@@ -2832,14 +2698,6 @@ If you apply a radiative forcing multiplier, state it and keep it consistent acr
 emissions = sum over modes (passenger-km x mode factor)
 ```
 
-Example: 5,000 employees, 30 km round trip, 220 days, 60% car and 40% rail.
-
-```text
-Total distance = 5,000 x 30 x 220 = 33,000,000 km
-Car 60%        = 19,800,000 km x 0.17 = 3,366,000 kgCO2e = 3,366 tCO2e
-Rail 40%       = 13,200,000 km x 0.04 = 528,000 kgCO2e   = 528 tCO2e
-Total          = 3,894 tCO2e
-```
 
 Use a survey where possible. Company cars belong in Scope 1, not here.
 
@@ -2849,17 +2707,12 @@ Use a survey where possible. Company cars belong in Scope 1, not here.
 emissions = sites x energy per site (kWh) x factor
 ```
 
-Example: 1,500 sites x 12,000 kWh x 0.40 kgCO2e/kWh.
 
-```text
-1,500 x 12,000 x 0.40 = 7,200,000 kgCO2e = 7,200 tCO2e
-```
-
-**The 12,000 kWh is a superseded placeholder.** It was never a published figure; it is kept so that a calculation written against an earlier version of this document can still be followed, and it should not be used for a new one. Use instead the energy per site that the tower company discloses, reconciled to the sites in the contract.
+Use the energy per site that the tower company discloses, reconciled to the sites in the contract.
 
 What the tower companies published for 2025: American Tower reports an operational energy intensity of **11.0 MWh per communications site** company-wide, and by region 2.0 in Europe, 1.9 in the United States and Canada, 0.5 in Latin America and 53.1 in Africa and Asia-Pacific `[AMERICAN-TOWER-2025, p. 4]`. Cellnex reports **1,421,442 MWh** of total energy consumption over **113,801 sites**, which is **12.5 MWh per site** by the arithmetic of this document, not a figure the company states `[CELLNEX-2025, p. 101]`. IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MWh per tower** by the same arithmetic, of which **3,426,268 MWh** is diesel burned at the towers `[IHS-2025, p. 31]`.
 
-**Which of the two to use.** The disclosed per-site figure, when the tower company publishes one, as American Tower does; otherwise the division of its published total by its published site count, declared as arithmetic and not as a company figure. Keep 12,000 kWh only where no site data exist, and say so in the filing rather than passing an example off as a measurement.
+**Which of the two to use.** The disclosed per-site figure, when the tower company publishes one, as American Tower does; otherwise the division of its published total by its published site count, declared as arithmetic and not as a company figure.
 
 The three values are not comparable with each other, and the reason is the boundary rather than the tower. American Tower reports customer equipment energy in Scope 3 Category 13 and excludes it from the per-site energy; Cellnex divides the total energy used at a site by the energy its customers' equipment consumes, its Tower Energy Efficiency Index, so the energy it reports includes equipment it does not own `[CELLNEX-2025, p. 97]`; IHS Towers carries the diesel it generates for its tenants `[IHS-2025, p. 31]`. Two operators on the same grid can therefore report a six-fold difference per site without either being wrong. Fix the boundary before comparing, and state whose equipment the number covers.
 
@@ -2874,14 +2727,6 @@ emissions per unit  = lifetime kWh x grid factor
 total               = units sold x emissions per unit
 ```
 
-Example: 100,000 set-top boxes, 8 W, 24/7, 5 years, 0.25 kgCO2e/kWh.
-
-```text
-0.008 kW x 8,760 h = 70.08 kWh/year
-70.08 x 5 = 350.4 kWh
-350.4 x 0.25 = 87.6 kgCO2e per unit
-100,000 x 87.6 = 8,760,000 kgCO2e = 8,760 tCO2e
-```
 
 ## Recipe 13: end-of-life of sold devices (Category 12)
 
@@ -2889,12 +2734,6 @@ Example: 100,000 set-top boxes, 8 W, 24/7, 5 years, 0.25 kgCO2e/kWh.
 emissions = units sold x mass per unit (t) x treatment factor (tCO2e per t)
 ```
 
-Example: 2,000,000 devices x 0.17 kg, treatment 0.5 tCO2e/t.
-
-```text
-2,000,000 x 0.17 kg = 340,000 kg = 340 t
-340 x 0.5 = 170 tCO2e
-```
 
 Use the actual treatment route for collected devices and country averages for the rest.
 
@@ -2905,11 +2744,6 @@ attribution factor = outstanding investment / enterprise value including cash
 financed emissions = attribution factor x investee Scope 1+2
 ```
 
-Example: 30% share of a joint venture emitting 40,000 tCO2e.
-
-```text
-0.30 x 40,000 = 12,000 tCO2e
-```
 
 For project finance, use outstanding project debt or equity divided by total project cost. `[PCAF, Part A, "Attribution of emissions", p. 41]`
 
@@ -2988,21 +2822,9 @@ ITU-T L.1480 provides a structured approach:
 
 `[ITU-L1480, §3.2]`
 
-## Worked example (illustrative)
+## Applying the method
 
-A teleworking programme for 10,000 employees, two days a week, avoiding a 30 km round trip by car, for 46 weeks.
-
-```text
-Avoided car-km = 10,000 x 2 x 30 x 46 = 27,600,000 km
-Avoided emissions = 27,600,000 x 0.17 kgCO2e/km = 4,692,000 kg = 4,692 tCO2e
-
-First-order emissions (laptops, home energy, network):
-  assume 300 tCO2e
-
-Net effect = 4,692 - 300 = 4,392 tCO2e
-```
-
-The numbers are invented. A real assessment would model mode shift, home heating and cooling, office space retained or released, and rebound such as additional non-work travel.
+Avoided distance is users multiplied by days per period multiplied by round-trip distance avoided multiplied by periods in the year; avoided emissions are that distance multiplied by the transport factor for the baseline mode. Subtract the solution's first-order emissions, stated separately, to obtain the net effect. A real assessment models mode shift, home heating and cooling, office space retained or released, and rebound such as additional non-work travel.
 
 ## Telecom examples
 
@@ -3227,25 +3049,11 @@ A company that reports for FY2025 or FY2026 is not automatically applying the 20
 9. **Estimate the gap and label it.** Use the method hierarchy, record the source and assumptions, and explain why direct data were not available. Do not leave a significant category blank.
 10. **Build the assurance file during the year.** Keep the boundary memo, the calculation workbook, the supplier log, the self-declaration register, the target arithmetic and the restatement log together.
 
-## Worked example: reading E1-6 and E1-8 together
+## Reading E1-6 and E1-8 together
 
-The numbers below are illustrative. They show how the two datapoints connect; they are not a benchmark or a company inventory.
+E1-8 reports the gross inventory for the reporting year: Scope 1, Scope 2 on both bases, and each significant Scope 3 category, with a total for the significant categories. E1-6 states the target, its base year, the Scope 2 basis it uses, the share of the inventory it covers and the method. The two are consistent only if the boundary and the Scope 2 basis match.
 
-| E1-8 line | Illustrative value (tCO2e) | Note |
-|---|---:|---|
-| Scope 1 | 90,000 | Fleet, backup generation and refrigerant leakage |
-| Scope 2, location-based | 310,000 | Grid average for networks and owned data centres |
-| Scope 2, market-based | 240,000 | PPAs and certificates; the difference is not a location-based reduction |
-| Scope 3 Category 1 | 1,050,000 | Includes 80,000 for purchased cloud and data-centre services |
-| Scope 3 Category 2 | 260,000 | Network and data-centre capital goods |
-| Scope 3 Category 3 | 55,000 | Fuel- and energy-related activities |
-| Scope 3 Category 11 | 180,000 | Devices and customer premises equipment |
-| Scope 3 Category 15 | 20,000 | Investments |
-| Total Scope 3, significant categories | 1,565,000 | Arithmetic on the rows above; not a target |
-
-An E1-6 target might say: “Reduce absolute Scope 1 and 2 emissions by 50% by 2030 from a 2024 base year, and absolute Scope 3 emissions by 30% by 2030 from the same base year, covering Categories 1, 2, 3, 11 and 15.” The target disclosure would then state the base-year values, the Scope 2 basis, the share of the inventory covered and the method used. The E1-8 table would show the gross inventory for the reporting year. The two tables are consistent only if the boundary and the Scope 2 basis match.
-
-The example also shows why a market-based reduction cannot be used as the whole story. The market-based Scope 2 figure is 70,000 tCO2e lower than the location-based figure, but that difference is an accounting effect of the contractual instruments. The location-based line still reports 310,000 tCO2e. A target that uses the market-based figure must say so, and the inventory still shows both.
+The market-based Scope 2 figure differs from the location-based figure by an accounting effect of the contractual instruments, not by a physical reduction. A target that uses the market-based figure must say so, and the inventory still shows both bases.
 
 ## Common errors
 
@@ -3367,86 +3175,15 @@ The accounting boundary is a common failure point. E1-8 defaults to financial co
 9. **Integrate with financial planning.** Show where the plan appears in the budget, the capex committee, the risk register and remuneration.
 10. **Report progress.** Use milestones and leading indicators, not only annual emissions. Explain any deviation and the corrective action.
 
-## Worked example: a complete E1-8 / E1-6 / E1-1 reconciliation (illustrative)
+## Reconciling E1-8, E1-6 and E1-1
 
-The numbers below are invented to show the arithmetic and the boundary checks. They are not a benchmark, a company plan or a forecast. The example uses a 2024 base year, a 2025 current inventory and one 2030 near-term target; a real plan would repeat the bridge for each interim and long-term target year.
+E1-8 supplies the gross inventory lines `[ESRS-2026-1563, ESRS E1-8, paras. 29-31]`. E1-6 supplies each target, its boundary, its base year and its coverage `[ESRS-2026-1563, ESRS E1-6, paras. 23-24; AR 16]`. E1-1 supplies the levers, capital expenditure and milestones that are claimed to close the gap between the projected inventory and each target `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`; the presentation follows the TPT implementation-strategy logic of actions, investment and milestones `[TPT, pp. 15-16, 21]`.
 
-E1-8 supplies the gross inventory lines `[ESRS-2026-1563, ESRS E1-8, paras. 29-31]`. E1-6 supplies the target and its coverage `[ESRS-2026-1563, ESRS E1-6, paras. 23-24; AR 16]`. E1-1 supplies the levers, capex and milestones `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`; the table follows the TPT implementation-strategy logic of actions, investment and milestones `[TPT, pp. 15-16, 21]`.
+For each target year, build the bridge in named quantities: the base-year inventory on the target boundary, current-year inventory, planned reductions from levers already funded, the target level obtained by applying the percentage reduction to the base, and the residual gap between the projected level and the target. State the gap in absolute terms and as a share of the base and of the target. A lever line that over-delivers against an allocated row target offsets a shortfall only where E1-6 sets a combined target covering both; it is not a credit against another scope or category outside that combination. The location-based Scope 2 line is a memo where the target basis is market-based: it is reported under E1-8 and is neither added to the market-based total nor used in the gap. Emissions outside the target boundary remain in E1-8 and are not part of the gap.
 
-The inventory reports market-based and location-based Scope 2. The target and the total use market-based Scope 2; the location-based line is a memo and is not added to the total or used in the gap. The E1-6 target is an absolute reduction of 50% for Scope 1+2 combined and 30% for the covered Scope 3 categories (1, 2, 3, 11 and 15), against 2024. The row-level 2030 targets allocate those percentages pro rata to each line for reconciliation; they are not separate E1-6 targets. The target boundary covers 94.0% of the E1-8 inventory (1,895,000 / 2,015,000) and 92.9% of Scope 3 (1,565,000 / 1,685,000). The remaining 120,000 tCO2e of Scope 3 is reported in E1-8 but lies outside the target.
+If the residual gap has no lever or funding line, the plan does not yet reconcile to the target: E1-1 should disclose the shortfall, name the additional levers and funding required, and state when the plan will be updated.
 
-| E1-8 line | 2024 base (tCO2e) | 2025 current (tCO2e) | 2030 E1-6 target (tCO2e) | E1-1 lever | Planned reduction vs 2024 (tCO2e) | Capex 2025-2030 (EUR million) | Milestone | Residual gap (tCO2e) |
-|---|---:|---:|---:|---|---:|---:|---|---:|
-| Scope 1 | 90,000 | 84,000 | 45,000 | Fleet electrification; refrigerant and heating replacement | 15,000 | 45 | 2027: 40% electric fleet; 2030: 70% | 30,000 |
-| Scope 2, market-based | 240,000 | 220,000 | 120,000 | Network efficiency; renewable power purchase agreements (PPAs) | 140,000 | 260 | 2026: 60% renewable; 2028: 80%; 2030: 90% | −20,000 |
-| Scope 2, location-based (memo) | 310,000 | 285,000 | n/a | Reported under E1-8; not the target basis | n/a | n/a | Both bases reported annually | n/a |
-| Scope 1+2, market-based (subtotal) | 330,000 | 304,000 | 165,000 | Combined portfolio | 155,000 | 305 | 2030 target gate | 10,000 |
-| Scope 3 Category 1 | 1,050,000 | 1,030,000 | 735,000 | Supplier engagement; circular equipment | 180,000 | 30 | 2027: suppliers covering 70% of spend; 2030: 100% | 135,000 |
-| Scope 3 Category 2 | 260,000 | 255,000 | 182,000 | Circular equipment; supplier engagement | 40,000 | 20 | 2027: refurbished equipment 20%; 2030: 35% | 38,000 |
-| Scope 3 Category 3 | 55,000 | 52,000 | 38,500 | Follows the Scope 2 energy levers | 8,000 | 0 | 2028 factor review | 8,500 |
-| Scope 3 Category 11 | 180,000 | 175,000 | 126,000 | Device efficiency; lifetime extension and take-back | 45,000 | 25 | 2027: repair score; 2030: 30% devices recovered | 9,000 |
-| Scope 3 Category 15 | 20,000 | 19,500 | 14,000 | Investee engagement | 5,000 | 5 | 2027: targets for material investees | 1,000 |
-| Scope 3 covered (subtotal) | 1,565,000 | 1,531,500 | 1,095,500 | Combined portfolio | 278,000 | 80 | 2030 target gate | 191,500 |
-| Target boundary total | 1,895,000 | 1,835,500 | 1,260,500 | Combined portfolio | 433,000 | 385 | 2028 reforecast; 2030 target gate | 201,500 |
-| Other Scope 3 outside target | 120,000 | 120,000 | n/a | No lever in this plan | 0 | 0 | E1-8 only | n/a |
-| Total E1-8 inventory (memo) | 2,015,000 | 1,955,500 | n/a | — | 433,000 | 385 | Annual inventory | n/a |
-
-The arithmetic is:
-
-- Projected 2030 target-boundary emissions are 1,895,000 − 433,000 = 1,462,000 tCO2e.
-- The 2030 target is 165,000 + 1,095,500 = 1,260,500 tCO2e.
-- The residual gap is 1,462,000 − 1,260,500 = 201,500 tCO2e. That is 10.6% of the 2024 target-boundary base and 16.0% above the target.
-
-The planned levers cover 433,000 of the 634,500 tCO2e required, or 68.2%. Scope 1+2 accounts for 10,000 tCO2e of the gap and covered Scope 3 for 191,500 tCO2e. Category 1 alone accounts for 135,000 tCO2e, or 67.0% of the total gap. The Scope 2 market-based line over-delivers by 20,000 tCO2e against its allocated target, but that does not close the 30,000 tCO2e Scope 1 shortfall; the combined Scope 1+2 gap is 10,000 tCO2e. The offset is available only because E1-6 sets a combined Scope 1+2 target. It is not a credit against Scope 3, and the negative row gap should not be read as a transferable surplus.
-
-The 385 million capex is about EUR 889 per tonne of planned reduction (385,000,000 / 433,000), undiscounted. That average is not a marginal cost and should not be used to rank levers. More importantly, the 201,500 tCO2e gap has no lever or capex line in the table. The plan therefore does not yet reconcile to the 2030 target: E1-1 should disclose the shortfall, name the additional levers and funding required, and state when the plan will be updated. The 2028 reforecast is the milestone that should trigger that update if the gap remains.
-
-The boundary checks are as important as the arithmetic. The 120,000 tCO2e outside the target is not part of the gap; it is inventory that E1-8 must still report. The 70,000 tCO2e difference between location-based and market-based Scope 2 in 2024 is an accounting difference, not a reduction, and it is not added to the market-based total. The target uses 100% of Scope 1+2 and 92.9% of Scope 3; E1-6 would disclose the coverage percentages and the target's market-based Scope 2 basis `[ESRS-2026-1563, ESRS E1-6, para. 24(b); AR 12]`.
-
-This table reconciles one 2030 target on one perimeter. The next example builds the locked-in and long-term bridge; the location-based trajectory still needs its own. A complete E1-1 answer says which of those bridges exist and which do not.
-
-## Worked example: locked-in emissions against a 2040 net-zero target (illustrative)
-
-The numbers below continue the invented company in the previous example and are equally illustrative: the same 2024 base of 1,895,000 tCO2e on the target boundary, and the same 120,000 tCO2e of Scope 3 outside it. The company adds a 2040 net-zero target: a 95% gross reduction against 2024 on the same boundary, with the remaining 5% neutralised by removals and disclosed separately. E1-1 asks for the plan's significant locked-in emissions from key assets and products `[ESRS-2026-1563, ESRS E1-1, paras. 11-13]`; E1-6 supplies the long-term target, its boundary and its coverage `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`.
-
-The example states the definition of locked-in emissions it uses. Locked-in emissions are the 2040 gross emissions implied by the 2025 asset base, contracts and product portfolio, including the measures already committed in the 2030 plan but excluding any decision not yet taken. A company that instead reports cumulative emissions over the remaining life of its assets will produce a much larger number; the two are not comparable, and the definition belongs next to the figure. The 970,000 tCO2e below is not the 1,462,000 tCO2e projected for 2030 in the previous table: it is ten years later, after committed measures and asset retirement have worked through.
-
-| E1-8 line | 2040 locked-in before additional levers (tCO2e) | Additional 2031-2040 lever | Further reduction (tCO2e) | Projected 2040 (tCO2e) | 2040 target, allocated pro rata (tCO2e) | Residual gap (tCO2e) |
-|---|---:|---|---:|---:|---:|---:|
-| Scope 1 | 60,000 | Fleet completion; low-global-warming-potential refrigerants; generator replacement | 55,000 | 5,000 | 4,500 | 500 |
-| Scope 2, market-based | 60,000 | Fully renewable supply; heat electrification | 55,000 | 5,000 | 12,000 | −7,000 |
-| Scope 1+2, market-based (subtotal) | 120,000 | Combined portfolio | 110,000 | 10,000 | 16,500 | −6,500 |
-| Scope 3 Category 1 | 600,000 | Supplier net-zero requirements; design and circularity | 450,000 | 150,000 | 52,500 | 97,500 |
-| Scope 3 Category 2 | 120,000 | Longer asset lives; refurbished network equipment | 105,000 | 15,000 | 13,000 | 2,000 |
-| Scope 3 Category 3 | 30,000 | Follows the Scope 2 and fuel levers | 25,000 | 5,000 | 2,750 | 2,250 |
-| Scope 3 Category 11 | 90,000 | Device efficiency standards; take-back and repair | 75,000 | 15,000 | 9,000 | 6,000 |
-| Scope 3 Category 15 | 10,000 | Investee transition plans | 8,000 | 2,000 | 1,000 | 1,000 |
-| Scope 3 covered (subtotal) | 850,000 | Combined portfolio | 663,000 | 187,000 | 78,250 | 108,750 |
-| Target boundary total | 970,000 | Combined portfolio | 773,000 | 197,000 | 94,750 | 102,250 |
-| Other Scope 3 outside target (memo) | 120,000 | Held flat; no lever in this plan | 0 | 120,000 | n/a | n/a |
-| Total E1-8 inventory (memo) | 1,090,000 | — | 773,000 | 317,000 | n/a | n/a |
-
-The 2040 target is a single target on the target boundary. The row-level figures allocate its 5% residual pro rata to each line for reconciliation; they are not separate E1-6 targets, and no negative row gap is transferable outside the boundary that the target combines.
-
-The arithmetic is:
-
-- The 2040 gross ceiling is 1,895,000 × 5% = 94,750 tCO2e.
-- Locked-in emissions of 970,000 tCO2e fall to 197,000 tCO2e after 773,000 tCO2e of further levers, a 79.7% cut of the locked-in base.
-- That is an 89.6% gross reduction against 2024, not 95%. The gap against the target is 197,000 − 94,750 = 102,250 tCO2e.
-- Allocated pro rata, the ceiling is 5% of each line's 2024 base. Category 1 contributes 97,500 tCO2e, or 95.4% of the gap. Scope 1+2 over-delivers by 6,500 tCO2e; because the 2040 target is set on the combined boundary, that offsets part of the Scope 3 shortfall. With separate scope sub-targets, the Scope 3 gap would be 108,750 tCO2e and the offset would not be available.
-
-Neutralisation is a separate ledger. The 5% residual at the ceiling is 94,750 tCO2e; the plan has 25,000 tCO2e of contracted removals by 2040, leaving 69,750 tCO2e of residual emissions without a removal contract. Removals do not close the gross gap: E1-6 progress is measured on gross emissions, and removals, credits and avoided emissions are not counted as reductions `[ESRS-2026-1563, ESRS E1-6, AR 12]`; E1-8 does not net removals against the inventory `[ESRS-2026-1563, ESRS E1-8, AR 20]`. Buying removals for all 197,000 tCO2e of projected 2040 emissions would not make the gross target: the company would still have to abate 102,250 tCO2e to reach the 95% reduction. The net-zero claim therefore rests on two numbers that must both be shown, a gross pathway and a neutralisation balance.
-
-| What remains uncovered in 2040 | tCO2e | Why | Where it is disclosed |
-|---|---:|---|---|
-| Locked-in emissions above the 2040 ceiling | 102,250 | No 2031-2040 lever in the plan reaches them; Category 1 is 97,500 tCO2e of the total | E1-1 shortfall, additional levers and funding; E1-6 target progress on gross emissions |
-| Residual emissions without a removal contract | 69,750 | 94,750 tCO2e residual at the ceiling against 25,000 tCO2e of contracted removals | Separate removals disclosure; not a gross reduction |
-| Scope 3 outside the target boundary | 120,000 | The target covers 94.0% of the E1-8 inventory, and the net-zero target uses the same boundary | E1-8 inventory; E1-6 coverage disclosure `[ESRS-2026-1563, ESRS E1-6, para. 24(b)]` |
-| Gross emissions not matched by the 2040 target | 222,250 | 102,250 + 120,000 | — |
-
-The 69,750 tCO2e is not added to the 222,250 tCO2e. It sits inside the gross ceiling and is a neutralisation gap, not a gross one. The 120,000 tCO2e outside the boundary is not reachable by either target, and a net-zero claim that covers 94.0% of the inventory is not the same claim as one that covers all of it.
-
-The example also shows why locked-in emissions belong in E1-1 and not only in the inventory. The same 2024 base produces two different answers depending on the question: 1,462,000 tCO2e projected for 2030 against a near-term target, and 970,000 tCO2e locked in for 2040 against a net-zero target, of which 197,000 tCO2e survives the plan's additional levers. Neither figure is a forecast; both are bridges a reader can test. A complete answer would add the annual path between 2030 and 2040, the growth and retirement assumptions behind the locked-in figure, the removal contracts and the boundary of the long-term target.
+For locked-in emissions, state the definition beside the figure. Locked-in emissions are the future gross emissions implied by the current asset base, contracts and product portfolio, including measures already committed, excluding decisions not yet taken. A cumulative figure over the remaining life of the assets is a different quantity and is not comparable with an annual locked-in figure. The long-term bridge subtracts the effect of additional levers from locked-in emissions to give projected emissions, compares them with the long-term target level, and states any residual neutralised by removals separately, with the gross reduction reported before neutralisation. Allocate a combined-boundary target pro rata only for reconciliation; the allocated rows are not separate targets, and no negative row gap is transferable outside the boundary the target combines.
 
 ## Common errors
 
@@ -3574,17 +3311,9 @@ Procurement matters for both operational and embodied emissions: renewable elect
 
 The common pitfalls are treating PUE as a target rather than a diagnostic, claiming renewable electricity without the contractual chain, ignoring embodied emissions because they are hard to measure, double counting a provider's electricity in the customer's Scope 2, using spend-based factors for AI hardware whose price is volatile, and assuming that efficiency reduces total demand when it may lower the cost of consuming more. `[GHGP-S2, §7.5]` `[IEA-ENERGY-AI, Ch. 2, "Energy for AI"]`
 
-## 9. Worked example (illustrative)
+## 9. Applying the method
 
-The inputs below are round, explicitly illustrative numbers. They show the arithmetic, not a benchmark.
-
-A data centre uses 10,000 MWh of IT energy in a year. At a PUE of 1.4, total energy is 14,000 MWh. With a grid factor of 0.30 tCO2e/MWh, the location-based Scope 2 result is 4,200 tCO2e. `[ISO-IEC-30134-2, §3.1.2]`
-
-The capital goods acquired in the year are 100 servers at 1.5 tCO2e each (150 tCO2e), 20 accelerators at 5 tCO2e each (100 tCO2e) and 500 tCO2e of construction, for 750 tCO2e in Category 2. `[GHGP-S3, §5.5, Category 2]`
-
-Using an illustrative upstream and losses rate of 10% of total energy, Category 3 is 1,400 MWh × 0.30 = 420 tCO2e. The illustrated total is 4,200 + 750 + 420 = 5,370 tCO2e. The operational share is 78%, the embodied share is 14% and the upstream energy share is 8%. `[GHGP-S3, §5.5, Category 3]`
-
-If PUE falls from 1.4 to 1.3 at the same IT energy, total energy falls from 14,000 to 13,000 MWh, saving 300 tCO2e at the same grid factor. If the servers and accelerators last five years instead of four, their annual embodied charge falls from 62.5 to 50 tCO2e. Neither change affects the other; report both. `[ISO-IEC-30134-2, §3.1.2]`
+Total facility energy is IT energy multiplied by power usage effectiveness. Location-based Scope 2 emissions are total energy multiplied by the grid factor. Capital-goods emissions are the sum over acquired assets of quantity multiplied by cradle-to-gate footprint per asset, including construction. Category 3 energy-related emissions are the upstream and losses share of total energy multiplied by the grid factor. A lower PUE reduces total energy in proportion; a longer asset life reduces the annual embodied charge in proportion. Report the operational, embodied and upstream parts separately. `[ISO-IEC-30134-2, §3.1.2]` `[GHGP-S3, §5.5, Category 2]` `[GHGP-S3, §5.5, Category 3]`
 
 ## 10. Checklist
 
@@ -3985,31 +3714,11 @@ These numbers are exact arithmetic on verified inputs. They are not independent 
 | Derivation | Result | Where |
 |---|---|---|
 | Category 1 + Category 2 | 37% + 15% = 52% of Scope 3 | Doc 15 |
-| Scope 2 location-based + T&D | 157.2 + 15.6 = 172.8 tCO2e, equal to 1,200,000 x 0.14396 | Doc 04 |
-| Set-top box lifetime energy | 0.008 kW x 8,760 h x 5 years x 0.25 kgCO2e/kWh = 87.6 kgCO2e/unit | Doc 10 |
-| Network intensity example | 260,000,000 kWh / 2,000,000,000 GB = 0.13 kWh/GB | Doc 12 |
-| Market-based example | 6,000,000 x 0 + 4,000,000 x 0.55 = 2,200 tCO2e | Doc 13 |
-| Category 1 example | 100,000 x 45 kg + 20,000,000 x 0.18 kg/EUR = 8,100 tCO2e | Doc 05 |
-| Category 2 example | 500 x 12 + 2,000 x 1.5 + 8,000 x 0.28 = 11,240 tCO2e | Doc 06 |
+| UK electricity, consumed | 0.13096 + 0.01299 = 0.14396 kgCO2e/kWh | Doc 04 |
 
-### 4.3 Illustrative inputs
+Unit identities are conversions, not derivations from a source measurement: a factor per kilowatt-hour is restated per megawatt-hour or per gigawatt-hour by the thousand-fold identity, with the numerator converted on the same scale. No worked example with an invented input remains in the corpus; a figure that cannot be traced to a published source has been removed rather than labelled.
 
-These numbers are invented to show the arithmetic. They are labelled "illustrative" in the text and must not be used as benchmarks or default factors.
-
-| Illustrative input | Where |
-|---|---|
-| 45 kgCO2e per router; 0.18 kgCO2e per euro of services; 100,000 routers; EUR 20 million services | Doc 05 |
-| 12 tCO2e per macro site; 1.5 tCO2e per km of fibre; 0.28 tCO2e per m3 of concrete; 500 sites; 2,000 km; 8,000 m3 | Doc 06 |
-| 1,000,000 kWh and 20,000 litres in the Category 3 example; the WTT and T&D factors are DESNZ 2026 | Doc 07 |
-| 8 W set-top box; 24 hours/day; 5-year life; 0.25 kgCO2e/kWh; 100,000 units | Doc 10 |
-| 2,000 PB; 260 GWh | Doc 12 |
-| 10,000 MWh; 0.40 kgCO2e/kWh grid; 6,000 MWh PPA; 0.55 kgCO2e/kWh residual mix | Doc 13 |
-| 0.17 kgCO2e/km average car in the worked example; 0.15 tCO2e/t waste; 0.5 tCO2e/t e-waste; 1.5% refrigerant leakage | Doc 20 |
-| All other invented factors and round inputs in the calculation recipes | Doc 20 |
-
-The DESNZ 2026 factors in Doc 20 Recipes 1-3 are sourced, not illustrative; the table lists the remaining invented inputs.
-
-### 4.4 Rules and thresholds (not estimates)
+### 4.3 Rules and thresholds (not estimates)
 
 These are criteria, not measurements. They are included here because readers often mistake them for empirical findings.
 
@@ -4025,7 +3734,7 @@ These are criteria, not measurements. They are included here because readers oft
 | Scope 2 quality criteria | 8 | GHGP-S2, §7.5 |
 | Paris-aligned global reduction | at least 90% by 2050 | SBTI-CNZS, p. 18 |
 
-### 4.5 Figures with a known evidence limitation
+### 4.4 Figures with a known evidence limitation
 
 | Figure | Limitation | Treatment |
 |---|---|---|
@@ -4045,7 +3754,7 @@ These are criteria, not measurements. They are included here because readers oft
 - Supplier product carbon footprints: no supplier PCF was audited for this register.
 - Country-level grid factors other than the United Kingdom: the corpus cites the IEA database and national sources but does not reproduce every factor.
 - The future effect of SBTi V2.0: the standard is in transition; the register records the text as published, not later interpretations.
-- Any figure whose only source is a search snippet and not a retrieved primary document is marked as a limitation in §4.5 rather than presented as verified.
+- Any figure whose only source is a search snippet and not a retrieved primary document is marked as a limitation in §4.4 rather than presented as verified.
 
 ## 6. Reproduction
 

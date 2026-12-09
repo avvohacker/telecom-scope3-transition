@@ -43,37 +43,23 @@ class EmissionFactorTest(unittest.TestCase):
                 f"the UK electricity factor {value} is missing from Doc 04",
             )
 
-    def test_category_3_example_uses_current_wtt_factors(self) -> None:
-        for value in ("0.03682", "0.61101", "62,030.2", "62.0"):
+    def test_category_3_uses_current_wtt_factors(self) -> None:
+        for value in ("0.03682", "0.61101", "0.01299"):
             self.assertIn(
                 value,
                 self.category_3,
-                f"the Category 3 example is missing {value}",
+                f"Category 3 is missing DESNZ factor {value}",
             )
         for stale in ("0.0311", "0.548"):
             self.assertNotIn(
                 stale,
                 self.category_3,
-                f"the Category 3 example still contains stale factor {stale}",
+                f"Category 3 still contains stale factor {stale}",
             )
-
-        total_kg = (
-            Decimal(1_000_000) * (WTT_ELECTRICITY + T_AND_D)
-            + Decimal(20_000) * WTT_DIESEL
-        )
-        self.assertEqual(
-            quantize(total_kg, 1),
-            Decimal("62030.2"),
-            "the Category 3 example total does not follow from its factors",
-        )
-        self.assertEqual(
-            quantize(total_kg / 1000, 1),
-            Decimal("62.0"),
-            "the Category 3 example total is not 62.0 tCO2e",
-        )
+        self.assertNotIn("Worked example", self.category_3)
 
     def test_recipes_use_current_diesel_and_electricity_wtt_factors(self) -> None:
-        for value in ("0.61101", "0.03682", "12,220.2", "44,184", "59.8"):
+        for value in ("0.61101", "0.03682", "0.01299", "0.13096"):
             self.assertIn(
                 value,
                 self.recipes,

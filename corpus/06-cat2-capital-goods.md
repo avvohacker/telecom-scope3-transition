@@ -86,18 +86,9 @@ Supplier data for radio and data-centre equipment, average factors for civil wor
 - **Finance leases.** If the company capitalises the asset, treat it as a capital good and disclose the treatment. If it is an operating lease, the asset is likely Category 8 for the lessee.
 - **Decommissioning and transfers out.** Removing an asset does not create a negative Category 2 entry. Report disposals in Category 5 or 12 as appropriate.
 
-## Worked example (illustrative)
+## Applying the methods
 
-An operator builds 500 macro sites and 2,000 km of fibre in a year.
-
-```text
-Macro sites: 500 x 12 tCO2e per site        = 6,000 tCO2e
-Fibre:       2,000 km x 1.5 tCO2e per km    = 3,000 tCO2e
-Civil works: 8,000 m3 concrete x 0.28 tCO2e/m3 = 2,240 tCO2e
-Category 2 total                            = 11,240 tCO2e
-```
-
-The factors are invented for illustration. A real assessment separates equipment, cable, ducts, trenches and reinstatement, and uses country-specific concrete and steel factors.
+For each asset type, emissions are quantity acquired in the year multiplied by its cradle-to-gate factor: sites by a per-site factor, cable by a per-length factor, and civil works by a per-volume factor for the material used. Sum the asset types without double counting equipment that is also in Category 1 when expensed. A real assessment separates equipment, cable, ducts, trenches and reinstatement, and uses country-specific concrete and steel factors.
 
 ## Reduction levers
 

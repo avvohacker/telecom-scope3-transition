@@ -55,15 +55,9 @@ attribution factor = outstanding project debt or equity / total project cost
 
 For listed equity, the outstanding amount is the market value of the shares held; for corporate bonds, the book value of the debt. `[PCAF, Part A, "Attribution of emissions", p. 41]`
 
-## Worked example (illustrative)
+## Applying the attribution factor
 
-An operator holds a 30% equity stake in a fibre joint venture. The joint venture emits 40,000 tCO2e in Scope 1 and 2. The operator's share of the enterprise value is 30%.
-
-```text
-financed emissions = 0.30 x 40,000 tCO2e = 12,000 tCO2e
-```
-
-If the investment is debt rather than equity, replace the ownership share with the ratio of outstanding debt to total project cost. The numbers are invented to show the arithmetic.
+Financed emissions are the attribution factor multiplied by the investee's Scope 1 and 2 emissions. For equity, the factor is the ownership share; for debt, replace the ownership share with the ratio of outstanding debt to total project cost. The share and the investee emissions must come from the investment record and the investee's reporting, not from an assumption.
 
 ## Data quality
 

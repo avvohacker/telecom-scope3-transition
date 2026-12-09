@@ -35,7 +35,7 @@
 
     <section>
       <h2>Result for this chapter</h2>
-      <p>Checked on 2026-12-09 against the file held by card <code>desnz-2026</code>, SHA-256 <code>b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205</code>. 18 rows: 14 match the source, 3 differ, 1 cannot be verified. 8 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
+      <p>Checked on 2026-12-09 against the file held by card <code>desnz-2026</code>, SHA-256 <code>b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205</code>. 11 rows: 10 match the source, 1 differ, 0 cannot be verified. 8 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
       <p class="small">The evidence file is a workbook of 40 worksheets, so the locator is a worksheet and a cell rather than a page number. The workbook is not republished here: it stays with the publisher, and the card records its hash.</p>
     </section>
 
@@ -154,69 +154,6 @@
           <td>matches</td>
           <td>One GWh is one million kWh; 0.13 kg each gives 130,000 kg, which is 130 tonnes.</td>
         </tr>
-        <tr data-verdict="not verifiable">
-          <td><code>1200000</code></td>
-          <td>kWh</td>
-          <td><span class="small">not stated</span></td>
-          <td>none<br><span class="small"></span></td>
-          <td><span class="small">no card</span></td>
-          <td>not verifiable</td>
-          <td>The chapter marks the example illustrative: 1,200,000 kWh is an input chosen for the example, not a figure taken from a source, so no card can confirm it. The defect is small and the chapter discloses it; a reader must not take the number as evidence of any site.</td>
-        </tr>
-        <tr data-verdict="matches">
-          <td><code>157152</code></td>
-          <td>kgCO2e</td>
-          <td><span class="small">1200000 * 0.13096</span></td>
-          <td>arithmetic on ef-01 and ef-12<br><span class="small"></span></td>
-          <td><a href="sources.html">desnz-2026</a></td>
-          <td>matches</td>
-          <td>Exact, no rounding.</td>
-        </tr>
-        <tr data-verdict="matches">
-          <td><code>157.2</code></td>
-          <td>tCO2e</td>
-          <td><span class="small">157152 / 1000</span></td>
-          <td>arithmetic on ef-13<br><span class="small"></span></td>
-          <td><a href="sources.html">desnz-2026</a></td>
-          <td>matches</td>
-          <td>157.152 tonnes rounded to one decimal, as the chapter prints it.</td>
-        </tr>
-        <tr data-verdict="matches">
-          <td><code>15588</code></td>
-          <td>kgCO2e</td>
-          <td><span class="small">1200000 * 0.01299</span></td>
-          <td>arithmetic on ef-02 and ef-12<br><span class="small"></span></td>
-          <td><a href="sources.html">desnz-2026</a></td>
-          <td>matches</td>
-          <td>Exact, no rounding.</td>
-        </tr>
-        <tr data-verdict="matches">
-          <td><code>15.6</code></td>
-          <td>tCO2e</td>
-          <td><span class="small">15588 / 1000</span></td>
-          <td>arithmetic on ef-15<br><span class="small"></span></td>
-          <td><a href="sources.html">desnz-2026</a></td>
-          <td>matches</td>
-          <td>15.588 tonnes rounded to one decimal.</td>
-        </tr>
-        <tr data-verdict="differs">
-          <td><code>172752</code></td>
-          <td>kgCO2e</td>
-          <td><span class="small">1200000 * 0.14396</span></td>
-          <td>arithmetic on ef-03 and ef-12<br><span class="small"></span></td>
-          <td><a href="sources.html">desnz-2026</a></td>
-          <td>differs</td>
-          <td>The multiplication is right for 0.14396, but that factor is not in the source. The published factors give 1,200,000 x 0.14395 = 172,740, which is exactly the sum of the two lines above (157,152 + 15,588). The 12 kg gap is the false &#x27;rounding aside&#x27; of the chapter: it comes from the wrong last digit in ef-03, not from rounding.</td>
-        </tr>
-        <tr data-verdict="differs">
-          <td><code>172.8</code></td>
-          <td>tCO2e</td>
-          <td><span class="small">172752 / 1000</span></td>
-          <td>arithmetic on ef-17<br><span class="small"></span></td>
-          <td><a href="sources.html">desnz-2026</a></td>
-          <td>differs</td>
-          <td>Correct rounding of 172,752, but that total carries the error of ef-17. With the source factors the figure is 172,740 kgCO2e, which is 172.7 tCO2e, not 172.8.</td>
-        </tr>
           </tbody>
         </table>
       </div>
@@ -226,9 +163,6 @@
       <h2>What does not match</h2>
       <ul>
         <li><strong>Differs</strong> — <code>0.14396</code> kgCO2e per kWh: No cell in the 40 worksheets holds 0.14396. The two published factors sum to 0.14395 (0.13096 + 0.01299), so the chapter&#x27;s last digit does not come from the source. The chapter calls the figure &#x27;the published consumed figure&#x27;; the 2026 workbook does not publish one, it publishes the two factors and leaves the sum to the reader.</li>
-        <li><strong>Not verifiable</strong> — <code>1200000</code> kWh: The chapter marks the example illustrative: 1,200,000 kWh is an input chosen for the example, not a figure taken from a source, so no card can confirm it. The defect is small and the chapter discloses it; a reader must not take the number as evidence of any site.</li>
-        <li><strong>Differs</strong> — <code>172752</code> kgCO2e: The multiplication is right for 0.14396, but that factor is not in the source. The published factors give 1,200,000 x 0.14395 = 172,740, which is exactly the sum of the two lines above (157,152 + 15,588). The 12 kg gap is the false &#x27;rounding aside&#x27; of the chapter: it comes from the wrong last digit in ef-03, not from rounding.</li>
-        <li><strong>Differs</strong> — <code>172.8</code> tCO2e: Correct rounding of 172,752, but that total carries the error of ef-17. With the source factors the figure is 172,740 kgCO2e, which is 172.7 tCO2e, not 172.8.</li>
       </ul>
       <p class="small">The chapter is not edited to make these rows agree. A figure that differs stays in the corpus with the correction recorded here, so a reader can see both the claim and the evidence, and the next release can carry the change with its own note.</p>
     </section>

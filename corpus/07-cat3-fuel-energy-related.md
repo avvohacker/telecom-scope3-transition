@@ -50,18 +50,11 @@ WTT emissions (kgCO2e) = activity (litres or kWh) x WTT factor
 T&D losses (kgCO2e)    = electricity consumed (kWh) x loss factor
 ```
 
-## Worked example (illustrative quantities, UK 2026 factors)
+## Applying the factors
 
-A site consumes 1,000,000 kWh of grid electricity and 20,000 litres of diesel in backup generators.
+The UK 2026 DESNZ factors are 0.03682 kgCO2e per kilowatt-hour for electricity well-to-tank, 0.01299 kgCO2e per kilowatt-hour for transmission and distribution losses, and 0.61101 kgCO2e per litre for diesel well-to-tank `[DESNZ-2026, "WTT- fuels", "WTT- UK electricity" and "Transmission and distribution" worksheets]`.
 
-```text
-Electricity WTT: 1,000,000 kWh x 0.03682 kgCO2e/kWh = 36,820 kgCO2e
-T&D losses:      1,000,000 kWh x 0.01299 kgCO2e/kWh = 12,990 kgCO2e
-Diesel WTT:      20,000 L x 0.61101 kgCO2e/L        = 12,220.2 kgCO2e
-Category 3 total                                    = 62,030.2 kgCO2e = 62.0 tCO2e
-```
-
-The WTT and T&D factors above are the UK 2026 DESNZ values; the activity quantities are illustrative. Use the current DESNZ, IEA or national set for the reporting year. `[DESNZ-2026, "WTT- fuels", "WTT- UK electricity" and "Transmission and distribution" worksheets]` `[IEA, Emissions Factors 2025]`
+For each energy carrier, well-to-tank emissions are activity multiplied by the upstream factor, and transmission and distribution losses are purchased electricity multiplied by the loss factor. The UK 2026 DESNZ values are the electricity well-to-tank factor, the transmission and distribution loss factor and the diesel well-to-tank factor cited in the calculation section; apply them to the reporting year's metered activity. Use the current DESNZ, IEA or national set for the reporting year. `[DESNZ-2026, "WTT- fuels", "WTT- UK electricity" and "Transmission and distribution" worksheets]` `[IEA, Emissions Factors 2025]`
 
 ## Interaction with Scope 2 methods
 

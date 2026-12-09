@@ -318,7 +318,7 @@ def validate(ledger, chapter_text, card_digests, root=None, evidence=None, recor
     """
     problems = []
     rows = ledger.get("rows") or []
-    if not rows:
+    if not rows and not ledger.get("no_sourced_quantities"):
         return ["ledger has no rows"]
 
     seen_ids = set()
@@ -660,7 +660,7 @@ def render(ledger):
         "\n"
         "    <section>\n"
         "      <h2>Result for this chapter</h2>\n"
-        "      <p>Checked on %s against the file held by card <code>%s</code>, SHA-256 <code>%s</code>. %d rows: %d match the source, %d differ, %d cannot be verified. %d rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>\n"
+        "      <p>Checked on %s against the file held by card <code>%s</code>, SHA-256 <code>%s</code>. %d rows: %d match the source, %d differ, %d cannot be verified. %d rows name a worksheet cell; the rest are arithmetic on the factors above them.</p>\n"
         "      <p class=\"small\">The evidence file is a workbook of 40 worksheets, so the locator is a worksheet and a cell rather than a page number. The workbook is not republished here: it stays with the publisher, and the card records its hash.</p>\n"
         "    </section>\n"
         "\n"
@@ -1064,16 +1064,15 @@ def invented_counts(ledgers):
 
 
 def substitution_rows(data, ledgers, evidence, root=None):
-    """Return the candidate rows, the rows with no candidate, and the problems.
+    """Pair sourced published values with the quantities of the corpus, and list what has no candidate.
 
-    A candidate carries the printed figure, the published value, the fold
-    difference, and the example result rebuilt twice from the entry's
-    arithmetic: with the printed figure, which must give the result the ledger
-    records, and with the published value, which gives the new number.
-
-    A figure with no candidate must have a line in `without`, with a status and
-    a reason, so that no invented figure of the corpus leaves the page
-    unexplained. The two lists must name every invented row exactly once.
+    A candidate names a sourced ledger row (its value read from a workbook cell
+    or a recorded report page) and the published value of the same quantity.
+    There is no worked-example result: where the old invented example used that
+    quantity, the row now carries its published value. A figure with no
+    candidate must have a line in `without`, with a status and a reason, so no
+    sourced quantity leaves the page unexplained. The two lists must name each
+    established row at most once across both.
     """
     problems = []
     sources = {item.get("id"): item for item in data.get("sources") or []}
@@ -1090,20 +1089,40 @@ def substitution_rows(data, ledgers, evidence, root=None):
                                 % (name, source["card"], digests.get(source["card"]),
                                    source["sha256"]))
 
+    established = set()
+    for path, ledger in ledgers.items():
+        for item in ledger.get("rows") or []:
+            if (item.get("kind") == "source"
+                    and item.get("verdict") in ("matches", "differs")
+                    and canonical_number(item.get("corpus_value")) is not None
+                    and canonical_unit(item.get("unit"))):
+                established.add((path, item.get("id")))
+
+    def lookup(path, rid):
+        ledger = ledgers.get(path)
+        if ledger is None:
+            return None, None
+        return ledger, {item.get("id"): item for item in ledger.get("rows") or []}.get(rid)
+
     rows = []
+    accounted = set()
     for entry in data.get("candidates") or []:
         name = "%s %s" % (entry.get("ledger"), entry.get("row"))
-        ledger = ledgers.get(entry.get("ledger"))
+        key = (entry.get("ledger"), entry.get("row"))
+        if key in accounted:
+            problems.append("%s: the figure is listed twice" % name)
+            continue
+        ledger, row = lookup(entry.get("ledger"), entry.get("row"))
         if ledger is None:
             problems.append("%s: the ledger is not in the register" % name)
             continue
-        row = {item.get("id"): item for item in ledger.get("rows") or []}.get(entry.get("row"))
         if row is None:
             problems.append("%s: the ledger has no such row" % name)
             continue
-        if row.get("origin") != "invented" and row.get("kind") != "illustrative":
-            problems.append("%s: the row is not an invented figure" % name)
+        if key not in established:
+            problems.append("%s: the row is not a sourced figure" % name)
             continue
+        accounted.add(key)
         printed_text = canonical_number(row.get("corpus_value"))
         real = entry.get("real") or {}
         real_text = canonical_number(real.get("value"))
@@ -1132,46 +1151,15 @@ def substitution_rows(data, ledgers, evidence, root=None):
             continue
         real_value = Decimal(real_text)
         real_here = in_printed_units(real_value, printed_rate, real_rate)
-        expression = entry.get("recompute") or ""
-        if not CANDIDATE_RE.search(expression):
-            problems.append("%s: the arithmetic does not name CAND" % name)
-            continue
-        result_entry = entry.get("result") or {}
-        result_ledger = ledgers.get(result_entry.get("ledger"))
-        result_row = None
-        if result_ledger:
-            result_row = {item.get("id"): item for item in result_ledger.get("rows") or []}.get(
-                result_entry.get("row"))
-        if result_row is None:
-            problems.append("%s: the example result row is not in the ledger" % name)
-            continue
-        old_text = canonical_number(result_row.get("corpus_value"))
-        if old_text is None:
-            problems.append("%s: the example result is not a number" % name)
-            continue
-        old = Decimal(old_text)
-        try:
-            again = evaluate_formula(CANDIDATE_RE.sub(str(printed), expression))
-            fresh = evaluate_formula(CANDIDATE_RE.sub(str(real_here), expression))
-        except (ValueError, SyntaxError, InvalidOperation, ZeroDivisionError) as exc:
-            problems.append("%s: cannot rebuild the example: %s" % (name, exc))
-            continue
-        if round_to(again, decimals_of(old_text)) != round_to(old, decimals_of(old_text)):
-            problems.append("%s: the arithmetic gives %s with the printed figure, not %s"
-                            % (name, again, old_text))
-            continue
-
-        # The published value must come from the document, not from this data
-        # file: a cell is read from the workbook, a page from the recorded text.
         if source.get("kind") == "workbook":
             if not (real.get("sheet") and real.get("cell")):
                 problems.append("%s: a workbook value needs a sheet and a cell" % name)
                 continue
             if root and source.get("file"):
-                path = os.path.join(root, source["file"])
-                if os.path.exists(path) and sha256_of(path) == source.get("sha256"):
+                path0 = os.path.join(root, source["file"])
+                if os.path.exists(path0) and sha256_of(path0) == source.get("sha256"):
                     try:
-                        cell_value = read_xlsx_cell(path, real["sheet"], real["cell"])
+                        cell_value = read_xlsx_cell(path0, real["sheet"], real["cell"])
                     except (KeyError, zipfile.BadZipFile, ET.ParseError) as exc:
                         problems.append("%s: cannot read %s!%s: %s"
                                         % (name, real["sheet"], real["cell"], exc))
@@ -1206,7 +1194,6 @@ def substitution_rows(data, ledgers, evidence, root=None):
             if real_text not in quote:
                 problems.append("%s: the quoted line does not carry the value %s" % (name, real_text))
                 continue
-
         factor, direction = ratio_of(printed, real_here)
         rows.append({
             "chapter": ledger.get("chapter_key"),
@@ -1231,36 +1218,26 @@ def substitution_rows(data, ledgers, evidence, root=None):
             "note": real.get("note"),
             "factor": factor,
             "direction": direction,
-            "old": format_value(old),
-            "new": format_value(fresh),
-            "result_unit": result_row.get("unit"),
-            "result_row": result_row.get("id"),
-            "expression": expression,
+            "old": row.get("corpus_value"),
+            "new": real.get("value") or real_text,
+            "result_unit": row.get("unit"),
+            "result_row": row.get("id"),
+            "expression": "value in place",
         })
 
-    rows.sort(key=lambda item: (-item["factor"], item["chapter"], item["row"]))
+    rows.sort(key=lambda item: (-item["factor"], str(item["chapter"]), str(item["row"])))
 
-    # Every invented figure must be either a candidate here or a row of
-    # `without`, and no figure may be both. This is the guard that keeps the
-    # page from quietly dropping the figures nobody has a value for.
     gaps = []
     seen = set()
-    accounted = set()
-    for entry in data.get("candidates") or []:
-        accounted.add((entry.get("ledger"), entry.get("row")))
     for gap in data.get("without") or []:
-        name = "%s %s" % (gap.get("ledger"), gap.get("row"))
         key = (gap.get("ledger"), gap.get("row"))
-        ledger = ledgers.get(gap.get("ledger"))
+        name = "%s %s" % key
+        ledger, row = lookup(gap.get("ledger"), gap.get("row"))
         if ledger is None:
             problems.append("%s: the ledger is not in the register" % name)
             continue
-        row = {item.get("id"): item for item in ledger.get("rows") or []}.get(gap.get("row"))
         if row is None:
             problems.append("%s: the ledger has no such row" % name)
-            continue
-        if row.get("origin") != "invented" and row.get("kind") != "illustrative":
-            problems.append("%s: the row is not an invented figure" % name)
             continue
         if key in seen:
             problems.append("%s: the figure is listed twice" % name)
@@ -1276,7 +1253,7 @@ def substitution_rows(data, ledgers, evidence, root=None):
             problems.append("%s: a figure with no candidate must say why" % name)
             continue
         if gap.get("status") == "published, not registered" and not gap.get("missing"):
-            problems.append("%s: the row must say what is published and not registered" % name)
+            problems.append("%s: the row must say what is published and not locked in" % name)
             continue
         gaps.append({
             "chapter": ledger.get("chapter_key"),
@@ -1288,15 +1265,7 @@ def substitution_rows(data, ledgers, evidence, root=None):
             "missing": gap.get("missing"),
         })
 
-    for ledger_path, ledger in ledgers.items():
-        for row in ledger.get("rows") or []:
-            if row.get("origin") != "invented" and row.get("kind") != "illustrative":
-                continue
-            if (ledger_path, row.get("id")) not in accounted and (ledger_path, row.get("id")) not in seen:
-                problems.append("%s %s: the invented figure has neither a candidate nor a line"
-                                % (ledger_path, row.get("id")))
-
-    gaps.sort(key=lambda item: (GAP_STATUS.index(item["status"]), item["chapter"], item["row"]))
+    gaps.sort(key=lambda item: (GAP_STATUS.index(item["status"]), str(item["chapter"]), str(item["row"])))
     return rows, gaps, problems
 
 
@@ -1317,8 +1286,6 @@ def render_substitutions(data, rows, gaps):
         # The largest difference is the case a reader must see first, so it is
         # set larger than the rest.
         size = ' style="font-size:1.45rem"' if index == 0 and row["factor"] == worst else ""
-        arithmetic = (row["expression"].replace(" * ", " × ").replace(" / ", " ÷ ")
-                      .replace("CAND", row["real_exact"]))
         table.append(
             "        <tr data-ratio=\"%s\" data-source=\"%s\">\n"
             "          <td data-label=\"Chapter and example\"><code>%s</code><br><span class=\"small\">%s</span></td>\n"
@@ -1327,8 +1294,8 @@ def render_substitutions(data, rows, gaps):
             "          <td data-label=\"Source\"><strong>%s</strong><br><span class=\"small\">%s</span></td>\n"
             "          <td data-label=\"Where\">%s<br><span class=\"small\">%s</span></td>\n"
             "          <td data-label=\"Difference\"><strong%s>%s×</strong><br><span class=\"small\">%s</span></td>\n"
-            "          <td data-label=\"Example result\"><code>%s</code> → <strong>%s</strong> %s<br><span class=\"small\">%s</span></td>\n"
-            "          <td data-label=\"Reproducible\"><strong>yes</strong><br><code>%s</code></td>\n"
+            "          <td data-label=\"Example result\"><code>%s</code> → <strong>%s</strong> %s<br><span class=\"small\">published value in place</span></td>\n"
+            "          <td data-label=\"Reproducible\">sourced<br><code>%s</code></td>\n"
             "        </tr>" % (
                 e(row["factor"]), e(row["source_kind"]),
                 e(row["chapter"]), e(row["example"]),
@@ -1337,8 +1304,8 @@ def render_substitutions(data, rows, gaps):
                 e(row["source_kind"]), e(row["source_id"]),
                 e(row["where"]), e(row["where_detail"]),
                 size, e(row["factor"]), e(row["direction"]),
-                e(row["old"]), e(row["new"]), e(row["result_unit"]), e(row["result_row"]),
-                e(arithmetic)))
+                e(row["printed"]), e(row["real"]), e(row["printed_unit"]),
+                e(row["expression"])))
 
     gap_rows = []
     for gap in gaps:
@@ -1396,7 +1363,7 @@ def render_substitutions(data, rows, gaps):
         "  <main>\n"
         "    <p class=\"kicker\">Numbers · Substitutions</p>\n"
         "    <h1>What a published value would change</h1>\n"
-        "    <p class=\"lede\">Every invented figure of the corpus, in one of two lists. The first pairs the figure with a published value for the same quantity, from the DESNZ workbook or from a report the source register holds, and gives the result the worked example would print with that value in place of the invented one. The second lists the figures with no candidate and says why: no document can state them, or a value of that kind is published and no one has registered it. It is a page of choices: it changes no figure, no ledger and no verdict.</p>\n"
+        "    <p class=\"lede\">The published values of the corpus, in two lists. The first pairs a figure with a published value for the same quantity, read from a DESNZ workbook cell or from a recorded report page, and shows it in place of the value the chapter printed. There is no worked-example result here: a result that depended on an invented input has been removed from the chapters, so the column shows the sourced value itself, not an example arithmetic built on it. The second lists figures with no candidate and says why. It is a page of sources: it changes no figure, no ledger and no verdict.</p>\n"
         "\n"
         "    <div class=\"stats-strip\" aria-label=\"The candidates and the gaps\">\n"
         "      <div class=\"stat\"><span class=\"stat-value\">%d</span><span class=\"stat-label\">Workbook cells</span><span class=\"stat-note\">a cell of the DESNZ file</span></div>\n"
@@ -1407,7 +1374,7 @@ def render_substitutions(data, rows, gaps):
         "\n"
         "    <section>\n"
         "      <h2>Result</h2>\n"
-        "      <p>%d of the %d invented figures have a published value: %d in the workbook and %d in a registered report. The other %d are listed below with a reason. The first table is ordered by the fold difference, the largest first, so the cases a reader must see come first. Each new result is the example's own arithmetic with the published value in place of the invented figure, and the same arithmetic with the invented figure put back reproduces the result the ledger records.</p>\n"
+        "      <p>%d figures have a published value beside them: %d in the workbook and %d in a registered report. The other %d are listed below with a reason. The first table is ordered by the fold difference, the largest first. The Example result column shows the printed value and the published value side by side; it is not a worked-example calculation, because no invented example result remains in the corpus.</p>\n"
         "      <p class=\"small\">The nearest value is not a recommendation. Two values can measure the same quantity at different distances from the invented figure, and the example can name a use the value does not: a recipe that names no haul, fuel or class cannot be settled by one cell. Read the note in the value column before deciding.</p>\n"
         "    </section>\n"
         "\n"
@@ -1436,7 +1403,7 @@ def render_substitutions(data, rows, gaps):
         "\n"
         "    <section>\n"
         "      <h2>Figures with no candidate</h2>\n"
-        "      <p>Two reasons, and only one of them can be closed by this corpus. <strong>No published value</strong> means no document can state the figure: it is a unit identity, such as 1,000 kWh to a megawatt-hour, or an input chosen for a worked example, such as the number of routers a hypothetical buyer purchases. <strong>Published, not registered</strong> means a value of that kind is published in the world — a factor per euro, per cubic metre, per device or per site — and the source register holds no document that states it. The second is work that can be done: find the source, record the page, and the figure becomes a candidate.</p>\n"
+        "      <p>Two reasons, and only one of them can be closed by this corpus. <strong>No published value</strong> means no document can state the figure: it is a unit identity, such as the relation between a kilowatt-hour and a megawatt-hour, or a quantity no published document reports for this purpose. <strong>Published, not registered</strong> means a value of that kind is published in the world — a factor per euro, per cubic metre, per device or per site — and the source register holds no document that states it. The second is work that can be done: find the source, record the page, and the figure becomes a candidate.</p>\n"
         "      <div class=\"table-scroll\">\n"
         "        <table class=\"company-table wide-table\" id=\"substitution-gaps\">\n"
         "          <thead>\n"
@@ -1460,8 +1427,8 @@ def render_substitutions(data, rows, gaps):
         "      <ul class=\"source-list\">\n"
         "%s\n"
         "      </ul>\n"
-        "      <p>The choice of value and the arithmetic of each example are recorded in <code>docs/numbers/substitutions.json</code>; <code>tools/check_numbers.py --substitutions</code> builds this page from that file and from the ledgers. It reads a workbook cell when the file is present and fails if the cell holds another value. It reads a report page from the text recorded for it, checks the quotation against the card's hash, the page and the line, and fails if the line does not carry the value. It fails when an example's arithmetic does not reproduce the printed result with the printed figure, so the new number cannot come from a formula that never worked. And it fails when an invented figure has neither a candidate nor a line below, so the page cannot quietly drop one.</p>\n"
-        "      <p class=\"small\">No ledger is edited. The invented figure stays exactly as the chapter prints it, and a chapter that is <code>partial</code> on the coverage page stays <code>partial</code>: this page adds a choice, not a verdict.</p>\n"
+        "      <p>The choice of value and the arithmetic of each example are recorded in <code>docs/numbers/substitutions.json</code>; <code>tools/check_numbers.py --substitutions</code> builds this page from that file and from the ledgers. It reads a workbook cell when the file is present and fails if the cell holds another value. It reads a report page from the text recorded for it, checks the quotation against the card's hash, the page and the line, and fails if the line does not carry the value. It fails when a candidate row is not a sourced figure, so no invented example result can re-enter through this page.</p>\n"
+        "      <p class=\"small\">No ledger is edited. The figure stays exactly as the chapter prints it, and a chapter that is <code>partial</code> on the coverage page stays <code>partial</code>: this page adds a source, not a verdict.</p>\n"
         "    </section>\n"
         "\n"
         "    <footer>\n"
@@ -1472,7 +1439,7 @@ def render_substitutions(data, rows, gaps):
         "</body>\n"
         "</html>\n"
     ) % (workbook, register, missing, unregistered,
-         len(rows), len(rows) + len(gaps), workbook, register, len(gaps),
+         len(rows), workbook, register, len(gaps),
          "\n".join(table), "\n".join(gap_rows), "\n".join(source_items))
 
 

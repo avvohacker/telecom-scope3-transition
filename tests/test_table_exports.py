@@ -153,27 +153,7 @@ class TotalSpec:
     component_rows: tuple[int, ...]
 
 
-TOTALS: dict[tuple[str, int], TotalSpec] = {
-    # The total adds the five significant Scope 3 categories and excludes the
-    # Scope 1 and Scope 2 rows above them.
-    ("corpus/22-csrd-esrs-2026.md", 165): TotalSpec(
-        total_row=9,
-        total_label="Total Scope 3, significant categories",
-        component_rows=(4, 5, 6, 7, 8),
-    ),
-    # The memo total is the target boundary plus the inventory outside it; the
-    # subtotals and the memo rows inside the boundary are part of those two.
-    ("corpus/23-esrs-e1-1-transition-plan.md", 102): TotalSpec(
-        total_row=13,
-        total_label="Total E1-8 inventory (memo)",
-        component_rows=(11, 12),
-    ),
-    ("corpus/23-esrs-e1-1-transition-plan.md", 138): TotalSpec(
-        total_row=12,
-        total_label="Total E1-8 inventory (memo)",
-        component_rows=(10, 11),
-    ),
-}
+TOTALS: dict[tuple[str, int], TotalSpec] = {}
 
 
 class TableExportContractTest(unittest.TestCase):
@@ -227,7 +207,7 @@ class TableExportContractTest(unittest.TestCase):
             for table in self.export["tables"]
             if table["table_id"].startswith("VER-")
         ]
-        self.assertEqual(len(exported), 12, "expected twelve register exports")
+        self.assertEqual(len(exported), 11, "expected eleven register exports")
 
         for export_table in exported:
             source = self.register_sources[export_table["table_id"]]
@@ -305,8 +285,8 @@ class TableExportContractTest(unittest.TestCase):
         )
         self.assertEqual(
             len(exported_sources),
-            23,
-            "twelve register sections and eleven company tables feed the export",
+            22,
+            "eleven register sections and eleven company tables feed the export",
         )
 
         wildcard_matches: set[int] = set()
@@ -348,8 +328,8 @@ class TableExportContractTest(unittest.TestCase):
         ]
         self.assertEqual(
             len(reference_tables),
-            32,
-            "expected seventeen verification-register tables and fifteen "
+            31,
+            "expected sixteen verification-register tables and fifteen "
             "company-card tables",
         )
 
@@ -518,7 +498,7 @@ class TableExportContractTest(unittest.TestCase):
         self.assertEqual(
             total_rows, len(TOTALS), "expected three declared total rows"
         )
-        self.assertEqual(tables_with_total, 3, "expected three tables with a total")
+        self.assertEqual(tables_with_total, 0, "the illustrative total tables have been removed")
         print(
             f"Total rows: {total_rows} in {tables_with_total} tables reconciled "
             f"against declared component rows across {checked_columns} numeric "

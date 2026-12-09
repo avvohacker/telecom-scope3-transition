@@ -8,48 +8,12 @@
   "page": {
     "kicker": "Numbers - CSRD and ESRS",
     "title": "CSRD and ESRS: every number, autonomous or derived - Scope 3 in Telecommunications",
-    "heading": "Every number of the CSRD and ESRS chapter, with its locator",
-    "lede": "The chapter has no sourced figure. Its E1-6 and E1-8 example invents the Scope 2 values, and the 70,000 tCO2e gap between the two bases is rebuilt from them.",
+    "heading": "No sourced number remains in the CSRD and ESRS chapter",
+    "lede": "The E1-8 worked example was built entirely on invented figures and has been removed. The chapter states how to read E1-6 and E1-8 together, in named quantities and without an example result.",
     "context": "against the arithmetic of the illustrative E1-8 table, which the chapter marks as illustrative",
     "note": "No row here rests on a document: the chapter says the values show how the datapoints connect and are not a benchmark. The gap is the only derivation, and the tool rebuilds it from the two rows it names."
   },
-  "rows": [
-    {
-      "id": "es-01",
-      "row_label": "Scope 2 location-based, E1-8 example",
-      "kind": "illustrative",
-      "origin": "invented",
-      "corpus_text": "310,000 tCO2e",
-      "corpus_value": "310000",
-      "unit": "tCO2e",
-      "verdict": "not verifiable",
-      "reason": "an illustrative input: the chapter says the numbers are illustrative",
-      "page": "no source: an illustrative input"
-    },
-    {
-      "id": "es-02",
-      "row_label": "Scope 2 market-based, E1-8 example",
-      "kind": "illustrative",
-      "origin": "invented",
-      "corpus_text": "| Scope 2, market-based | 240,000 |",
-      "corpus_value": "240000",
-      "unit": "tCO2e",
-      "verdict": "not verifiable",
-      "reason": "an illustrative input: the chapter says the numbers are illustrative",
-      "page": "no source: an illustrative input"
-    },
-    {
-      "id": "es-03",
-      "row_label": "Gap between the two Scope 2 bases",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "70,000 tCO2e",
-      "corpus_value": "70000",
-      "unit": "tCO2e",
-      "formula": "{es-01} - {es-02}",
-      "verdict": "matches",
-      "page": "arithmetic of the example",
-      "note": "The chapter states that the market-based figure is 70,000 tCO2e lower than the location-based one; the tool rebuilds the difference."
-    }
-  ]
+  "rows": [],
+  "no_sourced_quantities": true,
+  "note_empty": "The chapter holds no sourced unit-bearing quantity after the removal of its invented worked example; the ledger is kept empty so the absence is visible, not silent."
 }

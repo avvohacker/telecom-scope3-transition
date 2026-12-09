@@ -47,17 +47,9 @@ A GSMA Intelligence benchmark found 87% of network energy in the RAN and an aver
 
 Choose one primary metric and keep the definition stable. The GSMA recommends measuring energy per unit of data and per connection, and warns that definitions vary across operators. `[GSMA-MNZ-2026, "Emissions from mobile operators", p. 25]`
 
-## Worked example (illustrative)
+## Reading the intensity metric
 
-A network carries 2,000 PB of data in a year and consumes 260 GWh.
-
-```text
-2,000 PB = 2,000,000 TB = 2,000,000,000 GB
-260 GWh = 260,000,000 kWh
-intensity = 260,000,000 kWh / 2,000,000,000 GB = 0.13 kWh/GB
-```
-
-This matches the order of magnitude of the GSMA Intelligence benchmark, which is a useful sanity check, not a target.
+Energy intensity is energy consumed divided by data carried, expressed in the same energy and data units on both sides of the division. Data volumes convert by the decimal identities between the storage and transfer units, and energy by the identities between its units, before the division. The benchmark in the Scale section is stated for its own network and year; compare a network's intensity with it only after aligning the traffic definition and the boundary.
 
 ## Levers
 

@@ -67,18 +67,9 @@ For equipment sold to other operators, use the customer's measured network energ
 
 These are modelling choices, not universal constants. State them and keep them stable across years.
 
-## Worked example (illustrative)
+## Applying the method
 
-An operator sells 100,000 set-top boxes. Each draws 8 W on average, runs 24 hours a day, lasts 5 years, and the grid factor is 0.25 kgCO2e/kWh.
-
-```text
-annual energy per unit = 0.008 kW x 8,760 h = 70.08 kWh
-lifetime energy        = 70.08 kWh x 5 = 350.4 kWh
-emissions per unit     = 350.4 kWh x 0.25 kgCO2e/kWh = 87.6 kgCO2e
-total                  = 100,000 x 87.6 kg = 8,760,000 kgCO2e = 8,760 tCO2e
-```
-
-The inputs are invented. A real calculation would use the field power profile, including standby and active modes, and a country-specific grid factor.
+Annual energy per unit is average power multiplied by hours in use over the year; lifetime energy is annual energy multiplied by expected lifetime; emissions per unit are lifetime energy multiplied by the grid factor for the country of use; the category total is units sold multiplied by emissions per unit. A real calculation uses the field power profile, including standby and active modes, and a country-specific grid factor for each market.
 
 ## Why device use is often smaller than manufacturing
 

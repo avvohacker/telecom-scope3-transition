@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
   "corpus_version": "0.6",
-  "generated_at": "2026-12-09T14:20:44+00:00",
+  "generated_at": "2026-12-09T22:53:28+00:00",
   "canonical_url": "https://avvohacker.github.io/telecom-scope3-transition/",
   "license": "All rights reserved.",
   "document_count": 28,
   "indexed_document_count": 28,
   "markdown_file_count": 29,
-  "chunk_count": 341,
+  "chunk_count": 339,
   "bibliography_keys": 87,
   "documents": [
     {
@@ -247,9 +247,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 14,
-      "words": 1163,
-      "tokens_est": 1547,
-      "sha256": "80b52d745a3b634bcc5b97a0bcf988a623a0167def932776cc44a526c68ed609"
+      "words": 1151,
+      "tokens_est": 1531,
+      "sha256": "79c3415b18ac9a31d5a39317ea5ced2626f2cfc3af6c442abf4b95c43691d183"
     },
     {
       "id": "S3-TEL-05",
@@ -290,9 +290,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 15,
-      "words": 1176,
-      "tokens_est": 1565,
-      "sha256": "ae3a79fd24822aacf7ae3ff0f33af013d81912afa522062f5793425021fa2a34"
+      "words": 1146,
+      "tokens_est": 1525,
+      "sha256": "b24c60617d6c941aebb44d162f7c132d9f817bad142e7bfcd62266cce415fc57"
     },
     {
       "id": "S3-TEL-06",
@@ -331,9 +331,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 14,
-      "words": 1017,
-      "tokens_est": 1353,
-      "sha256": "7a40dba74d985925b66637b2cd45254bfd8e1e73ee99db53fc86f93171762aac"
+      "words": 1009,
+      "tokens_est": 1342,
+      "sha256": "a0220440a8a1402cdfa9975ca60d475c9f6b652ba118b55ef4043759bd6f85c1"
     },
     {
       "id": "S3-TEL-07",
@@ -371,9 +371,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 11,
-      "words": 854,
-      "tokens_est": 1135,
-      "sha256": "f8ee981a5db6d50990eec6271d037dee75a85260b190a43a3d309c4c06e8b125"
+      "words": 877,
+      "tokens_est": 1166,
+      "sha256": "f68e93c6e8f503de34ae1650a2094f99257fe6ad926a7bcae9f0a581373bdca8"
     },
     {
       "id": "S3-TEL-08",
@@ -465,7 +465,7 @@
       "chunks": 8,
       "words": 886,
       "tokens_est": 1178,
-      "sha256": "11d365e994eef4a2966d5873da824f00d80760a0c3a3829765b73c69e060b252"
+      "sha256": "e0d912771df9ea2a5acfa886cad767d34b7675e8336eb671d7233bc2792cfdd3"
     },
     {
       "id": "S3-TEL-10",
@@ -506,9 +506,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 13,
-      "words": 1063,
-      "tokens_est": 1413,
-      "sha256": "f5ec86ff109e7809e3d9d66988ccb8c87395b68a0906b9644f8275225e5a9775"
+      "words": 1036,
+      "tokens_est": 1377,
+      "sha256": "73f2af041d4deddc7ff0d8a8e7f22bbbe9ed54a522a485c850a225c9b7bbc8a6"
     },
     {
       "id": "S3-TEL-11",
@@ -548,9 +548,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 9,
-      "words": 857,
-      "tokens_est": 1141,
-      "sha256": "8667e47b13773578e1fef792ffda6d14e6dc15dc12bed1d4d3d09d0333976864"
+      "words": 843,
+      "tokens_est": 1122,
+      "sha256": "30352bf3d96b29744a03775ca04123ded43e6ead56e2d34156cdb1bb0231db91"
     },
     {
       "id": "S3-TEL-12",
@@ -591,9 +591,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 9,
-      "words": 862,
-      "tokens_est": 1146,
-      "sha256": "d60fedf1fc65f375a19c92f1ded2b63fc2d0fce81655ee39d6cd2c0f5567aaac"
+      "words": 880,
+      "tokens_est": 1170,
+      "sha256": "af05047e3c36d80b49aebf9ec120c06d0df95f1da9c657a8fd55ca822205f24e"
     },
     {
       "id": "S3-TEL-13",
@@ -634,9 +634,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 15,
-      "words": 1176,
-      "tokens_est": 1564,
-      "sha256": "c2df242717a952114f5459a81fa2c9f0760d8e1afe0c0f010596ffb25ff93804"
+      "words": 1167,
+      "tokens_est": 1552,
+      "sha256": "c6f38bee0259faad4025e1cf4c1a03cf104a1baf0c49b7f4c6fed3ef80b28cea"
     },
     {
       "id": "S3-TEL-14",
@@ -926,11 +926,11 @@
       "status": "v0.6",
       "path": "corpus/20-calculation-recipes.md",
       "canonical_url": "https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/20-calculation-recipes.md",
-      "summary": "Provides step-by-step calculation recipes for the main telecom Scope 3 categories, with formulas, inputs, examples and common errors.",
+      "summary": "Provides step-by-step calculation recipes for the main telecom Scope 3 categories, with formulas, inputs, sources and common errors.",
       "questions": [
         "How do I calculate the main telecom Scope 3 categories?",
         "Which inputs does each recipe need?",
-        "How should illustrative numbers be labelled?"
+        "Which inputs come from a published source?"
       ],
       "scope3_categories": [
         1,
@@ -966,9 +966,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 20,
-      "words": 1580,
-      "tokens_est": 2101,
-      "sha256": "fc9238ebb595e588909807bd49dcc44848f91c56fe2630a106ce393d6c89dbf0"
+      "words": 1158,
+      "tokens_est": 1540,
+      "sha256": "86bd07f5011dc649e2478e195b17a3e5ac31b3f32c2677edebe9c28070d79b2c"
     },
     {
       "id": "S3-TEL-21",
@@ -1005,9 +1005,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 11,
-      "words": 921,
-      "tokens_est": 1224,
-      "sha256": "f00e644d8cc6c1dc459b9d9335f51a0433ed1d6d44aef5038cc31e9f73793c93"
+      "words": 895,
+      "tokens_est": 1190,
+      "sha256": "c4a60d184eded67ff5246cc828373ed2b256bcc429d67e1ce563e13b6e3d1054"
     },
     {
       "id": "S3-TEL-22",
@@ -1057,9 +1057,9 @@
       ],
       "last_reviewed": "2026-12-04",
       "chunks": 13,
-      "words": 4510,
-      "tokens_est": 5999,
-      "sha256": "7fcc01c434078a0ad6876047321e236d2ae2ab7cb260b013bbf7dcc99dd00905"
+      "words": 4294,
+      "tokens_est": 5712,
+      "sha256": "11c90a4a0fa3f7f22f0b1496a936338ca209784d326db3220b5a120419662cbb"
     },
     {
       "id": "S3-TEL-23",
@@ -1101,10 +1101,10 @@
         "CSRD-2026-470"
       ],
       "last_reviewed": "2026-12-04",
-      "chunks": 12,
-      "words": 4391,
-      "tokens_est": 5840,
-      "sha256": "0f7cf8f226371e9ba1685207f8faeee8017c915d7fb0e4ac001ee1d3c0c8a77c"
+      "chunks": 11,
+      "words": 2649,
+      "tokens_est": 3523,
+      "sha256": "e9209e822a0bec465f63544dd8d0dc6b48e97fe60e33720891d9e869a4f12c9d"
     },
     {
       "id": "S3-TEL-24",
@@ -1151,9 +1151,9 @@
       ],
       "last_reviewed": "2026-12-04",
       "chunks": 13,
-      "words": 2342,
-      "tokens_est": 3115,
-      "sha256": "af85450dc381f074042859ff20e1166275b759d31f0f7d54a2a9a6d5b5c9b4e6"
+      "words": 2232,
+      "tokens_est": 2968,
+      "sha256": "d50546a541423d4e0f17d3033ef1dae84aaaa9087058d410f35391e666b8cba9"
     },
     {
       "id": "S3-TEL-REF-01",
@@ -1210,10 +1210,10 @@
       "methods": [],
       "key_sources": [],
       "last_reviewed": "2026-12-05",
-      "chunks": 23,
-      "words": 5849,
-      "tokens_est": 7779,
-      "sha256": "1c79f51f112e64f2d5c32b11a88b3eb3cef2fba47d64fbe6badc52301e99e5c8"
+      "chunks": 22,
+      "words": 5590,
+      "tokens_est": 7435,
+      "sha256": "a5276921e5bd5da8ceb18b37ef6c6213bc78fea461c953e960a2854609e240c1"
     },
     {
       "id": "S3-TEL-REF-04",

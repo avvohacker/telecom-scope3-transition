@@ -94,17 +94,9 @@ Procurement matters for both operational and embodied emissions: renewable elect
 
 The common pitfalls are treating PUE as a target rather than a diagnostic, claiming renewable electricity without the contractual chain, ignoring embodied emissions because they are hard to measure, double counting a provider's electricity in the customer's Scope 2, using spend-based factors for AI hardware whose price is volatile, and assuming that efficiency reduces total demand when it may lower the cost of consuming more. `[GHGP-S2, §7.5]` `[IEA-ENERGY-AI, Ch. 2, "Energy for AI"]`
 
-## 9. Worked example (illustrative)
+## 9. Applying the method
 
-The inputs below are round, explicitly illustrative numbers. They show the arithmetic, not a benchmark.
-
-A data centre uses 10,000 MWh of IT energy in a year. At a PUE of 1.4, total energy is 14,000 MWh. With a grid factor of 0.30 tCO2e/MWh, the location-based Scope 2 result is 4,200 tCO2e. `[ISO-IEC-30134-2, §3.1.2]`
-
-The capital goods acquired in the year are 100 servers at 1.5 tCO2e each (150 tCO2e), 20 accelerators at 5 tCO2e each (100 tCO2e) and 500 tCO2e of construction, for 750 tCO2e in Category 2. `[GHGP-S3, §5.5, Category 2]`
-
-Using an illustrative upstream and losses rate of 10% of total energy, Category 3 is 1,400 MWh × 0.30 = 420 tCO2e. The illustrated total is 4,200 + 750 + 420 = 5,370 tCO2e. The operational share is 78%, the embodied share is 14% and the upstream energy share is 8%. `[GHGP-S3, §5.5, Category 3]`
-
-If PUE falls from 1.4 to 1.3 at the same IT energy, total energy falls from 14,000 to 13,000 MWh, saving 300 tCO2e at the same grid factor. If the servers and accelerators last five years instead of four, their annual embodied charge falls from 62.5 to 50 tCO2e. Neither change affects the other; report both. `[ISO-IEC-30134-2, §3.1.2]`
+Total facility energy is IT energy multiplied by power usage effectiveness. Location-based Scope 2 emissions are total energy multiplied by the grid factor. Capital-goods emissions are the sum over acquired assets of quantity multiplied by cradle-to-gate footprint per asset, including construction. Category 3 energy-related emissions are the upstream and losses share of total energy multiplied by the grid factor. A lower PUE reduces total energy in proportion; a longer asset life reduces the annual embodied charge in proportion. Report the operational, embodied and upstream parts separately. `[ISO-IEC-30134-2, §3.1.2]` `[GHGP-S3, §5.5, Category 2]` `[GHGP-S3, §5.5, Category 3]`
 
 ## 10. Checklist
 

@@ -91,25 +91,9 @@ Category 3 covers the upstream fuel chain and grid losses, not combustion:
 
 `[GHGP-S2, ch. 6]` `[DESNZ-2026, "WTT- fuels" and "Transmission and distribution" worksheets]`
 
-## Worked conversion example
+## Converting between energy units
 
-Illustrative only: a UK site uses 1,200,000 kWh of grid electricity in the reporting year.
-
-```text
-Scope 2 location-based = 1,200,000 kWh x 0.13096 kgCO2e/kWh
-                       = 157,152 kgCO2e
-                       = 157.2 tCO2e
-
-T&D losses (Category 3) = 1,200,000 kWh x 0.01299 kgCO2e/kWh
-                        = 15,588 kgCO2e
-                        = 15.6 tCO2e
-
-Consumed factor check    = 1,200,000 kWh x 0.14396 kgCO2e/kWh
-                        = 172,752 kgCO2e
-                        = 172.8 tCO2e, equal to the sum above (rounding aside)
-```
-
-Do not report 172.8 tCO2e in Scope 2 and also 15.6 tCO2e in Category 3 for the same losses; that is the double count the consumed factor is designed to prevent.
+Unit identities are conversions, not measurements: one megawatt-hour is one thousand kilowatt-hours, one gigawatt-hour is one million kilowatt-hours, and one tonne is one thousand kilograms. A factor expressed per kilowatt-hour is therefore larger by those factors when expressed per megawatt-hour or per gigawatt-hour, with the numerator converted on the same scale. The generated and consumed electricity factors above differ only by the transmission and distribution losses: use the consumed factor on its own, or the generated factor plus a separate losses line, never both for the same electricity.
 
 ## Common errors
 

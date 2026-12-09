@@ -53,14 +53,7 @@ emissions = units sold x average mass per unit (t) x treatment factor (kgCO2e pe
 
 Treatment routes: reuse, recycling, incineration, landfill. Use the actual take-back route where the company collects devices, and the country's average waste handling where it does not. ITU-T Supplement 57 recommends using actual treatment for equipment taken back, and country, regional or global averages for the rest. `[ITU-SUP57, Category 12, p. 64]`
 
-**Worked example (illustrative).**
-
-```text
-2,000,000 devices x 0.17 kg each        = 340 tonnes of material
-340 t x 0.5 tCO2e per tonne of e-waste   = 170 tCO2e
-```
-
-The factor is illustrative. Use a treatment-specific factor: recycling has a different profile from landfill or incineration.
+Material to treatment is units sold multiplied by average mass per unit, converted with the mass identity; treatment emissions are that mass multiplied by the treatment-specific factor for the route actually used. Use a treatment-specific factor: recycling has a different profile from landfill or incineration.
 
 **Watch-outs.** Recycling emissions are not netted against avoided virgin material. Avoided emissions from recovery are reported separately. Do not count collected devices twice, once in Category 5 and once in Category 12.
 

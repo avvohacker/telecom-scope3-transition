@@ -32,7 +32,7 @@ Both results are reported. Neither replaces the other. A company can have a mark
 | Physical power purchase agreement (PPA) | Direct contract for electricity and attributes from a specific generator | Purchased electricity; market-based using the instrument |
 | Virtual or financial PPA | Contract for differences with a generator; attributes transferred via certificates | Market-based if it meets the quality criteria |
 | Green tariff | Retail product with renewable attributes | Market-based if the supplier retires certificates on the customer's behalf |
-| Renewable energy certificate (REC), guarantee of origin (GO) or equivalent | Tradable attribute representing 1 MWh | Market-based if tracked, redeemed and unique |
+| Renewable energy certificate (REC), guarantee of origin (GO) or equivalent | Tradable attribute representing one megawatt-hour | Market-based if tracked, redeemed and unique |
 | On-site solar or wind | Generation behind the meter | Not purchased electricity: no Scope 2; direct emissions are Scope 1 (zero for solar and wind) |
 | On-site diesel or gas generator | Combustion behind the meter | Scope 1 combustion; no Scope 2 |
 
@@ -85,17 +85,9 @@ The SBTi Corporate Net-Zero Standard V2.0, in effect from 1 February 2027, bases
 
 Practical consequence: a company cannot meet a Scope 2 target under V2.0 by purchasing certificates alone. It must reduce physical electricity consumption and the carbon intensity of the electricity it actually consumes, or use instruments in the way the implementation hierarchy allows.
 
-## Worked example (illustrative)
+## Applying the two Scope 2 methods
 
-A site consumes 10,000 MWh. The grid factor is 0.40 kgCO2e/kWh. A PPA covers 6,000 MWh with a zero-emission attribute; the residual mix is 0.55 kgCO2e/kWh for the remaining 4,000 MWh.
-
-```text
-Location-based = 10,000,000 kWh x 0.40 = 4,000,000 kgCO2e = 4,000 tCO2e
-Market-based   = 6,000,000 x 0 + 4,000,000 x 0.55
-               = 2,200,000 kgCO2e = 2,200 tCO2e
-```
-
-Both are reported. Category 3 still includes well-to-tank and T&D losses for the delivered electricity, with the treatment disclosed. The numbers are invented.
+For the same consumption, the location-based result is consumption multiplied by the grid factor. The market-based result multiplies the quantity covered by a qualifying instrument by that instrument's factor and the remaining quantity by the residual-mix factor; where an instrument conveys a zero-emission attribute the corresponding term is zero. Both results are reported. Category 3 still includes well-to-tank and transmission and distribution losses for the delivered electricity, with the treatment disclosed.
 
 ## Pitfalls
 

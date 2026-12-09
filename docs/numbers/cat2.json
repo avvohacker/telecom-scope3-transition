@@ -8,98 +8,12 @@
   "page": {
     "kicker": "Numbers - Category 2",
     "title": "Category 2: every number, autonomous or derived - Scope 3 in Telecommunications",
-    "heading": "Every number of the Category 2 chapter, with its locator",
-    "lede": "The chapter has no sourced figure. Its three per-unit factors are invented for the worked example, and the four results are rebuilt from those rows by formula, so a changed factor breaks the check.",
+    "heading": "No sourced number remains in the Category 2 chapter",
+    "lede": "The worked example was built entirely on invented figures and has been removed. The chapter states Category 2 in named quantities; no sourced unit-bearing quantity remains.",
     "context": "against the arithmetic of the worked example, which the chapter labels illustrative",
     "note": "No row here rests on a document: the chapter prints no factor from a source, and says the factors are invented. The counts of sites, kilometres and cubic metres carry no unit of their own and sit in the formulas."
   },
-  "rows": [
-    {
-      "id": "c2-01",
-      "row_label": "Macro-site factor, worked example",
-      "kind": "illustrative",
-      "origin": "invented",
-      "corpus_text": "12 tCO2e",
-      "corpus_value": "12",
-      "unit": "tCO2e",
-      "verdict": "not verifiable",
-      "reason": "an illustrative input: the chapter says the factors are invented for illustration",
-      "page": "no source: an illustrative input"
-    },
-    {
-      "id": "c2-02",
-      "row_label": "Fibre factor per kilometre, worked example",
-      "kind": "illustrative",
-      "origin": "invented",
-      "corpus_text": "1.5 tCO2e per km",
-      "corpus_value": "1.5",
-      "unit": "tCO2e per km",
-      "verdict": "not verifiable",
-      "reason": "an illustrative input: the chapter says the factors are invented for illustration",
-      "page": "no source: an illustrative input"
-    },
-    {
-      "id": "c2-03",
-      "row_label": "Concrete factor per cubic metre, worked example",
-      "kind": "illustrative",
-      "origin": "invented",
-      "corpus_text": "0.28 tCO2e",
-      "corpus_value": "0.28",
-      "unit": "tCO2e",
-      "verdict": "not verifiable",
-      "reason": "an illustrative input: the chapter says the factors are invented for illustration",
-      "page": "no source: an illustrative input"
-    },
-    {
-      "id": "c2-04",
-      "row_label": "Sites result",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "6,000 tCO2e",
-      "corpus_value": "6000",
-      "unit": "tCO2e",
-      "formula": "500 * {c2-01}",
-      "verdict": "matches",
-      "page": "arithmetic of the example",
-      "note": "500 sites, carried in the formula, times the invented macro-site factor."
-    },
-    {
-      "id": "c2-05",
-      "row_label": "Fibre result",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "3,000 tCO2e",
-      "corpus_value": "3000",
-      "unit": "tCO2e",
-      "formula": "2000 * {c2-02}",
-      "verdict": "matches",
-      "page": "arithmetic of the example",
-      "note": "2,000 km, carried in the formula, times the invented fibre factor."
-    },
-    {
-      "id": "c2-06",
-      "row_label": "Civil works result",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "2,240 tCO2e",
-      "corpus_value": "2240",
-      "unit": "tCO2e",
-      "formula": "8000 * {c2-03}",
-      "verdict": "matches",
-      "page": "arithmetic of the example",
-      "note": "8,000 cubic metres, carried in the formula, times the invented concrete factor."
-    },
-    {
-      "id": "c2-07",
-      "row_label": "Category 2 total of the example",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "11,240 tCO2e",
-      "corpus_value": "11240",
-      "unit": "tCO2e",
-      "formula": "{c2-04} + {c2-05} + {c2-06}",
-      "verdict": "matches",
-      "page": "arithmetic of the example"
-    }
-  ]
+  "rows": [],
+  "no_sourced_quantities": true,
+  "note_empty": "The chapter holds no sourced unit-bearing quantity after the removal of its invented worked example; the ledger is kept empty so the absence is visible, not silent."
 }

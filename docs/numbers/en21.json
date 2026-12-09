@@ -8,72 +8,12 @@
   "page": {
     "kicker": "Numbers - Enablement",
     "title": "Enablement and avoided emissions: every number, autonomous or derived - Scope 3 in Telecommunications",
-    "heading": "Every number of the enablement chapter, with its locator",
-    "lede": "The chapter has no sourced figure. Its teleworking example invents the car factor, the distance and the first-order emissions, and the tool rebuilds the two results from those rows.",
+    "heading": "No sourced number remains in the enablement chapter",
+    "lede": "The teleworking worked example was built entirely on invented figures and has been removed. The chapter states the avoided-emissions method in named quantities; no sourced unit-bearing quantity remains.",
     "context": "against the arithmetic of the worked example, which the chapter labels illustrative",
     "note": "No row here rests on a document: the chapter says the numbers are invented. The car factor is written as 0.17 kgCO2e per kilometre with no fuel named, so the row records the figure and not a fuel basis."
   },
-  "rows": [
-    {
-      "id": "en-01",
-      "row_label": "Car factor, teleworking example",
-      "kind": "illustrative",
-      "origin": "invented",
-      "corpus_text": "0.17 kgCO2e/km",
-      "corpus_value": "0.17",
-      "unit": "kgCO2e per km",
-      "verdict": "not verifiable",
-      "reason": "an illustrative input: the chapter says the numbers are invented",
-      "page": "no source: an illustrative input"
-    },
-    {
-      "id": "en-02",
-      "row_label": "Avoided car distance, teleworking example",
-      "kind": "illustrative",
-      "origin": "invented",
-      "corpus_text": "27,600,000 km",
-      "corpus_value": "27600000",
-      "unit": "km",
-      "verdict": "not verifiable",
-      "reason": "an illustrative input: the chapter says the numbers are invented",
-      "page": "no source: an illustrative input"
-    },
-    {
-      "id": "en-03",
-      "row_label": "First-order emissions, teleworking example",
-      "kind": "illustrative",
-      "origin": "invented",
-      "corpus_text": "300 tCO2e",
-      "corpus_value": "300",
-      "unit": "tCO2e",
-      "verdict": "not verifiable",
-      "reason": "an illustrative input: the chapter says the numbers are invented",
-      "page": "no source: an illustrative input"
-    },
-    {
-      "id": "en-04",
-      "row_label": "Avoided emissions, teleworking example",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "4,692 tCO2e",
-      "corpus_value": "4692",
-      "unit": "tCO2e",
-      "formula": "({en-02} * {en-01}) / 1000",
-      "verdict": "matches",
-      "page": "arithmetic of the example",
-      "note": "The product is in kilograms, so the formula divides by 1,000: 27,600,000 km x 0.17 kg = 4,692,000 kg."
-    },
-    {
-      "id": "en-05",
-      "row_label": "Net effect, teleworking example",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "4,392 tCO2e",
-      "corpus_value": "4392",
-      "unit": "tCO2e",
-      "formula": "{en-04} - {en-03}",
-      "verdict": "matches",
-      "page": "arithmetic of the example"
-    }
-  ]
+  "rows": [],
+  "no_sourced_quantities": true,
+  "note_empty": "The chapter holds no sourced unit-bearing quantity after the removal of its invented worked example; the ledger is kept empty so the absence is visible, not silent."
 }

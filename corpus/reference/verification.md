@@ -261,31 +261,11 @@ These numbers are exact arithmetic on verified inputs. They are not independent 
 | Derivation | Result | Where |
 |---|---|---|
 | Category 1 + Category 2 | 37% + 15% = 52% of Scope 3 | Doc 15 |
-| Scope 2 location-based + T&D | 157.2 + 15.6 = 172.8 tCO2e, equal to 1,200,000 x 0.14396 | Doc 04 |
-| Set-top box lifetime energy | 0.008 kW x 8,760 h x 5 years x 0.25 kgCO2e/kWh = 87.6 kgCO2e/unit | Doc 10 |
-| Network intensity example | 260,000,000 kWh / 2,000,000,000 GB = 0.13 kWh/GB | Doc 12 |
-| Market-based example | 6,000,000 x 0 + 4,000,000 x 0.55 = 2,200 tCO2e | Doc 13 |
-| Category 1 example | 100,000 x 45 kg + 20,000,000 x 0.18 kg/EUR = 8,100 tCO2e | Doc 05 |
-| Category 2 example | 500 x 12 + 2,000 x 1.5 + 8,000 x 0.28 = 11,240 tCO2e | Doc 06 |
+| UK electricity, consumed | 0.13096 + 0.01299 = 0.14396 kgCO2e/kWh | Doc 04 |
 
-### 4.3 Illustrative inputs
+Unit identities are conversions, not derivations from a source measurement: a factor per kilowatt-hour is restated per megawatt-hour or per gigawatt-hour by the thousand-fold identity, with the numerator converted on the same scale. No worked example with an invented input remains in the corpus; a figure that cannot be traced to a published source has been removed rather than labelled.
 
-These numbers are invented to show the arithmetic. They are labelled "illustrative" in the text and must not be used as benchmarks or default factors.
-
-| Illustrative input | Where |
-|---|---|
-| 45 kgCO2e per router; 0.18 kgCO2e per euro of services; 100,000 routers; EUR 20 million services | Doc 05 |
-| 12 tCO2e per macro site; 1.5 tCO2e per km of fibre; 0.28 tCO2e per m3 of concrete; 500 sites; 2,000 km; 8,000 m3 | Doc 06 |
-| 1,000,000 kWh and 20,000 litres in the Category 3 example; the WTT and T&D factors are DESNZ 2026 | Doc 07 |
-| 8 W set-top box; 24 hours/day; 5-year life; 0.25 kgCO2e/kWh; 100,000 units | Doc 10 |
-| 2,000 PB; 260 GWh | Doc 12 |
-| 10,000 MWh; 0.40 kgCO2e/kWh grid; 6,000 MWh PPA; 0.55 kgCO2e/kWh residual mix | Doc 13 |
-| 0.17 kgCO2e/km average car in the worked example; 0.15 tCO2e/t waste; 0.5 tCO2e/t e-waste; 1.5% refrigerant leakage | Doc 20 |
-| All other invented factors and round inputs in the calculation recipes | Doc 20 |
-
-The DESNZ 2026 factors in Doc 20 Recipes 1-3 are sourced, not illustrative; the table lists the remaining invented inputs.
-
-### 4.4 Rules and thresholds (not estimates)
+### 4.3 Rules and thresholds (not estimates)
 
 These are criteria, not measurements. They are included here because readers often mistake them for empirical findings.
 
@@ -301,7 +281,7 @@ These are criteria, not measurements. They are included here because readers oft
 | Scope 2 quality criteria | 8 | GHGP-S2, §7.5 |
 | Paris-aligned global reduction | at least 90% by 2050 | SBTI-CNZS, p. 18 |
 
-### 4.5 Figures with a known evidence limitation
+### 4.4 Figures with a known evidence limitation
 
 | Figure | Limitation | Treatment |
 |---|---|---|
@@ -321,7 +301,7 @@ These are criteria, not measurements. They are included here because readers oft
 - Supplier product carbon footprints: no supplier PCF was audited for this register.
 - Country-level grid factors other than the United Kingdom: the corpus cites the IEA database and national sources but does not reproduce every factor.
 - The future effect of SBTi V2.0: the standard is in transition; the register records the text as published, not later interpretations.
-- Any figure whose only source is a search snippet and not a retrieved primary document is marked as a limitation in §4.5 rather than presented as verified.
+- Any figure whose only source is a search snippet and not a retrieved primary document is marked as a limitation in §4.4 rather than presented as verified.
 
 ## 6. Reproduction
 

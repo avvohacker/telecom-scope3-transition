@@ -121,17 +121,9 @@ The GHG Protocol ICT Sector Guidance complements the Product Standard with a met
 - Reconcile the Category 1 boundary with finance: excluded spend (taxes, salaries, intercompany) and capitalised spend.
 - Keep invoices and contracts as evidence for assurance.
 
-## Worked example (illustrative)
+## Applying the methods
 
-An operator buys 100,000 routers for resale. Each has a supplier footprint of 45 kgCO2e cradle-to-gate. It also spends EUR 20 million on outsourced field services, with an EEIO factor of 0.18 kgCO2e per euro.
-
-```text
-Routers       = 100,000 x 45 kgCO2e = 4,500,000 kgCO2e = 4,500 tCO2e
-Services      = 20,000,000 x 0.18 kgCO2e/EUR = 3,600,000 kgCO2e = 3,600 tCO2e
-Category 1    = 4,500 + 3,600 = 8,100 tCO2e
-```
-
-The numbers are invented to show the arithmetic. The service factor is a spend proxy, so it would be flagged as low quality in the data quality register.
+For purchased goods with a supplier footprint, emissions are units purchased multiplied by the cradle-to-gate footprint per unit. For purchased services estimated from spend, emissions are spend multiplied by a sector factor for the year and currency of the spend. The two results are added only where the goods and services are distinct purchases; report the share estimated from spend separately from the share based on supplier-specific data.
 
 ## Supplier engagement
 

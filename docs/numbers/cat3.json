@@ -8,8 +8,8 @@
   "page": {
     "kicker": "Numbers - Category 3",
     "title": "Category 3: every number, autonomous or derived - Scope 3 in Telecommunications",
-    "heading": "Every number of the Category 3 chapter, with its locator",
-    "lede": "Three factors come from the DESNZ 2026 workbook and are named by worksheet and cell. The electricity and diesel volumes are invented for the worked example, and the four results are rebuilt from them by formula, so a changed input breaks the check.",
+    "heading": "Every sourced number of the Category 3 chapter",
+    "lede": "Three factors come from the DESNZ 2026 workbook and are named by worksheet and cell. The illustrative volumes and their results have been removed; the factors remain for the reporting year's metered activity.",
     "context": "against the DESNZ 2026 conversion factors, held by card <code>desnz-2026</code>",
     "note": "A factor that sits in a cell is located by worksheet and cell, which is more exact than a page line; the three factors are read out of the workbook by the tool at check time. The invented inputs carry no locator, and the page says so."
   },
@@ -64,98 +64,6 @@
       "verdict": "matches",
       "page": "DESNZ 2026 conversion factors, worksheet 'WTT- fuels', cell D71",
       "round": 5
-    },
-    {
-      "id": "c3-04",
-      "row_label": "Site electricity consumption, worked example",
-      "kind": "illustrative",
-      "origin": "invented",
-      "corpus_text": "1,000,000 kWh",
-      "corpus_value": "1000000",
-      "unit": "kWh",
-      "verdict": "not verifiable",
-      "reason": "an illustrative input: the chapter says the activity quantities are illustrative, so no source holds them",
-      "page": "no source: an illustrative input"
-    },
-    {
-      "id": "c3-05",
-      "row_label": "Diesel consumption in backup generators, worked example",
-      "kind": "illustrative",
-      "origin": "invented",
-      "corpus_text": "20,000 litres",
-      "corpus_value": "20000",
-      "unit": "litres",
-      "verdict": "not verifiable",
-      "reason": "an illustrative input: the chapter says the activity quantities are illustrative, so no source holds them",
-      "page": "no source: an illustrative input"
-    },
-    {
-      "id": "c3-06",
-      "row_label": "Electricity WTT result",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "36,820 kgCO2e",
-      "corpus_value": "36820",
-      "unit": "kgCO2e",
-      "formula": "{c3-04} * {c3-01}",
-      "verdict": "matches",
-      "page": "arithmetic of the example",
-      "card": "desnz-2026"
-    },
-    {
-      "id": "c3-07",
-      "row_label": "Transmission and distribution loss result",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "12,990 kgCO2e",
-      "corpus_value": "12990",
-      "unit": "kgCO2e",
-      "formula": "{c3-04} * {c3-02}",
-      "verdict": "matches",
-      "page": "arithmetic of the example",
-      "card": "desnz-2026"
-    },
-    {
-      "id": "c3-08",
-      "row_label": "Diesel WTT result",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "12,220.2 kgCO2e",
-      "corpus_value": "12220.2",
-      "unit": "kgCO2e",
-      "formula": "{c3-05} * {c3-03}",
-      "verdict": "matches",
-      "page": "arithmetic of the example",
-      "card": "desnz-2026",
-      "round": 1
-    },
-    {
-      "id": "c3-09",
-      "row_label": "Category 3 total in kilograms",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "62,030.2 kgCO2e",
-      "corpus_value": "62030.2",
-      "unit": "kgCO2e",
-      "formula": "{c3-06} + {c3-07} + {c3-08}",
-      "verdict": "matches",
-      "page": "arithmetic of the example",
-      "card": "desnz-2026",
-      "round": 1
-    },
-    {
-      "id": "c3-10",
-      "row_label": "Category 3 total in tonnes",
-      "kind": "arithmetic",
-      "origin": "derived",
-      "corpus_text": "62.0 tCO2e",
-      "corpus_value": "62",
-      "unit": "tCO2e",
-      "formula": "{c3-09} / 1000",
-      "verdict": "matches",
-      "page": "arithmetic of the example",
-      "card": "desnz-2026",
-      "round": 1
     }
   ]
 }

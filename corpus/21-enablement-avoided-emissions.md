@@ -50,21 +50,9 @@ ITU-T L.1480 provides a structured approach:
 
 `[ITU-L1480, §3.2]`
 
-## Worked example (illustrative)
+## Applying the method
 
-A teleworking programme for 10,000 employees, two days a week, avoiding a 30 km round trip by car, for 46 weeks.
-
-```text
-Avoided car-km = 10,000 x 2 x 30 x 46 = 27,600,000 km
-Avoided emissions = 27,600,000 x 0.17 kgCO2e/km = 4,692,000 kg = 4,692 tCO2e
-
-First-order emissions (laptops, home energy, network):
-  assume 300 tCO2e
-
-Net effect = 4,692 - 300 = 4,392 tCO2e
-```
-
-The numbers are invented. A real assessment would model mode shift, home heating and cooling, office space retained or released, and rebound such as additional non-work travel.
+Avoided distance is users multiplied by days per period multiplied by round-trip distance avoided multiplied by periods in the year; avoided emissions are that distance multiplied by the transport factor for the baseline mode. Subtract the solution's first-order emissions, stated separately, to obtain the net effect. A real assessment models mode shift, home heating and cooling, office space retained or released, and rebound such as additional non-work travel.
 
 ## Telecom examples
 
