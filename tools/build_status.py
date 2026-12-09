@@ -41,7 +41,7 @@ STATE = "docs/sources/verification-state.json"
 BIBLIOGRAPHY = "dist/bibliography.json"
 CORPUS_JSONL = "dist/corpus.jsonl"
 
-VERDICT_ORDER = ["ok", "ok-external", "mismatch", "unreachable", "wrong-endpoint", "blocked-by-cdn", "no-url", "never-verified"]
+VERDICT_ORDER = ["ok", "ok-external", "mismatch", "unreachable", "wrong-endpoint", "blocked-by-cdn", "no-file", "no-url", "never-verified"]
 
 
 def card_corpus_keys(card: dict[str, object]) -> list[str]:

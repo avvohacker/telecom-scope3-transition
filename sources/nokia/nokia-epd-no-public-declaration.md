@@ -8,7 +8,11 @@ version: "Checked against Nokia's published statements, 2023–2026"
 url: https://www.nokia.com/about-us/sustainability/decarbonization-circular-transition/circularity-and-geodiversity
 accessed: 2026-12-07
 status: metadata-only
+file_status: no-public-document
+link_status: "2026-12-09 no public file exists: Nokia releases an environmental product declaration to customers, not to the public. The card declares no file, so the register records no-file and no download is attempted."
 sha256: ""
+bytes: 0
+pages: 0
 licence: "No document was obtained. The statements quoted are Nokia's own web pages and sustainability reports, which carry Nokia's copyright and reserve all rights."
 corpus_keys: []
 ---
@@ -17,13 +21,15 @@ corpus_keys: []
 
 **Publisher.** Nokia Corporation.
 
-**Year and version.** Checked on 2026-12-07 against Nokia's sustainability pages and its People & Planet reports from 2021 to 2025.
+**Year and version.** Checked on 2026-12-07 and again on 2026-12-09 against Nokia's sustainability pages and its People & Planet reports from 2021 to 2025.
 
 **Official URL.** <https://www.nokia.com/about-us/sustainability/decarbonization-circular-transition/circularity-and-geodiversity>
 
 **Accessed.** 2026-12-07.
 
-**File.** None obtained, and none exists publicly as far as this check found. Nokia states that it "provide[s] an environmental product declaration (EPD) to our customers for most of our products", and that those LCAs follow ITU-T L.1410 and ISO 14040/14044. The declarations are therefore customer documents, released under the agreement with the customer; the public pages give no product-level carbon figure. The company's published product documents that are public, such as the AirScale radio descriptions, refer the reader to the EPD for the values and print none themselves.
+**File.** None, and none is published. Nokia states that it "provide[s] an environmental product declaration (EPD) to our customers for most of our products", and that those life cycle assessments follow ITU-T L.1410 and ISO 14040/14044. The declarations are customer documents, released under the agreement with the customer; the public pages give no product-level carbon figure. The company's public product documents, such as the AirScale radio descriptions, refer the reader to the EPD for the values and print none themselves.
+
+**Why the register says `no-file`.** The card carries the field `file_status: no-public-document`. It tells the verification script that the card asserts the absence of a public document, so the script must not download a page and compare its bytes with nothing. The earlier verdict `mismatch` came from exactly that mistake: the tool read the landing page, took a PDF link from it and compared a file with a hash the card does not declare.
 
 **Rights.** Nokia's copyright, all rights reserved. The card records metadata and one short quotation of a public page and does not reproduce any EPD.
 

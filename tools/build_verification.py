@@ -335,6 +335,7 @@ def generate_verification_md(check_mode=False):
         "  mismatch         — hash differisce da PDF scaricato",
         "  unreachable      — Cloudflare 403 downloader automatizzato; retry con UA browser",
         "  wrong-endpoint   — landing page HTML; PDF link non scaricabile direttamente",
+        "  no-file          — la scheda dichiara file_status: no-public-document: nessun file pubblico, nessun download tentato",
         "  blocked-by-cdn   — Cloudflare CDN blocca accesso anche con User-Agent browser",
         "  no-url           — card senza URL: nessun download tentato",
         "  never-verified   — card mai verificata (nessun verdetto dallo script, ma hash registrato)",
@@ -371,7 +372,7 @@ def generate_verification_md(check_mode=False):
         c = card_state_counts.get(v, 0)
         summary += "| card state | " + v + " | " + str(c) + " |\n"
     # Verdict counts
-    for v in ["ok", "ok-external", "mismatch", "unreachable", "wrong-endpoint", "blocked-by-cdn", "no-url", "never-verified"]:
+    for v in ["ok", "ok-external", "mismatch", "unreachable", "wrong-endpoint", "blocked-by-cdn", "no-file", "no-url", "never-verified"]:
         c = verdict_counts.get(v, 0)
         summary += "| verdict     | " + v + " | " + str(c) + " |\n"
     summary += "| **Total** | **" + str(total) + "** |\n"

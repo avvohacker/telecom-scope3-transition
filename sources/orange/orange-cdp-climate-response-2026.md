@@ -6,10 +6,13 @@ domain: net-zero
 year: 2026
 version: "Checked in the 2026 CDP cycle; no response file published"
 url: https://www.cdp.net/en/data/scores
-pdf_url: https://assets.ctfassets.net/v7uy4j80khf8/7dZfIZADjP0Pj39vdnYNO3/71e25c00f42d974aa5baa7a098609487/CDP-CyberEssentialsPlus-Cert-2026pdf.pdf
 accessed: 2026-12-07
 status: metadata-only
+file_status: no-public-document
+link_status: "2026-12-09 no public file exists: CDP serves corporate responses through an account, and Orange publishes none on its own site. The earlier card also carried a PDF link to a CDP Cyber Essentials Plus certificate, which is not a climate response; the link is removed. The register records no-file and no download is attempted."
 sha256: ""
+bytes: 0
+pages: 0
 licence: "No document was obtained, so no rights statement can be recorded. CDP reserves the rights in its site and in the response data it holds."
 corpus_keys: []
 ---
@@ -18,13 +21,15 @@ corpus_keys: []
 
 **Publisher.** Orange S.A.
 
-**Year and version.** Checked on 2026-12-07 in the 2026 CDP cycle. There is no year of the response to record, because no response was obtained.
+**Year and version.** Checked on 2026-12-07 and again on 2026-12-09 in the 2026 CDP cycle. There is no year of the response to record, because no response was obtained.
 
 **Official URL.** <https://www.cdp.net/en/data/scores>
 
 **Accessed.** 2026-12-07.
 
-**File.** None obtained. No CDP climate change questionnaire for Orange was found on orange.com: the CSR media library, the net zero carbon page and the 2025 universal registration document link to policies, thematic sheets and the transition plan, not to a CDP response. This card is metadata-only and carries no hash, because a hash without a file would be a claim about a document nobody here read.
+**File.** None, and none is public. No CDP climate change questionnaire for Orange was found on orange.com: the CSR media library, the net zero carbon page and the 2025 universal registration document link to policies, thematic sheets and the transition plan, not to a CDP response. This card carries no hash, because a hash without a file would be a claim about a document nobody here read.
+
+**Why the register says `no-file`.** The card carries `file_status: no-public-document`, so the verification script does not attempt a download. The earlier verdict `mismatch` came from a different defect: the card carried a `pdf_url` to a CDP Cyber Essentials Plus certificate, a security certification unrelated to the climate response. That field is removed, and the card no longer points at a file that is not the source.
 
 **Rights.** No document was obtained. CDP reserves the rights in its site and in the response data it holds; the corporate documents Orange publishes carry their own notices.
 

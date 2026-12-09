@@ -78,7 +78,7 @@
 | GSMAI-EE | 2 | gsmai-going-green-2e-2023 | metadata-only | energy-efficiency |
 | ITU-L1390 | 2 | itu-l1390 | downloaded | estimates |
 | GSMA-MNZ-2025 | 2 | gsma-mnz-2025 | downloaded | net-zero |
-| GSMA-CIRC | 2 | gsma-circ | metadata-only | net-zero |
+| GSMA-CIRC | 2 | gsma-circ | downloaded | net-zero |
 | DT-CR-2025 | 2 | dt-cr-2025 | downloaded | net-zero |
 | ITU-L1024 | 2 | itu-l1024 | downloaded | estimates |
 | ITU-EWASTE-2025 | 2 | itu-e-2025 | downloaded | net-zero |

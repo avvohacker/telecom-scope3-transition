@@ -93,6 +93,12 @@ def parse_front_matter(filepath):
     if m:
         fields["file_url"] = m.group(1)
 
+    # file_status: a marker the card sets when the publisher serves no public
+    # document, so no download is attempted and no hash is compared.
+    m = re.search(r'file_status\s*:\s*"?([a-z-]+)"?', fm_text)
+    if m:
+        fields["file_status"] = m.group(1)
+
     # bytes: unquoted integer
     m = re.search(r'bytes\s*:\s*(\d+)', fm_text)
     if m:
@@ -268,6 +274,18 @@ def verify_key(key_name, use_observations=True):
     declared_bytes = fm.get("bytes")
     declared_pages = fm.get("pages")
     file_url = fm.get("file_url") or fm.get("url")
+
+    # A card that asserts no public document is not mismatched, unreachable or
+    # wrong: there is nothing to download. The card carries the reason.
+    if fm.get("file_status") == "no-public-document":
+        return {
+            "key": key_name, "title": title, "url": file_url,
+            "declared_sha": declared_sha, "declared_bytes": declared_bytes,
+            "declared_pages": declared_pages,
+            "computed_sha": None, "computed_bytes": None, "computed_pages": None,
+            "verdict": "no-file",
+            "pages_missing": declared_pages is None,
+        }
 
     # A recorded browser download settles the card before any network access.
     observation = load_external_observations().get(key_name) if use_observations else None
@@ -467,7 +485,8 @@ def main():
 
     print(f"\nOK: {counts.get('ok', 0)}, OK external: {counts.get('ok-external', 0)}, "
           f"Mismatch: {counts.get('mismatch', 0)}, "
-          f"Unreachable: {counts.get('unreachable', 0)}, Wrong endpoint: {counts.get('wrong-endpoint', 0)}, No URL: {counts.get('no-url', 0)}")
+          f"Unreachable: {counts.get('unreachable', 0)}, Wrong endpoint: {counts.get('wrong-endpoint', 0)}, "
+          f"No file: {counts.get('no-file', 0)}, No URL: {counts.get('no-url', 0)}")
 
     # Write state file if requested
     if args.output_state:

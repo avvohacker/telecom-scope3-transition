@@ -24,6 +24,8 @@ Legenda colonna 'verdict' (dalla stato verifica):
 
   wrong-endpoint   — landing page HTML; PDF link non scaricabile direttamente
 
+  no-file          — la scheda dichiara file_status: no-public-document: nessun file pubblico, nessun download tentato
+
   blocked-by-cdn   — Cloudflare CDN blocca accesso anche con User-Agent browser
 
   no-url           — card senza URL: nessun download tentato
@@ -34,16 +36,17 @@ Legenda colonna 'verdict' (dalla stato verifica):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 96 |
-| card state | incomplete | 15 |
-| card state | metadata-only | 24 |
+| card state | complete | 98 |
+| card state | incomplete | 14 |
+| card state | metadata-only | 23 |
 | card state | no-url | 0 |
-| verdict     | ok | 83 |
+| verdict     | ok | 86 |
 | verdict     | ok-external | 12 |
-| verdict     | mismatch | 5 |
+| verdict     | mismatch | 0 |
 | verdict     | unreachable | 10 |
 | verdict     | wrong-endpoint | 7 |
 | verdict     | blocked-by-cdn | 0 |
+| verdict     | no-file | 2 |
 | verdict     | no-url | 18 |
 | verdict     | never-verified | 0 |
 | **Total** | **135** |
@@ -105,7 +108,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | cordella-2021 | metadata-only | unreachable | cordella-2021.md |
 | csrd-2022-2464 | metadata-only | wrong-endpoint | eu/csrd-2022-2464.md |
 | csrd-2026-470 | complete | wrong-endpoint | eu/csrd-2026-470.md |
-| desnz-2026 | incomplete | mismatch | desnz/desnz-2026.md |
+| desnz-2026 | incomplete | ok | desnz/desnz-2026.md |
 | dt-ar-2024 | incomplete | no-url | telefonica/dt-ar-2024.md |
 | dt-ar-2025 | complete | ok | dt/dt-ar-2025.md |
 | dt-cr-2025 | complete | ok | dt/dt-cr-2025.md |
@@ -129,7 +132,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | ghgp-scope2-guidance-2015 | complete | ok | ghgp/ghgp-scope2-guidance-2015.md |
 | ghgp-scope3-calculation-guidance-2013 | complete | ok | ghgp/ghgp-scope3-calculation-guidance-2013.md |
 | ghgp-scope3-standard-2011 | complete | ok | ghgp/ghgp-scope3-standard-2011.md |
-| gsma-circ | metadata-only | mismatch | gsma/gsma-circ.md |
+| gsma-circ | complete | ok | gsma/gsma-circ.md |
 | gsma-esg-metrics-2024 | complete | ok | gsma/gsma-esg-metrics-2024.md |
 | gsma-mnz-2024 | complete | ok | gsma/gsma-mnz-2024.md |
 | gsma-mnz-2025 | complete | ok | gsma/gsma-mnz-2025.md |
@@ -165,12 +168,12 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | malmodin-lunden-ict-em-2018 | complete | ok | malmodin/malmodin-lunden-ict-em-2018.md |
 | mytton-network-energy-power-model-2024 | metadata-only | unreachable | mytton/mytton-network-energy-power-model-2024.md |
 | ngmn-esr | incomplete | no-url | ngmn/ngmn-esr.md |
-| nokia-epd-no-public-declaration | metadata-only | mismatch | nokia/nokia-epd-no-public-declaration.md |
+| nokia-epd-no-public-declaration | metadata-only | no-file | nokia/nokia-epd-no-public-declaration.md |
 | oecd-networks | complete | ok | oecd/oecd-networks.md |
-| orange-cdp-climate-response-2026 | metadata-only | mismatch | orange/orange-cdp-climate-response-2026.md |
+| orange-cdp-climate-response-2026 | metadata-only | no-file | orange/orange-cdp-climate-response-2026.md |
 | orange-climate-transition-plan-2025 | complete | ok | orange/orange-climate-transition-plan-2025.md |
 | orange-urd-2025 | complete | ok | orange/orange-urd-2025.md |
-| pcaf-2025 | incomplete | mismatch | pcaf/pcaf-2025.md |
+| pcaf-2025 | complete | ok | pcaf/pcaf-2025.md |
 | radonjic-tompa-telecom-scope3-2018 | metadata-only | unreachable | radonjic/radonjic-tompa-telecom-scope3-2018.md |
 | sba-sustainability-report-2025 | complete | ok | sba/sba-sustainability-report-2025.md |
 | sbti-cnzs-2026 | complete | ok | sbti/sbti-cnzs-2026.md |

@@ -194,16 +194,16 @@
     },
     {
       "key": "pcaf-2025",
-      "title": "\"Partnership",
-      "url": "https://carbonaccountingfinancials.com/files/PCAF-PartB-Appendix-Scope.pdf",
+      "title": "\"PCAF",
+      "url": "https://carbonaccountingfinancials.com/files/standard-launch-2025/PCAF-PartA-2025-V3-15012026.pdf",
       "declared_sha": "7c2b6b9725df9723e2837a42faf96cb5af8d821a7936b401d6ca58fbcc394a2c",
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": "d7d34746cee6ece3fbd753540edf098381a3e8048aa6d4d618be237328e1c902",
-      "computed_bytes": 464807,
+      "declared_bytes": 6963900,
+      "declared_pages": 209,
+      "computed_sha": "7c2b6b9725df9723e2837a42faf96cb5af8d821a7936b401d6ca58fbcc394a2c",
+      "computed_bytes": 6963900,
       "computed_pages": null,
-      "verdict": "mismatch",
-      "pages_missing": true
+      "verdict": "ok",
+      "pages_missing": false
     },
     {
       "key": "equinix-2025",
@@ -652,16 +652,16 @@
     },
     {
       "key": "gsma-circ",
-      "title": "\"GSMA",
+      "title": "\"Mobile",
       "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2025/03/GSMA-Circularity-Targets-Definitions.pdf",
-      "declared_sha": null,
-      "declared_bytes": null,
-      "declared_pages": null,
+      "declared_sha": "378e1857e25fabd9d5db7651d18cc143d626533b168f23ed2ac28d9d0b8f24eb",
+      "declared_bytes": 221965,
+      "declared_pages": 4,
       "computed_sha": "378e1857e25fabd9d5db7651d18cc143d626533b168f23ed2ac28d9d0b8f24eb",
       "computed_bytes": 221965,
       "computed_pages": null,
-      "verdict": "mismatch",
-      "pages_missing": true
+      "verdict": "ok",
+      "pages_missing": false
     },
     {
       "key": "gsma-mnz-2024",
@@ -1060,29 +1060,29 @@
     },
     {
       "key": "desnz-2026",
-      "title": "\"Department",
-      "url": "https://assets.publishing.service.gov.uk/media/6a2940543b15d05a7ce3202e/2026-GHG-conversion-factors-methodology-report.pdf",
+      "title": "\"DESNZ",
+      "url": "https://assets.publishing.service.gov.uk/media/6a29392bade52dc0882218a8/ghg-conversion-factors-2026-full-set.xlsx",
       "declared_sha": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205",
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": "e15e575e3d54c75a723e32b7aebcbd4e294abe39267d585d6daa231fc5cbd7d7",
-      "computed_bytes": 1761487,
+      "declared_bytes": 2109334,
+      "declared_pages": 0,
+      "computed_sha": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205",
+      "computed_bytes": 2109334,
       "computed_pages": null,
-      "verdict": "mismatch",
-      "pages_missing": true
+      "verdict": "ok",
+      "pages_missing": false
     },
     {
       "key": "nokia-epd-no-public-declaration",
       "title": "\"Environmental",
-      "url": "https://thor.inemi.org/webdownload/2019/R-R_Metric2_EoP-presenta.pdf",
+      "url": "https://www.nokia.com/about-us/sustainability/decarbonization-circular-transition/circularity-and-geodiversity",
       "declared_sha": null,
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": "daf8c573f202698a218b6eeb34338a0fbedc7d7e2ea4692836348d67bb2d8f14",
-      "computed_bytes": 7908271,
-      "computed_pages": 36,
-      "verdict": "mismatch",
-      "pages_missing": true
+      "declared_bytes": 0,
+      "declared_pages": 0,
+      "computed_sha": null,
+      "computed_bytes": null,
+      "computed_pages": null,
+      "verdict": "no-file",
+      "pages_missing": false
     },
     {
       "key": "tmobile-2025",
@@ -1750,15 +1750,15 @@
     {
       "key": "orange-cdp-climate-response-2026",
       "title": "\"CDP",
-      "url": "https://assets.ctfassets.net/v7uy4j80khf8/7dZfIZADjP0Pj39vdnYNO3/71e25c00f42d974aa5baa7a098609487/CDP-CyberEssentialsPlus-Cert-2026pdf.pdf",
+      "url": "https://www.cdp.net/en/data/scores",
       "declared_sha": null,
-      "declared_bytes": null,
-      "declared_pages": null,
-      "computed_sha": "a45f6a6423dcc00a204e07f6b2c3c9573b102e7e86b98040bb46a48ae14b112f",
-      "computed_bytes": 294468,
+      "declared_bytes": 0,
+      "declared_pages": 0,
+      "computed_sha": null,
+      "computed_bytes": null,
       "computed_pages": null,
-      "verdict": "mismatch",
-      "pages_missing": true
+      "verdict": "no-file",
+      "pages_missing": false
     }
   ]
 }
