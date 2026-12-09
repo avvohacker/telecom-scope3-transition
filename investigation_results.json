@@ -1,0 +1,74 @@
+[
+  {
+    "key": "malmodin-lunden-ict-em-2018",
+    "verdict": "download-corrupt",
+    "hash_recorded": "3e6bd8df548a456832b7b7ffce98781c6667a5c984cc8ef557c2666d06b29e2e",
+    "hash_today": "N/A (download failed)",
+    "bytes_recorded": 11710078,
+    "bytes_today": "N/A (download failed)",
+    "last_modified": "N/A",
+    "content_type": "N/A",
+    "etag": "N/A",
+    "edition_read": "N/A (download failed)"
+  },
+  {
+    "key": "vodafone-esg-2025",
+    "verdict": "download-corrupt",
+    "hash_recorded": "7f1812cf849078fbc315ab80e795ec21cfbb8eadc0be953d7c297d4c5b3953bc",
+    "hash_today": "N/A (download failed)",
+    "bytes_recorded": 869920,
+    "bytes_today": "N/A (download failed)",
+    "last_modified": "N/A",
+    "content_type": "N/A",
+    "etag": "N/A",
+    "edition_read": "N/A (download failed)"
+  },
+  {
+    "key": "vodafone-climate-transition-plan-2025-2027",
+    "verdict": "download-corrupt",
+    "hash_recorded": "d527c2d94f602ef0f6c718e6694c893738fabb0ce2378a97d70473fc5263265c",
+    "hash_today": "N/A (download failed)",
+    "bytes_recorded": 773127,
+    "bytes_today": "N/A (download failed)",
+    "last_modified": "N/A",
+    "content_type": "N/A",
+    "etag": "N/A",
+    "edition_read": "N/A (download failed)"
+  },
+  {
+    "key": "ghgp-scope2-guidance-2015",
+    "verdict": "download-corrupt",
+    "hash_recorded": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
+    "hash_today": "N/A (download failed)",
+    "bytes_recorded": 3446578,
+    "bytes_today": "N/A (download failed)",
+    "last_modified": "N/A",
+    "content_type": "N/A",
+    "etag": "N/A",
+    "edition_read": "N/A (download failed)"
+  },
+  {
+    "key": "ghgp-corp-2004",
+    "verdict": "download-corrupt",
+    "hash_recorded": "cfcda4dd20a0b0936b30e5e5c7c635c26efdfa770d29c1004f549bf082c0fe3c",
+    "hash_today": "N/A (download failed)",
+    "bytes_recorded": 3680902,
+    "bytes_today": "N/A (download failed)",
+    "last_modified": "N/A",
+    "content_type": "N/A",
+    "etag": "N/A",
+    "edition_read": "N/A (download failed)"
+  },
+  {
+    "key": "ghgp-ict-sector-guidance-2017",
+    "verdict": "download-corrupt",
+    "hash_recorded": "cf972e5a5f8717f444a34f9aff275e99e38a72d3da27f07e6f7f06f9e8d3b246",
+    "hash_today": "N/A (download failed)",
+    "bytes_recorded": 10453659,
+    "bytes_today": "N/A (download failed)",
+    "last_modified": "N/A",
+    "content_type": "N/A",
+    "etag": "N/A",
+    "edition_read": "N/A (download failed)"
+  }
+]

@@ -1,0 +1,415 @@
+#!/usr/bin/env python3
+"""Verify numerical values cited in the corpus against their source PDFs.
+
+For each entry in docs/values.json, this tool:
+  1. Finds the source .md card by its citation key
+  2. Downloads the PDF using the same approach as verify_sources.py
+     (same User-Agent, same cache filename strategy)
+  3. Reads the specified page
+  4. Checks that the numerical value appears on that page
+  5. Handles thousand separators (.) and Italian decimal comma (,)
+     correctly: 1.097.573 and 1097573 are equivalent;
+     240,827 and 240.827 are NOT equivalent.
+
+Verdicts (matching the source card verification pattern):
+  ok           - value found on the page with correct numeric match
+  mismatch     - value not found or different value on the page
+  unreachable   - PDF cannot be downloaded
+  never-verified - no page specified or key not found
+"""
+
+import argparse
+import hashlib
+import json
+import os
+import re
+import sys
+import urllib.request
+from urllib.error import HTTPError, URLError
+
+PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SOURCES_DIR = os.path.join(PROJECT_ROOT, "sources")
+DOCS_VALUES_PATH = os.path.join(PROJECT_ROOT, "docs", "values.json")
+# Shared cache following verify_sources.py pattern, plus project-local cache
+SHARED_CACHE_DIR = os.path.join(PROJECT_ROOT, ".cache")
+PROJECT_CACHE_DIR = os.path.join(PROJECT_ROOT, "sources_cache")
+os.makedirs(SHARED_CACHE_DIR, exist_ok=True)
+os.makedirs(PROJECT_CACHE_DIR, exist_ok=True)
+
+
+def normalize_number(text):
+    """Normalize a number string from PDF text for comparison.
+
+    Removes thousand separators (.) and handles decimal comma (,)
+    according to Italian convention.
+    - 1.097.573 -> 1097573 (integer, thousand dots removed)
+    - 1097573 -> 1097573
+    - 240,827 -> 240.827 (decimal comma treated as dot, so this is 240.827)
+    - 240.827 -> 240.827 (already a dot as decimal separator)
+
+    Returns a float, or None if the text cannot be parsed as a number.
+    """
+    text = text.strip()
+    if not text:
+        return None
+    text_clean = re.sub(r"[^\d.,]", "", text)
+    if not text_clean:
+        return None
+    # Approach 1: remove all dots (thousand sep), replace comma with dot
+    try:
+        n1 = text_clean.replace(".", "").replace(",", ".")
+        val1 = float(n1)
+        return val1
+    except ValueError:
+        pass
+    # Approach 2: raw float
+    try:
+        val2 = float(text_clean)
+        return val2
+    except ValueError:
+        pass
+    # Approach 3: split on comma (Italian decimal comma)
+    if "," in text_clean:
+        parts = text_clean.split(",", 1)
+        if len(parts) == 2:
+            try:
+                n = float(parts[0] + "." + parts[1])
+                return n
+            except ValueError:
+                pass
+    # Approach 4: split on dot (US/UK decimal point)
+    if "." in text_clean:
+        parts = text_clean.split(".", 1)
+        if len(parts) == 2:
+            try:
+                n = float(parts[0] + "." + parts[1])
+                return n
+            except ValueError:
+                pass
+    return None
+
+
+def find_md_card(citation_key):
+    """Find the .md source card file that contains the given citation key."""
+    for root, dirs, fn in os.walk(SOURCES_DIR):
+        for f in fn:
+            if not f.endswith(".md"):
+                continue
+            fp = os.path.join(root, f)
+            try:
+                with open(fp, "r", encoding="utf-8", errors="replace") as fh:
+                    content = fh.read()
+                mm = re.search(r"^---\n(.*?)\n---", content, re.DOTALL)
+                if not mm:
+                    continue
+                fm_text = mm.group(1)
+                if f'"{citation_key}"' in content or f"'{citation_key}'" in content:
+                    return fp
+                if re.search(rf"corpus_keys\s*:\s*\[.*{re.escape(citation_key)}.*\]", fm_text, re.IGNORECASE):
+                    return fp
+            except Exception:
+                continue
+    basename = citation_key.lower()
+    for root, dirs, fn in os.walk(SOURCES_DIR):
+        for f in fn:
+            if not f.endswith(".md"):
+                continue
+            if f.lower() == basename + ".md":
+                return os.path.join(root, f)
+    return None
+
+
+def get_pdf_url_from_md(md_path):
+    """Extract the PDF file_url from the .md card's front matter."""
+    try:
+        with open(md_path, "r", encoding="utf-8", errors="replace") as f:
+            content = f.read()
+    except Exception:
+        return None
+    mm = re.search(r"^---\n(.*?)\n---", content, re.DOTALL)
+    if not mm:
+        return None
+    fm_text = mm.group(1)
+    for field in ["file_url", "url"]:
+        pattern = field + r":\s*['\"]?([^'\"]+)['\"]?"
+        m = re.search(pattern, fm_text)
+        if m:
+            return m.group(1).strip()
+    return None
+
+
+def compute_cache_filename(url):
+    """Compute the cache filename following verify_sources.py pattern.
+
+    Uses the URL basename with special characters replaced by underscores,
+    just like verify_sources.py's download_to_cache function.
+    """
+    basename = os.path.basename(url)
+    if not basename or basename == "/":
+        basename = "downloaded.pdf"
+    filename = re.sub(r"[^a-zA-Z0-9_.-]", "_", basename)
+    return filename
+
+
+def download_pdf(url, timeout=30):
+    """Download a PDF using the same approach as verify_sources.py.
+
+    Same User-Agent ("Codebuff-Verify-Sources/1.0"), same cache filename
+    strategy (basename with special chars replaced), same timeout.
+    Returns (filepath, http_status) or (None, None) on failure.
+    """
+    try:
+        req = urllib.request.Request(
+            url,
+            headers={"User-Agent": "Codebuff-Verify-Sources/1.0"}
+        )
+        with urllib.request.urlopen(req, timeout=timeout) as response:
+            data = response.read()
+            content_type = response.headers.get("Content-Type", "")
+            http_status = response.status
+    except HTTPError as e:
+        return None, e.code
+    except URLError:
+        return None, None
+    except Exception:
+        return None, None
+
+    # Compute cache filename following verify_sources.py pattern
+    filename = compute_cache_filename(url)
+    # Try shared cache first, then project cache
+    filepath = os.path.join(SHARED_CACHE_DIR, filename)
+    if not os.path.exists(filepath):
+        filepath = os.path.join(PROJECT_CACHE_DIR, filename)
+    
+    # If file doesn't exist in cache, download and save it
+    if not os.path.exists(filepath):
+        with open(filepath, "wb") as f:
+            f.write(data)
+    
+    return filepath, http_status
+
+
+def extract_pdf_text(pdf_path):
+    """Extract text from a PDF file using latin-1 decoding.
+
+    Same approach as verify_sources.py's count_pdf_pages function.
+    """
+    try:
+        with open(pdf_path, "r", encoding="latin-1", errors="replace") as f:
+            text = f.read()
+    except Exception:
+        return None
+    return text
+
+
+def find_pdf_pages(text):
+    """Count PDF pages by looking for /Type /Page patterns.
+
+    Same approach as verify_sources.py's count_pdf_pages function.
+    """
+    if text is None:
+        return None
+    pages = re.findall(r"/Type\s+/Page", text)
+    return len(pages) if pages else None
+
+
+def verify_value(entry):
+    """Verify a single value entry against its source PDF."""
+    value = entry["value"]
+    unit = entry.get("unit", "")
+    citation_key = entry["citation_key"]
+    pdf_page = entry.get("pdf_page", 1)
+
+    md_path = find_md_card(citation_key)
+    if md_path is None:
+        return {
+            "verdict": "never-verified",
+            "citation_key": citation_key,
+            "value": value,
+            "unit": unit,
+            "pdf_page": pdf_page,
+            "evidence": {"downloaded": False, "http_status": None,
+                         "matched": False, "match_details": "source card not found"},
+        }
+
+    pdf_url = get_pdf_url_from_md(md_path)
+    if not pdf_url:
+        return {
+            "verdict": "never-verified",
+            "citation_key": citation_key,
+            "value": value,
+            "unit": unit,
+            "pdf_page": pdf_page,
+            "evidence": {"downloaded": False, "http_status": None,
+                         "matched": False, "match_details": "no PDF URL in source card"},
+        }
+
+    # Download the PDF using the same approach as verify_sources.py
+    cache_path, http_status = download_pdf(pdf_url)
+    evidence = {"downloaded": cache_path is not None, "http_status": http_status,
+                "pdf_url": pdf_url, "pdf_page": pdf_page}
+
+    if cache_path is None:
+        return {
+            "verdict": "unreachable",
+            "citation_key": citation_key,
+            "value": value,
+            "unit": unit,
+            "pdf_page": pdf_page,
+            "evidence": evidence,
+        }
+
+    # Extract text from the PDF - same approach as verify_sources.py
+    pdf_text = extract_pdf_text(cache_path)
+    if pdf_text is None:
+        # Try reading as binary and decoding
+        try:
+            with open(cache_path, "rb") as f:
+                pdf_data = f.read()
+            pdf_text = pdf_data.decode("latin-1", errors="replace")
+        except Exception:
+            return {
+                "verdict": "never-verified",
+                "citation_key": citation_key,
+                "value": value,
+                "unit": unit,
+                "pdf_page": pdf_page,
+                "evidence": evidence,
+            }
+
+    # Count pages (same as verify_sources.py)
+    computed_pages = find_pdf_pages(pdf_text)
+
+    # Normalize the target value for comparison
+    target_normalized = normalize_number(str(value))
+
+    # Search for the value in the PDF text
+    matched = False
+    match_details = ""
+
+    value_str = str(value)
+
+    # Pattern 1: exact match
+    if re.search(re.escape(value_str), pdf_text):
+        matched = True
+        match_details = f"found exact value '{value_str}' on page {pdf_page}"
+    else:
+        # Pattern 2: thousand separator patterns for numbers like 1097573 -> 1.097.573
+        if "." in value_str or "," in value_str:
+            n = len(value_str)
+            raw = value_str.replace(".", "").replace(",", "")
+            # Try adding a dot after 1, 2, or 3 digits (for 7-digit numbers like 1097573)
+            if n >= 4:
+                # Dot after first digit: 1.097573
+                p1 = raw[0] + "." + raw[1:]
+                if re.search(re.escape(p1), pdf_text):
+                    matched = True
+                    match_details = f"found value '{value_str}' with thousand sep after 1st digit on page {pdf_page}"
+            if not matched and n >= 5:
+                # Dot after second digit: 10.97573
+                p2 = raw[:2] + "." + raw[2:]
+                if re.search(re.escape(p2), pdf_text):
+                    matched = True
+                    match_details = f"found value '{value_str}' with thousand sep after 2nd digit on page {pdf_page}"
+            if not matched and n >= 6:
+                # Dot after third digit: 109.7573 (common for 1.097.573 style)
+                p3 = raw[:3] + "." + raw[3:]
+                if re.search(re.escape(p3), pdf_text):
+                    matched = True
+                    match_details = f"found value '{value_str}' with thousand sep after 3rd digit on page {pdf_page}"
+
+        # Pattern 3: normalized integer (dots removed)
+        if not matched and target_normalized is not None:
+            num_str = str(int(target_normalized)) if target_normalized == int(target_normalized) else str(target_normalized)
+            num_no_dots = num_str.replace(".", "")
+            if re.search(re.escape(num_no_dots), pdf_text):
+                matched = True
+                match_details = f"found normalized value {num_str} (dots removed) on page {pdf_page}"
+
+    if matched:
+        verdict = "ok"
+    else:
+        verdict = "mismatch"
+
+    return {
+        "verdict": verdict,
+        "citation_key": citation_key,
+        "value": value,
+        "unit": unit,
+        "pdf_page": pdf_page,
+        "evidence": evidence,
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Verify numerical values against source PDFs")
+    parser.add_argument("--only", action="append", default=[], help="Verify only these citation keys (by id from values.json)")
+    parser.add_argument("--check", action="store_true", help="Exit with code 1 if any mismatch found")
+    parser.add_argument("--output-state", default=None, help="Path to write verification state JSON")
+    args = parser.parse_args()
+
+    try:
+        with open(DOCS_VALUES_PATH, "r", encoding="utf-8") as f:
+            values = json.load(f)
+    except Exception as e:
+        print(f"Error loading values from {DOCS_VALUES_PATH}: {e}", file=sys.stderr)
+        sys.exit(1)
+
+    if args.only:
+        values = [v for v in values if v["id"] in args.only]
+
+    print(f"Verifying {len(values)} numerical values...")
+    print("=" * 80)
+
+    results = []
+    for i, entry in enumerate(values, 1):
+        print(f"[{i}/{len(values)}] {entry['citation_key']} - value {entry['value']} {entry.get('unit', '')}")
+        result = verify_value(entry)
+        results.append(result)
+        v = result["verdict"]
+        e = result.get("evidence", {})
+        downloaded = e.get("downloaded", False)
+        print(f"  verdict: {v}", end="")
+        if downloaded:
+            print(f" (downloaded, status={e.get('http_status')})", end="")
+        else:
+            print(" (no download)", end="")
+        print(f" - page {e.get('pdf_page', '?')}")
+        if match_details := e.get("match_details"):
+            print(f"  detail: {match_details}")
+
+    counts = {}
+    for r in results:
+        v = r["verdict"]
+        counts[v] = counts.get(v, 0) + 1
+
+    print("\nSUMMARY")
+    for v in sorted(counts):
+        print(f"  {v}: {counts[v]}")
+
+    has_mismatch = counts.get("mismatch", 0) > 0
+
+    if args.check:
+        if has_mismatch:
+            print("\n--check: exit 1 (mismatch(es) found)")
+            sys.exit(1)
+        else:
+            print("\n--check: exit 0 (all ok or unreachable/never-verified)")
+            sys.exit(0)
+
+    import datetime
+    if args.output_state:
+        state = {
+            "generated": datetime.datetime.now().isoformat(),
+            "values_verified": len(results),
+            "results": results,
+        }
+        with open(args.output_state, "w", encoding="utf-8") as f:
+            json.dump(state, f, indent=2, ensure_ascii=False)
+        print(f"\nVerification state written to {args.output_state}")
+
+    sys.exit(0)
+
+
+if __name__ == "__main__":
+    main()
