@@ -34,6 +34,8 @@ integration keeps the page from drifting.
 
 Usage:
     python3 tools/check_numbers.py [--ledger PATH] [--page PATH] [--check]
+    python3 tools/check_numbers.py --coverage docs/numbers-coverage.html [--check]
+    python3 tools/check_numbers.py --substitutions docs/substitutions.html [--check]
     python3 tools/check_numbers.py --root DIR --check
 
 Exit 0 when the ledger and the page are consistent, 1 otherwise.
@@ -914,7 +916,7 @@ def render_coverage(rows):
         "    <section>\n"
         "      <h2>Result</h2>\n"
         "      <p>%d documents, %d with a ledger: %d covered, %d partial, %d with no ledger, %d with no unit-bearing quantity. Across the corpus the scanner finds %d unit-bearing quantities, %d of them checked, %d with no source that settles them, and %d that stand on an example of our own and on nothing else.</p>\n"
-        "      <p class=\"small\">A chapter is <code>covered</code> only when every quantity in it is checked and its ledger holds no unsourced row. An invented figure keeps a chapter at <code>partial</code> even when every other number matches, because an example is not evidence. The reason column says what keeps a document short: <code>invented factors</code> is a worked example of our own, <code>unread source</code> is a document no one could open, <code>no row</code> is a figure the ledger has not reached, and <code>mixed</code> is more than one of the three.</p>\n"
+        "      <p class=\"small\">An invented figure that has a published cell beside it is listed, with the example result a substitution would change, in <a href=\"substitutions.html\">substitutions.html</a>; that page changes no verdict. A chapter is <code>covered</code> only when every quantity in it is checked and its ledger holds no unsourced row. An invented figure keeps a chapter at <code>partial</code> even when every other number matches, because an example is not evidence. The reason column says what keeps a document short: <code>invented factors</code> is a worked example of our own, <code>unread source</code> is a document no one could open, <code>no row</code> is a figure the ledger has not reached, and <code>mixed</code> is more than one of the three.</p>\n"
         "    </section>\n"
         "\n"
         "    <section>\n"
@@ -956,6 +958,358 @@ def render_coverage(rows):
         len(rows), with_ledger, counts.get("covered", 0), counts.get("partial", 0),
         counts.get("none", 0), counts.get("no figures", 0), quantities, verified,
         unverifiable, invented_quantities, "\n".join(table))
+
+
+# --------------------------------------------------------------------------
+# Substitutions: invented figures that could take a published cell
+# --------------------------------------------------------------------------
+
+# A page of choices, not of status. For every invented figure that has a
+# published cell measuring the same quantity, it gives the cell, the fold
+# difference, and the example result the substitution would produce. It edits
+# no ledger: the corpus keeps the figure the chapter prints, and a chapter that
+# is partial stays partial whatever this page shows.
+
+MASS = {"kgco2e": Decimal(1), "tco2e": Decimal(1000)}
+DENOMINATORS = {
+    "kwh": "kwh",
+    "km": "distance",
+    "kilometre": "distance",
+    "vehicle-kilometre": "distance",
+    "passenger-kilometre": "distance",
+    "tonne-kilometre": "tonne-km",
+    "tonne": "tonne",
+    "euro": "euro",
+}
+CANDIDATE_RE = re.compile(r"\bCAND\b")
+
+
+def parse_rate(unit):
+    """Return the CO2e numerator in kg and the denominator group of a rate."""
+    key = canonical_unit(unit)
+    if not key or " per " not in key:
+        raise ValueError("unit %r is not a rate" % unit)
+    numerator, _, denominator = key.partition(" per ")
+    if numerator not in MASS:
+        raise ValueError("unit %r has no CO2e numerator" % unit)
+    if denominator not in DENOMINATORS:
+        raise ValueError("unit %r has an unknown denominator" % unit)
+    return MASS[numerator], DENOMINATORS[denominator]
+
+
+def format_value(value):
+    """Return a Decimal as a page figure: two decimals, thousands separated."""
+    places = 2 if abs(value) >= 1 else 4
+    text = format(round_to(value, places).normalize(), "f")
+    whole, _, decimals = text.partition(".")
+    whole = "{:,}".format(int(whole))
+    return whole + ("." + decimals if decimals else "")
+
+
+def ratio_of(printed, real):
+    """Return the fold difference between two values, and its direction."""
+    if printed == real:
+        return Decimal(1), "same"
+    if real > printed:
+        return round_to(real / printed, 2 if real / printed < 10 else 1), "higher"
+    return round_to(printed / real, 2 if printed / real < 10 else 1), "lower"
+
+
+def invented_counts(ledgers):
+    """Return {chapter key: invented figures} over the ledgers given."""
+    counts = collections.Counter()
+    for ledger in ledgers.values():
+        for row in ledger.get("rows") or []:
+            if row.get("origin") == "invented" or row.get("kind") == "illustrative":
+                counts[ledger.get("chapter_key")] += 1
+    return counts
+
+
+def substitution_rows(data, ledgers, root=None):
+    """Return one row per candidate, and the problems that stop the page.
+
+    A row carries the printed figure, the published cell, the fold difference,
+    and the example result rebuilt twice from the entry's arithmetic: with the
+    printed figure, which must give the result the ledger records, and with the
+    cell, which gives the new number. A formula that cannot rebuild the printed
+    result is a failure, not a number to show.
+    """
+    problems = []
+    source = data.get("source") or {}
+    if root and source.get("card"):
+        digests = load_card_digests(root)
+        if digests.get(source["card"]) != source.get("sha256"):
+            problems.append("card %s declares %s but the page records %s"
+                            % (source["card"], digests.get(source["card"]), source.get("sha256")))
+
+    rows = []
+    for entry in data.get("candidates") or []:
+        name = "%s %s" % (entry.get("ledger"), entry.get("row"))
+        ledger = ledgers.get(entry.get("ledger"))
+        if ledger is None:
+            problems.append("%s: the ledger is not in the register" % name)
+            continue
+        row = {item.get("id"): item for item in ledger.get("rows") or []}.get(entry.get("row"))
+        if row is None:
+            problems.append("%s: the ledger has no such row" % name)
+            continue
+        if row.get("origin") != "invented" and row.get("kind") != "illustrative":
+            problems.append("%s: the row is not an invented figure" % name)
+            continue
+        printed_text = canonical_number(row.get("corpus_value"))
+        real = entry.get("real") or {}
+        real_text = canonical_number(real.get("value"))
+        if printed_text is None or real_text is None:
+            problems.append("%s: the printed figure or the cell is not a number" % name)
+            continue
+        try:
+            printed_mass, printed_den = parse_rate(row.get("unit"))
+            real_mass, real_den = parse_rate(real.get("unit"))
+        except ValueError as exc:
+            problems.append("%s: %s" % (name, exc))
+            continue
+        if printed_den != real_den:
+            problems.append("%s: the cell measures a different unit than the figure" % name)
+            continue
+        if not entry.get("quantity"):
+            problems.append("%s: the entry does not name the quantity" % name)
+            continue
+        printed = Decimal(printed_text)
+        if printed == 0:
+            problems.append("%s: the printed figure is zero" % name)
+            continue
+        real_value = Decimal(real_text)
+        real_here = real_value * real_mass / printed_mass
+        expression = entry.get("recompute") or ""
+        if not CANDIDATE_RE.search(expression):
+            problems.append("%s: the arithmetic does not name CAND" % name)
+            continue
+        result_entry = entry.get("result") or {}
+        result_ledger = ledgers.get(result_entry.get("ledger"))
+        result_row = None
+        if result_ledger:
+            result_row = {item.get("id"): item for item in result_ledger.get("rows") or []}.get(
+                result_entry.get("row"))
+        if result_row is None:
+            problems.append("%s: the example result row is not in the ledger" % name)
+            continue
+        old_text = canonical_number(result_row.get("corpus_value"))
+        if old_text is None:
+            problems.append("%s: the example result is not a number" % name)
+            continue
+        old = Decimal(old_text)
+        try:
+            again = evaluate_formula(CANDIDATE_RE.sub(str(printed), expression))
+            fresh = evaluate_formula(CANDIDATE_RE.sub(str(real_here), expression))
+        except (ValueError, SyntaxError, InvalidOperation, ZeroDivisionError) as exc:
+            problems.append("%s: cannot rebuild the example: %s" % (name, exc))
+            continue
+        if round_to(again, decimals_of(old_text)) != round_to(old, decimals_of(old_text)):
+            problems.append("%s: the arithmetic gives %s with the printed figure, not %s"
+                            % (name, again, old_text))
+            continue
+        factor, direction = ratio_of(printed, real_here)
+        rows.append({
+            "chapter": ledger.get("chapter_key"),
+            "example": entry.get("example"),
+            "quantity": entry.get("quantity"),
+            "row": row.get("id"),
+            "printed": printed_text,
+            "printed_unit": row.get("unit"),
+            "real": real_text,
+            "real_unit": real.get("unit"),
+            "real_exact": format(real_here.normalize(), "f"),
+            "sheet": real.get("sheet"),
+            "cell": real.get("cell"),
+            "line": real.get("line"),
+            "note": real.get("note"),
+            "factor": factor,
+            "direction": direction,
+            "old": format_value(old),
+            "new": format_value(fresh),
+            "result_unit": result_row.get("unit"),
+            "result_row": result_row.get("id"),
+            "expression": expression,
+            "source_file": os.path.basename(source.get("file") or ""),
+        })
+
+        # When the workbook is here, read the cell: the published value must
+        # come out of the file, not only out of this data file.
+        if root and source.get("file"):
+            path = os.path.join(root, source["file"])
+            if os.path.exists(path) and sha256_of(path) == source.get("sha256"):
+                try:
+                    cell_value = read_xlsx_cell(path, real.get("sheet"), real.get("cell"))
+                except (KeyError, zipfile.BadZipFile, ET.ParseError) as exc:
+                    problems.append("%s: cannot read %s!%s: %s"
+                                    % (name, real.get("sheet"), real.get("cell"), exc))
+                else:
+                    if not same_at_printed_precision(cell_value, real_text):
+                        problems.append("%s: cell %s!%s holds %r but the page records %r"
+                                        % (name, real.get("sheet"), real.get("cell"),
+                                           cell_value, real_text))
+
+    rows.sort(key=lambda item: (-item["factor"], item["chapter"], item["row"]))
+    return rows, problems
+
+
+def render_substitutions(data, rows, invented):
+    """Return the page that pairs invented figures with published cells."""
+    def e(text):
+        return html.escape("" if text is None else str(text))
+
+    source = data.get("source") or {}
+    chapters = sorted({row["chapter"] for row in rows})
+    total = sum(invented.values())
+    without = total - len(rows)
+    worst = rows[0]["factor"] if rows else None
+
+    table = []
+    for index, row in enumerate(rows):
+        # The largest difference is the case a reader must see first, so it is
+        # set larger than the rest.
+        size = ' style="font-size:1.45rem"' if index == 0 and row["factor"] == worst else ""
+        arithmetic = (row["expression"].replace(" * ", " × ").replace(" / ", " ÷ ")
+                      .replace("CAND", row["real_exact"]))
+        table.append(
+            "        <tr data-ratio=\"%s\">\n"
+            "          <td><code>%s</code><br><span class=\"small\">%s</span></td>\n"
+            "          <td><code>%s</code> %s</td>\n"
+            "          <td><code>%s</code> %s<br><span class=\"small\">%s</span></td>\n"
+            "          <td><code>%s</code> › %s › <code>%s</code><br><span class=\"small\">%s</span></td>\n"
+            "          <td><strong%s>%s×</strong><br><span class=\"small\">%s</span></td>\n"
+            "          <td><code>%s</code> → <strong>%s</strong> %s<br><span class=\"small\">%s</span></td>\n"
+            "          <td><strong>yes</strong><br><code>%s</code></td>\n"
+            "        </tr>" % (
+                e(row["factor"]), e(row["chapter"]), e(row["example"]),
+                e(row["printed"]), e(row["printed_unit"]),
+                e(row["real"]), e(row["real_unit"]), e(row["note"]),
+                e(row["source_file"]), e(row["sheet"]), e(row["cell"]), e(row["line"]),
+                size, e(row["factor"]), e(row["direction"]),
+                e(row["old"]), e(row["new"]), e(row["result_unit"]), e(row["result_row"]),
+                e(arithmetic)))
+
+    by_chapter = {}
+    for row in rows:
+        by_chapter[row["chapter"]] = by_chapter.get(row["chapter"], 0) + 1
+    documents = []
+    for chapter in sorted(invented):
+        documents.append(
+            "        <tr>\n"
+            "          <td><code>%s</code></td>\n"
+            "          <td>%d</td>\n"
+            "          <td>%d</td>\n"
+            "          <td>%d</td>\n"
+            "        </tr>" % (e(chapter), invented[chapter], by_chapter.get(chapter, 0),
+                            invented[chapter] - by_chapter.get(chapter, 0)))
+
+    return (
+        "<!doctype html>\n"
+        "<html lang=\"en\">\n"
+        "<head>\n"
+        "  <meta charset=\"utf-8\">\n"
+        "  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n"
+        "  <title>Substitutions · Scope 3 in Telecommunications</title>\n"
+        "  <meta name=\"description\" content=\"Every invented figure with a published cell beside it: the cell, the fold difference, and the example result a substitution would produce.\">\n"
+        "  <link rel=\"canonical\" href=\"https://avvohacker.github.io/telecom-scope3-transition/substitutions.html\">\n"
+        "  <meta property=\"og:type\" content=\"website\">\n"
+        "  <meta property=\"og:title\" content=\"Substitutions\">\n"
+        "  <meta property=\"og:url\" content=\"https://avvohacker.github.io/telecom-scope3-transition/substitutions.html\">\n"
+        "  <link rel=\"stylesheet\" href=\"assets/style.css?v=20261204b\">\n"
+        "</head>\n"
+        "<body>\n"
+        "  <header class=\"site-header\">\n"
+        "    <a class=\"site-title\" href=\"index.html\">Scope 3 in Telecommunications</a>\n"
+        "    <nav>\n"
+        "      <a href=\"findings.html\">Findings</a>\n"
+        "      <a href=\"verification.html\">Verification</a>\n"
+        "      <a href=\"estimates.html\">Estimates</a>\n"
+        "      <a href=\"method.html\">Method</a>\n"
+        "      <a href=\"corpus.html\">Corpus</a>\n"
+        "      <a href=\"sources.html\">Sources</a>\n"
+        "      <a href=\"data.html\">Data</a>\n"
+        "      <a href=\"gaps.html\">Gaps</a>\n"
+        "      <a href=\"search.html\">Search</a>\n"
+        "      <a href=\"about.html\">About</a>\n"
+        "    </nav>\n"
+        "  </header>\n"
+        "\n"
+        "  <main>\n"
+        "    <p class=\"kicker\">Numbers · Substitutions</p>\n"
+        "    <h1>What a published factor would change</h1>\n"
+        "    <p class=\"lede\">Every invented figure of the corpus that has a published cell measuring the same quantity, side by side. The table gives the cell, the fold difference, and the result the worked example would print with that cell in place of the invented figure. It is a page of choices: it changes no figure, no ledger and no verdict.</p>\n"
+        "\n"
+        "    <div class=\"stats-strip\" aria-label=\"The decision in numbers\">\n"
+        "      <div class=\"stat\"><span class=\"stat-value\">%d</span><span class=\"stat-label\">With a real cell</span><span class=\"stat-note\">of %d invented figures</span></div>\n"
+        "      <div class=\"stat\"><span class=\"stat-value\">%d</span><span class=\"stat-label\">With no real cell</span><span class=\"stat-note\">no published quantity to take</span></div>\n"
+        "      <div class=\"stat\"><span class=\"stat-value\">%d</span><span class=\"stat-label\">Chapters in the decision</span><span class=\"stat-note\">%s</span></div>\n"
+        "    </div>\n"
+        "\n"
+        "    <section>\n"
+        "      <h2>Result</h2>\n"
+        "      <p>%d of the %d rows the ledgers mark invented or illustrative have a published cell that measures the same quantity. The other %d have none: no published document states a factor for that quantity, so the example keeps the figure the chapter chose. The table is ordered by the fold difference, the largest first, so the cases a reader must see come first. Each new result is the example's own arithmetic with the cell in place of the invented figure, and the same arithmetic with the invented figure put back reproduces the result the ledger records.</p>\n"
+        "      <p class=\"small\">The nearest cell is not a recommendation. Two cells can measure the same quantity at different distances from the invented figure, and the example can name a use the cell does not: a recipe that names no haul, fuel or class cannot be settled by one cell. Read the note in the cell column before deciding.</p>\n"
+        "    </section>\n"
+        "\n"
+        "    <section>\n"
+        "      <h2>Choices</h2>\n"
+        "      <div class=\"table-scroll\">\n"
+        "        <table class=\"company-table\" id=\"substitution-table\">\n"
+        "          <thead>\n"
+        "            <tr>\n"
+        "              <th scope=\"col\">Chapter and example</th>\n"
+        "              <th scope=\"col\">Figure today</th>\n"
+        "              <th scope=\"col\">Nearest real cell</th>\n"
+        "              <th scope=\"col\">Where</th>\n"
+        "              <th scope=\"col\">Difference</th>\n"
+        "              <th scope=\"col\">Example result</th>\n"
+        "              <th scope=\"col\">Reproducible</th>\n"
+        "            </tr>\n"
+        "          </thead>\n"
+        "          <tbody>\n"
+        "%s\n"
+        "          </tbody>\n"
+        "        </table>\n"
+        "      </div>\n"
+        "    </section>\n"
+        "\n"
+        "    <section>\n"
+        "      <h2>Where the other figures stand</h2>\n"
+        "      <p>Per document, the invented figures, how many have a published cell, and how many do not.</p>\n"
+        "      <div class=\"table-scroll\">\n"
+        "        <table class=\"company-table\" id=\"substitution-documents\">\n"
+        "          <thead>\n"
+        "            <tr>\n"
+        "              <th scope=\"col\">Document</th>\n"
+        "              <th scope=\"col\">Invented</th>\n"
+        "              <th scope=\"col\">With a cell</th>\n"
+        "              <th scope=\"col\">With none</th>\n"
+        "            </tr>\n"
+        "          </thead>\n"
+        "          <tbody>\n"
+        "%s\n"
+        "          </tbody>\n"
+        "        </table>\n"
+        "      </div>\n"
+        "    </section>\n"
+        "\n"
+        "    <section>\n"
+        "      <h2>How the table is built</h2>\n"
+        "      <p>The cells come from %s, held by card <code>%s</code> with SHA-256 <code>%s</code>. The choice of cell and the arithmetic of each example are recorded in <code>docs/numbers/substitutions.json</code>; <code>tools/check_numbers.py --substitutions</code> builds this page from that file and from the ledgers. It reads the workbook when the file is present and fails if a cell holds another value, so a published figure cannot drift. It also fails when an example's arithmetic does not reproduce the printed result with the printed figure, so the new number cannot come from a formula that never worked.</p>\n"
+        "      <p class=\"small\">No ledger is edited. The invented figure stays exactly as the chapter prints it, and a chapter that is <code>partial</code> on the coverage page stays <code>partial</code>: this page adds a choice, not a verdict. The rule for a candidate is written in the same file: the nearest published cell that measures the same quantity, not the cell that makes the example come out.</p>\n"
+        "    </section>\n"
+        "\n"
+        "    <footer>\n"
+        "      <p>Version 0.6 · 4 December 2026 · <a href=\"https://github.com/avvohacker/telecom-scope3-transition/blob/main/LICENSE\">All rights reserved</a>.</p>\n"
+        "      <p><a href=\"data.html\">Data</a> · <a href=\"cite.html\">Cite</a> · <a href=\"numbers-coverage.html\">Coverage</a> · <a href=\"method.html\">Method</a></p>\n"
+        "    </footer>\n"
+        "  </main>\n"
+        "</body>\n"
+        "</html>\n"
+    ) % (
+        len(rows), total, without, len(chapters), e(", ".join(chapters)),
+        len(rows), total, without, "\n".join(table), "\n".join(documents),
+        e(source.get("title")), e(source.get("card")), e(source.get("sha256")))
 
 
 # --------------------------------------------------------------------------
@@ -1036,6 +1390,44 @@ def run_coverage(args):
     return 0
 
 
+def run_substitutions(args):
+    """Write or check the page that pairs invented figures with published cells."""
+    path = os.path.join(args.root, args.substitutions)
+    data = load_json(os.path.join(args.root, "docs", "numbers", "substitutions.json"))
+    registry = load_json(os.path.join(args.root, "docs", "numbers", "ledgers.json"))
+    ledgers = {}
+    for item in registry["ledgers"]:
+        ledgers[item["ledger"]] = load_json(os.path.join(args.root, item["ledger"]))
+
+    rows, problems = substitution_rows(data, ledgers, args.root)
+    if problems:
+        for problem in problems:
+            print("FAIL: " + problem, file=sys.stderr)
+        return 1
+
+    rendered = render_substitutions(data, rows, invented_counts(ledgers))
+    summary = "%d invented figures with a published cell, %d without, over %d chapters" % (
+        len(rows), sum(invented_counts(ledgers).values()) - len(rows),
+        len({row["chapter"] for row in rows}))
+
+    if args.check:
+        if not os.path.exists(path):
+            print("FAIL: the page is missing: " + args.substitutions, file=sys.stderr)
+            return 1
+        with open(path, "r", encoding="utf-8") as handle:
+            committed = handle.read()
+        if committed != rendered:
+            print("FAIL: the substitutions page is stale: run python3 tools/check_numbers.py "
+                  "--substitutions " + args.substitutions, file=sys.stderr)
+            return 1
+        print("OK: the substitutions page matches the data file. " + summary)
+        return 0
+    with open(path, "w", encoding="utf-8") as handle:
+        handle.write(rendered)
+    print("OK: wrote %s. %s" % (args.substitutions, summary))
+    return 0
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description="Check a chapter's numbers against its source cards.")
     parser.add_argument("--ledger", default=DEFAULT_LEDGER)
@@ -1044,10 +1436,14 @@ def main(argv=None):
     parser.add_argument("--check", action="store_true", help="compare the page with the ledger, write nothing")
     parser.add_argument("--coverage", default=None,
                         help="write the coverage table of every chapter instead of one page")
+    parser.add_argument("--substitutions", default=None,
+                        help="write the page that pairs invented figures with published cells")
     args = parser.parse_args(argv)
 
     if args.coverage:
         return run_coverage(args)
+    if args.substitutions:
+        return run_substitutions(args)
 
     ledger_path = os.path.join(args.root, args.ledger)
     page_path = os.path.join(args.root, args.page)

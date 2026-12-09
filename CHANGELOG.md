@@ -6,6 +6,7 @@ All notable changes to the telecom Scope 3 transition corpus are recorded in thi
 
 ### Added
 
+- `docs/substitutions.html`, the page of choices for the invented figures that have a published cell: each row gives the cell, the fold difference and the example result the substitution would produce, and `tools/check_numbers.py --substitutions` rebuilds the page and fails when the example's arithmetic does not reproduce the printed result with the printed figure. It edits no ledger and moves no document to `covered`.
 - A separate `v0.6` snapshot with the refreshed exports: 339 retrieval chunks and 33 corrections. The `v0.5` snapshot and its checksums remain in place.
 - `tools/validate_corpus_exports.py`, which validates the four corpus exports against `dist/corpus.schema.json` and checks their cross-export counts, and a matching step in the Pages workflow.
 - `tools/check_site_structure.py`, which checks local links and fragments, JSON-LD syntax and duplicate or empty HTML IDs in every page under `docs/`, and a matching step in the Pages workflow.

@@ -115,6 +115,9 @@ jobs:
       - name: Check the coverage table against the ledger register
         run: python3 tools/check_numbers.py --check --coverage docs/numbers-coverage.html
 
+      - name: Check the substitution page against its data file
+        run: python3 tools/check_numbers.py --check --substitutions docs/substitutions.html
+
       - name: Check the numeric value inventory
         run: python3 tools/inventory_numbers.py --check
 

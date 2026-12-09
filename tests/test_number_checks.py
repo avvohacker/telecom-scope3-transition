@@ -394,6 +394,76 @@ class CoverageTest(unittest.TestCase):
         self.assertEqual(code, 0, buffer.getvalue())
 
 
+class SubstitutionTest(unittest.TestCase):
+    """A substitution row must keep the two values apart and rebuild both results."""
+
+    LEDGER = {
+        "chapter_key": "S3-TEL-20",
+        "rows": [
+            {"id": "f1", "kind": "illustrative", "origin": "invented",
+             "corpus_text": "0.5 tCO2e/t", "corpus_value": "0.5",
+             "unit": "tCO2e per tonne", "verdict": "not verifiable", "reason": "an example"},
+            {"id": "r1", "kind": "arithmetic", "corpus_text": "340 x 0.5 = 170",
+             "corpus_value": "170", "unit": "tCO2e", "verdict": "matches"},
+        ],
+    }
+
+    @staticmethod
+    def data(**overrides):
+        entry = {
+            "ledger": "led.json", "row": "f1", "quantity": "waste per tonne",
+            "example": "an example",
+            "real": {"sheet": "Waste disposal", "cell": "I59", "value": "9.00687",
+                     "unit": "kgCO2e per tonne", "line": "row 59"},
+            "recompute": "340 * CAND",
+            "result": {"ledger": "led.json", "row": "r1"},
+        }
+        entry.update(overrides)
+        return {"source": {"file": "w.xlsx", "title": "t", "card": "c", "sha256": "0" * 64},
+                "candidates": [entry]}
+
+    def build(self, data=None):
+        return check_numbers.substitution_rows(data or self.data(), {"led.json": self.LEDGER})
+
+    def test_the_row_gives_the_ratio_and_the_new_result(self):
+        rows, problems = self.build()
+        self.assertEqual(problems, [])
+        self.assertEqual(str(rows[0]["factor"]), "55.5")
+        self.assertEqual(rows[0]["direction"], "lower")
+        self.assertEqual(rows[0]["old"], "170")
+        self.assertEqual(rows[0]["new"], "3.06")
+
+    def test_arithmetic_that_does_not_rebuild_the_printed_result_fails(self):
+        data = self.data(recompute="350 * CAND")
+        rows, problems = self.build(data)
+        self.assertEqual(rows, [])
+        self.assertTrue(any("not 170" in problem for problem in problems), problems)
+
+    def test_a_cell_that_measures_another_unit_fails(self):
+        data = self.data(real={"sheet": "S", "cell": "A1", "value": "9.00687",
+                               "unit": "kgCO2e per kWh", "line": "row 1"})
+        rows, problems = self.build(data)
+        self.assertEqual(rows, [])
+        self.assertTrue(any("different unit" in problem for problem in problems), problems)
+
+    def test_a_row_that_is_not_invented_fails(self):
+        ledger = {"chapter_key": "S3-TEL-20", "rows": [dict(self.LEDGER["rows"][0],
+                                                              origin="autonomous",
+                                                              kind="source"),
+                                                        self.LEDGER["rows"][1]]}
+        rows, problems = check_numbers.substitution_rows(self.data(), {"led.json": ledger})
+        self.assertEqual(rows, [])
+        self.assertTrue(any("not an invented figure" in problem for problem in problems), problems)
+
+    def test_the_committed_substitutions_page_matches_the_data_file(self):
+        import contextlib
+        import io
+        buffer = io.StringIO()
+        with contextlib.redirect_stdout(buffer):
+            code = check_numbers.main(["--substitutions", "docs/substitutions.html", "--check"])
+        self.assertEqual(code, 0, buffer.getvalue())
+
+
 class CellTest(unittest.TestCase):
     def test_cell_is_read_from_the_workbook(self):
         with tempfile.TemporaryDirectory() as tmp:

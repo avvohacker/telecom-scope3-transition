@@ -1,0 +1,302 @@
+{
+  "schema_version": "1.0",
+  "built_on": "2026-12-09",
+  "source": {
+    "card": "desnz-2026",
+    "file": ".verify/desnz-2026.xlsx",
+    "title": "DESNZ Greenhouse Gas Reporting: Conversion Factors 2026 (workbook)",
+    "url": "https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026",
+    "sha256": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205"
+  },
+  "rule": "A candidate is a published cell that measures the same quantity as the invented figure and is the nearest published value for it. The figure the example prints is not changed, and no ledger is edited: this file only records the comparison and the arithmetic that a substitution would produce.",
+  "candidates": [
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-78",
+      "quantity": "waste to treatment, per tonne",
+      "example": "Recipe 13, end-of-life of sold devices",
+      "real": {
+        "sheet": "Waste disposal",
+        "cell": "I59",
+        "value": "9.00687",
+        "unit": "kgCO2e per tonne",
+        "line": "row 59, WEEE - mixed, column I (Landfill)",
+        "note": "mixed electrical waste to landfill"
+      },
+      "recompute": "340 * CAND",
+      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-77"}
+    },
+    {
+      "ledger": "docs/numbers/verification.json",
+      "row": "vr-38",
+      "quantity": "waste to treatment, per tonne",
+      "example": "Restatement of Recipe 13 in the verification register",
+      "real": {
+        "sheet": "Waste disposal",
+        "cell": "I59",
+        "value": "9.00687",
+        "unit": "kgCO2e per tonne",
+        "line": "row 59, WEEE - mixed, column I (Landfill)",
+        "note": "mixed electrical waste to landfill"
+      },
+      "recompute": "340 * CAND",
+      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-77"}
+    },
+    {
+      "ledger": "docs/numbers/dn09.json",
+      "row": "dn-01",
+      "quantity": "waste to treatment, per tonne",
+      "example": "Treatment emissions of the returned equipment",
+      "real": {
+        "sheet": "Waste disposal",
+        "cell": "I59",
+        "value": "9.00687",
+        "unit": "kgCO2e per tonne",
+        "line": "row 59, WEEE - mixed, column I (Landfill)",
+        "note": "mixed electrical waste to landfill"
+      },
+      "recompute": "340 * CAND",
+      "result": {"ledger": "docs/numbers/dn09.json", "row": "dn-03"}
+    },
+    {
+      "ledger": "docs/numbers/renewables.json",
+      "row": "rn-06",
+      "quantity": "grid electricity, per kWh",
+      "example": "Residual mix in the market-based example",
+      "real": {
+        "sheet": "UK electricity",
+        "cell": "E25",
+        "value": "0.13096",
+        "unit": "kgCO2e per kWh",
+        "line": "row 25, UK electricity, column E",
+        "note": "no published residual mix; the nearest cell is the UK grid average"
+      },
+      "recompute": "4000000 * CAND / 1000",
+      "result": {"ledger": "docs/numbers/renewables.json", "row": "rn-12"}
+    },
+    {
+      "ledger": "docs/numbers/verification.json",
+      "row": "vr-34",
+      "quantity": "grid electricity, per kWh",
+      "example": "Restatement of the residual-mix example in the verification register",
+      "real": {
+        "sheet": "UK electricity",
+        "cell": "E25",
+        "value": "0.13096",
+        "unit": "kgCO2e per kWh",
+        "line": "row 25, UK electricity, column E",
+        "note": "no published residual mix; the nearest cell is the UK grid average"
+      },
+      "recompute": "4000000 * CAND / 1000",
+      "result": {"ledger": "docs/numbers/verification.json", "row": "vr-26"}
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-42",
+      "quantity": "waste to treatment, per tonne",
+      "example": "Recipe 8, operational waste",
+      "real": {
+        "sheet": "Waste disposal",
+        "cell": "I52",
+        "value": "520.58",
+        "unit": "kgCO2e per tonne",
+        "line": "row 52, Commercial and industrial waste, column I (Landfill)",
+        "note": "commercial and industrial waste to landfill"
+      },
+      "recompute": "1200 * CAND",
+      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-41"}
+    },
+    {
+      "ledger": "docs/numbers/verification.json",
+      "row": "vr-35",
+      "quantity": "waste to treatment, per tonne",
+      "example": "Restatement of Recipe 8 in the verification register",
+      "real": {
+        "sheet": "Waste disposal",
+        "cell": "I52",
+        "value": "520.58",
+        "unit": "kgCO2e per tonne",
+        "line": "row 52, Commercial and industrial waste, column I (Landfill)",
+        "note": "commercial and industrial waste to landfill"
+      },
+      "recompute": "1200 * CAND",
+      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-41"}
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-55",
+      "quantity": "grid electricity, per kWh",
+      "example": "Recipe 11, leased tower energy",
+      "real": {
+        "sheet": "UK electricity",
+        "cell": "E25",
+        "value": "0.13096",
+        "unit": "kgCO2e per kWh",
+        "line": "row 25, UK electricity, column E",
+        "note": "the nearest published grid factor"
+      },
+      "recompute": "1500 * 12000 * CAND / 1000",
+      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-57"}
+    },
+    {
+      "ledger": "docs/numbers/verification.json",
+      "row": "vr-33",
+      "quantity": "grid electricity, per kWh",
+      "example": "Restatement of Recipe 11 in the verification register",
+      "real": {
+        "sheet": "UK electricity",
+        "cell": "E25",
+        "value": "0.13096",
+        "unit": "kgCO2e per kWh",
+        "line": "row 25, UK electricity, column E",
+        "note": "the nearest published grid factor"
+      },
+      "recompute": "1500 * 12000 * CAND / 1000",
+      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-57"}
+    },
+    {
+      "ledger": "docs/numbers/renewables.json",
+      "row": "rn-04",
+      "quantity": "grid electricity, per kWh",
+      "example": "Grid factor in the self-generation example",
+      "real": {
+        "sheet": "UK electricity",
+        "cell": "E25",
+        "value": "0.13096",
+        "unit": "kgCO2e per kWh",
+        "line": "row 25, UK electricity, column E",
+        "note": "the nearest published grid factor"
+      },
+      "recompute": "10000000 * CAND / 1000",
+      "result": {"ledger": "docs/numbers/renewables.json", "row": "rn-10"}
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-76",
+      "quantity": "grid electricity, per kWh",
+      "example": "Recipe 12, device or CPE use",
+      "real": {
+        "sheet": "UK electricity",
+        "cell": "E25",
+        "value": "0.13096",
+        "unit": "kgCO2e per kWh",
+        "line": "row 25, UK electricity, column E",
+        "note": "the nearest published grid factor"
+      },
+      "recompute": "100000 * 0.008 * 8760 * 5 * CAND / 1000",
+      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-75"}
+    },
+    {
+      "ledger": "docs/numbers/cat11.json",
+      "row": "c11-03",
+      "quantity": "grid electricity, per kWh",
+      "example": "Grid factor of the set-top box example",
+      "real": {
+        "sheet": "UK electricity",
+        "cell": "E25",
+        "value": "0.13096",
+        "unit": "kgCO2e per kWh",
+        "line": "row 25, UK electricity, column E",
+        "note": "the nearest published grid factor"
+      },
+      "recompute": "100000 * 0.008 * 8760 * 5 * CAND / 1000",
+      "result": {"ledger": "docs/numbers/cat11.json", "row": "c11-09"}
+    },
+    {
+      "ledger": "docs/numbers/verification.json",
+      "row": "vr-32",
+      "quantity": "grid electricity, per kWh",
+      "example": "Restatement of the set-top box example in the verification register",
+      "real": {
+        "sheet": "UK electricity",
+        "cell": "E25",
+        "value": "0.13096",
+        "unit": "kgCO2e per kWh",
+        "line": "row 25, UK electricity, column E",
+        "note": "the nearest published grid factor"
+      },
+      "recompute": "0.008 * 8760 * 5 * CAND",
+      "result": {"ledger": "docs/numbers/verification.json", "row": "vr-29"}
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-40",
+      "quantity": "freight, per tonne-km",
+      "example": "Recipe 7, inbound freight",
+      "real": {
+        "sheet": "Freighting goods",
+        "cell": "D57",
+        "value": "0.07835",
+        "unit": "kgCO2e per tonne-kilometre",
+        "line": "row 57, Articulated (>33t), column D",
+        "note": "articulated truck, the nearest freight class"
+      },
+      "recompute": "400 * 8000 * CAND / 1000",
+      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-39"}
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-52",
+      "quantity": "car, per km",
+      "example": "Recipe 10, employee commuting",
+      "real": {
+        "sheet": "Passenger vehicles",
+        "cell": "D54",
+        "value": "0.17265",
+        "unit": "kgCO2e per vehicle-kilometre",
+        "line": "row 54, Average car, column D (diesel)",
+        "note": "average car, diesel block; the example names no fuel"
+      },
+      "recompute": "33000000 * 0.6 * CAND / 1000",
+      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-48"}
+    },
+    {
+      "ledger": "docs/numbers/verification.json",
+      "row": "vr-36",
+      "quantity": "car, per km",
+      "example": "Restatement of Recipe 10 in the verification register",
+      "real": {
+        "sheet": "Passenger vehicles",
+        "cell": "D54",
+        "value": "0.17265",
+        "unit": "kgCO2e per vehicle-kilometre",
+        "line": "row 54, Average car, column D (diesel)",
+        "note": "average car, diesel block; the example names no fuel"
+      },
+      "recompute": "33000000 * 0.6 * CAND / 1000",
+      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-48"}
+    },
+    {
+      "ledger": "docs/numbers/en21.json",
+      "row": "en-01",
+      "quantity": "car, per km",
+      "example": "Car factor of the teleworking example",
+      "real": {
+        "sheet": "Passenger vehicles",
+        "cell": "D54",
+        "value": "0.17265",
+        "unit": "kgCO2e per vehicle-kilometre",
+        "line": "row 54, Average car, column D (diesel)",
+        "note": "average car, diesel block; the example names no fuel"
+      },
+      "recompute": "27600000 * CAND / 1000 - 300",
+      "result": {"ledger": "docs/numbers/en21.json", "row": "en-05"}
+    },
+    {
+      "ledger": "docs/numbers/calculation-recipes.json",
+      "row": "cr-45",
+      "quantity": "air travel, per passenger-km",
+      "example": "Recipe 9, business travel by air",
+      "real": {
+        "sheet": "Business travel- air",
+        "cell": "E27",
+        "value": "0.15282",
+        "unit": "kgCO2e per passenger-kilometre",
+        "line": "row 27, Long-haul, Average passenger, column E (with radiative forcing)",
+        "note": "the recipe names no haul or class; this is the nearest average passenger cell"
+      },
+      "recompute": "2000000 * CAND / 1000",
+      "result": {"ledger": "docs/numbers/calculation-recipes.json", "row": "cr-44"}
+    }
+  ]
+}
