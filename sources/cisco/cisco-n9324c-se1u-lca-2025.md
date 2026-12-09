@@ -8,7 +8,7 @@ version: "Version 1, August 2025"
 url: https://www.cisco.com/c/dam/en_us/about/csr/environmental-sustainability/cisco-iso-aligned-lca-report-n9324c-se1u-public.pdf
 accessed: 2026-12-07
 status: downloaded
-link_status: "2026-12-07 403 bot-blocked"
+link_status: "2026-12-09 403 to curl and urllib with three browser User-Agents; the PDF is served to a browser session only."
 sha256: 2f101fdd55fbddfcd1a11e58fd4b2b32bc0d1bc689aa2928b4c76422608c38ac
 bytes: 638062
 pages: 42

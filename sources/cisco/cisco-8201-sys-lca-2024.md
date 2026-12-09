@@ -8,7 +8,7 @@ version: "Version 1, September 2024"
 url: https://www.cisco.com/c/dam/en_us/about/csr/environmental-sustainability/cisco-iso-aligned-lca-report-8201-sys-public.pdf
 accessed: 2026-12-07
 status: downloaded
-link_status: "2026-12-07 403 bot-blocked"
+link_status: "2026-12-09 403 to curl and urllib with three browser User-Agents; the PDF is served to a browser session only."
 sha256: 447cbb80803f2b1a6661ef54a5f64ceb3dc36daf9b25f4841dd1899dc2db42cd
 bytes: 618280
 pages: 38

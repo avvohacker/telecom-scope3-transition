@@ -8,7 +8,7 @@ version: "Version 1, July 2024"
 url: https://www.cisco.com/c/dam/en_us/about/csr/environmental-sustainability/cisco-iso-aligned-lca-report-c8300-1n1s-6t-public.pdf
 accessed: 2026-12-07
 status: downloaded
-link_status: "2026-12-07 403 bot-blocked"
+link_status: "2026-12-09 403 to curl and urllib with three browser User-Agents; the PDF is served to a browser session only."
 sha256: 4047e830b8e64e1101ff0001a117b24563b6ba054d29e77a9237817313ad2ada
 bytes: 586124
 pages: 37

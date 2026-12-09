@@ -36,10 +36,10 @@ Legenda colonna 'verdict' (dalla stato verifica):
 | card state | incomplete | 15 |
 | card state | metadata-only | 32 |
 | card state | no-url | 0 |
-| verdict     | ok | 74 |
-| verdict     | mismatch | 6 |
-| verdict     | unreachable | 23 |
-| verdict     | wrong-endpoint | 15 |
+| verdict     | ok | 78 |
+| verdict     | mismatch | 5 |
+| verdict     | unreachable | 22 |
+| verdict     | wrong-endpoint | 13 |
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-url | 18 |
 | verdict     | never-verified | 0 |
@@ -79,7 +79,7 @@ Legenda colonna 'verdict' (dalla stato verifica):
 | cisco-mds-9148v-pcf-2025 | complete | unreachable | cisco/cisco-mds-9148v-pcf-2025.md |
 | cisco-n9324c-se1u-lca-2025 | complete | unreachable | cisco/cisco-n9324c-se1u-lca-2025.md |
 | ckh-ghg | complete | ok | ckh/ckh-ghg.md |
-| connect-europe-2026 | complete | wrong-endpoint | connect/connect-europe-2026.md |
+| connect-europe-2026 | complete | ok | connect/connect-europe-2026.md |
 | cordella-2021 | metadata-only | unreachable | cordella-2021.md |
 | csrd-2022-2464 | metadata-only | wrong-endpoint | eu/csrd-2022-2464.md |
 | csrd-2026-470 | complete | wrong-endpoint | eu/csrd-2026-470.md |
@@ -95,8 +95,8 @@ Legenda colonna 'verdict' (dalla stato verifica):
 | esrs-2023-2772 | complete | wrong-endpoint | eu/esrs-2023-2772.md |
 | esrs-2026-1563 | complete | wrong-endpoint | eu/esrs-2026-1563.md |
 | esrs-vc-2026-1560 | metadata-only | no-url | esrs/esrs-vc-2026-1560.md |
-| eu-dc-2024 | complete | wrong-endpoint | eu/eu-dc-2024.md |
-| freitag-ict-climate-critique-2021 | incomplete | unreachable | freitag/freitag-ict-climate-critique-2021.md |
+| eu-dc-2024 | complete | ok | eu/eu-dc-2024.md |
+| freitag-ict-climate-critique-2021 | incomplete | ok | freitag/freitag-ict-climate-critique-2021.md |
 | ghgp-corp-2004 | complete | ok | ghgp/ghgp-corp-2004.md |
 | ghgp-cs-p1-2025 | metadata-only | no-url | ghgp/ghgp-cs-p1-2025.md |
 | ghgp-faq | incomplete | no-url | ghgp/ghgp-faq.md |
@@ -183,7 +183,7 @@ Legenda colonna 'verdict' (dalla stato verifica):
 | vodafone-ar-2025 | complete | ok | vodafone/vodafone-ar-2025.md |
 | vodafone-cdp-climate-response-2025 | complete | ok | vodafone/vodafone-cdp-climate-response-2025.md |
 | vodafone-climate-transition-plan-2025-2027 | complete | ok | vodafone/vodafone-climate-transition-plan-2025-2027.md |
-| vodafone-esg-2025 | complete | mismatch | vodafone/vodafone-esg-2025.md |
+| vodafone-esg-2025 | complete | ok | vodafone/vodafone-esg-2025.md |
 | world-bank-greentel | incomplete | no-url | worldbank/world-bank-greentel.md |
 
 *Nota: una chiave duplicata appare una sola riga nella tabella; i percorsi completi sono elencati qui.*

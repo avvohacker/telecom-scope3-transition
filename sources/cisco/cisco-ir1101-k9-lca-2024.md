@@ -8,7 +8,7 @@ version: "Version 1, July 2024"
 url: https://www.cisco.com/c/dam/en_us/about/csr/environmental-sustainability/cisco-iso-aligned-lca-report-ir1101-k9-public.pdf
 accessed: 2026-12-07
 status: downloaded
-link_status: "2026-12-07 403 bot-blocked"
+link_status: "2026-12-09 403 to curl and urllib with three browser User-Agents; the PDF is served to a browser session only."
 sha256: 03b1ee1f08d5d2055a1ac4707e2329be296c58909dd7f01cfc7ed5d938fc64bc
 bytes: 666192
 pages: 40

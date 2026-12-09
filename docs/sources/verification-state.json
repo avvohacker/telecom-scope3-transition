@@ -324,10 +324,12 @@
       "declared_sha": "7218b8fa65c3c401c0d913d174f019ffd29cd6a60a649a9056480e356bd73b64",
       "declared_bytes": 190570,
       "declared_pages": null,
-      "computed_sha": null,
-      "computed_bytes": null,
+      "computed_sha": "7218b8fa65c3c401c0d913d174f019ffd29cd6a60a649a9056480e356bd73b64",
+      "computed_bytes": 190570,
       "computed_pages": null,
-      "verdict": "unreachable"
+      "verdict": "ok",
+      "pages_missing": true,
+      "date": "2026-12-09"
     },
     {
       "key": "lunden-european-telecom-operators-2022",
@@ -498,15 +500,16 @@
     {
       "key": "vodafone-esg-2025",
       "title": "\"Vodafone",
-      "url": "https://www.vodafone.com/~/media/Files/V/vodafone/corp/documents/debt-investor/green-bond-framework.pdf",
+      "url": "https://www.vodafone.com/~/media/Files/V/vodafone/corp/documents/esg/esg-addendum-methodology-fy26.pdf",
       "declared_sha": "7f1812cf849078fbc315ab80e795ec21cfbb8eadc0be953d7c297d4c5b3953bc",
       "declared_bytes": 869920,
       "declared_pages": 42,
-      "computed_sha": "26328e15a510c558ba28304aacf78cc935dc4bd86d2062ca32d3ef2346709b5f",
-      "computed_bytes": 789504,
+      "computed_sha": "7f1812cf849078fbc315ab80e795ec21cfbb8eadc0be953d7c297d4c5b3953bc",
+      "computed_bytes": 869920,
       "computed_pages": null,
-      "verdict": "mismatch",
-      "pages_missing": false
+      "verdict": "ok",
+      "pages_missing": false,
+      "date": "2026-12-09"
     },
     {
       "key": "vodafone-ar-2025",
@@ -1288,10 +1291,12 @@
       "declared_sha": "7c7f95ae09079e1f9b8fccc624563892a1ea12b8e93ccee80d75d8f0ab10c855",
       "declared_bytes": 619747,
       "declared_pages": 48,
-      "computed_sha": null,
-      "computed_bytes": null,
+      "computed_sha": "7c7f95ae09079e1f9b8fccc624563892a1ea12b8e93ccee80d75d8f0ab10c855",
+      "computed_bytes": 619747,
       "computed_pages": null,
-      "verdict": "wrong-endpoint"
+      "verdict": "ok",
+      "pages_missing": false,
+      "date": "2026-12-09"
     },
     {
       "key": "cellnex-2024",
@@ -1620,10 +1625,12 @@
       "declared_sha": "8d14e946f76d9c7c41116dd0228addba16053e7221cbf96d103863f349599f34",
       "declared_bytes": 1053027,
       "declared_pages": 17,
-      "computed_sha": null,
-      "computed_bytes": null,
+      "computed_sha": "8d14e946f76d9c7c41116dd0228addba16053e7221cbf96d103863f349599f34",
+      "computed_bytes": 1053027,
       "computed_pages": null,
-      "verdict": "wrong-endpoint"
+      "verdict": "ok",
+      "pages_missing": false,
+      "date": "2026-12-09"
     },
     {
       "key": "csrd-2022-2464",

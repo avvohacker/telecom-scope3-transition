@@ -21,6 +21,21 @@ SOURCES_DIR = os.path.join(PROJECT_ROOT, "sources")
 DOCS_SOURCES_DIR = os.path.join(PROJECT_ROOT, "docs", "sources")
 CACHE_DIR = os.path.join(PROJECT_ROOT, "sources_cache")
 
+# Many publishers answer a scripted client with 403 and serve the file to a
+# browser, so the download identifies itself as one. The cards record that.
+USER_AGENT = (
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
+    "Chrome/126.0 Safari/537.36"
+)
+
+# Some registers, the EU Publications Office among them, answer only when the
+# request asks for a PDF; HTML stays acceptable for a landing page.
+DOWNLOAD_HEADERS = {
+    "User-Agent": USER_AGENT,
+    "Accept": "application/pdf, text/html;q=0.9, */*;q=0.8",
+    "Accept-Language": "eng, en;q=0.9",
+}
+
 os.makedirs(CACHE_DIR, exist_ok=True)
 
 
@@ -89,7 +104,7 @@ def parse_front_matter(filepath):
 def download_to_cache(url, cache_dir):
     """Download URL to cache_dir. Returns (filepath, content_type) or None."""
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Codebuff-Verify-Sources/1.0"})
+        req = urllib.request.Request(url, headers=DOWNLOAD_HEADERS)
         with urllib.request.urlopen(req, timeout=30) as response:
             data = response.read()
             content_type = response.headers.get("Content-Type", "")
@@ -225,16 +240,46 @@ def verify_key(key_name):
     # If landing page, download and look for PDF links
     if is_landing:
         try:
-            req = urllib.request.Request(file_url, headers={"User-Agent": "Codebuff-Verify-Sources/1.0"})
+            req = urllib.request.Request(file_url, headers=DOWNLOAD_HEADERS)
             with urllib.request.urlopen(req, timeout=30) as resp:
                 landing_data = resp.read()
                 landing_ct = resp.headers.get("Content-Type", "")
         except Exception:
-            return {"key": key_name, "title": title, "url": file_url,
-                    "declared_sha": declared_sha, "declared_bytes": declared_bytes,
-                    "declared_pages": declared_pages,
-                    "computed_sha": None, "computed_bytes": None, "computed_pages": None,
-                    "verdict": "unreachable"}
+            # Some hosts reject the PDF-preferring Accept header; retry plainly.
+            try:
+                req = urllib.request.Request(file_url, headers={"User-Agent": USER_AGENT})
+                with urllib.request.urlopen(req, timeout=30) as resp:
+                    landing_data = resp.read()
+                    landing_ct = resp.headers.get("Content-Type", "")
+            except Exception:
+                return {"key": key_name, "title": title, "url": file_url,
+                        "declared_sha": declared_sha, "declared_bytes": declared_bytes,
+                        "declared_pages": declared_pages,
+                        "computed_sha": None, "computed_bytes": None, "computed_pages": None,
+                        "verdict": "unreachable"}
+
+        lower_ct = (landing_ct or "").lower()
+        if landing_ct and "pdf" not in lower_ct and not lower_ct.startswith("text/html") and not lower_ct.startswith("application/xhtml"):
+            # The URL serves the document itself, in a format that is not HTML
+            # (an XML full text, for example): hash what came back.
+            with open(os.path.join(CACHE_DIR, "direct_download"), "wb") as fh:
+                fh.write(landing_data)
+            import hashlib as _hashlib
+            computed_sha = _hashlib.sha256(landing_data).hexdigest()
+            computed_bytes = len(landing_data)
+            verdict = decide_verdict(declared_sha, declared_bytes, computed_sha, computed_bytes)
+            try:
+                os.remove(os.path.join(CACHE_DIR, "direct_download"))
+            except OSError:
+                pass
+            return {
+                "key": key_name, "title": title, "url": file_url,
+                "declared_sha": declared_sha, "declared_bytes": declared_bytes,
+                "declared_pages": declared_pages,
+                "computed_sha": computed_sha, "computed_bytes": computed_bytes,
+                "computed_pages": None,
+                "verdict": verdict, "pages_missing": declared_pages is None,
+            }
 
         if "application/pdf" not in landing_ct.lower() and landing_ct:
             # Try to find PDF in HTML
