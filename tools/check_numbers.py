@@ -236,8 +236,13 @@ def load_card_digests(root):
 # --------------------------------------------------------------------------
 
 
-def validate(ledger, chapter_text, card_digests, root=None):
-    """Return a list of problems. Pure: the caller passes the text and digests."""
+def validate(ledger, chapter_text, card_digests, root=None, evidence=None, records=None):
+    """Return a list of problems. Pure: the caller passes the text and digests.
+
+    `evidence` maps an evidence id to the page text recorded for it, and
+    `records` lists the ids of the data file when the chapter is a JSON record
+    file rather than prose. Both are optional.
+    """
     problems = []
     rows = ledger.get("rows") or []
     if not rows:
@@ -325,6 +330,27 @@ def validate(ledger, chapter_text, card_digests, root=None):
         if row.get("verdict") == "not verifiable" and not row.get("reason"):
             problems.append("%s: a not verifiable row must say why" % rid)
 
+        # A row whose evidence is a page of text: the quoted printed line must
+        # sit in that page text, and the page text must come from the file the
+        # card hashed.
+        evidence_id = row.get("evidence")
+        if evidence_id:
+            entry = (evidence or {}).get(evidence_id)
+            quote = row.get("quoted_line")
+            if entry is None:
+                problems.append("%s: evidence %r is not in the evidence file" % (rid, evidence_id))
+                continue
+            if not quote:
+                problems.append("%s: an evidence row needs quoted_line" % rid)
+            elif quote not in (entry.get("text") or ""):
+                problems.append("%s: the quoted line is not in the recorded page text" % rid)
+            if entry.get("sha256") != card_digests.get(card):
+                problems.append("%s: the evidence page comes from %s but card %s declares %s"
+                                % (rid, entry.get("sha256"), card, card_digests.get(card)))
+            if str(entry.get("page")) != str(row.get("pdf_page")):
+                problems.append("%s: the row names page %s but the evidence was taken from page %s"
+                                % (rid, row.get("pdf_page"), entry.get("page")))
+
         # When the file is here, read the cell: the value must come out of the
         # document, not only out of the ledger.
         if root and row.get("file") and row.get("sheet") and row.get("cell"):
@@ -346,12 +372,44 @@ def validate(ledger, chapter_text, card_digests, root=None):
             problems.append("the chapter states %s %s %d time(s) and no row checks it"
                             % (value, unit, count))
 
+    # The same rule for a record file: every record needs a row.
+    if records is not None:
+        used = [row.get("record") for row in rows]
+        for record in records:
+            if record not in used:
+                problems.append("record %s has no row" % record)
+        for name in used:
+            if not name:
+                problems.append("a row names no record of %s" % ledger.get("records_file"))
+            elif name not in records:
+                problems.append("row names record %r, which is not in %s"
+                                % (name, ledger.get("records_file")))
+
     return problems
 
 
 # --------------------------------------------------------------------------
 # Rendering
 # --------------------------------------------------------------------------
+
+
+def load_evidence(path):
+    """Return {id: entry} from an evidence file, or {} when the ledger has none."""
+    if not path or not os.path.exists(path):
+        return {}
+    with open(path, "r", encoding="utf-8") as handle:
+        return json.load(handle).get("entries", {})
+
+
+def load_record_ids(path):
+    """Return the ids of a JSON list of records, or None when there is no file."""
+    if not path or not os.path.exists(path):
+        return None
+    with open(path, "r", encoding="utf-8") as handle:
+        data = json.load(handle)
+    if not isinstance(data, list):
+        return None
+    return [record.get("id") for record in data if record.get("id")]
 
 
 def summarise(ledger):
@@ -385,6 +443,10 @@ def render(ledger):
             card_html = '<a href="sources.html">%s</a>' % e(card)
         else:
             card_html = '<span class="small">no card</span>'
+        detail = e(row.get("row_label") or "")
+        if row.get("quoted_line"):
+            quoted = "&ldquo;%s&rdquo;" % e(row["quoted_line"])
+            detail = quoted + ("<br>" + detail if detail else "")
         table.append(
             "        <tr data-verdict=\"%s\">\n"
             "          <td><code>%s</code></td>\n"
@@ -396,7 +458,7 @@ def render(ledger):
             "          <td>%s</td>\n"
             "        </tr>" % (
                 e(verdict), e(row["corpus_value"]), e(row["unit"]), source_html,
-                e(row.get("page") or ""), e(row.get("row_label") or ""), card_html,
+                e(row.get("page") or ""), detail, card_html,
                 e(verdict), e(row.get("note") or row.get("reason") or "")))
 
     findings = [row for row in rows if row["verdict"] in ("differs", "not verifiable")]
@@ -502,6 +564,35 @@ def render(ledger):
     page = page.replace(
         "S3-TEL-04, Emission factors",
         "%s, %s" % (e(ledger.get("chapter_key")), e(ledger.get("chapter_title"))))
+
+    # A ledger that checks a record file, or that proves its values with a page
+    # of text rather than a worksheet cell, brings its own wording for the page.
+    meta = ledger.get("page") or {}
+    for pattern, value in (
+        (r"<title>.*?</title>", e(meta.get("title"))),
+        (r'<p class="kicker">.*?</p>', '<p class="kicker">%s</p>' % e(meta.get("kicker"))),
+        (r"<h1>.*?</h1>", "<h1>%s</h1>" % e(meta.get("heading"))),
+        (r'<p class="lede">.*?</p>', '<p class="lede">%s</p>' % e(meta.get("lede"))),
+    ):
+        if meta.get("title"):
+            page = re.sub(pattern, value.replace("\\", "\\\\"), page, count=1, flags=re.S)
+
+    if cells:
+        detail = ("%d rows name a worksheet cell; the rest are arithmetic on the factors above them, "
+                  "or an input the chapter marks illustrative." % cells)
+    else:
+        detail = ("Every row quotes the printed line it rests on; the tool checks that line against the "
+                  "page text recorded for it, and the page text against the hash the card declares.")
+    if meta.get("note"):
+        page = re.sub(r'      <p class="small">The evidence file is a workbook.*?</p>',
+                      '      <p class="small">%s</p>' % e(meta["note"]), page, count=1, flags=re.S)
+    context = meta.get("context") or ("against the file held by card <code>%s</code>, SHA-256 <code>%s</code>"
+                                      % (e(", ".join(cards)), e(ledger.get("source_file_sha256"))))
+    stats = ("      <p>Checked on %s %s. %d rows: %d match the source, %d differ, "
+             "%d cannot be verified. %s</p>" % (
+                 e(ledger.get("checked_on")), context, total, counts.get("matches", 0),
+                 counts.get("differs", 0), counts.get("not verifiable", 0), detail))
+    page = re.sub(r"      <p>Checked on .*?</p>", stats.replace("\\", "\\\\"), page, count=1, flags=re.S)
     return page
 
 
@@ -530,7 +621,11 @@ def main(argv=None):
     with open(chapter_path, "r", encoding="utf-8") as handle:
         chapter_text = handle.read()
 
-    problems = validate(ledger, chapter_text, load_card_digests(args.root), args.root)
+    evidence = load_evidence(os.path.join(args.root, ledger["evidence"])) if ledger.get("evidence") else None
+    records = load_record_ids(os.path.join(args.root, ledger["records_file"])) if ledger.get("records_file") else None
+
+    problems = validate(ledger, chapter_text, load_card_digests(args.root), args.root,
+                        evidence=evidence, records=records)
     if problems:
         for problem in problems:
             print("FAIL: " + problem, file=sys.stderr)

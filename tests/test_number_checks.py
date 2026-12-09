@@ -19,8 +19,47 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 import check_numbers
 
-CHINESE = None  # no non-English text is used in these tests
 SHA = "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205"
+
+# The ledgers committed with the repository, each with the page built from it.
+COMMITTED = [
+    ("docs/numbers/emission-factors.json", "docs/numbers.html"),
+    ("docs/numbers/scope3-totals.json", "docs/numbers-scope3.html"),
+]
+
+PDF_CHAPTER = '"value": 240827'
+PDF_EVIDENCE = {
+    "e1": {
+        "file": "report.pdf",
+        "sha256": SHA,
+        "page": 12,
+        "text": "2025 2024 2019\nTotal gross indirect (Scope 3) 240,827 244,385 290,483\nTotal GHG emissions 274,468 296,491 338,609",
+    }
+}
+PDF_LEDGER = {
+    "schema_version": "1.0",
+    "chapter": "docs/values.json",
+    "checked_on": "2026-12-09",
+    "records_file": "docs/values.json",
+    "evidence": "evidence.json",
+    "rows": [
+        {
+            "id": "p1",
+            "kind": "source",
+            "record": "tele2-2025-s3-total",
+            "corpus_text": '"value": 240827',
+            "corpus_value": "240827",
+            "unit": "tCO2e",
+            "card": "card-a",
+            "evidence": "e1",
+            "pdf_page": 12,
+            "page": "PDF page 12",
+            "quoted_line": "Total gross indirect (Scope 3) 240,827 244,385 290,483",
+            "source_value": "240,827",
+            "verdict": "matches",
+        }
+    ],
+}
 
 CHAPTER = (
     "The UK set gives grid electricity generated 0.13096 kgCO2e per kWh\n"
@@ -92,7 +131,9 @@ def workbook_bytes(cell_value="0.13095999999999999"):
         archive.writestr("xl/sharedStrings.xml", shared)
         archive.writestr("xl/worksheets/sheet1.xml", sheet)
     buffer.seek(0)
-    return buffer.read()
+    data = buffer.read()
+    buffer.close()
+    return data
 
 
 class RuleTest(unittest.TestCase):
@@ -206,21 +247,76 @@ class ScanTest(unittest.TestCase):
         self.assertEqual(short, long_form)
 
 
-class RepositoryTest(unittest.TestCase):
-    def test_the_committed_ledger_passes(self):
-        ledger = check_numbers.load_json(os.path.join(ROOT, check_numbers.DEFAULT_LEDGER))
-        with open(os.path.join(ROOT, ledger["chapter"]), "r", encoding="utf-8") as handle:
-            chapter = handle.read()
-        problems = check_numbers.validate(ledger, chapter,
-                                          check_numbers.load_card_digests(ROOT), ROOT)
-        self.assertEqual(problems, [], "the ledger of the repository must be consistent")
+class EvidenceTest(unittest.TestCase):
+    def problems(self, ledger=None):
+        return check_numbers.validate(
+            ledger or json.loads(json.dumps(PDF_LEDGER)), PDF_CHAPTER, {"card-a": SHA},
+            evidence=PDF_EVIDENCE, records=["tele2-2025-s3-total"])
 
-    def test_the_page_is_generated_from_the_ledger(self):
-        ledger = check_numbers.load_json(os.path.join(ROOT, check_numbers.DEFAULT_LEDGER))
-        with open(os.path.join(ROOT, check_numbers.DEFAULT_PAGE), "r", encoding="utf-8") as handle:
-            page = handle.read()
-        self.assertEqual(page, check_numbers.render(ledger),
-                         "docs/numbers.html is stale: run python3 tools/check_numbers.py")
+    def test_a_page_quotation_passes(self):
+        self.assertEqual(self.problems(), [], "the fixture ledger must pass")
+
+    def test_the_quoted_line_must_be_on_the_page(self):
+        ledger = json.loads(json.dumps(PDF_LEDGER))
+        ledger["rows"][0]["quoted_line"] = "Total gross indirect (Scope 3) 240,828 244,385 290,483"
+        problems = self.problems(ledger)
+        self.assertTrue(any("quoted line is not in the recorded page text" in problem for problem in problems),
+                        "a line that is not on the page must fail")
+
+    def test_the_row_page_must_be_the_evidence_page(self):
+        ledger = json.loads(json.dumps(PDF_LEDGER))
+        ledger["rows"][0]["pdf_page"] = 13
+        problems = self.problems(ledger)
+        self.assertTrue(any("names page 13" in problem for problem in problems),
+                        "a page number that differs from the evidence must fail")
+
+    def test_the_evidence_hash_must_be_the_card_hash(self):
+        evidence = {"e1": dict(PDF_EVIDENCE["e1"], sha256="b" * 64)}
+        problems = check_numbers.validate(json.loads(json.dumps(PDF_LEDGER)), PDF_CHAPTER,
+                                          {"card-a": SHA}, evidence=evidence,
+                                          records=["tele2-2025-s3-total"])
+        self.assertTrue(any("the evidence page comes from" in problem for problem in problems),
+                        "page text from another file must fail")
+
+    def test_every_record_needs_a_row(self):
+        problems = check_numbers.validate(json.loads(json.dumps(PDF_LEDGER)), PDF_CHAPTER,
+                                          {"card-a": SHA}, evidence=PDF_EVIDENCE,
+                                          records=["tele2-2025-s3-total", "another-record"])
+        self.assertTrue(any("another-record has no row" in problem for problem in problems),
+                        "a record with no row must fail")
+
+    def test_a_row_cannot_name_an_unknown_record(self):
+        ledger = json.loads(json.dumps(PDF_LEDGER))
+        ledger["rows"][0]["record"] = "not-there"
+        problems = self.problems(ledger)
+        self.assertTrue(any("not-there" in problem for problem in problems),
+                        "a row naming a record that does not exist must fail")
+
+
+class RepositoryTest(unittest.TestCase):
+    def test_the_committed_ledgers_pass(self):
+        for ledger_name, _ in COMMITTED:
+            with self.subTest(ledger=ledger_name):
+                ledger = check_numbers.load_json(os.path.join(ROOT, ledger_name))
+                with open(os.path.join(ROOT, ledger["chapter"]), "r", encoding="utf-8") as handle:
+                    chapter = handle.read()
+                evidence = (check_numbers.load_evidence(os.path.join(ROOT, ledger["evidence"]))
+                            if ledger.get("evidence") else None)
+                records = (check_numbers.load_record_ids(os.path.join(ROOT, ledger["records_file"]))
+                           if ledger.get("records_file") else None)
+                problems = check_numbers.validate(ledger, chapter,
+                                                  check_numbers.load_card_digests(ROOT), ROOT,
+                                                  evidence=evidence, records=records)
+                self.assertEqual(problems, [], ledger_name + " must be consistent")
+
+    def test_the_pages_are_generated_from_the_ledgers(self):
+        for ledger_name, page_name in COMMITTED:
+            with self.subTest(page=page_name):
+                ledger = check_numbers.load_json(os.path.join(ROOT, ledger_name))
+                with open(os.path.join(ROOT, page_name), "r", encoding="utf-8") as handle:
+                    page = handle.read()
+                self.assertEqual(page, check_numbers.render(ledger),
+                                 page_name + " is stale: run python3 tools/check_numbers.py")
 
 
 if __name__ == "__main__":

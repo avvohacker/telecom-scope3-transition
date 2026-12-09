@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  Operator Scope 3 totals · Scope 3 in Telecommunications
+  <meta name="description" content="Each number of the emission-factors chapter, the value in the source document, the worksheet or page where it sits, and the card that holds the file.">
+  <link rel="canonical" href="https://avvohacker.github.io/telecom-scope3-transition/numbers.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Number check · Emission factors">
+  <meta property="og:url" content="https://avvohacker.github.io/telecom-scope3-transition/numbers.html">
+  <link rel="stylesheet" href="assets/style.css?v=20261204b">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Scope 3 in Telecommunications</a>
+    <nav>
+      <a href="findings.html">Findings</a>
+      <a href="verification.html">Verification</a>
+      <a href="estimates.html">Estimates</a>
+      <a href="method.html">Method</a>
+      <a href="corpus.html">Corpus</a>
+      <a href="sources.html">Sources</a>
+      <a href="data.html">Data</a>
+      <a href="gaps.html">Gaps</a>
+      <a href="search.html">Search</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="kicker">Numbers · Operator totals</p>
+    <h1>Five operator Scope 3 totals, against the page of the report</h1>
+    <p class="lede">The five totals in docs/values.json had never been compared with the text of the report. This page does that: for each one, the figure as the corpus holds it, the figure printed on the page, the page, the unit and the card that holds the file. A number that differs is reported, not corrected.</p>
+
+    <section>
+      <h2>Result for this chapter</h2>
+      <p>Checked on 2026-12-09 against the five report pages quoted in <code>docs/numbers/scope3-totals.evidence.json</code>, each taken from the file whose hash the card declares. 5 rows: 5 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.</p>
+      <p class="small">The reports are not republished here: they stay with the publisher, and each card records the hash of the file read. The quoted lines are the printed table rows, and the page text around them is kept in the evidence file, so a reader can see which column carries the figure.</p>
+    </section>
+
+    <section>
+      <h2>Rows</h2>
+      <div class="table-scroll">
+        <table class="company-table" id="numbers-table">
+          <thead>
+            <tr>
+              <th scope="col">In the corpus</th>
+              <th scope="col">Unit</th>
+              <th scope="col">In the source</th>
+              <th scope="col">Where</th>
+              <th scope="col">Card</th>
+              <th scope="col">Verdict</th>
+              <th scope="col">Note</th>
+            </tr>
+          </thead>
+          <tbody>
+        <tr data-verdict="matches">
+          <td><code>1097573</code></td>
+          <td>tCO2e</td>
+          <td><code>1,097,573</code></td>
+          <td>PDF page 94, table &#x27;Gross indirect (scope 3) GHG emissions categories&#x27;, 2025 column<br><span class="small">&ldquo;Total gross indirect (scope 3) GHG emissions (tCO2eq) 1,137,140 1,011,614 1,097,573 8 %&rdquo;</span></td>
+          <td><a href="sources.html">telenor-2025</a></td>
+          <td>matches</td>
+          <td>The header line gives 2019 (base year), 2024 and 2025, so the third figure is the 2025 total, and the 8 % beside it is the change on 2024: 1,097,573 against 1,011,614. The table also prints a second total for continuing operations, 1,025,889, in a row below; this ledger keeps the headline total, which is the one the corpus cites.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>579277</code></td>
+          <td>tCO2e</td>
+          <td><code>579,277</code></td>
+          <td>PDF page 86, table E1-6 &#x27;Gross Scopes 1, 2, 3 and total GHG emissions&#x27;, 2025 column<br><span class="small">&ldquo;Total Gross indirect (scope 3) GHG emissions 895,055 607,323 579,277 -5% -35% -315,778 519,131 447,527 89,505&rdquo;</span></td>
+          <td><a href="sources.html">telia-ar-2025</a></td>
+          <td>matches</td>
+          <td>The columns are base year 2018, 2024 and 2025; 579,277 is the 2025 total, 5 % below 2024 and 35 % below the base year, as the two change columns print.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>240827</code></td>
+          <td>tCO2e</td>
+          <td><code>240,827</code></td>
+          <td>PDF page 74, table E1-6 &#x27;Gross Scopes 1, 2, 3 and Total GHG emissions&#x27;, first column<br><span class="small">&ldquo;Total Gross indirect (Scope 3) GHG emissions 2) 240,827 244,385 290,483 -1% -99.5%&rdquo;</span></td>
+          <td><a href="sources.html">tele2-2025</a></td>
+          <td>matches</td>
+          <td>This table prints the years in the order 2025, 2024, 2019, so the first figure is 2025, not the third; reading the row as if the years were ascending would take 290,483 for 2025. The last column is the share of total emissions, 99.5 % of 242,140, not a year.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>5392175</code></td>
+          <td>tCO2e</td>
+          <td><code>5,392,175</code></td>
+          <td>PDF page 86, &#x27;Scope 3 Total&#x27;, Non-consolidated, FY25.3 column<br><span class="small">&ldquo;Scope 3 Total Non-consolidated t, % 5,390,054 83.63 5,060,794 82.16 5,251,969 84.67 4,974,398 88.48 5,392,175 89.42&rdquo;</span></td>
+          <td><a href="sources.html">kddi-2025</a></td>
+          <td>matches</td>
+          <td>The last column is FY25.3 and the boundary column says Non-consolidated, as the corpus records. The arithmetic agrees: 5,392,175 + 637,973 of Scope 1 and 2 gives the 6,030,148 printed on the next row, which is 89.42 % of it.</td>
+        </tr>
+        <tr data-verdict="matches">
+          <td><code>1706690.1409</code></td>
+          <td>tCO2e</td>
+          <td><code>1,706,690.1409</code></td>
+          <td>PDF page 30, line &#x27;Scope 3 GHG emissions&#x27;<br><span class="small">&ldquo;Scope 3 GHG emissions: 1,706,690.1409 tCO2e&rdquo;</span></td>
+          <td><a href="sources.html">chunghwa-2025</a></td>
+          <td>matches</td>
+          <td>The four decimals are printed by the source, not computed here: the page states 1,706,690.1409 tCO2e, next to 18,253.1898 for Scope 1 and 578,527.4177 for Scope 2. The line does not name the reporting year; 2025 comes from docs/values.json and from the report year, and the same page reports reductions &#x27;achieved in 2025&#x27; in another block.</td>
+        </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>What does not match</h2>
+      <ul>
+
+      </ul>
+      <p class="small">The chapter is not edited to make these rows agree. A figure that differs stays in the corpus with the correction recorded here, so a reader can see both the claim and the evidence, and the next release can carry the change with its own note.</p>
+    </section>
+
+    <section>
+      <h2>How the check works</h2>
+      <p>The ledger is <code>docs/values.json</code>. It holds one row per quantity, and <code>tools/check_numbers.py</code> refuses to pass when a quantity of the chapter has no row, when a row quotes a sentence the chapter does not contain, when a row names a card whose SHA-256 is not the file recorded in the ledger, when a <code>matches</code> row disagrees with its source value or with its own formula, or when a cell read from the workbook disagrees with the row. The page above is generated from the ledger, and <code>--check</code> fails when the committed page and the ledger drift apart.</p>
+      <p class="small">A row marked <em>not verifiable</em> is not a failure of the source: it is a number no source can settle, and the row says which one and why.</p>
+    </section>
+
+    <footer>
+      <p>Version 0.6 · 4 December 2026 · <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/LICENSE">All rights reserved</a>.</p>
+      <p><a href="data.html">Data</a> · <a href="cite.html">Cite</a> · <a href="verification.html">Verification register</a> · <a href="method.html">Method</a></p>
+    </footer>
+  </main>
+</body>
+</html>

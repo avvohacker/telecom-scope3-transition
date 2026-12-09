@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "extracted_on": "2026-12-09",
+  "extracted_with": "pypdfium2, text layer of the PDF; the page text is split at the printed line breaks and the column header line is joined with single spaces",
+  "note": "Each entry records the page text around the quoted line for one value of docs/values.json. The sha256 is the hash of the PDF file read, and it equals the hash the source card declares. The header line is printed above the quoted line and carries the years, so a reader can see which column the figure sits in.",
+  "entries": {
+    "telenor-2025-s3-total": {
+      "file": "sources_cache/adb41a8d66c7311c35f8a96b778ce0c65cecae6661a2a281ed625aaf69c5f1c0.pdf",
+      "sha256": "308f8724d892dfb85582b8278c3a9852b8771f5cd2297fde020916ccecb2d701",
+      "page": 94,
+      "header": "2019 (Base year) 2024 2025 %N/N-1 2025 2030 2045 (Net zero)",
+      "quoted_line": "Total gross indirect (scope 3) GHG emissions (tCO2eq) 1,137,140 1,011,614 1,097,573 8 %",
+      "text": "2019 (Base year) 2024 2025 %N/N-1 2025 2030 2045 (Net zero)\n14 Franchises N/A N/A N/A — %\n15 Investments 368,596 389,185 389,185 — %\nTotal gross indirect (scope 3) GHG emissions (tCO2eq) 1,137,140 1,011,614 1,097,573 8 %\nShare of spend to suppliers with science-based targets 8 % 63 % 67 % 6 % 66 % N/A N/A\nShare of investees with science-based targets 1) 50 % 100 % 100 % 100 % 100 % 100 %"
+    },
+    "telia-2025-s3-total": {
+      "file": ".verify/scope3/telia.pdf",
+      "sha256": "572c00695eca26b8bea90e2c9d0cdaaeaddf845f2851969c4f9c9d2cba85ecf7",
+      "page": 86,
+      "header": "Base year 2018 2024 2025 2028 2030 Net-zero 2040",
+      "quoted_line": "Total Gross indirect (scope 3) GHG emissions 895,055 607,323 579,277 -5% -35% -315,778 519,131 447,527 89,505",
+      "text": "Base year 2018 2024 2025 2028 2030 Net-zero 2040\nGross location-based scope 2 GHG emissions 99,834 82,485 59,157 -28% -41% -40,677 - - -\nGross market-based scope 2 GHG emissions 20,312 4,789 3,605 -25% -82% -16,707 3,656 2,031 2,031\nSignificant scope 3 GHG emissions\nTotal Gross indirect (scope 3) GHG emissions 895,055 607,323 579,277 -5% -35% -315,778 519,131 447,527 89,505\nPurchased goods and services (category 1) 555,848 389,964 371,614 -5% -33% -184,234 - - -"
+    },
+    "tele2-2025-s3-total": {
+      "file": ".verify/scope3/tele2.pdf",
+      "sha256": "7deb6b3b1a520e4211f9997389b184747adf91085b277ae174043747e51ca0c1",
+      "page": 74,
+      "header": "tCO2e Retrospective Comparisons 2025 2024 2019 Change 2025 to 2024 2025 % of total emissions",
+      "quoted_line": "Total Gross indirect (Scope 3) GHG emissions 2) 240,827 244,385 290,483 -1% -99.5%",
+      "text": "tCO2e Retrospective Comparisons 2025 2024 2019 Change 2025 to 2024 2025 % of total emissions\nEnd-of-life treatment of sold products 25 31 24 -19% <1%\nTotal Gross indirect (Scope 3) GHG emissions 2) 240,827 244,385 290,483 -1% -99.5%\nTotal GHG emissions (location-based) 274,468 296,491 338,609 -7% -\nTotal GHG emissions (market-based) 242,140 245,925 333,739 -2% -"
+    },
+    "kddi-2025-s3-non-consolidated": {
+      "file": ".verify/scope3/kddi.pdf",
+      "sha256": "788306562217894eddf12ade728eff6f77b58c89df2cbc093469f9308560b384",
+      "page": 86,
+      "header": "Boundary Unit FY21.3 FY22.3 FY23.3 FY24.3 FY25.3",
+      "quoted_line": "Scope 3 Total Non-consolidated t, % 5,390,054 83.63 5,060,794 82.16 5,251,969 84.67 4,974,398 88.48 5,392,175 89.42",
+      "text": "Boundary Unit FY21.3 FY22.3 FY23.3 FY24.3 FY25.3\nFranchises Non-consolidated t, % 0 0.00 0 0.00 0 0.00 0 0.00 0 0.00\nInvestment Non-consolidated t, % 0 0.00 0 0.00 0 0.00 0 0.00 0 0.00\nScope 3 Total Non-consolidated t, % 5,390,054 83.63 5,060,794 82.16 5,251,969 84.67 4,974,398 88.48 5,392,175 89.42\nTotal of Scope 1 + 2 emissions Non-consolidated t 1,054,850 1,098,929 950,622 647,373 637,973\nTotal of Scope 1 + 2 + 3 emissions Non-consolidated t 6,444,904 6,159,723 6,202,591 5,621,771 6,030,148"
+    },
+    "chunghwa-2025-s3-total": {
+      "file": ".verify/scope3/chunghwa.pdf",
+      "sha256": "796c6b8d9a59165c6c71c01c0db4416c501758732065de78e7286dc248b50640",
+      "page": 30,
+      "header": "Disclose Scope 1, Scope 2, and, if appropriate, Scope 3 greenhouse gas (GHG) emissions, and the related risks",
+      "quoted_line": "Scope 3 GHG emissions: 1,706,690.1409 tCO2e",
+      "text": "Disclose Scope 1, Scope 2, and, if appropriate, Scope 3 greenhouse gas (GHG) emissions, and the related risks\nScope 1 GHG emissions: 18,253.1898 tCO2e\nScope 2 GHG emissions: 578,527.4177 tCO2e\nScope 3 GHG emissions: 1,706,690.1409 tCO2e\nScope 1 and Scope 2 GHG emissions"
+    }
+  }
+}
