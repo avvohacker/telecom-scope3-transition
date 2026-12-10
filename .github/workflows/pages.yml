@@ -131,6 +131,78 @@ jobs:
           cmp dist/corpus.md docs/llms-full.txt
           sha256sum -c "docs/dist/$version/checksums.sha256"
 
+  verify-sources:
+    # Re-checks the publisher addresses of the source register. It never
+    # blocks `build`, so a publisher block (403) cannot stop the site from
+    # publishing; it fails only when a block of the check itself fails or
+    # when a run leaves cards unchecked. The 18 or so cards whose publishers
+    # refuse a scripted client answer `unreachable` and stay in the step
+    # summary with their reason; that is a fact about the publisher, not an
+    # error in the corpus. The four blocks are the same command a person
+    # runs by hand, with the declared 15-second wait per request.
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Re-check the source addresses (four blocks, 15 seconds per request)
+        shell: bash
+        run: |
+          mkdir -p verify-runs
+          fail=0
+          for i in 0 1 2 3; do
+            echo "### Block $((i+1)) of 4"
+            if python3 tools/verify_sources.py --chunk-size 35 --chunk-index "$i" --timeout 15 --output-report "verify-runs/report-$i.json"; then
+              echo "block $i finished"
+            else
+              echo "::error::block $i exited with an error"
+              fail=1
+            fi
+          done
+          python3 - <<'PYEOF'
+          import json, glob
+          reports = []
+          for path in sorted(glob.glob("verify-runs/report-*.json")):
+              with open(path, encoding="utf-8") as handle:
+                  reports.append(json.load(handle))
+          checked = sum(r["checked"] for r in reports)
+          register = reports[0]["chunk"]["of_register"] if reports else 0
+          # Cards of the register that no block checked: what is left when
+          # the rows of every block are taken together must be the register.
+          unchecked = register - checked
+          counts = {}
+          problem_rows = []
+          for report in reports:
+              for key, value in report["counts"].items():
+                  counts[key] = counts.get(key, 0) + value
+              for row in report["rows"]:
+                  if row["verdict"] not in ("ok", "ok-external", "ok-page", "no-file"):
+                      problem_rows.append(row)
+          summary = ["", "## Source address check", "",
+                     f"- Register cards: {register}; checked in this run: {checked}; not checked: {unchecked}",
+                     f"- Verdicts: {counts}", "",
+                     "| Key | Verdict | Reason | Address |", "|---|---|---|---|"]
+          for row in problem_rows:
+              summary.append(f"| {row['key']} | {row['verdict']} | {row['reason']} | {row['url']} |")
+          with open("verify-runs/summary.md", "w", encoding="utf-8") as handle:
+              handle.write("\n".join(summary) + "\n")
+          print("\n".join(summary))
+          assert unchecked == 0, f"{unchecked} cards were not checked by this run"
+          PYEOF
+          if [ -s verify-runs/summary.md ]; then cat verify-runs/summary.md >> "$GITHUB_STEP_SUMMARY"; fi
+          if [ "$fail" -ne 0 ]; then exit 1; fi
+      - name: Keep the run reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verify-sources-reports
+          path: verify-runs/
+          if-no-files-found: ignore
   test-python:
     runs-on: ubuntu-latest
     steps:

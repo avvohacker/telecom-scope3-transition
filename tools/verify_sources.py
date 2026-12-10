@@ -32,6 +32,14 @@ reported as not run; nothing is skipped silently. `--timeout` is the one
 wait for every HTTP request (default 30 seconds, the value the script
 always used); lowering it trades slow-but-real answers for speed and
 must be declared in the run log.
+
+`--output-report PATH` writes a JSON run report: one row per card in the
+block with key, address, verdict, the HTTP reason when the answer is not
+`ok`, and seconds; plus the run date, the per-request timeout used, the
+verdict counts, and `unchecked`: how many of the register's cards were
+outside this block and therefore not checked by this run. The report is
+the honest summary a schedule or a page can publish; the console is only
+for a person watching.
 """
 
 import argparse
@@ -381,6 +389,39 @@ def verify_key(key_name, use_observations=True, timeout=REQUEST_TIMEOUT):
     # A card whose source is a web page, not a file, is checked by reading the
     # page: the tool asks for it as a browser would and keeps its byte count.
     # Nothing is hashed, because a page changes without notice.
+    if fm.get("source_type") == "web-page" and declared_sha and declared_bytes:
+        # A web page whose card declares the bytes it hashed is checked as a
+        # file: the fetch is hashed and compared. A page that changes every
+        # day then answers `mismatch`, which is the truth about that day's
+        # bytes; a page whose card declares nothing is only asked to answer.
+        page_headers = dict(DOWNLOAD_HEADERS)
+        page_headers["Accept"] = fm.get("accept") or "text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.8"
+        try:
+            req = urllib.request.Request(file_url, headers=page_headers)
+            with browser_opener().open(req, timeout=timeout) as resp:
+                page_data = resp.read()
+        except Exception:
+            return {
+                "key": key_name, "title": title, "url": file_url,
+                "declared_sha": declared_sha, "declared_bytes": declared_bytes,
+                "declared_pages": declared_pages,
+                "computed_sha": None, "computed_bytes": None,
+                "computed_pages": None,
+                "verdict": "unreachable",
+                "pages_missing": declared_pages is None,
+            }
+        computed_sha = hashlib.sha256(page_data).hexdigest()
+        computed_bytes = len(page_data)
+        return {
+            "key": key_name, "title": title, "url": file_url,
+            "declared_sha": declared_sha, "declared_bytes": declared_bytes,
+            "declared_pages": declared_pages,
+            "computed_sha": computed_sha, "computed_bytes": computed_bytes,
+            "computed_pages": None,
+            "verdict": decide_verdict(declared_sha, declared_bytes, computed_sha, computed_bytes),
+            "pages_missing": declared_pages is None,
+        }
+
     if fm.get("source_type") == "web-page":
         page_headers = dict(DOWNLOAD_HEADERS)
         page_headers["Accept"] = "text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.8"
@@ -531,6 +572,44 @@ def verify_key(key_name, use_observations=True, timeout=REQUEST_TIMEOUT):
     }
 
 
+def http_reason_for(url, headers=None, timeout=REQUEST_TIMEOUT):
+    """Base name of the HTTP answer, e.g. `http-403`, `http-200`, or `no-answer`.
+
+    One short request, used only to name a non-`ok` verdict in the run
+    report. The verdict itself is never changed by this probe.
+    """
+    probe_headers = dict(headers or DOWNLOAD_HEADERS)
+    try:
+        req = urllib.request.Request(url, headers=probe_headers)
+        with browser_opener().open(req, timeout=timeout) as resp:
+            return f"http-{resp.status}"
+    except urllib.error.HTTPError as exc:
+        return f"http-{exc.code}"
+    except Exception:
+        return "no-answer"
+
+
+def run_report_rows(results, timeout=REQUEST_TIMEOUT):
+    """One report row per checked card, with the HTTP reason for a non-ok verdict."""
+    rows = []
+    for result in results:
+        verdict = result["verdict"]
+        reason = None
+        if verdict == "unreachable" and result.get("url"):
+            reason = http_reason_for(result["url"], timeout=timeout)
+        elif verdict == "mismatch":
+            reason = "bytes-differ"
+        elif verdict == "wrong-endpoint":
+            reason = "no-pdf-link"
+        rows.append({
+            "key": result["key"],
+            "url": result.get("url"),
+            "verdict": verdict,
+            "reason": reason,
+        })
+    return rows
+
+
 def chunk_keys(keys, chunk_size, chunk_index):
     """Return the chunk_index-th block (0-based) of chunk_size neighbouring keys."""
     if chunk_size is None:
@@ -579,6 +658,8 @@ def main():
     parser.add_argument("--only", action="append", default=[])
     parser.add_argument("--delay", type=float, default=2.0)
     parser.add_argument("--cache", default="sources_cache")
+    parser.add_argument("--output-report", default=None,
+                        help="write a JSON run report (one row per card, with reason and unchecked count)")
     parser.add_argument("--output-state", default=None,
                         help="Path to write verification-state.json")
     parser.add_argument("--ignore-observations", action="store_true",
@@ -640,6 +721,27 @@ def main():
     print(f"\nBlock{block_of}: {len(results)} of {len(keys_to_check)} cards reached a "
           f"verdict in {elapsed:.1f}s; {len(all_keys) - len(keys_to_check)} cards are in "
           f"other blocks and were not checked by this run.")
+
+    if args.output_report:
+        rows = run_report_rows(results, timeout=args.timeout)
+        counts = {}
+        for row in rows:
+            counts[row["verdict"]] = counts.get(row["verdict"], 0) + 1
+        report = {
+            "date": time.strftime("%Y-%m-%d"),
+            "timeout_seconds": args.timeout,
+            "chunk": {"size": args.chunk_size, "index": args.chunk_index,
+                      "of_register": len(all_keys)},
+            "checked": len(rows),
+            "unchecked": len(all_keys) - len(keys_to_check),
+            "counts": counts,
+            "rows": rows,
+        }
+        with open(args.output_report, "w", encoding="utf-8") as fh:
+            json.dump(report, fh, indent=1, ensure_ascii=False)
+            fh.write("\n")
+        print(f"Run report: {args.output_report} ({len(rows)} checked, "
+              f"{report['unchecked']} unchecked)")
 
     # Write state file if requested. With --chunk-* the file holds this block
     # only; merging blocks is the caller's job, and the file must not be read

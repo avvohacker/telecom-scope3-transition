@@ -9,6 +9,8 @@ url: https://sustainability.att.com/progress/corporate-responsibility-kpis
 file_url: https://sustainability.att.com/progress/corporate-responsibility-kpis
 accessed: 2026-12-10
 verification_method: direct-fetch
+source_type: web-page
+accept: "text/html, charset=utf-8"
 status: downloaded
 link_status: "2026-12-10 fetched directly from the official URL: HTTP 200, 66214 bytes. The archived copy at https://web.archive.org/web/20261105011145/https://sustainability.att.com/progress/corporate-responsibility-kpis (2026-11-05) prints the same GHG table."
 sha256: 7f821cd33c1dcd88d485824ea94020b1b08f7e21306a77175935c397cbc2707b
@@ -43,3 +45,5 @@ corpus_keys: [ATT-2025]
 ## Retrieval, 2026-12-10
 
 The live page was fetched over HTTPS without registration: HTTP 200, 66,214 bytes, SHA-256 `7f821cd33c1dcd88d485824ea94020b1b08f7e21306a77175935c397cbc2707b`. The Wayback Machine snapshot `20261105011145` of the same address prints the same Scope 2 location-based row, which fixes the reading to a dated copy as well as the live page.
+
+**Check update, 2026-12-10.** The card now declares `source_type: web-page`, so the automated check hashes the fetched page instead of looking for a PDF link that this page does not offer. The live fetch of 2026-12-10 returned 66,223 bytes, 9 more than the 66,214 recorded on the same day; the hash therefore differs and the next automated run says `mismatch` until the card is re-captured. The address is correct: the page is the document, and the 2025 Sustainability Update points to it.
