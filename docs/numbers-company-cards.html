@@ -35,7 +35,7 @@
 
     <section>
       <h2>Result for this chapter</h2>
-      <p>Checked on 2026-12-09 against the files held by cards <code>att-ghg-2025</code>, <code>verizon-2025</code>, <code>equinix-2025</code>, <code>equinix-report-2025</code>, <code>cellnex-2024</code> and <code>cellnex-2025</code>, whose SHA-256 the evidence file records. 68 rows: 62 match the source, 0 differ, 6 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.</p>
+      <p>Checked on 2026-12-09 against the files held by cards <code>att-ghg-2025</code>, <code>verizon-2025</code>, <code>equinix-2025</code>, <code>equinix-report-2025</code>, <code>cellnex-2024</code> and <code>cellnex-2025</code>, whose SHA-256 the evidence file records. 68 rows: 65 match the source, 0 differ, 3 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.</p>
       <p class="small">The scanner finds 64 unit-bearing quantities in the reference document; the ledger has 72 rows because eight of them record a figure the scanner cannot see: the Vodafone headline in MtCO2e, five Equinix values written without a unit in the table, and the two Verizon rows that make the Scope 1+2 total rebuildable. Eight companies&#x27; reports are absent: Deutsche Telekom, Vodafone, Telefonica, Orange, BT, TIM, T-Mobile US and Verizon&#x27;s 2024 update, and the AT&amp;T KPI table. In the Verizon file the schedule numbers two pages less than the PDF, so the card&#x27;s p. 1 is PDF page 3 and its p. 4 is PDF page 6.</p>
     </section>
 
@@ -136,23 +136,23 @@
           <td>matches</td>
           <td>Read in the CDP response of the same reporting year, held in the repository, rather than in the annual report page the card cites: both print the Scope 2 location-based value for 2025, and this reading is the one recorded here.</td>
         </tr>
-        <tr data-verdict="not verifiable">
+        <tr data-verdict="matches">
           <td><code>35060</code></td>
           <td>tCO2e</td>
-          <td><span class="small">not stated</span></td>
-          <td>Telefonica - Annual Report 2023, p. 113 (read; the value is not on it)<br><span class="small">Telefonica - Category 15, 2023, outside the headline</span></td>
+          <td><code>35060</code></td>
+          <td>Telefonica - Annual Report 2023, p. 114, Category 15 paragraph (the value was read there, not on p. 113)<br><span class="small">&ldquo;Investments”, which in 2023 amounted to 35,060 tCO2e. &rdquo; <span class="small">line 13</span><br>Telefonica - Category 15, 2023, outside the headline</span></td>
           <td><a href="sources.html">telefonica-ar-2023</a></td>
-          <td>not verifiable</td>
-          <td>page 113 was read: its footnote names the material categories Cat.1, Cat.2, Cat.3, Cat.6 and Cat.11, and no Category 15 value is printed on the page, so the 35,060 tCO2e kept in the corpus is not confirmed by this page</td>
+          <td>matches</td>
+          <td>Read in another place of the same document than the place first cited: p. 113 names the material categories and prints no Category 15 value, while p. 114 prints &#x27;Category 15. Investments&#x27;, which in 2023 amounted to 35,060 tCO2e&#x27; (line 13). The source is therefore a different page of the document first expected, and the row records that difference. See docs/decisions/2026-12-10-alternate-document-readings.md.</td>
         </tr>
-        <tr data-verdict="not verifiable">
+        <tr data-verdict="matches">
           <td><code>2005643</code></td>
           <td>tCO2e</td>
-          <td><span class="small">not stated</span></td>
-          <td>Telefonica - Annual Report 2023, p. 113 (read; the value is not on it)<br><span class="small">Telefonica - Scope 3 including Category 15, 2023 (marked D)</span></td>
+          <td><span class="small">1970583 + {tef-04}</span></td>
+          <td>Telefonica - Annual Report 2023, p. 113 Scope 3 row plus p. 114 Category 15 value<br><span class="small">Telefonica - Scope 3 including Category 15, 2023 (marked D)</span></td>
           <td><a href="sources.html">telefonica-ar-2023</a></td>
-          <td>not verifiable</td>
-          <td>page 113 was read: its Scope 3 row prints 1,970,583 tCO2e for 2023, the headline without Category 15, and no total including Category 15 is printed on the page, so the 2,005,643 tCO2e kept in the corpus is not settled by this page</td>
+          <td>matches</td>
+          <td>The printed p. 113 Scope 3 headline (1,970,583 tCO2e, the Scope 3 row of the p. 113 table) excludes Category 15; the Category 15 value (35,060 tCO2e) is printed on p. 114 (via tef-04, matches). Their sum is 2,005,643 tCO2e. The total including Category 15 is not printed as one line anywhere in the report, so the row is derived from its two printed addends. See docs/decisions/2026-12-10-alternate-document-readings.md.</td>
         </tr>
         <tr data-verdict="not verifiable">
           <td><code>17830</code></td>
@@ -235,14 +235,14 @@
           <td>matches</td>
           <td>Read in the CDP response of the same reporting year (ended 30 March 2025), held in the repository, rather than in the Carbon Reduction Plan table the card cites, which the publisher no longer serves: both print the same category value for FY25, and this reading is the one recorded here.</td>
         </tr>
-        <tr data-verdict="not verifiable">
+        <tr data-verdict="matches">
           <td><code>2087363</code></td>
           <td>tCO2e</td>
-          <td><span class="small">not stated</span></td>
-          <td>BT Group - Corporate Responsibility Report 2025, pp. 7-8 (read; the value is not on them)<br><span class="small">BT Group - Categories 1 and 2 together, FY25</span></td>
-          <td><a href="sources.html">bt-crp-2025</a></td>
-          <td>not verifiable</td>
-          <td>pages 7-8 were read and the whole 12-page document was checked in every printed form (2,087,363 with comma, dot and space thousands separators and as bare digits): no page prints this figure. The document states no Scope 3 category value at all; the 2,087,363 tCO2e kept in the corpus is not confirmed by this document</td>
+          <td><span class="small">{bt-02} + {bt-03}</span></td>
+          <td>BT Group 2025 CDP Corporate Questionnaire, PDF page 158 (Category 1) and PDF page 159 (Category 2), question 7.8.2<br><span class="small">BT Group - Categories 1 and 2 together, FY25</span></td>
+          <td><a href="sources.html">bt-cdp-climate-response-2025</a></td>
+          <td>matches</td>
+          <td>The combined Category 1+2 total is not printed as one number in the documents held. Each addend is printed in the CDP response of the reporting year ended 30 March 2025 (Category 1 on PDF p. 158, via bt-02; Category 2 on PDF p. 159, via bt-03), a different document from the Carbon Reduction Plan first expected, whose pp. 7-8 print no category value. Their sum is 2,087,363 tCO2e. See docs/decisions/2026-12-10-alternate-document-readings.md and docs/decisions/2026-12-10-not-verifiable-remnant-decisions.md.</td>
         </tr>
         <tr data-verdict="matches">
           <td><code>207907</code></td>
@@ -675,11 +675,8 @@
     <section>
       <h2>What does not match</h2>
       <ul>
-        <li><strong>Not verifiable</strong> — <code>35060</code> tCO2e: page 113 was read: its footnote names the material categories Cat.1, Cat.2, Cat.3, Cat.6 and Cat.11, and no Category 15 value is printed on the page, so the 35,060 tCO2e kept in the corpus is not confirmed by this page</li>
-        <li><strong>Not verifiable</strong> — <code>2005643</code> tCO2e: page 113 was read: its Scope 3 row prints 1,970,583 tCO2e for 2023, the headline without Category 15, and no total including Category 15 is printed on the page, so the 2,005,643 tCO2e kept in the corpus is not settled by this page</li>
         <li><strong>Not verifiable</strong> — <code>17830</code> tCO2e: printed p. 9 (PDF page 10) was read: it prints Category 5 (1,086.79 tCO2e), Category 12 (6,436.13 tCO2e) and Category 14 (10,306.63 tCO2e) separately and no total of 17,830 tCO2e, so the sum kept in the corpus is not settled by one printed line</li>
         <li><strong>Not verifiable</strong> — <code>2947371</code> tCO2e: printed p. 9 (PDF page 10) was read: it prints Gross Scope 1 (80,176.83 tCO2e), Gross market-based Scope 2 (49,255.10 tCO2e) and Gross Scope 3 (2,817,938.96 tCO2e) and no total market-based footprint, so the 2,947,371 tCO2e sum kept in the corpus is not settled by one printed line</li>
-        <li><strong>Not verifiable</strong> — <code>2087363</code> tCO2e: pages 7-8 were read and the whole 12-page document was checked in every printed form (2,087,363 with comma, dot and space thousands separators and as bare digits): no page prints this figure. The document states no Scope 3 category value at all; the 2,087,363 tCO2e kept in the corpus is not confirmed by this document</li>
         <li><strong>Not verifiable</strong> — <code>100</code> tCO2e: page 3 was read: it says only that due to rounding some totals and breakouts may differ, and prints no figure for the rounding precision, so the nearest 100 tCO2e recorded in the corpus is not settled by this page</li>
       </ul>
       <p class="small">The chapter is not edited to make these rows agree. A figure that differs stays in the corpus with the correction recorded here, so a reader can see both the claim and the evidence, and the next release can carry the change with its own note.</p>
