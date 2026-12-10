@@ -1,0 +1,19 @@
+DESNZ 2026 full set workbook. Selected worksheet rows, one page per row.
+Source: ghg-conversion-factors-2026-full-set.xlsx, sheets UK electricity, Waste disposal, Passenger vehicles, Freighting goods, Business travel- air.
+===== PDFPAGE 25 =====
+UK electricity | row 25 | Electricity generated | Electricity: UK | kWh | Year: 2026 | kg CO2e: 0.13096 | cell E25
+
+===== PDFPAGE 27 =====
+Business travel- air | row 27 | Long-haul, to/from UK | Average passenger | passenger.km | With RF: With RF | kg CO2e: 0.15282 | cell E27
+
+===== PDFPAGE 52 =====
+Waste disposal | row 52 | Commercial and industrial waste | tonnes | Landfill: 520.58023 | cell I52
+
+===== PDFPAGE 54 =====
+Passenger vehicles | row 54 | Average car | km | Diesel: Diesel | kg CO2e: 0.17265 | cell D54
+
+===== PDFPAGE 57 =====
+Freighting goods | row 57 | Articulated (>33t) | tonne.km | Diesel: Diesel | kg CO2e: 0.07835 | cell D57
+
+===== PDFPAGE 59 =====
+Waste disposal | row 59 | WEEE - mixed | tonnes | Landfill: 9.00687 | cell I59

@@ -239,7 +239,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Nota: una chiave duplicata appare una sola riga nella tabella; i percorsi completi sono elencati qui.*
 
-*Verdetti dal report `docs/reports/verify-sources.md` del 2026-12-10, dove la chiave compare; altrimenti da `verification-state.json` (2026-12-09). La colonna `evidence` dice su cosa poggia ogni verdetto: `hash+bytes` è un confronto di file, `value` è la lettura del numero vicino all'ancora (`tools/verify_values.py`, report `docs/reports/verify-values.md`, run 2026-12-10: 0 `ok`, 23 `never-verified`), `page` è una pagina web che ha risposto, `none` è nessuna prova.*
+*Verdetti dal report `docs/reports/verify-sources.md` del 2026-12-10, dove la chiave compare; altrimenti da `verification-state.json` (2026-12-09). La colonna `evidence` dice su cosa poggia ogni verdetto: `hash+bytes` è un confronto di file, `value` è la lettura del numero vicino all'ancora (`tools/verify_values.py`, report `docs/reports/verify-values.md`, run 2026-12-10: 23 `ok`, 0 `never-verified`; 6 schede su 94 `ok` hanno anche questa lettura, le altre 88 restano `hash+bytes`), `page` è una pagina web che ha risposto, `none` è nessuna prova.*
 
 ## Retirement candidates (21 source cards without active verification; decision of removal reserved to the owner):
 
