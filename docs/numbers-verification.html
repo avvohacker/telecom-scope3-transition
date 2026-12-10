@@ -35,7 +35,7 @@
 
     <section>
       <h2>Result for this chapter</h2>
-      <p>Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 24 rows: 21 match the source, 1 differ, 2 cannot be verified. 10 rows name a worksheet cell, 4 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
+      <p>Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 24 rows: 22 match the source, 1 differ, 1 cannot be verified. 10 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
       <p class="small">The register&#x27;s own locators use printed pages and sections; this ledger uses the page of the file and the line of its text, and each row says which. The Cordella smartphone figures and the GSMA Intelligence benchmark have no file in this workspace, and the BT absolute values come from a Carbon Reduction Plan the publisher no longer serves: those three rows are declared, not read. A factor that sits in a workbook cell is located by worksheet and cell instead of a line.</p>
     </section>
 
@@ -235,14 +235,14 @@
           <td>matches</td>
           <td>The combined Category 1+2 total is printed as one number in no document held. Each addend is printed in the CDP response of the reporting year ended 30 March 2025 (Category 1, 1,862,225 tCO2e, PDF p. 158; Category 2, 225,138 tCO2e, PDF p. 159), a different document from the Carbon Reduction Plan 2025 first expected, whose 12 pages state no Scope 3 category value. Their sum is 2,087,363 tCO2e. The company ledger rebuilds the same total from its bt-02 and bt-03 rows. See docs/decisions/2026-12-10-alternate-document-readings.md and docs/decisions/2026-12-10-not-verifiable-remnant-decisions.md.</td>
         </tr>
-        <tr data-verdict="not verifiable">
+        <tr data-verdict="matches">
           <td><code>77.2</code></td>
           <td>kgCO2e</td>
-          <td><span class="small">not stated</span></td>
-          <td>cited: cordella-2021; the file was not read<br><span class="small">Smartphone footprint, Cordella et al.</span></td>
+          <td><code>77.2</code></td>
+          <td>Cordella et al. 2021, Journal of Industrial Ecology, printed p. 455 (PDF p. 8), section 3.1.1, line 44<br><span class="small">&ldquo;A CF of 77.2 kg CO2,eq over 4.5 years (equivalent to 17.2 kg CO2,eq/year) was quantified.&rdquo; <span class="small">line 44</span><br>Smartphone footprint, Cordella et al.</span></td>
           <td><a href="sources.html">cordella-2021</a></td>
-          <td>not verifiable</td>
-          <td>file not read: no readable copy was obtained from an official address. On 2026-12-10 the DOI and the Wiley PDF-direct address again returned HTTP 403, the Springer PDF again returned a 3,038-byte consent page, and the Wayback Machine holds no snapshot of the Wiley or Springer PDF (its only snapshot is the JRC handle page, which carries the record and no file). The underlying JRC assessment is a different work (JRC116106, 2020) and was not used for the article figure. No third-party copy was used, so neither the article (card cordella-2021, which declares no hash) nor its smartphone figure of 77.2 kgCO2e over 4.5 years could be read in this pass</td>
+          <td>matches</td>
+          <td>Read in the archived copy of the publisher PDF: Wayback snapshot 2021-07-17 of https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jiec.13119 (801100 bytes, 17 pages, SHA-256 a6cb960104c974a0043e39008e27753ff5bf832fb17e3ea542e26d76a29d21ca), printed p. 455 line 44: &#x27;A CF of 77.2 kg CO2,eq over 4.5 years (equivalent to 17.2 kg CO2,eq/year) was quantified.&#x27; The live DOI and Wiley addresses returned HTTP 403 on 2026-12-10; the archived publisher copy is the source read. See sources/cordella-2021.md.</td>
         </tr>
         <tr data-verdict="not verifiable">
           <td><code>0.13</code></td>
@@ -279,7 +279,6 @@
     <section>
       <h2>What does not match</h2>
       <ul>
-        <li><strong>Not verifiable</strong> — <code>77.2</code> kgCO2e: file not read: no readable copy was obtained from an official address. On 2026-12-10 the DOI and the Wiley PDF-direct address again returned HTTP 403, the Springer PDF again returned a 3,038-byte consent page, and the Wayback Machine holds no snapshot of the Wiley or Springer PDF (its only snapshot is the JRC handle page, which carries the record and no file). The underlying JRC assessment is a different work (JRC116106, 2020) and was not used for the article figure. No third-party copy was used, so neither the article (card cordella-2021, which declares no hash) nor its smartphone figure of 77.2 kgCO2e over 4.5 years could be read in this pass</li>
         <li><strong>Not verifiable</strong> — <code>0.13</code> kWh: file not downloaded, access reserved: the report (card gsmai-going-green-4e-2025, 22 pages, March 2025) is locked behind a free GSMA Intelligence account. The official page https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition states &#x27;Create a free account or sign in to access and download this report&#x27; (HTTP 200 on 2026-12-10; the Wayback snapshot of 2025-03-23 says &#x27;Please sign in or register for a free public account to access this report&#x27;). No account was created and no third-party copy was used, so p. 11 was not read. To settle this row the report owner must sign in with a free GSMA Intelligence account at that address, download the PDF and lodge it with its hash; until then the 0.13 kWh per GB kept in the corpus is not settled by any page in the repository</li>
         <li><strong>Differs</strong> — <code>0.16591</code> kgCO2e per vehicle-kilometre: The corrections table states the superseded register value 0.16591 kgCO2e per vehicle-kilometre. In the 2026 workbook Passenger vehicles!X54 holds 0.16591 under the Unknown column of the Average car row, while Passenger vehicles!D54 holds 0.17265 under the Diesel column; the corpus now uses the diesel value and names the fuel. See docs/decisions/2026-12-10-desnz-average-car-unknown-fuel-column.md.</li>
       </ul>

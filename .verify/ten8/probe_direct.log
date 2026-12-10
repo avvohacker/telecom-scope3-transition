@@ -1,0 +1,16 @@
+bieser-doi HTTP 403 text/html
+bieser-wiley HTTP 403 text/html
+bieser-pdf HTTP 403 text/html
+bieser-pdfdirect HTTP 403 text/html
+cordella-doi HTTP 403 text/html
+cordella-pdf HTTP 403 text/html
+cordella-pdfdirect HTTP 403 text/html
+mytton-doi HTTP 403 text/html
+mytton-pdf HTTP 403 text/html
+mytton-pdfdirect HTTP 403 text/html
+malmodin-sd HTTP 403 text/html
+malmodin-doi 200 https://linkinghub.elsevier.com/retrieve/pii/S0308596123002124 text/html 2699 b'\n\n\n\n\n\n\n\n\n<!DOCT' sha256full? 799be214badf
+malmodin-elsevier HTTP 406 text/xml
+radonjic-sd HTTP 403 text/html
+radonjic-doi 200 https://linkinghub.elsevier.com/retrieve/pii/S136403211830666X text/html 2750 b'\n\n\n\n\n\n\n\n\n<!DOCT' sha256full? 3884d877e158
+radonjic-elsevier HTTP 406 text/xml

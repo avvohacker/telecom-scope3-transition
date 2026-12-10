@@ -367,9 +367,15 @@
       "corpus_value": "77.2",
       "unit": "kgCO2e",
       "card": "cordella-2021",
-      "verdict": "not verifiable",
-      "reason": "file not read: no readable copy was obtained from an official address. On 2026-12-10 the DOI and the Wiley PDF-direct address again returned HTTP 403, the Springer PDF again returned a 3,038-byte consent page, and the Wayback Machine holds no snapshot of the Wiley or Springer PDF (its only snapshot is the JRC handle page, which carries the record and no file). The underlying JRC assessment is a different work (JRC116106, 2020) and was not used for the article figure. No third-party copy was used, so neither the article (card cordella-2021, which declares no hash) nor its smartphone figure of 77.2 kgCO2e over 4.5 years could be read in this pass",
-      "page": "cited: cordella-2021; the file was not read"
+      "verdict": "matches",
+      "reason": "Read in the archived copy of the publisher PDF: Wayback snapshot 2021-07-17 of https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jiec.13119 (801100 bytes, 17 pages, SHA-256 a6cb960104c974a0043e39008e27753ff5bf832fb17e3ea542e26d76a29d21ca), printed p. 455 line 44: 'A CF of 77.2 kg CO2,eq over 4.5 years (equivalent to 17.2 kg CO2,eq/year) was quantified.' The live DOI and Wiley addresses returned HTTP 403 on 2026-12-10; the archived publisher copy is the source read. See sources/cordella-2021.md.",
+      "page": "Cordella et al. 2021, Journal of Industrial Ecology, printed p. 455 (PDF p. 8), section 3.1.1, line 44",
+      "via": "page",
+      "pdf_page": 8,
+      "page_line": 44,
+      "quoted_line": "A CF of 77.2 kg CO2,eq over 4.5 years (equivalent to 17.2 kg CO2,eq/year) was quantified.",
+      "source_value": "77.2",
+      "evidence": "vr-22-p455"
     },
     {
       "id": "vr-23",

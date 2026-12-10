@@ -6,11 +6,12 @@ domain: estimates
 year: 2024
 url: https://doi.org/10.1111/jiec.13524
 accessed: 2026-12-07
-status: metadata-only
-link_status: "2026-12-09 the DOI resolves through doi.org (HTTP 200, Crossref metadata) to Bieser, Coroama and Bergmark, Journal of Industrial Ecology, 2024. The Wiley page opens in a browser with that title; a scripted client gets HTTP 403. Address correct and kept; no file taken."
-sha256: ""
-bytes: N/A
-pages: N/A
+status: downloaded
+link_status: "2026-12-10 archived copy read: the Wayback Machine snapshot https://web.archive.org/web/20240713200054id_/https://onlinelibrary.wiley.com/doi/pdf/10.1111/jiec.13524 (2024-07-13) of the publisher PDF address serves the article PDF (632575 bytes, 15 pages, SHA-256 5c193ea37b183ca6d1cb9049bf6dada26e7ad8157f6af3a02ca3771a45e91b00). The live DOI and Wiley PDF addresses again returned HTTP 403 to a scripted client on 2026-12-10."
+file_url: https://onlinelibrary.wiley.com/doi/pdf/10.1111/jiec.13524
+sha256: 5c193ea37b183ca6d1cb9049bf6dada26e7ad8157f6af3a02ca3771a45e91b00
+bytes: 632575
+pages: 15
 corpus_keys: [BIESER-2024]
 licence: "© Bieser et al., 2024. All rights reserved."
 ---
@@ -25,3 +26,6 @@ licence: "© Bieser et al., 2024. All rights reserved."
 **Coverage:** This key is **not covered** — it appears in `sources/index.json` but not in `key_cards` front matter (metadata-only, behind Cloudflare). Having the key in `sources/index.json` is not sufficient; it must appear in both `citation_counts` AND `key_cards`.
 
 **Access recheck 2026-12-09.** Direct DOI/Wiley full text: HTTP 403. Crossref record confirms the DOI resolves to the Wiley article. No Wayback snapshot available. Not reachable today by direct or archived route; tried: direct DOI, Wiley full text, Wayback availability API (no snapshot).
+
+
+**Archived copy read on 2026-12-10.** The Wayback Machine snapshot of 2024-07-13 20:00:54 UTC at <https://web.archive.org/web/20240713200054id_/https://onlinelibrary.wiley.com/doi/pdf/10.1111/jiec.13524> is an archived copy of the publisher's own PDF file. It serves 632,575 bytes, 15 pages, SHA-256 `5c193ea37b183ca6d1cb9049bf6dada26e7ad8157f6af3a02ca3771a45e91b00`. No numbers-ledger row cites this article with a unit-bearing quantity, so no row was changed by this recovery.

@@ -6,11 +6,12 @@ domain: net-zero
 year: 2021
 url: https://doi.org/10.1111/jiec.13119
 accessed: 2026-12-07
-status: metadata-only
-link_status: "2026-12-09 the DOI resolves through doi.org (HTTP 200, Crossref metadata) to Cordella, Alfieri and Sanfelix, Journal of Industrial Ecology 25(2):448-464, 2021. The Wiley page opens in a browser and marks the article Open Access; a scripted client gets HTTP 403. Address correct and kept; no file taken."
-sha256: 
-bytes: 
-pages: 
+status: downloaded
+link_status: "2026-12-10 archived copy read: the Wayback Machine snapshot https://web.archive.org/web/20210717214941id_/https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jiec.13119 (2021-07-17) of the publisher PDF-direct address serves the article PDF (801100 bytes, 17 pages, SHA-256 a6cb960104c974a0043e39008e27753ff5bf832fb17e3ea542e26d76a29d21ca). The live DOI and Wiley PDF-direct addresses again returned HTTP 403 to a scripted client on 2026-12-10."
+file_url: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jiec.13119
+sha256: a6cb960104c974a0043e39008e27753ff5bf832fb17e3ea542e26d76a29d21ca
+bytes: 801100
+pages: 17
 corpus_keys: [CORDELLA-2021]
 licence: "© Journal of Industrial Ecology, 2021. All rights reserved."
 ---
@@ -39,3 +40,6 @@ The Wayback Machine holds no snapshot of the Wiley PDF, the Springer PDF or the 
 The figures attributed to this key therefore stay declared unverifiable until a readable copy is found. The card keeps its metadata-only status; no hash, byte count or page count is claimed.
 
 **Access recheck 2026-12-09.** Direct DOI/Wiley: HTTP 403. No Wayback snapshot available. Not reachable today; tried: direct DOI, Wiley, Wayback availability API (no snapshot).
+
+
+**Archived copy read on 2026-12-10.** The Wayback Machine snapshot of 2021-07-17 21:49:41 UTC at <https://web.archive.org/web/20210717214941id_/https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jiec.13119> is an archived copy of the publisher's own PDF-direct file. It serves 801,100 bytes, 17 pages, SHA-256 `a6cb960104c974a0043e39008e27753ff5bf832fb17e3ea542e26d76a29d21ca`. The figure in section 3.1.1 (printed p. 455, PDF p. 8, line 44) was read from this archived copy: "A CF of 77.2 kg CO2,eq over 4.5 years (equivalent to 17.2 kg CO2,eq/year) was quantified."

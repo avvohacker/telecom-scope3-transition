@@ -52,3 +52,6 @@ Highlights, article page, *Telecommunications Policy* 48(3):102701.
 - Corpus bibliography: no key cites this article.
 
 **Access recheck 2026-12-09.** Direct ScienceDirect URL: HTTP 403. No Wayback snapshot available. Not reachable today; tried: direct URL, Wayback availability API (no snapshot).
+
+
+**Recovery attempts, 2026-12-10.** All three admissible routes were tried and none serves a readable publisher file. (1) Publisher address: `https://www.sciencedirect.com/science/article/pii/S0308596123002124` returned HTTP 403 to a scripted client, and `https://doi.org/10.1016/j.telpol.2023.102701` resolves only to the Elsevier linking hub page (2,699 bytes of HTML, no file). (2) Archived copy: the Wayback Machine holds no snapshot of the ScienceDirect article page (its captures of 2024-03-29 and 2024-11-27 are HTTP 403 pages) and no snapshot of the DOI or the Elsevier API address; the availability API returns no archived snapshot. (3) Catalogue page: Crossref and OpenAlex list the article metadata only, with no publisher PDF URL (`pdf_url` is null) and no open licence; the Elsevier API address `https://api.elsevier.com/content/article/pii/S0308596123002124` returned HTTP 406. The article is behind the publisher subscription and stays closed; no third-party or mirror copy was used.
