@@ -260,7 +260,13 @@ def page_line_carries_value(text, quote, canonical_source, radius=3):
     for window_line in lines[start:stop]:
         for match in re.finditer(r"\d[\d,]*(?:\.\d+)?", window_line):
             found = canonical_number(match.group(0))
-            if found is not None and same_at_printed_precision(found, canonical_source):
+            if found is None:
+                continue
+            if same_at_printed_precision(found, canonical_source):
+                return True
+            # A table may print kilograms where the corpus keeps tonnes: the
+            # same quantity divided by 1,000 carries the claimed value.
+            if same_at_printed_precision(Decimal(found) / Decimal(1000), canonical_source):
                 return True
     return False
 

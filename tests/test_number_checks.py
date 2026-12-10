@@ -565,9 +565,10 @@ class ViaTest(unittest.TestCase):
         return {"schema_version": "1.0", "chapter": "chapter.md", "checked_on": "2026-12-09",
                 "evidence": "evidence.json", "rows": [row]}
 
-    def problems(self, ledger=None, text=None):
+    def problems(self, ledger=None, text=None, chapter=None):
         evidence = {"e1": {"page": 35, "sha256": SHA, "text": text or self.TEXT}}
-        return check_numbers.validate(ledger or self.ledger(), "the sum is 0.14396 kgCO2e per kWh",
+        return check_numbers.validate(ledger or self.ledger(),
+                                      chapter or "the sum is 0.14396 kgCO2e per kWh",
                                       {"card-a": SHA}, evidence=evidence)
 
     def test_a_page_reading_that_carries_its_value_passes(self):
@@ -577,6 +578,25 @@ class ViaTest(unittest.TestCase):
         problems = self.problems(text="Header\nTotal consumed something else\n")
         self.assertTrue(any("does not carry the source value" in problem for problem in problems),
                         problems)
+
+    def test_a_page_printing_kilograms_carries_a_tonne_value(self):
+        # TIM SR 2023 prints 408,430,773 kgCO2eq; the corpus keeps the same
+        # quantity in tonnes, 408430.773 tCO2e. The page carries the value.
+        ledger = self.ledger(unit="tCO2e", corpus_text="408,430.773 tCO2e",
+                             corpus_value="408430.773", source_value="408430.773",
+                             quoted_line="Location Based 408,430,773 kgCO2 eq")
+        problems = self.problems(ledger, text="Header\nLocation Based 408,430,773 kgCO2 eq\n",
+                                 chapter="the total is 408,430.773 tCO2e")
+        self.assertEqual(problems, [], problems)
+
+    def test_a_page_printing_kilograms_does_not_carry_a_wrong_tonne_value(self):
+        ledger = self.ledger(unit="tCO2e", corpus_text="409,000 tCO2e",
+                             corpus_value="409000", source_value="409000",
+                             quoted_line="Location Based 408,430,773 kgCO2 eq")
+        problems = self.problems(ledger, text="Header\nLocation Based 408,430,773 kgCO2 eq\n",
+                                 chapter="the total is 409,000 tCO2e")
+        self.assertTrue(any("does not match source value" in problem or "does not carry" in problem
+                            for problem in problems), problems)
 
     def test_a_page_row_without_a_page_fails(self):
         problems = self.problems(self.ledger(evidence=None))

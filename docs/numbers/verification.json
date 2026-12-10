@@ -358,8 +358,10 @@
       "unit": "tCO2e",
       "card": "bt-crp-2025",
       "verdict": "not verifiable",
-      "reason": "the Carbon Reduction Plan 2025 is cited in the card but the publisher serves the 2026 edition, so the 2025 category table was not read at the review date",
-      "page": "cited: bt-crp-2025; the file was not read"
+      "reason": "the whole 12-page Carbon Reduction Plan 2025 was read and checked in every printed form (2,087,363 with comma, dot and space thousands separators and as bare digits): no page prints this figure, and the document states no Scope 3 category value at all, so the 2,087,363 tCO2e kept in the corpus is not confirmed by this document",
+      "page": "BT Group - Corporate Responsibility Report 2025, the whole 12-page document (read; the value is not in it)",
+      "via": "page",
+      "cloud_page": "whole document, PDF pages 1-12"
     },
     {
       "id": "vr-22",
