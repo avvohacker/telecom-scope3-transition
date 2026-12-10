@@ -1,18 +1,19 @@
 # Ledger value mismatches — classification (2026-12-10)
 
-This report classifies the 20 rows that the raw check in
-[`ledger-values.md`](ledger-values.md) marks `mismatch`. It changes no
-published value. It uses the source text in `.verify/text` and the source
-cards in `sources/`.
+This report classifies the 20 rows from the first raw check; 18 are now
+`ok` or `ok-ocr`, and 2 remain `mismatch`. It changes no published value.
+It uses the source text in `.verify/text` and the source cards in
+`sources/`.
 
 **Open finding, not corrected:** `bib-02` and `eq-18` publish `100 tCO2e`
 as a rounding precision. The official Equinix documents print
 `Due to rounding, some of the totals and breakouts may differ` but no
 `100`. The value is a precision note, not a printed number. Both rows stay
-`mismatch`; no published number is changed.
+`mismatch`; no published number is changed. The two owner options are at
+the end of this report.
 
-**Owner decisions: none.** No source contradicts a published value; the
-only open item is the `100` precision note above. The closest case is the
+**Owner decisions: one open item.** No source contradicts a published
+value; the only open item is the `100` precision note above. The closest case is the
 DESNZ total: its printed components sum to 0.14395,
 while the page and the site print 0.14396 (difference 0.00001). The page
 prints 0.14396, so the site matches the page; the difference is the
@@ -109,6 +110,23 @@ below confidence 0.5 were dropped. The text is in `.verify/text/ocr/`.
 Every OCR verdict keeps its `-ocr` suffix. The register evidence for
 `cellnex-2024` and `orange-urd-2025` is `ocr`, not `value`.
 
+## OCR repeatability and mutation
+
+A second pass used the same PDF pages, 300 DPI and confidence 0.5. The
+output is byte-identical to the first pass.
+
+| File | SHA-256 (both passes) | Numeric tokens | Result |
+|---|---|---:|---|
+| Orange 383 | `0e78d71e314721ed1c83c56faf8b4017c1415f25e826d90a3975ef9fc0230265` | 290 | identical |
+| Cellnex 185-187 | `525f4a6aceef759609ca60e8986a2992d150c265470017948992cd6c94d9621e` | 230 | identical |
+
+No digit changed between the two readings. No OCR row was downgraded.
+
+The mutation test changed `1,063,777` to `10,637,770` (ten times) in a
+local working copy of the OCR text. The checker returns `ok-ocr` for the
+original text and `mismatch-ocr` for the copy. The changed value is
+caught.
+
 ## Anchors restored — 5 rows
 
 The five rows that were `not-locatable` had no `anchor_line`; the checker
@@ -129,6 +147,36 @@ now name the printed line. Each result is `ok`.
 printed as `12.5`. Both mother rows, `cr-63` and `cr-64`, have a printed
 line and a page. The ratio is in `declared-arith.json` with tolerance
 0.05, half of the printed decimal. It is `ok`, not `derived, no source`.
+
+## Declared arithmetic audit
+
+I checked all 12 cases against the extracted text. Every cited source
+line is present after whitespace normalization, and every component is
+printed in that line. No case cites a line that is absent from the text.
+No case was removed. The five sums/conversions return exactly. The six
+roundings and the ratio do not return zero by nature; their differences
+stay inside the tolerance declared in the case.
+
+| Case | Kind | Source line | Difference |
+|---|---|---|---:|
+| tef-05 | sum | yes | 0.0 |
+| att-04 | sum | yes | 0.0 |
+| vz-06 | sum | yes | 0.0 |
+| vz-07 | sum | yes | 0.0 |
+| tim-06 | conversion | yes | 0.000 |
+| cx-01 | rounding | yes | -0.04, tolerance 0.5 |
+| cx-02 | rounding | yes | +0.13, tolerance 0.5 |
+| cr-82 | ratio | yes | +0.0094, tolerance 0.05 |
+| tim-03 | rounding | yes | -0.45, tolerance 0.5 |
+| tim-04 | rounding | yes | -0.37, tolerance 0.5 |
+| tim-05 | rounding | yes | -0.30, tolerance 0.5 |
+| tim-08 | rounding | yes | +0.227, tolerance 0.5 |
+
+`att-04` and the two Verizon lines wrap across physical lines in the PDF
+text; the logical source line is found after whitespace normalization.
+`tef-05` now uses the exact curly quote of the page. `cx-01` now uses the
+exact OCR numeric row. These are citation-text corrections, not new
+values, and they do not change a verdict.
 
 ## Cards that rest on OCR or arithmetic
 
@@ -156,6 +204,20 @@ The 28 value cards are the 6 value cards plus 22 ledger cards; `att-ghg-2025`
 is the accepted sum. The 12 declared cases are 5 sums/conversions, 6
 roundings (4 TIM plus `cx-01` and `cx-02`) and the `cr-82` ratio.
 
+## Equinix `100` — owner options
+
+The full 2025 report and the data summary contain no sentence that
+rounds a value to `100 tCO2e`. The only rounding sentence is
+`Due to rounding, some of the totals and breakouts may differ.` The
+methodology notes 10 and 11 explain the Scope 2 location-based and
+market-based methods; they do not declare a precision. There is no
+source phrase to turn into a declared rounding case.
+
+Owner options, not applied:
+
+1. Remove the `100 tCO2e` precision figure from `bib-02` and `eq-18`.
+2. Declare `100 tCO2e` as the card's own choice, with no source.
+
 ## Final table
 
 | Verdict | Rows |
@@ -166,7 +228,3 @@ roundings (4 TIM plus `cx-01` and `cx-02`) and the `cr-82` ratio.
 | not-locatable | 0 |
 | never-verified | 0 |
 | declared arithmetic cases | 12 |
-
-No published number was changed. The only number the source does not print
-is `100 tCO2e` in `bib-02` and `eq-18`; it stays `mismatch` and is the open
-finding at the top.

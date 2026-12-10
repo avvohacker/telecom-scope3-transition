@@ -93,3 +93,4 @@
 
 - `bib-02` and `eq-18` publish `100 tCO2e` as a precision; no official Equinix document prints `100`.
 - Both rows stay `mismatch`; no value is changed.
+- Owner options: remove the precision figure, or declare it as the card's choice with no source.

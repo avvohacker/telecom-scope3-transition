@@ -15,7 +15,7 @@
         {
           "value": 35060,
           "source": "Telefonica Annual Report 2023, PDF p. 114",
-          "line": "Investments\", which in 2023 amounted to 35,060 tCO2e."
+          "line": "Investments”, which in 2023 amounted to 35,060 tCO2e."
         }
       ],
       "note": "Page 113 prints the Scope 3 headline without Category 15; page 114 prints Category 15. The total including Category 15 is not printed as one line."
@@ -76,7 +76,7 @@
       "tolerance": 0.5,
       "unit": "tCO2e",
       "precision": "The page prints two decimals; the ledger publishes whole tonnes (round: 0).",
-      "precision_quote": "Total GHG emissions (market based) (tCO2eq) 1,099,324.23 456,936.04 319,086.58",
+      "precision_quote": "1,099,324.23 456,936.04 319,086.58",
       "precision_source": "Cellnex Integrated Annual Report 2024, p. 186; OCR page 186; row cx-01 sets source_value 456936.04 and round: 0",
       "tolerance_basis": "half of the last published unit: 0.5 tCO2e"
     },
