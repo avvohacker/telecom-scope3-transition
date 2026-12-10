@@ -10,6 +10,17 @@ Date: 2026-12-10. Tool: `tools/check_table_prose.py`. No value was changed by th
 | Diverges (table and prose, different values) | 0 |
 | Not comparable (reason given) | 234 |
 
+Taxonomy since the fifth pass (88e8a4f): the not-comparable count mixes two different things. 135 quantities occur only in a card table and have no prose counterpart to compare against (table only, no prose counterpart): the prose never repeats them, so there is nothing to check for coherence, and they are not a defect. 10 quantities have no unit word next to the printed value (unit unknown): that is a true limit of this scan, and each one is listed below with the full line that carries the value. The true not-comparable remainder is 89. Coincides + diverging + true not comparable + table only + unit unknown = 389, the compared total.
+
+| Taxonomy | Quantities |
+|---|---:|
+| Coincides | 155 |
+| Diverges | 0 |
+| Not comparable (true) | 89 |
+| Table only, no prose counterpart | 135 |
+| Unit unknown | 10 |
+| Total | 389 |
+
 A quantity with a row in `docs/numbers/verification-summary.md` uses that row as its reference; the row id and its summary status are named in every list. Coincidence between the corpus occurrences does not change the summary verdict: several coinciding quantities below are `not-verifiable` against their source.
 
 Normalisations applied before any comparison: thousands separators (commas, and spaces in the research table); kgCO2eq read as kgCO2e; MtCO2e and ktCO2e converted to tCO2e by the identities the corpus states; comparison at the coarser of the two printed precisions. Fiscal-year labels are never merged with calendar years. Anything needing a further transformation is listed as not comparable, with the reason.
@@ -137,10 +148,11 @@ Counted by cause, largest first. A quantity stays here when no declared mechanic
 | occurs only in tables (company card; no prose restatement) | 135 |
 | token quantity occurs only in prose (no table occurrence) | 32 |
 | table only, and no ledger row anchors it | 20 |
-| unit in header or sentence, token scan finds no joined occurrence | 16 |
+| unit unknown | 10 |
 | same quantity, different stated perimeter, vintage or derivation | 9 |
 | verification restatement with no prose occurrence in its chapter | 9 |
 | prose only, and no ledger row anchors it | 8 |
+| unit found next to the value, token scan still unjoined | 6 |
 | research cell and ledger row name different perimeters | 2 |
 | the 100 tCO2e figure is a rounding precision, not a measured quantity; | 1 |
 | the audit (docs/reports/research-source-audit.md) already records this | 1 |
@@ -310,37 +322,44 @@ None. Every labelled quantity that appears in both a table and prose agrees at i
 | 310 mtco2e | - | corpus/reference/verification.md:106; corpus/reference/verification.md:244 | corpus/reference/company-data-cards.md:302; corpus/reference/company-data-cards.md:32 |
 | 7.832 mtco2e | - | corpus/reference/company-data-cards.md:46; corpus/reference/company-data-cards.md:64 | corpus/reference/company-data-cards.md:224 |
 
+## Unit unknown quantities
+
+Each quantity below was searched in the surrounding corpus text for its unit word on the line that prints the value. No unit word stands next to the value, so the scan cannot join value and unit; nothing was inferred from the table around it. The full sentence or line that carries the value is printed verbatim beside each quantity.
+
+| Quantity | Ledger row(s) | Lines checked | Full line carrying the value |
+|---|---|---|---|
+| 0.07835 kgco2e per tonne-kilometre | s3-19 | no corpus line prints this value | ledger row(s) s3-19 (value in the ledger JSON, no corpus line) |
+| 0.15282 kgco2e per passenger-kilometre | s3-23 | no corpus line prints this value | ledger row(s) s3-23 (value in the ledger JSON, no corpus line) |
+| 1097573 tco2e | s3-01 | docs/research/operators-scope3-2025.md:7 | \| **Telenor** \| 2025 \| 1 097 573 [telenor-2025, p. 94] [telenor-2025, p. 95] \| 10 \| Spend‑based (categories 1–2), average‑data (category 3), supplier‑specific where available \| Categories 5, 9–14 deemed immaterial; category 8 not reported; boundary excludes financial activities \| |
+| 13161463 tco2e | vz-07 | corpus/reference/company-data-cards.md:232 | \| 2025 \| 11,999,234 \| 1,162,229 \| 3,335,994 \| 13,161,463 (D) \| 91.17% \| [VERIZON-2025, p. 1] \| |
+| 1706690.1409 tco2e | s3-05 | docs/research/operators-scope3-2025.md:11 | \| **Chunghwa** \| 2025 \| 1 787 620 (Tracenable; not printed in the source document; checked [chunghwa-2025, p. 30] [chunghwa-2025, p. 32]) / 1 706 690 (GHG portal) [chunghwa-2025, p. 30] [chunghwa-2025, p. 32] \| 13 \| Mix: supplier‑specific (cat 1–2), average‑data/EEIO (cat 3–5), reported data (cat 6–9) \| Categories 10–15 partially reported; upstream leased assets (cat 8) included; boundary covers consolidated group and subsidiaries \| |
+| 240827 tco2e | s3-03 | docs/research/operators-scope3-2025.md:10 | \| **Tele2** \| 2025 \| 240 827 [tele2-2025, p. 74] \| 9 \| Spend‑based (cat 1), supplier‑specific (cat 2), average‑data (cat 3–7) \| Remaining categories 8–15 assessed as not material and not reported (`not reported`); boundary aligned with GHG Protocol but materiality threshold applied \| |
+| 520.58 kgco2e per tonne | s3-11, s3-12 | no corpus line prints this value | ledger row(s) s3-11, s3-12 (value in the ledger JSON, no corpus line) |
+| 5392175 tco2e | s3-04 | no corpus line prints this value | ledger row(s) s3-04 (value in the ledger JSON, no corpus line) |
+| 579277 tco2e | s3-02 | docs/research/operators-scope3-2025.md:8 | \| **Telia** \| 2025 \| 579 277 [telia-ar-2025, p. 86] \| 12 \| Mix: supplier‑specific (cat 1–2), average‑data (cat 3–5), estimated (cat 6–7) \| Cat 8 not reported per annual report; divestment of TV & Media ops affects boundary; some categories restano vuote (`not reported`) \| |
+| 9.00687 kgco2e per tonne | s3-06, s3-07, s3-08 | no corpus line prints this value | ledger row(s) s3-06, s3-07, s3-08 (value in the ledger JSON, no corpus line) |
+
 ## Not comparable quantities
 
 | Quantity | Reason | Places |
 |---|---|---|
 | 0.03682 kgco2e per kwh [c3-01, cr-12, ef-07, vr-10] | occurs only in prose; no table occurrence to compare | corpus/04-emission-factors.md:56 (prose); corpus/07-cat3-fuel-energy-related.md:55 (prose); corpus/reference/verification.md:207 (prose) |
-| 0.07835 kgco2e per tonne-kilometre [s3-19] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
-| 0.15282 kgco2e per passenger-kilometre [s3-23] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
-| 0.16591 kgco2e per vehicle-kilometre [vr-09] | occurs only in tables; no prose occurrence to compare | corpus/reference/verification.md:52 (table) |
-| 0.5 mwh per site [cr-61] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
+| 0.5 mwh per site [cr-61] | unit found in the surrounding text (corpus/20-calculation-recipes.md:138); the token scan still finds no value-and-unit occurrence to compare | - |
 | 0.61101 kgco2e per litre [c3-03, cr-11, ef-08, vr-11] | occurs only in prose; no table occurrence to compare | corpus/04-emission-factors.md:56 (prose); corpus/07-cat3-fuel-energy-related.md:55 (prose); corpus/20-calculation-recipes.md:54 (prose); corpus/reference/verification.md:207 (prose) |
-| 1.9 mwh per site [cr-60] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
+| 1.9 mwh per site [cr-60] | unit found in the surrounding text (corpus/20-calculation-recipes.md:138); the token scan still finds no value-and-unit occurrence to compare | - |
 | 100 tco2e [bib-02, eq-18] | the 100 tCO2e figure is a rounding precision, not a measured quantity; the summary already records eq-18/bib-02 as mismatch | corpus/reference/bibliography.md:411 (prose); corpus/reference/company-data-cards.md:28 (prose); corpus/reference/company-data-cards.md:290 (prose); corpus/reference/company-data-cards.md:294 (prose); corpus/reference/company-data-cards.md:347 (prose) |
 | 10141734 tco2e [dt-01] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:110 (prose) |
 | 102 mwh [cr-83] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
-| 1097573 tco2e [s3-01] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
 | 11 mwh per site [cr-58] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
-| 113801 sites [cr-64] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
-| 1162229 tco2e [vz-06] | occurs only in tables; no prose occurrence to compare | corpus/reference/company-data-cards.md:232 (table) |
-| 11999234 tco2e [vz-05] | occurs only in tables; no prose occurrence to compare | corpus/reference/company-data-cards.md:232 (table) |
+| 113801 sites [cr-64] | unit found in the surrounding text (corpus/20-calculation-recipes.md:138); the token scan still finds no value-and-unit occurrence to compare | - |
 | 12.5 mwh [cr-82] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
-| 13161463 tco2e [vz-07] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
 | 1421442 mwh [cr-63] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
-| 1441900 tco2e [eq-12] | occurs only in tables; no prose occurrence to compare | corpus/reference/company-data-cards.md:287 (table) |
 | 1623917 tco2e [eq-15] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:294 (prose) |
-| 1706690.1409 tco2e [s3-05] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
 | 17830 tco2e [tef-06] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:150 (prose) |
 | 18189022 tco2e [vz-04] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:238 (prose) |
 | 1862225 tco2e [bt-02] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:184 (prose); corpus/reference/company-data-cards.md:329 (prose) |
 | 1888096 tco2e [eq-16] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:294 (prose) |
-| 2 mwh per site [cr-59] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
-| 2.075 kgco2e per litre [vr-06] | occurs only in tables; no prose occurrence to compare | corpus/reference/verification.md:202 (table) |
+| 2 mwh per site [cr-59] | unit found in the surrounding text (corpus/04-emission-factors.md:78); the token scan still finds no value-and-unit occurrence to compare | - |
 | 2005643 tco2e [tef-05] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:150 (prose) |
 | 2025399.85 tco2e [tim-01] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:202 (prose) |
 | 207907 tco2e [bt-05] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:184 (prose) |
@@ -348,28 +367,21 @@ None. Every labelled quantity that appears in both a table and prose agrees at i
 | 220544 tco2e [bt-06] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:184 (prose) |
 | 225138 tco2e [bt-03] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:184 (prose); corpus/reference/company-data-cards.md:329 (prose) |
 | 234018 tco2e [eq-14] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:294 (prose) |
-| 240827 tco2e [s3-03] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
 | 2691172 tco2e [bt-07] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:186 (prose) |
 | 2817939 tco2e [tef-07] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:150 (prose) |
-| 290 twh [vr-12] | occurs only in tables; no prose occurrence to compare | corpus/reference/verification.md:130 (table) |
 | 2947371 tco2e [tef-08] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:150 (prose) |
 | 297577.28 tco2e [cx-04] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:274 (prose); corpus/reference/company-data-cards.md:276 (prose) |
 | 30161 tco2e [eq-13] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:294 (prose) |
 | 3345937 tco2e [bt-09] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:186 (prose) |
 | 3426268 mwh [cr-69] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
 | 35060 tco2e [tef-04] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:150 (prose) |
-| 37590 towers [cr-67] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
+| 37590 towers [cr-67] | unit found in the surrounding text (corpus/20-calculation-recipes.md:138); the token scan still finds no value-and-unit occurrence to compare | - |
 | 3833903 mwh [cr-66] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
 | 414708.87 tco2e [cx-03] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:274 (prose) |
-| 520.58 kgco2e per tonne [s3-11, s3-12] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
-| 53.1 mwh per site [cr-62] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
-| 5392175 tco2e [s3-04] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
-| 579277 tco2e [s3-02] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
+| 53.1 mwh per site [cr-62] | unit found in the surrounding text (corpus/20-calculation-recipes.md:138); the token scan still finds no value-and-unit occurrence to compare | - |
 | 59111 tco2e [bt-01] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:182 (prose) |
-| 6.61 mtco2e [vod-01] | occurs only in tables; no prose occurrence to compare | corpus/reference/company-data-cards.md:122 (table); corpus/reference/company-data-cards.md:41 (table); corpus/reference/company-data-cards.md:59 (table) |
 | 654765 tco2e [bt-08] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:186 (prose) |
 | 7831938 tco2e [att-04] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:224 (prose) |
-| 9.00687 kgco2e per tonne [s3-06, s3-07, s3-08] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
 | 115 mtco2e | the verification restatement has no prose occurrence with this value and unit in the referenced chapter | - |
 | 310 mtco2e | the verification restatement has no prose occurrence with this value and unit in the referenced chapter | - |
 | 37% (percent, verification section 4.1) | the verification restatement has no prose occurrence with this value and unit in the referenced chapter | - |
@@ -380,143 +392,15 @@ None. Every labelled quantity that appears in both a table and prose agrees at i
 | 33% (percent, verification section 4.1) | the verification restatement has no prose occurrence with this value and unit in the referenced chapter | - |
 | 45% (percent, verification section 4.1) | the verification restatement has no prose occurrence with this value and unit in the referenced chapter | - |
 | 7% (percent, verification section 4.1) | the verification restatement has no prose occurrence with this value and unit in the referenced chapter | - |
-| AT&T, 2023, Scope 1+2 (market) | occurs only in tables; table value(s) 4228354 have no ledger row | corpus/reference/company-data-cards.md:212 (table-three-year); corpus/reference/company-data-cards.md:212 (table-three-year, inventory) |
-| AT&T, 2023, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:212 (table-three-year); corpus/reference/company-data-cards.md:212 (table-three-year, inventory) |
-| AT&T, 2023, Total | occurs only in tables; table value(s) 15233085 have no ledger row | corpus/reference/company-data-cards.md:212 (table-three-year); corpus/reference/company-data-cards.md:212 (table-three-year, inventory) |
-| AT&T, 2024, Scope 1+2 (market) | occurs only in tables; table value(s) 4148777 have no ledger row | corpus/reference/company-data-cards.md:213 (table-three-year); corpus/reference/company-data-cards.md:213 (table-three-year, inventory) |
-| AT&T, 2024, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:213 (table-three-year); corpus/reference/company-data-cards.md:213 (table-three-year, inventory) |
-| AT&T, 2024, Total | occurs only in tables; table value(s) 12689148 have no ledger row | corpus/reference/company-data-cards.md:213 (table-three-year); corpus/reference/company-data-cards.md:213 (table-three-year, inventory) |
-| AT&T, 2025, Scope 1+2 | occurs only in tables | corpus/reference/company-data-cards.md:46 (table-summary); corpus/reference/company-data-cards.md:46 (table-summary, inventory) |
-| AT&T, 2025, Scope 1+2 (market) | occurs only in tables; table value(s) 3834951 have no ledger row | corpus/reference/company-data-cards.md:214 (table-three-year); corpus/reference/company-data-cards.md:214 (table-three-year, inventory) |
 | AT&T, 2025, Scope 3 | the occurrences carry different tags (inventory, sum of category lines); the card prose states the perimeter, vintage or derivation difference, so the values are not the same quantity | corpus/reference/company-data-cards.md:214 (table-three-year, inventory); corpus/reference/company-data-cards.md:224 (prose, inventory); corpus/reference/company-data-cards.md:224 (prose, sum of category lines); corpus/reference/company-data-cards.md:313 (table-gsma, inventory); corpus/reference/company-data-cards.md:46 (table-summary, inventory); corpus/reference/company-data-cards.md:64 (table-target, inventory) |
-| AT&T, 2025, Total | occurs only in tables; table value(s) 11666888 have no ledger row | corpus/reference/company-data-cards.md:214 (table-three-year); corpus/reference/company-data-cards.md:214 (table-three-year, inventory) |
-| BT Group, FY23, Scope 1+2 (location) | occurs only in tables; table value(s) 681719 have no ledger row | corpus/reference/company-data-cards.md:174 (table-three-year); corpus/reference/company-data-cards.md:174 (table-three-year, inventory) |
-| BT Group, FY23, Scope 3 | occurs only in tables; table value(s) 3360519 have no ledger row | corpus/reference/company-data-cards.md:174 (table-three-year); corpus/reference/company-data-cards.md:174 (table-three-year, inventory) |
-| BT Group, FY23, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:174 (table-three-year); corpus/reference/company-data-cards.md:174 (table-three-year, inventory) |
-| BT Group, FY23, Total | occurs only in tables; table value(s) 4042238 have no ledger row | corpus/reference/company-data-cards.md:174 (table-three-year); corpus/reference/company-data-cards.md:174 (table-three-year, inventory) |
-| BT Group, FY24, Scope 1+2 (location) | occurs only in tables; table value(s) 680353 have no ledger row | corpus/reference/company-data-cards.md:175 (table-three-year); corpus/reference/company-data-cards.md:175 (table-three-year, inventory) |
-| BT Group, FY24, Scope 3 | occurs only in tables; table value(s) 3132656 have no ledger row | corpus/reference/company-data-cards.md:175 (table-three-year); corpus/reference/company-data-cards.md:175 (table-three-year, inventory) |
-| BT Group, FY24, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:175 (table-three-year); corpus/reference/company-data-cards.md:175 (table-three-year, inventory) |
-| BT Group, FY24, Total | occurs only in tables; table value(s) 3813009 have no ledger row | corpus/reference/company-data-cards.md:175 (table-three-year); corpus/reference/company-data-cards.md:175 (table-three-year, inventory) |
-| BT Group, FY25, Scope 1+2 | occurs only in tables | corpus/reference/company-data-cards.md:44 (table-summary); corpus/reference/company-data-cards.md:44 (table-summary, inventory) |
 | BT Group, FY25, Scope 1+2 (location) | the occurrences carry different tags (BT-AR-2026 restatement, inventory); the card prose states the perimeter, vintage or derivation difference, so the values are not the same quantity | corpus/reference/company-data-cards.md:176 (table-three-year, inventory); corpus/reference/company-data-cards.md:186 (prose, BT-AR-2026 restatement) |
 | BT Group, FY25, Scope 3 | the occurrences carry different tags (BT-AR-2026 restatement, inventory); the card prose states the perimeter, vintage or derivation difference, so the values are not the same quantity | corpus/reference/company-data-cards.md:176 (table-three-year, inventory); corpus/reference/company-data-cards.md:186 (prose, BT-AR-2026 restatement); corpus/reference/company-data-cards.md:311 (table-gsma, inventory); corpus/reference/company-data-cards.md:44 (table-summary, inventory); corpus/reference/company-data-cards.md:62 (table-target, inventory) |
 | BT Group, FY25, Total | the occurrences carry different tags (BT-AR-2026 restatement, inventory); the card prose states the perimeter, vintage or derivation difference, so the values are not the same quantity | corpus/reference/company-data-cards.md:176 (table-three-year, inventory); corpus/reference/company-data-cards.md:186 (prose, BT-AR-2026 restatement) |
-| Cellnex, 2023, Scope 1+2 (market) | occurs only in tables; table value(s) 42227 have no ledger row | corpus/reference/company-data-cards.md:266 (table-three-year); corpus/reference/company-data-cards.md:266 (table-three-year, inventory) |
-| Cellnex, 2023, Scope 2 location | occurs only in tables | corpus/reference/company-data-cards.md:266 (table-three-year); corpus/reference/company-data-cards.md:266 (table-three-year, inventory) |
-| Cellnex, 2023, Scope 3 | occurs only in tables; table value(s) 414709 have no ledger row | corpus/reference/company-data-cards.md:266 (table-three-year); corpus/reference/company-data-cards.md:266 (table-three-year, inventory) |
-| Cellnex, 2023, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:266 (table-three-year); corpus/reference/company-data-cards.md:266 (table-three-year, inventory) |
-| Cellnex, 2023, Total | occurs only in tables | corpus/reference/company-data-cards.md:266 (table-three-year); corpus/reference/company-data-cards.md:266 (table-three-year, inventory) |
-| Cellnex, 2024, Scope 1+2 (market) | occurs only in tables; table value(s) 20541 have no ledger row | corpus/reference/company-data-cards.md:267 (table-three-year); corpus/reference/company-data-cards.md:267 (table-three-year, inventory) |
-| Cellnex, 2024, Scope 2 location | occurs only in tables | corpus/reference/company-data-cards.md:267 (table-three-year); corpus/reference/company-data-cards.md:267 (table-three-year, inventory) |
-| Cellnex, 2024, Scope 3 | occurs only in tables | corpus/reference/company-data-cards.md:267 (table-three-year); corpus/reference/company-data-cards.md:267 (table-three-year, inventory) |
-| Cellnex, 2024, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:267 (table-three-year); corpus/reference/company-data-cards.md:267 (table-three-year, inventory) |
-| Cellnex, 2024, Total | occurs only in tables | corpus/reference/company-data-cards.md:267 (table-three-year); corpus/reference/company-data-cards.md:267 (table-three-year, inventory) |
-| Cellnex, 2025, Scope 1+2 | occurs only in tables | corpus/reference/company-data-cards.md:49 (table-summary); corpus/reference/company-data-cards.md:49 (table-summary, inventory) |
-| Cellnex, 2025, Scope 1+2 (market) | occurs only in tables; table value(s) 5165 have no ledger row | corpus/reference/company-data-cards.md:268 (table-three-year); corpus/reference/company-data-cards.md:268 (table-three-year, inventory) |
-| Cellnex, 2025, Scope 3 | occurs only in tables; table value(s) 603073 have no ledger row | corpus/reference/company-data-cards.md:268 (table-three-year); corpus/reference/company-data-cards.md:268 (table-three-year, inventory); corpus/reference/company-data-cards.md:316 (table-gsma); corpus/reference/company-data-cards.md:316 (table-gsma, inventory); corpus/reference/company-data-cards.md:49 (table-summary); corpus/reference/company-data-cards.md:49 (table-summary, inventory); corpus/reference/company-data-cards.md:67 (table-target); corpus/reference/company-data-cards.md:67 (table-target, inventory) |
-| Cellnex, 2025, Total | occurs only in tables; table value(s) 608238 have no ledger row | corpus/reference/company-data-cards.md:268 (table-three-year); corpus/reference/company-data-cards.md:268 (table-three-year, inventory) |
-| Deutsche Telekom, 2023, Scope 1+2 (market) | occurs only in tables; table value(s) 257559 have no ledger row | corpus/reference/company-data-cards.md:102 (table-three-year); corpus/reference/company-data-cards.md:102 (table-three-year, inventory) |
-| Deutsche Telekom, 2023, Scope 2 location | occurs only in tables | corpus/reference/company-data-cards.md:102 (table-three-year); corpus/reference/company-data-cards.md:102 (table-three-year, inventory) |
-| Deutsche Telekom, 2023, Scope 3 | occurs only in tables; table value(s) 10360124 have no ledger row | corpus/reference/company-data-cards.md:102 (table-three-year); corpus/reference/company-data-cards.md:102 (table-three-year, inventory) |
-| Deutsche Telekom, 2023, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:102 (table-three-year); corpus/reference/company-data-cards.md:102 (table-three-year, inventory) |
-| Deutsche Telekom, 2023, Total | occurs only in tables; table value(s) 10617683 have no ledger row | corpus/reference/company-data-cards.md:102 (table-three-year); corpus/reference/company-data-cards.md:102 (table-three-year, inventory) |
-| Deutsche Telekom, 2024, Scope 1+2 (market) | occurs only in tables; table value(s) 252568 have no ledger row | corpus/reference/company-data-cards.md:103 (table-three-year); corpus/reference/company-data-cards.md:103 (table-three-year, inventory) |
-| Deutsche Telekom, 2024, Scope 2 location | occurs only in tables | corpus/reference/company-data-cards.md:103 (table-three-year); corpus/reference/company-data-cards.md:103 (table-three-year, inventory) |
-| Deutsche Telekom, 2024, Scope 3 | occurs only in tables | corpus/reference/company-data-cards.md:103 (table-three-year); corpus/reference/company-data-cards.md:103 (table-three-year, inventory) |
-| Deutsche Telekom, 2024, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:103 (table-three-year); corpus/reference/company-data-cards.md:103 (table-three-year, inventory) |
-| Deutsche Telekom, 2024, Total | occurs only in tables; table value(s) 9986103 have no ledger row | corpus/reference/company-data-cards.md:103 (table-three-year); corpus/reference/company-data-cards.md:103 (table-three-year, inventory) |
-| Deutsche Telekom, 2025, Scope 1+2 | occurs only in tables | corpus/reference/company-data-cards.md:40 (table-summary); corpus/reference/company-data-cards.md:40 (table-summary, inventory) |
-| Deutsche Telekom, 2025, Scope 1+2 (market) | occurs only in tables; table value(s) 240165 have no ledger row | corpus/reference/company-data-cards.md:104 (table-three-year); corpus/reference/company-data-cards.md:104 (table-three-year, inventory) |
-| Deutsche Telekom, 2025, Scope 2 location | occurs only in tables | corpus/reference/company-data-cards.md:104 (table-three-year); corpus/reference/company-data-cards.md:104 (table-three-year, inventory) |
-| Deutsche Telekom, 2025, Scope 3 | occurs only in tables; table value(s) 8507234 have no ledger row | corpus/reference/company-data-cards.md:104 (table-three-year); corpus/reference/company-data-cards.md:104 (table-three-year, inventory); corpus/reference/company-data-cards.md:307 (table-gsma); corpus/reference/company-data-cards.md:307 (table-gsma, inventory); corpus/reference/company-data-cards.md:40 (table-summary); corpus/reference/company-data-cards.md:40 (table-summary, inventory); corpus/reference/company-data-cards.md:58 (table-target); corpus/reference/company-data-cards.md:58 (table-target, inventory) |
-| Deutsche Telekom, 2025, Total | occurs only in tables; table value(s) 8747399 have no ledger row | corpus/reference/company-data-cards.md:104 (table-three-year); corpus/reference/company-data-cards.md:104 (table-three-year, inventory) |
-| Equinix, 2023, Scope 1+2 (market) | occurs only in tables | corpus/reference/company-data-cards.md:286 (table-three-year); corpus/reference/company-data-cards.md:286 (table-three-year, inventory) |
-| Equinix, 2023, Scope 3 | occurs only in tables; table value(s) 1234100 have no ledger row | corpus/reference/company-data-cards.md:286 (table-three-year); corpus/reference/company-data-cards.md:286 (table-three-year, inventory) |
-| Equinix, 2023, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:286 (table-three-year); corpus/reference/company-data-cards.md:286 (table-three-year, inventory) |
-| Equinix, 2023, Total | occurs only in tables; table value(s) 1508100 have no ledger row | corpus/reference/company-data-cards.md:286 (table-three-year); corpus/reference/company-data-cards.md:286 (table-three-year, inventory) |
-| Equinix, 2024, Scope 1+2 (market) | occurs only in tables | corpus/reference/company-data-cards.md:287 (table-three-year); corpus/reference/company-data-cards.md:287 (table-three-year, inventory) |
-| Equinix, 2024, Scope 3 | occurs only in tables | corpus/reference/company-data-cards.md:287 (table-three-year); corpus/reference/company-data-cards.md:287 (table-three-year, inventory) |
-| Equinix, 2024, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:287 (table-three-year); corpus/reference/company-data-cards.md:287 (table-three-year, inventory) |
-| Equinix, 2024, Total | occurs only in tables | corpus/reference/company-data-cards.md:287 (table-three-year); corpus/reference/company-data-cards.md:287 (table-three-year, inventory) |
-| Equinix, 2025, Scope 1+2 | occurs only in tables | corpus/reference/company-data-cards.md:50 (table-summary); corpus/reference/company-data-cards.md:50 (table-summary, inventory) |
-| Equinix, 2025, Scope 1+2 (market) | occurs only in tables | corpus/reference/company-data-cards.md:288 (table-three-year); corpus/reference/company-data-cards.md:288 (table-three-year, inventory) |
 | Equinix, 2025, Scope 3 | the occurrences carry different tags (inventory, inventory (report, tonne precision)); the card prose states the perimeter, vintage or derivation difference, so the values are not the same quantity | corpus/reference/company-data-cards.md:288 (table-three-year, inventory); corpus/reference/company-data-cards.md:294 (prose, inventory (report, tonne precision)); corpus/reference/company-data-cards.md:317 (table-gsma, inventory); corpus/reference/company-data-cards.md:50 (table-summary, inventory); corpus/reference/company-data-cards.md:68 (table-target, inventory) |
 | Equinix, 2025, Total | the occurrences carry different tags (inventory, inventory (report, tonne precision)); the card prose states the perimeter, vintage or derivation difference, so the values are not the same quantity | corpus/reference/company-data-cards.md:288 (table-three-year, inventory); corpus/reference/company-data-cards.md:294 (prose, inventory (report, tonne precision)) |
-| Orange, 2023, Scope 1+2 (market) | occurs only in tables; table value(s) 981036 have no ledger row | corpus/reference/company-data-cards.md:156 (table-three-year); corpus/reference/company-data-cards.md:156 (table-three-year, inventory) |
-| Orange, 2023, Scope 3 | occurs only in tables; table value(s) 4742048 have no ledger row | corpus/reference/company-data-cards.md:156 (table-three-year); corpus/reference/company-data-cards.md:156 (table-three-year, inventory) |
-| Orange, 2023, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:156 (table-three-year); corpus/reference/company-data-cards.md:156 (table-three-year, inventory) |
-| Orange, 2023, Total | occurs only in tables; table value(s) 5723084 have no ledger row | corpus/reference/company-data-cards.md:156 (table-three-year); corpus/reference/company-data-cards.md:156 (table-three-year, inventory) |
-| Orange, 2024, Scope 1+2 (market) | occurs only in tables; table value(s) 1030064 have no ledger row | corpus/reference/company-data-cards.md:157 (table-three-year); corpus/reference/company-data-cards.md:157 (table-three-year, inventory) |
-| Orange, 2024, Scope 3 | occurs only in tables; table value(s) 4330724 have no ledger row | corpus/reference/company-data-cards.md:157 (table-three-year); corpus/reference/company-data-cards.md:157 (table-three-year, inventory) |
-| Orange, 2024, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:157 (table-three-year); corpus/reference/company-data-cards.md:157 (table-three-year, inventory) |
-| Orange, 2024, Total | occurs only in tables; table value(s) 5360789 have no ledger row | corpus/reference/company-data-cards.md:157 (table-three-year); corpus/reference/company-data-cards.md:157 (table-three-year, inventory) |
-| Orange, 2025, Scope 1+2 | occurs only in tables | corpus/reference/company-data-cards.md:43 (table-summary); corpus/reference/company-data-cards.md:43 (table-summary, inventory) |
-| Orange, 2025, Scope 1+2 (market) | occurs only in tables; table value(s) 851608 have no ledger row | corpus/reference/company-data-cards.md:158 (table-three-year); corpus/reference/company-data-cards.md:158 (table-three-year, inventory) |
-| Orange, 2025, Scope 3 | occurs only in tables; table value(s) 4054932 have no ledger row | corpus/reference/company-data-cards.md:158 (table-three-year); corpus/reference/company-data-cards.md:158 (table-three-year, inventory); corpus/reference/company-data-cards.md:310 (table-gsma); corpus/reference/company-data-cards.md:310 (table-gsma, inventory); corpus/reference/company-data-cards.md:43 (table-summary); corpus/reference/company-data-cards.md:43 (table-summary, inventory); corpus/reference/company-data-cards.md:61 (table-target); corpus/reference/company-data-cards.md:61 (table-target, inventory) |
-| Orange, 2025, Total | occurs only in tables; table value(s) 4906540 have no ledger row | corpus/reference/company-data-cards.md:158 (table-three-year); corpus/reference/company-data-cards.md:158 (table-three-year, inventory) |
-| T-Mobile US, 2023, Scope 1+2 (market) | occurs only in tables; table value(s) 289364 have no ledger row | corpus/reference/company-data-cards.md:248 (table-three-year); corpus/reference/company-data-cards.md:248 (table-three-year, inventory) |
-| T-Mobile US, 2023, Scope 3 | occurs only in tables; table value(s) 5747794 have no ledger row | corpus/reference/company-data-cards.md:248 (table-three-year); corpus/reference/company-data-cards.md:248 (table-three-year, inventory) |
-| T-Mobile US, 2023, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:248 (table-three-year); corpus/reference/company-data-cards.md:248 (table-three-year, inventory) |
-| T-Mobile US, 2023, Total | occurs only in tables | corpus/reference/company-data-cards.md:248 (table-three-year); corpus/reference/company-data-cards.md:248 (table-three-year, inventory) |
-| T-Mobile US, 2024, Scope 1+2 (market) | occurs only in tables; table value(s) 251298 have no ledger row | corpus/reference/company-data-cards.md:249 (table-three-year); corpus/reference/company-data-cards.md:249 (table-three-year, inventory) |
-| T-Mobile US, 2024, Scope 3 | occurs only in tables; table value(s) 5073675 have no ledger row | corpus/reference/company-data-cards.md:249 (table-three-year); corpus/reference/company-data-cards.md:249 (table-three-year, inventory) |
-| T-Mobile US, 2024, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:249 (table-three-year); corpus/reference/company-data-cards.md:249 (table-three-year, inventory) |
-| T-Mobile US, 2024, Total | occurs only in tables; table value(s) 5324973 have no ledger row | corpus/reference/company-data-cards.md:249 (table-three-year); corpus/reference/company-data-cards.md:249 (table-three-year, inventory) |
-| T-Mobile US, 2025, Scope 1+2 | occurs only in tables | corpus/reference/company-data-cards.md:48 (table-summary); corpus/reference/company-data-cards.md:48 (table-summary, inventory) |
-| T-Mobile US, 2025, Scope 1+2 (market) | occurs only in tables; table value(s) 94243 have no ledger row | corpus/reference/company-data-cards.md:250 (table-three-year); corpus/reference/company-data-cards.md:250 (table-three-year, inventory) |
-| T-Mobile US, 2025, Scope 2 location | occurs only in tables | corpus/reference/company-data-cards.md:250 (table-three-year); corpus/reference/company-data-cards.md:250 (table-three-year, inventory) |
-| T-Mobile US, 2025, Scope 3 | occurs only in tables; table value(s) 4991221 have no ledger row | corpus/reference/company-data-cards.md:250 (table-three-year); corpus/reference/company-data-cards.md:250 (table-three-year, inventory); corpus/reference/company-data-cards.md:315 (table-gsma); corpus/reference/company-data-cards.md:315 (table-gsma, inventory); corpus/reference/company-data-cards.md:48 (table-summary); corpus/reference/company-data-cards.md:48 (table-summary, inventory); corpus/reference/company-data-cards.md:66 (table-target); corpus/reference/company-data-cards.md:66 (table-target, inventory) |
-| T-Mobile US, 2025, Total | occurs only in tables; table value(s) 5085464 have no ledger row | corpus/reference/company-data-cards.md:250 (table-three-year); corpus/reference/company-data-cards.md:250 (table-three-year, inventory) |
-| TIM, 2023, Scope 1+2 (market) | occurs only in tables; table value(s) 336687 have no ledger row | corpus/reference/company-data-cards.md:194 (table-three-year); corpus/reference/company-data-cards.md:194 (table-three-year, inventory) |
-| TIM, 2023, Scope 3 | occurs only in tables; table value(s) 1928756 have no ledger row | corpus/reference/company-data-cards.md:194 (table-three-year); corpus/reference/company-data-cards.md:194 (table-three-year, inventory) |
-| TIM, 2023, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:194 (table-three-year); corpus/reference/company-data-cards.md:194 (table-three-year, inventory) |
-| TIM, 2023, Total | occurs only in tables; table value(s) 2265443 have no ledger row | corpus/reference/company-data-cards.md:194 (table-three-year); corpus/reference/company-data-cards.md:194 (table-three-year, inventory) |
-| TIM, 2024, Scope 1+2 (market) | occurs only in tables; table value(s) 152944 have no ledger row | corpus/reference/company-data-cards.md:195 (table-three-year); corpus/reference/company-data-cards.md:195 (table-three-year, inventory) |
-| TIM, 2024, Scope 3 | occurs only in tables; table value(s) 2170925 have no ledger row | corpus/reference/company-data-cards.md:195 (table-three-year); corpus/reference/company-data-cards.md:195 (table-three-year, inventory) |
-| TIM, 2024, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:195 (table-three-year); corpus/reference/company-data-cards.md:195 (table-three-year, inventory) |
-| TIM, 2024, Total | occurs only in tables; table value(s) 2323869 have no ledger row | corpus/reference/company-data-cards.md:195 (table-three-year); corpus/reference/company-data-cards.md:195 (table-three-year, inventory) |
-| TIM, 2025, Scope 1+2 | occurs only in tables | corpus/reference/company-data-cards.md:45 (table-summary); corpus/reference/company-data-cards.md:45 (table-summary, inventory) |
-| TIM, 2025, Scope 1+2 (market) | occurs only in tables | corpus/reference/company-data-cards.md:196 (table-three-year); corpus/reference/company-data-cards.md:196 (table-three-year, inventory) |
 | TIM, 2025, Scope 3 | the occurrences carry different tags (inventory, plan); the card prose states the perimeter, vintage or derivation difference, so the values are not the same quantity | corpus/reference/company-data-cards.md:196 (table-three-year, inventory); corpus/reference/company-data-cards.md:312 (table-gsma, inventory); corpus/reference/company-data-cards.md:45 (table-summary, inventory); corpus/reference/company-data-cards.md:63 (table-target, plan) |
 | TIM, 2025, Total | the occurrences carry different tags (inventory, plan); the card prose states the perimeter, vintage or derivation difference, so the values are not the same quantity | corpus/reference/company-data-cards.md:196 (table-three-year, inventory); corpus/reference/company-data-cards.md:63 (table-target, plan) |
-| Telefónica, 2023, Scope 1+2 (market) | occurs only in tables; table value(s) 337119 have no ledger row | corpus/reference/company-data-cards.md:138 (table-three-year); corpus/reference/company-data-cards.md:138 (table-three-year, inventory) |
-| Telefónica, 2023, Scope 2 location | occurs only in tables | corpus/reference/company-data-cards.md:138 (table-three-year); corpus/reference/company-data-cards.md:138 (table-three-year, inventory) |
-| Telefónica, 2023, Scope 3 | occurs only in tables; table value(s) 1970583 have no ledger row | corpus/reference/company-data-cards.md:138 (table-three-year); corpus/reference/company-data-cards.md:138 (table-three-year, inventory) |
-| Telefónica, 2023, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:138 (table-three-year); corpus/reference/company-data-cards.md:138 (table-three-year, inventory) |
-| Telefónica, 2023, Total | occurs only in tables; table value(s) 2307702 have no ledger row | corpus/reference/company-data-cards.md:138 (table-three-year); corpus/reference/company-data-cards.md:138 (table-three-year, inventory) |
-| Telefónica, 2024, Scope 1+2 (market) | occurs only in tables; table value(s) 150500 have no ledger row | corpus/reference/company-data-cards.md:139 (table-three-year); corpus/reference/company-data-cards.md:139 (table-three-year, inventory) |
-| Telefónica, 2024, Scope 2 location | occurs only in tables | corpus/reference/company-data-cards.md:139 (table-three-year); corpus/reference/company-data-cards.md:139 (table-three-year, inventory) |
-| Telefónica, 2024, Scope 3 | occurs only in tables; table value(s) 2775774 have no ledger row | corpus/reference/company-data-cards.md:139 (table-three-year); corpus/reference/company-data-cards.md:139 (table-three-year, inventory) |
-| Telefónica, 2024, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:139 (table-three-year); corpus/reference/company-data-cards.md:139 (table-three-year, inventory) |
-| Telefónica, 2024, Total | occurs only in tables; table value(s) 2926275 have no ledger row | corpus/reference/company-data-cards.md:139 (table-three-year); corpus/reference/company-data-cards.md:139 (table-three-year, inventory) |
-| Telefónica, 2025, Scope 1+2 | occurs only in tables | corpus/reference/company-data-cards.md:42 (table-summary); corpus/reference/company-data-cards.md:42 (table-summary, inventory) |
-| Telefónica, 2025, Scope 1+2 (market) | occurs only in tables; table value(s) 129432 have no ledger row | corpus/reference/company-data-cards.md:140 (table-three-year); corpus/reference/company-data-cards.md:140 (table-three-year, inventory) |
-| Telefónica, 2025, Scope 2 location | occurs only in tables | corpus/reference/company-data-cards.md:140 (table-three-year); corpus/reference/company-data-cards.md:140 (table-three-year, inventory) |
 | Telefónica, 2025, Scope 3 | the occurrences carry different tags (including categories 5, 12 and 14, inventory); the card prose states the perimeter, vintage or derivation difference, so the values are not the same quantity | corpus/reference/company-data-cards.md:140 (table-three-year, inventory); corpus/reference/company-data-cards.md:150 (prose, including categories 5, 12 and 14); corpus/reference/company-data-cards.md:309 (table-gsma, inventory); corpus/reference/company-data-cards.md:42 (table-summary, inventory); corpus/reference/company-data-cards.md:60 (table-target, inventory) |
-| Telefónica, 2025, Total | occurs only in tables; table value(s) 2929541 have no ledger row | corpus/reference/company-data-cards.md:140 (table-three-year); corpus/reference/company-data-cards.md:140 (table-three-year, inventory) |
-| Verizon, 2023, Scope 3 | occurs only in tables; table value(s) 15124184 have no ledger row | corpus/reference/company-data-cards.md:230 (table-three-year); corpus/reference/company-data-cards.md:230 (table-three-year, inventory) |
-| Verizon, 2023, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:230 (table-three-year); corpus/reference/company-data-cards.md:230 (table-three-year, inventory) |
-| Verizon, 2023, Total | occurs only in tables; table value(s) 17589032 have no ledger row | corpus/reference/company-data-cards.md:230 (table-three-year); corpus/reference/company-data-cards.md:230 (table-three-year, inventory) |
-| Verizon, 2024, Scope 1+2 (market) | occurs only in tables; table value(s) 1724394 have no ledger row | corpus/reference/company-data-cards.md:231 (table-three-year); corpus/reference/company-data-cards.md:231 (table-three-year, inventory) |
-| Verizon, 2024, Scope 3 | occurs only in tables; table value(s) 13743238 have no ledger row | corpus/reference/company-data-cards.md:231 (table-three-year); corpus/reference/company-data-cards.md:231 (table-three-year, inventory) |
-| Verizon, 2024, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:231 (table-three-year); corpus/reference/company-data-cards.md:231 (table-three-year, inventory) |
-| Verizon, 2024, Total | occurs only in tables; table value(s) 15467632 have no ledger row | corpus/reference/company-data-cards.md:231 (table-three-year); corpus/reference/company-data-cards.md:231 (table-three-year, inventory) |
-| Verizon, 2025, Scope 1+2 | occurs only in tables | corpus/reference/company-data-cards.md:47 (table-summary); corpus/reference/company-data-cards.md:47 (table-summary, inventory) |
-| Verizon, 2025, Scope 3 | occurs only in tables | corpus/reference/company-data-cards.md:232 (table-three-year); corpus/reference/company-data-cards.md:232 (table-three-year, inventory); corpus/reference/company-data-cards.md:314 (table-gsma); corpus/reference/company-data-cards.md:314 (table-gsma, inventory); corpus/reference/company-data-cards.md:47 (table-summary); corpus/reference/company-data-cards.md:47 (table-summary, inventory); corpus/reference/company-data-cards.md:65 (table-target); corpus/reference/company-data-cards.md:65 (table-target, inventory) |
-| Verizon, 2025, Total | occurs only in tables | corpus/reference/company-data-cards.md:232 (table-three-year); corpus/reference/company-data-cards.md:232 (table-three-year, inventory) |
-| Vodafone, FY23, Scope 1+2 (market) | occurs only in tables; table value(s) 920000.00 have no ledger row | corpus/reference/company-data-cards.md:120 (table-three-year); corpus/reference/company-data-cards.md:120 (table-three-year, inventory) |
-| Vodafone, FY23, Scope 3 | occurs only in tables; table value(s) 8210000.00 have no ledger row | corpus/reference/company-data-cards.md:120 (table-three-year); corpus/reference/company-data-cards.md:120 (table-three-year, inventory) |
-| Vodafone, FY23, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:120 (table-three-year); corpus/reference/company-data-cards.md:120 (table-three-year, inventory) |
-| Vodafone, FY23, Total | occurs only in tables; table value(s) 9130000.00 have no ledger row | corpus/reference/company-data-cards.md:120 (table-three-year); corpus/reference/company-data-cards.md:120 (table-three-year, inventory) |
-| Vodafone, FY24, Scope 1+2 (market) | occurs only in tables; table value(s) 690000.00 have no ledger row | corpus/reference/company-data-cards.md:121 (table-three-year); corpus/reference/company-data-cards.md:121 (table-three-year, inventory) |
-| Vodafone, FY24, Scope 3 | occurs only in tables; table value(s) 7170000.00 have no ledger row | corpus/reference/company-data-cards.md:121 (table-three-year); corpus/reference/company-data-cards.md:121 (table-three-year, inventory) |
-| Vodafone, FY24, Scope 3 share | occurs only in tables | corpus/reference/company-data-cards.md:121 (table-three-year); corpus/reference/company-data-cards.md:121 (table-three-year, inventory) |
-| Vodafone, FY24, Total | occurs only in tables; table value(s) 7860000.00 have no ledger row | corpus/reference/company-data-cards.md:121 (table-three-year); corpus/reference/company-data-cards.md:121 (table-three-year, inventory) |
-| Vodafone, FY25, Scope 1+2 | occurs only in tables | corpus/reference/company-data-cards.md:41 (table-summary); corpus/reference/company-data-cards.md:41 (table-summary, inventory) |
-| Vodafone, FY25, Scope 1+2 (market) | occurs only in tables; table value(s) 270000.00 have no ledger row | corpus/reference/company-data-cards.md:122 (table-three-year); corpus/reference/company-data-cards.md:122 (table-three-year, inventory) |
-| Vodafone, FY25, Scope 3 | occurs only in tables; table value(s) 6610000.00 have no ledger row | corpus/reference/company-data-cards.md:122 (table-three-year); corpus/reference/company-data-cards.md:122 (table-three-year, inventory); corpus/reference/company-data-cards.md:308 (table-gsma); corpus/reference/company-data-cards.md:308 (table-gsma, inventory); corpus/reference/company-data-cards.md:41 (table-summary); corpus/reference/company-data-cards.md:41 (table-summary, inventory); corpus/reference/company-data-cards.md:59 (table-target); corpus/reference/company-data-cards.md:59 (table-target, inventory) |
-| Vodafone, FY25, Total | occurs only in tables; table value(s) 6880000.00 have no ledger row | corpus/reference/company-data-cards.md:122 (table-three-year); corpus/reference/company-data-cards.md:122 (table-three-year, inventory) |
 | KDDI Scope 3 total 5 060 794 (s3-04) [s3-04] | the cell prints a consolidated total (and a group total the audit already records as not printed in the source); ledger row s3-04 is the non-consolidated total, so the perimeter labels differ | docs/research/operators-scope3-2025.md:9 |
 | KDDI Scope 3 total 10 370 447 (s3-04) [s3-04] | the cell prints a consolidated total (and a group total the audit already records as not printed in the source); ledger row s3-04 is the non-consolidated total, so the perimeter labels differ | docs/research/operators-scope3-2025.md:9 |
 | Chunghwa Scope 3 total 1 787 620 (s3-05) [s3-05] | the audit (docs/reports/research-source-audit.md) already records this total as not printed in the source document; no ledger row anchors it | docs/research/operators-scope3-2025.md:11 |

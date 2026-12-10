@@ -54,6 +54,36 @@ class TestTableProseCoherence(unittest.TestCase):
         self.assertEqual(tp.PREVIOUS_COUNTS,
                          {"coincides": 115, "diverging": 0, "not_comparable": 274})
 
+    def test_taxonomy_splits_table_only_and_unit_unknown(self):
+        # Fifth pass: the 234 mixed two things. 135 live only in card
+        # tables with no prose counterpart (nothing to compare, not a
+        # defect); 10 have no unit word next to the printed value
+        # (unit unknown, a true scan limit, each with its full line);
+        # 89 stay truly not comparable. The five counts sum to 389.
+        result = tp.run_comparison()
+        table_only, unit_unknown, true_nc = tp.taxonomy_counts(result)
+        self.assertEqual(len(table_only), 135)
+        self.assertEqual(len(unit_unknown), 10)
+        self.assertEqual(len(true_nc), 89)
+        total = (result["counts"]["coincides"] + result["counts"]["diverging"]
+                 + len(true_nc) + len(table_only) + len(unit_unknown))
+        self.assertEqual(total, 389)
+        for entry in unit_unknown:
+            self.assertTrue(entry.get("unit_search"))
+            self.assertFalse(entry["unit_search"].get("found"))
+        # the six quantities whose unit stands next to the value are
+        # found by the search and stay out of unit unknown
+        found = [e for e in result["not_comparable"]
+                 if tp.reason_group(e.get("reason", "")).startswith("unit found")]
+        self.assertEqual(len(found), 6)
+        committed = (ROOT / "docs/reports/table-prose-coherence.md")\
+            .read_text(encoding="utf-8")
+        self.assertIn("Table only, no prose counterpart | 135 |", committed)
+        self.assertIn("Unit unknown | 10 |", committed)
+        self.assertIn("Not comparable (true) | 89 |", committed)
+        self.assertIn("Total | 389 |", committed)
+        self.assertIn("## Unit unknown quantities", committed)
+
     def test_same_sentence_guard_refuses_noun_measures(self):
         # Rule S guard: "113,801 sites" must not take the sentence's MWh.
         occurrences = tp.collect_sentence_occurrences(tp.corpus_files())

@@ -76,6 +76,16 @@ PREVIOUS_COMMIT = "3e67985"
 # Counts of the second pass (commit 02bb227, the three declared rules).
 SECOND_COUNTS = {"coincides": 155, "diverging": 0, "not_comparable": 234}
 SECOND_COMMIT = "02bb227"
+# Fifth pass (taxonomy): table-only quantities and unit-unknown
+# quantities leave the true not-comparable count. Anchoring commit
+# for the source-text pass above is c11326e (FOURTH_COMMIT).
+FIFTH_COMMIT = "88e8a4f"
+TABLE_ONLY_LABEL = "table only, no prose counterpart"
+UNIT_UNKNOWN_LABEL = "unit unknown"
+TABLE_ONLY_GROUPS = {
+    "occurs only in tables (company card; no prose restatement)",
+    "header-unit only (table cell found, no prose restatement)",
+}
 UNPROVENANCED_PATH = ROOT / "docs/reports/unprovenanced-numbers.md"
 SOURCE_TEXT_EVIDENCE_PATH = ROOT / "docs/reports/source-text-evidence.json"
 # Fourth pass (source-text search of the 24 unprovenanced quantities).
@@ -197,6 +207,22 @@ def decimals_printed(text):
     if "." not in cleaned:
         return 0
     return len(cleaned.rsplit(".", 1)[1])
+
+
+UNIT_DISPLAY = {
+    "tco2e": "tCO2e",
+    "mtco2e": "MtCO2e",
+    "ktco2e": "ktCO2e",
+    "kgco2e": "kgCO2e",
+    "kgco2e per tonne": "kgCO2e per tonne",
+    "kgco2e per tonne-kilometre": "kgCO2e per tonne-kilometre",
+    "kgco2e per tonne-km": "kgCO2e per tonne-km",
+    "kgco2e per passenger-kilometre": "kgCO2e per passenger-kilometre",
+    "mwh": "MWh",
+    "mwh per site": "MWh per site",
+    "sites": "sites",
+    "towers": "towers",
+}
 
 
 def canonical_unit_key(unit, per=None):
@@ -527,11 +553,24 @@ def classify_token_groups(rows, summary, occurrences, header_occurrences=None, s
                 "carries the unit, but no prose occurrence restates it")
             not_comparable.append(entry)
         else:
+            # Fifth pass: search the surrounding text for the unit.
+            # The unit word must stand in the same line (table row or
+            # sentence) as the printed value; a header elsewhere in
+            # the table does not count, and nothing is inferred.
             entry["result"] = "not comparable"
-            entry["reason"] = (
-                "the unit is carried by the table header or the sentence, so the "
-                "token scan finds no occurrence with value and unit together"
-            )
+            entry["unit_search"] = find_unit_in_context(entry)
+            if entry["unit_search"].get("found"):
+                entry["reason"] = (
+                    "unit found in the surrounding text (%s); the token "
+                    "scan still finds no value-and-unit occurrence to "
+                    "compare" % entry["unit_search"]["place"])
+            else:
+                entry["reason"] = (
+                    "unit unknown: the token scan finds no occurrence "
+                    "with value and unit together, and no unit word "
+                    "stands next to the printed value (" +
+                    (entry["unit_search"].get("place") or "no corpus place")
+                    + "); the full sentence or line is printed below")
             not_comparable.append(entry)
     return compared, not_comparable
 
@@ -1405,6 +1444,114 @@ def occ_ref(occ):
 
 
 
+def find_unit_in_context(entry):
+    """Search the lines around the printed value for its unit word.
+
+    The ledger unit of the entry (for example ``tCO2e`` or ``MWh per
+    site``) must appear, as written, in a corpus line that also
+    prints the value, or in the sentence that carries the value.
+    Table headers do not count: the unit must stand next to the
+    value itself. Returns the first hit with its place and the full
+    line, or a not-found record naming the lines that were checked.
+    """
+    value_text = str(entry.get("value", ""))
+    unit_text = ""
+    for _key, display in UNIT_DISPLAY.items():
+        if entry.get("unit") == _key:
+            unit_text = display
+            break
+    if not unit_text:
+        unit_text = entry.get("unit") or ""
+    forms = {value_text}
+    try:
+        number = Decimal(value_text)
+        if number == number.to_integral_value():
+            forms.add("%s" % int(number))
+            forms.add("{:,}".format(int(number)))
+            forms.add("{:,}".format(int(number)).replace(",", " "))
+        else:
+            forms.add(str(number.normalize()))
+            # printed with grouped thousands, e.g. 1,706,690.1409
+            forms.add("{:,f}".format(number))
+            forms.add("{:,f}".format(number).replace(",", " "))
+            # the research table rounds to whole tonnes in spaced
+            # groups: 1,706,690.1409 prints as "1 706 690" (large
+            # values only: a small value's whole part matches anything)
+            if abs(number) >= 1000:
+                forms.add("{:,}".format(int(number)).replace(",", " "))
+    except Exception:
+        pass
+    search_files = list(corpus_files())
+    research = "docs/research/operators-scope3-2025.md"
+    if research not in search_files:
+        search_files.append(research)
+    checked = []
+    for rel in search_files:
+        path = ROOT / rel
+        if not path.exists():
+            continue
+        for line_no, line in enumerate(
+                path.read_text(encoding="utf-8").splitlines(), 1):
+            if not any(form and form in line for form in forms):
+                continue
+            checked.append("%s:%d" % (rel, line_no))
+            low = line.lower()
+            wanted = [unit_text.lower()] if unit_text else []
+            # intensity units may be written with a short denominator
+            # beside the value ("MWh per communications site")
+            if "per" in (unit_text or ""):
+                wanted.append(unit_text.split(" per ")[0].lower())
+            if any(w and w in low for w in wanted):
+                return {"found": True, "unit": unit_text,
+                        "place": "%s:%d" % (rel, line_no),
+                        "line": line.strip(),
+                        "checked": checked}
+    if not checked:
+        # the value lives only in the ledger JSON (an extracted
+        # workbook cell or a source quote), never in corpus prose;
+        # name the ledger row that carries it
+        row_ids = entry.get("rows") or []
+        place = "ledger row(s) %s (value in the ledger JSON, no corpus line)" % (
+            ", ".join(row_ids) or "?")
+        return {"found": False, "unit": unit_text, "place": place,
+                "line": None, "checked": checked,
+                "note": "no corpus line prints this value"}
+    first_line = None
+    for place in checked:
+        rel, _, num = place.rpartition(":")
+        try:
+            first_line = (ROOT / rel).read_text(
+                encoding="utf-8").splitlines()[int(num) - 1].strip()
+        except Exception:
+            first_line = None
+        break
+    return {"found": False, "unit": unit_text, "place": None,
+            "line": first_line, "checked": checked}
+
+
+def taxonomy_counts(result):
+    """Fifth-pass split of the not-comparable entries.
+
+    Returns (table_only, unit_unknown, true_not_comparable):
+    table-only quantities have no prose counterpart to compare
+    against, so they are not a coherence defect; unit-unknown
+    quantities have no unit word next to the printed value, which
+    is a true limit of the scan; the rest are the true
+    not-comparable remainder. The three counts plus coincides and
+    diverging always sum to the compared total (389 today).
+    """
+    table_only, unit_unknown, true_nc = [], [], []
+    for entry in result["not_comparable"]:
+        group = reason_group(entry.get("reason", ""))
+        if group in TABLE_ONLY_GROUPS:
+            table_only.append(entry)
+        elif group == UNIT_UNKNOWN_LABEL:
+            unit_unknown.append(entry)
+        else:
+            true_nc.append(entry)
+    return table_only, unit_unknown, true_nc
+
+
 def reason_group(reason):
     """Group key for the not-comparable reasons: same cause, one group."""
     text = reason or ""
@@ -1420,8 +1567,10 @@ def reason_group(reason):
         return "prose only, and no ledger row anchors it"
     if text.startswith("header-unit only"):
         return "header-unit only (table cell found, no prose restatement)"
-    if text.startswith("the unit is carried"):
-        return "unit in header or sentence, token scan finds no joined occurrence"
+    if text.startswith("unit unknown"):
+        return UNIT_UNKNOWN_LABEL
+    if text.startswith("unit found in the surrounding text"):
+        return "unit found next to the value, token scan still unjoined"
     if text.startswith("the verification restatement"):
         return "verification restatement with no prose occurrence in its chapter"
     if text.startswith("the occurrences carry different tags"):
@@ -1453,6 +1602,36 @@ def render_report(result):
     lines.append("| Coincides (table and prose, same value) | %d |" % counts["coincides"])
     lines.append("| Diverges (table and prose, different values) | %d |" % counts["diverging"])
     lines.append("| Not comparable (reason given) | %d |" % counts["not_comparable"])
+    table_only, unit_unknown, true_nc = taxonomy_counts(result)
+    lines.append("")
+    lines.append("Taxonomy since the fifth pass (%s): the not-comparable "
+                 "count mixes two different things. %d quantities occur "
+                 "only in a card table and have no prose counterpart to "
+                 "compare against (%s): the prose never repeats them, so "
+                 "there is nothing to check for coherence, and they are "
+                 "not a defect. %d quantities have no unit word next to "
+                 "the printed value (%s): that is a true limit of this "
+                 "scan, and each one is listed below with the full line "
+                 "that carries the value. The true not-comparable "
+                 "remainder is %d. Coincides + diverging + true not "
+                 "comparable + table only + unit unknown = %d, the "
+                 "compared total."
+                 % (FIFTH_COMMIT, len(table_only), TABLE_ONLY_LABEL,
+                    len(unit_unknown), UNIT_UNKNOWN_LABEL,
+                    len(true_nc),
+                    counts["coincides"] + counts["diverging"]
+                    + len(true_nc) + len(table_only) + len(unit_unknown)))
+    lines.append("")
+    lines.append("| Taxonomy | Quantities |")
+    lines.append("|---|---:|")
+    lines.append("| Coincides | %d |" % counts["coincides"])
+    lines.append("| Diverges | %d |" % counts["diverging"])
+    lines.append("| Not comparable (true) | %d |" % len(true_nc))
+    lines.append("| %s | %d |" % (TABLE_ONLY_LABEL.capitalize(), len(table_only)))
+    lines.append("| %s | %d |" % (UNIT_UNKNOWN_LABEL.capitalize(), len(unit_unknown)))
+    lines.append("| Total | %d |" % (counts["coincides"] + counts["diverging"]
+                                     + len(true_nc) + len(table_only)
+                                     + len(unit_unknown)))
     lines.append("")
     lines.append("A quantity with a row in `docs/numbers/verification-summary.md` "
                  "uses that row as its reference; the row id and its summary "
@@ -1681,11 +1860,34 @@ def render_report(result):
             "; ".join(sorted(set(proses))) or "-"))
     lines.append("")
 
+    lines.append("## Unit unknown quantities")
+    lines.append("")
+    lines.append("Each quantity below was searched in the surrounding "
+                 "corpus text for its unit word on the line that prints "
+                 "the value. No unit word stands next to the value, so "
+                 "the scan cannot join value and unit; nothing was "
+                 "inferred from the table around it. The full sentence "
+                 "or line that carries the value is printed verbatim "
+                 "beside each quantity.")
+    lines.append("")
+    lines.append("| Quantity | Ledger row(s) | Lines checked | Full line carrying the value |")
+    lines.append("|---|---|---|---|")
+    for entry in sorted(unit_unknown, key=lambda e: e.get("label", "")):
+        search = entry.get("unit_search") or {}
+        checked = ", ".join(search.get("checked") or []) or (
+            search.get("note") or "-")
+        line_text = (search.get("line") or search.get("place") or "-")\
+            .replace("|", "\\|")
+        lines.append("| %s | %s | %s | %s |"
+                     % (entry.get("label", ""),
+                        ", ".join(entry.get("rows", [])) or "-",
+                        checked, line_text))
+    lines.append("")
     lines.append("## Not comparable quantities")
     lines.append("")
     lines.append("| Quantity | Reason | Places |")
     lines.append("|---|---|---|")
-    for entry in result["not_comparable"]:
+    for entry in true_nc:
         places = []
         for occ in entry.get("table", []) + entry.get("prose", []) + entry.get("occurrences", []):
             places.append("%s:%d (%s)" % (occ["file"], occ["line"], occ["kind"]))
