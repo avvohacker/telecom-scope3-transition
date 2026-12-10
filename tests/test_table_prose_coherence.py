@@ -62,9 +62,10 @@ class TestTableProseCoherence(unittest.TestCase):
 
     def test_unprovenanced_guard(self):
         # Every prose-only quantity carries a summary row, and every
-        # unanchored quantity is either anchored under Rule A or listed
-        # in the dedicated register. A new prose number with neither
-        # must fail here.
+        # unanchored quantity is either anchored (Rule A, or found in
+        # the declared source text) or listed in the dedicated
+        # register with its search outcome. A new prose number with
+        # neither must fail here.
         result = tp.run_comparison()
         self.assertEqual(tp.unprovenanced_gaps(result), [])
         register = (ROOT / "docs/reports/unprovenanced-numbers.md")\
@@ -74,11 +75,25 @@ class TestTableProseCoherence(unittest.TestCase):
         self.assertEqual(len(anchored), 4)
         self.assertEqual({e["anchor"] for e in anchored},
                          {"tim-05", "eq-09", "eq-15", "vz-05"})
+        # Fourth pass: of the 24 listed in the third pass, 22 are found
+        # in their declared source document; 2 were searched there and
+        # not found, with pages checked recorded in the register.
+        source_anchored = [e for e in unanchored if e.get("source_anchor")]
+        self.assertEqual(len(source_anchored), 22)
+        for entry in source_anchored:
+            rec = entry["source_anchor"]
+            self.assertIn(rec["document"], register)
+            self.assertIn(entry["label"], register)
         unprov = [e for e in unanchored
                   if e.get("disposition") == "unprovenanced"]
-        self.assertEqual(len(unprov), 24)
+        self.assertEqual(len(unprov), 2)
+        self.assertEqual({e["label"] for e in unprov},
+                         {"0.005 mtco2e", "2.193 mtco2e"})
         for entry in unprov:
             self.assertIn(entry["label"], register)
+            self.assertIn("pages checked", register)
+            searched = entry.get("source_search") or {}
+            self.assertGreater(searched.get("pages_checked", 0), 0)
         prose_only = result["prose_only"]
         self.assertEqual(len(prose_only), 32)
         self.assertTrue(all(e.get("rows") for e in prose_only),

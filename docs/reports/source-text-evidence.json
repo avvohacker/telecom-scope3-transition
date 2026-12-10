@@ -1,0 +1,196 @@
+{
+  "recorded": "2026-12-10",
+  "method": "Each card quantity was searched in the extracted text of the document the card declares as its source. Printed forms tried: decimal point and decimal comma, thousands with and without separator, unit written out. Sources print tonnes (tCO2e) or ktCO2e, the card prints MtCO2e rounded; a source figure anchors the card figure only when the source figure, converted at 1 MtCO2e = 1,000,000 tCO2e (1 ktCO2e = 1,000 tCO2e) and rounded at the card precision, equals the card figure, and the source page labels the scope. Pages checked counts every page of the extracted document.",
+  "entries": [
+    {
+      "label": "0.005 mtco2e",
+      "document": "CELLNEX-2025",
+      "pages_checked": 424,
+      "found": false,
+      "note": "No 4,500-5,499 t figure near a Scope 1+2 market label. p.101 prints Scope 1 5,916 t and market-based Scope 2 15,633 t (sum 21,549 t = 0.022 MtCO2e); p.99 prints the 5,165 t figure as a target-table line. Searched, not found."
+    },
+    {
+      "label": "0.094 mtco2e",
+      "document": "TMOBILE-2025",
+      "pages_checked": 5,
+      "found": true,
+      "page": 3,
+      "source_figure": "94,243 tCO2e, Scope 1 emissions, 2025 column"
+    },
+    {
+      "label": "0.129 mtco2e",
+      "document": "TELEFONICA-AR-2025",
+      "pages_checked": 394,
+      "found": true,
+      "page": 104,
+      "source_figure": "129,432 tCO2e, Scopes 1+2 (market-based method), 2025 column"
+    },
+    {
+      "label": "0.24 mtco2e",
+      "document": "DT-AR-2025",
+      "pages_checked": 382,
+      "found": true,
+      "page": 133,
+      "source_figure": "240,165 tCO2e, Scope 1 and 2 (market-based), 2025"
+    },
+    {
+      "label": "0.27 mtco2e",
+      "document": "VODAFONE-AR-2025",
+      "pages_checked": 497,
+      "found": true,
+      "page": 41,
+      "source_figure": "0.27 million tonnes CO2e, Total Scope 1 and Scope 2 (market-based), continuing operations, FY25; also p.12 summary table"
+    },
+    {
+      "label": "0.603 mtco2e",
+      "document": "CELLNEX-2025",
+      "pages_checked": 424,
+      "found": true,
+      "page": 101,
+      "source_figure": "603,073 tCO2e, Total Gross indirect (Scope 3) GHG emissions, 2025 column"
+    },
+    {
+      "label": "0.65 mtco2e",
+      "document": "BT-AR-2025",
+      "pages_checked": 234,
+      "found": true,
+      "page": 73,
+      "source_figure": "649,572 tCO2e, SBTi Scope 1 & 2 worldwide (location-based), FY25 column, p.73 (printed p.71)"
+    },
+    {
+      "label": "0.852 mtco2e",
+      "document": "ORANGE-URD-2025",
+      "pages_checked": 576,
+      "found": true,
+      "page": 381,
+      "source_figure": "851,608 tons CO2eq, GHG emissions from scopes 1 and 2 (market based), 2025 (PDF page 383, printed p.381)"
+    },
+    {
+      "label": "1.95 mtco2e",
+      "document": "VODAFONE-AR-2025",
+      "pages_checked": 497,
+      "found": true,
+      "page": 58,
+      "source_figure": "1.95 million tonnes CO2e, Total Scope 2 location-based, Group total column"
+    },
+    {
+      "label": "2.07 mtco2e",
+      "document": "VODAFONE-AR-2025",
+      "pages_checked": 497,
+      "found": true,
+      "page": 58,
+      "source_figure": "2.07 million tonnes CO2e, Total Scope 2 location-based, Vodafone column"
+    },
+    {
+      "label": "2.17 mtco2e",
+      "document": "VODAFONE-AR-2025",
+      "pages_checked": 497,
+      "found": true,
+      "page": 41,
+      "source_figure": "2.17 million tonnes CO2e, Scope 1 and Scope 2 (location-based), from continuing operations, FY25"
+    },
+    {
+      "label": "11.005 mtco2e",
+      "document": "AT&T corporate-responsibility KPI table",
+      "pages_checked": 1,
+      "found": true,
+      "page": 1,
+      "source_figure": "11,004,731 MT CO2e, Scope 3 GHG emissions, 2023 column (11.005 MtCO2e at card precision)"
+    },
+    {
+      "label": "8.54 mtco2e",
+      "document": "AT&T corporate-responsibility KPI table",
+      "pages_checked": 1,
+      "found": true,
+      "page": 1,
+      "source_figure": "8,540,371 MT CO2e, Scope 3 GHG emissions, 2024 column (8.540 MtCO2e at card precision)"
+    },
+    {
+      "label": "2.193 mtco2e",
+      "document": "TIM-CTP-2026",
+      "pages_checked": 30,
+      "found": false,
+      "note": "No 2,192,500-2,193,499 t figure and no 2.193/2,193 form in the plan text. The p.16 chart prints totals only (2.302,8 kt FY24; 2.223,5 kt FY25). Searched, not found."
+    },
+    {
+      "label": "2.224 mtco2e",
+      "document": "TIM-CTP-2026",
+      "pages_checked": 30,
+      "found": true,
+      "page": 16,
+      "source_figure": "2.223,5 ktCO2e, FY25 total, chart p.16 (2.224 MtCO2e at card precision); PDF page 20"
+    },
+    {
+      "label": "2.202 mtco2e",
+      "document": "TIM-AR-2025",
+      "pages_checked": 568,
+      "found": true,
+      "page": 188,
+      "source_figure": "2,202,376.07 tCO2eq, Gross Scope 3 GHG emissions, 2025 column"
+    },
+    {
+      "label": "2223.5 ktco2e",
+      "document": "TIM-CTP-2026",
+      "pages_checked": 30,
+      "found": true,
+      "page": 16,
+      "source_figure": "2.223,5 ktCO2eq, FY25 total bar, chart p.16 (printed in Italian decimal-comma form)"
+    },
+    {
+      "label": "2302.8 ktco2e",
+      "document": "TIM-CTP-2026",
+      "pages_checked": 30,
+      "found": true,
+      "page": 16,
+      "source_figure": "2.302,8 ktCO2eq, FY24 baseline total bar, chart p.16 (printed in Italian decimal-comma form)"
+    },
+    {
+      "label": "2.465 mtco2e",
+      "document": "VERIZON-2024",
+      "pages_checked": 23,
+      "found": true,
+      "page": 18,
+      "source_figure": "2,464,848 tCO2e, Scope 1+2, 2023"
+    },
+    {
+      "label": "2.8 mtco2e",
+      "document": "TELEFONICA-AR-2025",
+      "pages_checked": 394,
+      "found": true,
+      "page": 104,
+      "source_figure": "2,800,109 tCO2e, Scope 3 significant categories, 2025 column"
+    },
+    {
+      "label": "2.854 mtco2e",
+      "document": "BT-AR-2025",
+      "pages_checked": 234,
+      "found": true,
+      "page": 73,
+      "source_figure": "2,853,536 tCO2e, Scope 3 emissions, FY25 column, p.73 (printed p.71)"
+    },
+    {
+      "label": "4.055 mtco2e",
+      "document": "ORANGE-URD-2025",
+      "pages_checked": 576,
+      "found": true,
+      "page": 381,
+      "source_figure": "4,054,932 tons CO2eq, scope 3 (market based), 2025 (PDF page 383, printed p.381)"
+    },
+    {
+      "label": "4.991 mtco2e",
+      "document": "TMOBILE-2025",
+      "pages_checked": 5,
+      "found": true,
+      "page": 3,
+      "source_figure": "4,991,221 tCO2e, Total Scope 3 emissions, 2025 column"
+    },
+    {
+      "label": "8.507 mtco2e",
+      "document": "DT-AR-2025",
+      "pages_checked": 382,
+      "found": true,
+      "page": 133,
+      "source_figure": "8,507,234 tCO2e, Scope 3 (total), 2025"
+    }
+  ]
+}

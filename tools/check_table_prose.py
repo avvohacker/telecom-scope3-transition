@@ -77,6 +77,9 @@ PREVIOUS_COMMIT = "3e67985"
 SECOND_COUNTS = {"coincides": 155, "diverging": 0, "not_comparable": 234}
 SECOND_COMMIT = "02bb227"
 UNPROVENANCED_PATH = ROOT / "docs/reports/unprovenanced-numbers.md"
+SOURCE_TEXT_EVIDENCE_PATH = ROOT / "docs/reports/source-text-evidence.json"
+# Fourth pass (source-text search of the 24 unprovenanced quantities).
+FOURTH_COMMIT = "c11326e"
 
 # ---------------------------------------------------------------------------
 # Readers
@@ -1196,7 +1199,12 @@ def find_scale_anchor(entry, rows):
 
 
 def load_unprovenanced_labels(path=UNPROVENANCED_PATH):
-    """Quantity labels declared unprovenanced in the dedicated register."""
+    """Quantity labels still unprovenanced in the dedicated register.
+
+    The register keeps every searched quantity; its last column states
+    the outcome. A row whose outcome column says the figure was found
+    in the source text is anchored, not unprovenanced.
+    """
     labels = set()
     target = Path(path)
     if not target.exists():
@@ -1205,8 +1213,32 @@ def load_unprovenanced_labels(path=UNPROVENANCED_PATH):
         if line.startswith("|") and "---" not in line:
             cells = [c.strip() for c in line.strip().strip("|").split("|")]
             if cells and cells[0] not in ("Quantity", ""):
-                labels.add(cells[0])
+                outcome = cells[-1].lower() if len(cells) > 1 else ""
+                if not outcome.startswith("found"):
+                    labels.add(cells[0])
     return labels
+
+
+def load_source_text_evidence(path=SOURCE_TEXT_EVIDENCE_PATH):
+    """{label: entry} from the recorded source-text search."""
+    target = Path(path)
+    if not target.exists():
+        return {}
+    try:
+        data = json.loads(target.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    return {e["label"]: e for e in data.get("entries", [])
+            if isinstance(e, dict) and "label" in e}
+
+
+def find_source_text_anchor(entry, evidence=None):
+    """Fourth pass: the declared source document itself anchors it."""
+    record = (evidence if evidence is not None
+              else load_source_text_evidence()).get(entry.get("label"))
+    if record and record.get("found"):
+        return record
+    return None
 
 
 def unprovenanced_gaps(result, register_path=UNPROVENANCED_PATH):
@@ -1268,14 +1300,28 @@ def unanchored_occurrences(used_keys, rows=None, header_occurrences=None, senten
             entry["result"] = "not comparable"
             entry["reason"] = "prose only, and no ledger row anchors it"
         anchor_id = find_scale_anchor(entry, rows or [])
+        record = find_source_text_anchor(entry)
         if anchor_id:
             entry["anchor"] = anchor_id
             entry["disposition"] = "anchored"
             entry["reason"] += ("; anchored by row %s under Rule A "
                                 "(scale anchor), still not comparable"
                                 % anchor_id)
+        elif record:
+            entry["source_anchor"] = record
+            entry["disposition"] = "anchored"
+            entry["reason"] += (
+                "; anchored in the source text (%s, p. %s: %s), "
+                "still not comparable"
+                % (record.get("document", ""), record.get("page", ""),
+                   record.get("source_figure", "")))
         else:
             entry["disposition"] = "unprovenanced"
+            searched = ((evidence or {}).get(entry["label"])
+                        if (evidence := load_source_text_evidence())
+                        else None)
+            if searched:
+                entry["source_search"] = searched
         out.append(entry)
     return coinciding, diverging, out
 
@@ -1525,6 +1571,48 @@ def render_report(result):
     lines.append("The guard `test_unprovenanced_guard` fails when a quantity with "
                  "no anchor and no summary row is missing from "
                  "`docs/reports/unprovenanced-numbers.md`.")
+    lines.append("")
+    # Fourth pass: source-text search of the 24 listed quantities.
+    source_anchored = [e for e in unanchored_now if e.get("source_anchor")]
+    searched_only = [e for e in unanchored_now
+                     if e.get("disposition") == "unprovenanced"
+                     and e.get("source_search")]
+    lines.append("## Source-text anchors since the third pass (%s)"
+                 % FOURTH_COMMIT)
+    lines.append("")
+    lines.append("Each of the 24 quantities listed as unprovenanced in the "
+                 "third pass was searched in the text of the document its "
+                 "card declares as source, in point and comma decimal "
+                 "forms, with and without thousands separators, and with "
+                 "the unit written out. Sources print tonnes or ktCO2e; "
+                 "the card prints MtCO2e rounded, so a source figure "
+                 "anchors the card figure when, converted at "
+                 "1 MtCO2e = 1,000,000 tCO2e and rounded at the card "
+                 "precision, it equals the card figure on a page that "
+                 "labels the scope. The search record, with pages checked "
+                 "per document, is `docs/reports/source-text-evidence.json`. "
+                 "%d of the 24 were found and are anchored; %d were searched "
+                "and not found, and the register states how many pages "
+                "were checked for each."
+                 % (len(source_anchored), len(searched_only)))
+    lines.append("")
+    lines.append("| Quantity | Document | Page | Source figure |")
+    lines.append("|---|---|---|---|")
+    for entry in sorted(source_anchored, key=lambda e: e["label"]):
+        rec = entry["source_anchor"]
+        lines.append("| %s | %s | %s | %s |"
+                     % (entry["label"], rec.get("document", ""),
+                        rec.get("page", ""),
+                        rec.get("source_figure", "")))
+    lines.append("")
+    lines.append("Searched and not found: "
+                 + ", ".join("%s (%s, %d pages checked)"
+                               % (e["label"],
+                                  e["source_search"].get("document", ""),
+                                  e["source_search"].get("pages_checked", 0))
+                               for e in sorted(searched_only,
+                                               key=lambda e: e["label"]))
+                 + ".")
     lines.append("")
 
     lines.append("## Why quantities stay not comparable")
