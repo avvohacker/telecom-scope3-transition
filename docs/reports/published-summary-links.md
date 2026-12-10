@@ -6,7 +6,7 @@ Date: 2026-12-10
 
 All 75 published numbers on the 8 number pages now link to their row in
 `docs/numbers/verification-summary.md`. The summary has one stable anchor for
-each of its 75 data rows.
+every row on the 18 number pages: 155 rows in total, 75 of them published.
 
 | Page | Published links | Data rows |
 |---|---:|---:|
@@ -20,13 +20,15 @@ each of its 75 data rows.
 | `docs/numbers-bib.html` | 1 | 2 |
 | **Total** | **75** | **128** |
 
-The other 53 table rows on those pages are not published values. They have no
-summary link because the summary covers only the 75 published rows.
+The other 53 table rows on those 8 pages are not published values. They now
+have a summary row and a status, but no page link. The 10 remaining number pages
+hold 27 rows; they also have summary rows and statuses.
 
 ## The route
 
-- The summary row has `<a id="row-<id>"></a>` in its first cell. The row id is
-  the ledger id, so the anchor is stable across regeneration.
+- Every summary row has `<a id="row-<id>" data-published="true|false"></a>`.
+  The row id is the ledger id, so the anchor is stable across regeneration.
+  Only `data-published="true"` rows are linked from a page.
 - Each published value has a superscript `note` link beside it. The link opens
   the GitHub-rendered summary file at the row anchor. GitHub prefixes raw HTML
   anchors with `user-content-`; the link uses that rendered form, for example
@@ -37,9 +39,10 @@ summary link because the summary covers only the 75 published rows.
 
 ## Reachable summary rows
 
-**75 of 75 data rows** in `docs/numbers/verification-summary.md` are reachable
-from a published number. The summary also has its totals table; those totals
-are not data rows and are not linked from the number pages.
+**75 of 75 published rows** in `docs/numbers/verification-summary.md` are
+reachable from a published number. The other 80 summary rows are reachable by
+their anchor, but no number page links to them. The summary also has its totals
+table; those totals are not data rows and are not linked from the number pages.
 
 ## HTML form of the 8 pages
 
@@ -65,15 +68,16 @@ browser click.
 
 ## Test
 
-`tests/test_published_summary_links.py` has 7 tests:
+`tests/test_published_summary_links.py` has 8 tests:
 
-1. the summary has 75 unique anchors;
-2. every published row has exactly one link to its own summary row;
-3. a page with a removed link fails;
-4. a link to a missing summary anchor fails;
-5. all 8 published pages keep the form above;
-6. a table without `<thead>` fails;
-7. an unclosed table fails.
+1. the summary has 155 unique anchors;
+2. every row has a status or a `not-verifiable` reason;
+3. every published row has exactly one link to its own summary row;
+4. a page with a removed link fails;
+5. a link to a missing summary anchor fails;
+6. all 8 published pages keep the form above;
+7. a table without `<thead>` fails;
+8. an unclosed table fails.
 
 The test is offline and static. It uses the committed HTML and Markdown only.
 
@@ -86,7 +90,7 @@ python3 -m unittest discover -s tests -q
 python3 tools/build_verification_summary.py --check
 ```
 
-Result: 7 link tests pass, 8 provenance tests pass, and the full Python suite
-passes 230 tests. All 18 committed number pages match their ledgers under
+Result: 8 link tests pass, 8 provenance tests pass, and the full Python suite
+passes 237 tests. All 18 committed number pages match their ledgers under
 `check_numbers.py --check`; `build_verification_summary.py --check` is current.
 The source-status and declared-count checks are unchanged by this work.

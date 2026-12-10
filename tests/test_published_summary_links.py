@@ -24,7 +24,9 @@ SUMMARY_URL = (
     "docs/numbers/verification-summary.md"
 )
 
-ANCHOR_RE = re.compile(r'<a id="row-([^"]+)"></a>')
+ANCHOR_RE = re.compile(
+    r'<a id="row-([^"]+)" data-published="(true|false)"></a>'
+)
 ROW_RE = re.compile(
     r'<tr\b[^>]*data-ledger-row="([^"]+)"[^>]*>(.*?)</tr>', re.DOTALL
 )
@@ -46,10 +48,17 @@ def page_paths():
 
 
 def summary_anchors():
-    """Return the stable row anchors in the summary."""
-    return ["row-" + value for value in ANCHOR_RE.findall(
+    """Return every stable row anchor in the summary."""
+    return ["row-" + value for value, _ in ANCHOR_RE.findall(
         SUMMARY.read_text(encoding="utf-8")
     )]
+
+
+def published_anchors():
+    """Return only the anchors for the 75 published numbers."""
+    return ["row-" + value for value, published in ANCHOR_RE.findall(
+        SUMMARY.read_text(encoding="utf-8")
+    ) if published == "true"]
 
 
 def data_rows(page_text):
@@ -57,14 +66,15 @@ def data_rows(page_text):
     return ROW_RE.findall(page_text)
 
 
-def link_problems(page_texts, anchors, require_all=True):
-    """Return missing or broken summary links, plus rows no page reaches."""
+def link_problems(page_texts, anchors, required_anchors=None, require_all=True):
+    """Return missing or broken summary links, plus required rows no page reaches."""
     problems = []
     seen = set()
+    required = set(required_anchors if required_anchors is not None else anchors)
     for page_path, page_text in page_texts.items():
         for row_id, row_html in data_rows(page_text):
             anchor = "row-" + row_id
-            if anchor not in anchors:
+            if anchor not in anchors or anchor not in required:
                 continue
             first_cell = re.search(r"<td\b[^>]*>(.*?)</td>", row_html, re.DOTALL)
             links = LINK_RE.findall(first_cell.group(1) if first_cell else "")
@@ -95,7 +105,7 @@ def link_problems(page_texts, anchors, require_all=True):
                 )
             seen.add(anchor)
     if require_all:
-        for anchor in sorted(anchors):
+        for anchor in sorted(required):
             if anchor not in seen:
                 problems.append("summary row %s is not reachable from a page" % anchor)
     return problems
@@ -143,13 +153,28 @@ class PublishedSummaryLinksTest(unittest.TestCase):
         cls.pages = page_paths()
         cls.texts = {path: path.read_text(encoding="utf-8") for path in cls.pages}
         cls.anchors = summary_anchors()
+        cls.published = published_anchors()
 
-    def test_summary_has_one_anchor_for_each_of_the_75_rows(self):
-        self.assertEqual(len(self.anchors), 75, "the summary must have 75 row anchors")
-        self.assertEqual(len(set(self.anchors)), 75, "summary anchors must be unique")
+    def test_summary_has_one_anchor_for_each_of_the_155_rows(self):
+        self.assertEqual(len(self.anchors), 155, "the summary must have 155 row anchors")
+        self.assertEqual(len(set(self.anchors)), 155, "summary anchors must be unique")
+        self.assertEqual(len(self.published), 75, "75 rows are published")
+        self.assertEqual(len(set(self.published)), 75, "published anchors must be unique")
+
+    def test_every_row_has_a_verdict_or_a_not_verifiable_reason(self):
+        text = SUMMARY.read_text(encoding="utf-8")
+        rows = [line for line in text.splitlines() if line.startswith("| <a id=\"row-")]
+        self.assertEqual(len(rows), 155, "every row needs a summary line")
+        for line in rows:
+            self.assertTrue(
+                "| ok |" in line or "| mismatch |" in line or "| not-verifiable |" in line,
+                "row has no status: " + line[:120],
+            )
+            if "| not-verifiable |" in line:
+                self.assertTrue("No extracted text" in line, "missing reason: " + line[:160])
 
     def test_every_published_number_links_to_its_summary_row(self):
-        problems = link_problems(self.texts, self.anchors)
+        problems = link_problems(self.texts, self.anchors, self.published)
         self.assertEqual(problems, [], "\n".join(problems))
 
     def test_a_missing_summary_link_is_rejected(self):
@@ -158,7 +183,8 @@ class PublishedSummaryLinksTest(unittest.TestCase):
         broken = self.texts[page_path]
         match = LINK_RE.search(broken)
         broken = broken[:match.start()] + broken[match.end():]
-        problems = link_problems({page_path: broken}, self.anchors, require_all=False)
+        problems = link_problems({page_path: broken}, self.anchors,
+                                  self.published, require_all=False)
         self.assertTrue(
             any("summary links" in problem for problem in problems),
             "a published value without a link must fail: %r" % problems,
@@ -170,7 +196,8 @@ class PublishedSummaryLinksTest(unittest.TestCase):
         broken = self.texts[page_path].replace(
             "#user-content-row-", "#user-content-row-does-not-exist-", 1
         )
-        problems = link_problems({page_path: broken}, self.anchors, require_all=False)
+        problems = link_problems({page_path: broken}, self.anchors,
+                                  self.published, require_all=False)
         self.assertTrue(
             any("unknown anchor" in problem for problem in problems),
             "a link to a row not in the summary must fail: %r" % problems,

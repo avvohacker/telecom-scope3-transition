@@ -65,7 +65,9 @@ DEFAULT_PAGE = os.path.join("docs", "numbers.html")
 SUMMARY_REL = "docs/numbers/verification-summary.md"
 SUMMARY_URL = ("https://github.com/avvohacker/telecom-scope3-transition/blob/main/"
                + SUMMARY_REL)
-SUMMARY_ANCHOR_RE = re.compile(r'<a id="row-([^"]+)"></a>')
+SUMMARY_ANCHOR_RE = re.compile(
+    r'<a id="row-([^"]+)" data-published="true"></a>')
+
 
 VERDICTS = ("matches", "differs", "not verifiable")
 KINDS = ("source", "arithmetic", "illustrative")
