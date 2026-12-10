@@ -81,18 +81,20 @@ finished green.
 - **Which job is interrupted:** only `verify-sources`, every time. It is
   the long job (about 6 minutes) and it runs in parallel with the short
   jobs, so a fast next push always catches it still running.
-- **Can the deploy stop halfway?** In these 30 runs, no: `deploy`
-  concluded `success` in every run, including all 5 cancelled ones,
-  because `deploy` finishes about a minute after the tests, long before
-  `verify-sources` ends. The site was deployed for every cancelled
-  commit. The risk is latent, not observed: `deploy` sits in the same
-  run, so a push that arrives during the roughly one minute between
-  `build` and `deploy` finishing would cancel the run mid-deploy. That
-  window is small but real, and back-to-back pushes are exactly the
-  working pattern that hits it. GitHub Pages itself deploys atomically
-  once the deployment step starts, so a cancellation there would leave
-  the previous site version live, not a half-copied site; what would be
-  lost is the deployment of the newer commit, silently.
+- **Can the deploy stop halfway?** Yes — it happened while this report
+  was being written, one run after the 30 counted above. Run of
+  `1ffb24f` (created 22:44:29Z): `build` concluded `success` at
+  22:46:12Z, but `deploy` (started 22:46:15Z) concluded `cancelled` at
+  22:46:26Z, because the push of `bb6f9b2` (this report) entered the
+  same group during its roughly 11 seconds. `deploy` therefore does
+  not always finish before the next push: in the 5 earlier cancelled
+  runs it finished first only because the next push came minutes later.
+  The site was left at the previous commit's version; `1ffb24f` was
+  never deployed by its own run. GitHub Pages deploys atomically once
+  the deployment step starts, so the live site is the previous version,
+  not a half-copied one — but the newer commit's deployment is lost,
+  silently, with no failure anywhere: every other job of that run is
+  `success`.
 - **Does today's last pushed commit have a finished green run?** No.
   `1ffb24f` (22:44:29Z) was still `in_progress` when the history was
   read, and its `verify-sources` had not concluded. By the pattern
@@ -170,8 +172,12 @@ price of deploy latency.
 - `30e6db1` (run created 22:41:23Z): concluded `cancelled` at 22:44:40Z,
   `verify-sources` cancelled by the push of `1ffb24f`; `validate`,
   `test-python`, `test-node`, `build`, `deploy` all `success`.
-- `1ffb24f` (run created 22:44:29Z): `in_progress` at read time;
-  `test-python` already `success`, `verify-sources` running, `build`
-  and `deploy` not yet started. No green conclusion exists for this
-  commit yet; one will exist only if no new push cancels it within
-  about 6 minutes of 22:44:29Z.
+- `1ffb24f` (run created 22:44:29Z): `deploy` concluded `cancelled` at
+  22:46:26Z, cancelled by the push of `bb6f9b2`; `validate`,
+  `test-python`, `test-node`, `build` all `success`; `verify-sources`
+  still running at the last read. This commit has **no finished green
+  run** and was not deployed by its own run. Its `verify-sources`
+  conclusion depends on the next push arriving after about 22:50Z;
+  this report's own push (`bb6f9b2`, 22:46Z) arrived inside that window
+  and therefore cancelled its deploy. `bb6f9b2` has no check-runs yet
+  at the last read.
