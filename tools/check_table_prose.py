@@ -80,6 +80,7 @@ SECOND_COMMIT = "02bb227"
 # quantities leave the true not-comparable count. Anchoring commit
 # for the source-text pass above is c11326e (FOURTH_COMMIT).
 FIFTH_COMMIT = "88e8a4f"
+SIXTH_COMMIT = "3eb495a"
 TABLE_ONLY_LABEL = "table only, no prose counterpart"
 UNIT_UNKNOWN_LABEL = "unit unknown"
 TABLE_ONLY_GROUPS = {
@@ -366,60 +367,138 @@ def collect_header_cell_occurrences(files):
     return occurrences
 
 
-def collect_sentence_occurrences(files):
-    """Rule S: (value, unit) -> prose occurrences from a shared clause.
+# Rule C (shared clause, sixth pass): a bare number takes a unit from
+# the clause that governs it when that clause, or the open run before
+# it, names exactly one unit expression. A clause run is the text from
+# one unit expression onward, cut at commas and semicolons only
+# outside a printed number: "2.0 in Europe, 1.9 in the United States"
+# keeps commas inside the run, while the run that follows "MWh per
+# communications site" company-wide still governs the regional values
+# after it, because no second unit expression intervenes and no
+# unit-free clause closes the run. The denominator is read whole:
+# "per communications site" and "per site" are the same key through
+# the canonical unit the ledger itself uses, so the join states no
+# new identity. A bare number followed by its own noun measure
+# ("113,801 sites", "37,590 towers") takes that noun as its unit only
+# in a run of its own, with no unit expression anywhere in the run:
+# the noun is then the measure of the count, never a unit borrowed
+# from an earlier quantity ("1,421,442 MWh over 113,801 sites" keeps
+# the two quantities apart, because "MWh" stands in the same run).
+# Years (1900-2099) never take a unit, and a run that names two
+# different unit expressions yields nothing.
 
-    A bare number takes the single unit word of its own sentence only
+INTENSITY_RE = re.compile(
+    r"(?P<unit>kgCO2e|tCO2e|MtCO2e|ktCO2e|MWh|kWh|GWh|TWh)"
+    r"(?:\s*(?:per|/)\s*(?P<per>[A-Za-z][A-Za-z\- ]*[A-Za-z]))?"
+)
+
+
+def collect_sentence_occurrences(files):
+    """Rule S/C: (value, unit) -> prose occurrences from a shared clause.
+
+    A bare number takes the single unit word of its own clause only
     when the word right after the number is a connector, punctuation or
-    the end of the sentence. "113,801 sites" takes no unit from an
-    earlier "MWh" in the same sentence, while "2.0 in Europe" after
+    the end of the sentence. "113,801 sites" takes no energy unit from
+    an earlier "MWh" in the same sentence, while "2.0 in Europe" after
     "MWh per communications site" does. Years (1900-2099 as whole
-    words) are excluded. A sentence with two different unit words
-    yields nothing.
+    words) are excluded. A clause with two different unit expressions
+    yields nothing. See Rule C above for the clause definition.
     """
     occurrences = defaultdict(list)
-    unit_word = re.compile(r"\b(kgCO2e|tCO2e|MtCO2e|ktCO2e|MWh|GWh|TWh|kWh)\b")
     connectors = {"in", "over", "per", "by", "on", "for", "and", "or",
                   "the", "a", "an", "to", "of", "at", "from", "with"}
+
+    def add(key_value, key_unit, raw_number, unit_text, relative, number, line):
+        # keys are canonical strings, never "2.0" for the value 2:
+        # the ledger key of 2.0 is "2" (normalize through Decimal)
+        key_value = str(Decimal(str(key_value)).normalize())
+        occurrences[(key_value, key_unit)].append(
+            {
+                "file": relative,
+                "line": number,
+                "kind": "prose",
+                "raw": "%s %s (shared clause)" % (raw_number, unit_text),
+                "cited": line_cited(line),
+                "decimals": decimals_printed(raw_number),
+                "text": line.strip(),
+                "rule": "same-sentence",
+            })
+
     for relative in files:
         lines = (ROOT / relative).read_text(encoding="utf-8").splitlines()
         for number, line in enumerate(lines, 1):
             if is_table_line(line):
                 continue
             for sentence in SENTENCE_SPLIT_RE.split(line):
-                units = set(unit_word.findall(sentence))
-                if len(units) != 1:
-                    continue
-                unit = next(iter(units))
-                unit_key = canonical_unit_key(unit)
-                for match in re.finditer(r"\b\d[\d,]*(?:\.\d+)?\b", sentence):
-                    raw_number = match.group(0)
-                    if re.fullmatch(r"(19|20)\d\d", raw_number):
-                        continue
-                    after = sentence[match.end():match.end() + 14]
-                    if re.match(r"\s*" + re.escape(unit) + r"\b", after):
-                        continue  # already a token occurrence
-                    following = re.match(r"\s+([A-Za-z]+)", after)
-                    if following and following.group(1).lower() not in connectors \
-                            and following.group(1) not in (unit, "sites", "towers"):
-                        continue  # a different noun follows: no unit
-                    if following and following.group(1) in ("sites", "towers"):
-                        continue  # the noun is the measure, not the unit
-                    value = parse_printed_number(raw_number)
-                    if value is None:
-                        continue
-                    occurrences[(str(value), unit_key)].append(
-                        {
-                            "file": relative,
-                            "line": number,
-                            "kind": "prose",
-                            "raw": "%s %s (same sentence)" % (raw_number, unit),
-                            "cited": line_cited(line),
-                            "decimals": decimals_printed(raw_number),
-                            "text": line.strip(),
-                            "rule": "same-sentence",
-                        }
-                    )
+                # Clause runs: cut at commas/semicolons that do not sit
+                # inside a printed number (digit comma digit), so the
+                # thousands separators of "1,421,442" never split a run.
+                cut = [m.start() for m in re.finditer(r"[,;]", sentence)
+                       if not re.match(r"\d[,;]\d",
+                                       sentence[max(0, m.start() - 1):
+                                                m.start() + 2])]
+                starts = [0] + [c + 1 for c in cut]
+                ends = cut + [len(sentence)]
+                governing = None  # (match, key) of the open unit run
+                for start, end in zip(starts, ends):
+                    clause = sentence[start:end]
+                    expressions = list(INTENSITY_RE.finditer(clause))
+                    if expressions:
+                        keys_here = {canonical_unit_key(m.group("unit"),
+                                                          m.group("per"))
+                                     for m in expressions}
+                        keys_here.discard(None)
+                        if len(keys_here) == 1:
+                            governing = (expressions[0], next(iter(keys_here)))
+                        else:
+                            governing = None
+                    elif governing is not None and re.search(
+                            r"\b\d[\d,]*(?:\.\d+)?\b", clause) is None:
+                        governing = None  # a unit-free run closes the run
+                    keys = {canonical_unit_key(m.group("unit"),
+                                                m.group("per"))
+                            for m in expressions}
+                    keys.discard(None)
+                    numbers = [m for m in re.finditer(
+                        r"\b\d[\d,]*(?:\.\d+)?\b", clause)
+                        if not re.fullmatch(r"(19|20)\d\d", m.group(0))]
+                    noun_counts = []  # (match, noun) for "113,801 sites"
+                    for match in numbers:
+                        after = clause[match.end():match.end() + 16]
+                        if any(m.start() <= match.start() < m.end()
+                               or match.end() <= m.start()
+                               and clause[match.end():m.start()].strip(" *") == ""
+                               for m in expressions):
+                            continue  # the number carries its own unit
+                        following = re.match(r"\s+([A-Za-z]+)", after)
+                        word = following.group(1) if following else ""
+                        if word in ("sites", "towers"):
+                            noun_counts.append((match, word))
+                            continue
+                        if len(keys) == 1:
+                            expr, unit_key = expressions[0], next(iter(keys))
+                        elif len(keys) == 0 and governing is not None:
+                            expr, unit_key = governing
+                        else:
+                            continue  # no unit, or two unit expressions
+                        if re.match(r"\s*\d", clause[match.end():]):
+                            continue  # value straight after another value
+                        if following and word.lower() not in connectors \
+                                and word not in (expr.group("unit"),):
+                            continue  # a different noun follows: no unit
+                        value = parse_printed_number(match.group(0))
+                        if value is None:
+                            continue
+                        add(value, unit_key, match.group(0),
+                            expr.group(0).strip(), relative, number, line)
+                    if noun_counts and not expressions:
+                        # the noun itself is the measure of the count;
+                        # no other unit word stands in this clause run
+                        for match, word in noun_counts:
+                            value = parse_printed_number(match.group(0))
+                            if value is not None:
+                                add(value, word, match.group(0), word,
+                                    relative, number, line)
     return occurrences
 
 
@@ -542,6 +621,22 @@ def classify_token_groups(rows, summary, occurrences, header_occurrences=None, s
             entry["result"] = "not comparable"
             entry["reason"] = "occurs only in tables; no prose occurrence to compare"
             not_comparable.append(entry)
+        elif prose_occ and any(o.get("rule") == "same-sentence"
+                              for o in prose_occ):
+            # Sixth pass: the shared-clause rule joins a prose
+            # occurrence, but a quantity with no table occurrence
+            # still has nothing to compare against. It stays not
+            # comparable, now with its unit joined by rule instead
+            # of by the fifth-pass text search.
+            entry["result"] = "not comparable"
+            entry["reason"] = (
+                "unit found by the shared-clause rule (%s); prose "
+                "occurrence only, no table occurrence to compare"
+                % ", ".join(sorted({"%s:%d" % (o["file"], o["line"])
+                                     for o in prose_occ})))
+            entry["unit_search"] = {"found": True, "how": "shared-clause",
+                                    "place": prose_occ[0]["file"]}
+            not_comparable.append(entry)
         elif prose_occ:
             entry["result"] = "not comparable"
             entry["reason"] = "occurs only in prose; no table occurrence to compare"
@@ -561,9 +656,11 @@ def classify_token_groups(rows, summary, occurrences, header_occurrences=None, s
             entry["unit_search"] = find_unit_in_context(entry)
             if entry["unit_search"].get("found"):
                 entry["reason"] = (
-                    "unit found in the surrounding text (%s); the token "
-                    "scan still finds no value-and-unit occurrence to "
-                    "compare" % entry["unit_search"]["place"])
+                    "unit found in the surrounding text (%s) but still "
+                    "unjoined: the value is joined to no table cell and "
+                    "no clause gives it a plain unit (%s)"
+                    % (entry["unit_search"]["place"],
+                       entry["unit_search"].get("why", "scanner limit")))
             else:
                 entry["reason"] = (
                     "unit unknown: the token scan finds no occurrence "
@@ -1569,6 +1666,8 @@ def reason_group(reason):
         return "header-unit only (table cell found, no prose restatement)"
     if text.startswith("unit unknown"):
         return UNIT_UNKNOWN_LABEL
+    if text.startswith("unit found by the shared-clause rule"):
+        return "unit joined by the shared-clause rule, prose only"
     if text.startswith("unit found in the surrounding text"):
         return "unit found next to the value, token scan still unjoined"
     if text.startswith("the verification restatement"):
@@ -1595,6 +1694,33 @@ def render_report(result):
     lines.append("Date: 2026-12-10. Tool: `tools/check_table_prose.py`. "
                  "No value was changed by this check.")
     lines.append("")
+    lines.append("## Owner decisions needed")
+    lines.append("")
+    lines.append("Four DESNZ factor values live only in the ledger JSON "
+                 "(`docs/numbers/scope3-totals.json` and "
+                 "`docs/values.json`) and in no corpus text. Each one is "
+                 "a published factor of the DESNZ 2026 workbook (source "
+                 "key `DESNZ-2026`), read cell by cell; the corpus "
+                 "recipes that use the factor kinds (Category 5 waste, "
+                 "Category 4 freight, Category 6 business travel by air) "
+                 "name the source and state the formula, but print none "
+                 "of these values, while the neighbouring factors of the "
+                 "same set (grid, diesel, WTT) are printed in the recipes. "
+                 "On that evidence each value below is a value the corpus "
+                 "should print, next to its recipe, and not an internal "
+                 "calculation constant: the recipes already tell the "
+                 "reader to multiply by a factor they never give. The "
+                 "owner decides whether to print them; until then they "
+                 "stay `unit unknown` in this report, with no unit "
+                 "inferred from the workbook around them.")
+    lines.append("")
+    lines.append("| Value | Ledger row(s) | Unit in the ledger | Workbook cell (DESNZ 2026) | Recipe that needs it |")
+    lines.append("|---|---|---|---|---|")
+    lines.append("| 520.58 kgCO2e per tonne | s3-11, s3-12 | kgCO2e per tonne | 'Waste disposal'!I52, Commercial and industrial waste, Landfill (cell holds 520.58023; the ledger declares the rounding to 2 decimals) | Category 5 waste (Recipe 8) |")
+    lines.append("| 9.00687 kgCO2e per tonne | s3-06, s3-07, s3-08 | kgCO2e per tonne | 'Waste disposal'!I59, WEEE - mixed, Landfill | Category 5 waste (Recipe 8) |")
+    lines.append("| 0.07835 kgCO2e per tonne-kilometre | s3-19 | kgCO2e per tonne-kilometre | 'Freighting goods'!D57, Articulated (>33t) | Category 4 freight (Recipe 7) |")
+    lines.append("| 0.15282 kgCO2e per passenger-kilometre | s3-23 | kgCO2e per passenger-kilometre | 'Business travel- air'!E27, Long-haul, Average passenger, with radiative forcing | Category 6 business travel by air (Recipe 9) |")
+    lines.append("")
     lines.append("## Result")
     lines.append("")
     lines.append("| Result | Quantities |")
@@ -1603,6 +1729,20 @@ def render_report(result):
     lines.append("| Diverges (table and prose, different values) | %d |" % counts["diverging"])
     lines.append("| Not comparable (reason given) | %d |" % counts["not_comparable"])
     table_only, unit_unknown, true_nc = taxonomy_counts(result)
+    lines.append("")
+    lines.append("Sixth pass (%s): the shared-clause rule (Rule C) joins "
+                 "a bare value to the single unit expression of its "
+                 "clause run. Four of the six quantities that the fifth "
+                 "pass found beside their unit are now joined to a "
+                 "prose occurrence (2.0, 1.9, 0.5 and 53.1 MWh per site, "
+                 "all at `corpus/20-calculation-recipes.md:138`); they "
+                 "stay not comparable because no table occurrence exists "
+                 "to compare them against. Two stay unjoined "
+                 "(113,801 sites and 37,590 towers): their noun is the "
+                 "measure of the count, and an energy unit stands in "
+                 "the same sentence, so the rule refuses to borrow it. "
+                 "No quantity moved to coincides or diverges."
+                 % SIXTH_COMMIT)
     lines.append("")
     lines.append("Taxonomy since the fifth pass (%s): the not-comparable "
                  "count mixes two different things. %d quantities occur "

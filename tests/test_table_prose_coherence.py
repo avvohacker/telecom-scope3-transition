@@ -71,11 +71,13 @@ class TestTableProseCoherence(unittest.TestCase):
         for entry in unit_unknown:
             self.assertTrue(entry.get("unit_search"))
             self.assertFalse(entry["unit_search"].get("found"))
-        # the six quantities whose unit stands next to the value are
-        # found by the search and stay out of unit unknown
+        # Sixth pass: four of the six quantities whose unit stands
+        # next to the value are now joined by the shared-clause rule;
+        # two (the site and tower counts) stay unjoined, for the
+        # reason the rule states
         found = [e for e in result["not_comparable"]
                  if tp.reason_group(e.get("reason", "")).startswith("unit found")]
-        self.assertEqual(len(found), 6)
+        self.assertEqual(len(found), 2)
         committed = (ROOT / "docs/reports/table-prose-coherence.md")\
             .read_text(encoding="utf-8")
         self.assertIn("Table only, no prose counterpart | 135 |", committed)
@@ -83,6 +85,34 @@ class TestTableProseCoherence(unittest.TestCase):
         self.assertIn("Not comparable (true) | 89 |", committed)
         self.assertIn("Total | 389 |", committed)
         self.assertIn("## Unit unknown quantities", committed)
+
+    def test_shared_clause_rule_joins_regional_intensities(self):
+        # Rule C (sixth pass): a bare regional value takes the single
+        # unit expression of its clause run. "2.0 in Europe" after
+        # "11.0 MWh per communications site" joins as MWh per site;
+        # the counts "113,801 sites" and "37,590 towers" refuse,
+        # because an energy unit stands in the same sentence.
+        clauses = tp.collect_sentence_occurrences(tp.corpus_files())
+        self.assertIn(("2", "mwh per site"), clauses)
+        self.assertIn(("1.9", "mwh per site"), clauses)
+        self.assertIn(("0.5", "mwh per site"), clauses)
+        self.assertIn(("53.1", "mwh per site"), clauses)
+        self.assertNotIn(("113801", "sites"), clauses)
+        self.assertNotIn(("37590", "towers"), clauses)
+        result = tp.run_comparison()
+        joined = [e for e in result["not_comparable"]
+                  if tp.reason_group(e.get("reason", ""))
+                  .startswith("unit joined")]
+        self.assertEqual(len(joined), 4)
+        counts = result["counts"]
+        self.assertEqual(counts["coincides"] + counts["diverging"]
+                         + counts["not_comparable"], 389)
+        committed = (ROOT / "docs/reports/table-prose-coherence.md")\
+            .read_text(encoding="utf-8")
+        self.assertIn("## Owner decisions needed", committed)
+        for marker in ("520.58", "9.00687", "0.07835", "0.15282",
+                       "DESNZ 2026"):
+            self.assertIn(marker, committed)
 
     def test_same_sentence_guard_refuses_noun_measures(self):
         # Rule S guard: "113,801 sites" must not take the sentence's MWh.

@@ -2,6 +2,17 @@
 
 Date: 2026-12-10. Tool: `tools/check_table_prose.py`. No value was changed by this check.
 
+## Owner decisions needed
+
+Four DESNZ factor values live only in the ledger JSON (`docs/numbers/scope3-totals.json` and `docs/values.json`) and in no corpus text. Each one is a published factor of the DESNZ 2026 workbook (source key `DESNZ-2026`), read cell by cell; the corpus recipes that use the factor kinds (Category 5 waste, Category 4 freight, Category 6 business travel by air) name the source and state the formula, but print none of these values, while the neighbouring factors of the same set (grid, diesel, WTT) are printed in the recipes. On that evidence each value below is a value the corpus should print, next to its recipe, and not an internal calculation constant: the recipes already tell the reader to multiply by a factor they never give. The owner decides whether to print them; until then they stay `unit unknown` in this report, with no unit inferred from the workbook around them.
+
+| Value | Ledger row(s) | Unit in the ledger | Workbook cell (DESNZ 2026) | Recipe that needs it |
+|---|---|---|---|---|
+| 520.58 kgCO2e per tonne | s3-11, s3-12 | kgCO2e per tonne | 'Waste disposal'!I52, Commercial and industrial waste, Landfill (cell holds 520.58023; the ledger declares the rounding to 2 decimals) | Category 5 waste (Recipe 8) |
+| 9.00687 kgCO2e per tonne | s3-06, s3-07, s3-08 | kgCO2e per tonne | 'Waste disposal'!I59, WEEE - mixed, Landfill | Category 5 waste (Recipe 8) |
+| 0.07835 kgCO2e per tonne-kilometre | s3-19 | kgCO2e per tonne-kilometre | 'Freighting goods'!D57, Articulated (>33t) | Category 4 freight (Recipe 7) |
+| 0.15282 kgCO2e per passenger-kilometre | s3-23 | kgCO2e per passenger-kilometre | 'Business travel- air'!E27, Long-haul, Average passenger, with radiative forcing | Category 6 business travel by air (Recipe 9) |
+
 ## Result
 
 | Result | Quantities |
@@ -9,6 +20,8 @@ Date: 2026-12-10. Tool: `tools/check_table_prose.py`. No value was changed by th
 | Coincides (table and prose, same value) | 155 |
 | Diverges (table and prose, different values) | 0 |
 | Not comparable (reason given) | 234 |
+
+Sixth pass (3eb495a): the shared-clause rule (Rule C) joins a bare value to the single unit expression of its clause run. Four of the six quantities that the fifth pass found beside their unit are now joined to a prose occurrence (2.0, 1.9, 0.5 and 53.1 MWh per site, all at `corpus/20-calculation-recipes.md:138`); they stay not comparable because no table occurrence exists to compare them against. Two stay unjoined (113,801 sites and 37,590 towers): their noun is the measure of the count, and an energy unit stands in the same sentence, so the rule refuses to borrow it. No quantity moved to coincides or diverges.
 
 Taxonomy since the fifth pass (88e8a4f): the not-comparable count mixes two different things. 135 quantities occur only in a card table and have no prose counterpart to compare against (table only, no prose counterpart): the prose never repeats them, so there is nothing to check for coherence, and they are not a defect. 10 quantities have no unit word next to the printed value (unit unknown): that is a true limit of this scan, and each one is listed below with the full line that carries the value. The true not-comparable remainder is 89. Coincides + diverging + true not comparable + table only + unit unknown = 389, the compared total.
 
@@ -152,8 +165,9 @@ Counted by cause, largest first. A quantity stays here when no declared mechanic
 | same quantity, different stated perimeter, vintage or derivation | 9 |
 | verification restatement with no prose occurrence in its chapter | 9 |
 | prose only, and no ledger row anchors it | 8 |
-| unit found next to the value, token scan still unjoined | 6 |
+| unit joined by the shared-clause rule, prose only | 4 |
 | research cell and ledger row name different perimeters | 2 |
+| unit found next to the value, token scan still unjoined | 2 |
 | the 100 tCO2e figure is a rounding precision, not a measured quantity; | 1 |
 | the audit (docs/reports/research-source-audit.md) already records this | 1 |
 | the verification row states a range, not one value | 1 |
@@ -344,14 +358,14 @@ Each quantity below was searched in the surrounding corpus text for its unit wor
 | Quantity | Reason | Places |
 |---|---|---|
 | 0.03682 kgco2e per kwh [c3-01, cr-12, ef-07, vr-10] | occurs only in prose; no table occurrence to compare | corpus/04-emission-factors.md:56 (prose); corpus/07-cat3-fuel-energy-related.md:55 (prose); corpus/reference/verification.md:207 (prose) |
-| 0.5 mwh per site [cr-61] | unit found in the surrounding text (corpus/20-calculation-recipes.md:138); the token scan still finds no value-and-unit occurrence to compare | - |
+| 0.5 mwh per site [cr-61] | unit found by the shared-clause rule (corpus/20-calculation-recipes.md:138); prose occurrence only, no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
 | 0.61101 kgco2e per litre [c3-03, cr-11, ef-08, vr-11] | occurs only in prose; no table occurrence to compare | corpus/04-emission-factors.md:56 (prose); corpus/07-cat3-fuel-energy-related.md:55 (prose); corpus/20-calculation-recipes.md:54 (prose); corpus/reference/verification.md:207 (prose) |
-| 1.9 mwh per site [cr-60] | unit found in the surrounding text (corpus/20-calculation-recipes.md:138); the token scan still finds no value-and-unit occurrence to compare | - |
+| 1.9 mwh per site [cr-60] | unit found by the shared-clause rule (corpus/20-calculation-recipes.md:138); prose occurrence only, no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
 | 100 tco2e [bib-02, eq-18] | the 100 tCO2e figure is a rounding precision, not a measured quantity; the summary already records eq-18/bib-02 as mismatch | corpus/reference/bibliography.md:411 (prose); corpus/reference/company-data-cards.md:28 (prose); corpus/reference/company-data-cards.md:290 (prose); corpus/reference/company-data-cards.md:294 (prose); corpus/reference/company-data-cards.md:347 (prose) |
 | 10141734 tco2e [dt-01] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:110 (prose) |
 | 102 mwh [cr-83] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
 | 11 mwh per site [cr-58] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
-| 113801 sites [cr-64] | unit found in the surrounding text (corpus/20-calculation-recipes.md:138); the token scan still finds no value-and-unit occurrence to compare | - |
+| 113801 sites [cr-64] | unit found in the surrounding text (corpus/20-calculation-recipes.md:138) but still unjoined: the value is joined to no table cell and no clause gives it a plain unit (scanner limit) | - |
 | 12.5 mwh [cr-82] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
 | 1421442 mwh [cr-63] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
 | 1623917 tco2e [eq-15] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:294 (prose) |
@@ -359,7 +373,7 @@ Each quantity below was searched in the surrounding corpus text for its unit wor
 | 18189022 tco2e [vz-04] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:238 (prose) |
 | 1862225 tco2e [bt-02] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:184 (prose); corpus/reference/company-data-cards.md:329 (prose) |
 | 1888096 tco2e [eq-16] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:294 (prose) |
-| 2 mwh per site [cr-59] | unit found in the surrounding text (corpus/04-emission-factors.md:78); the token scan still finds no value-and-unit occurrence to compare | - |
+| 2 mwh per site [cr-59] | unit found by the shared-clause rule (corpus/20-calculation-recipes.md:138); prose occurrence only, no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
 | 2005643 tco2e [tef-05] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:150 (prose) |
 | 2025399.85 tco2e [tim-01] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:202 (prose) |
 | 207907 tco2e [bt-05] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:184 (prose) |
@@ -375,10 +389,10 @@ Each quantity below was searched in the surrounding corpus text for its unit wor
 | 3345937 tco2e [bt-09] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:186 (prose) |
 | 3426268 mwh [cr-69] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
 | 35060 tco2e [tef-04] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:150 (prose) |
-| 37590 towers [cr-67] | unit found in the surrounding text (corpus/20-calculation-recipes.md:138); the token scan still finds no value-and-unit occurrence to compare | - |
+| 37590 towers [cr-67] | unit found in the surrounding text (corpus/20-calculation-recipes.md:138) but still unjoined: the value is joined to no table cell and no clause gives it a plain unit (scanner limit) | - |
 | 3833903 mwh [cr-66] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
 | 414708.87 tco2e [cx-03] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:274 (prose) |
-| 53.1 mwh per site [cr-62] | unit found in the surrounding text (corpus/20-calculation-recipes.md:138); the token scan still finds no value-and-unit occurrence to compare | - |
+| 53.1 mwh per site [cr-62] | unit found by the shared-clause rule (corpus/20-calculation-recipes.md:138); prose occurrence only, no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
 | 59111 tco2e [bt-01] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:182 (prose) |
 | 654765 tco2e [bt-08] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:186 (prose) |
 | 7831938 tco2e [att-04] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:224 (prose) |
