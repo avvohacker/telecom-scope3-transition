@@ -271,6 +271,30 @@ def page_line_carries_value(text, quote, canonical_source, radius=3):
     return False
 
 
+def scope_tokens(text):
+    """Return the Scope numbers a text names, as {'1', '2', '3', '1+2'}.
+
+    The combined form is recognised in its printed variants (Scope 1+2,
+    Scope 1, 2 and 3, Total Scopes 1 & 2); a combined token never also
+    counts as its parts, so a page that prints only a combined total does
+    not claim to print Scope 1 alone.
+    """
+    lowered = (text or "").lower()
+    found = set()
+    # A comma joins scopes only before another digit and no word, so the
+    # comma of 'Scope 1, 2025 column' stays a separator of the sentence.
+    # Years (2025, FY25) are not scopes: a scope number is one digit, and a
+    # comma joins scopes only before a single scope digit, so the comma of
+    # 'Scope 1, 2025 column' stays a separator of the sentence.
+    for match in re.finditer(r"scopes?\s*(\d(?:\s*(?:\+|,(?=\s*\d(?!\d))|&|and\s+)\s*\d(?!\d))*)", lowered):
+        parts = [part.strip() for part in re.split(r"\+|,|&|\band\b", match.group(1)) if part.strip()]
+        if parts == ["1", "2"]:
+            found.add("1+2")
+        else:
+            found.update(parts)
+    return found
+
+
 def same_at_printed_precision(cell_value, printed):
     """Compare a stored number with a printed one at the precision of the print.
 
@@ -565,6 +589,36 @@ def validate(ledger, chapter_text, card_digests, root=None, evidence=None, recor
                     problems.append(
                         "%s: the quoted line does not carry the source value %s"
                         % (rid, row.get("source_value")))
+            # A matches page row also promises that its label is the page's:
+            # a value can sit on the page under another row, and then the
+            # figure matches but the label does not (the wrong-label case:
+            # 31,853.30 printed as Scope 1, kept as Scope 1+2 market-based).
+            # A single Scope named in the label must appear on the recorded
+            # page. A combined Scope 1+2 must appear near the quoted value,
+            # because a page can print that total for another row while this
+            # value belongs to one Scope alone; the window is wider than the
+            # value check above because tables print a label many lines
+            # above its last value.
+            if via == "page" and row.get("verdict") == "matches":
+                page_text = entry.get("text") or ""
+                label_scopes = scope_tokens(row.get("row_label") or "")
+                printed_scopes = scope_tokens(page_text)
+                for scope in sorted(label_scopes):
+                    if scope == "1+2":
+                        line = page_line_of(page_text, quote or "")
+                        lines = page_text.split("\n")
+                        window = ""
+                        if line is not None:
+                            window = "\n".join(lines[max(0, line - 11):line + 10])
+                        if "1+2" not in scope_tokens(window):
+                            problems.append(
+                                "%s: the label names a combined Scope 1+2 but the quoted value "
+                                "does not sit under one on the recorded page" % rid)
+                    elif scope not in printed_scopes and not (
+                            "1+2" in printed_scopes and scope in ("1", "2")):
+                        problems.append(
+                            "%s: the label names Scope %s but the recorded page does not print it"
+                            % (rid, scope))
 
         if row.get("page_line") is not None and not evidence_id:
             problems.append("%s: a page line needs a page of recorded text" % rid)

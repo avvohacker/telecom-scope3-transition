@@ -631,6 +631,22 @@ class ViaTest(unittest.TestCase):
         problems = self.problems(ledger)
         self.assertTrue(any("cannot print the corpus value" in problem for problem in problems), problems)
 
+    def test_a_page_value_under_a_wrong_label_fails(self):
+        # The wrong-label case: the value is on the page, but under another
+        # row. A matches verdict promises value and label, so the label
+        # Scope 1+2 market-based must fail when the page prints Scope 1
+        # alone; correcting the label to the printed row passes.
+        text = "Gross Scope 1 GHG emissions\ntCO2eq\n31,853.30\n"
+        ledger = self.ledger(unit="tCO2e", corpus_text="31,853 tCO2e",
+                             corpus_value="31853", source_value="31853.3",
+                             row_label="TIM - Scope 1+2 market-based, 2025 column",
+                             quoted_line="31,853.30", round=0)
+        problems = self.problems(ledger, text=text, chapter="the value is 31,853 tCO2e")
+        self.assertTrue(any("the label names" in problem for problem in problems), problems)
+        ledger["rows"][0]["row_label"] = "TIM - Scope 1, 2025 column"
+        self.assertEqual(self.problems(ledger, text=text,
+                                       chapter="the value is 31,853 tCO2e"), [])
+
     def test_a_not_verifiable_page_names_the_page_that_was_read(self):
         ledger = self.ledger(verdict="not verifiable", source_value=None, evidence=None,
                              quoted_line=None, pdf_page=None, cloud_page="PDF page 35",

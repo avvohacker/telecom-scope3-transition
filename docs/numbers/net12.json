@@ -41,7 +41,7 @@
       "unit": "kWh",
       "card": "gsmai-going-green-4e-2025",
       "verdict": "not verifiable",
-      "reason": "the benchmark comes from a public excerpt of page 11 of the GSMA Intelligence report; the report is not on disk and the excerpt carries no readable page",
+      "reason": "file not downloaded, access reserved: the report (card gsmai-going-green-4e-2025, 22 pages, March 2025) is locked behind a free GSMA Intelligence account; the official page https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition returned HTTP 200 on 2026-12-10 and states 'Create a free account or sign in to access and download this report', no PDF was obtained and no third-party copy was used, so the benchmark on p. 11 was not read",
       "page": "cited: gsmai-going-green-4e-2025; the file was not read"
     }
   ],

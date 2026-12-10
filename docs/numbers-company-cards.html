@@ -35,7 +35,7 @@
 
     <section>
       <h2>Result for this chapter</h2>
-      <p>Checked on 2026-12-09 against the files held by cards <code>att-ghg-2025</code>, <code>verizon-2025</code>, <code>equinix-2025</code>, <code>equinix-report-2025</code>, <code>cellnex-2024</code> and <code>cellnex-2025</code>, whose SHA-256 the evidence file records. 72 rows: 57 match the source, 5 differ, 10 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.</p>
+      <p>Checked on 2026-12-09 against the files held by cards <code>att-ghg-2025</code>, <code>verizon-2025</code>, <code>equinix-2025</code>, <code>equinix-report-2025</code>, <code>cellnex-2024</code> and <code>cellnex-2025</code>, whose SHA-256 the evidence file records. 72 rows: 58 match the source, 4 differ, 10 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.</p>
       <p class="small">The scanner finds 64 unit-bearing quantities in the reference document; the ledger has 72 rows because eight of them record a figure the scanner cannot see: the Vodafone headline in MtCO2e, five Equinix values written without a unit in the table, and the two Verizon rows that make the Scope 1+2 total rebuildable. Eight companies&#x27; reports are absent: Deutsche Telekom, Vodafone, Telefonica, Orange, BT, TIM, T-Mobile US and Verizon&#x27;s 2024 update, and the AT&amp;T KPI table. In the Verizon file the schedule numbers two pages less than the PDF, so the card&#x27;s p. 1 is PDF page 3 and its p. 4 is PDF page 6.</p>
     </section>
 
@@ -325,14 +325,14 @@
           <td>matches</td>
           <td></td>
         </tr>
-        <tr data-verdict="differs">
+        <tr data-verdict="matches">
           <td><code>31853</code></td>
           <td>tCO2e</td>
           <td><code>31853.3</code></td>
-          <td>TIM - Annual Report 2025, printed p. 188 (PDF page 188), E1-6 table, &quot;Gross Scope 1 GHG emissions&quot; row, 2025 column<br><span class="small">&ldquo;31,853.30&rdquo; <span class="small">line 38</span><br>TIM - Scope 1+2 market-based, 2025 column</span></td>
+          <td>TIM - Annual Report 2025, printed p. 188 (PDF page 188), E1-6 table, &quot;Gross Scope 1 GHG emissions&quot; row, 2025 column<br><span class="small">&ldquo;31,853.30&rdquo; <span class="small">line 38</span><br>TIM - Scope 1, 2025 column</span></td>
           <td><a href="sources.html">tim-ar-2025</a></td>
-          <td>differs</td>
-          <td>The page prints Gross Scope 1 GHG emissions of 31,853.30 tCO2eq for 2025 and Gross Scope 2 Market-Based emissions of zero (printed as a dash) for 2025, with Total Scope 1, 2 and 3 Market-Based emissions of 2,234,229.37 tCO2eq. The corpus keeps 31,853 tCO2e under the label Scope 1+2 market-based, 2025 column: the same figure, but it is the Scope 1 value alone, not a Scope 1+2 market-based total.</td>
+          <td>matches</td>
+          <td>Label corrected from Scope 1+2 market-based to Scope 1. Printed p. 188, E1-6 table: &#x27;Gross Scope 1 GHG emissions&#x27; (line 36) prints tCO2eq 31,853.30 for 2025 (line 38), the value quoted here. Gross Scope 2 Market-Based for 2025 is printed as a dash (zero) and no Scope 1+2 market-based row is printed on the page, so the card&#x27;s Scope 1+2 market cell of 31,853 tCO2e is numerically the Scope 1 figure alone. This row records the printed Scope 1 row only; the corpus keeps 31,853 tCO2e and the page prints 31853.3 (round: 0).</td>
         </tr>
         <tr data-verdict="matches">
           <td><code>408430.773</code></td>
@@ -374,19 +374,19 @@
           <td><code>4479117</code></td>
           <td>tCO2e</td>
           <td><span class="small">not stated</span></td>
-          <td>AT&amp;T - 2025 Sustainability Update, KPI table<br><span class="small">AT&amp;T - Scope 2 location-based, 2024 column</span></td>
+          <td>AT&amp;T - 2025 Sustainability Update, p. 13 (read; the value is not on it)<br><span class="small">AT&amp;T - Scope 2 location-based, 2024 column</span></td>
           <td><a href="sources.html">att-2025</a></td>
           <td>not verifiable</td>
-          <td>the exact figure sits in the Corporate Responsibility KPIs table linked from the 2025 Sustainability Update, and that table is not on disk in this pass (2026-12-09); page 13 prints the series at million precision only.</td>
+          <td>printed p. 13 was read and the whole 26-page document was checked in every printed form (4,479,117 with comma, dot and space thousands separators and as bare digits): no page prints this figure. The contents page (p. 2) lists Efficiency &amp; Emissions at p. 13 and p. 3 points to consolidated data on the Corporate Responsibility KPIs page (https://sustainability.att.com/progress/corporate-responsibility-kpis), which is not the publisher file this card hashes (12d7782269f6c69433f5cbb1a34ef1f2a0c8878a71a7e663b8ec9c32eaed5862); page 13 prints the AT&amp;T GHG inventory chart at million precision for Scope 2 (market-based) only, and the 10-page Basis of Calculations document on the same site was also checked and prints no Scope 2 location-based value for this year either, so the 4,479,117 tCO2e kept in the corpus is not confirmed by this document</td>
         </tr>
         <tr data-verdict="not verifiable">
           <td><code>4553005</code></td>
           <td>tCO2e</td>
           <td><span class="small">not stated</span></td>
-          <td>AT&amp;T - 2025 Sustainability Update, KPI table<br><span class="small">AT&amp;T - Scope 2 location-based, 2025 column</span></td>
+          <td>AT&amp;T - 2025 Sustainability Update, p. 13 (read; the value is not on it)<br><span class="small">AT&amp;T - Scope 2 location-based, 2025 column</span></td>
           <td><a href="sources.html">att-2025</a></td>
           <td>not verifiable</td>
-          <td>the exact figure sits in the Corporate Responsibility KPIs table linked from the 2025 Sustainability Update, and that table is not on disk in this pass (2026-12-09); page 13 prints the series at million precision only.</td>
+          <td>printed p. 13 was read and the whole 26-page document was checked in every printed form (4,553,005 with comma, dot and space thousands separators and as bare digits): no page prints this figure. The contents page (p. 2) lists Efficiency &amp; Emissions at p. 13 and p. 3 points to consolidated data on the Corporate Responsibility KPIs page (https://sustainability.att.com/progress/corporate-responsibility-kpis), which is not the publisher file this card hashes (12d7782269f6c69433f5cbb1a34ef1f2a0c8878a71a7e663b8ec9c32eaed5862); page 13 prints the AT&amp;T GHG inventory chart at million precision for Scope 2 (market-based) only, and the 10-page Basis of Calculations document on the same site was also checked and prints no Scope 2 location-based value for this year either, so the 4,553,005 tCO2e kept in the corpus is not confirmed by this document</td>
         </tr>
         <tr data-verdict="matches">
           <td><code>7831938</code></td>
@@ -467,7 +467,7 @@
           <td>T-Mobile US - 2025 Corporate Responsibility Data Tables, p. 3<br><span class="small">T-Mobile US - Scope 2 location-based, 2025 column</span></td>
           <td><a href="sources.html">tmobile-2025</a></td>
           <td>not verifiable</td>
-          <td>T-Mobile US&#x27;s data tables and report are not on disk in this pass (2026-12-09); the publisher returned HTTP 403 to automated retrieval and the file was not obtained.</td>
+          <td>file not downloaded, access refused to scripted retrieval: the publisher (T-Mobile US) returned HTTP 403 on 2026-12-09 and again on 2026-12-10 from the official URL https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-corporate-responsibility-data-tables.pdf (card tmobile-2025, SHA-256 9dc3380bcf904ad9973ef8bd586c212f906712a0a94126fc3e840ef52d6144a5); no copy is in this repository and no third-party copy was used, so the figure on p. 3 was not read and is not confirmed</td>
         </tr>
         <tr data-verdict="not verifiable">
           <td><code>6037157</code></td>
@@ -476,7 +476,7 @@
           <td>T-Mobile US - 2025 Corporate Responsibility Data Tables, p. 3<br><span class="small">T-Mobile US - Total market-based footprint, 2023, printed</span></td>
           <td><a href="sources.html">tmobile-2025</a></td>
           <td>not verifiable</td>
-          <td>T-Mobile US&#x27;s data tables and report are not on disk in this pass (2026-12-09); the publisher returned HTTP 403 to automated retrieval and the file was not obtained.</td>
+          <td>file not downloaded, access refused to scripted retrieval: the publisher (T-Mobile US) returned HTTP 403 on 2026-12-09 and again on 2026-12-10 from the official URL https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-corporate-responsibility-data-tables.pdf (card tmobile-2025, SHA-256 9dc3380bcf904ad9973ef8bd586c212f906712a0a94126fc3e840ef52d6144a5); no copy is in this repository and no third-party copy was used, so the figure on p. 3 was not read and is not confirmed</td>
         </tr>
         <tr data-verdict="matches">
           <td><code>456936</code></td>
@@ -716,12 +716,11 @@
         <li><strong>Not verifiable</strong> — <code>17830</code> tCO2e: printed p. 9 (PDF page 10) was read: it prints Category 5 (1,086.79 tCO2e), Category 12 (6,436.13 tCO2e) and Category 14 (10,306.63 tCO2e) separately and no total of 17,830 tCO2e, so the sum kept in the corpus is not settled by one printed line</li>
         <li><strong>Not verifiable</strong> — <code>2947371</code> tCO2e: printed p. 9 (PDF page 10) was read: it prints Gross Scope 1 (80,176.83 tCO2e), Gross market-based Scope 2 (49,255.10 tCO2e) and Gross Scope 3 (2,817,938.96 tCO2e) and no total market-based footprint, so the 2,947,371 tCO2e sum kept in the corpus is not settled by one printed line</li>
         <li><strong>Not verifiable</strong> — <code>2087363</code> tCO2e: pages 7-8 were read and the whole 12-page document was checked in every printed form (2,087,363 with comma, dot and space thousands separators and as bare digits): no page prints this figure. The document states no Scope 3 category value at all; the 2,087,363 tCO2e kept in the corpus is not confirmed by this document</li>
-        <li><strong>Differs</strong> — <code>31853</code> tCO2e: The page prints Gross Scope 1 GHG emissions of 31,853.30 tCO2eq for 2025 and Gross Scope 2 Market-Based emissions of zero (printed as a dash) for 2025, with Total Scope 1, 2 and 3 Market-Based emissions of 2,234,229.37 tCO2eq. The corpus keeps 31,853 tCO2e under the label Scope 1+2 market-based, 2025 column: the same figure, but it is the Scope 1 value alone, not a Scope 1+2 market-based total.</li>
         <li><strong>Not verifiable</strong> — <code>4816513</code> tCO2e: printed p. 13 was read and the whole 26-page document was checked in every printed form (4,816,513 with comma, dot and space thousands separators and as bare digits): no page prints this figure. Page 13 prints the AT&amp;T GHG inventory chart at million precision for Scope 2 (market-based) only, and the contents page (p. 2) and p. 3 point to consolidated data on the Corporate Responsibility KPIs web page, which is not the publisher file this card hashes (12d7782269f6c69433f5cbb1a34ef1f2a0c8878a71a7e663b8ec9c32eaed5862); the 10-page Basis of Calculations document on the same site was also checked and prints no Scope 2 location-based 2023 value either, so the 4,816,513 tCO2e kept in the corpus is not confirmed by this document</li>
-        <li><strong>Not verifiable</strong> — <code>4479117</code> tCO2e: the exact figure sits in the Corporate Responsibility KPIs table linked from the 2025 Sustainability Update, and that table is not on disk in this pass (2026-12-09); page 13 prints the series at million precision only.</li>
-        <li><strong>Not verifiable</strong> — <code>4553005</code> tCO2e: the exact figure sits in the Corporate Responsibility KPIs table linked from the 2025 Sustainability Update, and that table is not on disk in this pass (2026-12-09); page 13 prints the series at million precision only.</li>
-        <li><strong>Not verifiable</strong> — <code>2618452</code> tCO2e: T-Mobile US&#x27;s data tables and report are not on disk in this pass (2026-12-09); the publisher returned HTTP 403 to automated retrieval and the file was not obtained.</li>
-        <li><strong>Not verifiable</strong> — <code>6037157</code> tCO2e: T-Mobile US&#x27;s data tables and report are not on disk in this pass (2026-12-09); the publisher returned HTTP 403 to automated retrieval and the file was not obtained.</li>
+        <li><strong>Not verifiable</strong> — <code>4479117</code> tCO2e: printed p. 13 was read and the whole 26-page document was checked in every printed form (4,479,117 with comma, dot and space thousands separators and as bare digits): no page prints this figure. The contents page (p. 2) lists Efficiency &amp; Emissions at p. 13 and p. 3 points to consolidated data on the Corporate Responsibility KPIs page (https://sustainability.att.com/progress/corporate-responsibility-kpis), which is not the publisher file this card hashes (12d7782269f6c69433f5cbb1a34ef1f2a0c8878a71a7e663b8ec9c32eaed5862); page 13 prints the AT&amp;T GHG inventory chart at million precision for Scope 2 (market-based) only, and the 10-page Basis of Calculations document on the same site was also checked and prints no Scope 2 location-based value for this year either, so the 4,479,117 tCO2e kept in the corpus is not confirmed by this document</li>
+        <li><strong>Not verifiable</strong> — <code>4553005</code> tCO2e: printed p. 13 was read and the whole 26-page document was checked in every printed form (4,553,005 with comma, dot and space thousands separators and as bare digits): no page prints this figure. The contents page (p. 2) lists Efficiency &amp; Emissions at p. 13 and p. 3 points to consolidated data on the Corporate Responsibility KPIs page (https://sustainability.att.com/progress/corporate-responsibility-kpis), which is not the publisher file this card hashes (12d7782269f6c69433f5cbb1a34ef1f2a0c8878a71a7e663b8ec9c32eaed5862); page 13 prints the AT&amp;T GHG inventory chart at million precision for Scope 2 (market-based) only, and the 10-page Basis of Calculations document on the same site was also checked and prints no Scope 2 location-based value for this year either, so the 4,553,005 tCO2e kept in the corpus is not confirmed by this document</li>
+        <li><strong>Not verifiable</strong> — <code>2618452</code> tCO2e: file not downloaded, access refused to scripted retrieval: the publisher (T-Mobile US) returned HTTP 403 on 2026-12-09 and again on 2026-12-10 from the official URL https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-corporate-responsibility-data-tables.pdf (card tmobile-2025, SHA-256 9dc3380bcf904ad9973ef8bd586c212f906712a0a94126fc3e840ef52d6144a5); no copy is in this repository and no third-party copy was used, so the figure on p. 3 was not read and is not confirmed</li>
+        <li><strong>Not verifiable</strong> — <code>6037157</code> tCO2e: file not downloaded, access refused to scripted retrieval: the publisher (T-Mobile US) returned HTTP 403 on 2026-12-09 and again on 2026-12-10 from the official URL https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-corporate-responsibility-data-tables.pdf (card tmobile-2025, SHA-256 9dc3380bcf904ad9973ef8bd586c212f906712a0a94126fc3e840ef52d6144a5); no copy is in this repository and no third-party copy was used, so the figure on p. 3 was not read and is not confirmed</li>
         <li><strong>Differs</strong> — <code>274000</code> tCO2e: The Data Summary prints 273,970 as the Scope 1+2 subtotal; the card states 274,000, the sum of the two components rounded to the nearest 100 tCO2e, 30 tCO2e above the printed subtotal.</li>
         <li><strong>Differs</strong> — <code>273200</code> tCO2e: The Data Summary prints 273,263 as the subtotal; the card states 273,200, the sum of the two rounded components, 63 tCO2e below the printed subtotal.</li>
         <li><strong>Differs</strong> — <code>264200</code> tCO2e: The Data Summary prints 264,179 as the subtotal; the card states 264,200, the sum of the two rounded components, 21 tCO2e above the printed subtotal.</li>

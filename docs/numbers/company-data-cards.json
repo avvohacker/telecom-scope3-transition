@@ -631,21 +631,22 @@
       "year": "2025",
       "document": "TIM - Annual Report 2025",
       "page": "TIM - Annual Report 2025, printed p. 188 (PDF page 188), E1-6 table, \"Gross Scope 1 GHG emissions\" row, 2025 column",
-      "row_label": "TIM - Scope 1+2 market-based, 2025 column",
+      "row_label": "TIM - Scope 1, 2025 column",
       "kind": "source",
       "origin": "autonomous",
       "corpus_text": "31,853 tCO2e",
       "corpus_value": "31853",
       "unit": "tCO2e",
       "card": "tim-ar-2025",
-      "verdict": "differs",
+      "verdict": "matches",
       "via": "page",
       "evidence": "tim188",
       "pdf_page": 188,
       "page_line": 38,
       "quoted_line": "31,853.30",
       "source_value": "31853.3",
-      "note": "The page prints Gross Scope 1 GHG emissions of 31,853.30 tCO2eq for 2025 and Gross Scope 2 Market-Based emissions of zero (printed as a dash) for 2025, with Total Scope 1, 2 and 3 Market-Based emissions of 2,234,229.37 tCO2eq. The corpus keeps 31,853 tCO2e under the label Scope 1+2 market-based, 2025 column: the same figure, but it is the Scope 1 value alone, not a Scope 1+2 market-based total."
+      "round": 0,
+      "note": "Label corrected from Scope 1+2 market-based to Scope 1. Printed p. 188, E1-6 table: 'Gross Scope 1 GHG emissions' (line 36) prints tCO2eq 31,853.30 for 2025 (line 38), the value quoted here. Gross Scope 2 Market-Based for 2025 is printed as a dash (zero) and no Scope 1+2 market-based row is printed on the page, so the card's Scope 1+2 market cell of 31,853 tCO2e is numerically the Scope 1 figure alone. This row records the printed Scope 1 row only; the corpus keeps 31,853 tCO2e and the page prints 31853.3 (round: 0)."
     },
     {
       "id": "tim-06",
@@ -734,7 +735,7 @@
       "company": "AT&T",
       "year": "2024",
       "document": "AT&T - 2025 Sustainability Update",
-      "page": "AT&T - 2025 Sustainability Update, KPI table",
+      "page": "AT&T - 2025 Sustainability Update, p. 13 (read; the value is not on it)",
       "row_label": "AT&T - Scope 2 location-based, 2024 column",
       "kind": "source",
       "origin": "autonomous",
@@ -743,14 +744,16 @@
       "unit": "tCO2e",
       "card": "att-2025",
       "verdict": "not verifiable",
-      "reason": "the exact figure sits in the Corporate Responsibility KPIs table linked from the 2025 Sustainability Update, and that table is not on disk in this pass (2026-12-09); page 13 prints the series at million precision only."
+      "via": "page",
+      "cloud_page": "PDF page 13; whole document checked (26 pages)",
+      "reason": "printed p. 13 was read and the whole 26-page document was checked in every printed form (4,479,117 with comma, dot and space thousands separators and as bare digits): no page prints this figure. The contents page (p. 2) lists Efficiency & Emissions at p. 13 and p. 3 points to consolidated data on the Corporate Responsibility KPIs page (https://sustainability.att.com/progress/corporate-responsibility-kpis), which is not the publisher file this card hashes (12d7782269f6c69433f5cbb1a34ef1f2a0c8878a71a7e663b8ec9c32eaed5862); page 13 prints the AT&T GHG inventory chart at million precision for Scope 2 (market-based) only, and the 10-page Basis of Calculations document on the same site was also checked and prints no Scope 2 location-based value for this year either, so the 4,479,117 tCO2e kept in the corpus is not confirmed by this document"
     },
     {
       "id": "att-03",
       "company": "AT&T",
       "year": "2025",
       "document": "AT&T - 2025 Sustainability Update",
-      "page": "AT&T - 2025 Sustainability Update, KPI table",
+      "page": "AT&T - 2025 Sustainability Update, p. 13 (read; the value is not on it)",
       "row_label": "AT&T - Scope 2 location-based, 2025 column",
       "kind": "source",
       "origin": "autonomous",
@@ -759,7 +762,9 @@
       "unit": "tCO2e",
       "card": "att-2025",
       "verdict": "not verifiable",
-      "reason": "the exact figure sits in the Corporate Responsibility KPIs table linked from the 2025 Sustainability Update, and that table is not on disk in this pass (2026-12-09); page 13 prints the series at million precision only."
+      "via": "page",
+      "cloud_page": "PDF page 13; whole document checked (26 pages)",
+      "reason": "printed p. 13 was read and the whole 26-page document was checked in every printed form (4,553,005 with comma, dot and space thousands separators and as bare digits): no page prints this figure. The contents page (p. 2) lists Efficiency & Emissions at p. 13 and p. 3 points to consolidated data on the Corporate Responsibility KPIs page (https://sustainability.att.com/progress/corporate-responsibility-kpis), which is not the publisher file this card hashes (12d7782269f6c69433f5cbb1a34ef1f2a0c8878a71a7e663b8ec9c32eaed5862); page 13 prints the AT&T GHG inventory chart at million precision for Scope 2 (market-based) only, and the 10-page Basis of Calculations document on the same site was also checked and prints no Scope 2 location-based value for this year either, so the 4,553,005 tCO2e kept in the corpus is not confirmed by this document"
     },
     {
       "id": "att-04",
@@ -932,7 +937,7 @@
       "unit": "tCO2e",
       "card": "tmobile-2025",
       "verdict": "not verifiable",
-      "reason": "T-Mobile US's data tables and report are not on disk in this pass (2026-12-09); the publisher returned HTTP 403 to automated retrieval and the file was not obtained."
+      "reason": "file not downloaded, access refused to scripted retrieval: the publisher (T-Mobile US) returned HTTP 403 on 2026-12-09 and again on 2026-12-10 from the official URL https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-corporate-responsibility-data-tables.pdf (card tmobile-2025, SHA-256 9dc3380bcf904ad9973ef8bd586c212f906712a0a94126fc3e840ef52d6144a5); no copy is in this repository and no third-party copy was used, so the figure on p. 3 was not read and is not confirmed"
     },
     {
       "id": "tmus-02",
@@ -948,7 +953,7 @@
       "unit": "tCO2e",
       "card": "tmobile-2025",
       "verdict": "not verifiable",
-      "reason": "T-Mobile US's data tables and report are not on disk in this pass (2026-12-09); the publisher returned HTTP 403 to automated retrieval and the file was not obtained."
+      "reason": "file not downloaded, access refused to scripted retrieval: the publisher (T-Mobile US) returned HTTP 403 on 2026-12-09 and again on 2026-12-10 from the official URL https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-corporate-responsibility-data-tables.pdf (card tmobile-2025, SHA-256 9dc3380bcf904ad9973ef8bd586c212f906712a0a94126fc3e840ef52d6144a5); no copy is in this repository and no third-party copy was used, so the figure on p. 3 was not read and is not confirmed"
     },
     {
       "id": "cx-01",

@@ -24,7 +24,7 @@
       "unit": "kgCO2e",
       "card": "cordella-2021",
       "verdict": "not verifiable",
-      "reason": "six retrieval attempts on 2026-12-09 failed: the DOI, the Wiley PDF, the open-access Springer PDF and the JRC handle returned HTTP 403 or a stub page, and no archive copy of the PDF exists, so the figure was not read",
+      "reason": "file not read: no readable copy was obtained. On 2026-12-09 six addresses failed (DOI and Wiley PDF HTTP 403, Springer PDF a consent page, JRC handle and bitstream stub pages) and on 2026-12-10 the DOI again returned HTTP 403, the Springer PDF again returned a 3,038-byte consent page and the official JRC PDF URL returned a 244-byte HTML stub, so neither the article (card cordella-2021, which declares no hash) nor the underlying JRC assessment could be read in this pass; no third-party copy was used",
       "page": "cited: cordella-2021; the file was not read"
     }
   ]
