@@ -167,6 +167,33 @@ Each of the 24 quantities listed as unprovenanced in the third pass was searched
 
 Searched and not found: 0.005 mtco2e (CELLNEX-2025, 424 pages checked), 2.193 mtco2e (TIM-CTP-2026, 30 pages checked).
 
+## Table-only quantities with no ledger row, resolved (f58ffe3)
+
+20 quantities occur only in a company-card table and no ledger row states the same quantity. Each one was re-searched in every ledger at scale (the same conversion and printed-precision rounding as Rule A, over all chapters, not only the company chapter), in point and comma decimal forms, with and without thousands separators and with the unit written out; failing that, the extracted text of the document its card declares was searched again in the same forms. 4 are anchored by a register row at scale (Rule A), 14 more are anchored in the declared source text, and 2 were searched in both places and not found; those 2 stay in `docs/reports/unprovenanced-numbers.md` with the pages checked for each. Anchoring records provenance only: every one of the 20 stays table only in the taxonomy above, because no prose occurrence exists to compare it against, so the total is unchanged: 155 coincides + 0 diverges + 89 truly not comparable + 135 table only + 10 unit unknown = 389.
+
+| Quantity | Anchored by register row | Anchored in declared source text | Searched, not found |
+|---|---|---|---|
+| 0.005 mtco2e | - | - | CELLNEX-2025, 424 pages checked |
+| 0.032 mtco2e | tim-05 | - | - |
+| 0.094 mtco2e | - | TMOBILE-2025, p. 3: 94,243 tCO2e, Scope 1 emissions, 2025 column | - |
+| 0.129 mtco2e | - | TELEFONICA-AR-2025, p. 104: 129,432 tCO2e, Scopes 1+2 (market-based method), 2025 column | - |
+| 0.24 mtco2e | - | DT-AR-2025, p. 133: 240,165 tCO2e, Scope 1 and 2 (market-based), 2025 | - |
+| 0.264 mtco2e | eq-09 | - | - |
+| 0.27 mtco2e | - | VODAFONE-AR-2025, p. 41: 0.27 million tonnes CO2e, Total Scope 1 and Scope 2 (market-based), continuing operations, FY25; also p.12 summary table | - |
+| 0.603 mtco2e | - | CELLNEX-2025, p. 101: 603,073 tCO2e, Total Gross indirect (Scope 3) GHG emissions, 2025 column | - |
+| 0.65 mtco2e | - | BT-AR-2025, p. 73: 649,572 tCO2e, SBTi Scope 1 & 2 worldwide (location-based), FY25 column, p.73 (printed p.71) | - |
+| 0.852 mtco2e | - | ORANGE-URD-2025, p. 381: 851,608 tons CO2eq, GHG emissions from scopes 1 and 2 (market based), 2025 (PDF page 383, printed p.381) | - |
+| 1.624 mtco2e | eq-15 | - | - |
+| 11.999 mtco2e | vz-05 | - | - |
+| 2.193 mtco2e | - | - | TIM-CTP-2026, 30 pages checked |
+| 2.202 mtco2e | - | TIM-AR-2025, p. 188: 2,202,376.07 tCO2eq, Gross Scope 3 GHG emissions, 2025 column | - |
+| 2.224 mtco2e | - | TIM-CTP-2026, p. 16: 2.223,5 ktCO2e, FY25 total, chart p.16 (2.224 MtCO2e at card precision); PDF page 20 | - |
+| 2.8 mtco2e | - | TELEFONICA-AR-2025, p. 104: 2,800,109 tCO2e, Scope 3 significant categories, 2025 column | - |
+| 2.854 mtco2e | - | BT-AR-2025, p. 73: 2,853,536 tCO2e, Scope 3 emissions, FY25 column, p.73 (printed p.71) | - |
+| 4.055 mtco2e | - | ORANGE-URD-2025, p. 381: 4,054,932 tons CO2eq, scope 3 (market based), 2025 (PDF page 383, printed p.381) | - |
+| 4.991 mtco2e | - | TMOBILE-2025, p. 3: 4,991,221 tCO2e, Total Scope 3 emissions, 2025 column | - |
+| 8.507 mtco2e | - | DT-AR-2025, p. 133: 8,507,234 tCO2e, Scope 3 (total), 2025 | - |
+
 ## Why quantities stay not comparable
 
 Counted by cause, largest first. A quantity stays here when no declared mechanical rule joins its two places, or when only one place exists.

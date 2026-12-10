@@ -189,6 +189,29 @@ class TestTableProseCoherence(unittest.TestCase):
             self.assertIn("pages checked", register)
             searched = entry.get("source_search") or {}
             self.assertGreater(searched.get("pages_checked", 0), 0)
+        # Eighth pass: the 20 table-only quantities with no ledger row
+        # were re-searched in every ledger at scale and re-checked in
+        # their declared source text. 4 anchor by register row (Rule
+        # A), 14 in the source text, 2 searched everywhere and not
+        # found; all 20 stay table-only in the taxonomy, total 389.
+        twenty = [e for e in result["not_comparable"]
+                  if str(e.get("reason", "")).startswith(
+                      "table only, and no ledger row")]
+        self.assertEqual(len(twenty), 20)
+        self.assertEqual({e["label"] for e in twenty if e.get("anchor")},
+                         {"0.032 mtco2e", "0.264 mtco2e", "1.624 mtco2e",
+                          "11.999 mtco2e"})
+        self.assertEqual(len([e for e in twenty if e.get("source_anchor")]), 14)
+        self.assertEqual(
+            {e["label"] for e in twenty
+             if e.get("disposition") == "unprovenanced"},
+            {"0.005 mtco2e", "2.193 mtco2e"})
+        for entry in twenty:
+            if entry.get("disposition") == "unprovenanced":
+                searched = entry.get("source_search") or {}
+                self.assertGreater(searched.get("pages_checked", 0), 0,
+                                   entry["label"])
+                self.assertIn(entry["label"], register)
         prose_only = result["prose_only"]
         self.assertEqual(len(prose_only), 32)
         self.assertTrue(all(e.get("rows") for e in prose_only),

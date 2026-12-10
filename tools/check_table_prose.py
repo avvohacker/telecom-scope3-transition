@@ -82,6 +82,12 @@ SECOND_COMMIT = "02bb227"
 FIFTH_COMMIT = "88e8a4f"
 SIXTH_COMMIT = "3eb495a"
 SEVENTH_COMMIT = "30e6db1"
+# Eighth pass: the 20 table-only quantities with no ledger row were
+# re-searched in every ledger at scale and, failing that, re-checked
+# in the extracted text of their declared source document. The
+# anchoring commit is f58ffe3 (the index commit); this pass only
+# records the per-quantity outcome that was already in the data.
+EIGHTH_COMMIT = "f58ffe3"
 TABLE_ONLY_LABEL = "table only, no prose counterpart"
 UNIT_UNKNOWN_LABEL = "unit unknown"
 TABLE_ONLY_GROUPS = {
@@ -2068,6 +2074,64 @@ def render_report(result):
                                for e in sorted(searched_only,
                                                key=lambda e: e["label"]))
                  + ".")
+    lines.append("")
+
+    # Eighth pass: the 20 table-only quantities with no ledger row,
+    # re-searched in every ledger at scale, then re-checked in the
+    # extracted text of the declared source. Anchoring changes no
+    # taxonomy count: a table-only quantity stays table only, but its
+    # provenance is now stated per quantity (register row, declared
+    # source text, or searched and not found with pages checked).
+    twenty = [e for e in result["not_comparable"]
+              if str(e.get("reason", "")).startswith(
+                  "table only, and no ledger row")]
+    by_register = [e for e in twenty if e.get("anchor")]
+    by_source = [e for e in twenty if e.get("source_anchor")]
+    without = [e for e in twenty
+               if e.get("disposition") == "unprovenanced"]
+    lines.append("## Table-only quantities with no ledger row, resolved "
+                 "(%s)" % EIGHTH_COMMIT)
+    lines.append("")
+    lines.append("%d quantities occur only in a company-card table and "
+                 "no ledger row states the same quantity. Each one was "
+                 "re-searched in every ledger at scale (the same "
+                 "conversion and printed-precision rounding as Rule A, "
+                 "over all chapters, not only the company chapter), "
+                 "in point and comma decimal forms, with and without "
+                 "thousands separators and with the unit written out; "
+                 "failing that, the extracted text of the document its "
+                 "card declares was searched again in the same forms. "
+                 "%d are anchored by a register row at scale (Rule A), "
+                 "%d more are anchored in the declared source text, "
+                 "and %d were searched in both places and not found; "
+                 "those %d stay in `docs/reports/unprovenanced-numbers.md` "
+                 "with the pages checked for each. Anchoring records "
+                 "provenance only: every one of the %d stays table only "
+                 "in the taxonomy above, because no prose occurrence "
+                 "exists to compare it against, so the total is "
+                 "unchanged: 155 coincides + 0 diverges + 89 truly not "
+                 "comparable + 135 table only + 10 unit unknown = 389."
+                 % (len(twenty), len(by_register), len(by_source),
+                    len(without), len(without), len(twenty)))
+    lines.append("")
+    lines.append("| Quantity | Anchored by register row | Anchored in declared source text | Searched, not found |")
+    lines.append("|---|---|---|---|")
+    twenty_by_label = {e["label"]: e for e in twenty}
+    for label in sorted(twenty_by_label):
+        entry = twenty_by_label[label]
+        rec = entry.get("source_anchor") or {}
+        searched = entry.get("source_search") or {}
+        lines.append("| %s | %s | %s | %s |" % (
+            label,
+            entry.get("anchor", "-"),
+            ("%s, p. %s: %s" % (rec.get("document", ""),
+                               rec.get("page", ""),
+                               rec.get("source_figure", "")))
+            if rec else "-",
+            ("%s, %d pages checked" % (searched.get("document", ""),
+                                      searched.get("pages_checked", 0)))
+            if entry.get("disposition") == "unprovenanced" else "-",
+        ))
     lines.append("")
 
     lines.append("## Why quantities stay not comparable")
