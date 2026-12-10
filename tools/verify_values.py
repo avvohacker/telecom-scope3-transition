@@ -250,18 +250,24 @@ def _phrases(words):
 def anchor_for(entry, card_text):
     """Return (anchor, None) or (None, reason).
 
-    The anchor is the card's own line that states the value. When the card
-    does not state it, the entry's workbook locator is the anchor. A source
-    card with neither cannot locate the value: the caller must say
-    `not-locatable`, not `ok`.
+    The entry's `anchor_line` wins: a ledger row can name the exact table row
+    even when the card summarises the value in other words. When the entry has
+    no `anchor_line`, the card's own line that states the value is the anchor.
+    When the card does not state it, the entry's workbook locator is the
+    anchor. A source card with neither cannot locate the value: the caller
+    must say `not-locatable`, not `ok`.
     """
     value = entry.get("value")
     target = normalize_number(value)
     if target is None:
         return None, "value " + repr(value) + " is not a number"
 
-    line = None
-    if card_text:
+    line = entry.get("anchor_line")
+    if line:
+        line = str(line)
+    else:
+        line = None
+    if line is None and card_text:
         body = card_text
         if body.startswith("---"):
             parts = body.split("---", 2)
@@ -296,6 +302,12 @@ def anchor_for(entry, card_text):
     terms = {word for word in words if not word.isdigit() and word not in ANCHOR_STOPWORDS}
     phrases = _phrases(words)
     if not phrases and len(terms) < ANCHOR_MIN_TERMS:
+        # A table row can be only years and numbers: "2025** 0.12943 ...
+        # 0.14396". It is still the anchor the ledger names, so match the
+        # row itself near the value instead of inventing label words.
+        if entry.get("anchor_line"):
+            return {"terms": set(), "phrases": set(), "line": line,
+                    "line_only": True}, None
         return None, "anchor line for value " + str(value) + " has no usable words"
     return {"terms": terms, "phrases": phrases, "line": line}, None
 
@@ -344,6 +356,9 @@ def _window_matches(window, anchor):
 def _anchored(text, start, end, anchor):
     """True when the number at [start, end) stands near its anchor."""
     window = text[max(0, start - ANCHOR_WINDOW):min(len(text), end + ANCHOR_WINDOW)]
+    if anchor.get("line_only"):
+        flat = " ".join(anchor["line"].split())
+        return flat in " ".join(window.split()), set(), set()
     term_hits, phrase_hits = _window_matches(window, anchor)
     strong_hits = {term for term in term_hits if term not in WEAK_ANCHOR_TERMS}
     near = bool(phrase_hits) or (len(term_hits) >= ANCHOR_MIN_TERMS and bool(strong_hits))

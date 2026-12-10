@@ -92,23 +92,40 @@ changed.
 | cx-01, cx-02, cx-03, cx-04 | Cellnex 2024, PDF page 186 | PDF pages 185-187 have no text layer (2 characters each). The E1-6 table is an image. |
 | eq-18, bib-02 | Equinix 2025, PDF page 3 | `100` is the card's declared rounding precision, not a data value. The page prints `Due to rounding, some of the totals and breakouts may differ` but not `100`. The card's second pass records that no official document prints `nearest 100 tCO2e`. |
 
-## The four ledgers with no `ok`
+## The ledgers with no `ok`
 
-The four named in the request are not the four without `ok`. The raw check
+The four named in the request are not the ones without `ok`. The raw check
 has 20 ledger cards with at least one `ok`. `cellnex-2025` has 4 `ok` rows
 (plus 2 not-locatable and 1 never-verified); `iea-energy-ai` has 2 `ok`;
-`gsma-mnz-2025` has 2 `ok`. The four cards without `ok` are
+`gsma-mnz-2025` has 2 `ok`. Before the anchor fix the cards without `ok` were
 `cellnex-2024`, `desnz-2026-methodology`, `att-ghg-2025` and
-`orange-urd-2025`.
+`orange-urd-2025`; the DESNZ methodology card now has two `ok`.
 
 - **cellnex-2024** — four rows; PDF page 186 has no text layer, so the E1-6 table is an image. The card and rows are right; the text is not readable. Verdict: `not-verifiable`; no `ok`.
-- **desnz-2026-methodology** — two rows; page 35 prints `0.14396` and the card is right. The rows point the anchor at the card's summary sentence, not the table row. The rows are written with a wrong anchor; the fix is the anchor, not the value. With the anchor corrected, both are `ok`.
+- **desnz-2026-methodology** — two rows; page 35 prints `0.14396` and the card is right. The anchor was the card's summary sentence, not the table row. The anchor is now the printed row `2025** 0.12943 ... 0.14396 15.5%`; both rows are `ok`. Before: `mismatch`; after: `ok`. The value did not change.
 - **att-ghg-2025** — one row; page 9 prints the ten categories and their sum is `7,831,938`. The card and page are right; the row is a derived sum and the checker had no sum rule. The total returns; the row is `ok`.
 - **orange-urd-2025** — three rows; PDF page 383 has no text layer and the E1-6 table is an image. The card and rows are right; the text is not readable. Verdict: `not-verifiable`; no `ok`.
 
 After the classification the cards with a value reading are
 **28 of 94**: the 6 value cards plus 22 ledger cards (the 20 raw plus
-`att-ghg-2025` and `desnz-2026-methodology`). The two remaining cards
-without `ok` are `cellnex-2024` and `orange-urd-2025`, both unreadable
-tables. The raw count before this classification was 26; the difference is
-the att sum and the desnz anchor.
+`att-ghg-2025` and `desnz-2026-methodology`). The raw tool reads 27 of the
+94, because `att-ghg-2025` has no single printed total, only the sum of ten
+categories that was accepted above; the register counts that card as a
+value reading.
+
+The three real categories of the 94 are:
+
+| Category | Cards |
+|---|---:|
+| hash+bytes (file checked, no value read) | 66 |
+| value read | 28 |
+| OCR | 0 |
+
+The nine image-only rows (`ora-01..03`, `cx-01..04`, and the four
+`cellnex-2024` rows) stay `not-verifiable`, inside the 66 hash+bytes cards.
+OCR is not available in this workspace on 2026-12-10: `tesseract` is not
+installed, `apt-get` cannot write `/var/lib/apt/lists/partial` as the
+unprivileged user, and `sudo -n` fails with `The "no new privileges" flag is
+set`. No OCR text was produced and no OCR verdict is claimed. The two
+cards without `ok` are `cellnex-2024` and `orange-urd-2025`, both unreadable
+tables; their files are still hash-checked.

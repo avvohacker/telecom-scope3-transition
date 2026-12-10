@@ -40,6 +40,8 @@ Legenda colonna 'evidence' (su cosa poggia il verdetto):
 
   value            — il numero compare vicino all'ancora della scheda nel testo estratto (tools/verify_values.py)
 
+  ocr              — il numero è stato letto con OCR da una pagina immagine; può scambiare una cifra
+
   page             — la fonte è una pagina web che ha risposto; nessun valore letto
 
   none             — nessuna prova di file o di valore
@@ -62,8 +64,9 @@ Legenda colonna 'evidence' (su cosa poggia il verdetto):
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
 | verdict     | never-verified | 0 |
-| evidence    | hash+bytes | 113 |
-| evidence    | value | 0 |
+| evidence    | hash+bytes | 85 |
+| evidence    | value | 28 |
+| evidence    | ocr | 0 |
 | evidence    | page | 4 |
 | evidence    | none | 21 |
 | **Total** | **138** |
@@ -99,11 +102,11 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | Chiave | card | verdict | evidence | file |
 |--------|------|---------|----------|------|
 | adem-arcep | complete | ok | hash+bytes | adem/adem-arcep.md |
-| american-tower-energy-ghg-data-supplement-2025 | complete | ok | hash+bytes | americantower/american-tower-energy-ghg-data-supplement-2025.md |
+| american-tower-energy-ghg-data-supplement-2025 | complete | ok | value | americantower/american-tower-energy-ghg-data-supplement-2025.md |
 | american-tower-sustainability-report-2025 | complete | ok | hash+bytes | americantower/american-tower-sustainability-report-2025.md |
 | att-2025 | complete | ok | hash+bytes | att/att-2025.md |
 | att-crkpi-2025 | incomplete | mismatch | none | att/att-crkpi-2025.md |
-| att-ghg-2025 | complete | ok | hash+bytes | att/att-ghg-2025.md |
+| att-ghg-2025 | complete | ok | value | att/att-ghg-2025.md |
 | belkhir-elmeligi-ict-footprint-2018 | metadata-only | unreachable | none | belkhir/belkhir-elmeligi-ict-footprint-2018.md |
 | bieser-2024 | complete | unreachable | none | bieser/bieser-2024.md |
 | bt-ar-2025 | complete | ok-external | hash+bytes | bt/bt-ar-2025.md |
@@ -115,11 +118,11 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | bt-method-2025 | complete | unreachable | none | bt/bt-method-2025.md |
 | bt-scope3-2025 | complete | unreachable | none | bt/bt-scope3-2025.md |
 | cellnex-2024 | complete | ok | hash+bytes | cellnex/cellnex-2024.md |
-| cellnex-2025 | complete | ok | hash+bytes | cellnex/cellnex-2025.md |
+| cellnex-2025 | complete | ok | value | cellnex/cellnex-2025.md |
 | cellnex-climate-transition-plan-2026 | complete | ok | hash+bytes | cellnex/cellnex-climate-transition-plan-2026.md |
 | cellnex-integrated-annual-report-2024 | complete | ok | hash+bytes | cellnex/cellnex-integrated-annual-report-2024.md |
 | cellnex-integrated-annual-report-2025 | complete | ok | hash+bytes | cellnex/cellnex-integrated-annual-report-2025.md |
-| chunghwa-2025 | complete | ok | hash+bytes | chunghwa/chunghwa-2025.md |
+| chunghwa-2025 | complete | ok | value | chunghwa/chunghwa-2025.md |
 | cisco-8011-lca-2023 | complete | ok-external | hash+bytes | cisco/cisco-8011-lca-2023.md |
 | cisco-8201-sys-lca-2024 | complete | ok-external | hash+bytes | cisco/cisco-8201-sys-lca-2024.md |
 | cisco-c8300-1n1s-6t-lca-2024 | complete | ok-external | hash+bytes | cisco/cisco-c8300-1n1s-6t-lca-2024.md |
@@ -133,14 +136,14 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | cordella-2021 | complete | unreachable | none | cordella-2021.md |
 | csrd-2022-2464 | complete | ok-external | hash+bytes | eu/csrd-2022-2464.md |
 | csrd-2026-470 | complete | ok-external | hash+bytes | eu/csrd-2026-470.md |
-| desnz-2026 | complete | ok | hash+bytes | desnz/desnz-2026.md |
-| desnz-2026-methodology | complete | ok | hash+bytes | desnz/desnz-2026-methodology.md |
-| dt-ar-2024 | complete | ok | hash+bytes | telekom/dt-ar-2024.md |
-| dt-ar-2025 | complete | ok | hash+bytes | dt/dt-ar-2025.md |
+| desnz-2026 | complete | ok | value | desnz/desnz-2026.md |
+| desnz-2026-methodology | complete | ok | value | desnz/desnz-2026-methodology.md |
+| dt-ar-2024 | complete | ok | value | telekom/dt-ar-2024.md |
+| dt-ar-2025 | complete | ok | value | dt/dt-ar-2025.md |
 | dt-cr-2025 | complete | ok | hash+bytes | dt/dt-cr-2025.md |
 | ecorating-methodology | complete | ok | hash+bytes | ecorating/ecorating-methodology.md |
-| equinix-2025 | complete | ok | hash+bytes | equinix/equinix-2025.md |
-| equinix-report-2025 | complete | ok | hash+bytes | equinix/equinix-report-2025.md |
+| equinix-2025 | complete | ok | value | equinix/equinix-2025.md |
+| equinix-report-2025 | complete | ok | value | equinix/equinix-report-2025.md |
 | ericsson-no-public-product-pcf | metadata-only | unreachable | none | ericsson/ericsson-no-public-product-pcf.md |
 | ericsson-ran | complete | ok-external | hash+bytes | ericsson/ericsson-ran.md |
 | esrs-2023-2772 | complete | ok | hash+bytes | eu/esrs-2023-2772.md |
@@ -161,14 +164,14 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | gsma-circ | complete | ok | hash+bytes | gsma/gsma-circ.md |
 | gsma-esg-metrics-2024 | complete | ok | hash+bytes | gsma/gsma-esg-metrics-2024.md |
 | gsma-mnz-2024 | complete | ok | hash+bytes | gsma/gsma-mnz-2024.md |
-| gsma-mnz-2025 | complete | ok | hash+bytes | gsma/gsma-mnz-2025.md |
-| gsma-mnz-2026 | complete | ok | hash+bytes | gsma/gsma-mnz-2026.md |
+| gsma-mnz-2025 | complete | ok | value | gsma/gsma-mnz-2025.md |
+| gsma-mnz-2026 | complete | ok | value | gsma/gsma-mnz-2026.md |
 | gsmai-5g-energy-2020 | metadata-only | ok-page | page | gsma/gsmai-5g-energy-2020.md |
 | gsmai-going-green-2e-2023 | metadata-only | ok-page | page | gsma/gsmai-going-green-2e-2023.md |
 | gsmai-going-green-4e-2025 | metadata-only | ok-page | page | gsma/gsmai-going-green-4e-2025.md |
 | gsmai-true-north-2024 | complete | ok | hash+bytes | gsma/gsmai-true-north-2024.md |
 | iea-2025 | metadata-only | unreachable | none | iea/iea-2025.md |
-| iea-energy-ai | complete | ok | hash+bytes | iea/iea-energy-ai.md |
+| iea-energy-ai | complete | ok | value | iea/iea-energy-ai.md |
 | iea-key-ai-2026 | complete | ok-external | hash+bytes | iea/iea-key-ai-2026.md |
 | ifrs-s2 | complete | ok | hash+bytes | eu/ifrs-s2.md |
 | ifrs-transition-guidance | complete | ok | hash+bytes | eu/ifrs-transition-guidance.md |
@@ -187,7 +190,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | itu-sup57-2023 | complete | ok | hash+bytes | itu/itu-sup57-2023.md |
 | itu-sup64 | complete | ok | hash+bytes | itu/itu-sup64.md |
 | jrc-2020 | complete | ok | hash+bytes | jrc/jrc-2020.md |
-| kddi-2025 | complete | ok | hash+bytes | kddi/kddi-2025.md |
+| kddi-2025 | complete | ok | value | kddi/kddi-2025.md |
 | lovehagen-user-devices-embodied-2023 | metadata-only | unreachable | none | lovehagen/lovehagen-user-devices-embodied-2023.md |
 | lunden-european-telecom-operators-2022 | complete | ok | hash+bytes | lunden/lunden-european-telecom-operators-2022.md |
 | malmodin-ict-sector-2020-outcome | metadata-only | unreachable | none | malmodin/malmodin-ict-sector-2020-outcome.md |
@@ -207,32 +210,32 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | sbti-cnzs-v2-2026 | complete | ok | hash+bytes | sbti/sbti-cnzs-v2-2026.md |
 | sbti-ict-2020 | complete | ok | hash+bytes | sbti/sbti-ict-2020.md |
 | sbti-near-term-criteria-2026 | complete | ok | hash+bytes | sbti/sbti-near-term-criteria-2026.md |
-| tele2-2025 | complete | ok | hash+bytes | tele2/tele2-2025.md |
+| tele2-2025 | complete | ok | value | tele2/tele2-2025.md |
 | telefonica-aenor-2025 | complete | ok-external | hash+bytes | telefonica/telefonica-aenor-2025.md |
-| telefonica-ar-2023 | complete | ok | hash+bytes | telefonica/telefonica-ar-2023.md |
+| telefonica-ar-2023 | complete | ok | value | telefonica/telefonica-ar-2023.md |
 | telefonica-ar-2024 | complete | ok | hash+bytes | telefonica/telefonica-ar-2024.md |
-| telefonica-ar-2025 | complete | ok | hash+bytes | telefonica/telefonica-ar-2025.md |
-| telefonica-cdp-climate-response-2026 | complete | ok | hash+bytes | telefonica/telefonica-cdp-climate-response-2026.md |
+| telefonica-ar-2025 | complete | ok | value | telefonica/telefonica-ar-2025.md |
+| telefonica-cdp-climate-response-2026 | complete | ok | value | telefonica/telefonica-cdp-climate-response-2026.md |
 | telefonica-climate-action-plan-2026 | complete | ok | hash+bytes | telefonica/telefonica-climate-action-plan-2026.md |
-| telekom-cdp-climate-response-2025 | complete | ok | hash+bytes | telekom/telekom-cdp-climate-response-2025.md |
-| telekom-climate-transition-plan-2025 | complete | ok | hash+bytes | telekom/telekom-climate-transition-plan-2025.md |
-| telenor-2025 | complete | ok | hash+bytes | telenor/telenor-2025.md |
-| telia-ar-2025 | complete | ok | hash+bytes | telia/telia-ar-2025.md |
-| tim-ar-2024 | complete | ok | hash+bytes | tim/tim-ar-2024.md |
-| tim-ar-2025 | complete | ok | hash+bytes | tim/tim-ar-2025.md |
+| telekom-cdp-climate-response-2025 | complete | ok | value | telekom/telekom-cdp-climate-response-2025.md |
+| telekom-climate-transition-plan-2025 | complete | ok | value | telekom/telekom-climate-transition-plan-2025.md |
+| telenor-2025 | complete | ok | value | telenor/telenor-2025.md |
+| telia-ar-2025 | complete | ok | value | telia/telia-ar-2025.md |
+| tim-ar-2024 | complete | ok | value | tim/tim-ar-2024.md |
+| tim-ar-2025 | complete | ok | value | tim/tim-ar-2025.md |
 | tim-brasil-cdp-climate-response-2026 | complete | ok | hash+bytes | tim/tim-brasil-cdp-climate-response-2026.md |
 | tim-climate-transition-plan-2026 | complete | ok | hash+bytes | tim/tim-climate-transition-plan-2026.md |
-| tim-sr-2023 | complete | ok | hash+bytes | tim/tim-sr-2023.md |
+| tim-sr-2023 | complete | ok | value | tim/tim-sr-2023.md |
 | tmobile-2025 | complete | ok-external | hash+bytes | tmobile/tmobile-2025.md |
 | tmobile-crr-2025 | complete | ok-external | hash+bytes | tmobile/tmobile-crr-2025.md |
 | tpt-disclosure-framework-2023 | complete | ok | hash+bytes | tpt/tpt-disclosure-framework-2023.md |
 | unctad-der-2024 | complete | ok | hash+bytes | unctad/unctad-der-2024.md |
 | vantage-towers-sustainability-report-fy25 | complete | ok | hash+bytes | vantage/vantage-towers-sustainability-report-fy25.md |
-| verizon-2024 | complete | ok | hash+bytes | verizon/verizon-2024.md |
-| verizon-2025 | complete | ok | hash+bytes | verizon/verizon-2025.md |
+| verizon-2024 | complete | ok | value | verizon/verizon-2024.md |
+| verizon-2025 | complete | ok | value | verizon/verizon-2025.md |
 | verizon-emissions | metadata-only | ok-page | page | verizon/verizon-emissions.md |
 | vodafone-ar-2025 | complete | ok | hash+bytes | vodafone/vodafone-ar-2025.md |
-| vodafone-cdp-climate-response-2025 | complete | ok | hash+bytes | vodafone/vodafone-cdp-climate-response-2025.md |
+| vodafone-cdp-climate-response-2025 | complete | ok | value | vodafone/vodafone-cdp-climate-response-2025.md |
 | vodafone-climate-transition-plan-2025-2027 | complete | ok | hash+bytes | vodafone/vodafone-climate-transition-plan-2025-2027.md |
 | vodafone-esg-2025 | complete | ok | hash+bytes | vodafone/vodafone-esg-2025.md |
 | world-bank-greentel | complete | ok | hash+bytes | worldbank/world-bank-greentel.md |

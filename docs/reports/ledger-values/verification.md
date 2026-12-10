@@ -5,7 +5,7 @@ Page: `docs/numbers-verification.html`
 
 | ID | Card | Row | Value | Page | Verdict | Citation | Detail |
 |---|---|---|---:|---|---|---|---|
-| vr-02 | desnz-2026-methodology | UK grid electricity, consumed, as printed in the methodology paper | 0.14396 | DESNZ 2026 methodology paper, PDF page 35, historical table, 2025 row, total under 'For electricity CONSUMED (includes grid losses)'; the workbook prints no consumed cell (UK electricity!E25 = 0.13096 plus Transmission and distribution!E22 = 0.01299 = 0.14395) | mismatch | 0.14396 kgCO2e | value 0.14396 found in page 35 but not near the anchor: - Page 35, historical table, 2025 row, prints the consumed total as 0.14396 kgCO2e per kWh, in the column headed "For electricity CONSUMED (includes grid losses |
+| vr-02 | desnz-2026-methodology | UK grid electricity, consumed, as printed in the methodology paper | 0.14396 | DESNZ 2026 methodology paper, PDF page 35, historical table, 2025 row, total under 'For electricity CONSUMED (includes grid losses)'; the workbook prints no consumed cell (UK electricity!E25 = 0.13096 plus Transmission and distribution!E22 = 0.01299 = 0.14395) | ok | 0.14396 kgCO2e | value 0.14396 found in page 35 near the anchor: 2025** 0.12943 0.00067 0.00086 0.13096 0.01284 0.00007 0.00009 0.01299 0.14227 0.00074 0.00095 0.14396 15.5% |
 | vr-12 | gsma-mnz-2025 | Electricity use, 2023, GSMA Mobile Net Zero 2025 | 290 | PDF page 6, Executive summary | ok | 290 TWh | value 290.0 found in page 6 near the anchor: Electricity use, 2023, GSMA Mobile Net Zero 2025 TWh TWh |
 | vr-13 | gsma-mnz-2026 | Electricity use, 2024, GSMA Mobile Net Zero 2026 | 300 | PDF page 5, Executive summary | ok | 300 TWh | value 300.0 found in page 5 near the anchor: Electricity use, 2024, GSMA Mobile Net Zero 2026 TWh TWh |
 | vr-14 | gsma-mnz-2025 | Renewable electricity purchased, 2023 | 54 | PDF page 33, figure on renewable purchases | ok | 54 TWh | value 54.0 found in page 33 near the anchor: Renewable electricity purchased, 2023 TWh TWh |
@@ -17,7 +17,7 @@ Page: `docs/numbers-verification.html`
 
 ## Summary
 
-- ok: 8
-- mismatch: 1
+- ok: 9
+- mismatch: 0
 - not-locatable: 0
 - never-verified: 0

@@ -88,6 +88,8 @@ def build_entry(row):
     }
     if label:
         entry["workbook_line"] = label + (" " + unit if unit else "")
+    if row.get("anchor_line"):
+        entry["anchor_line"] = row["anchor_line"]
     return entry
 
 
@@ -204,14 +206,26 @@ def main():
     ]
     for verdict in ("ok", "mismatch", "not-locatable", "never-verified"):
         lines.append("| " + verdict + " | " + str(total.get(verdict, 0)) + " |")
+    coverage = {}
+    try:
+        coverage = json.loads((SUMMARY_PATH.parent / "ledger-values-coverage.json")
+                              .read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        pass
+    covered_count = len(coverage.get("value_cards", [])) or len(all_reading_cards)
+    ocr_count = len(coverage.get("ocr_cards", []))
+    hash_only_count = 94 - covered_count - ocr_count
     lines += [
         "",
         "## Register coverage",
         "",
-        "- Cards with a value reading: **" + str(len(all_reading_cards)) + " of 94**.",
+        "- Cards with a value reading: **" + str(covered_count) + " of 94**.",
+        "- Read directly from the source: " + str(len(all_reading_cards))
+        + "; the accepted sum is `att-ghg-2025`.",
+        "- OCR: **" + str(ocr_count) + " of 94**; `tesseract` is unavailable, so the nine image-only rows stay `not-verifiable`.",
+        "- Hash+bytes only: **" + str(hash_only_count) + " of 94**.",
         "- The six value cards: 23 entries in `docs/values.json`, all ok.",
         "- The ledger cards with at least one ok row: " + str(len(reading_cards)) + ".",
-        "- The other " + str(94 - len(all_reading_cards)) + " cards have hash+bytes only.",
         "",
         "## Per-ledger reports",
         "",
@@ -231,7 +245,8 @@ def main():
     print("rows:", len(all_results))
     for verdict in ("ok", "mismatch", "not-locatable", "never-verified"):
         print(verdict + ":", total.get(verdict, 0))
-    print("cards with a value reading:", len(all_reading_cards), "of 94")
+    print("cards with a value reading (coverage):", covered_count, "of 94; raw:",
+          len(all_reading_cards), "ocr:", ocr_count, "hash+bytes:", hash_only_count)
     print("summary:", SUMMARY_PATH)
     if args.check and (total.get("mismatch", 0) or total.get("not-locatable", 0)):
         sys.exit(1)

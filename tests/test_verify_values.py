@@ -275,5 +275,28 @@ class CardTableConflictTest(unittest.TestCase):
         self.assertIn("1.3096", result["detail"])
 
 
+class AnchorLineTest(unittest.TestCase):
+    def test_anchor_line_beats_card_summary(self):
+        card = """---
+id: desnz-2026-methodology
+---
+
+- Page 35, historical table, prints the consumed total as 0.14396 kgCO2e per kWh.
+"""
+        entry = {
+            "value": 0.14396,
+            "unit": "kgCO2e per kWh",
+            "citation_key": "desnz-2026-methodology",
+            "pdf_page": 35,
+            "anchor_line": ("2025** 0.12943 0.00067 0.00086 0.13096 0.01284 "
+                            "0.00007 0.00009 0.01299 0.14227 0.00074 0.00095 "
+                            "0.14396 15.5%"),
+        }
+        text = ("===== PDFPAGE 35 =====\n"
+                "2025** 0.12943 0.00067 0.00086 0.13096 0.01284 0.00007 "
+                "0.00009 0.01299 0.14227 0.00074 0.00095 0.14396 15.5%\n")
+        self.assertEqual(check_value(entry, text, card)["verdict"], "ok")
+
+
 if __name__ == "__main__":
     unittest.main()

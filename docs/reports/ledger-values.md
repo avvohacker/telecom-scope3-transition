@@ -12,21 +12,23 @@ non-value cards. The earlier note said 73 rows; the ledgers hold
 
 | Verdict | Rows |
 |---|---:|
-| ok | 49 |
-| mismatch | 20 |
+| ok | 51 |
+| mismatch | 18 |
 | not-locatable | 5 |
 | never-verified | 1 |
 
 ## Register coverage
 
-- Cards with a value reading: **26 of 94**.
+- Cards with a value reading: **28 of 94**.
+- Read directly from the source: 27; the accepted sum is `att-ghg-2025`.
+- OCR: **0 of 94**; `tesseract` is unavailable, so the nine image-only rows stay `not-verifiable`.
+- Hash+bytes only: **66 of 94**.
 - The six value cards: 23 entries in `docs/values.json`, all ok.
-- The ledger cards with at least one ok row: 20.
-- The other 68 cards have hash+bytes only.
+- The ledger cards with at least one ok row: 21.
 
 ## Per-ledger reports
 
-- `docs/numbers/emission-factors.json` (1 rows; `docs/numbers.html`): ok 0, mismatch 1, not-locatable 0, never-verified 0
+- `docs/numbers/emission-factors.json` (1 rows; `docs/numbers.html`): ok 1, mismatch 0, not-locatable 0, never-verified 0
 - `docs/numbers/renewables.json` (1 rows; `docs/numbers-renewables.html`): ok 0, mismatch 0, not-locatable 1, never-verified 0
 - `docs/numbers/calculation-recipes.json` (8 rows; `docs/numbers-recipes.html`): ok 5, mismatch 0, not-locatable 2, never-verified 1
 - `docs/numbers/esrs-e1-1.json` (0 rows; `docs/numbers-e1-1.html`): ok 0, mismatch 0, not-locatable 0, never-verified 0
@@ -34,7 +36,7 @@ non-value cards. The earlier note said 73 rows; the ledgers hold
 - `docs/numbers/company-data-cards.json` (52 rows; `docs/numbers-company-cards.html`): ok 35, mismatch 17, not-locatable 0, never-verified 0
 - `docs/numbers/cat1.json` (0 rows; `docs/numbers-cat1.html`): ok 0, mismatch 0, not-locatable 0, never-verified 0
 - `docs/numbers/cat3.json` (0 rows; `docs/numbers-cat3.html`): ok 0, mismatch 0, not-locatable 0, never-verified 0
-- `docs/numbers/verification.json` (9 rows; `docs/numbers-verification.html`): ok 8, mismatch 1, not-locatable 0, never-verified 0
+- `docs/numbers/verification.json` (9 rows; `docs/numbers-verification.html`): ok 9, mismatch 0, not-locatable 0, never-verified 0
 - `docs/numbers/cat2.json` (0 rows; `docs/numbers-cat2.html`): ok 0, mismatch 0, not-locatable 0, never-verified 0
 - `docs/numbers/cat11.json` (0 rows; `docs/numbers-cat11.html`): ok 0, mismatch 0, not-locatable 0, never-verified 0
 - `docs/numbers/net12.json` (1 rows; `docs/numbers-net12.html`): ok 1, mismatch 0, not-locatable 0, never-verified 0

@@ -28,6 +28,7 @@ DOCS_SOURCES_DIR = os.path.join(PROJECT_ROOT, "docs", "sources")
 STATE_FILE = os.path.join(DOCS_SOURCES_DIR, "verification-state.json")
 REGISTER_FILE = os.path.join(DOCS_SOURCES_DIR, "verification.md")
 REPORT_FILE = os.path.join(PROJECT_ROOT, "docs", "reports", "verify-sources.md")
+VALUE_COVERAGE_FILE = os.path.join(PROJECT_ROOT, "docs", "reports", "ledger-values-coverage.json")
 
 # A front-matter field is `name: value` on one line. The value may be quoted.
 FIELD_RE = re.compile(r"^([A-Za-z_][A-Za-z0-9_]*)\s*:\s*(.*?)\s*$", re.MULTILINE)
@@ -207,8 +208,23 @@ def resolve_verdict(key, state_data, report_verdicts=None):
     return "never-verified", True
 
 
-def evidence_for(verdict):
-    """Say what a verdict rests on: a file, a value, a page or nothing."""
+def load_value_coverage():
+    """Read the value and OCR coverage map, or return an empty map."""
+    try:
+        with open(VALUE_COVERAGE_FILE, "r", encoding="utf-8") as handle:
+            data = json.load(handle)
+        return data if isinstance(data, dict) else {}
+    except (OSError, ValueError):
+        return {}
+
+
+def evidence_for(verdict, key=None, coverage=None):
+    """Say what a verdict rests on: a file, a value, an OCR read, a page or nothing."""
+    if coverage:
+        if key in coverage.get("ocr_cards", []):
+            return "ocr"
+        if key in coverage.get("value_cards", []):
+            return "value"
     if verdict in ("ok", "ok-external"):
         return "hash+bytes"
     if verdict == "ok-value":
@@ -225,6 +241,7 @@ def gather_verdicts(cards, state_data, report_verdicts=None):
     info.
     """
     results = []
+    coverage = load_value_coverage()
 
     for card in cards:
         key = card["key"]
@@ -236,7 +253,7 @@ def gather_verdicts(cards, state_data, report_verdicts=None):
             "key": key,
             "card_state": card_state,
             "verdict": verdict,
-            "evidence": evidence_for(verdict),
+            "evidence": evidence_for(verdict, key, coverage),
             "is_never_verified": is_never,
             "file": card["file"],
             "files": card["files"],
@@ -390,6 +407,7 @@ def generate_verification_md(check_mode=False):
         "Legenda colonna 'evidence' (su cosa poggia il verdetto):",
         "  hash+bytes       — SHA-256 e byte dichiarati coincidono con un file scaricato (o con un download registrato per ok-external)",
         "  value            — il numero compare vicino all'ancora della scheda nel testo estratto (tools/verify_values.py)",
+        "  ocr              — il numero è stato letto con OCR da una pagina immagine; può scambiare una cifra",
         "  page             — la fonte è una pagina web che ha risposto; nessun valore letto",
         "  none             — nessuna prova di file o di valore",
     ]
@@ -435,7 +453,7 @@ def generate_verification_md(check_mode=False):
     for v in ["ok", "ok-external", "ok-page", "mismatch", "unreachable", "wrong-endpoint", "blocked-by-cdn", "no-file", "no-url", "never-verified"]:
         c = verdict_counts.get(v, 0)
         summary += "| verdict     | " + v + " | " + str(c) + " |\n"
-    for v in ["hash+bytes", "value", "page", "none"]:
+    for v in ["hash+bytes", "value", "ocr", "page", "none"]:
         c = evidence_counts.get(v, 0)
         summary += "| evidence    | " + v + " | " + str(c) + " |\n"
     summary += "| **Total** | **" + str(total) + "** |\n"
