@@ -275,6 +275,64 @@ class CardTableConflictTest(unittest.TestCase):
         self.assertIn("1.3096", result["detail"])
 
 
+SUM_ENTRY = {
+    "id": "sum-case", "value": 100, "unit": "tCO2e",
+    "citation_key": "TEST", "pdf_page": 1,
+    "workbook_line": "Reported total from components",
+}
+SUM_TEXT = """===== PDFPAGE 1 =====
+Reported total from components
+Component A 60 tCO2e
+Component B 40 tCO2e
+"""
+SUM_CASE = {
+    "kind": "sum", "result": 100,
+    "components": [
+        {"value": 60, "source": "p. 1", "line": "Component A 60"},
+        {"value": 40, "source": "p. 1", "line": "Component B 40"},
+    ],
+}
+
+ROUND_ENTRY = {
+    "id": "round-case", "value": 100, "unit": "tCO2e",
+    "citation_key": "TEST", "pdf_page": 1,
+    "workbook_line": "Reported emissions",
+}
+ROUND_CASE = {
+    "kind": "rounding", "result": 100, "source_value": 100.4,
+    "tolerance": 0.5,
+}
+
+
+class DeclaredArithmeticTest(unittest.TestCase):
+    def test_ocr_match_never_returns_plain_ok(self):
+        result = check_value(ENTRY, TEXT, CARD, ocr=True)
+        self.assertEqual(result["verdict"], "ok-ocr")
+
+    def test_declared_sum_with_all_components_is_ok(self):
+        result = check_value(SUM_ENTRY, SUM_TEXT, None, {"sum-case": SUM_CASE})
+        self.assertEqual(result["verdict"], "ok")
+        self.assertEqual(result["arithmetic"], "sum-case")
+
+    def test_removing_a_component_from_a_declared_sum_is_mismatch(self):
+        case = dict(SUM_CASE, components=SUM_CASE["components"][:1])
+        result = check_value(SUM_ENTRY, SUM_TEXT, None, {"sum-case": case})
+        self.assertEqual(result["verdict"], "mismatch")
+        self.assertIn("remainder 40", result["detail"])
+
+    def test_declared_rounding_inside_tolerance_is_ok(self):
+        text = "===== PDFPAGE 1 =====\nReported emissions 100.4\n"
+        result = check_value(ROUND_ENTRY, text, None, {"round-case": ROUND_CASE})
+        self.assertEqual(result["verdict"], "ok")
+
+    def test_rounding_shifted_by_one_tonne_is_mismatch(self):
+        case = dict(ROUND_CASE, source_value=99.0)
+        text = "===== PDFPAGE 1 =====\nReported emissions 99.0\n"
+        result = check_value(ROUND_ENTRY, text, None, {"round-case": case})
+        self.assertEqual(result["verdict"], "mismatch")
+        self.assertIn("outside 0.5", result["detail"])
+
+
 class AnchorLineTest(unittest.TestCase):
     def test_anchor_line_beats_card_summary(self):
         card = """---

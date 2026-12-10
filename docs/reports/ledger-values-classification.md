@@ -5,13 +5,18 @@ This report classifies the 20 rows that the raw check in
 published value. It uses the source text in `.verify/text` and the source
 cards in `sources/`.
 
-**Owner decisions: none.** No source contradicts a published number. The
-closest case is the DESNZ total: its printed components sum to 0.14395,
+**Open finding, not corrected:** `bib-02` and `eq-18` publish `100 tCO2e`
+as a rounding precision. The official Equinix documents print
+`Due to rounding, some of the totals and breakouts may differ` but no
+`100`. The value is a precision note, not a printed number. Both rows stay
+`mismatch`; no published number is changed.
+
+**Owner decisions: none.** No source contradicts a published value; the
+only open item is the `100` precision note above. The closest case is the
+DESNZ total: its printed components sum to 0.14395,
 while the page and the site print 0.14396 (difference 0.00001). The page
 prints 0.14396, so the site matches the page; the difference is the
-source's own five-decimal rounding, not a site error. The 100 tCO2e in the
-two Equinix rows is a precision note, not a data value; the official
-documents do not print it.
+source's own five-decimal rounding, not a site error.
 
 ## Counts
 
@@ -22,6 +27,11 @@ documents do not print it.
 | (c) wrong page mapping | 0 |
 | (d) source not readable | 9 |
 | Total | 20 |
+
+This is the first-pass grouping. The second pass moved `desnz-2026-methodology`
+to `ok`, the five exact derived rows to declared `ok`, and seven image rows
+to `ok-ocr`; the two Equinix `100` rows remain `mismatch`. The final counts
+are in the table at the end.
 
 There is no page-mapping error in the 20. The Verizon total looked like a
 page error; it is a derived sum. The two DESNZ rows had a wrong **anchor**,
@@ -81,51 +91,61 @@ page 3 prints the components and the totals are derived. The DESNZ rows
 were an anchor error: page 35 is right, but the checker anchored to the
 card's summary sentence instead of the table row.
 
-## (d) Source not readable — 9 rows
+## (d) Image-only sources — 9 rows
 
-These stay `not-verifiable`. The number is not guessed and no value is
-changed.
+First pass: the pages had no text layer. Second pass, 2026-12-10: RapidOCR
+read them. `pip install --user rapidocr-onnxruntime` failed under PEP 668
+(the system Python is externally managed); a local virtual environment
+succeeded with `rapidocr-onnxruntime` 1.4.4, `pypdfium2` and
+`opencv-python-headless`. Pages were rendered at 300 DPI and OCR lines
+below confidence 0.5 were dropped. The text is in `.verify/text/ocr/`.
 
-| Rows | Source | Why not verifiable |
+| Rows | Source | Result |
 |---|---|---|
-| ora-01, ora-02, ora-03 | Orange URD 2025, PDF page 383 | The page has no text layer (0 characters). The E1-6 table is an image; the three values cannot be read from the text. |
-| cx-01, cx-02, cx-03, cx-04 | Cellnex 2024, PDF page 186 | PDF pages 185-187 have no text layer (2 characters each). The E1-6 table is an image. |
-| eq-18, bib-02 | Equinix 2025, PDF page 3 | `100` is the card's declared rounding precision, not a data value. The page prints `Due to rounding, some of the totals and breakouts may differ` but not `100`. The card's second pass records that no official document prints `nearest 100 tCO2e`. |
+| ora-01, ora-02, ora-03 | Orange URD 2025, PDF page 383 | `ok-ocr`: OCR prints `1,025,455`, `1,104,385` and `1,063,777`; all three match. |
+| cx-01, cx-02, cx-03, cx-04 | Cellnex 2024, PDF pages 185-187 | `ok-ocr`: OCR prints `456,936.04`, `346,206.87`, `414,708.87` and `297,577.28`. The first two are declared `round: 0`; `456,936` and `346,207` are the whole-tonne values. |
+| eq-18, bib-02 | Equinix 2025, PDF page 3 | `mismatch`: the page prints `Due to rounding, some of the totals and breakouts may differ`, not `100`. This is the open finding at the top. |
+
+Every OCR verdict keeps its `-ocr` suffix. The register evidence for
+`cellnex-2024` and `orange-urd-2025` is `ocr`, not `value`.
 
 ## The ledgers with no `ok`
 
-The four named in the request are not the ones without `ok`. The raw check
-has 20 ledger cards with at least one `ok`. `cellnex-2025` has 4 `ok` rows
-(plus 2 not-locatable and 1 never-verified); `iea-energy-ai` has 2 `ok`;
-`gsma-mnz-2025` has 2 `ok`. Before the anchor fix the cards without `ok` were
-`cellnex-2024`, `desnz-2026-methodology`, `att-ghg-2025` and
-`orange-urd-2025`; the DESNZ methodology card now has two `ok`.
+After both passes every ledger card has at least one `ok` or `ok-ocr`
+row. `cellnex-2024` and `orange-urd-2025` rest on OCR; their four and three
+rows are `ok-ocr`, not plain `ok`. `desnz-2026-methodology` has two `ok`
+after the anchor fix. `att-ghg-2025` is `ok` through its declared sum of ten
+categories. `equinix-2025` has `ok` rows; its `bib-02` and `eq-18` rows are
+the two remaining mismatches.
 
-- **cellnex-2024** — four rows; PDF page 186 has no text layer, so the E1-6 table is an image. The card and rows are right; the text is not readable. Verdict: `not-verifiable`; no `ok`.
 - **desnz-2026-methodology** — two rows; page 35 prints `0.14396` and the card is right. The anchor was the card's summary sentence, not the table row. The anchor is now the printed row `2025** 0.12943 ... 0.14396 15.5%`; both rows are `ok`. Before: `mismatch`; after: `ok`. The value did not change.
-- **att-ghg-2025** — one row; page 9 prints the ten categories and their sum is `7,831,938`. The card and page are right; the row is a derived sum and the checker had no sum rule. The total returns; the row is `ok`.
-- **orange-urd-2025** — three rows; PDF page 383 has no text layer and the E1-6 table is an image. The card and rows are right; the text is not readable. Verdict: `not-verifiable`; no `ok`.
-
-After the classification the cards with a value reading are
-**28 of 94**: the 6 value cards plus 22 ledger cards (the 20 raw plus
-`att-ghg-2025` and `desnz-2026-methodology`). The raw tool reads 27 of the
-94, because `att-ghg-2025` has no single printed total, only the sum of ten
-categories that was accepted above; the register counts that card as a
-value reading.
+- **att-ghg-2025** — one row; page 9 prints the ten categories and their sum is `7,831,938`. The card and page are right. The row is `ok` through the declared sum in `docs/numbers/declared-arith.json`.
+- **cellnex-2024** — four rows; OCR pages 185-187 are readable. All four are `ok-ocr`. `cx-01` and `cx-02` use their declared `round: 0` and a 0.5 tCO2e tolerance.
+- **orange-urd-2025** — three rows; OCR page 383 is readable. All three are `ok-ocr`.
 
 The three real categories of the 94 are:
 
 | Category | Cards |
 |---|---:|
-| hash+bytes (file checked, no value read) | 66 |
 | value read | 28 |
-| OCR | 0 |
+| OCR | 2 |
+| hash+bytes (file checked, no value read) | 64 |
 
-The nine image-only rows (`ora-01..03`, `cx-01..04`, and the four
-`cellnex-2024` rows) stay `not-verifiable`, inside the 66 hash+bytes cards.
-OCR is not available in this workspace on 2026-12-10: `tesseract` is not
-installed, `apt-get` cannot write `/var/lib/apt/lists/partial` as the
-unprivileged user, and `sudo -n` fails with `The "no new privileges" flag is
-set`. No OCR text was produced and no OCR verdict is claimed. The two
-cards without `ok` are `cellnex-2024` and `orange-urd-2025`, both unreadable
-tables; their files are still hash-checked.
+The 28 value cards are the 6 value cards plus 22 ledger cards; `att-ghg-2025`
+is the accepted sum. The 11 declared cases are 5 sums/conversions and 6
+roundings (4 TIM plus `cx-01` and `cx-02`).
+
+## Final table
+
+| Verdict | Rows |
+|---|---:|
+| ok | 60 |
+| ok-ocr | 7 |
+| mismatch | 2 |
+| not-locatable | 5 |
+| never-verified | 1 |
+| declared arithmetic cases | 11 |
+
+No published number was changed. The only number the source does not print
+is `100 tCO2e` in `bib-02` and `eq-18`; it stays `mismatch` and is the open
+finding at the top.

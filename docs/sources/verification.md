@@ -64,9 +64,9 @@ Legenda colonna 'evidence' (su cosa poggia il verdetto):
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
 | verdict     | never-verified | 0 |
-| evidence    | hash+bytes | 85 |
+| evidence    | hash+bytes | 83 |
 | evidence    | value | 28 |
-| evidence    | ocr | 0 |
+| evidence    | ocr | 2 |
 | evidence    | page | 4 |
 | evidence    | none | 21 |
 | **Total** | **138** |
@@ -117,7 +117,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | bt-esg-2025 | complete | unreachable | none | bt/bt-esg-2025.md |
 | bt-method-2025 | complete | unreachable | none | bt/bt-method-2025.md |
 | bt-scope3-2025 | complete | unreachable | none | bt/bt-scope3-2025.md |
-| cellnex-2024 | complete | ok | hash+bytes | cellnex/cellnex-2024.md |
+| cellnex-2024 | complete | ok | ocr | cellnex/cellnex-2024.md |
 | cellnex-2025 | complete | ok | value | cellnex/cellnex-2025.md |
 | cellnex-climate-transition-plan-2026 | complete | ok | hash+bytes | cellnex/cellnex-climate-transition-plan-2026.md |
 | cellnex-integrated-annual-report-2024 | complete | ok | hash+bytes | cellnex/cellnex-integrated-annual-report-2024.md |
@@ -201,7 +201,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | oecd-networks | complete | ok | hash+bytes | oecd/oecd-networks.md |
 | orange-cdp-climate-response-2026 | metadata-only | no-file | none | orange/orange-cdp-climate-response-2026.md |
 | orange-climate-transition-plan-2025 | complete | ok | hash+bytes | orange/orange-climate-transition-plan-2025.md |
-| orange-urd-2025 | complete | ok | hash+bytes | orange/orange-urd-2025.md |
+| orange-urd-2025 | complete | ok | ocr | orange/orange-urd-2025.md |
 | pcaf-2025 | complete | ok | hash+bytes | pcaf/pcaf-2025.md |
 | radonjic-tompa-telecom-scope3-2018 | metadata-only | unreachable | none | radonjic/radonjic-tompa-telecom-scope3-2018.md |
 | sba-sustainability-report-2025 | complete | ok | hash+bytes | sba/sba-sustainability-report-2025.md |

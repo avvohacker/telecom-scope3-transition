@@ -26,6 +26,9 @@ ROOT = Path(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 LEDGERS_PATH = ROOT / "docs/numbers/ledgers.json"
 REGISTER_PATH = ROOT / "docs/sources/verification.md"
 VALUES_PATH = ROOT / "docs/values.json"
+DECLARED_ARITH_PATH = ROOT / "docs/numbers/declared-arith.json"
+COVERAGE_PATH = ROOT / "docs/reports/ledger-values-coverage.json"
+OCR_TEXT_DIR = ROOT / ".verify/text/ocr"
 REPORTS_DIR = ROOT / "docs/reports/ledger-values"
 SUMMARY_PATH = ROOT / "docs/reports/ledger-values.md"
 
@@ -93,14 +96,28 @@ def build_entry(row):
     return entry
 
 
-def check_row(row, text_dir):
+def ocr_card_ids():
+    """Return the cards whose values rest on OCR text."""
+    try:
+        data = json.loads(COVERAGE_PATH.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return set()
+    return {str(item) for item in data.get("ocr_cards", [])}
+
+
+def check_row(row, text_dir, declarations, ocr_cards):
     entry = build_entry(row)
     card_text = v.find_source_card(entry)
     text = None
+    ocr = str(row.get("card")) in ocr_cards
     path = os.path.join(text_dir, text_name(str(row.get("card"))) + ".txt")
+    if ocr:
+        ocr_path = OCR_TEXT_DIR / (text_name(str(row.get("card"))) + ".txt")
+        if ocr_path.exists():
+            path = str(ocr_path)
     if os.path.exists(path):
         text = v.load_text(path)
-    result = v.check_value(entry, text, card_text)
+    result = v.check_value(entry, text, card_text, declarations, ocr=ocr)
     return {
         "id": row.get("id"),
         "card": row.get("card"),
@@ -112,6 +129,7 @@ def check_row(row, text_dir):
         "citation": row.get("corpus_text"),
         "verdict": result["verdict"],
         "detail": result["detail"],
+        "arithmetic": result.get("arithmetic"),
     }
 
 
@@ -164,6 +182,8 @@ def main():
 
     register = set(ok_cards())
     values = value_cards()
+    declarations = v.load_declared_arithmetic(str(DECLARED_ARITH_PATH))
+    ocr_cards = ocr_card_ids()
     ledgers = json.loads(LEDGERS_PATH.read_text())["ledgers"]
     if args.only_ledger:
         ledgers = [item for item in ledgers if item["ledger"] in args.only_ledger]
@@ -175,7 +195,8 @@ def main():
         ledger = json.loads((ROOT / item["ledger"]).read_text())
         rows = [row for row in ledger.get("rows", [])
                 if row.get("card") in register and row.get("card") not in values]
-        results = [check_row(row, args.text_dir) for row in rows]
+        results = [check_row(row, args.text_dir, declarations, ocr_cards)
+                   for row in rows]
         counts = write_report(REPORTS_DIR / (Path(item["ledger"]).stem + ".md"),
                               {**ledger, "ledger": item["ledger"], "page": item["page"]},
                               results)
@@ -191,6 +212,10 @@ def main():
     lines = [
         "# Ledger value check — 2026-12-10",
         "",
+        "**Open finding:** `bib-02` and `eq-18` publish `100 tCO2e` as a",
+        "rounding precision. No official Equinix document prints `100`; both",
+        "rows stay `mismatch` and no value is changed.",
+        "",
         "One tool: `python3 tools/verify_ledger_values.py --text-dir .verify/text`.",
         "The anchor rule is the one in `verify_values.py`: the number must stand",
         "near the card's line or the ledger row's label and unit.",
@@ -204,8 +229,10 @@ def main():
         "| Verdict | Rows |",
         "|---|---:|",
     ]
-    for verdict in ("ok", "mismatch", "not-locatable", "never-verified"):
-        lines.append("| " + verdict + " | " + str(total.get(verdict, 0)) + " |")
+    for verdict in ("ok", "ok-ocr", "mismatch", "mismatch-ocr",
+                    "not-locatable", "not-locatable-ocr", "never-verified"):
+        if verdict in total or verdict == "never-verified":
+            lines.append("| " + verdict + " | " + str(total.get(verdict, 0)) + " |")
     coverage = {}
     try:
         coverage = json.loads((SUMMARY_PATH.parent / "ledger-values-coverage.json")
@@ -215,14 +242,19 @@ def main():
     covered_count = len(coverage.get("value_cards", [])) or len(all_reading_cards)
     ocr_count = len(coverage.get("ocr_cards", []))
     hash_only_count = 94 - covered_count - ocr_count
+    applied = sum(1 for result in all_results if result.get("arithmetic"))
     lines += [
+        "",
+        "## Declared arithmetic",
+        "",
+        "- Cases in `docs/numbers/declared-arith.json`: " + str(len(declarations)) + ".",
+        "- Cases applied in this run: " + str(applied) + ".",
         "",
         "## Register coverage",
         "",
         "- Cards with a value reading: **" + str(covered_count) + " of 94**.",
-        "- Read directly from the source: " + str(len(all_reading_cards))
-        + "; the accepted sum is `att-ghg-2025`.",
-        "- OCR: **" + str(ocr_count) + " of 94**; `tesseract` is unavailable, so the nine image-only rows stay `not-verifiable`.",
+        "- One value card is the accepted sum `att-ghg-2025`; the other 27 are read directly.",
+        "- OCR: **" + str(ocr_count) + " of 94**; the image rows were read with RapidOCR.",
         "- Hash+bytes only: **" + str(hash_only_count) + " of 94**.",
         "- The six value cards: 23 entries in `docs/values.json`, all ok.",
         "- The ledger cards with at least one ok row: " + str(len(reading_cards)) + ".",
@@ -233,7 +265,8 @@ def main():
     for ledger, page, count, counts in per_ledger:
         lines.append("- `" + ledger + "` (" + str(count) + " rows; `" + str(page) + "`): "
                      + ", ".join(verdict + " " + str(counts.get(verdict, 0))
-                                for verdict in ("ok", "mismatch", "not-locatable", "never-verified")))
+                                for verdict in ("ok", "ok-ocr", "mismatch", "mismatch-ocr",
+                                                "not-locatable", "not-locatable-ocr", "never-verified")))
     lines += ["", "## Never verified", ""]
     never = [result for result in all_results
              if result["verdict"] == "never-verified"]
@@ -243,12 +276,16 @@ def main():
     SUMMARY_PATH.parent.mkdir(parents=True, exist_ok=True)
     SUMMARY_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("rows:", len(all_results))
-    for verdict in ("ok", "mismatch", "not-locatable", "never-verified"):
+    for verdict in ("ok", "ok-ocr", "mismatch", "mismatch-ocr",
+                    "not-locatable", "not-locatable-ocr", "never-verified"):
         print(verdict + ":", total.get(verdict, 0))
+    print("declared arithmetic: cases", len(declarations), "applied", applied)
     print("cards with a value reading (coverage):", covered_count, "of 94; raw:",
           len(all_reading_cards), "ocr:", ocr_count, "hash+bytes:", hash_only_count)
     print("summary:", SUMMARY_PATH)
-    if args.check and (total.get("mismatch", 0) or total.get("not-locatable", 0)):
+    if args.check and (total.get("mismatch", 0) or total.get("mismatch-ocr", 0)
+                       or total.get("not-locatable", 0)
+                       or total.get("not-locatable-ocr", 0)):
         sys.exit(1)
 
 

@@ -29,6 +29,9 @@
     "verizon-2025",
     "vodafone-cdp-climate-response-2025"
   ],
-  "ocr_cards": [],
-  "ocr_note": "OCR unavailable on 2026-12-10: tesseract is not installed; apt-get cannot write its list directory as the unprivileged user and sudo is blocked by the no-new-privileges flag. The nine image-only rows stay not-verifiable; cellnex-2024 and orange-urd-2025 stay out of the value reading."
+  "ocr_cards": [
+    "orange-urd-2025",
+    "cellnex-2024"
+  ],
+  "ocr_note": "Seven image-only rows were read with RapidOCR 2026-12-10: Orange URD 2025 PDF page 383 (ora-01..03) and Cellnex 2024 PDF pages 185-187 (cx-01..04). The OCR text keeps the page markers and every verdict has the -ocr suffix. cellnex-2024 and orange-urd-2025 are the two OCR cards."
 }

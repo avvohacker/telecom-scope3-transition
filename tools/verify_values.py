@@ -59,6 +59,7 @@ from decimal import Decimal, ROUND_HALF_UP
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS_VALUES_PATH = os.path.join(PROJECT_ROOT, "docs", "values.json")
+DECLARED_ARITH_PATH = os.path.join(PROJECT_ROOT, "docs", "numbers", "declared-arith.json")
 SOURCES_DIR = os.path.join(PROJECT_ROOT, "sources")
 
 PAGE_MARKER = re.compile(r"^===== PDFPAGE (\d+) =====$", re.MULTILINE)
@@ -432,7 +433,101 @@ def source_url(card_text):
     return fallback
 
 
-def check_value(entry, text, card_text=None):
+def load_declared_arithmetic(path=None):
+    """Load the declared arithmetic cases, discarding any malformed case.
+
+    The file is the only place where a sum, a unit conversion or a rounding
+    tolerance can widen an exact match. A malformed case is ignored, so it
+    cannot turn a mismatch into an `ok`.
+    """
+    try:
+        with open(path or DECLARED_ARITH_PATH, "r", encoding="utf-8") as handle:
+            data = json.load(handle)
+    except (OSError, ValueError):
+        return {}
+    cases = data.get("cases") if isinstance(data, dict) else None
+    if not isinstance(cases, dict):
+        return {}
+    valid = {}
+    for key, case in cases.items():
+        if not isinstance(case, dict):
+            continue
+        kind = case.get("kind")
+        if kind not in ("sum", "conversion", "rounding"):
+            continue
+        if normalize_number(case.get("result")) is None:
+            continue
+        if kind in ("sum", "conversion"):
+            components = case.get("components")
+            if not isinstance(components, list) or not components:
+                continue
+            if any(not isinstance(item, dict)
+                   or normalize_number(item.get("value")) is None
+                   for item in components):
+                continue
+            if kind == "conversion":
+                divisor = normalize_number(case.get("divisor"))
+                if divisor is None or divisor == 0:
+                    continue
+        else:
+            if normalize_number(case.get("source_value")) is None:
+                continue
+            if case.get("source_divisor") is not None:
+                divisor = normalize_number(case.get("source_divisor"))
+                if divisor is None or divisor == 0:
+                    continue
+            tolerance = normalize_number(case.get("tolerance"))
+            if tolerance is None or tolerance < 0:
+                continue
+        valid[str(key)] = case
+    return valid
+
+
+def _declared_arithmetic(entry, case):
+    """Apply one declared case and return (verdict, detail).
+
+    The published value must equal the case's declared result. A sum must
+    have remainder 0; a conversion must have remainder 0 after its divisor;
+    a rounding must stay inside the declared tolerance. Any other remainder
+    is a mismatch and names the remainder.
+    """
+    value = normalize_number(entry.get("value"))
+    declared = normalize_number(case.get("result"))
+    if value is None or declared is None:
+        return "mismatch", "declared arithmetic has no numeric result"
+    if value != declared:
+        return ("mismatch", "declared arithmetic is for " + str(case.get("result"))
+                + ", entry says " + str(entry.get("value")))
+    kind = case.get("kind")
+    if kind in ("sum", "conversion"):
+        total = Decimal(0)
+        components = case.get("components") or []
+        for component in components:
+            total += Decimal(str(normalize_number(component.get("value"))))
+        if kind == "conversion":
+            total = total / Decimal(str(normalize_number(case.get("divisor"))))
+        difference = Decimal(str(value)) - total
+        if difference == 0:
+            return ("ok", "declared " + kind + " of " + str(len(components))
+                    + " printed component(s) gives " + str(total)
+                    + "; remainder 0")
+        return ("mismatch", "declared " + kind + " gives " + str(total)
+                + "; remainder " + str(difference) + " is not declared")
+    source = normalize_number(case.get("source_value"))
+    divisor = normalize_number(case.get("source_divisor")) or 1
+    source = float(Decimal(str(source)) / Decimal(str(divisor)))
+    tolerance = normalize_number(case.get("tolerance"))
+    difference = Decimal(str(value)) - Decimal(str(source))
+    if abs(difference) <= Decimal(str(tolerance)):
+        return ("ok", "declared rounding: source " + str(source) + " to "
+                + str(value) + "; difference " + str(difference)
+                + " is within " + str(tolerance))
+    return ("mismatch", "declared rounding: source " + str(source) + " to "
+            + str(value) + "; difference " + str(difference)
+            + " is outside " + str(tolerance))
+
+
+def _check_value(entry, text, card_text=None, arithmetic=None):
     """Check one values.json entry against the text of its source.
 
     Returns a dict with the verdict and the evidence behind it.
@@ -496,12 +591,46 @@ def check_value(entry, text, card_text=None):
                                    + str(source_places) + ") in " + scope
                                    + " near the anchor: " + anchor["line"][:160])}
 
+    declared = (arithmetic or {}).get(entry.get("id"))
+    if declared:
+        if declared.get("kind") == "rounding":
+            source_value = normalize_number(declared.get("source_value"))
+            source_spans = (_number_spans(searched, source_value)
+                            if source_value is not None else [])
+            anchored_source = False
+            for start, end in source_spans:
+                if _anchored(searched, start, end, anchor)[0]:
+                    anchored_source = True
+                    break
+            if not anchored_source:
+                return {"verdict": "mismatch", "matched_numbers": [],
+                        "arithmetic": entry.get("id"),
+                        "detail": ("declared source value " + str(source_value)
+                                   + " not found near the anchor in " + scope)}
+        verdict, detail = _declared_arithmetic(entry, declared)
+        return {"verdict": verdict, "matched_numbers": [],
+                "arithmetic": entry.get("id"),
+                "detail": detail + " (case " + str(entry.get("id")) + ")"}
+
     if spans:
         return {"verdict": "mismatch", "matched_numbers": [],
                 "detail": ("value " + str(value) + " found in " + scope
                            + " but not near the anchor: " + anchor["line"][:160])}
     return {"verdict": "mismatch", "matched_numbers": [],
             "detail": "value " + str(value) + " not found in " + scope}
+
+
+def check_value(entry, text, card_text=None, arithmetic=None, ocr=False):
+    """Return the check result, with an `-ocr` suffix when OCR text is used.
+
+    An OCR read can swap a digit, so it never returns a plain `ok`, `mismatch`
+    or `not-locatable`. The caller must be able to see that the evidence is
+    OCR, not a text layer.
+    """
+    result = _check_value(entry, text, card_text, arithmetic)
+    if ocr and result["verdict"] in ("ok", "mismatch", "not-locatable"):
+        result["verdict"] += "-ocr"
+    return result
 
 
 def text_path(text_dir, entry):
@@ -620,12 +749,13 @@ def main():
 
     counts = {}
     results = []
+    declarations = load_declared_arithmetic()
     for i, entry in enumerate(values, 1):
         text = None
         if args.text_dir:
             text = load_text(text_path(args.text_dir, entry))
         card_text = find_source_card(entry)
-        result = check_value(entry, text, card_text)
+        result = check_value(entry, text, card_text, declarations)
         results.append({
             "id": entry["id"],
             "citation_key": entry["citation_key"],
@@ -633,6 +763,7 @@ def main():
             "pdf_page": entry.get("pdf_page"),
             "verdict": result["verdict"],
             "detail": result["detail"],
+            "arithmetic": result.get("arithmetic"),
         })
         counts[result["verdict"]] = counts.get(result["verdict"], 0) + 1
         print("[" + str(i) + "/" + str(len(values)) + "] " + entry["citation_key"]
@@ -642,6 +773,8 @@ def main():
     print("\nSUMMARY")
     for verdict in sorted(counts):
         print("  " + verdict + ": " + str(counts[verdict]))
+    print("  declared arithmetic applied: "
+          + str(sum(1 for result in results if result.get("arithmetic"))))
 
     if args.output_markdown:
         write_markdown_report(args.output_markdown, results, args.text_dir, counts)
