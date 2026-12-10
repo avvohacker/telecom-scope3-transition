@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the numerical values in docs/values.json against PDF text.
+"""Check the numerical values in docs/values.json against extracted source text.
 
 Each entry names its source card, the page that holds the value and the value
 itself. This tool does not download anything and does not read PDF bytes: a
@@ -13,11 +13,23 @@ The text may mark pages with lines such as `===== PDFPAGE 94 =====`; when it
 does, only the entry's `pdf_page` is searched. Without markers the whole file
 is searched and the verdict says so.
 
+The check is anchored. The number must stand near the entry it belongs to,
+not anywhere on the page. The anchor comes from the source card: the line in
+`sources/**/<key>.md` that states the value, or, when the card does not state
+it, the entry's `workbook_sheet`/`workbook_line`/`unit` fields. A match needs
+one shared phrase from that anchor, or at least two shared words, within 240
+characters of the printed number. If the card gives no anchor at all, the
+verdict is `not-locatable` and the detail says why.
+
 Verdicts:
-  ok             - the value is in the declared page's text, or (with a
-                   declared `rounding`) the page holds the source number
-                   and rounding it to the declared places gives the value
-  mismatch       - the page text exists and neither holds
+  ok             - the value is on the declared page near its anchor, or
+                   (with a declared `rounding`) the page holds the source
+                   number near the anchor and rounding it to the declared
+                   places gives the value
+  mismatch       - the page text exists, the value (or its rounded source)
+                   is absent, or it is on the page away from the anchor
+  not-locatable  - the page text exists, but the source card gives no anchor
+                   for this value; the detail names the reason
   never-verified - no text file, or no `pdf_page` on the entry
 
 Rounding (opt-in, per entry): an entry may declare
@@ -34,9 +46,11 @@ by this route: that is a different number, not a rounding.
 Usage:
     python3 tools/verify_values.py --text-dir /tmp/text
     python3 tools/verify_values.py --text-dir /tmp/text --only tele2-2025-s3-total
+    python3 tools/verify_values.py --text-dir /tmp/text --output-markdown docs/reports/verify-values.md
 """
 
 import argparse
+import datetime
 import json
 import os
 import re
@@ -45,8 +59,33 @@ from decimal import Decimal, ROUND_HALF_UP
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS_VALUES_PATH = os.path.join(PROJECT_ROOT, "docs", "values.json")
+SOURCES_DIR = os.path.join(PROJECT_ROOT, "sources")
 
 PAGE_MARKER = re.compile(r"^===== PDFPAGE (\d+) =====$", re.MULTILINE)
+NUMBER_TOKEN = re.compile(r"\d[\d.,]*\d|\d")
+WORD_TOKEN = re.compile(r"[a-z][a-z0-9-]{1,}|\d{1,4}")
+
+# One anchor window and one threshold for every entry. Do not lower them to
+# make a value pass: a value that does not meet them is a real finding.
+ANCHOR_WINDOW = 240
+ANCHOR_MIN_TERMS = 2
+
+ANCHOR_STOPWORDS = {
+    "the", "and", "for", "with", "from", "that", "this", "these", "those",
+    "are", "was", "were", "has", "have", "had", "its", "their", "they",
+    "them", "into", "over", "under", "about", "than", "then", "also",
+    "such", "each", "per", "all", "any", "not", "but", "can", "may",
+    "will", "would", "could", "should", "been", "being", "more", "most",
+    "less", "least", "pdf", "page", "of", "in", "on", "to", "by", "as",
+    "at", "is", "it", "be", "or", "an", "a",
+}
+
+# A unit or a column name is not a label. A row of another table can share
+# "kgCO2e" or "row" with the anchor; that alone must not make the value ok.
+WEAK_ANCHOR_TERMS = {
+    "row", "column", "table", "sheet", "value", "unit", "kgco2e",
+    "tco2e", "co2e", "co2eq", "tonne", "tonnes", "kwh", "mwh",
+}
 
 
 def normalize_number(text):
@@ -146,24 +185,205 @@ def _printed_decimals(token):
 
 def _rounding_hits(text, source_places, declared_places, target):
     """Printed numbers with exactly `source_places` decimals whose
-    half-up rounding to `declared_places` equals Decimal(target)."""
+    half-up rounding to `declared_places` equals Decimal(target).
+
+    Returns (value, start, end) tuples so the caller can check the anchor.
+    """
     if target is None:
         return []
     quantum = Decimal(1).scaleb(-declared_places)
     wanted = Decimal(str(target))
     hits = []
-    for token in re.findall(r"\d[\d.,]*\d|\d", text):
+    for match in NUMBER_TOKEN.finditer(text):
+        token = match.group()
         if _printed_decimals(token) != source_places:
             continue
         value = normalize_number(token)
         if value is None:
             continue
         if Decimal(str(value)).quantize(quantum, rounding=ROUND_HALF_UP) == wanted:
-            hits.append(value)
+            hits.append((value, match.start(), match.end()))
     return hits
 
 
-def check_value(entry, text):
+def _word_tokens(text):
+    """Lower-case words and short numbers, in order, with punctuation dropped."""
+    return WORD_TOKEN.findall(text.lower())
+
+
+def _drop_number(text, target):
+    """Remove every printed token that normalizes to `target` from a line."""
+    pieces = []
+    last = 0
+    for match in NUMBER_TOKEN.finditer(text):
+        if normalize_number(match.group()) == target:
+            pieces.append(text[last:match.start()])
+            pieces.append(" ")
+            last = match.end()
+    pieces.append(text[last:])
+    return "".join(pieces)
+
+
+def _strong_word(word):
+    """A label word, not a unit, a column name or a stopword."""
+    return (not word.isdigit() and word not in ANCHOR_STOPWORDS
+            and word not in WEAK_ANCHOR_TERMS)
+
+
+def _phrases(words):
+    """Adjacent word pairs that can serve as a phrase anchor.
+
+    A pair made only of a unit or a column name (for example `kgCO2e per`)
+    is not a label: another row can share it. At least one word must be a
+    label word.
+    """
+    result = set()
+    for first, second in zip(words, words[1:]):
+        if first.isdigit() and second.isdigit():
+            continue
+        if not (_strong_word(first) or _strong_word(second)):
+            continue
+        result.add(first + " " + second)
+    return result
+
+
+def anchor_for(entry, card_text):
+    """Return (anchor, None) or (None, reason).
+
+    The anchor is the card's own line that states the value. When the card
+    does not state it, the entry's workbook locator is the anchor. A source
+    card with neither cannot locate the value: the caller must say
+    `not-locatable`, not `ok`.
+    """
+    value = entry.get("value")
+    target = normalize_number(value)
+    if target is None:
+        return None, "value " + repr(value) + " is not a number"
+
+    line = None
+    if card_text:
+        body = card_text
+        if body.startswith("---"):
+            parts = body.split("---", 2)
+            if len(parts) >= 3:
+                body = parts[2]
+        for candidate in body.splitlines():
+            if not candidate.strip():
+                continue
+            if any(normalize_number(token) == target
+                   for token in NUMBER_TOKEN.findall(candidate)):
+                line = candidate.strip()
+                break
+
+    if line is None:
+        locator = " ".join(
+            str(entry.get(name)) for name in ("workbook_sheet", "workbook_line")
+            if entry.get(name)
+        ).strip()
+        if locator:
+            line = " ".join(
+                str(entry.get(name)) for name in ("workbook_sheet", "workbook_line", "unit")
+                if entry.get(name)
+            ).strip()
+        elif card_text is None:
+            return None, ("source card not found for citation key "
+                          + str(entry.get("citation_key")))
+        else:
+            return None, "source card states no line with value " + str(value)
+
+    cleaned = _drop_number(line, target)
+    words = _word_tokens(cleaned)
+    terms = {word for word in words if not word.isdigit() and word not in ANCHOR_STOPWORDS}
+    phrases = _phrases(words)
+    if not phrases and len(terms) < ANCHOR_MIN_TERMS:
+        return None, "anchor line for value " + str(value) + " has no usable words"
+    return {"terms": terms, "phrases": phrases, "line": line}, None
+
+
+def _window_matches(window, anchor):
+    """Return the anchor terms and phrases that occur in one page window."""
+    words = _word_tokens(window)
+    terms = {word for word in words if not word.isdigit() and word not in ANCHOR_STOPWORDS}
+    return anchor["terms"] & terms, anchor["phrases"] & _phrases(words)
+
+
+def _anchored(text, start, end, anchor):
+    """True when the number at [start, end) stands near its anchor."""
+    window = text[max(0, start - ANCHOR_WINDOW):min(len(text), end + ANCHOR_WINDOW)]
+    term_hits, phrase_hits = _window_matches(window, anchor)
+    strong_hits = {term for term in term_hits if term not in WEAK_ANCHOR_TERMS}
+    near = bool(phrase_hits) or (len(term_hits) >= ANCHOR_MIN_TERMS and bool(strong_hits))
+    return near, term_hits, phrase_hits
+
+
+def _number_spans(text, target):
+    """Return every (start, end) where the text prints `target`."""
+    spans = []
+    for match in NUMBER_TOKEN.finditer(text):
+        if normalize_number(match.group()) == target:
+            spans.append((match.start(), match.end()))
+    return spans
+
+
+def find_source_card(entry):
+    """Return the text of the card for this entry's citation key, or None.
+
+    An exact `id` match wins over a `corpus_keys` match. The DESNZ workbook
+    card and the DESNZ methodology card both name DESNZ-2026, and the
+    methodology card must not shadow the workbook.
+    """
+    key = str(entry.get("citation_key", "")).lower()
+    if not key:
+        return None
+    corpus_match = None
+    for root, dirs, files in os.walk(SOURCES_DIR):
+        dirs.sort()
+        for name in sorted(files):
+            if not name.endswith(".md"):
+                continue
+            path = os.path.join(root, name)
+            try:
+                with open(path, "r", encoding="utf-8", errors="replace") as handle:
+                    content = handle.read()
+            except OSError:
+                continue
+            match = re.search(r"^---\n(.*?)\n---", content, re.DOTALL)
+            if not match:
+                continue
+            front = match.group(1)
+            key_match = re.search(r"^id\s*:\s*(.+)$", front, re.MULTILINE)
+            if key_match and key_match.group(1).strip().strip("\"'") == key:
+                return content
+            corpus = re.search(r"^corpus_keys\s*:\s*\[(.*?)\]", front, re.MULTILINE)
+            if corpus_match is None and corpus:
+                keys = [item.strip().strip("\"'") for item in corpus.group(1).split(",")]
+                if key.upper() in [item.upper() for item in keys]:
+                    corpus_match = content
+    return corpus_match
+
+
+def source_url(card_text):
+    """Return the direct source file URL (PDF or XLSX), else the card URL."""
+    if not card_text:
+        return None
+    fallback = None
+    for field in ("file_url", "url"):
+        match = re.search(r"^" + field + r"\s*:\s*[\"']?(https?[^\s\"']+)", card_text,
+                          re.MULTILINE)
+        if not match:
+            continue
+        url = match.group(1)
+        if fallback is None:
+            fallback = url
+        if re.search(r"\.(?:pdf|xlsx)(?:[?#]|$)", url, re.IGNORECASE):
+            return url
+    direct = re.search(r"https?://[^\s\"')]+\.(?:pdf|xlsx)", card_text, re.IGNORECASE)
+    if direct:
+        return direct.group(0)
+    return fallback
+
+
+def check_value(entry, text, card_text=None):
     """Check one values.json entry against the text of its source.
 
     Returns a dict with the verdict and the evidence behind it.
@@ -171,7 +391,8 @@ def check_value(entry, text):
     Without a `rounding` declaration the match is exact. With one, a
     printed number with exactly `source_decimals` decimal places also
     matches when rounding it (half-up) to `declared_decimals` places
-    gives the declared value exactly.
+    gives the declared value exactly. In both routes the number must
+    stand near the anchor taken from the source card.
     """
     value = entry["value"]
     page = entry.get("pdf_page")
@@ -182,6 +403,11 @@ def check_value(entry, text):
         return {"verdict": "never-verified", "matched_numbers": [],
                 "detail": "no extracted text supplied"}
 
+    anchor, reason = anchor_for(entry, card_text)
+    if anchor is None:
+        return {"verdict": "not-locatable", "matched_numbers": [],
+                "detail": reason}
+
     scoped = page_text(text, page)
     if scoped is None:
         searched, scope = text, "whole file (no page markers in the text)"
@@ -189,21 +415,36 @@ def check_value(entry, text):
         searched, scope = scoped, "page " + str(page)
 
     target = normalize_number(value)
-    numbers = list(numbers_in(searched))
-    if target is not None and target in numbers:
-        return {"verdict": "ok", "matched_numbers": [target],
-                "detail": "value " + str(value) + " found in " + scope}
+    if target is None:
+        return {"verdict": "not-locatable", "matched_numbers": [],
+                "detail": "value " + repr(value) + " is not a number"}
+
+    spans = _number_spans(searched, target)
+    for start, end in spans:
+        anchored, term_hits, phrase_hits = _anchored(searched, start, end, anchor)
+        if anchored:
+            return {"verdict": "ok", "matched_numbers": [target],
+                    "detail": ("value " + str(value) + " found in " + scope
+                               + " near the anchor: " + anchor["line"][:160])}
 
     places = _rounding_places(entry)
-    if places is not None and target is not None:
+    if places is not None:
         source_places, declared_places = places
         hits = _rounding_hits(searched, source_places, declared_places, target)
-        if hits:
-            return {"verdict": "ok", "matched_numbers": hits,
-                    "detail": ("value " + str(value) + " is " + str(hits[0])
-                               + " rounded to " + str(declared_places)
-                               + " decimal places (source prints "
-                               + str(source_places) + ") in " + scope)}
+        for hit, start, end in hits:
+            anchored, term_hits, phrase_hits = _anchored(searched, start, end, anchor)
+            if anchored:
+                return {"verdict": "ok", "matched_numbers": [hit],
+                        "detail": ("value " + str(value) + " is " + str(hit)
+                                   + " rounded to " + str(declared_places)
+                                   + " decimal places (source prints "
+                                   + str(source_places) + ") in " + scope
+                                   + " near the anchor: " + anchor["line"][:160])}
+
+    if spans:
+        return {"verdict": "mismatch", "matched_numbers": [],
+                "detail": ("value " + str(value) + " found in " + scope
+                           + " but not near the anchor: " + anchor["line"][:160])}
     return {"verdict": "mismatch", "matched_numbers": [],
             "detail": "value " + str(value) + " not found in " + scope}
 
@@ -222,14 +463,84 @@ def load_text(path):
         return None
 
 
+def write_markdown_report(path, results, text_dir, counts):
+    """Write the run as a Markdown report, with the missing texts at the end."""
+    today = datetime.date.today().isoformat()
+    lines = [
+        "# Numerical value check — " + today,
+        "",
+        "Command: `python3 tools/verify_values.py --text-dir "
+        + (text_dir or "(none)") + "`",
+        "",
+        "The check is anchored to the source card. A value away from its "
+        "anchor is a mismatch, not an `ok`. A missing text file is "
+        "`never-verified`.",
+        "",
+        "| ID | Citation key | Value | Page | Verdict | Detail |",
+        "|---|---|---:|---:|---|---|",
+    ]
+    for result in results:
+        detail = result["detail"].replace("|", "\\|")
+        lines.append(
+            "| " + result["id"] + " | " + result["citation_key"] + " | "
+            + str(result["value"]) + " | " + str(result["pdf_page"]) + " | "
+            + result["verdict"] + " | " + detail + " |"
+        )
+
+    lines += [
+        "",
+        "## Summary",
+        "",
+        "- ok: " + str(counts.get("ok", 0)),
+        "- mismatch: " + str(counts.get("mismatch", 0)),
+        "- not-locatable: " + str(counts.get("not-locatable", 0)),
+        "- never-verified: " + str(counts.get("never-verified", 0)),
+        "",
+        "## Missing source texts",
+        "",
+    ]
+
+    missing = {}
+    for result in results:
+        if result["verdict"] == "never-verified" and "no extracted text" in result["detail"]:
+            missing.setdefault(result["citation_key"], []).append(result)
+
+    if not missing:
+        lines.append("None: every entry had an extracted text file.")
+    else:
+        for key in sorted(missing):
+            entries = missing[key]
+            card = find_source_card({"citation_key": key})
+            url = source_url(card) or "(no file_url in the card)"
+            text_file = os.path.join(text_dir or "", key.lower() + ".txt")
+            lines.append(
+                "- **" + key + "** — " + str(len(entries))
+                + " entry/entries; text file missing: `" + text_file
+                + "`; source: " + url
+            )
+
+    lines += [
+        "",
+        "A missing text is not a value finding. It means the repository has "
+        "no extracted text for that source, so the value was not checked.",
+        "",
+    ]
+    report_dir = os.path.dirname(os.path.abspath(path))
+    os.makedirs(report_dir, exist_ok=True)
+    with open(path, "w", encoding="utf-8") as handle:
+        handle.write("\n".join(lines) + "\n")
+
+
 def main():
-    parser = argparse.ArgumentParser(description="Check values in docs/values.json against PDF text")
+    parser = argparse.ArgumentParser(description="Check values in docs/values.json against source text")
     parser.add_argument("--text-dir", default=None,
                         help="Directory holding <key>.txt files extracted from the source PDFs")
     parser.add_argument("--only", action="append", default=[],
                         help="Check only these entry ids from values.json")
     parser.add_argument("--check", action="store_true",
-                        help="Exit 1 if any entry is a mismatch")
+                        help="Exit 1 if any entry is a mismatch or not-locatable")
+    parser.add_argument("--output-markdown", default=None,
+                        help="Write the run as a Markdown report")
     args = parser.parse_args()
 
     try:
@@ -251,10 +562,16 @@ def main():
         text = None
         if args.text_dir:
             text = load_text(text_path(args.text_dir, entry))
-        result = check_value(entry, text)
-        results.append({"id": entry["id"], "citation_key": entry["citation_key"],
-                        "value": entry["value"], "pdf_page": entry.get("pdf_page"),
-                        "verdict": result["verdict"], "detail": result["detail"]})
+        card_text = find_source_card(entry)
+        result = check_value(entry, text, card_text)
+        results.append({
+            "id": entry["id"],
+            "citation_key": entry["citation_key"],
+            "value": entry["value"],
+            "pdf_page": entry.get("pdf_page"),
+            "verdict": result["verdict"],
+            "detail": result["detail"],
+        })
         counts[result["verdict"]] = counts.get(result["verdict"], 0) + 1
         print("[" + str(i) + "/" + str(len(values)) + "] " + entry["citation_key"]
               + " " + str(entry["value"]) + " " + entry.get("unit", ""))
@@ -264,8 +581,14 @@ def main():
     for verdict in sorted(counts):
         print("  " + verdict + ": " + str(counts[verdict]))
 
-    if args.check and counts.get("mismatch", 0):
-        print("\n--check: exit 1 (" + str(counts["mismatch"]) + " mismatch(es))")
+    if args.output_markdown:
+        write_markdown_report(args.output_markdown, results, args.text_dir, counts)
+        print("\nMarkdown report: " + args.output_markdown)
+
+    if args.check and (counts.get("mismatch", 0) or counts.get("not-locatable", 0)):
+        print("\n--check: exit 1 (" + str(counts.get("mismatch", 0))
+              + " mismatch(es), " + str(counts.get("not-locatable", 0))
+              + " not-locatable)")
         sys.exit(1)
     sys.exit(0)
 

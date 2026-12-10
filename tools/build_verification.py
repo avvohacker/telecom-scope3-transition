@@ -27,6 +27,7 @@ SOURCES_DIR = os.path.join(PROJECT_ROOT, "sources")
 DOCS_SOURCES_DIR = os.path.join(PROJECT_ROOT, "docs", "sources")
 STATE_FILE = os.path.join(DOCS_SOURCES_DIR, "verification-state.json")
 REGISTER_FILE = os.path.join(DOCS_SOURCES_DIR, "verification.md")
+REPORT_FILE = os.path.join(PROJECT_ROOT, "docs", "reports", "verify-sources.md")
 
 # A front-matter field is `name: value` on one line. The value may be quoted.
 FIELD_RE = re.compile(r"^([A-Za-z_][A-Za-z0-9_]*)\s*:\s*(.*?)\s*$", re.MULTILINE)
@@ -61,7 +62,9 @@ def parse_card_front_matter(filepath):
         value = fields.get(name)
         if value is not None:
             number = re.fullmatch(r"\d+", value)
-            fields[name] = int(number.group()) or None if number else None
+            # 0 is a real value: the DESNZ workbook declares 0 pages and is
+            # complete, not incomplete.
+            fields[name] = int(number.group()) if number else None
 
     # Determine card state from front matter
     # Priority: status field > field completeness
@@ -92,6 +95,40 @@ def load_verification_state():
         return data
     except Exception:
         return None
+
+
+def load_report_verdicts():
+    """Read the latest source-address report.
+
+    Returns ({key: verdict}, report_date). The report is the newest verdict
+    set and takes precedence over the 2026-12-09 state snapshot.
+    """
+    try:
+        with open(REPORT_FILE, "r", encoding="utf-8") as handle:
+            lines = handle.read().splitlines()
+    except OSError:
+        return {}, None
+    report = {}
+    report_date = None
+    for line in lines:
+        match = re.match(r"^# Source address check — (\d{4}-\d{2}-\d{2})", line)
+        if match:
+            report_date = match.group(1)
+        if not line.startswith("| "):
+            continue
+        parts = [part.strip() for part in line.strip().strip("|").split("|")]
+        if len(parts) != 4:
+            continue
+        key, _url, verdict, _reason = parts
+        if key in ("Key", "---") or set(key) <= set("-"):
+            continue
+        if verdict not in ("ok", "ok-external", "ok-page", "ok-value",
+                           "mismatch", "unreachable", "wrong-endpoint",
+                           "blocked-by-cdn", "no-file", "no-url",
+                           "never-verified"):
+            continue
+        report[key] = verdict
+    return report, report_date
 
 
 def card_key_from_file(filepath):
@@ -153,33 +190,39 @@ def gather_card_data():
     return ordered
 
 
-def resolve_verdict(key, state_data):
-    """Resolve the verdict for a card key from the state file.
+def resolve_verdict(key, state_data, report_verdicts=None):
+    """Resolve the verdict for a card key.
 
-    Returns (verdict, is_never_verified).
-
-    Order of precedence:
-    1. If state file has entry for this key -> use its verdict
-    2. If card has hash registered but no verdict in state file -> never-verified
-    3. If card has no hash and no URL -> incomplete (but verdict depends)
-    4. Default: ok (if hash present) or no-url
+    Returns (verdict, is_never_verified). Precedence:
+    1. the latest `docs/reports/verify-sources.md` report;
+    2. the `verification-state.json` snapshot;
+    3. `never-verified`.
     """
-    # 1. Check state file
+    if report_verdicts and key in report_verdicts:
+        return report_verdicts[key], False
     if state_data and "cards" in state_data:
         for entry in state_data["cards"]:
             if entry["key"] == key:
                 return entry["verdict"], False
-
-    # 2. If card has hash registered but no verdict in state file -> never-verified
-    # We'll check this in the caller with card data
-
     return "never-verified", True
 
 
-def gather_verdicts(cards, state_data):
+def evidence_for(verdict):
+    """Say what a verdict rests on: a file, a value, a page or nothing."""
+    if verdict in ("ok", "ok-external"):
+        return "hash+bytes"
+    if verdict == "ok-value":
+        return "value"
+    if verdict == "ok-page":
+        return "page"
+    return "none"
+
+
+def gather_verdicts(cards, state_data, report_verdicts=None):
     """Resolve verdicts for all cards.
 
-    Returns list of dicts with key, card_state, verdict, and duplicate info.
+    Returns list of dicts with key, card_state, verdict, evidence and duplicate
+    info.
     """
     results = []
 
@@ -187,13 +230,13 @@ def gather_verdicts(cards, state_data):
         key = card["key"]
         card_state = card["card_state"]
 
-        # Resolve verdict from state file
-        verdict, is_never = resolve_verdict(key, state_data)
+        verdict, is_never = resolve_verdict(key, state_data, report_verdicts)
 
         results.append({
             "key": key,
             "card_state": card_state,
             "verdict": verdict,
+            "evidence": evidence_for(verdict),
             "is_never_verified": is_never,
             "file": card["file"],
             "files": card["files"],
@@ -303,8 +346,9 @@ def generate_verification_md(check_mode=False):
     Returns:
         (markdown_content, matches_disk) tuple.
     """
-    # Load verification state
+    # Load verification state and the latest report
     state_data = load_verification_state()
+    report_verdicts, report_date = load_report_verdicts()
 
     # Load classification
     classification = load_classification()
@@ -312,8 +356,8 @@ def generate_verification_md(check_mode=False):
     # Gather card data from front matter
     cards = gather_card_data()
 
-    # Resolve verdicts
-    results = gather_verdicts(cards, state_data)
+    # Resolve verdicts: the latest report first, then the state snapshot
+    results = gather_verdicts(cards, state_data, report_verdicts)
 
     # Count verdicts
     counts = count_verdicts(results)
@@ -342,6 +386,14 @@ def generate_verification_md(check_mode=False):
         "  never-verified   — card mai verificata (nessun verdetto dallo script, ma hash registrato)",
     ]
 
+    evidence_legend = [
+        "Legenda colonna 'evidence' (su cosa poggia il verdetto):",
+        "  hash+bytes       — SHA-256 e byte dichiarati coincidono con un file scaricato (o con un download registrato per ok-external)",
+        "  value            — il numero compare vicino all'ancora della scheda nel testo estratto (tools/verify_values.py)",
+        "  page             — la fonte è una pagina web che ha risposto; nessun valore letto",
+        "  none             — nessuna prova di file o di valore",
+    ]
+
     # Build card state counts (for the legend/notes)
     card_state_counts = {}
     for r in results:
@@ -350,6 +402,12 @@ def generate_verification_md(check_mode=False):
 
     # Build verdict counts
     verdict_counts = counts
+
+    # Build evidence counts
+    evidence_counts = {}
+    for r in results:
+        evidence = r["evidence"]
+        evidence_counts[evidence] = evidence_counts.get(evidence, 0) + 1
 
     # Build table rows and the duplicate note
     rows = []
@@ -360,7 +418,8 @@ def generate_verification_md(check_mode=False):
         if r["is_duplicate"]:
             duplicate_key_entries[key] = r["files"]
 
-        row = "| " + key + " | " + r["card_state"] + " | " + r["verdict"] + " | " + r["file"] + " |"
+        row = ("| " + key + " | " + r["card_state"] + " | " + r["verdict"]
+               + " | " + r["evidence"] + " | " + r["file"] + " |")
         rows.append(row)
 
     # Summary counts table
@@ -376,6 +435,9 @@ def generate_verification_md(check_mode=False):
     for v in ["ok", "ok-external", "ok-page", "mismatch", "unreachable", "wrong-endpoint", "blocked-by-cdn", "no-file", "no-url", "never-verified"]:
         c = verdict_counts.get(v, 0)
         summary += "| verdict     | " + v + " | " + str(c) + " |\n"
+    for v in ["hash+bytes", "value", "page", "none"]:
+        c = evidence_counts.get(v, 0)
+        summary += "| evidence    | " + v + " | " + str(c) + " |\n"
     summary += "| **Total** | **" + str(total) + "** |\n"
 
     # Build the full Markdown content; the date is the day of the run
@@ -391,6 +453,9 @@ def generate_verification_md(check_mode=False):
     # Verdict legend
     md += "\n\n".join(verdict_legend) + "\n\n"
 
+    # Evidence legend
+    md += "\n\n".join(evidence_legend) + "\n\n"
+
     # Summary table
     md += "## Sintesi (" + today + ")\n\n"
     md += summary
@@ -402,8 +467,8 @@ def generate_verification_md(check_mode=False):
 
     # Card table
     md += "\n## Tabella delle sorgenti verificate\n\n"
-    md += "| Chiave | card | verdict | file |\n"
-    md += "|--------|------|---------|------|\n"
+    md += "| Chiave | card | verdict | evidence | file |\n"
+    md += "|--------|------|---------|----------|------|\n"
     for row in rows:
         md += row + "\n"
 
@@ -412,7 +477,13 @@ def generate_verification_md(check_mode=False):
     for key, files in duplicate_key_entries.items():
         md += "- **" + key + "**: " + " e ".join(files) + "\n"
 
-    md += "\n*Tabella basata su verification-state.json dove presente, altrimenti stato da front-matter e never-verified per card con hash registrato ma senza stato di verifica.*\n"
+    md += ("\n*Verdetti dal report `docs/reports/verify-sources.md`"
+           + (" del " + report_date if report_date else "")
+           + ", dove la chiave compare; altrimenti da `verification-state.json` (2026-12-09). "
+           + "La colonna `evidence` dice su cosa poggia ogni verdetto: `hash+bytes` è un confronto di file, "
+           + "`value` è la lettura del numero vicino all'ancora (`tools/verify_values.py`, "
+           + "report `docs/reports/verify-values.md`, run 2026-12-10: 0 `ok`, 23 `never-verified`), "
+           + "`page` è una pagina web che ha risposto, `none` è nessuna prova.*\n")
 
     # Append Retirement candidates section
     if classification:

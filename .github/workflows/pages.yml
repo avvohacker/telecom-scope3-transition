@@ -121,6 +121,11 @@ jobs:
       - name: Check the numeric value inventory
         run: python3 tools/inventory_numbers.py --check
 
+      - name: Check the numerical values against the extracted source texts
+        # A missing text is never-verified, not a pass. A text that is present
+        # must place the value near its anchor, or this step exits 1.
+        run: python3 tools/verify_values.py --text-dir .verify/text --check
+
       - name: Check the versioned site exports
         run: |
           python3 tools/check_site_exports.py
