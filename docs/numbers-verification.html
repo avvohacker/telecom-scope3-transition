@@ -35,7 +35,7 @@
 
     <section>
       <h2>Result for this chapter</h2>
-      <p>Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 25 rows: 20 match the source, 2 differ, 3 cannot be verified. 10 rows name a worksheet cell, 1 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
+      <p>Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 24 rows: 20 match the source, 1 differ, 3 cannot be verified. 10 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
       <p class="small">The register&#x27;s own locators use printed pages and sections; this ledger uses the page of the file and the line of its text, and each row says which. The Cordella smartphone figures and the GSMA Intelligence benchmark have no file in this workspace, and the BT absolute values come from a Carbon Reduction Plan the publisher no longer serves: those three rows are declared, not read. A factor that sits in a workbook cell is located by worksheet and cell instead of a line.</p>
     </section>
 
@@ -64,14 +64,14 @@
           <td>matches</td>
           <td></td>
         </tr>
-        <tr data-verdict="differs">
+        <tr data-verdict="matches">
           <td><code>0.14396</code></td>
           <td>kgCO2e per kWh</td>
-          <td><code>0.14395</code></td>
-          <td><br><span class="small">UK grid electricity, consumed, as the register derives it</span></td>
-          <td><a href="sources.html">desnz-2026</a></td>
-          <td>differs</td>
-          <td>The workbook prints no consumed-electricity factor: it prints 0.13096 on the UK electricity worksheet (E25) and 0.01299 on the transmission-and-distribution worksheet (E22), and their sum is 0.14395, one unit in the fifth decimal below the register&#x27;s 0.14396.<br><span class="small">Chain: UK electricity!E25 = 0.13096 plus Transmission and distribution!E22 = 0.01299 gives 0.14395, and no cell of the 2026 workbook holds 0.14396 or sums to it, so the gap of one unit in the fifth decimal is not a rounding of these two cells: it needs a third component or another edition of the workbook.</span></td>
+          <td><code>0.14396</code></td>
+          <td>DESNZ 2026 methodology paper, PDF page 35, historical table, 2025 row, total under &#x27;For electricity CONSUMED (includes grid losses)&#x27;; the workbook prints no consumed cell (UK electricity!E25 = 0.13096 plus Transmission and distribution!E22 = 0.01299 = 0.14395)<br><span class="small">&ldquo;0.14227 0.00074 0.00095 0.14396 15.5%&rdquo; <span class="small">line 220</span><br>UK grid electricity, consumed, as printed in the methodology paper</span></td>
+          <td><a href="sources.html">desnz-2026-methodology</a></td>
+          <td>matches</td>
+          <td>Read on the page, not in a workbook cell: the methodology paper prints 0.14396 as the total under &#x27;For electricity CONSUMED&#x27; (PDF p. 35, 2025 row; the same total on PDF p. 150) and defines consumed as generated plus losses on PDF p. 34. The two workbook cells sum to 0.14395, so the printed total carries the last digit the sum does not. The corpus value is unchanged; the row now names the page that prints it: see docs/decisions/2026-12-10-desnz-consumed-electricity-methodology-page.md.</td>
         </tr>
         <tr data-verdict="matches">
           <td><code>0.01299</code></td>
@@ -126,15 +126,6 @@
           <td><a href="sources.html">desnz-2026</a></td>
           <td>matches</td>
           <td></td>
-        </tr>
-        <tr data-verdict="differs">
-          <td><code>0.16591</code></td>
-          <td>kgCO2e per vehicle-kilometre</td>
-          <td><code>0.17265</code></td>
-          <td><br><span class="small">Average car, the value the register replaces</span></td>
-          <td><a href="sources.html">desnz-2026</a></td>
-          <td>differs</td>
-          <td>The 2026 workbook gives 0.17265 kgCO2e per vehicle-kilometre on the Passenger vehicles worksheet at D54; 0.16591 is the value the register corrects, and no cell of the 2026 workbook holds it.<br><span class="small">Chain: Passenger vehicles!X54 = 0.16591 is the Unknown-fuel column of the Average car row, so it supports the description &#x27;average car&#x27;; Passenger vehicles!D54 = 0.17265 is the Diesel column, so it supports &#x27;average diesel car&#x27; and contradicts &#x27;average car&#x27;; the register changes that description inside one row, and the worked examples of Doc 20 and Doc 21 print 0.17 kgCO2e per kilometre with no fuel, so they follow neither column by name.</span></td>
         </tr>
         <tr data-verdict="matches">
           <td><code>0.03682</code></td>
@@ -263,15 +254,6 @@
           <td>file not downloaded, access reserved: the report (card gsmai-going-green-4e-2025, 22 pages, March 2025) is locked behind a free GSMA Intelligence account; the official page https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition returned HTTP 200 on 2026-12-10 and states &#x27;Create a free account or sign in to access and download this report&#x27;, no PDF was obtained and no third-party copy was used, so the benchmark on p. 11 was not read, as section 4.4 of the register records</td>
         </tr>
         <tr data-verdict="matches">
-          <td><code>100</code></td>
-          <td>tCO2e</td>
-          <td><span class="small">1715200 - 1715100</span></td>
-          <td>PDF page 3, Section 1: Environment<br><span class="small">&ldquo;1,655,800 1,508,100 1,715,200 1,888,100&rdquo; <span class="small">line 15</span><br>Equinix rounding difference, 2024</span></td>
-          <td><a href="sources.html">equinix-2025</a></td>
-          <td>matches</td>
-          <td>The printed total of 1,715,200 tCO2e and the derived total of 1,715,100 tCO2e are 100 tCO2e apart; the formula carries the two printed values. Verified: 1715200 - 1715100 = 100, exact.<br><span class="small">Chain: 1715200 - 1715100 = 100; declared 100; exact. Arithmetic verified 2026-12-09: the row stays. The printed total 1,715,200 and the derived total 1,715,100 have no ledger rows in this file, so the formula carries the two printed values; {eq-10} - {eq-11} belongs to the company-cards ledger and would give 0 there because eq-11 contributes its source value 1,715,200.</span></td>
-        </tr>
-        <tr data-verdict="matches">
           <td><code>0.17265</code></td>
           <td>kgCO2e per km</td>
           <td><code>0.17265</code></td>
@@ -279,6 +261,15 @@
           <td><a href="sources.html">desnz-2026</a></td>
           <td>matches</td>
           <td>The chapter prints the same cell twice: &#x27;per vehicle-kilometre&#x27; in the corrections table and &#x27;/km&#x27; in the factor table. Each spelling has its own row so the scanner sees both.</td>
+        </tr>
+        <tr data-verdict="differs">
+          <td><code>0.16591</code></td>
+          <td>kgCO2e per vehicle-kilometre</td>
+          <td><code>0.17265</code></td>
+          <td><br><span class="small">Average car, the superseded register value (Unknown-fuel column)</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>differs</td>
+          <td>The corrections table states the superseded register value 0.16591 kgCO2e per vehicle-kilometre. In the 2026 workbook Passenger vehicles!X54 holds 0.16591 under the Unknown column of the Average car row, while Passenger vehicles!D54 holds 0.17265 under the Diesel column; the corpus now uses the diesel value and names the fuel. See docs/decisions/2026-12-10-desnz-average-car-unknown-fuel-column.md.</td>
         </tr>
           </tbody>
         </table>
@@ -288,11 +279,10 @@
     <section>
       <h2>What does not match</h2>
       <ul>
-        <li><strong>Differs</strong> — <code>0.14396</code> kgCO2e per kWh: The workbook prints no consumed-electricity factor: it prints 0.13096 on the UK electricity worksheet (E25) and 0.01299 on the transmission-and-distribution worksheet (E22), and their sum is 0.14395, one unit in the fifth decimal below the register&#x27;s 0.14396.</li>
-        <li><strong>Differs</strong> — <code>0.16591</code> kgCO2e per vehicle-kilometre: The 2026 workbook gives 0.17265 kgCO2e per vehicle-kilometre on the Passenger vehicles worksheet at D54; 0.16591 is the value the register corrects, and no cell of the 2026 workbook holds it.</li>
         <li><strong>Not verifiable</strong> — <code>2087363</code> tCO2e: the whole 12-page Carbon Reduction Plan 2025 was read and checked in every printed form (2,087,363 with comma, dot and space thousands separators and as bare digits): no page prints this figure, and the document states no Scope 3 category value at all, so the 2,087,363 tCO2e kept in the corpus is not confirmed by this document</li>
         <li><strong>Not verifiable</strong> — <code>77.2</code> kgCO2e: file not read: no readable copy was obtained. On 2026-12-09 six addresses failed (DOI and Wiley PDF HTTP 403, Springer PDF a consent page, JRC handle and bitstream stub pages) and on 2026-12-10 the DOI again returned HTTP 403, the Springer PDF again returned a 3,038-byte consent page and the official JRC PDF URL returned a 244-byte HTML stub, so neither the article (card cordella-2021, which declares no hash) nor the underlying JRC assessment could be read in this pass; no third-party copy was used</li>
         <li><strong>Not verifiable</strong> — <code>0.13</code> kWh: file not downloaded, access reserved: the report (card gsmai-going-green-4e-2025, 22 pages, March 2025) is locked behind a free GSMA Intelligence account; the official page https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition returned HTTP 200 on 2026-12-10 and states &#x27;Create a free account or sign in to access and download this report&#x27;, no PDF was obtained and no third-party copy was used, so the benchmark on p. 11 was not read, as section 4.4 of the register records</li>
+        <li><strong>Differs</strong> — <code>0.16591</code> kgCO2e per vehicle-kilometre: The corrections table states the superseded register value 0.16591 kgCO2e per vehicle-kilometre. In the 2026 workbook Passenger vehicles!X54 holds 0.16591 under the Unknown column of the Average car row, while Passenger vehicles!D54 holds 0.17265 under the Diesel column; the corpus now uses the diesel value and names the fuel. See docs/decisions/2026-12-10-desnz-average-car-unknown-fuel-column.md.</li>
       </ul>
       <p class="small">The chapter is not edited to make these rows agree. A figure that differs stays in the corpus with the correction recorded here, so a reader can see both the claim and the evidence, and the next release can carry the change with its own note.</p>
     </section>

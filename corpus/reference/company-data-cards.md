@@ -283,19 +283,19 @@ TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalon
 
 | Year | Scope 3 (tCO2e) | Scope 1+2 market (tCO2e) | Scope 2 location (tCO2e) | Total market (tCO2e) | Scope 3 share | Locator |
 |---|---:|---:|---:|---:|---:|---|
-| 2023 | 1,234,100 | 274,000 | 2,536,000 | 1,508,100 | 81.83% | [EQUINIX-2025, p. 3] |
-| 2024 | 1,441,900 | 273,200 | 2,482,200 | 1,715,100 (D) | 84.07% | [EQUINIX-2025, p. 3] |
-| 2025 | 1,623,900 | 264,200 | 2,478,700 | 1,888,100 | 86.01% | [EQUINIX-2025, p. 3] |
+| 2023 | 1,234,100 | 273,970 | 2,536,000 | 1,508,100 | 81.83% | [EQUINIX-2025, p. 3] |
+| 2024 | 1,441,900 | 273,263 | 2,482,200 | 1,715,200 | 84.07% | [EQUINIX-2025, p. 3] |
+| 2025 | 1,623,900 | 264,179 | 2,478,700 | 1,888,100 | 86.01% | [EQUINIX-2025, p. 3] |
 
 **Perimeter.** Equinix, Inc., global colocation and data-centre operations, on a calendar year. The 2025 Data Summary reports Scope 1, Scope 2 location-based and market-based, and Scope 3 market-based; it does not publish a Scope 3 category table. Values are rounded to the nearest 100 tCO2e. The company updated its GHG boundary in 2025, and the adjustments explain small differences from earlier editions. [EQUINIX-2025, p. 3]
 
 **Method.** GHG Protocol, with market-based Scope 2 in the table. The 2025 report says emissions are assured to ISO 14064-3:2019; about 46% of Scope 3 is upstream supplier activity related to purchased goods and services. The 2025 report gives more precise 2025 values than the rounded Data Summary. [EQUINIX-REPORT-2025, pp. 14, 20]
 
-**Source and page.** The three-year table is [EQUINIX-2025, p. 3], which prints location-based Scope 2 of 2,536,000 tCO2e for 2023, 2,482,200 tCO2e for 2024 and 2,478,700 tCO2e for 2025. [EQUINIX-2025, p. 3] The Data Summary prints Scope 1+2 subtotals of 273,970 tCO2e (2023), 273,263 tCO2e (2024) and 264,179 tCO2e (2025), while each component is rounded to the nearest 100 tCO2e; the card keeps the sum of the rounded components, 274,000, 273,200 and 264,200 tCO2e. The 2024 derived total is therefore 100 tCO2e below the printed 1,715,200 tCO2e: each figure was rounded before addition, so the difference is a rounding effect, not a missing emission. The 2025 report gives 30,161 tCO2e Scope 1, 234,018 tCO2e Scope 2 market-based, 1,623,917 tCO2e Scope 3 and 1,888,096 tCO2e total for 2025 [EQUINIX-REPORT-2025, p. 14].
+**Source and page.** The three-year table is [EQUINIX-2025, p. 3], which prints location-based Scope 2 of 2,536,000 tCO2e for 2023, 2,482,200 tCO2e for 2024 and 2,478,700 tCO2e for 2025. [EQUINIX-2025, p. 3] The Data Summary prints Scope 1+2 subtotals of 273,970 tCO2e (2023), 273,263 tCO2e (2024) and 264,179 tCO2e (2025), and a 2024 total of 1,715,200 tCO2e; the table states those printed values. The components Scope 1 and Scope 2 market-based are each rounded to the nearest 100 tCO2e, so their sum differs from the printed subtotal: the page says that due to rounding some totals and breakouts may differ. The 2025 report gives 30,161 tCO2e Scope 1, 234,018 tCO2e Scope 2 market-based, 1,623,917 tCO2e Scope 3 and 1,888,096 tCO2e total for 2025 [EQUINIX-REPORT-2025, p. 14].
 
 **GSMA comparison.** Scope 3 is 86.0% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14]. The Data Summary does not publish Category 1, 2 or 15 shares, so no category comparison is possible. The 2025 report's 46% upstream supplier share is not a Category 1+2 share and should not be compared with the GSMA's 52% [EQUINIX-REPORT-2025, p. 20].
 
-**Caveat.** The data summary rounds each figure independently; the 2025 report is more precise. The 2024 total in the table is derived from the printed components because the printed total is 100 tCO2e higher, and the printed Scope 1+2 subtotals are listed under Source and page. The series is otherwise on the 2025 boundary, but the 2023 and 2024 values are rounded and the company does not disclose a category table in this source. [EQUINIX-2025, p. 3; EQUINIX-REPORT-2025, p. 14]
+**Caveat.** The data summary rounds each component independently while the subtotal and total are printed at tonne precision; the 2025 report is more precise. The series is otherwise on the 2025 boundary, but the 2023 and 2024 component values are rounded and the company does not disclose a category table in this source. [EQUINIX-2025, p. 3; EQUINIX-REPORT-2025, p. 14]
 
 ## Comparison with the GSMA shares
 
@@ -344,7 +344,7 @@ The comparison also exposes definitional differences that a reader should not sm
 - Verizon mixes the 2024 report for 2023-2024 with the 2025 assurance schedule for 2025; the 2019 baseline was recalculated in 2025, but 2023 and 2024 were not restated. Frontier is outside the 2025 perimeter.
 - T-Mobile US recast all years for 2025 acquisitions and extended renewable electricity procurement to consolidated subsidiaries in 2025, which is why market-based Scope 2 is zero.
 - Cellnex restated 2024 but not 2023, so its three-year series is not like-for-like.
-- Equinix rounds its data summary to the nearest 100 tCO2e and updated its GHG boundary in 2025; its 2024 total is derived from rounded components.
+- Equinix rounds the components of its data summary to the nearest 100 tCO2e and updated its GHG boundary in 2025; the printed subtotals and total are at tonne precision.
 - Category 15 is not quantified by Orange, is zero in BT's reported set, is not calculated by Verizon and is 23% at Vodafone. Equinix does not publish a category table in its data summary. A comparison of Category 15 shares across the eleven would be meaningless without those boundary notes.
 
 ## What the cards do not establish

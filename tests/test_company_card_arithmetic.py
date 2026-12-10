@@ -266,9 +266,14 @@ class CompanyCardArithmeticTest(unittest.TestCase):
                         decimal_places(row["total"]),
                     )
                 )
+                # Equinix prints the subtotal and the total at tonne precision
+                # while each component is rounded, so the printed total can
+                # differ from Scope 3 + Scope 1+2 by the rounding of the
+                # components. The card states that the page warns of this.
+                tolerance = Decimal(100) if company == "Equinix" else unit
                 self.assertLessEqual(
                     abs(row["total"] - (row["scope3"] + row["scope1_2"])),
-                    unit,
+                    tolerance,
                     f"{company} {row['year']}: total does not equal Scope 3 + Scope 1+2",
                 )
                 checked += 1

@@ -84,7 +84,7 @@ The table above records the v0.2 verification pass. The table below records the 
 | E1-1 fossil-fuel capex | Capital expenditure in coal, oil and gas activities, including through investments and joint ventures where material | Paragraph 12(b) requires the CapEx amounts invested during the reporting period in coal, oil and gas economic activities, if the undertaking has them; footnote 23 defines the activity scope by NACE codes | ESRS-2026-1563, ESRS E1-1, para. 12(b), fn. 23 |
 | E1-1 without a target | A company with a target but no plan described as having an incomplete E1-1 disclosure | A company without a qualifying plan can comply with E1-1 through the paragraph 13 statement; a transition plan is not mandatory | ESRS-2026-1563, ESRS E1-1, paras. 12(a), 13 |
 | IFRS S2 transition plan | IFRS S2 14(a)(iv) described as requiring targets and actions, or a statement that no plan exists | Paragraph 14(a)(iv) requires disclosure of any plan the entity has, including key assumptions and dependencies; it does not require a statement of absence, and the adjacent subparagraphs cover targets and actions | IFRS-S2, para. 14(a)(ii)-(v), p. 11 |
-| Equinix derived total | The Equinix card gave the printed 2024 total but not the printed Scope 1+2 subtotals or the arithmetic of the rounding difference | The card keeps the sum of the rounded components and records the Data Summary subtotals 273,970 tCO2e (2023), 273,263 tCO2e (2024) and 264,179 tCO2e (2025); the 2024 derived total is 100 tCO2e below the printed total because each component is rounded to the nearest 100 tCO2e before addition | EQUINIX-2025, p. 3 |
+| Equinix printed subtotals and total | The Equinix card stated sums of the rounded Scope 1 and Scope 2 components and a derived 2024 total | The card now states the printed Data Summary values: Scope 1+2 subtotals 273,970 tCO2e (2023), 273,263 tCO2e (2024) and 264,179 tCO2e (2025), and the 2024 total, all on p. 3 | EQUINIX-2025, p. 3 |
 | BT category shares | Category 1 65.3%, Category 2 7.9% and Category 1+2 73.2% presented as verified shares | Replaced with the absolute values (1,862,225, 225,138 and 2,087,363 tCO2e) and marked category not verifiable: the publisher serves the 2026 edition of the Carbon Reduction Plan, so the 2025 category table could not be retrieved at the review date | BT-CRP-2025, pp. 7-8 (not verified in this pass) |
 | Vodafone category coverage | All 15 categories assessed, stated without a page locator | Verified in the ESG Addendum and located at the Scope 3 methodology page: all 15 categories are assessed for inclusion in reporting | VODAFONE-ESG-2025, Scope 3 methodology, p. 12 |
 | T-Mobile US target boundary | The reported 50% reduction in total Scopes 1–3 presented without its use-phase boundary | Qualified: the company figure excludes Category 11 indirect use-phase emissions, as the data-table footnote states | TMOBILE-2025, p. 3, data-table footnote |
@@ -195,7 +195,7 @@ The table above records the v0.2 verification pass. The table below records the 
 | Figure | Value | Locator | Status |
 |---|---|---|---|
 | UK grid electricity, generated | 0.13096 kgCO2e/kWh | DESNZ-2026, "UK electricity" worksheet | V |
-| UK grid electricity, consumed | 0.14396 kgCO2e/kWh (generated + T&D; derived) | DESNZ-2026, "UK electricity" and "Transmission and distribution" worksheets (sum) | V |
+| UK grid electricity, consumed | 0.14396 kgCO2e/kWh (generated + T&D; printed total in the methodology paper) | DESNZ-2026 methodology paper, PDF p. 35, historical table, 2025 row; the two workbook cells sum to 0.14395 | V |
 | UK transmission and distribution losses | 0.01299 kgCO2e/kWh | DESNZ-2026, "Transmission and distribution" worksheet | V |
 | Natural gas | 0.18231 kgCO2e/kWh (gross CV) | DESNZ-2026, "Fuels" worksheet | V |
 | Diesel (average biofuel blend) | 2.58354 kgCO2e/litre | DESNZ-2026, "Fuels" worksheet | V |
@@ -261,7 +261,7 @@ These numbers are exact arithmetic on verified inputs. They are not independent 
 | Derivation | Result | Where |
 |---|---|---|
 | Category 1 + Category 2 | 37% + 15% = 52% of Scope 3 | Doc 15 |
-| UK electricity, consumed | 0.13096 + 0.01299 = 0.14396 kgCO2e/kWh | Doc 04 |
+| UK electricity, consumed | 0.14396 kgCO2e/kWh as printed in the methodology paper (PDF p. 35); the workbook cells 0.13096 + 0.01299 sum to 0.14395 | Doc 04 |
 
 Unit identities are conversions, not derivations from a source measurement: a factor per kilowatt-hour is restated per megawatt-hour or per gigawatt-hour by the thousand-fold identity, with the numerator converted on the same scale. No worked example with an invented input remains in the corpus; a figure that cannot be traced to a published source has been removed rather than labelled.
 
@@ -291,7 +291,7 @@ These are criteria, not measurements. They are included here because readers oft
 | JRC report Table 30 | The JRC repository PDF returned HTTP 403. | The smartphone figures remain cited to the open-access Cordella et al. article; Document 10 also cites the JRC baseline and Table 30, located in the publisher's indexed PDF text. |
 | AT&T exact GHG values | The 2025 Sustainability Update prints the 2023-2025 series at million precision, not exact tonnes. | Exact values are taken from the official Corporate Responsibility KPIs table linked from ATT-2025; the card and locator state that the PDF page carries the rounded series. |
 | T-Mobile US data tables | The publisher's PDF returns HTTP 403 to automated clients. | The table was read from the publisher's PDF text; the values and page are cited to the official PDF. |
-| Equinix GHG values | The Data Summary rounds each figure independently to the nearest 100 tCO2e; the printed 2024 total is 100 tCO2e above the component sum. | The card uses the printed components and a derived total for 2024, marks it (D), and gives the more precise 2025 figures from the Sustainability Report p. 14. |
+| Equinix GHG values | The Data Summary rounds each component while the subtotal and total are printed at tonne precision, so the sum of the rounded components differs from the printed subtotal. | The card states the printed subtotals and the printed 2024 total, and gives the more precise 2025 figures from the Sustainability Report p. 14. |
 | Cellnex 2023 comparability | 2023 is the 2024-report value and was not restated by the 2025 report, which restates 2024. | The card shows 2023 from the 2024 report, 2024 from the 2025 report and states that the series is not like-for-like. |
 | UNCTAD 1.4% and 4% | Verified through the official chapter PDF text; the PDF is image-heavy in places. | Retained with chapter and page locator. |
 

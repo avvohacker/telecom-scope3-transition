@@ -647,6 +647,18 @@ class ViaTest(unittest.TestCase):
         self.assertEqual(self.problems(ledger, text=text,
                                        chapter="the value is 31,853 tCO2e"), [])
 
+    def test_the_spaced_combined_label_passes_on_the_spaced_printed_row(self):
+        # The printed row reads 'Subtotal Scope 1 + Scope 2 (market-based)'.
+        # The combined token must reach across the repeated word Scope, or
+        # this row reads as two single scopes and fails the label check.
+        text = "Subtotal Scope 1 + Scope 2 (market-based) 348,314 273,970\n"
+        ledger = self.ledger(unit="tCO2e", corpus_text="273,970 tCO2e",
+                             corpus_value="273970", source_value="273970",
+                             row_label="Equinix - Subtotal Scope 1 + Scope 2 market-based, 2023",
+                             quoted_line="Subtotal Scope 1 + Scope 2 (market-based) 348,314 273,970")
+        self.assertEqual(self.problems(ledger, text=text,
+                                       chapter="the value is 273,970 tCO2e"), [])
+
     def test_a_not_verifiable_page_names_the_page_that_was_read(self):
         ledger = self.ledger(verdict="not verifiable", source_value=None, evidence=None,
                              quoted_line=None, pdf_page=None, cloud_page="PDF page 35",

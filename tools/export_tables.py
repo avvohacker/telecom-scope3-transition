@@ -123,9 +123,9 @@ COMPANY_NOTES = {
         "2025-report restatement; the series is not like-for-like."
     ),
     "Equinix": (
-        "Values are rounded to the nearest 100 tCO2e; the 2024 total is "
-        "derived from the printed components; the 2025 report gives slightly "
-        "more precise 2025 figures."
+        "Components are rounded while the subtotal and total are printed "
+        "at tonne precision; the 2025 report gives slightly more precise "
+        "2025 figures."
     ),
 }
 
@@ -755,7 +755,11 @@ def build_company_table(
             )
             total = company_number(cells[4], scale)
             share = company_share(cells[5])
-            if abs(scope3 + scope1_2 - total) > 2:
+            # Equinix prints the subtotal and the total at tonne precision
+            # while each component is rounded; the printed total can differ
+            # from the sum of the rounded components by that rounding.
+            tolerance = 100 if company == "Equinix" else 2
+            if abs(scope3 + scope1_2 - total) > tolerance:
                 raise ExportError(
                     f"{company} {year}: Scope 3 + Scope 1+2 does not equal total"
                 )

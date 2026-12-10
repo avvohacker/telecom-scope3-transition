@@ -240,9 +240,9 @@
     {
       "id": "COR-030",
       "version": "0.6",
-      "item": "Equinix derived total",
-      "original": "The Equinix card gave the printed 2024 total but not the printed Scope 1+2 subtotals or the arithmetic of the rounding difference",
-      "correction": "The card keeps the sum of the rounded components and records the Data Summary subtotals 273,970 tCO2e (2023), 273,263 tCO2e (2024) and 264,179 tCO2e (2025); the 2024 derived total is 100 tCO2e below the printed total because each component is rounded to the nearest 100 tCO2e before addition",
+      "item": "Equinix printed subtotals and total",
+      "original": "The Equinix card stated sums of the rounded Scope 1 and Scope 2 components and a derived 2024 total",
+      "correction": "The card now states the printed Data Summary values: Scope 1+2 subtotals 273,970 tCO2e (2023), 273,263 tCO2e (2024) and 264,179 tCO2e (2025), and the 2024 total, all on p. 3",
       "source_and_locator": "EQUINIX-2025, p. 3"
     },
     {

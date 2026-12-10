@@ -1206,9 +1206,9 @@
       "key_sources": [],
       "last_reviewed": "2026-12-05",
       "chunks": 22,
-      "words": 5590,
-      "tokens_est": 7435,
-      "sha256": "a5276921e5bd5da8ceb18b37ef6c6213bc78fea461c953e960a2854609e240c1"
+      "words": 5599,
+      "tokens_est": 7448,
+      "sha256": "2c486031fe49c794c208fcd430aa45fe2b6c31f6e047058a9ebdfcea4c8f618f"
     },
     {
       "id": "S3-TEL-REF-04",
@@ -1290,9 +1290,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 17,
-      "words": 9042,
-      "tokens_est": 12025,
-      "sha256": "313141e294a0fed15f2f85dccb5d2210ebf4dc838c38b0c2ba3384b1b4f79ee1"
+      "words": 9020,
+      "tokens_est": 11997,
+      "sha256": "f1dfa4885e2d26556f4abbfad0b4c03165cbd13cadc188dcc3cc4556489b3b60"
     }
   ]
 }

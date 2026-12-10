@@ -35,7 +35,7 @@
 
     <section>
       <h2>Result for this chapter</h2>
-      <p>Checked on 2026-12-09 against the files held by cards <code>att-ghg-2025</code>, <code>verizon-2025</code>, <code>equinix-2025</code>, <code>equinix-report-2025</code>, <code>cellnex-2024</code> and <code>cellnex-2025</code>, whose SHA-256 the evidence file records. 72 rows: 58 match the source, 4 differ, 10 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.</p>
+      <p>Checked on 2026-12-09 against the files held by cards <code>att-ghg-2025</code>, <code>verizon-2025</code>, <code>equinix-2025</code>, <code>equinix-report-2025</code>, <code>cellnex-2024</code> and <code>cellnex-2025</code>, whose SHA-256 the evidence file records. 68 rows: 57 match the source, 0 differ, 11 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.</p>
       <p class="small">The scanner finds 64 unit-bearing quantities in the reference document; the ledger has 72 rows because eight of them record a figure the scanner cannot see: the Vodafone headline in MtCO2e, five Equinix values written without a unit in the table, and the two Verizon rows that make the Scope 1+2 total rebuildable. Eight companies&#x27; reports are absent: Deutsche Telekom, Vodafone, Telefonica, Orange, BT, TIM, T-Mobile US and Verizon&#x27;s 2024 update, and the AT&amp;T KPI table. In the Verizon file the schedule numbers two pages less than the PDF, so the card&#x27;s p. 1 is PDF page 3 and its p. 4 is PDF page 6.</p>
     </section>
 
@@ -581,73 +581,37 @@
           <td><code>273970</code></td>
           <td>tCO2e</td>
           <td><code>273970</code></td>
-          <td>Equinix - 2025 Sustainability Data Summary, p. 3, Section 1: Environment<br><span class="small">&ldquo;Subtotal Scope 1 + Scope 2 (market-based) 348,314 273,970 273,263 264,179&rdquo;<br>Equinix - Subtotal Scope 1 + Scope 2 market-based, 2023</span></td>
+          <td>Equinix - 2025 Sustainability Data Summary, p. 3, Section 1: Environment<br><span class="small">&ldquo;Subtotal Scope 1 + Scope 2 (market-based) 348,314 273,970 273,263 264,179&rdquo; <span class="small">line 12</span><br>Equinix - Subtotal Scope 1 + Scope 2 market-based as printed, 2023</span></td>
           <td><a href="sources.html">equinix-2025</a></td>
           <td>matches</td>
-          <td></td>
+          <td>The Data Summary prints 273,970 tCO2e as &#x27;Subtotal Scope 1 + Scope 2 (market-based)&#x27; for 2023 (p. 3, line 12); the card now states that printed subtotal. The old value 274,000 tCO2e was the sum of the two components rounded to the nearest 100 tCO2e: see docs/decisions/2026-12-10-equinix-printed-scope-12-subtotals-and-total.md.</td>
         </tr>
         <tr data-verdict="matches">
           <td><code>273263</code></td>
           <td>tCO2e</td>
           <td><code>273263</code></td>
-          <td>Equinix - 2025 Sustainability Data Summary, p. 3, Section 1: Environment<br><span class="small">&ldquo;Subtotal Scope 1 + Scope 2 (market-based) 348,314 273,970 273,263 264,179&rdquo;<br>Equinix - Subtotal Scope 1 + Scope 2 market-based, 2024</span></td>
+          <td>Equinix - 2025 Sustainability Data Summary, p. 3, Section 1: Environment<br><span class="small">&ldquo;Subtotal Scope 1 + Scope 2 (market-based) 348,314 273,970 273,263 264,179&rdquo; <span class="small">line 12</span><br>Equinix - Subtotal Scope 1 + Scope 2 market-based as printed, 2024</span></td>
           <td><a href="sources.html">equinix-2025</a></td>
           <td>matches</td>
-          <td></td>
+          <td>The Data Summary prints 273,263 tCO2e as &#x27;Subtotal Scope 1 + Scope 2 (market-based)&#x27; for 2024 (p. 3, line 12); the card now states that printed subtotal. The old value 273,200 tCO2e was the sum of the two rounded components: see docs/decisions/2026-12-10-equinix-printed-scope-12-subtotals-and-total.md.</td>
         </tr>
         <tr data-verdict="matches">
           <td><code>264179</code></td>
           <td>tCO2e</td>
           <td><code>264179</code></td>
-          <td>Equinix - 2025 Sustainability Data Summary, p. 3, Section 1: Environment<br><span class="small">&ldquo;Subtotal Scope 1 + Scope 2 (market-based) 348,314 273,970 273,263 264,179&rdquo;<br>Equinix - Subtotal Scope 1 + Scope 2 market-based, 2025</span></td>
+          <td>Equinix - 2025 Sustainability Data Summary, p. 3, Section 1: Environment<br><span class="small">&ldquo;Subtotal Scope 1 + Scope 2 (market-based) 348,314 273,970 273,263 264,179&rdquo; <span class="small">line 12</span><br>Equinix - Subtotal Scope 1 + Scope 2 market-based as printed, 2025</span></td>
           <td><a href="sources.html">equinix-2025</a></td>
           <td>matches</td>
-          <td></td>
-        </tr>
-        <tr data-verdict="differs">
-          <td><code>274000</code></td>
-          <td>tCO2e</td>
-          <td><code>273970</code></td>
-          <td>Equinix - 2025 Sustainability Data Summary, p. 3, Section 1: Environment<br><span class="small">&ldquo;Subtotal Scope 1 + Scope 2 (market-based) 348,314 273,970 273,263 264,179&rdquo;<br>Equinix - Scope 1+2 market-based as the card states it, 2023</span></td>
-          <td><a href="sources.html">equinix-2025</a></td>
-          <td>differs</td>
-          <td>The Data Summary prints 273,970 as the Scope 1+2 subtotal; the card states 274,000, the sum of the two components rounded to the nearest 100 tCO2e, 30 tCO2e above the printed subtotal.</td>
-        </tr>
-        <tr data-verdict="differs">
-          <td><code>273200</code></td>
-          <td>tCO2e</td>
-          <td><code>273263</code></td>
-          <td>Equinix - 2025 Sustainability Data Summary, p. 3, Section 1: Environment<br><span class="small">&ldquo;Subtotal Scope 1 + Scope 2 (market-based) 348,314 273,970 273,263 264,179&rdquo;<br>Equinix - Scope 1+2 market-based as the card states it, 2024</span></td>
-          <td><a href="sources.html">equinix-2025</a></td>
-          <td>differs</td>
-          <td>The Data Summary prints 273,263 as the subtotal; the card states 273,200, the sum of the two rounded components, 63 tCO2e below the printed subtotal.</td>
-        </tr>
-        <tr data-verdict="differs">
-          <td><code>264200</code></td>
-          <td>tCO2e</td>
-          <td><code>264179</code></td>
-          <td>Equinix - 2025 Sustainability Data Summary, p. 3, Section 1: Environment<br><span class="small">&ldquo;Subtotal Scope 1 + Scope 2 (market-based) 348,314 273,970 273,263 264,179&rdquo;<br>Equinix - Scope 1+2 market-based as the card states it, 2025</span></td>
-          <td><a href="sources.html">equinix-2025</a></td>
-          <td>differs</td>
-          <td>The Data Summary prints 264,179 as the subtotal; the card states 264,200, the sum of the two rounded components, 21 tCO2e above the printed subtotal.</td>
+          <td>The Data Summary prints 264,179 tCO2e as &#x27;Subtotal Scope 1 + Scope 2 (market-based)&#x27; for 2025 (p. 3, line 12); the card now states that printed subtotal. The old value 264,200 tCO2e was the sum of the two rounded components: see docs/decisions/2026-12-10-equinix-printed-scope-12-subtotals-and-total.md.</td>
         </tr>
         <tr data-verdict="matches">
           <td><code>1715200</code></td>
           <td>tCO2e</td>
           <td><code>1715200</code></td>
-          <td>Equinix - 2025 Sustainability Data Summary, p. 3, Section 1: Environment<br><span class="small">&ldquo;1,655,800 1,508,100 1,715,200 1,888,100&rdquo;<br>Equinix - Total emissions, as printed, 2024</span></td>
+          <td>Equinix - 2025 Sustainability Data Summary, p. 3, Section 1: Environment<br><span class="small">&ldquo;[market-based]) 1,655,800 1,508,100 1,715,200 1,888,100&rdquo; <span class="small">line 15</span><br>Equinix - Total emissions as printed, 2024</span></td>
           <td><a href="sources.html">equinix-2025</a></td>
           <td>matches</td>
-          <td></td>
-        </tr>
-        <tr data-verdict="differs">
-          <td><code>1715100</code></td>
-          <td>tCO2e</td>
-          <td><code>1715200</code></td>
-          <td>Equinix - 2025 Sustainability Data Summary, p. 3, Section 1: Environment<br><span class="small">&ldquo;1,655,800 1,508,100 1,715,200 1,888,100&rdquo;<br>Equinix - Total emissions as the card states it, 2024 (marked D)</span></td>
-          <td><a href="sources.html">equinix-2025</a></td>
-          <td>differs</td>
-          <td>The Data Summary prints a total of 1,715,200 tCO2e for 2024; the card states 1,715,100, derived from the rounded components, 100 tCO2e below the printed total.</td>
+          <td>The Data Summary prints 1,715,200 tCO2e as &#x27;Total emissions (Scope 1 + Scope 2 [market-based] + Scope 3 [market-based])&#x27; for 2024 (p. 3, lines 14-15); the card now states that printed total. The old value 1,715,100 tCO2e, marked derived, was built from the rounded components: see docs/decisions/2026-12-10-equinix-printed-scope-12-subtotals-and-total.md.</td>
         </tr>
         <tr data-verdict="matches">
           <td><code>1441900</code></td>
@@ -694,14 +658,14 @@
           <td>matches</td>
           <td></td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="not verifiable">
           <td><code>100</code></td>
           <td>tCO2e</td>
-          <td><span class="small">1715200 - 1715100</span></td>
-          <td>Equinix - 2025 Sustainability Data Summary, p. 3, Section 1: Environment<br><span class="small">&ldquo;1,655,800 1,508,100 1,715,200 1,888,100&rdquo;<br>Equinix - Gap between the printed total and the card&#x27;s derived total, 2024</span></td>
+          <td><span class="small">not stated</span></td>
+          <td>Equinix - 2025 Sustainability Data Summary, p. 3 (read; the value is not on it)<br><span class="small">Equinix - Rounding precision of the components</span></td>
           <td><a href="sources.html">equinix-2025</a></td>
-          <td>matches</td>
-          <td>The printed total and the card&#x27;s derived total are 100 tCO2e apart; the formula carries the two printed values.<br><span class="small">Chain: 1715200 - 1715100 = 100; declared 100; exact. Arithmetic verified 2026-12-09: the row stays. The two addends are the printed total (eq-10, source 1,715,200) and the card total (eq-11 corpus 1,715,100), but eq-17 cannot be written as {eq-10} - {eq-11} because an autonomous row contributes its source value and eq-11 source value is 1,715,200, which would give 0; the formula therefore carries the two printed values.</span></td>
+          <td>not verifiable</td>
+          <td>page 3 was read: it says only that due to rounding some totals and breakouts may differ, and prints no figure for the rounding precision, so the nearest 100 tCO2e recorded in the corpus is not settled by this page</td>
         </tr>
           </tbody>
         </table>
@@ -721,10 +685,7 @@
         <li><strong>Not verifiable</strong> — <code>4553005</code> tCO2e: printed p. 13 was read and the whole 26-page document was checked in every printed form (4,553,005 with comma, dot and space thousands separators and as bare digits): no page prints this figure. The contents page (p. 2) lists Efficiency &amp; Emissions at p. 13 and p. 3 points to consolidated data on the Corporate Responsibility KPIs page (https://sustainability.att.com/progress/corporate-responsibility-kpis), which is not the publisher file this card hashes (12d7782269f6c69433f5cbb1a34ef1f2a0c8878a71a7e663b8ec9c32eaed5862); page 13 prints the AT&amp;T GHG inventory chart at million precision for Scope 2 (market-based) only, and the 10-page Basis of Calculations document on the same site was also checked and prints no Scope 2 location-based value for this year either, so the 4,553,005 tCO2e kept in the corpus is not confirmed by this document</li>
         <li><strong>Not verifiable</strong> — <code>2618452</code> tCO2e: file not downloaded, access refused to scripted retrieval: the publisher (T-Mobile US) returned HTTP 403 on 2026-12-09 and again on 2026-12-10 from the official URL https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-corporate-responsibility-data-tables.pdf (card tmobile-2025, SHA-256 9dc3380bcf904ad9973ef8bd586c212f906712a0a94126fc3e840ef52d6144a5); no copy is in this repository and no third-party copy was used, so the figure on p. 3 was not read and is not confirmed</li>
         <li><strong>Not verifiable</strong> — <code>6037157</code> tCO2e: file not downloaded, access refused to scripted retrieval: the publisher (T-Mobile US) returned HTTP 403 on 2026-12-09 and again on 2026-12-10 from the official URL https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/t-mobile-2025-corporate-responsibility-data-tables.pdf (card tmobile-2025, SHA-256 9dc3380bcf904ad9973ef8bd586c212f906712a0a94126fc3e840ef52d6144a5); no copy is in this repository and no third-party copy was used, so the figure on p. 3 was not read and is not confirmed</li>
-        <li><strong>Differs</strong> — <code>274000</code> tCO2e: The Data Summary prints 273,970 as the Scope 1+2 subtotal; the card states 274,000, the sum of the two components rounded to the nearest 100 tCO2e, 30 tCO2e above the printed subtotal.</li>
-        <li><strong>Differs</strong> — <code>273200</code> tCO2e: The Data Summary prints 273,263 as the subtotal; the card states 273,200, the sum of the two rounded components, 63 tCO2e below the printed subtotal.</li>
-        <li><strong>Differs</strong> — <code>264200</code> tCO2e: The Data Summary prints 264,179 as the subtotal; the card states 264,200, the sum of the two rounded components, 21 tCO2e above the printed subtotal.</li>
-        <li><strong>Differs</strong> — <code>1715100</code> tCO2e: The Data Summary prints a total of 1,715,200 tCO2e for 2024; the card states 1,715,100, derived from the rounded components, 100 tCO2e below the printed total.</li>
+        <li><strong>Not verifiable</strong> — <code>100</code> tCO2e: page 3 was read: it says only that due to rounding some totals and breakouts may differ, and prints no figure for the rounding precision, so the nearest 100 tCO2e recorded in the corpus is not settled by this page</li>
       </ul>
       <p class="small">The chapter is not edited to make these rows agree. A figure that differs stays in the corpus with the correction recorded here, so a reader can see both the claim and the evidence, and the next release can carry the change with its own note.</p>
     </section>

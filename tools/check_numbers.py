@@ -286,8 +286,8 @@ def scope_tokens(text):
     # Years (2025, FY25) are not scopes: a scope number is one digit, and a
     # comma joins scopes only before a single scope digit, so the comma of
     # 'Scope 1, 2025 column' stays a separator of the sentence.
-    for match in re.finditer(r"scopes?\s*(\d(?:\s*(?:\+|,(?=\s*\d(?!\d))|&|and\s+)\s*\d(?!\d))*)", lowered):
-        parts = [part.strip() for part in re.split(r"\+|,|&|\band\b", match.group(1)) if part.strip()]
+    for match in re.finditer(r"scopes?\s*(\d(?:\s*(?:\+|,|&|and\s+)\s*(?:scopes?\s*)?\d(?!\d))*)", lowered):
+        parts = [re.sub(r"^scopes?\s*", "", part.strip()) for part in re.split(r"\+|,|&|\band\b", match.group(1)) if part.strip()]
         if parts == ["1", "2"]:
             found.add("1+2")
         else:

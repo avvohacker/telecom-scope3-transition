@@ -33,17 +33,24 @@
     },
     {
       "id": "vr-02",
-      "row_label": "UK grid electricity, consumed, as the register derives it",
+      "row_label": "UK grid electricity, consumed, as printed in the methodology paper",
       "kind": "source",
       "origin": "autonomous",
       "corpus_text": "0.14396 kgCO2e",
       "corpus_value": "0.14396",
       "unit": "kgCO2e per kWh",
-      "source_value": "0.14395",
-      "verdict": "differs",
-      "note": "The workbook prints no consumed-electricity factor: it prints 0.13096 on the UK electricity worksheet (E25) and 0.01299 on the transmission-and-distribution worksheet (E22), and their sum is 0.14395, one unit in the fifth decimal below the register's 0.14396.",
-      "card": "desnz-2026",
-      "chain": "UK electricity!E25 = 0.13096 plus Transmission and distribution!E22 = 0.01299 gives 0.14395, and no cell of the 2026 workbook holds 0.14396 or sums to it, so the gap of one unit in the fifth decimal is not a rounding of these two cells: it needs a third component or another edition of the workbook."
+      "source_value": "0.14396",
+      "verdict": "matches",
+      "note": "Read on the page, not in a workbook cell: the methodology paper prints 0.14396 as the total under 'For electricity CONSUMED' (PDF p. 35, 2025 row; the same total on PDF p. 150) and defines consumed as generated plus losses on PDF p. 34. The two workbook cells sum to 0.14395, so the printed total carries the last digit the sum does not. The corpus value is unchanged; the row now names the page that prints it: see docs/decisions/2026-12-10-desnz-consumed-electricity-methodology-page.md.",
+      "card": "desnz-2026-methodology",
+      "via": "page",
+      "file": ".verify/sources/desnz-methodology.pdf",
+      "file_sha256": "e15e575e3d54c75a723e32b7aebcbd4e294abe39267d585d6daa231fc5cbd7d7",
+      "evidence": "desnz-meth-35",
+      "pdf_page": 35,
+      "page_line": 220,
+      "quoted_line": "0.14227 0.00074 0.00095 0.14396 15.5%",
+      "page": "DESNZ 2026 methodology paper, PDF page 35, historical table, 2025 row, total under 'For electricity CONSUMED (includes grid losses)'; the workbook prints no consumed cell (UK electricity!E25 = 0.13096 plus Transmission and distribution!E22 = 0.01299 = 0.14395)"
     },
     {
       "id": "vr-03",
@@ -146,20 +153,6 @@
       "verdict": "matches",
       "page": "DESNZ 2026 conversion factors, worksheet 'Passenger vehicles', cell D54",
       "round": 5
-    },
-    {
-      "id": "vr-09",
-      "row_label": "Average car, the value the register replaces",
-      "kind": "source",
-      "origin": "autonomous",
-      "corpus_text": "0.16591 kgCO2e",
-      "corpus_value": "0.16591",
-      "unit": "kgCO2e per vehicle-kilometre",
-      "source_value": "0.17265",
-      "verdict": "differs",
-      "note": "The 2026 workbook gives 0.17265 kgCO2e per vehicle-kilometre on the Passenger vehicles worksheet at D54; 0.16591 is the value the register corrects, and no cell of the 2026 workbook holds it.",
-      "card": "desnz-2026",
-      "chain": "Passenger vehicles!X54 = 0.16591 is the Unknown-fuel column of the Average car row, so it supports the description 'average car'; Passenger vehicles!D54 = 0.17265 is the Diesel column, so it supports 'average diesel car' and contradicts 'average car'; the register changes that description inside one row, and the worked examples of Doc 20 and Doc 21 print 0.17 kgCO2e per kilometre with no fuel, so they follow neither column by name."
     },
     {
       "id": "vr-10",
@@ -312,7 +305,8 @@
       "source_value": "273970",
       "verdict": "matches",
       "page": "PDF page 3, Section 1: Environment",
-      "page_line": 12
+      "page_line": 12,
+      "via": "page"
     },
     {
       "id": "vr-19",
@@ -329,7 +323,8 @@
       "source_value": "273263",
       "verdict": "matches",
       "page": "PDF page 3, Section 1: Environment",
-      "page_line": 12
+      "page_line": 12,
+      "via": "page"
     },
     {
       "id": "vr-20",
@@ -346,7 +341,8 @@
       "source_value": "264179",
       "verdict": "matches",
       "page": "PDF page 3, Section 1: Environment",
-      "page_line": 12
+      "page_line": 12,
+      "via": "page"
     },
     {
       "id": "vr-21",
@@ -390,24 +386,6 @@
       "page": "cited: gsmai-going-green-4e-2025; the file was not read"
     },
     {
-      "id": "vr-24",
-      "row_label": "Equinix rounding difference, 2024",
-      "kind": "arithmetic",
-      "corpus_text": "100 tCO2e above the component sum",
-      "corpus_value": "100",
-      "unit": "tCO2e",
-      "formula": "1715200 - 1715100",
-      "verdict": "matches",
-      "page": "PDF page 3, Section 1: Environment",
-      "card": "equinix-2025",
-      "evidence": "eq-3",
-      "pdf_page": 3,
-      "quoted_line": "1,655,800 1,508,100 1,715,200 1,888,100",
-      "note": "The printed total of 1,715,200 tCO2e and the derived total of 1,715,100 tCO2e are 100 tCO2e apart; the formula carries the two printed values. Verified: 1715200 - 1715100 = 100, exact.",
-      "page_line": 15,
-      "chain": "1715200 - 1715100 = 100; declared 100; exact. Arithmetic verified 2026-12-09: the row stays. The printed total 1,715,200 and the derived total 1,715,100 have no ledger rows in this file, so the formula carries the two printed values; {eq-10} - {eq-11} belongs to the company-cards ledger and would give 0 there because eq-11 contributes its source value 1,715,200."
-    },
-    {
       "id": "vr-47",
       "row_label": "Average diesel car, second spelling of the rate",
       "kind": "source",
@@ -424,6 +402,19 @@
       "page": "DESNZ 2026 conversion factors, worksheet 'Passenger vehicles', cell D54",
       "round": 5,
       "note": "The chapter prints the same cell twice: 'per vehicle-kilometre' in the corrections table and '/km' in the factor table. Each spelling has its own row so the scanner sees both."
+    },
+    {
+      "id": "vr-09",
+      "row_label": "Average car, the superseded register value (Unknown-fuel column)",
+      "kind": "source",
+      "origin": "autonomous",
+      "corpus_text": "0.16591 kgCO2e",
+      "corpus_value": "0.16591",
+      "unit": "kgCO2e per vehicle-kilometre",
+      "source_value": "0.17265",
+      "verdict": "differs",
+      "note": "The corrections table states the superseded register value 0.16591 kgCO2e per vehicle-kilometre. In the 2026 workbook Passenger vehicles!X54 holds 0.16591 under the Unknown column of the Average car row, while Passenger vehicles!D54 holds 0.17265 under the Diesel column; the corpus now uses the diesel value and names the fuel. See docs/decisions/2026-12-10-desnz-average-car-unknown-fuel-column.md.",
+      "card": "desnz-2026"
     }
   ],
   "evidence": "docs/numbers/verification.evidence.json"
