@@ -74,6 +74,29 @@ Two older discrepancies are not new findings and are not revised here. The old a
 | 824286 tco2e | header-unit | cx-07 | corpus/reference/company-data-cards.md:267 | corpus/reference/company-data-cards.md:280 |
 | 9733536 tco2e | header-unit | dt-02 | corpus/reference/company-data-cards.md:103 | corpus/reference/company-data-cards.md:110 |
 
+## Anchors since the second pass (02bb227)
+
+| | Second pass | This pass |
+|---|---:|---:|
+| Coincides | 155 | 155 |
+| Diverges | 0 | 0 |
+| Not comparable | 234 | 234 |
+
+An anchor is a ledger row that states the same quantity with its document and page. Rule A anchors a mass quantity printed in MtCO2e or ktCO2e when exactly one ledger row for the same company, in the same chapter, converts to the printed value rounded at the printed precision. Anchoring does not move a quantity between categories; it records which quantities had no anchor and what was done with each.
+
+Of the 28 quantities with no anchor in the second pass, 4 are anchored by Rule A and 24 are listed as unprovenanced in `docs/reports/unprovenanced-numbers.md`, with corpus place, document and page as cited, and the words around the number.
+
+| Quantity | Anchored by | Ledger row value |
+|---|---|---|
+| 0.032 mtco2e | tim-05 | 31853 tCO2e |
+| 0.264 mtco2e | eq-09 | 264179 tCO2e |
+| 1.624 mtco2e | eq-15 | 1623917 tCO2e |
+| 11.999 mtco2e | vz-05 | 11999234 tCO2e |
+
+Of the 32 quantities that occur only in prose, 32 carry a summary row and 0 are listed as unprovenanced. None of the 32 is listed as unprovenanced.
+
+The guard `test_unprovenanced_guard` fails when a quantity with no anchor and no summary row is missing from `docs/reports/unprovenanced-numbers.md`.
+
 ## Why quantities stay not comparable
 
 Counted by cause, largest first. A quantity stays here when no declared mechanical rule joins its two places, or when only one place exists.
@@ -467,19 +490,19 @@ None. Every labelled quantity that appears in both a table and prose agrees at i
 | KDDI Scope 3 total 10 370 447 (s3-04) [s3-04] | the cell prints a consolidated total (and a group total the audit already records as not printed in the source); ledger row s3-04 is the non-consolidated total, so the perimeter labels differ | docs/research/operators-scope3-2025.md:9 |
 | Chunghwa Scope 3 total 1 787 620 (s3-05) [s3-05] | the audit (docs/reports/research-source-audit.md) already records this total as not printed in the source document; no ledger row anchors it | docs/research/operators-scope3-2025.md:11 |
 | 0.005 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:49 (table) |
-| 0.032 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:45 (table) |
+| 0.032 mtco2e | table only, and no ledger row anchors it; anchored by row tim-05 under Rule A (scale anchor), still not comparable | corpus/reference/company-data-cards.md:45 (table) |
 | 0.094 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:48 (table) |
 | 0.129 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:42 (table) |
 | 0.24 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:40 (table) |
-| 0.264 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:50 (table) |
+| 0.264 mtco2e | table only, and no ledger row anchors it; anchored by row eq-09 under Rule A (scale anchor), still not comparable | corpus/reference/company-data-cards.md:50 (table) |
 | 0.27 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:122 (table); corpus/reference/company-data-cards.md:41 (table) |
 | 0.603 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:49 (table); corpus/reference/company-data-cards.md:67 (table) |
 | 0.65 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:44 (table) |
 | 0.852 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:43 (table) |
-| 1.624 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:50 (table); corpus/reference/company-data-cards.md:68 (table) |
+| 1.624 mtco2e | table only, and no ledger row anchors it; anchored by row eq-15 under Rule A (scale anchor), still not comparable | corpus/reference/company-data-cards.md:50 (table); corpus/reference/company-data-cards.md:68 (table) |
 | 1.95 mtco2e | prose only, and no ledger row anchors it | corpus/reference/company-data-cards.md:126 (prose) |
 | 11.005 mtco2e | prose only, and no ledger row anchors it | corpus/reference/company-data-cards.md:224 (prose) |
-| 11.999 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:47 (table); corpus/reference/company-data-cards.md:65 (table) |
+| 11.999 mtco2e | table only, and no ledger row anchors it; anchored by row vz-05 under Rule A (scale anchor), still not comparable | corpus/reference/company-data-cards.md:47 (table); corpus/reference/company-data-cards.md:65 (table) |
 | 2.07 mtco2e | prose only, and no ledger row anchors it | corpus/reference/company-data-cards.md:126 (prose) |
 | 2.17 mtco2e | prose only, and no ledger row anchors it | corpus/reference/company-data-cards.md:126 (prose) |
 | 2.193 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:63 (table) |

@@ -73,6 +73,10 @@ DEFAULT_REPORT = ROOT / "docs/reports/table-prose-coherence.md"
 # the before/after honestly. Update them only with a new declared rule.
 PREVIOUS_COUNTS = {"coincides": 115, "diverging": 0, "not_comparable": 274}
 PREVIOUS_COMMIT = "3e67985"
+# Counts of the second pass (commit 02bb227, the three declared rules).
+SECOND_COUNTS = {"coincides": 155, "diverging": 0, "not_comparable": 234}
+SECOND_COMMIT = "02bb227"
+UNPROVENANCED_PATH = ROOT / "docs/reports/unprovenanced-numbers.md"
 
 # ---------------------------------------------------------------------------
 # Readers
@@ -1107,7 +1111,120 @@ def classify_research(rows_by_id, summary):
 # ---------------------------------------------------------------------------
 
 
-def unanchored_occurrences(used_keys, header_occurrences=None, sentence_occurrences=None):
+
+# ---------------------------------------------------------------------------
+# Anchors for quantities with no ledger row (third pass, 2026-12-10)
+# ---------------------------------------------------------------------------
+# Rule A (scale anchor): a mass quantity printed in MtCO2e or ktCO2e is
+# anchored when exactly one ledger row in the same chapter and for the
+# same company, read in tCO2e, MtCO2e or ktCO2e, converts to the printed
+# value rounded at the printed number of decimals. Company comes from
+# the company section of the occurrence, or from the first cell of a
+# Summary row. One candidate anchors; zero or several do not.
+# A quantity with no anchor and no summary row is "unprovenanced": it
+# must be listed in docs/reports/unprovenanced-numbers.md with its
+# corpus place, its document and page as cited there, and the words
+# around it. The guard below fails when one is missing from that list.
+
+COMPANY_LEDGER_ALIASES = {"Telefónica": "Telefonica", "Telefonica": "Telefónica"}
+NON_COMPANY_SECTIONS = {"Summary", "Scope and comparability",
+                        "Comparison with the GSMA shares",
+                        "What the cards do not establish"}
+
+
+def company_lines():
+    return (ROOT / COMPANY_FILE).read_text(encoding="utf-8").splitlines()
+
+
+def company_for_entry(entry, sections=None, lines=None):
+    """Company named by an occurrence: its section, else its Summary row."""
+    if lines is None:
+        lines = company_lines()
+    if sections is None:
+        sections = company_sections(lines)
+    for occ in entry.get("occurrences", []):
+        if occ["file"] != COMPANY_FILE:
+            continue
+        for name, (start, end) in sections.items():
+            if name in NON_COMPANY_SECTIONS:
+                continue
+            if start + 1 <= occ["line"] <= end:
+                return name
+    occs = entry.get("occurrences", [])
+    if occs and occs[0]["file"] == COMPANY_FILE:
+        text = lines[occs[0]["line"] - 1]
+        if text.startswith("|"):
+            return text.split("|")[1].strip()
+    return None
+
+
+def find_scale_anchor(entry, rows):
+    """Rule A: the unique same-company ledger row matching at scale."""
+    unit = entry.get("unit", "")
+    if unit not in ("mtco2e", "ktco2e"):
+        return None
+    occs = entry.get("occurrences", [])
+    if not occs:
+        return None
+    decimals = occs[0].get("decimals", 0)
+    try:
+        target = Decimal(str(entry["value"]))
+    except Exception:
+        return None
+    company = company_for_entry(entry)
+    if not company:
+        return None
+    names = {company, COMPANY_LEDGER_ALIASES.get(company, company)}
+    candidates = []
+    for row in rows:
+        if str(row.get("_chapter") or "") != COMPANY_FILE:
+            continue
+        if str(row.get("company")) not in names:
+            continue
+        value = parse_printed_number(row.get("corpus_value"))
+        row_unit = canonical_unit_key(row.get("unit") or "")
+        if value is None or "per" in row_unit:
+            continue
+        factors = {"tco2e": Decimal(1), "ktco2e": Decimal(1000),
+                   "mtco2e": Decimal(1000000)}
+        if row_unit not in factors or unit not in factors:
+            continue
+        converted = value * factors[row_unit] / factors[unit]
+        if round_at(converted, decimals) == target:
+            candidates.append(row["id"])
+    return candidates[0] if len(candidates) == 1 else None
+
+
+def load_unprovenanced_labels(path=UNPROVENANCED_PATH):
+    """Quantity labels declared unprovenanced in the dedicated register."""
+    labels = set()
+    target = Path(path)
+    if not target.exists():
+        return labels
+    for line in target.read_text(encoding="utf-8").splitlines():
+        if line.startswith("|") and "---" not in line:
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if cells and cells[0] not in ("Quantity", ""):
+                labels.add(cells[0])
+    return labels
+
+
+def unprovenanced_gaps(result, register_path=UNPROVENANCED_PATH):
+    """Labels with no anchor and no register entry: guard failures."""
+    declared = load_unprovenanced_labels(register_path)
+    gaps = []
+    _, _, unanchored = result["parts"]["unanchored"]
+    for entry in unanchored:
+        if entry.get("disposition") == "unprovenanced" \
+                and entry["label"] not in declared:
+            gaps.append(entry["label"])
+    for entry in result.get("prose_only", []):
+        if not entry.get("rows") and entry["label"] not in declared:
+            gaps.append(entry["label"])
+    return gaps
+
+
+def unanchored_occurrences(used_keys, rows=None, header_occurrences=None, sentence_occurrences=None):
     """Token occurrences whose (value, unit) has no ledger anchor.
 
     These are quantities the summary does not anchor. Where such a value
@@ -1150,6 +1267,15 @@ def unanchored_occurrences(used_keys, header_occurrences=None, sentence_occurren
         else:
             entry["result"] = "not comparable"
             entry["reason"] = "prose only, and no ledger row anchors it"
+        anchor_id = find_scale_anchor(entry, rows or [])
+        if anchor_id:
+            entry["anchor"] = anchor_id
+            entry["disposition"] = "anchored"
+            entry["reason"] += ("; anchored by row %s under Rule A "
+                                "(scale anchor), still not comparable"
+                                % anchor_id)
+        else:
+            entry["disposition"] = "unprovenanced"
         out.append(entry)
     return coinciding, diverging, out
 
@@ -1190,13 +1316,20 @@ def run_comparison():
     g2_compared, g2_diverging, g2_not = classify_company_groups(rows_by_id)
     g3_compared, g3_diverging, g3_not = classify_research(rows_by_id, summary)
     u_compared, u_diverging, unanchored = unanchored_occurrences(
-        used_keys, header_occs, sentence_occs)
+        used_keys, rows, header_occs, sentence_occs)
+    # Prose-only token quantities (the exposed group): each must carry a
+    # summary row, or be declared unprovenanced like the group above.
+    prose_only = [e for e in g1_not
+                  if (e.get("reason") or "").startswith("occurs only in prose")]
+    for entry in prose_only:
+        entry["disposition"] = "anchored" if entry.get("rows") else "unprovenanced"
 
     diverging = fam_diverging + g2_diverging + g3_diverging + u_diverging
     not_comparable = g1_not + fam_not + g1b_not + g2_not + g3_not + unanchored
     coincides = (g1_compared + fam_compared + g1b_compared + g2_compared
                  + g3_compared + u_compared)
     return {
+        "prose_only": prose_only,
         "coincides": coincides,
         "diverging": diverging,
         "not_comparable": not_comparable,
@@ -1345,6 +1478,55 @@ def render_report(result):
             ", ".join(entry.get("rows", [])) or "(none)",
             "; ".join(tables) or "-", "; ".join(proses) or "-"))
     lines.append("")
+    # Third pass: anchors for the quantities that had none.
+    _, _, unanchored_now = result["parts"]["unanchored"]
+    anchored_now = [e for e in unanchored_now if e.get("anchor")]
+    unprov_now = [e for e in unanchored_now if e.get("disposition") == "unprovenanced"]
+    prose_now = result.get("prose_only", [])
+    prose_anchored = [e for e in prose_now if e.get("rows")]
+    prose_unprov = [e for e in prose_now if not e.get("rows")]
+    lines.append("## Anchors since the second pass (%s)" % SECOND_COMMIT)
+    lines.append("")
+    lines.append("| | Second pass | This pass |")
+    lines.append("|---|---:|---:|")
+    lines.append("| Coincides | %d | %d |" % (SECOND_COUNTS["coincides"], counts["coincides"]))
+    lines.append("| Diverges | %d | %d |" % (SECOND_COUNTS["diverging"], counts["diverging"]))
+    lines.append("| Not comparable | %d | %d |" % (SECOND_COUNTS["not_comparable"], counts["not_comparable"]))
+    lines.append("")
+    lines.append("An anchor is a ledger row that states the same quantity with its "
+                 "document and page. Rule A anchors a mass quantity printed in "
+                 "MtCO2e or ktCO2e when exactly one ledger row for the same company, "
+                 "in the same chapter, converts to the printed value rounded at the "
+                 "printed precision. Anchoring does not move a quantity between "
+                 "categories; it records which quantities had no anchor and what "
+                 "was done with each.")
+    lines.append("")
+    lines.append("Of the 28 quantities with no anchor in the second pass, %d are "
+                 "anchored by Rule A and %d are listed as unprovenanced in "
+                 "`docs/reports/unprovenanced-numbers.md`, with corpus place, "
+                 "document and page as cited, and the words around the number."
+                 % (len(anchored_now), len(unprov_now)))
+    lines.append("")
+    lines.append("| Quantity | Anchored by | Ledger row value |")
+    lines.append("|---|---|---|")
+    ledger_by_id = {row["id"]: row for row in ledger_rows()}
+    for entry in sorted(anchored_now, key=lambda e: e["label"]):
+        anchor = ledger_by_id.get(entry.get("anchor", ""), {})
+        ledger_value = "%s %s" % (anchor.get("corpus_value", ""),
+                                  anchor.get("unit", ""))
+        lines.append("| %s | %s | %s |" % (entry["label"],
+                                            entry.get("anchor", ""),
+                                            ledger_value))
+    lines.append("")
+    lines.append("Of the 32 quantities that occur only in prose, %d carry a "
+                 "summary row and %d are listed as unprovenanced. None of the "
+                 "32 is listed as unprovenanced." % (len(prose_anchored), len(prose_unprov)))
+    lines.append("")
+    lines.append("The guard `test_unprovenanced_guard` fails when a quantity with "
+                 "no anchor and no summary row is missing from "
+                 "`docs/reports/unprovenanced-numbers.md`.")
+    lines.append("")
+
     lines.append("## Why quantities stay not comparable")
     lines.append("")
     lines.append("Counted by cause, largest first. A quantity stays here "
@@ -1470,6 +1652,9 @@ def main(argv=None):
                             "python3 tools/check_table_prose.py" % args.report)
         for entry in result["diverging"]:
             problems.append("diverging quantity: %s" % entry.get("label", ""))
+        for label in unprovenanced_gaps(result):
+            problems.append("unprovenanced quantity missing from "
+                            "docs/reports/unprovenanced-numbers.md: %s" % label)
         if problems:
             print("\n".join(problems))
             return 1

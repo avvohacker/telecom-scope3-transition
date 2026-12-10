@@ -60,6 +60,53 @@ class TestTableProseCoherence(unittest.TestCase):
         self.assertNotIn(("113801", "mwh"), occurrences)
         self.assertNotIn(("37590", "mwh"), occurrences)
 
+    def test_unprovenanced_guard(self):
+        # Every prose-only quantity carries a summary row, and every
+        # unanchored quantity is either anchored under Rule A or listed
+        # in the dedicated register. A new prose number with neither
+        # must fail here.
+        result = tp.run_comparison()
+        self.assertEqual(tp.unprovenanced_gaps(result), [])
+        register = (ROOT / "docs/reports/unprovenanced-numbers.md")\
+            .read_text(encoding="utf-8")
+        _, _, unanchored = result["parts"]["unanchored"]
+        anchored = [e for e in unanchored if e.get("anchor")]
+        self.assertEqual(len(anchored), 4)
+        self.assertEqual({e["anchor"] for e in anchored},
+                         {"tim-05", "eq-09", "eq-15", "vz-05"})
+        unprov = [e for e in unanchored
+                  if e.get("disposition") == "unprovenanced"]
+        self.assertEqual(len(unprov), 24)
+        for entry in unprov:
+            self.assertIn(entry["label"], register)
+        prose_only = result["prose_only"]
+        self.assertEqual(len(prose_only), 32)
+        self.assertTrue(all(e.get("rows") for e in prose_only),
+                        "prose-only quantity without a summary row: %s"
+                        % [e["label"] for e in prose_only if not e.get("rows")])
+
+    def test_unprovenanced_guard_catches_a_new_prose_number(self):
+        # Deliberate break on a copy: a new prose-only MtCO2e figure with
+        # no anchor and no register entry must be reported as a gap.
+        with tempfile.TemporaryDirectory() as tmp:
+            work = Path(tmp) / "repo"
+            ignore = shutil.ignore_patterns(".git", ".verify", "__pycache__",
+                                            "*.pyc", "node_modules")
+            shutil.copytree(ROOT, work, ignore=ignore)
+            cards = work / "corpus/reference/company-data-cards.md"
+            text = cards.read_text(encoding="utf-8")
+            cards.write_text(text + "\nA new prose figure of 9.876 MtCO2e "
+                             "with no ledger row.\n", encoding="utf-8")
+            saved_root = tp.ROOT
+            try:
+                tp.ROOT = work
+                result = tp.run_comparison()
+                gaps = tp.unprovenanced_gaps(
+                    result, work / "docs/reports/unprovenanced-numbers.md")
+                self.assertIn("9.876 mtco2e", gaps)
+            finally:
+                tp.ROOT = saved_root
+
     def test_token_coincidences_name_summary_rows(self):
         result = tp.run_comparison()
         token_entries = [e for e in result["coincides"] if e.get("rows")]
