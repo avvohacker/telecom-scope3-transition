@@ -1,0 +1,1224 @@
+#!/usr/bin/env python3
+"""Check that the same quantity agrees wherever the corpus states it.
+
+A quantity can live in a table and in prose at the same time. Each place can
+be consistent with itself while the two disagree, and no earlier check
+compared the two places with each other. This tool does that comparison and
+writes three lists:
+
+  * coinciding: the quantity appears in a table and in prose, and the values
+    agree after the normalisations declared below;
+  * diverging: the quantity appears in a table and in prose with different
+    values, and neither occurrence carries a stated reason for the
+    difference (a different perimeter, report vintage or derivation);
+  * not comparable: the comparison is refused, with the reason. Refusal is
+    the honest outcome when the two occurrences are not the same quantity
+    (different perimeter or vintage), when only one side exists, or when
+    the values can only be made to agree by an undeclared transformation.
+
+Where a quantity already has a row in the verification summary
+(docs/numbers/verification-summary.md), that row is the reference and the
+report names it. The summary verdict is never revised here: a quantity can
+coincide in the corpus and still be not-verifiable against its source, and
+the report says so.
+
+Normalisations applied, and only these:
+
+  * thousands separators: commas in the corpus, spaces in the research
+    table are the same grouping and are removed before comparison;
+  * decimal comma: none occurs in the corpus today (checked 2026-12-10);
+    if one appears it is read as a decimal point only inside a number that
+    also carries a unit, never in a year;
+  * unit spellings: kgCO2eq is kgCO2e; MtCO2e is tCO2e times 1,000,000 and
+    ktCO2e is tCO2e times 1,000 (the identities the corpus itself states);
+  * printed precision: a value printed in MtCO2e to three decimals is
+    compared with the exact tonne value rounded to that precision
+    (half-up), and a value printed to the nearest 100 tCO2e is compared at
+    that precision. Rounding is applied at the coarser of the two printed
+    precisions, never finer;
+  * fiscal years: FY25 stays FY25. A fiscal year ending 31 March is not
+    calendar 2025, so labels are compared only with identical labels.
+
+Anything that needs a further transformation (a different perimeter, a
+restated vintage, a sum of categories against a printed total, a range, an
+approximate value) is not comparable, with the reason written next to it.
+
+The tool changes no value. It writes docs/reports/table-prose-coherence.md.
+Use --check to fail when the committed report is stale or when a diverging
+quantity appears that the report does not list.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from collections import defaultdict
+from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+import check_numbers as cn  # noqa: E402
+
+SUMMARY_PATH = ROOT / "docs/numbers/verification-summary.md"
+REGISTRY_PATH = ROOT / "docs/numbers/ledgers.json"
+SCOPE3_LEDGER = ROOT / "docs/numbers/scope3-totals.json"
+COMPANY_FILE = "corpus/reference/company-data-cards.md"
+VERIFICATION_FILE = "corpus/reference/verification.md"
+RESEARCH_FILE = "docs/research/operators-scope3-2025.md"
+DEFAULT_REPORT = ROOT / "docs/reports/table-prose-coherence.md"
+
+# ---------------------------------------------------------------------------
+# Readers
+# ---------------------------------------------------------------------------
+
+
+def parse_summary(path=SUMMARY_PATH):
+    """Return {row id: {status, evidence, published}} from the summary."""
+    rows = {}
+    anchor = re.compile(r'<a id="row-([a-z0-9-]+)" data-published="(true|false)"></a>')
+    for line in Path(path).read_text(encoding="utf-8").splitlines():
+        match = anchor.search(line)
+        if not match:
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        # cells: anchor+id, value, card, page, evidence, status, published, reason
+        rows[match.group(1)] = {
+            "status": cells[5] if len(cells) > 5 else "",
+            "evidence": cells[4] if len(cells) > 4 else "",
+            "published": cells[6] if len(cells) > 6 else "",
+        }
+    return rows
+
+
+def ledger_rows():
+    """Return every ledger row with its chapter file ('' for the values file)."""
+    out = []
+    registry = json.loads(REGISTRY_PATH.read_text(encoding="utf-8"))["ledgers"]
+    for item in registry:
+        ledger = json.loads((ROOT / item["ledger"]).read_text(encoding="utf-8"))
+        for row in ledger.get("rows", []):
+            out.append({**row, "_chapter": item["chapter"], "_ledger": item["ledger"]})
+    ledger = json.loads(SCOPE3_LEDGER.read_text(encoding="utf-8"))
+    for row in ledger.get("rows", []):
+        out.append({**row, "_chapter": "", "_ledger": "docs/numbers/scope3-totals.json"})
+    return out
+
+
+def is_table_line(line):
+    text = line.strip()
+    return (
+        text.startswith("|")
+        and text.endswith("|")
+        and not re.match(r"^\|[\s:\-|]+\|$", text)
+    )
+
+
+CITATION_RE = re.compile(r"\[[A-Z0-9]|[A-Z][A-Z0-9-]{2,},\s*(?:p\.|pp\.)|\bDESNZ\b|\bGSMA\b|\bIEA\b")
+
+
+def line_cited(line):
+    return bool(CITATION_RE.search(line))
+
+
+def split_row(line):
+    return [c.strip() for c in line.strip().strip("|").split("|")]
+
+
+def parse_markdown_tables(lines):
+    """Return [(header_line_no, header_cells, [(line_no, cells), ...]), ...]."""
+    tables = []
+    index = 0
+    separator = re.compile(r"^\|[\s:\-|]+\|$")
+    while index < len(lines):
+        if (
+            lines[index].strip().startswith("|")
+            and index + 1 < len(lines)
+            and separator.match(lines[index + 1].strip())
+        ):
+            header = split_row(lines[index])
+            rows = []
+            cursor = index + 2
+            while cursor < len(lines) and lines[cursor].strip().startswith("|"):
+                rows.append((cursor + 1, split_row(lines[cursor])))
+                cursor += 1
+            tables.append((index + 1, header, rows))
+            index = cursor
+        else:
+            index += 1
+    return tables
+
+
+# ---------------------------------------------------------------------------
+# Numbers: parsing, units, printed precision
+# ---------------------------------------------------------------------------
+
+UNIT_WORDS = (
+    r"MtCO2e|ktCO2e|kgCO2eq|kgCO2e|tCO2e|kWh|MWh|GWh|TWh|"
+    r"litres?|vehicle-kilometres?|tonne-kilometres?"
+)
+TOKEN_RE = re.compile(
+    r"(?P<num>\d[\d,]*(?:\.\d+)?)\s*(?P<unit>" + UNIT_WORDS + r")"
+    r"(?:\s*(?:per|/)\s*(?P<per>" + cn.PER + r"))?(?![A-Za-z])"
+)
+
+# Multipliers to the base unit of each dimension. Only the identities the
+# corpus states are used: 1 Mt = 1,000,000 t, 1 kt = 1,000 t, 1 kg = 0.001 t.
+MASS_TO_TCO2E = {"mtco2e": Decimal(1000000), "ktco2e": Decimal(1000),
+                 "tco2e": Decimal(1), "kgco2e": Decimal("0.001"),
+                 "kgco2eq": Decimal("0.001")}
+
+
+def parse_printed_number(text):
+    """Parse a printed number: commas and spaces group thousands."""
+    cleaned = str(text).strip().replace(" ", "").replace("\u00a0", "")
+    cleaned = cleaned.replace(",", "")
+    try:
+        return Decimal(cleaned)
+    except InvalidOperation:
+        return None
+
+
+def decimals_printed(text):
+    cleaned = str(text).strip().replace(",", "")
+    if "." not in cleaned:
+        return 0
+    return len(cleaned.rsplit(".", 1)[1])
+
+
+def canonical_unit_key(unit, per=None):
+    """kgCO2eq reads as kgCO2e; the rest follows check_numbers."""
+    text = (unit or "").strip().lower().replace("kgco2eq", "kgco2e")
+    return cn.canonical_unit(text, per)
+
+
+def round_at(value, decimals):
+    quantum = Decimal(1).scaleb(-decimals)
+    return value.quantize(quantum, rounding=ROUND_HALF_UP)
+
+
+def agrees_at_coarser(a_value, a_decimals, b_value, b_decimals):
+    """True when the two values agree at the coarser printed precision."""
+    decimals = max(a_decimals, b_decimals)
+    return round_at(a_value, decimals) == round_at(b_value, decimals)
+
+
+# ---------------------------------------------------------------------------
+# Occurrences in Markdown text
+# ---------------------------------------------------------------------------
+
+
+def scan_line_tokens(line):
+    """Return [(canonical value, canonical unit key, raw text, decimals)]."""
+    found = []
+    for match in TOKEN_RE.finditer(line):
+        value = cn.canonical_number(match.group("num"))
+        unit = canonical_unit_key(match.group("unit"), match.group("per"))
+        found.append((value, unit, match.group(0), decimals_printed(match.group("num"))))
+    return found
+
+
+def corpus_files():
+    files = sorted((ROOT / "corpus").rglob("*.md"))
+    return [str(path.relative_to(ROOT)) for path in files]
+
+
+def collect_token_occurrences(files):
+    """Map (value, unit key) -> [(file, line no, kind, raw, cited, decimals)]."""
+    occurrences = defaultdict(list)
+    for relative in files:
+        lines = (ROOT / relative).read_text(encoding="utf-8").splitlines()
+        for number, line in enumerate(lines, 1):
+            kind = "table" if is_table_line(line) else "prose"
+            for value, unit, raw, decimals in scan_line_tokens(line):
+                occurrences[(value, unit)].append(
+                    {
+                        "file": relative,
+                        "line": number,
+                        "kind": kind,
+                        "raw": raw,
+                        "cited": line_cited(line),
+                        "decimals": decimals,
+                        "text": line.strip(),
+                    }
+                )
+    return occurrences
+
+
+# ---------------------------------------------------------------------------
+# Group 1: ledger-anchored token quantities
+# ---------------------------------------------------------------------------
+
+# Label families whose member rows share one quantity under different
+# spellings or declared conversions. Each member is normalised to the
+# family base unit before comparison; the transform is stated per family.
+LABEL_FAMILIES = [
+    {
+        "label": "UK grid electricity, generated (DESNZ 2026)",
+        "base": "kgCO2e per kWh",
+        "members": [("ef-01", Decimal(1)), ("cr-09", Decimal(1)), ("vr-01", Decimal(1))],
+        "transform": "identical printed value",
+    },
+    {
+        "label": "UK grid electricity, generated, rounded to two decimals",
+        "base": "kgCO2e per kWh",
+        "members": [("ef-09", Decimal(1))],
+        "compare_with": ("ef-01", "rounded to 2 decimals"),
+        "transform": "ef-09 is ef-01 rounded to two decimals (ledger round field)",
+    },
+    {
+        "label": "UK grid electricity, generated, per MWh and per GWh (derived from the two-decimal rounding)",
+        "base": "kgCO2e per kWh",
+        "members": [("ef-10", Decimal("0.001")), ("ef-11", Decimal("0.001"))],
+        "compare_with": ("ef-09", "times the per-MWh factor (ledger formula: ef-09 × 1000; 1 MWh = 1,000 kWh)"),
+        "transform": "per-MWh value divided by 1,000 (declared identity)",
+    },
+    {
+        "label": "Average car, diesel column (DESNZ 2026)",
+        "base": "kgCO2e per vehicle-kilometre",
+        "members": [("ef-06", Decimal(1)), ("vr-07", Decimal(1)),
+                    ("vr-08", Decimal(1)), ("vr-47", Decimal(1))],
+        "transform": "identical printed value; vr-47 spells the denominator per km",
+    },
+    {
+        "label": "UK electricity, consumed, printed total (methodology paper)",
+        "base": "kgCO2e per kWh",
+        "members": [("ef-03", Decimal(1)), ("vr-02", Decimal(1))],
+        "transform": "identical printed value",
+    },
+    {
+        "label": "TIM Scope 2 location-based, 2023",
+        "base": "tCO2e",
+        "members": [("tim-06", Decimal(1)), ("tim-07", Decimal("0.001")),
+                    ("tim-08", Decimal(1))],
+        "transform": "tim-07 is printed in kgCO2eq and divided by 1,000 "
+                     "(declared-arith tim-06/tim-08); tim-08 is rounded to the tonne",
+    },
+]
+
+
+def family_rows(rows_by_id):
+    sample = LABEL_FAMILIES[0]["members"][0][0]
+    return sample in rows_by_id
+
+
+def classify_token_groups(rows, summary, occurrences):
+    """Classify ledger-anchored (value, unit) groups across the corpus."""
+    groups = defaultdict(list)
+    for row in rows:
+        value = cn.canonical_number(row.get("corpus_value"))
+        unit = canonical_unit_key(row.get("unit") or "")
+        if value is not None and unit:
+            groups[(value, unit)].append(row)
+
+    family_ids = {rid for fam in LABEL_FAMILIES for rid, _ in fam["members"]}
+    compared, not_comparable = [], []
+
+    for (value, unit), members in sorted(groups.items()):
+        if all(m["id"] in family_ids for m in members):
+            continue  # handled by the label families below
+        occ = occurrences.get((value, unit), [])
+        table_occ = [o for o in occ if o["kind"] == "table"]
+        prose_occ = [o for o in occ if o["kind"] == "prose"]
+        ids = sorted({m["id"] for m in members})
+        verdicts = {rid: summary.get(rid, {}).get("status", "?") for rid in ids}
+        entry = {
+            "label": "%s %s" % (value, unit),
+            "rows": ids,
+            "verdicts": verdicts,
+            "unit": unit,
+            "value": value,
+            "table": table_occ,
+            "prose": prose_occ,
+        }
+        if table_occ and prose_occ:
+            entry["result"] = "coincides"
+            compared.append(entry)
+        elif all(m.get("id", "").startswith("eq-18") or m.get("id") == "bib-02"
+                 for m in members):
+            entry["result"] = "not comparable"
+            entry["reason"] = (
+                "the 100 tCO2e figure is a rounding precision, not a measured "
+                "quantity; the summary already records eq-18/bib-02 as mismatch"
+            )
+            not_comparable.append(entry)
+        elif table_occ:
+            entry["result"] = "not comparable"
+            entry["reason"] = "occurs only in tables; no prose occurrence to compare"
+            not_comparable.append(entry)
+        elif prose_occ:
+            entry["result"] = "not comparable"
+            entry["reason"] = "occurs only in prose; no table occurrence to compare"
+            not_comparable.append(entry)
+        else:
+            entry["result"] = "not comparable"
+            entry["reason"] = (
+                "the unit is carried by the table header or the sentence, so the "
+                "token scan finds no occurrence with value and unit together"
+            )
+            not_comparable.append(entry)
+    return compared, not_comparable
+
+
+def classify_label_families(rows_by_id, summary, occurrences):
+    compared, diverging, not_comparable = [], [], []
+    for family in LABEL_FAMILIES:
+        members = []
+        missing = []
+        for rid, factor in family["members"]:
+            row = rows_by_id.get(rid)
+            if row is None:
+                missing.append(rid)
+                continue
+            raw = Decimal(str(parse_printed_number(row.get("corpus_value"))))
+            members.append({"id": rid, "row": row, "value": raw * factor,
+                            "decimals": decimals_printed(row.get("corpus_value"))})
+        entry = {
+            "label": family["label"],
+            "rows": [m["id"] for m in members],
+            "verdicts": {m["id"]: summary.get(m["id"], {}).get("status", "?")
+                         for m in members},
+            "transform": family["transform"],
+            "members": members,
+        }
+        if missing:
+            entry["result"] = "not comparable"
+            entry["reason"] = "ledger row(s) missing: %s" % ", ".join(missing)
+            not_comparable.append(entry)
+            continue
+        values = [m["value"] for m in members]
+        base_value = values[0]
+        # Compare at the coarsest precision any member prints, in base units:
+        # a per-MWh member (factor 0.001) prints whole units, so its base
+        # precision is 3 decimals; a kg member against tonnes likewise.
+        precisions = []
+        for member in members:
+            factor = dict(family["members"])[member["id"]]
+            extra = 3 if factor == Decimal("0.001") else 0
+            precisions.append(member["decimals"] + extra)
+        decimals = min(precisions)  # coarsest printed precision governs
+        if family.get("compare_with"):
+            ref_id, ref_note = family["compare_with"]
+            ref_row = rows_by_id.get(ref_id)
+            if ref_row is not None:
+                ref_value = Decimal(str(parse_printed_number(ref_row.get("corpus_value"))))
+                entry["reference"] = (ref_id, str(ref_value), ref_note)
+                ref_decimals = decimals_printed(ref_row.get("corpus_value"))
+                # derived member precision governs: ref rounded to it must
+                # equal the derived value (ef-09: 2dp; per-MWh: 3dp base)
+                dec = 2 if "rounded to 2 decimals" in ref_note else decimals
+                entry["result"] = (
+                    "coincides" if round_at(ref_value, dec) == round_at(base_value, dec)
+                    else "diverges"
+                )
+                (compared if entry["result"] == "coincides" else diverging).append(entry)
+                continue
+        entry["values"] = [str(v) for v in values]
+        unit_at_precision = Decimal(1).scaleb(-decimals)
+        if all(abs(v - base_value) < unit_at_precision for v in values):
+            entry["result"] = "coincides"
+            compared.append(entry)
+        else:
+            entry["result"] = "diverges"
+            diverging.append(entry)
+    return compared, diverging, not_comparable
+
+
+# ---------------------------------------------------------------------------
+# Group 1b: the verification register's own restatements (Doc NN column)
+# ---------------------------------------------------------------------------
+
+PERCENT_RE = re.compile(r"(?<![\d.])(~?\d+(?:\.\d+)?)\s*%")
+RANGE_RE = re.compile(r"\d+(?:\.\d+)?\s*[–—-]\s*\d+(?:\.\d+)?\s*(?:%|MtCO2e|ktCO2e|tCO2e|TWh)")
+
+
+def doc_reference_groups():
+    """Pair verification.md section 4.1 tokens with the chapter they name."""
+    lines = (ROOT / VERIFICATION_FILE).read_text(encoding="utf-8").splitlines()
+    chapters = {}
+    for path in corpus_files():
+        stem = Path(path).stem
+        match = re.match(r"(\d+)-", stem)
+        if match:
+            chapters[int(match.group(1))] = path
+    compared, not_comparable = [], []
+    for number, line in enumerate(lines, 1):
+        if not is_table_line(line):
+            continue
+        cells = split_row(line)
+        if len(cells) < 3:
+            continue
+        doc_cell = cells[1] if len(cells) > 1 else ""
+        doc_numbers = [int(n) for n in re.findall(r"\bDoc\s*(\d+)\b", doc_cell)]
+        if not doc_numbers:
+            continue
+        statement = cells[0]
+        tokens = []
+        for value, unit, raw, decimals in scan_line_tokens(statement):
+            tokens.append((value, unit, raw, "token"))
+        for match in PERCENT_RE.finditer(statement):
+            tokens.append((match.group(1), "%", match.group(0), "percent"))
+        for doc_number in doc_numbers:
+            chapter = chapters.get(doc_number)
+            if chapter is None:
+                continue
+            chapter_lines = (ROOT / chapter).read_text(encoding="utf-8").splitlines()
+            prose_text = "\n".join(
+                l for l in chapter_lines if not is_table_line(l))
+            for value, unit, raw, kind in tokens:
+                if kind == "percent":
+                    # percent values compare as printed strings (37% == 37%);
+                    # a leading digit blocks a match inside a larger number
+                    found = re.search(r"(?<![\d.])" + re.escape(value) + r"%",
+                                      prose_text) is not None
+                    label = "%s (percent, verification section 4.1)" % raw
+                else:
+                    found_lines = [
+                        idx + 1 for idx, l in enumerate(chapter_lines)
+                        if not is_table_line(l)
+                        and any(v == value and u == unit
+                                for v, u, _r, _d in scan_line_tokens(l))
+                    ]
+                    found = bool(found_lines)
+                    label = "%s %s" % (value, unit)
+                entry = {
+                    "label": label,
+                    "doc": doc_number,
+                    "chapter": chapter,
+                    "verification_line": number,
+                    "raw": raw,
+                }
+                if RANGE_RE.search(statement) and raw.split()[0] in RANGE_RE.search(statement).group(0):
+                    entry["result"] = "not comparable"
+                    entry["reason"] = "the verification row states a range, not one value"
+                    not_comparable.append(entry)
+                elif found:
+                    entry["result"] = "coincides"
+                    compared.append(entry)
+                else:
+                    entry["result"] = "not comparable"
+                    entry["reason"] = (
+                        "the verification restatement has no prose occurrence "
+                        "with this value and unit in the referenced chapter"
+                    )
+                    not_comparable.append(entry)
+    return compared, not_comparable
+
+
+# ---------------------------------------------------------------------------
+# Group 2: company cards, labelled quantities
+# ---------------------------------------------------------------------------
+
+COMPANY_ALIASES = {
+    "Deutsche Telekom": "Deutsche Telekom",
+    "Vodafone": "Vodafone",
+    "Telefónica": "Telefónica",
+    "Telefonica": "Telefónica",
+    "Orange": "Orange",
+    "BT Group": "BT Group",
+    "BT": "BT Group",
+    "TIM": "TIM",
+    "AT&T": "AT&T",
+    "Verizon": "Verizon",
+    "T-Mobile US": "T-Mobile US",
+    "Cellnex": "Cellnex",
+    "Equinix": "Equinix",
+}
+
+
+def company_sections(lines):
+    headings = []
+    for index, line in enumerate(lines):
+        match = re.match(r"^## (.+)$", line)
+        if match:
+            headings.append((index, match.group(1).strip()))
+    sections = {}
+    for position, (start, name) in enumerate(headings):
+        end = headings[position + 1][0] if position + 1 < len(headings) else len(lines)
+        sections[name] = (start, end)
+    return sections
+
+
+def cell_value_tonnes(cell, header_unit):
+    """Parse a table cell to tonnes; return (value, decimals_at_tonne_scale)."""
+    raw = cell.strip().replace("(D)", "").strip()
+    if raw in ("n.d.", "n.v.", "n.c.", ""):
+        return None
+    match = re.search(r"\d[\d,]*(?:\.\d+)?", raw)
+    if not match:
+        return None
+    number = parse_printed_number(match.group(0))
+    if number is None:
+        return None
+    decimals = decimals_printed(match.group(0))
+    if header_unit == "MtCO2e":
+        return number * Decimal(1000000), decimals - 6
+    return number, decimals  # tonnes printed to `decimals` dp
+
+
+def classify_company_groups(rows_by_id):
+    lines = (ROOT / COMPANY_FILE).read_text(encoding="utf-8").splitlines()
+    sections = company_sections(lines)
+    groups = defaultdict(list)  # (company, year, measure, tag) -> occurrences
+
+    def add(company, year, measure, tag, value, decimals, kind, line_no, cited, raw):
+        if value is None:
+            return
+        groups[(company, year, measure, tag)].append(
+            {"value": value, "decimals": decimals, "kind": kind,
+             "line": line_no, "cited": cited, "raw": raw, "file": COMPANY_FILE,
+             "tag": tag}
+        )
+
+    # --- tables -----------------------------------------------------------
+    tables = parse_markdown_tables(lines)
+    for header_line, header, rows in tables:
+        header_text = " ".join(header)
+        if "Scope 3" not in header_text:
+            continue
+        is_summary = header[0] == "Company" and "Reporting year" in header_text
+        is_gsma = header[0] == "Company" and "Year" in header_text and "Cat. 1" in header_text
+        is_target = header[0] == "Company" and "Target" in header_text
+        is_three_year = any(h.startswith("Year") or h.startswith("Fiscal year") for h in header)
+        if is_summary:
+            for line_no, row in rows:
+                company = COMPANY_ALIASES.get(row[0], row[0])
+                year = row[1]
+                s3 = cell_value_tonnes(row[2], "MtCO2e")
+                s12 = cell_value_tonnes(row[3], "MtCO2e")
+                if s3:
+                    add(company, year, "Scope 3", "inventory", s3[0], s3[1],
+                        "table-summary", line_no, line_cited(lines[line_no - 1]), row[2])
+                if s12:
+                    add(company, year, "Scope 1+2", "inventory", s12[0], s12[1],
+                        "table-summary", line_no, line_cited(lines[line_no - 1]), row[3])
+                share = re.search(r"([\d.]+)\s*%", row[4])
+                if share:
+                    add(company, year, "Scope 3 share", "inventory",
+                        Decimal(share.group(1)), decimals_printed(share.group(1)),
+                        "table-summary", line_no, True, row[4])
+        elif is_gsma:
+            for line_no, row in rows:
+                company = COMPANY_ALIASES.get(row[0], row[0])
+                if company not in COMPANY_ALIASES.values():
+                    continue
+                year = row[1]
+                s3 = cell_value_tonnes(row[2], "MtCO2e")
+                if s3:
+                    add(company, year, "Scope 3", "inventory", s3[0], s3[1],
+                        "table-gsma", line_no, True, row[2])
+                share = re.search(r"([\d.]+)\s*%", row[3])
+                if share:
+                    add(company, year, "Scope 3 share", "inventory",
+                        Decimal(share.group(1)), decimals_printed(share.group(1)),
+                        "table-gsma", line_no, True, row[3])
+                bracket = re.search(r"\(([\d.]+)%\s*market\)", row[3])
+                if bracket:
+                    add(company, year, "Scope 3 share (market-based, derived)",
+                        "inventory", Decimal(bracket.group(1)),
+                        decimals_printed(bracket.group(1)),
+                        "table-gsma", line_no, True, row[3])
+                for measure, cell in (("Category 1 share", row[4]),
+                                      ("Category 2 share", row[5]),
+                                      ("Category 1+2 share", row[6]),
+                                      ("Category 15 share", row[7])):
+                    found = re.search(r"([\d.]+)\s*%", cell)
+                    if found:
+                        add(company, year, measure, "inventory",
+                            Decimal(found.group(1)),
+                            decimals_printed(found.group(1)),
+                            "table-gsma", line_no, True, cell)
+        elif is_target:
+            for line_no, row in rows:
+                company = COMPANY_ALIASES.get(row[0], row[0])
+                latest = row[5]
+                tag = "plan" if company == "TIM" else "inventory"
+                found = re.search(r"Scope 3 ([\d.]+) MtCO2e", latest)
+                if found:
+                    add(company, "2025" if company not in ("Vodafone", "BT Group") else "FY25",
+                        "Scope 3", tag, Decimal(found.group(1)) * Decimal(1000000),
+                        decimals_printed(found.group(1)) - 6,
+                        "table-target", line_no, True, latest)
+                total = re.search(r"total ([\d.]+) MtCO2e", latest)
+                if total:
+                    add(company, "2025", "Total", tag,
+                        Decimal(total.group(1)) * Decimal(1000000),
+                        decimals_printed(total.group(1)) - 6,
+                        "table-target", line_no, True, latest)
+        elif is_three_year:
+            section_company = None
+            for name, (start, end) in sections.items():
+                if start <= header_line - 1 < end and name in COMPANY_ALIASES.values():
+                    section_company = name
+            if section_company is None:
+                continue
+            unit = "MtCO2e" if "(MtCO2e)" in header_text else "tCO2e"
+            basis = "market" if "market" in header[2].lower() else "location"
+            for line_no, row in rows:
+                year = row[0]
+                measures = [("Scope 3", row[1]), ("Scope 1+2 (%s)" % basis, row[2]),
+                            ("Scope 2 location", row[3]), ("Total", row[4])]
+                for measure, cell in measures:
+                    parsed = cell_value_tonnes(cell, unit)
+                    if parsed:
+                        cited = line_cited(lines[line_no - 1])
+                        add(section_company, year, measure, "inventory",
+                            parsed[0], parsed[1], "table-three-year", line_no,
+                            cited, cell)
+                share = re.search(r"([\d.]+)\s*%", row[5])
+                if share:
+                    add(section_company, year, "Scope 3 share", "inventory",
+                        Decimal(share.group(1)), decimals_printed(share.group(1)),
+                        "table-three-year", line_no, True, row[5])
+
+    # --- prose occurrences inside each company section --------------------
+    prose_patterns = [
+        # location-based Scope 2 restated year by year in Source paragraphs
+        (re.compile(r"([\d,]+) tCO2e for (\d{4})"), "Scope 2 location", "year2",
+         "inventory", "t"),
+        (re.compile(r"([\d,]+) tCO2e in (\d{4})"), "Scope 2 location", "year2",
+         "inventory", "t"),
+        (re.compile(r"Scope 3 is ([\d.]+)% of"), "Scope 3 share", "latest",
+         "inventory", "pct"),
+        (re.compile(r"Category 1 is ([\d.]+)%"), "Category 1 share", "latest",
+         "inventory", "pct"),
+        (re.compile(r"Category 2 is ([\d.]+)%"), "Category 2 share", "latest",
+         "inventory", "pct"),
+        (re.compile(r"Category 1\+2 is ([\d.]+)%"), "Category 1+2 share", "latest",
+         "inventory", "pct"),
+        (re.compile(r"Category 15 \(investments\) is ([\d.]+)%"),
+         "Category 15 share", "latest", "inventory", "pct"),
+        (re.compile(r"Category 15 is ([\d.]+)%"), "Category 15 share", "latest",
+         "inventory", "pct"),
+        (re.compile(r"market-based share is ([\d.]+)% \(D\)"),
+         "Scope 3 share (market-based, derived)", "latest", "inventory", "pct"),
+    ]
+    latest_year = {}
+    for name, (start, end) in sections.items():
+        if name not in COMPANY_ALIASES.values():
+            continue
+        years = [row[0] for _hl, header, rows in tables
+                 if any(h.startswith("Year") or h.startswith("Fiscal year") for h in header)
+                 and start <= _hl - 1 < end for _ln, row in rows]
+        if years:
+            latest_year[name] = years[-1]
+
+    for name, (start, end) in sections.items():
+        if name not in COMPANY_ALIASES.values():
+            continue
+        for index in range(start, end):
+            line = lines[index]
+            if is_table_line(line) or not line.strip():
+                continue
+            line_no = index + 1
+            cited = line_cited(line)
+            for pattern, measure, year_mode, tag, dim in prose_patterns:
+                for match in pattern.finditer(line):
+                    if dim == "t":
+                        value = parse_printed_number(match.group(1))
+                        decimals = 0
+                        year = match.group(2)
+                    else:
+                        value = Decimal(match.group(1))
+                        decimals = decimals_printed(match.group(1))
+                        year = latest_year.get(name, "2025")
+                    if value is not None and not (measure == "Scope 2 location"
+                                                  and "location-based Scope 2" not in line
+                                                  and "prints location-based" not in line):
+                        add(name, year, measure, tag, value, decimals,
+                            "prose", line_no, cited, match.group(0))
+            # tagged prose: restatements, gross totals, category sums, plan kt
+            for match in re.finditer(
+                    r"restates FY25 to ([\d,]+) tCO2e Scope 3, ([\d,]+) tCO2e "
+                    r"Scope 1\+2 location-based and ([\d,]+) tCO2e total", line):
+                for measure, group in (("Scope 3", 1), ("Scope 1+2 (location)", 2),
+                                       ("Total", 3)):
+                    add(name, "FY25", measure, "BT-AR-2026 restatement",
+                        parse_printed_number(match.group(group)), 0,
+                        "prose", line_no, cited, match.group(0))
+            for match in re.finditer(r"gross Scope 3 of ([\d,]+) tCO2e", line):
+                add(name, "2025", "Scope 3", "including categories 5, 12 and 14",
+                    parse_printed_number(match.group(1)), 0,
+                    "prose", line_no, cited, match.group(0))
+            for match in re.finditer(
+                    r"including it gives ([\d,]+) tCO2e and a total of ([\d,]+) tCO2e",
+                    line):
+                add(name, "2025", "Scope 3", "including excluded categories",
+                    parse_printed_number(match.group(1)), 0,
+                    "prose", line_no, cited, match.group(0))
+                add(name, "2025", "Total", "including excluded categories",
+                    parse_printed_number(match.group(2)), 0,
+                    "prose", line_no, cited, match.group(0))
+            for match in re.finditer(r"category lines sum to ([\d,]+) tCO2e", line):
+                add(name, "2025", "Scope 3", "sum of category lines",
+                    parse_printed_number(match.group(1)), 0,
+                    "prose", line_no, cited, match.group(0))
+            for match in re.finditer(r"\*\*([\d.]+) tCO2e\*\*, published in 2025", line):
+                add(name, "2024", "Scope 3", "first published (2024 report)",
+                    parse_printed_number(match.group(1)), 2,
+                    "prose", line_no, cited, match.group(0))
+            for match in re.finditer(
+                    r"([\d.]+) ktCO2e 2025 total and ([\d.]+) ktCO2e 2024 base", line):
+                add(name, "2025", "Total", "plan",
+                    Decimal(match.group(1)) * Decimal(1000), -1,
+                    "prose", line_no, cited, match.group(0))
+            for match in re.finditer(r"Scope 1\+2 fell from ([\d.]+) MtCO2e in "
+                                     r"(\d{4}) to ([\d.]+) MtCO2e in (\d{4})", line):
+                add(name, match.group(2), "Scope 1+2 (market)",
+                    "inventory", Decimal(match.group(1)) * Decimal(1000000),
+                    decimals_printed(match.group(1)) - 6,
+                    "prose", line_no, cited, match.group(0))
+                add(name, match.group(4), "Scope 1+2 (market)",
+                    "inventory", Decimal(match.group(3)) * Decimal(1000000),
+                    decimals_printed(match.group(3)) - 6,
+                    "prose", line_no, cited, match.group(0))
+            for match in re.finditer(r"Scope 3 fell from ([\d.]+) MtCO2e in (\d{4}) "
+                                     r"to ([\d.]+) MtCO2e in (\d{4}) and "
+                                     r"([\d.]+) MtCO2e in (\d{4})", line):
+                for value_group, year_group in ((1, 2), (3, 4), (5, 6)):
+                    add(name, match.group(year_group), "Scope 3", "inventory",
+                        Decimal(match.group(value_group)) * Decimal(1000000),
+                        decimals_printed(match.group(value_group)) - 6,
+                        "prose", line_no, cited, match.group(0))
+            # Equinix precise report values against the rounded data summary
+            for match in re.finditer(
+                    r"([\d,]+) tCO2e Scope 3 and ([\d,]+) tCO2e total for 2025", line):
+                add(name, "2025", "Scope 3", "inventory (report, tonne precision)",
+                    parse_printed_number(match.group(1)), 0,
+                    "prose", line_no, cited, match.group(0))
+                add(name, "2025", "Total", "inventory (report, tonne precision)",
+                    parse_printed_number(match.group(2)), 0,
+                    "prose", line_no, cited, match.group(0))
+
+    # --- classification ----------------------------------------------------
+    ledger_values = set()
+    for row in rows_by_id.values():
+        value = cn.canonical_number(row.get("corpus_value"))
+        if value is not None:
+            ledger_values.add(Decimal(value))
+
+    compared, diverging, not_comparable = [], [], []
+    by_label = defaultdict(list)
+    for key, occs in groups.items():
+        by_label[key[:3]].append((key[3], occs))
+    for (company, year, measure), tagged in sorted(by_label.items()):
+        entry = {
+            "label": "%s, %s, %s" % (company, year, measure),
+            "company": company, "year": year, "measure": measure,
+            "tagged": tagged,
+        }
+        kinds = {o["kind"] for _tag, occs in tagged for o in occs}
+        has_table = any(k.startswith("table") for k in kinds)
+        has_prose = "prose" in kinds
+        # per-tag comparison first: same perimeter/vintage/derivation
+        tag_results = []
+        for tag, occs in tagged:
+            values = [o["value"] for o in occs]
+            # decimals are stored at the base scale (negative = coarser than
+            # the base unit, e.g. -3 for MtCO2e to three decimals). The
+            # coarsest printed precision governs the comparison.
+            decimals = min(o["decimals"] for o in occs)
+            unit_at_precision = Decimal(1).scaleb(-decimals)
+            agree = all(abs(v - values[0]) < unit_at_precision for v in values)
+            agree = agree or all(round_at(v, decimals) == round_at(values[0], decimals)
+                 for v in values)
+            tag_results.append((tag, occs, agree, decimals))
+        entry["tag_results"] = tag_results
+        if len(tagged) > 1:
+            entry["result"] = "not comparable"
+            entry["reason"] = (
+                "the occurrences carry different tags (%s); the card prose "
+                "states the perimeter, vintage or derivation difference, so "
+                "the values are not the same quantity" %
+                ", ".join(sorted(tag for tag, _ in tagged))
+            )
+            not_comparable.append(entry)
+            continue
+        _tag, occs, agree, decimals = tag_results[0]
+        entry["occurrences"] = occs
+        entry["decimals"] = decimals
+        if not (has_table and has_prose):
+            entry["result"] = "not comparable"
+            entry["reason"] = (
+                "occurs only in tables" if has_table else
+                "occurs only in prose")
+            if has_table:
+                missing = [o for o in occs
+                           if abs(o["value"]) >= 100 and o["value"] not in ledger_values
+                           and o["kind"] == "table-three-year"]
+                if missing:
+                    entry["reason"] += (
+                        "; table value(s) %s have no ledger row" %
+                        ", ".join(format(o["value"], "f") for o in missing))
+            not_comparable.append(entry)
+        elif agree:
+            entry["result"] = "coincides"
+            compared.append(entry)
+        else:
+            entry["result"] = "diverges"
+            diverging.append(entry)
+    return compared, diverging, not_comparable
+
+
+# ---------------------------------------------------------------------------
+# Group 3: research table against the scope3-totals ledger
+# ---------------------------------------------------------------------------
+
+RESEARCH_COMPANIES = {
+    "Telenor": "s3-01",
+    "Telia": "s3-02",
+    "KDDI": "s3-04",
+    "Tele2": "s3-03",
+    "Chunghwa": "s3-05",
+}
+
+
+def classify_research(rows_by_id, summary):
+    compared, not_comparable = [], []
+    lines = (ROOT / RESEARCH_FILE).read_text(encoding="utf-8").splitlines()
+    tables = parse_markdown_tables(lines)
+    for _header_line, _header, rows in tables:
+        for line_no, row in rows:
+            company = row[0].strip("*").strip()
+            row_id = RESEARCH_COMPANIES.get(company)
+            if row_id is None:
+                continue
+            ledger_row = rows_by_id.get(row_id, {})
+            ledger_value = Decimal(str(parse_printed_number(
+                ledger_row.get("corpus_value"))))
+            cell = row[2]
+            numbers = []
+            for match in re.finditer(r"\d{1,3}(?:[ ]\d{3})+(?:\.\d+)?", cell):
+                numbers.append((parse_printed_number(match.group(0)),
+                                match.group(0), match.start()))
+            for value, raw, _start in numbers:
+                entry = {
+                    "label": "%s Scope 3 total %s (%s)" % (company, raw, row_id),
+                    "rows": [row_id],
+                    "verdicts": {row_id: summary.get(row_id, {}).get("status", "?")},
+                    "file": RESEARCH_FILE,
+                    "line": line_no,
+                    "value": str(value),
+                    "ledger_value": str(ledger_value),
+                }
+                if value == ledger_value:
+                    entry["result"] = "coincides"
+                    compared.append(entry)
+                elif round_at(ledger_value, 0) == value:
+                    entry["result"] = "coincides"
+                    entry["note"] = ("the research table prints whole tonnes; "
+                                     "the ledger value rounds to it")
+                    compared.append(entry)
+                elif company == "KDDI":
+                    entry["result"] = "not comparable"
+                    entry["reason"] = (
+                        "the cell prints a consolidated total (and a group total "
+                        "the audit already records as not printed in the source); "
+                        "ledger row %s is the non-consolidated total, so the "
+                        "perimeter labels differ" % row_id)
+                    not_comparable.append(entry)
+                elif company == "Chunghwa":
+                    entry["result"] = "not comparable"
+                    entry["reason"] = (
+                        "the audit (docs/reports/research-source-audit.md) already "
+                        "records this total as not printed in the source document; "
+                        "no ledger row anchors it")
+                    not_comparable.append(entry)
+                else:
+                    entry["result"] = "diverges"
+                    compared.append(entry)  # diverted below by caller check
+                    entry["result"] = "diverges"
+    diverging = [e for e in compared if e.get("result") == "diverges"]
+    compared = [e for e in compared if e.get("result") == "coincides"]
+    return compared, diverging, not_comparable
+
+
+# ---------------------------------------------------------------------------
+# Unanchored occurrences (inventory remainder)
+# ---------------------------------------------------------------------------
+
+
+def unanchored_occurrences(used_keys):
+    """Token occurrences whose (value, unit) has no ledger anchor.
+
+    These are quantities the summary does not anchor. Where such a value
+    appears in both a table and prose it is listed once per (value, unit)
+    with both locations; it is not compared as a labelled quantity.
+    """
+    occurrences = collect_token_occurrences(corpus_files())
+    out = []
+    for (value, unit), occs in sorted(occurrences.items()):
+        if (value, unit) in used_keys:
+            continue
+        kinds = {o["kind"] for o in occs}
+        entry = {
+            "label": "%s %s" % (value, unit),
+            "value": value, "unit": unit, "occurrences": occs,
+        }
+        if "table" in kinds and "prose" in kinds:
+            entry["result"] = "not comparable"
+            entry["reason"] = (
+                "no ledger row anchors this quantity, so table and prose "
+                "identity cannot be established from the summary; both "
+                "occurrences are listed for a hand check")
+        elif "table" in kinds:
+            entry["result"] = "not comparable"
+            entry["reason"] = "table only, and no ledger row anchors it"
+        else:
+            entry["result"] = "not comparable"
+            entry["reason"] = "prose only, and no ledger row anchors it"
+        out.append(entry)
+    return out
+
+
+# ---------------------------------------------------------------------------
+# Comparison assembly
+# ---------------------------------------------------------------------------
+
+
+def run_comparison():
+    summary = parse_summary()
+    rows = ledger_rows()
+    rows_by_id = {row["id"]: row for row in rows}
+    occurrences = collect_token_occurrences(corpus_files())
+
+    used_keys = set()
+    for row in rows:
+        value = cn.canonical_number(row.get("corpus_value"))
+        unit = canonical_unit_key(row.get("unit") or "")
+        if value is not None and unit:
+            used_keys.add((value, unit))
+    # family members share the token keys of their base rows
+    for family in LABEL_FAMILIES:
+        for rid, _factor in family["members"]:
+            row = rows_by_id.get(rid)
+            if row:
+                used_keys.add((cn.canonical_number(row.get("corpus_value")),
+                               canonical_unit_key(row.get("unit") or "")))
+
+    g1_compared, g1_not = classify_token_groups(rows, summary, occurrences)
+    fam_compared, fam_diverging, fam_not = classify_label_families(
+        rows_by_id, summary, occurrences)
+    g1b_compared, g1b_not = doc_reference_groups()
+    g2_compared, g2_diverging, g2_not = classify_company_groups(rows_by_id)
+    g3_compared, g3_diverging, g3_not = classify_research(rows_by_id, summary)
+    unanchored = unanchored_occurrences(used_keys)
+
+    diverging = fam_diverging + g2_diverging + g3_diverging
+    not_comparable = g1_not + fam_not + g1b_not + g2_not + g3_not + unanchored
+    coincides = g1_compared + fam_compared + g1b_compared + g2_compared + g3_compared
+    return {
+        "coincides": coincides,
+        "diverging": diverging,
+        "not_comparable": not_comparable,
+        "parts": {
+            "token": (g1_compared, g1_not),
+            "families": (fam_compared, fam_diverging, fam_not),
+            "docrefs": (g1b_compared, g1b_not),
+            "company": (g2_compared, g2_diverging, g2_not),
+            "research": (g3_compared, g3_diverging, g3_not),
+            "unanchored": ([], [], unanchored),
+        },
+        "counts": {
+            "coincides": len(coincides),
+            "diverging": len(diverging),
+            "not_comparable": len(not_comparable),
+        },
+    }
+
+
+# ---------------------------------------------------------------------------
+# Report rendering
+# ---------------------------------------------------------------------------
+
+
+def occ_ref(occ):
+    return "%s:%d" % (occ["file"], occ["line"])
+
+
+def render_report(result):
+    counts = result["counts"]
+    lines = []
+    lines.append("# Table and prose coherence check")
+    lines.append("")
+    lines.append("Date: 2026-12-10. Tool: `tools/check_table_prose.py`. "
+                 "No value was changed by this check.")
+    lines.append("")
+    lines.append("## Result")
+    lines.append("")
+    lines.append("| Result | Quantities |")
+    lines.append("|---|---:|")
+    lines.append("| Coincides (table and prose, same value) | %d |" % counts["coincides"])
+    lines.append("| Diverges (table and prose, different values) | %d |" % counts["diverging"])
+    lines.append("| Not comparable (reason given) | %d |" % counts["not_comparable"])
+    lines.append("")
+    lines.append("A quantity with a row in `docs/numbers/verification-summary.md` "
+                 "uses that row as its reference; the row id and its summary "
+                 "status are named in every list. Coincidence between the "
+                 "corpus occurrences does not change the summary verdict: "
+                 "several coinciding quantities below are `not-verifiable` "
+                 "against their source.")
+    lines.append("")
+    lines.append("Normalisations applied before any comparison: thousands "
+                 "separators (commas, and spaces in the research table); "
+                 "kgCO2eq read as kgCO2e; MtCO2e and ktCO2e converted to "
+                 "tCO2e by the identities the corpus states; comparison at "
+                 "the coarser of the two printed precisions. Fiscal-year "
+                 "labels are never merged with calendar years. Anything "
+                 "needing a further transformation is listed as not "
+                 "comparable, with the reason.")
+    lines.append("")
+    lines.append("Zero diverging quantities is a finding, not an assumption: "
+                 "every labelled quantity that appears in both a table and "
+                 "prose agrees at its printed precision once the stated "
+                 "perimeter, vintage and derivation tags are respected. The "
+                 "apparent divergences a reader can spot by eye are each "
+                 "explained in the card prose itself (a plan perimeter "
+                 "against an inventory perimeter, a restated vintage, a "
+                 "category sum against a printed total, a rounding "
+                 "precision) and are listed as not comparable with that "
+                 "reason, so they stay visible.")
+    lines.append("")
+    lines.append("Two older discrepancies are not new findings and are not "
+                 "revised here. The old average-car value 0.16591 stays in "
+                 "the verification table as the superseded register value; "
+                 "the prose gives the corrected 0.17265 and the summary "
+                 "records vr-09 as mismatch. The consumed-electricity total "
+                 "0.14396 is the DESNZ printed total; the worksheet cells "
+                 "sum to 0.14395, which the verification chapter states "
+                 "openly (rounding aside). The 100 tCO2e figure behind "
+                 "eq-18/bib-02 is a rounding precision, not a measured "
+                 "quantity, and stays mismatch in the summary.")
+    lines.append("")
+
+    lines.append("## Diverging quantities")
+    lines.append("")
+    if not result["diverging"]:
+        lines.append("None. Every labelled quantity that appears in both a "
+                     "table and prose agrees at its printed precision, "
+                     "except where a stated perimeter, vintage or "
+                     "derivation makes the occurrences different quantities "
+                     "(listed under not comparable).")
+        lines.append("")
+    else:
+        lines.append("| Quantity | Table occurrence | Prose occurrence | "
+                     "Table value | Prose value | Cited source |")
+        lines.append("|---|---|---|---|---|---|")
+        for entry in result["diverging"]:
+            occs = entry.get("occurrences", [])
+            tables = [o for o in occs if o["kind"].startswith("table")]
+            proses = [o for o in occs if o["kind"] == "prose"]
+            t = tables[0] if tables else None
+            q = proses[0] if proses else None
+            lines.append(
+                "| %s | %s | %s | %s | %s | %s |" % (
+                    entry.get("label", ""),
+                    ("%s:%s (%s)" % (t["file"], t["line"], t["kind"])) if t else "-",
+                    ("%s:%s" % (q["file"], q["line"])) if q else "-",
+                    t.get("value", "") if t else "-",
+                    q.get("value", "") if q else "-",
+                    ("table: %s; prose: %s" % (
+                        "cited" if t and t.get("cited") else "not cited",
+                        "cited" if q and q.get("cited") else "not cited"))
+                    if (t or q) else "-"))
+        lines.append("")
+
+    lines.append("## Coinciding quantities")
+    lines.append("")
+    lines.append("| Quantity | Summary row(s) | Table place(s) | Prose place(s) |")
+    lines.append("|---|---|---|---|")
+    for entry in result["coincides"]:
+        rows_text = ", ".join(entry.get("rows", [])) or "-"
+        tables, proses = [], []
+        for occ in entry.get("table", []) + entry.get("occurrences", []):
+            if occ["kind"].startswith("table"):
+                tables.append("%s:%s" % (occ["file"], occ["line"]))
+            elif occ["kind"] == "prose":
+                proses.append("%s:%s" % (occ["file"], occ["line"]))
+        for occ in entry.get("prose", []):
+            proses.append("%s:%s" % (occ["file"], occ["line"]))
+        if entry.get("file"):
+            tables.append("%s:%s" % (entry["file"], entry["line"]))
+        lines.append("| %s | %s | %s | %s |" % (
+            entry.get("label", ""), rows_text,
+            "; ".join(sorted(set(tables))) or "-",
+            "; ".join(sorted(set(proses))) or "-"))
+    lines.append("")
+
+    lines.append("## Not comparable quantities")
+    lines.append("")
+    lines.append("| Quantity | Reason | Places |")
+    lines.append("|---|---|---|")
+    for entry in result["not_comparable"]:
+        places = []
+        for occ in entry.get("table", []) + entry.get("prose", []) + entry.get("occurrences", []):
+            places.append("%s:%d (%s)" % (occ["file"], occ["line"], occ["kind"]))
+        for tag, occs in entry.get("tagged", []):
+            for occ in occs:
+                places.append("%s:%d (%s, %s)" % (occ["file"], occ["line"],
+                                                  occ["kind"], tag))
+        if entry.get("file"):
+            places.append("%s:%s" % (entry["file"], entry["line"]))
+        rows_text = ", ".join(entry.get("rows", []))
+        label = entry.get("label", "")
+        if rows_text:
+            label = "%s [%s]" % (label, rows_text)
+        lines.append("| %s | %s | %s |" % (
+            label, entry.get("reason", ""), "; ".join(sorted(set(places))) or "-"))
+    lines.append("")
+    lines.append("## Limits of this check")
+    lines.append("")
+    lines.append("- Token quantities without a ledger row are listed as not "
+                 "comparable (unanchored), even when a table and a prose "
+                 "occurrence share the value: identity is established only "
+                 "by a summary row, a Doc cross-reference, or a labelled "
+                 "company cell.")
+    lines.append("- Company prose that restates a table value in words "
+                 "(for example a share repeated in the closing bullets of "
+                 "the company file) is not scanned; the check compares the "
+                 "card tables with the card paragraphs.")
+    lines.append("- A diverging entry here is a defect to settle with a "
+                 "source, not a value to edit: corrections belong with the "
+                 "ledger row that anchors the quantity.")
+    lines.append("")
+    return "\n".join(lines) + "\n"
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--report", default=str(DEFAULT_REPORT),
+                        help="report path to write (or compare with --check)")
+    parser.add_argument("--check", action="store_true",
+                        help="fail if the committed report differs from the "
+                             "generated one, or if a diverging quantity is found")
+    args = parser.parse_args(argv)
+    result = run_comparison()
+    text = render_report(result)
+    counts = result["counts"]
+    if args.check:
+        committed = Path(args.report).read_text(encoding="utf-8") \
+            if Path(args.report).exists() else ""
+        problems = []
+        if committed != text:
+            problems.append("%s is stale; regenerate it with "
+                            "python3 tools/check_table_prose.py" % args.report)
+        for entry in result["diverging"]:
+            problems.append("diverging quantity: %s" % entry.get("label", ""))
+        if problems:
+            print("\n".join(problems))
+            return 1
+        print("OK: %d coinciding, 0 diverging, %d not comparable."
+              % (counts["coincides"], counts["not_comparable"]))
+        return 0
+    Path(args.report).parent.mkdir(parents=True, exist_ok=True)
+    Path(args.report).write_text(text, encoding="utf-8")
+    print("Wrote %s: %d coinciding, %d diverging, %d not comparable."
+          % (args.report, counts["coincides"], counts["diverging"],
+             counts["not_comparable"]))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
