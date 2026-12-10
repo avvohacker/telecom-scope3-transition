@@ -43,8 +43,13 @@ def page_pairs():
 
 
 def clean(fragment):
-    """Turn one HTML fragment into readable cell text."""
-    without_tags = re.sub(r"<[^>]+>", " ", fragment)
+    """Turn one HTML fragment into readable cell text.
+
+    The summary note is a superscript link beside a published value. It is
+    not part of the value, so it is removed before the text is compared.
+    """
+    without_sup = re.sub(r"<sup\b.*?</sup>", " ", fragment, flags=re.DOTALL)
+    without_tags = re.sub(r"<[^>]+>", " ", without_sup)
     return " ".join(html.unescape(without_tags).split())
 
 
@@ -232,6 +237,7 @@ class PageLedgerProvenanceTest(unittest.TestCase):
         cls.pairs = page_pairs()
         cls.known = all_ledger_values(cls.pairs)
         cls.published = published_pages(cls.pairs)
+        cls.summary_ids = check_numbers.verification_summary_ids()
 
     def test_eight_pages_carry_the_75_published_values(self):
         self.assertEqual(len(self.published), 8, sorted(str(p) for p in self.published))
@@ -274,7 +280,7 @@ class PageLedgerProvenanceTest(unittest.TestCase):
                 page_text = page_path.read_text(encoding="utf-8")
                 self.assertEqual(
                     page_text,
-                    check_numbers.render(ledger),
+                    check_numbers.render(ledger, self.summary_ids),
                     "%s is not the current render of %s" % (page_path.name, ledger_path.name),
                 )
                 changed = copy.deepcopy(ledger)
@@ -288,7 +294,7 @@ class PageLedgerProvenanceTest(unittest.TestCase):
                 )
                 self.assertNotEqual(
                     page_text,
-                    check_numbers.render(changed),
+                    check_numbers.render(changed, self.summary_ids),
                     "%s did not change after its ledger value changed" % page_path.name,
                 )
 
@@ -317,8 +323,8 @@ class PageLedgerProvenanceTest(unittest.TestCase):
         page_text = page_path.read_text(encoding="utf-8")
         first_value = table_rows(page_text)[0]["value"]
         corrupted = page_text.replace(
-            "<td><code>%s</code></td>" % first_value,
-            "<td><code>999999</code></td>",
+            '<td class="value-cell"><code>%s</code></td>' % first_value,
+            '<td class="value-cell"><code>999999</code></td>',
             1,
         )
         problems = row_problems(ledger, corrupted, self.known)

@@ -59,7 +59,13 @@ def evidence_of(result):
 
 
 def render_summary(results):
-    """Render the Markdown summary. The order is the ledger order."""
+    """Render the Markdown summary. The order is the ledger order.
+
+    Every data row carries a stable HTML anchor, ``row-<id>``. The number
+    pages link to that anchor, so a reader can open the card, page and
+    evidence entry for one published value. GitHub renders the anchor with a
+    ``user-content-`` prefix; the page links use that rendered form.
+    """
     totals = {"ok": 0, "mismatch": 0, "not-locatable": 0, "never-verified": 0}
     ocr_ok = 0
     for result in results:
@@ -87,6 +93,8 @@ def render_summary(results):
         "",
         "`ok` includes " + str(ocr_ok) + " `ok-ocr` rows; the evidence column separates them.",
         "",
+        "Each row has a stable anchor, `row-<id>`.",
+        "",
         "| Row | Value | Card | Page | Evidence |",
         "|---|---:|---|---|---|",
     ]
@@ -94,13 +102,11 @@ def render_summary(results):
         page = result.get("pdf_page")
         if page is None:
             page = result.get("page") or ""
+        row_id = str(result["id"])
         lines.append(
-            "| " + str(result["id"])
-            + " | " + str(result["value"])
-            + " | " + str(result["card"])
-            + " | " + str(page).replace("|", "\\|")
-            + " | " + evidence_of(result)
-            + " |"
+            "| <a id=\"row-%s\"></a>%s | %s | %s | %s | %s |"
+            % (row_id, row_id, result["value"], result["card"],
+               str(page).replace("|", "\\|"), evidence_of(result))
         )
     lines += [
         "",

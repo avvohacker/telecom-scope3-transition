@@ -830,7 +830,8 @@ class RepositoryTest(unittest.TestCase):
                 ledger = check_numbers.load_json(os.path.join(ROOT, ledger_name))
                 with open(os.path.join(ROOT, page_name), "r", encoding="utf-8") as handle:
                     page = handle.read()
-                self.assertEqual(page, check_numbers.render(ledger),
+                self.assertEqual(page,
+                                 check_numbers.render(ledger, check_numbers.verification_summary_ids()),
                                  page_name + " is stale: run python3 tools/check_numbers.py")
 
 

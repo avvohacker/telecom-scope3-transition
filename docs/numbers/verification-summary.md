@@ -11,83 +11,85 @@
 
 `ok` includes 7 `ok-ocr` rows; the evidence column separates them.
 
+Each row has a stable anchor, `row-<id>`.
+
 | Row | Value | Card | Page | Evidence |
 |---|---:|---|---|---|
-| ef-03 | 0.14396 | desnz-2026-methodology | 35 | value |
-| rn-01 | 54 | gsma-mnz-2025 | 33 | value |
-| cr-58 | 11.0 | american-tower-energy-ghg-data-supplement-2025 | 4 | value |
-| cr-59 | 2.0 | american-tower-energy-ghg-data-supplement-2025 | 4 | value |
-| cr-60 | 1.9 | american-tower-energy-ghg-data-supplement-2025 | 4 | value |
-| cr-61 | 0.5 | american-tower-energy-ghg-data-supplement-2025 | 4 | value |
-| cr-62 | 53.1 | american-tower-energy-ghg-data-supplement-2025 | 4 | value |
-| cr-63 | 1421442 | cellnex-2025 | 100 | value |
-| cr-64 | 113801 | cellnex-2025 | 12 | value |
-| cr-82 | 12.5 | cellnex-2025 | arithmetic on cr-63 and cr-64 | arithmetic declared |
-| dc-01 | 415 | iea-energy-ai | 63 | value |
-| dc-02 | 945 | iea-energy-ai | 63 | value |
-| dt-01 | 10141734 | dt-ar-2024 | 135 | value |
-| dt-02 | 9733536 | dt-ar-2025 | 133 | value |
-| dt-03 | 3979565 | telekom-climate-transition-plan-2025 | 5 | value |
-| dt-04 | 4002218 | telekom-cdp-climate-response-2025 | 438 | value |
-| dt-05 | 3736800 | telekom-climate-transition-plan-2025 | 5 | value |
-| vod-01 | 6.61 | vodafone-cdp-climate-response-2025 | 137 | value |
-| tef-01 | 1036537 | telefonica-ar-2023 | 113 | value |
-| tef-02 | 721983 | telefonica-cdp-climate-response-2026 | 153 | value |
-| tef-03 | 705207 | telefonica-cdp-climate-response-2026 | 152 | value |
-| tef-04 | 35060 | telefonica-ar-2023 | 114 | value |
-| tef-05 | 2005643 | telefonica-ar-2023 | 113 | arithmetic declared |
-| tef-06 | 17830 | telefonica-ar-2025 | 105 | value |
-| ora-01 | 1063777 | orange-urd-2025 | 383 | ocr |
-| ora-02 | 1104385 | orange-urd-2025 | 383 | ocr |
-| ora-03 | 1025455 | orange-urd-2025 | 383 | ocr |
-| tim-01 | 2025399.85 | tim-ar-2024 | 193 | value |
-| tim-02 | 2170925.37 | tim-ar-2025 | 188 | value |
-| tim-03 | 350081 | tim-ar-2025 | 188 | arithmetic declared |
-| tim-04 | 302249 | tim-ar-2025 | 188 | arithmetic declared |
-| tim-05 | 31853 | tim-ar-2025 | 188 | arithmetic declared |
-| tim-06 | 408430.773 | tim-sr-2023 | 138 | arithmetic declared |
-| tim-07 | 408430773 | tim-sr-2023 | 138 | value |
-| tim-08 | 408431 | tim-sr-2023 | 138 | arithmetic declared |
-| att-04 | 7831938 | att-ghg-2025 | 9 | arithmetic declared |
-| vz-01 | 3511076 | verizon-2024 | 18 | value |
-| vz-02 | 3596917 | verizon-2024 | 18 | value |
-| vz-03 | 3335994 | verizon-2025 | 3 | value |
-| vz-04 | 18189022 | verizon-2025 | 6 | value |
-| vz-05 | 11999234 | verizon-2025 | 3 | value |
-| vz-06 | 1162229 | verizon-2025 | 3 | arithmetic declared |
-| vz-07 | 13161463 | verizon-2025 | 3 | arithmetic declared |
-| cx-01 | 456936 | cellnex-2024 | 186 | ocr + arithmetic declared |
-| cx-02 | 346207 | cellnex-2024 | 186 | ocr + arithmetic declared |
-| cx-03 | 414708.87 | cellnex-2024 | 186 | ocr |
-| cx-04 | 297577.28 | cellnex-2024 | 186 | ocr |
-| cx-05 | 331703 | cellnex-2025 | 101 | value |
-| cx-06 | 803745 | cellnex-2025 | 101 | value |
-| cx-07 | 824286 | cellnex-2025 | 101 | value |
-| cx-08 | 288926 | cellnex-2025 | 101 | value |
-| eq-01 | 2536000 | equinix-2025 | 3 | value |
-| eq-02 | 2482200 | equinix-2025 | 3 | value |
-| eq-03 | 2478700 | equinix-2025 | 3 | value |
-| eq-07 | 273970 | equinix-2025 | 3 | value |
-| eq-08 | 273263 | equinix-2025 | 3 | value |
-| eq-09 | 264179 | equinix-2025 | 3 | value |
-| eq-11 | 1715200 | equinix-2025 | 3 | value |
-| eq-12 | 1441900 | equinix-2025 | 3 | value |
-| eq-13 | 30161 | equinix-report-2025 | 14 | value |
-| eq-14 | 234018 | equinix-report-2025 | 14 | value |
-| eq-15 | 1623917 | equinix-report-2025 | 14 | value |
-| eq-16 | 1888096 | equinix-report-2025 | 14 | value |
-| eq-18 | 100 | equinix-2025 | 3 | mismatch |
-| vr-02 | 0.14396 | desnz-2026-methodology | 35 | value |
-| vr-12 | 290 | gsma-mnz-2025 | 6 | value |
-| vr-13 | 300 | gsma-mnz-2026 | 5 | value |
-| vr-14 | 54 | gsma-mnz-2025 | 33 | value |
-| vr-15 | 415 | iea-energy-ai | 63 | value |
-| vr-16 | 945 | iea-energy-ai | 63 | value |
-| vr-18 | 273970 | equinix-2025 | 3 | value |
-| vr-19 | 273263 | equinix-2025 | 3 | value |
-| vr-20 | 264179 | equinix-2025 | 3 | value |
-| c12-01 | 300 | gsma-mnz-2026 | 5 | value |
-| bib-02 | 100 | equinix-2025 | 3 | mismatch |
+| <a id="row-ef-03"></a>ef-03 | 0.14396 | desnz-2026-methodology | 35 | value |
+| <a id="row-rn-01"></a>rn-01 | 54 | gsma-mnz-2025 | 33 | value |
+| <a id="row-cr-58"></a>cr-58 | 11.0 | american-tower-energy-ghg-data-supplement-2025 | 4 | value |
+| <a id="row-cr-59"></a>cr-59 | 2.0 | american-tower-energy-ghg-data-supplement-2025 | 4 | value |
+| <a id="row-cr-60"></a>cr-60 | 1.9 | american-tower-energy-ghg-data-supplement-2025 | 4 | value |
+| <a id="row-cr-61"></a>cr-61 | 0.5 | american-tower-energy-ghg-data-supplement-2025 | 4 | value |
+| <a id="row-cr-62"></a>cr-62 | 53.1 | american-tower-energy-ghg-data-supplement-2025 | 4 | value |
+| <a id="row-cr-63"></a>cr-63 | 1421442 | cellnex-2025 | 100 | value |
+| <a id="row-cr-64"></a>cr-64 | 113801 | cellnex-2025 | 12 | value |
+| <a id="row-cr-82"></a>cr-82 | 12.5 | cellnex-2025 | arithmetic on cr-63 and cr-64 | arithmetic declared |
+| <a id="row-dc-01"></a>dc-01 | 415 | iea-energy-ai | 63 | value |
+| <a id="row-dc-02"></a>dc-02 | 945 | iea-energy-ai | 63 | value |
+| <a id="row-dt-01"></a>dt-01 | 10141734 | dt-ar-2024 | 135 | value |
+| <a id="row-dt-02"></a>dt-02 | 9733536 | dt-ar-2025 | 133 | value |
+| <a id="row-dt-03"></a>dt-03 | 3979565 | telekom-climate-transition-plan-2025 | 5 | value |
+| <a id="row-dt-04"></a>dt-04 | 4002218 | telekom-cdp-climate-response-2025 | 438 | value |
+| <a id="row-dt-05"></a>dt-05 | 3736800 | telekom-climate-transition-plan-2025 | 5 | value |
+| <a id="row-vod-01"></a>vod-01 | 6.61 | vodafone-cdp-climate-response-2025 | 137 | value |
+| <a id="row-tef-01"></a>tef-01 | 1036537 | telefonica-ar-2023 | 113 | value |
+| <a id="row-tef-02"></a>tef-02 | 721983 | telefonica-cdp-climate-response-2026 | 153 | value |
+| <a id="row-tef-03"></a>tef-03 | 705207 | telefonica-cdp-climate-response-2026 | 152 | value |
+| <a id="row-tef-04"></a>tef-04 | 35060 | telefonica-ar-2023 | 114 | value |
+| <a id="row-tef-05"></a>tef-05 | 2005643 | telefonica-ar-2023 | 113 | arithmetic declared |
+| <a id="row-tef-06"></a>tef-06 | 17830 | telefonica-ar-2025 | 105 | value |
+| <a id="row-ora-01"></a>ora-01 | 1063777 | orange-urd-2025 | 383 | ocr |
+| <a id="row-ora-02"></a>ora-02 | 1104385 | orange-urd-2025 | 383 | ocr |
+| <a id="row-ora-03"></a>ora-03 | 1025455 | orange-urd-2025 | 383 | ocr |
+| <a id="row-tim-01"></a>tim-01 | 2025399.85 | tim-ar-2024 | 193 | value |
+| <a id="row-tim-02"></a>tim-02 | 2170925.37 | tim-ar-2025 | 188 | value |
+| <a id="row-tim-03"></a>tim-03 | 350081 | tim-ar-2025 | 188 | arithmetic declared |
+| <a id="row-tim-04"></a>tim-04 | 302249 | tim-ar-2025 | 188 | arithmetic declared |
+| <a id="row-tim-05"></a>tim-05 | 31853 | tim-ar-2025 | 188 | arithmetic declared |
+| <a id="row-tim-06"></a>tim-06 | 408430.773 | tim-sr-2023 | 138 | arithmetic declared |
+| <a id="row-tim-07"></a>tim-07 | 408430773 | tim-sr-2023 | 138 | value |
+| <a id="row-tim-08"></a>tim-08 | 408431 | tim-sr-2023 | 138 | arithmetic declared |
+| <a id="row-att-04"></a>att-04 | 7831938 | att-ghg-2025 | 9 | arithmetic declared |
+| <a id="row-vz-01"></a>vz-01 | 3511076 | verizon-2024 | 18 | value |
+| <a id="row-vz-02"></a>vz-02 | 3596917 | verizon-2024 | 18 | value |
+| <a id="row-vz-03"></a>vz-03 | 3335994 | verizon-2025 | 3 | value |
+| <a id="row-vz-04"></a>vz-04 | 18189022 | verizon-2025 | 6 | value |
+| <a id="row-vz-05"></a>vz-05 | 11999234 | verizon-2025 | 3 | value |
+| <a id="row-vz-06"></a>vz-06 | 1162229 | verizon-2025 | 3 | arithmetic declared |
+| <a id="row-vz-07"></a>vz-07 | 13161463 | verizon-2025 | 3 | arithmetic declared |
+| <a id="row-cx-01"></a>cx-01 | 456936 | cellnex-2024 | 186 | ocr + arithmetic declared |
+| <a id="row-cx-02"></a>cx-02 | 346207 | cellnex-2024 | 186 | ocr + arithmetic declared |
+| <a id="row-cx-03"></a>cx-03 | 414708.87 | cellnex-2024 | 186 | ocr |
+| <a id="row-cx-04"></a>cx-04 | 297577.28 | cellnex-2024 | 186 | ocr |
+| <a id="row-cx-05"></a>cx-05 | 331703 | cellnex-2025 | 101 | value |
+| <a id="row-cx-06"></a>cx-06 | 803745 | cellnex-2025 | 101 | value |
+| <a id="row-cx-07"></a>cx-07 | 824286 | cellnex-2025 | 101 | value |
+| <a id="row-cx-08"></a>cx-08 | 288926 | cellnex-2025 | 101 | value |
+| <a id="row-eq-01"></a>eq-01 | 2536000 | equinix-2025 | 3 | value |
+| <a id="row-eq-02"></a>eq-02 | 2482200 | equinix-2025 | 3 | value |
+| <a id="row-eq-03"></a>eq-03 | 2478700 | equinix-2025 | 3 | value |
+| <a id="row-eq-07"></a>eq-07 | 273970 | equinix-2025 | 3 | value |
+| <a id="row-eq-08"></a>eq-08 | 273263 | equinix-2025 | 3 | value |
+| <a id="row-eq-09"></a>eq-09 | 264179 | equinix-2025 | 3 | value |
+| <a id="row-eq-11"></a>eq-11 | 1715200 | equinix-2025 | 3 | value |
+| <a id="row-eq-12"></a>eq-12 | 1441900 | equinix-2025 | 3 | value |
+| <a id="row-eq-13"></a>eq-13 | 30161 | equinix-report-2025 | 14 | value |
+| <a id="row-eq-14"></a>eq-14 | 234018 | equinix-report-2025 | 14 | value |
+| <a id="row-eq-15"></a>eq-15 | 1623917 | equinix-report-2025 | 14 | value |
+| <a id="row-eq-16"></a>eq-16 | 1888096 | equinix-report-2025 | 14 | value |
+| <a id="row-eq-18"></a>eq-18 | 100 | equinix-2025 | 3 | mismatch |
+| <a id="row-vr-02"></a>vr-02 | 0.14396 | desnz-2026-methodology | 35 | value |
+| <a id="row-vr-12"></a>vr-12 | 290 | gsma-mnz-2025 | 6 | value |
+| <a id="row-vr-13"></a>vr-13 | 300 | gsma-mnz-2026 | 5 | value |
+| <a id="row-vr-14"></a>vr-14 | 54 | gsma-mnz-2025 | 33 | value |
+| <a id="row-vr-15"></a>vr-15 | 415 | iea-energy-ai | 63 | value |
+| <a id="row-vr-16"></a>vr-16 | 945 | iea-energy-ai | 63 | value |
+| <a id="row-vr-18"></a>vr-18 | 273970 | equinix-2025 | 3 | value |
+| <a id="row-vr-19"></a>vr-19 | 273263 | equinix-2025 | 3 | value |
+| <a id="row-vr-20"></a>vr-20 | 264179 | equinix-2025 | 3 | value |
+| <a id="row-c12-01"></a>c12-01 | 300 | gsma-mnz-2026 | 5 | value |
+| <a id="row-bib-02"></a>bib-02 | 100 | equinix-2025 | 3 | mismatch |
 
 ## Open finding
 

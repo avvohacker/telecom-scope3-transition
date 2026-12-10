@@ -62,6 +62,10 @@ from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_LEDGER = os.path.join("docs", "numbers", "emission-factors.json")
 DEFAULT_PAGE = os.path.join("docs", "numbers.html")
+SUMMARY_REL = "docs/numbers/verification-summary.md"
+SUMMARY_URL = ("https://github.com/avvohacker/telecom-scope3-transition/blob/main/"
+               + SUMMARY_REL)
+SUMMARY_ANCHOR_RE = re.compile(r'<a id="row-([^"]+)"></a>')
 
 VERDICTS = ("matches", "differs", "not verifiable")
 KINDS = ("source", "arithmetic", "illustrative")
@@ -709,6 +713,17 @@ def load_record_ids(path):
     return [record.get("id") for record in data if record.get("id")]
 
 
+def verification_summary_ids(path=None):
+    """Return the stable row anchors in the published-number summary."""
+    path = path or os.path.join(ROOT, SUMMARY_REL)
+    try:
+        with open(path, "r", encoding="utf-8") as handle:
+            text = handle.read()
+    except OSError:
+        return set()
+    return set(SUMMARY_ANCHOR_RE.findall(text))
+
+
 def summarise(ledger):
     counts = collections.Counter(row.get("verdict") for row in ledger["rows"])
     kinds = collections.Counter(row.get("kind") for row in ledger["rows"])
@@ -717,10 +732,12 @@ def summarise(ledger):
     return counts, kinds, cells, pages
 
 
-def render(ledger):
+def render(ledger, summary_ids=()):
     counts, kinds, cells, pages = summarise(ledger)
     rows = ledger["rows"]
     total = len(rows)
+    summary_ids = set(summary_ids)
+    linked = False
 
     def e(text):
         return html.escape("" if text is None else str(text))
@@ -750,9 +767,16 @@ def render(ledger):
         note_html = e(row.get("note") or row.get("reason") or "")
         if row.get("chain"):
             note_html += '<br><span class="small">Chain: %s</span>' % e(row["chain"])
+        summary_link = ""
+        if row.get("id") in summary_ids:
+            linked = True
+            summary_link = (
+                '<sup class="summary-link"><a href="%s#user-content-row-%s"'
+                ' title="Summary note for row %s: card, page and evidence type">note</a></sup>'
+                % (e(SUMMARY_URL), e(row["id"]), e(row["id"])))
         table.append(
             "        <tr data-verdict=\"%s\" data-ledger-row=\"%s\">\n"
-            "          <td><code>%s</code></td>\n"
+            "          <td class=\"value-cell\"><code>%s</code>%s</td>\n"
             "          <td>%s</td>\n"
             "          <td>%s</td>\n"
             "          <td>%s<br><span class=\"small\">%s</span></td>\n"
@@ -760,9 +784,9 @@ def render(ledger):
             "          <td>%s</td>\n"
             "          <td>%s</td>\n"
             "        </tr>" % (
-                e(verdict), e(row.get("id") or ""), e(row["corpus_value"]), e(row["unit"]), source_html,
-                e(row.get("page") or ""), detail, card_html,
-                e(verdict), note_html))
+                e(verdict), e(row.get("id") or ""), e(row["corpus_value"]), summary_link,
+                e(row["unit"]), source_html, e(row.get("page") or ""), detail,
+                card_html, e(verdict), note_html))
 
     findings = [row for row in rows if row["verdict"] in ("differs", "not verifiable")]
     finding_items = []
@@ -872,7 +896,7 @@ def render(ledger):
     # of text rather than a worksheet cell, brings its own wording for the page.
     meta = ledger.get("page") or {}
     for pattern, value in (
-        (r"<title>.*?</title>", e(meta.get("title"))),
+        (r"<title>.*?</title>", "<title>%s</title>" % e(meta.get("title"))),
         (r'<p class="kicker">.*?</p>', '<p class="kicker">%s</p>' % e(meta.get("kicker"))),
         (r"<h1>.*?</h1>", "<h1>%s</h1>" % e(meta.get("heading"))),
         (r'<p class="lede">.*?</p>', '<p class="lede">%s</p>' % e(meta.get("lede"))),
@@ -901,6 +925,15 @@ def render(ledger):
                  e(ledger.get("checked_on")), context, total, counts.get("matches", 0),
                  counts.get("differs", 0), counts.get("not verifiable", 0), detail))
     page = re.sub(r"      <p>Checked on .*?</p>", stats.replace("\\", "\\\\"), page, count=1, flags=re.S)
+    if linked:
+        page = page.replace(
+            "      </div>\n    </section>\n\n    <section>\n      <h2>What does not match",
+            "      </div>\n"
+            "      <p class=\"small\">A superscript <strong>note</strong> on a published number "
+            "opens its row in the <a href=\"%s\">verification summary</a>, with the card, "
+            "page and evidence type.</p>\n"
+            "    </section>\n\n    <section>\n      <h2>What does not match" % e(SUMMARY_URL),
+            1)
     return page
 
 
@@ -1908,7 +1941,7 @@ def main(argv=None):
         print("FAIL: %d problem(s) in %s" % (len(problems), args.ledger), file=sys.stderr)
         return 1
 
-    rendered = render(ledger)
+    rendered = render(ledger, verification_summary_ids())
     counts, _, cells, pages = summarise(ledger)
     summary = ("%d rows: %d matches, %d differs, %d not verifiable; %d worksheet cells named"
                % (len(ledger["rows"]), counts.get("matches", 0), counts.get("differs", 0),
