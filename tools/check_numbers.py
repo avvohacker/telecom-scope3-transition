@@ -911,6 +911,108 @@ def render(ledger):
 # One row per chapter, so a chapter with no ledger is visible instead of
 # missing. Nothing is covered unless every quantity in the chapter is checked
 # against a source or a formula, and no row of its ledger is unsourced.
+#
+# The documents with no unit-bearing quantity are not a backlog. Each was
+# read on 2026-12-10 for an operator total for 2025 (a number attributed to
+# a named company for 2025), and none prints one
+# (docs/decisions/2026-12-10-nineteen-without-figures-operator-totals.md).
+# They are method, regulation, sector-context or reference documents, so
+# they are listed apart and are never a denominator of the coverage figure:
+# the headline counts only the documents that carry figures. The check
+# fails when a document below acquires a quantity, or when a document with
+# no figures is not listed here, so regenerating the page cannot quietly
+# move a method document into the figures group.
+METHOD_DOCUMENTS = {
+    "corpus/00-telecom-value-chain.md": (
+        "Sector context",
+        "Industry and national shares only, including 29.5 MtCO2e for France; no company's 2025 emissions total."),
+    "corpus/01-scopes-boundaries-consolidation.md": (
+        "Method (boundaries)",
+        "Definitions of Scopes 1 to 3 and consolidation approaches; no company figure."),
+    "corpus/02-scope3-categories.md": (
+        "Method (categories)",
+        "The 15 categories and their telecom relevance; no company figure."),
+    "corpus/03-data-quality-uncertainty.md": (
+        "Method (data quality)",
+        "Data-quality indicators and screening thresholds; no company total."),
+    "corpus/05-cat1-purchased-goods-services.md": (
+        "Method (Category 1)",
+        "Category share only (about 37% of Scope 3 in the GSMA 2026 analysis); no operator total."),
+    "corpus/06-cat2-capital-goods.md": (
+        "Method (Category 2)",
+        "Category share only (about 15% of operator Scope 3 in the GSMA 2026 analysis); no operator total."),
+    "corpus/08-other-upstream.md": (
+        "Method (Categories 4 to 8)",
+        "Definitions and boundary rules for transport, waste, travel, commuting and leased assets; no company figure."),
+    "corpus/09-downstream-non-use.md": (
+        "Method (Categories 9, 10, 12 to 14)",
+        "Definitions and boundary rules for downstream categories other than use; no company figure."),
+    "corpus/11-cat15-investments.md": (
+        "Method (Category 15)",
+        "Category share only (around 10% of Scope 3 where it applied, GSMA 2026); no operator total."),
+    "corpus/14-circular-economy.md": (
+        "Method and practice (circular economy)",
+        "One attributed 2025 count in devices, not emissions (Deutsche Telekom refurbished devices), and global avoided-emission ranges that are not operator-specific; no operator total."),
+    "corpus/15-supplier-engagement.md": (
+        "Method (supplier engagement)",
+        "Category 1 and 2 shares only (about 37% and 15%, GSMA 2026); no operator total."),
+    "corpus/16-target-setting-sbti.md": (
+        "Method and rule set (SBTi)",
+        "Target-setting rules and thresholds; no company's emissions total."),
+    "corpus/17-transition-plan-frameworks.md": (
+        "Method (plan frameworks)",
+        "Disclosure frameworks (TPT, IFRS S2, GHG Protocol, ISO 14064-1); no company figure."),
+    "corpus/18-transition-plan-components.md": (
+        "Method (plan components)",
+        "Levers, capital expenditure and governance; quantities are stated in words, with no operator total."),
+    "corpus/19-measurement-workflow.md": (
+        "Method (workflow)",
+        "The annual measurement cycle and its controls; no company total."),
+    "corpus/21-enablement-avoided-emissions.md": (
+        "Method (avoided emissions, outside the inventory)",
+        "Outside Scopes 1, 2 and 3 by definition, because avoided emissions are not deducted from them; no operator total."),
+    "corpus/22-csrd-esrs-2026.md": (
+        "Regulation (CSRD/ESRS 2026)",
+        "Disclosure rules and thresholds; no company emissions total."),
+    "corpus/23-esrs-e1-1-transition-plan.md": (
+        "Regulation (ESRS E1-1)",
+        "Transition-plan disclosure requirements; no company figure."),
+    "corpus/reference/glossary.md": (
+        "Reference (glossary)",
+        "Definitions of terms; no company figure."),
+}
+
+
+def method_document_problems(rows, method_documents=None):
+    """Return problems with the method list, given coverage rows. Pure.
+
+    A method document must still carry no quantity the scanner counts, and
+    every document with no figures must be on the list. Either breach means
+    the page would count a method document as a document with figures, or
+    hide a document with no figures in the wrong list.
+    """
+    if method_documents is None:
+        method_documents = METHOD_DOCUMENTS
+    problems = []
+    by_chapter = {row["chapter"]: row for row in rows}
+    for chapter in sorted(method_documents):
+        row = by_chapter.get(chapter)
+        if row is None:
+            problems.append(
+                "%s is listed as a method document but is not in the corpus" % chapter)
+        elif row["quantities"] or row["verdict"] != "no figures":
+            problems.append(
+                "%s is listed as a method document but now carries %d unit-bearing "
+                "quantities (verdict %s); read it for an operator total, check it "
+                "in a ledger, and remove it from the method list"
+                % (chapter, row["quantities"], row["verdict"]))
+    for row in rows:
+        if row["verdict"] == "no figures" and row["chapter"] not in method_documents:
+            problems.append(
+                "%s has no figures but is not in the method list; read it for an "
+                "operator total and list it as a method document with its reason"
+                % row["chapter"])
+    return problems
 
 def coverage_table(entries):
     """Return one summary row per chapter.
@@ -999,9 +1101,16 @@ def coverage_table(entries):
     return out
 
 
-def render_coverage(rows):
+def render_coverage(rows, method_documents=None):
+    if method_documents is None:
+        method_documents = METHOD_DOCUMENTS
     counts = collections.Counter(row["verdict"] for row in rows)
     with_ledger = sum(1 for row in rows if row["ledger"])
+    # The headline denominator is the documents that carry figures. A method
+    # document cannot print an operator total, so counting it here would make
+    # the coverage figure say a backlog exists where by nature there is none.
+    with_figures = [row for row in rows if row["verdict"] != "no figures"]
+    method_rows = [row for row in rows if row["verdict"] == "no figures"]
     quantities = sum(row["quantities"] for row in rows)
     verified = sum(row["verified"] for row in rows)
     unverifiable = sum(row["unverifiable"] for row in rows)
@@ -1010,14 +1119,15 @@ def render_coverage(rows):
     def e(text):
         return html.escape("" if text is None else str(text))
 
-    table = []
-    for row in rows:
+    def name_of(row):
         if row["page"]:
             # The page sits in docs/ beside the ledgers' pages, so the link is a
             # file name and not a path from the repository root.
-            name = '<a href="%s"><code>%s</code></a>' % (e(os.path.basename(row["page"])), e(row["chapter"]))
-        else:
-            name = "<code>%s</code>" % e(row["chapter"])
+            return '<a href="%s"><code>%s</code></a>' % (e(os.path.basename(row["page"])), e(row["chapter"]))
+        return "<code>%s</code>" % e(row["chapter"])
+
+    table = []
+    for row in with_figures:
         table.append(
             "        <tr data-verdict=\"%s\">\n"
             "          <td>%s</td>\n"
@@ -1028,10 +1138,21 @@ def render_coverage(rows):
             "          <td>%s</td>\n"
             "          <td>%s</td>\n"
             "        </tr>" % (
-                e(row["verdict"]), name, row["quantities"], row["verified"],
+                e(row["verdict"]), name_of(row), row["quantities"], row["verified"],
                 str(row["unverifiable"]) if row["ledger"] else "&mdash;",
                 str(row["invented"]) if row["ledger"] else "&mdash;",
                 e(row.get("reason")) if row.get("reason") else "&mdash;", e(row["verdict"])))
+    method_table = []
+    for row in method_rows:
+        kind, reason = method_documents.get(row["chapter"], ("Method or context", "No operator total for 2025 was found in the text (read 2026-12-10)."))
+        method_table.append(
+            "        <tr data-verdict=\"no figures\">\n"
+            "          <td>%s</td>\n"
+            "          <td>%s</td>\n"
+            "          <td>No</td>\n"
+            "          <td>%s</td>\n"
+            "        </tr>" % (
+                name_of(row), e(kind), e(reason)))
 
     return (
         "<!doctype html>\n"
@@ -1040,7 +1161,7 @@ def render_coverage(rows):
         "  <meta charset=\"utf-8\">\n"
         "  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n"
         "  <title>Number coverage · Scope 3 in Telecommunications</title>\n"
-        "  <meta name=\"description\" content=\"One row per corpus chapter: how many unit-bearing quantities it holds, how many are checked against a source, and how many no source settles.\">\n"
+        "  <meta name=\"description\" content=\"One row per document with figures: how many it holds, how many are checked against a source, and how many no source settles. Method and context documents are listed apart.\">\n"
         "  <link rel=\"canonical\" href=\"https://avvohacker.github.io/telecom-scope3-transition/numbers-coverage.html\">\n"
         "  <meta property=\"og:type\" content=\"website\">\n"
         "  <meta property=\"og:title\" content=\"Number coverage\">\n"
@@ -1067,16 +1188,17 @@ def render_coverage(rows):
         "  <main>\n"
         "    <p class=\"kicker\">Numbers · Coverage</p>\n"
         "    <h1>Number coverage, chapter by chapter</h1>\n"
-        "    <p class=\"lede\">Every document of the corpus has a row here, chapters and reference documents alike. It gives the number of unit-bearing quantities the scanner finds, how many of them are checked against a source or a formula, how many no source settles, and the verdict for the chapter. A chapter with no ledger shows the verdict <code>none</code>, and a document with no unit-bearing quantity shows <code>no figures</code>: both are visible, not absent.</p>\n"
+        "    <p class=\"lede\">The documents that carry figures have a row in the first table: the number of unit-bearing quantities the scanner finds, how many of them are checked against a source or a formula, how many no source settles, and the verdict for the document. A document with no ledger shows the verdict <code>none</code>. The method and context documents, which contain no unit-bearing quantity and print no operator total for 2025, are listed apart in the second table with the reason for each.</p>\n"
         "\n"
         "    <section>\n"
         "      <h2>Result</h2>\n"
-        "      <p>%d documents, %d with a ledger: %d covered, %d partial, %d with no ledger, %d with no unit-bearing quantity. Across the corpus the scanner finds %d unit-bearing quantities, %d of them checked, %d with no source that settles them, and %d that stand on an example of our own and on nothing else.</p>\n"
+        "      <p><strong>%d covered out of %d with figures</strong> (%d partial, %d with no ledger), and %d documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds %d unit-bearing quantities, %d of them checked, %d with no source that settles them, and %d that stand on an example of our own and on nothing else.</p>\n"
         "      <p class=\"small\">An invented figure that has a published cell beside it is listed, with the example result a substitution would change, in <a href=\"substitutions.html\">substitutions.html</a>; that page changes no verdict. A chapter is <code>covered</code> only when every quantity in it is checked and its ledger holds no unsourced row. An invented figure keeps a chapter at <code>partial</code> even when every other number matches, because an example is not evidence. The reason column says what keeps a document short: <code>invented factors</code> is a worked example of our own, <code>unread source</code> is a document no one could open, <code>no row</code> is a figure the ledger has not reached, and <code>mixed</code> is more than one of the three.</p>\n"
         "    </section>\n"
         "\n"
         "    <section>\n"
-        "      <h2>Documents</h2>\n"
+        "      <h2>Documents with figures</h2>\n"
+        "      <p class=\"small\">These %d documents carry unit-bearing quantities, so a ledger can check them. %d are covered and %d are partial.</p>\n"
         "      <div class=\"table-scroll\">\n"
         "        <table class=\"company-table\" id=\"coverage-table\">\n"
         "          <thead>\n"
@@ -1098,9 +1220,29 @@ def render_coverage(rows):
         "    </section>\n"
         "\n"
         "    <section>\n"
+        "      <h2>Method and context documents (no figures)</h2>\n"
+        "      <p class=\"small\">These %d documents carry no unit-bearing quantity and print no operator total for 2025, so no ledger can check them and they are not part of the coverage figure above. Each was read on 2026-12-10 for an operator total; the reading is recorded in <code>docs/decisions/2026-12-10-nineteen-without-figures-operator-totals.md</code>.</p>\n"
+        "      <div class=\"table-scroll\">\n"
+        "        <table class=\"company-table\" id=\"method-table\">\n"
+        "          <thead>\n"
+        "            <tr>\n"
+        "              <th scope=\"col\">Document</th>\n"
+        "              <th scope=\"col\">Type</th>\n"
+        "              <th scope=\"col\">Operator total for 2025?</th>\n"
+        "              <th scope=\"col\">Why it has no figures</th>\n"
+        "            </tr>\n"
+        "          </thead>\n"
+        "          <tbody>\n"
+        "%s\n"
+        "          </tbody>\n"
+        "        </table>\n"
+        "      </div>\n"
+        "    </section>\n"
+        "\n"
+        "    <section>\n"
         "      <h2>How the table is built</h2>\n"
-        "      <p>The table is generated by <code>tools/check_numbers.py --coverage</code> from the corpus and from the ledgers listed in <code>docs/numbers/ledgers.json</code>. The quantity count comes from the same scanner the check uses, so the numbers here and the numbers the check counts cannot drift. <code>--check</code> fails when the committed page and the ledgers disagree, and a chapter without a ledger is shown at once instead of staying invisible.</p>\n"
-        "      <p class=\"small\">A document with no unit-bearing quantity has nothing to check; it shows zero and the verdict <code>no figures</code>. A document with figures and no ledger shows the verdict <code>none</code>.</p>\n"
+        "      <p>The tables are generated by <code>tools/check_numbers.py --coverage</code> from the corpus and from the ledgers listed in <code>docs/numbers/ledgers.json</code>. The quantity count comes from the same scanner the check uses, so the numbers here and the numbers the check counts cannot drift. <code>--check</code> fails when the committed page and the ledgers disagree, when a method document acquires a unit-bearing quantity, or when a document with no figures is not listed as a method document, and a document with figures and no ledger is shown at once instead of staying invisible.</p>\n"
+        "      <p class=\"small\">A document with figures and no ledger shows the verdict <code>none</code>. A method document has nothing to check; the second table holds it apart so it cannot be read as a document still waiting for a ledger.</p>\n"
         "    </section>\n"
         "\n"
         "    <footer>\n"
@@ -1111,9 +1253,11 @@ def render_coverage(rows):
         "</body>\n"
         "</html>\n"
     ) % (
-        len(rows), with_ledger, counts.get("covered", 0), counts.get("partial", 0),
+        counts.get("covered", 0), len(with_figures), counts.get("partial", 0),
         counts.get("none", 0), counts.get("no figures", 0), quantities, verified,
-        unverifiable, invented_quantities, "\n".join(table))
+        unverifiable, invented_quantities, len(with_figures),
+        counts.get("covered", 0), counts.get("partial", 0), "\n".join(table),
+        counts.get("no figures", 0), "\n".join(method_table))
 
 
 # --------------------------------------------------------------------------
@@ -1652,10 +1796,17 @@ def run_coverage(args):
         return 1
 
     rows = coverage_table(entries)
+    problems = method_document_problems(rows)
+    if problems:
+        for problem in problems:
+            print("FAIL: " + problem, file=sys.stderr)
+        return 1
     rendered = render_coverage(rows)
     counts = collections.Counter(row["verdict"] for row in rows)
-    summary = "%d documents: %d covered, %d partial, %d with no ledger, %d with no figures" % (
-        len(rows), counts.get("covered", 0), counts.get("partial", 0),
+    with_figures = sum(1 for row in rows if row["verdict"] != "no figures")
+    summary = "%d covered out of %d with figures (%d partial, %d with no ledger); " \
+              "%d method or context documents with no figures" % (
+        counts.get("covered", 0), with_figures, counts.get("partial", 0),
         counts.get("none", 0), counts.get("no figures", 0))
 
     path = os.path.join(args.root, args.coverage)

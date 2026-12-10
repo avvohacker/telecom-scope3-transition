@@ -428,6 +428,64 @@ class CoverageTest(unittest.TestCase):
                              "%s holds a scanner quantity; read it for an "
                              "operator total and add a ledger row, or remove it" % chapter)
 
+    def test_the_method_list_names_exactly_the_no_figures_chapters(self):
+        self.assertEqual(set(check_numbers.METHOD_DOCUMENTS),
+                         set(self.NO_FIGURE_CHAPTERS),
+                         "the method list in tools/check_numbers.py and the "
+                         "no-figures chapters here must name the same documents")
+
+    def test_a_method_document_with_a_quantity_is_flagged(self):
+        entries = [{"chapter": "corpus/01-scopes-boundaries-consolidation.md",
+                    "text": "1,200 kWh here", "ledger": None}]
+        problems = check_numbers.method_document_problems(
+            check_numbers.coverage_table(entries))
+        self.assertTrue(
+            any("corpus/01-scopes-boundaries-consolidation.md" in problem
+                and "method document" in problem for problem in problems),
+            "a method document that gains a quantity must fail: %r" % problems)
+
+    def test_an_unlisted_no_figures_document_is_flagged(self):
+        entries = [{"chapter": "corpus/99-a-new-method-document.md",
+                    "text": "No figure with a unit appears here.", "ledger": None}]
+        problems = check_numbers.method_document_problems(
+            check_numbers.coverage_table(entries))
+        self.assertTrue(
+            any("corpus/99-a-new-method-document.md" in problem
+                and "not in the method list" in problem for problem in problems),
+            "a document with no figures must join the method list: %r" % problems)
+
+    def test_the_headline_counts_only_documents_with_figures(self):
+        entries = [
+            {"chapter": "corpus/04-emission-factors.md", "text": "1,200 kWh here",
+             "ledger": {"rows": [self.item("1200")]},
+             "ledger_path": "docs/numbers/x.json", "page": None},
+            {"chapter": "corpus/01-scopes-boundaries-consolidation.md",
+             "text": "No figure with a unit appears here.", "ledger": None},
+        ]
+        rendered = check_numbers.render_coverage(check_numbers.coverage_table(entries))
+        self.assertIn("<strong>1 covered out of 1 with figures</strong>", rendered)
+        figures, _, method = rendered.partition('id="method-table"')
+        self.assertNotIn("corpus/01-scopes-boundaries-consolidation.md", figures,
+                         "a method document must not appear in the figures table")
+        self.assertIn("corpus/01-scopes-boundaries-consolidation.md", method)
+        self.assertIn("Definitions of Scopes 1 to 3", method)
+
+    def test_the_committed_page_separates_figures_from_method_documents(self):
+        with open("docs/numbers-coverage.html", encoding="utf-8") as handle:
+            page = handle.read()
+        self.assertIn("<strong>6 covered out of 10 with figures</strong>", page)
+        figures, _, method = page.partition('id="method-table"')
+        self.assertEqual(figures.count("<tr data-verdict="), 10,
+                         "the figures table must hold the 10 documents with figures")
+        self.assertEqual(method.count("<tr data-verdict="), 19,
+                         "the method table must hold the 19 documents with no figures")
+        for chapter in self.NO_FIGURE_CHAPTERS:
+            self.assertNotIn(chapter, figures,
+                             "%s is a method document and must not be counted "
+                             "among the documents with figures" % chapter)
+            self.assertIn(chapter, method,
+                          "%s must be listed among the method documents" % chapter)
+
 
 class SubstitutionTest(unittest.TestCase):
     """A substitution row pairs a sourced figure with its published value."""

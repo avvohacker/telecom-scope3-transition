@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Number coverage · Scope 3 in Telecommunications</title>
-  <meta name="description" content="One row per corpus chapter: how many unit-bearing quantities it holds, how many are checked against a source, and how many no source settles.">
+  <meta name="description" content="One row per document with figures: how many it holds, how many are checked against a source, and how many no source settles. Method and context documents are listed apart.">
   <link rel="canonical" href="https://avvohacker.github.io/telecom-scope3-transition/numbers-coverage.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Number coverage">
@@ -31,16 +31,17 @@
   <main>
     <p class="kicker">Numbers · Coverage</p>
     <h1>Number coverage, chapter by chapter</h1>
-    <p class="lede">Every document of the corpus has a row here, chapters and reference documents alike. It gives the number of unit-bearing quantities the scanner finds, how many of them are checked against a source or a formula, how many no source settles, and the verdict for the chapter. A chapter with no ledger shows the verdict <code>none</code>, and a document with no unit-bearing quantity shows <code>no figures</code>: both are visible, not absent.</p>
+    <p class="lede">The documents that carry figures have a row in the first table: the number of unit-bearing quantities the scanner finds, how many of them are checked against a source or a formula, how many no source settles, and the verdict for the document. A document with no ledger shows the verdict <code>none</code>. The method and context documents, which contain no unit-bearing quantity and print no operator total for 2025, are listed apart in the second table with the reason for each.</p>
 
     <section>
       <h2>Result</h2>
-      <p>29 documents, 17 with a ledger: 6 covered, 4 partial, 0 with no ledger, 19 with no unit-bearing quantity. Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.</p>
+      <p><strong>6 covered out of 10 with figures</strong> (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.</p>
       <p class="small">An invented figure that has a published cell beside it is listed, with the example result a substitution would change, in <a href="substitutions.html">substitutions.html</a>; that page changes no verdict. A chapter is <code>covered</code> only when every quantity in it is checked and its ledger holds no unsourced row. An invented figure keeps a chapter at <code>partial</code> even when every other number matches, because an example is not evidence. The reason column says what keeps a document short: <code>invented factors</code> is a worked example of our own, <code>unread source</code> is a document no one could open, <code>no row</code> is a figure the ledger has not reached, and <code>mixed</code> is more than one of the three.</p>
     </section>
 
     <section>
-      <h2>Documents</h2>
+      <h2>Documents with figures</h2>
+      <p class="small">These 10 documents carry unit-bearing quantities, so a ledger can check them. 6 are covered and 4 are partial.</p>
       <div class="table-scroll">
         <table class="company-table" id="coverage-table">
           <thead>
@@ -55,42 +56,6 @@
             </tr>
           </thead>
           <tbody>
-        <tr data-verdict="no figures">
-          <td><code>corpus/00-telecom-value-chain.md</code></td>
-          <td>0</td>
-          <td>0</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>no figures</td>
-        </tr>
-        <tr data-verdict="no figures">
-          <td><code>corpus/01-scopes-boundaries-consolidation.md</code></td>
-          <td>0</td>
-          <td>0</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>no figures</td>
-        </tr>
-        <tr data-verdict="no figures">
-          <td><code>corpus/02-scope3-categories.md</code></td>
-          <td>0</td>
-          <td>0</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>no figures</td>
-        </tr>
-        <tr data-verdict="no figures">
-          <td><code>corpus/03-data-quality-uncertainty.md</code></td>
-          <td>0</td>
-          <td>0</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>no figures</td>
-        </tr>
         <tr data-verdict="covered">
           <td><a href="numbers.html"><code>corpus/04-emission-factors.md</code></a></td>
           <td>11</td>
@@ -99,24 +64,6 @@
           <td>0</td>
           <td>&mdash;</td>
           <td>covered</td>
-        </tr>
-        <tr data-verdict="no figures">
-          <td><a href="numbers-cat1.html"><code>corpus/05-cat1-purchased-goods-services.md</code></a></td>
-          <td>0</td>
-          <td>0</td>
-          <td>0</td>
-          <td>0</td>
-          <td>&mdash;</td>
-          <td>no figures</td>
-        </tr>
-        <tr data-verdict="no figures">
-          <td><a href="numbers-cat2.html"><code>corpus/06-cat2-capital-goods.md</code></a></td>
-          <td>0</td>
-          <td>0</td>
-          <td>0</td>
-          <td>0</td>
-          <td>&mdash;</td>
-          <td>no figures</td>
         </tr>
         <tr data-verdict="covered">
           <td><a href="numbers-cat3.html"><code>corpus/07-cat3-fuel-energy-related.md</code></a></td>
@@ -127,24 +74,6 @@
           <td>&mdash;</td>
           <td>covered</td>
         </tr>
-        <tr data-verdict="no figures">
-          <td><code>corpus/08-other-upstream.md</code></td>
-          <td>0</td>
-          <td>0</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>no figures</td>
-        </tr>
-        <tr data-verdict="no figures">
-          <td><a href="numbers-dn09.html"><code>corpus/09-downstream-non-use.md</code></a></td>
-          <td>0</td>
-          <td>0</td>
-          <td>0</td>
-          <td>0</td>
-          <td>&mdash;</td>
-          <td>no figures</td>
-        </tr>
         <tr data-verdict="covered">
           <td><a href="numbers-cat11.html"><code>corpus/10-cat11-use-of-sold-products.md</code></a></td>
           <td>1</td>
@@ -153,15 +82,6 @@
           <td>0</td>
           <td>&mdash;</td>
           <td>covered</td>
-        </tr>
-        <tr data-verdict="no figures">
-          <td><a href="numbers-in11.html"><code>corpus/11-cat15-investments.md</code></a></td>
-          <td>0</td>
-          <td>0</td>
-          <td>0</td>
-          <td>0</td>
-          <td>&mdash;</td>
-          <td>no figures</td>
         </tr>
         <tr data-verdict="partial">
           <td><a href="numbers-net12.html"><code>corpus/12-network-energy-efficiency.md</code></a></td>
@@ -181,60 +101,6 @@
           <td>&mdash;</td>
           <td>covered</td>
         </tr>
-        <tr data-verdict="no figures">
-          <td><code>corpus/14-circular-economy.md</code></td>
-          <td>0</td>
-          <td>0</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>no figures</td>
-        </tr>
-        <tr data-verdict="no figures">
-          <td><code>corpus/15-supplier-engagement.md</code></td>
-          <td>0</td>
-          <td>0</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>no figures</td>
-        </tr>
-        <tr data-verdict="no figures">
-          <td><code>corpus/16-target-setting-sbti.md</code></td>
-          <td>0</td>
-          <td>0</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>no figures</td>
-        </tr>
-        <tr data-verdict="no figures">
-          <td><code>corpus/17-transition-plan-frameworks.md</code></td>
-          <td>0</td>
-          <td>0</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>no figures</td>
-        </tr>
-        <tr data-verdict="no figures">
-          <td><code>corpus/18-transition-plan-components.md</code></td>
-          <td>0</td>
-          <td>0</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>no figures</td>
-        </tr>
-        <tr data-verdict="no figures">
-          <td><code>corpus/19-measurement-workflow.md</code></td>
-          <td>0</td>
-          <td>0</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>no figures</td>
-        </tr>
         <tr data-verdict="covered">
           <td><a href="numbers-recipes.html"><code>corpus/20-calculation-recipes.md</code></a></td>
           <td>9</td>
@@ -243,33 +109,6 @@
           <td>0</td>
           <td>&mdash;</td>
           <td>covered</td>
-        </tr>
-        <tr data-verdict="no figures">
-          <td><a href="numbers-en21.html"><code>corpus/21-enablement-avoided-emissions.md</code></a></td>
-          <td>0</td>
-          <td>0</td>
-          <td>0</td>
-          <td>0</td>
-          <td>&mdash;</td>
-          <td>no figures</td>
-        </tr>
-        <tr data-verdict="no figures">
-          <td><a href="numbers-es22.html"><code>corpus/22-csrd-esrs-2026.md</code></a></td>
-          <td>0</td>
-          <td>0</td>
-          <td>0</td>
-          <td>0</td>
-          <td>&mdash;</td>
-          <td>no figures</td>
-        </tr>
-        <tr data-verdict="no figures">
-          <td><a href="numbers-e1-1.html"><code>corpus/23-esrs-e1-1-transition-plan.md</code></a></td>
-          <td>0</td>
-          <td>0</td>
-          <td>0</td>
-          <td>0</td>
-          <td>&mdash;</td>
-          <td>no figures</td>
         </tr>
         <tr data-verdict="covered">
           <td><a href="numbers-data-centres.html"><code>corpus/24-data-centres-ai-demand.md</code></a></td>
@@ -298,15 +137,6 @@
           <td>unread source</td>
           <td>partial</td>
         </tr>
-        <tr data-verdict="no figures">
-          <td><code>corpus/reference/glossary.md</code></td>
-          <td>0</td>
-          <td>0</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>&mdash;</td>
-          <td>no figures</td>
-        </tr>
         <tr data-verdict="partial">
           <td><a href="numbers-verification.html"><code>corpus/reference/verification.md</code></a></td>
           <td>23</td>
@@ -322,9 +152,142 @@
     </section>
 
     <section>
+      <h2>Method and context documents (no figures)</h2>
+      <p class="small">These 19 documents carry no unit-bearing quantity and print no operator total for 2025, so no ledger can check them and they are not part of the coverage figure above. Each was read on 2026-12-10 for an operator total; the reading is recorded in <code>docs/decisions/2026-12-10-nineteen-without-figures-operator-totals.md</code>.</p>
+      <div class="table-scroll">
+        <table class="company-table" id="method-table">
+          <thead>
+            <tr>
+              <th scope="col">Document</th>
+              <th scope="col">Type</th>
+              <th scope="col">Operator total for 2025?</th>
+              <th scope="col">Why it has no figures</th>
+            </tr>
+          </thead>
+          <tbody>
+        <tr data-verdict="no figures">
+          <td><code>corpus/00-telecom-value-chain.md</code></td>
+          <td>Sector context</td>
+          <td>No</td>
+          <td>Industry and national shares only, including 29.5 MtCO2e for France; no company&#x27;s 2025 emissions total.</td>
+        </tr>
+        <tr data-verdict="no figures">
+          <td><code>corpus/01-scopes-boundaries-consolidation.md</code></td>
+          <td>Method (boundaries)</td>
+          <td>No</td>
+          <td>Definitions of Scopes 1 to 3 and consolidation approaches; no company figure.</td>
+        </tr>
+        <tr data-verdict="no figures">
+          <td><code>corpus/02-scope3-categories.md</code></td>
+          <td>Method (categories)</td>
+          <td>No</td>
+          <td>The 15 categories and their telecom relevance; no company figure.</td>
+        </tr>
+        <tr data-verdict="no figures">
+          <td><code>corpus/03-data-quality-uncertainty.md</code></td>
+          <td>Method (data quality)</td>
+          <td>No</td>
+          <td>Data-quality indicators and screening thresholds; no company total.</td>
+        </tr>
+        <tr data-verdict="no figures">
+          <td><a href="numbers-cat1.html"><code>corpus/05-cat1-purchased-goods-services.md</code></a></td>
+          <td>Method (Category 1)</td>
+          <td>No</td>
+          <td>Category share only (about 37% of Scope 3 in the GSMA 2026 analysis); no operator total.</td>
+        </tr>
+        <tr data-verdict="no figures">
+          <td><a href="numbers-cat2.html"><code>corpus/06-cat2-capital-goods.md</code></a></td>
+          <td>Method (Category 2)</td>
+          <td>No</td>
+          <td>Category share only (about 15% of operator Scope 3 in the GSMA 2026 analysis); no operator total.</td>
+        </tr>
+        <tr data-verdict="no figures">
+          <td><code>corpus/08-other-upstream.md</code></td>
+          <td>Method (Categories 4 to 8)</td>
+          <td>No</td>
+          <td>Definitions and boundary rules for transport, waste, travel, commuting and leased assets; no company figure.</td>
+        </tr>
+        <tr data-verdict="no figures">
+          <td><a href="numbers-dn09.html"><code>corpus/09-downstream-non-use.md</code></a></td>
+          <td>Method (Categories 9, 10, 12 to 14)</td>
+          <td>No</td>
+          <td>Definitions and boundary rules for downstream categories other than use; no company figure.</td>
+        </tr>
+        <tr data-verdict="no figures">
+          <td><a href="numbers-in11.html"><code>corpus/11-cat15-investments.md</code></a></td>
+          <td>Method (Category 15)</td>
+          <td>No</td>
+          <td>Category share only (around 10% of Scope 3 where it applied, GSMA 2026); no operator total.</td>
+        </tr>
+        <tr data-verdict="no figures">
+          <td><code>corpus/14-circular-economy.md</code></td>
+          <td>Method and practice (circular economy)</td>
+          <td>No</td>
+          <td>One attributed 2025 count in devices, not emissions (Deutsche Telekom refurbished devices), and global avoided-emission ranges that are not operator-specific; no operator total.</td>
+        </tr>
+        <tr data-verdict="no figures">
+          <td><code>corpus/15-supplier-engagement.md</code></td>
+          <td>Method (supplier engagement)</td>
+          <td>No</td>
+          <td>Category 1 and 2 shares only (about 37% and 15%, GSMA 2026); no operator total.</td>
+        </tr>
+        <tr data-verdict="no figures">
+          <td><code>corpus/16-target-setting-sbti.md</code></td>
+          <td>Method and rule set (SBTi)</td>
+          <td>No</td>
+          <td>Target-setting rules and thresholds; no company&#x27;s emissions total.</td>
+        </tr>
+        <tr data-verdict="no figures">
+          <td><code>corpus/17-transition-plan-frameworks.md</code></td>
+          <td>Method (plan frameworks)</td>
+          <td>No</td>
+          <td>Disclosure frameworks (TPT, IFRS S2, GHG Protocol, ISO 14064-1); no company figure.</td>
+        </tr>
+        <tr data-verdict="no figures">
+          <td><code>corpus/18-transition-plan-components.md</code></td>
+          <td>Method (plan components)</td>
+          <td>No</td>
+          <td>Levers, capital expenditure and governance; quantities are stated in words, with no operator total.</td>
+        </tr>
+        <tr data-verdict="no figures">
+          <td><code>corpus/19-measurement-workflow.md</code></td>
+          <td>Method (workflow)</td>
+          <td>No</td>
+          <td>The annual measurement cycle and its controls; no company total.</td>
+        </tr>
+        <tr data-verdict="no figures">
+          <td><a href="numbers-en21.html"><code>corpus/21-enablement-avoided-emissions.md</code></a></td>
+          <td>Method (avoided emissions, outside the inventory)</td>
+          <td>No</td>
+          <td>Outside Scopes 1, 2 and 3 by definition, because avoided emissions are not deducted from them; no operator total.</td>
+        </tr>
+        <tr data-verdict="no figures">
+          <td><a href="numbers-es22.html"><code>corpus/22-csrd-esrs-2026.md</code></a></td>
+          <td>Regulation (CSRD/ESRS 2026)</td>
+          <td>No</td>
+          <td>Disclosure rules and thresholds; no company emissions total.</td>
+        </tr>
+        <tr data-verdict="no figures">
+          <td><a href="numbers-e1-1.html"><code>corpus/23-esrs-e1-1-transition-plan.md</code></a></td>
+          <td>Regulation (ESRS E1-1)</td>
+          <td>No</td>
+          <td>Transition-plan disclosure requirements; no company figure.</td>
+        </tr>
+        <tr data-verdict="no figures">
+          <td><code>corpus/reference/glossary.md</code></td>
+          <td>Reference (glossary)</td>
+          <td>No</td>
+          <td>Definitions of terms; no company figure.</td>
+        </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
       <h2>How the table is built</h2>
-      <p>The table is generated by <code>tools/check_numbers.py --coverage</code> from the corpus and from the ledgers listed in <code>docs/numbers/ledgers.json</code>. The quantity count comes from the same scanner the check uses, so the numbers here and the numbers the check counts cannot drift. <code>--check</code> fails when the committed page and the ledgers disagree, and a chapter without a ledger is shown at once instead of staying invisible.</p>
-      <p class="small">A document with no unit-bearing quantity has nothing to check; it shows zero and the verdict <code>no figures</code>. A document with figures and no ledger shows the verdict <code>none</code>.</p>
+      <p>The tables are generated by <code>tools/check_numbers.py --coverage</code> from the corpus and from the ledgers listed in <code>docs/numbers/ledgers.json</code>. The quantity count comes from the same scanner the check uses, so the numbers here and the numbers the check counts cannot drift. <code>--check</code> fails when the committed page and the ledgers disagree, when a method document acquires a unit-bearing quantity, or when a document with no figures is not listed as a method document, and a document with figures and no ledger is shown at once instead of staying invisible.</p>
+      <p class="small">A document with figures and no ledger shows the verdict <code>none</code>. A method document has nothing to check; the second table holds it apart so it cannot be read as a document still waiting for a ledger.</p>
     </section>
 
     <footer>
