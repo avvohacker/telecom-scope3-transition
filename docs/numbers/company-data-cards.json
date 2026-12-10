@@ -19,7 +19,7 @@
       "company": "Deutsche Telekom",
       "year": "2024",
       "document": "Deutsche Telekom - Annual Report 2024",
-      "page": "Deutsche Telekom - Annual Report 2024, p. 135",
+      "page": "Deutsche Telekom - Annual Report 2024, p. 135, gross Scopes 1, 2, 3 table, Scope 3 (total) row, 2024 column",
       "row_label": "Deutsche Telekom - Total Scope 3, 2024 column, first published",
       "kind": "source",
       "origin": "autonomous",
@@ -27,15 +27,20 @@
       "corpus_value": "10141734",
       "unit": "tCO2e",
       "card": "dt-ar-2024",
-      "verdict": "not verifiable",
-      "reason": "Deutsche Telekom's Annual Reports 2024 and 2025 are not on disk in this pass (2026-12-09); only its climate transition plan and CDP response are held, so this page was not read."
+      "via": "page",
+      "evidence": "dt-135",
+      "pdf_page": 135,
+      "page_line": 31,
+      "quoted_line": "t CO2e emissions Scope 3 (total)",
+      "source_value": "10141734",
+      "verdict": "matches"
     },
     {
       "id": "dt-02",
       "company": "Deutsche Telekom",
       "year": "2024",
       "document": "Deutsche Telekom - Annual Report 2025",
-      "page": "Deutsche Telekom - Annual Report 2025, p. 133",
+      "page": "Deutsche Telekom - Annual Report 2025, p. 133, gross Scopes 1, 2, 3 table, Scope 3 (total) row, 2024 column",
       "row_label": "Deutsche Telekom - Scope 3, 2024 column, restated in the 2025 report",
       "kind": "source",
       "origin": "autonomous",
@@ -43,8 +48,13 @@
       "corpus_value": "9733536",
       "unit": "tCO2e",
       "card": "dt-ar-2025",
-      "verdict": "not verifiable",
-      "reason": "Deutsche Telekom's Annual Reports 2024 and 2025 are not on disk in this pass (2026-12-09); only its climate transition plan and CDP response are held, so this page was not read."
+      "via": "page",
+      "evidence": "dt-133",
+      "pdf_page": 133,
+      "page_line": 20,
+      "quoted_line": "t CO2e emissions, Scope 3 (total)",
+      "source_value": "9733536",
+      "verdict": "matches"
     },
     {
       "id": "dt-03",
@@ -59,11 +69,11 @@
       "corpus_value": "3979565",
       "unit": "tCO2e",
       "card": "telekom-climate-transition-plan-2025",
-      "verdict": "matches",
       "evidence": "dtcr-5",
       "pdf_page": 5,
       "quoted_line": "3,979,565",
       "source_value": "3979565",
+      "verdict": "matches",
       "note": "Read in the CR Report held in the repository, which prints the same location-based Scope 2 column, rather than in the annual report page the card cites: the reading recorded here is the one in the file on disk."
     },
     {
@@ -79,11 +89,11 @@
       "corpus_value": "4002218",
       "unit": "tCO2e",
       "card": "telekom-cdp-climate-response-2025",
-      "verdict": "matches",
       "evidence": "dt-438",
       "pdf_page": 438,
       "quoted_line": "4002218 ",
       "source_value": "4002218",
+      "verdict": "matches",
       "note": "Read in the CDP response of the same reporting year, held in the repository, rather than in the annual report page the card cites: both print the Scope 2 location-based value for 2024, and this reading is the one recorded here."
     },
     {
@@ -99,11 +109,11 @@
       "corpus_value": "3736800",
       "unit": "tCO2e",
       "card": "telekom-climate-transition-plan-2025",
-      "verdict": "matches",
       "evidence": "dtcr-5",
       "pdf_page": 5,
       "quoted_line": "3,736,800",
       "source_value": "3736800",
+      "verdict": "matches",
       "note": "Read in the CR Report held in the repository, which prints the same location-based Scope 2 column, rather than in the annual report page the card cites: the reading recorded here is the one in the file on disk."
     },
     {
@@ -119,12 +129,12 @@
       "corpus_value": "6.61",
       "unit": "MtCO2e",
       "card": "vodafone-cdp-climate-response-2025",
-      "verdict": "matches",
       "evidence": "vod-137",
       "pdf_page": 137,
+      "page_line": 23,
       "quoted_line": "(Scope 3) emissions, which we estimate to be 6.61 million tCO2e in FY25 (continuing operations)",
       "source_value": "6.61",
-      "page_line": 23,
+      "verdict": "matches",
       "note": "Read in the Vodafone CDP response held in the repository, which prints the same FY25 Scope 3 figure (6.61 million tCO2e, continuing operations) that the annual report three-year table carries, rather than on the annual-report page the card cites: the reading recorded here is the one in the file on disk."
     },
     {
@@ -132,7 +142,7 @@
       "company": "Telefonica",
       "year": "2023",
       "document": "Telefonica - Annual Report 2023",
-      "page": "Telefonica - Annual Report 2023, p. 113",
+      "page": "Telefonica - Annual Report 2023, p. 113, GHG emissions table, Scope 2 (location-based method) row, 2023 column",
       "row_label": "Telefonica - Scope 2 location-based, 2023 column",
       "kind": "source",
       "origin": "autonomous",
@@ -140,8 +150,14 @@
       "corpus_value": "1036537",
       "unit": "tCO2e",
       "card": "telefonica-ar-2023",
-      "verdict": "not verifiable",
-      "reason": "Telefonica's Annual Reports 2023 and 2025 and its AENOR verification statement are not on disk in this pass (2026-12-09); only its climate action plan and CDP response are held."
+      "via": "page",
+      "evidence": "tef-113",
+      "pdf_page": 113,
+      "page_line": 33,
+      "quoted_line": "1,036,537",
+      "source_value": "1036537",
+      "verdict": "matches",
+      "note": "The label sits on line 27 of the page text (Scope 2 (location-based method)); the 1,036,537 figure sits on line 33, the 2023 column."
     },
     {
       "id": "tef-02",
@@ -156,11 +172,11 @@
       "corpus_value": "721983",
       "unit": "tCO2e",
       "card": "telefonica-cdp-climate-response-2026",
-      "verdict": "matches",
       "evidence": "tef-153",
       "pdf_page": 153,
       "quoted_line": "721983 ",
       "source_value": "721983",
+      "verdict": "matches",
       "note": "Read in the CDP response held in the repository as the past-year figure for 2024, rather than in the annual report page the card cites: both print the Scope 2 location-based value for 2024, and this reading is the one recorded here."
     },
     {
@@ -176,11 +192,11 @@
       "corpus_value": "705207",
       "unit": "tCO2e",
       "card": "telefonica-cdp-climate-response-2026",
-      "verdict": "matches",
       "evidence": "tef-152",
       "pdf_page": 152,
       "quoted_line": "705207 ",
       "source_value": "705207",
+      "verdict": "matches",
       "note": "Read in the CDP response of the same reporting year, held in the repository, rather than in the annual report page the card cites: both print the Scope 2 location-based value for 2025, and this reading is the one recorded here."
     },
     {
@@ -188,7 +204,7 @@
       "company": "Telefonica",
       "year": "2023",
       "document": "Telefonica - Annual Report 2023",
-      "page": "Telefonica - Annual Report 2023, p. 113",
+      "page": "Telefonica - Annual Report 2023, p. 113 (read; the value is not on it)",
       "row_label": "Telefonica - Category 15, 2023, outside the headline",
       "kind": "source",
       "origin": "autonomous",
@@ -196,15 +212,17 @@
       "corpus_value": "35060",
       "unit": "tCO2e",
       "card": "telefonica-ar-2023",
+      "via": "page",
       "verdict": "not verifiable",
-      "reason": "Telefonica's Annual Reports 2023 and 2025 and its AENOR verification statement are not on disk in this pass (2026-12-09); only its climate action plan and CDP response are held."
+      "reason": "page 113 was read: its footnote names the material categories Cat.1, Cat.2, Cat.3, Cat.6 and Cat.11, and no Category 15 value is printed on the page, so the 35,060 tCO2e kept in the corpus is not confirmed by this page",
+      "cloud_page": "PDF page 113"
     },
     {
       "id": "tef-05",
       "company": "Telefonica",
       "year": "2023",
       "document": "Telefonica - Annual Report 2023",
-      "page": "Telefonica - Annual Report 2023, p. 113",
+      "page": "Telefonica - Annual Report 2023, p. 113 (read; the value is not on it)",
       "row_label": "Telefonica - Scope 3 including Category 15, 2023 (marked D)",
       "kind": "source",
       "origin": "autonomous",
@@ -212,15 +230,17 @@
       "corpus_value": "2005643",
       "unit": "tCO2e",
       "card": "telefonica-ar-2023",
+      "via": "page",
       "verdict": "not verifiable",
-      "reason": "Telefonica's Annual Reports 2023 and 2025 and its AENOR verification statement are not on disk in this pass (2026-12-09); only its climate action plan and CDP response are held."
+      "reason": "page 113 was read: its Scope 3 row prints 1,970,583 tCO2e for 2023, the headline without Category 15, and no total including Category 15 is printed on the page, so the 2,005,643 tCO2e kept in the corpus is not settled by this page",
+      "cloud_page": "PDF page 113"
     },
     {
       "id": "tef-06",
       "company": "Telefonica",
       "year": "2025",
       "document": "Telefonica - AENOR verification statement 2025",
-      "page": "Telefonica - AENOR verification statement 2025, p. 9",
+      "page": "Telefonica - AENOR verification statement 2025, printed p. 9 (PDF page 10) (read; the value is not on it)",
       "row_label": "Telefonica - Categories 5, 12 and 14 outside the 2025 headline",
       "kind": "source",
       "origin": "autonomous",
@@ -228,15 +248,17 @@
       "corpus_value": "17830",
       "unit": "tCO2e",
       "card": "telefonica-aenor-2025",
+      "via": "page",
       "verdict": "not verifiable",
-      "reason": "Telefonica's Annual Reports 2023 and 2025 and its AENOR verification statement are not on disk in this pass (2026-12-09); only its climate action plan and CDP response are held."
+      "reason": "printed p. 9 (PDF page 10) was read: it prints Category 5 (1,086.79 tCO2e), Category 12 (6,436.13 tCO2e) and Category 14 (10,306.63 tCO2e) separately and no total of 17,830 tCO2e, so the sum kept in the corpus is not settled by one printed line",
+      "cloud_page": "PDF page 10 (printed p. 9)"
     },
     {
       "id": "tef-07",
       "company": "Telefonica",
       "year": "2025",
       "document": "Telefonica - AENOR verification statement 2025",
-      "page": "Telefonica - AENOR verification statement 2025, p. 9",
+      "page": "Telefonica - AENOR verification statement 2025, printed p. 9 (PDF page 10), Gross Scope 3 emissions row, TOTAL column",
       "row_label": "Telefonica - Gross Scope 3, 2025 (marked D)",
       "kind": "source",
       "origin": "autonomous",
@@ -244,15 +266,22 @@
       "corpus_value": "2817939",
       "unit": "tCO2e",
       "card": "telefonica-aenor-2025",
-      "verdict": "not verifiable",
-      "reason": "Telefonica's Annual Reports 2023 and 2025 and its AENOR verification statement are not on disk in this pass (2026-12-09); only its climate action plan and CDP response are held."
+      "via": "page",
+      "evidence": "tef-aenor-10",
+      "pdf_page": 10,
+      "page_line": 102,
+      "quoted_line": "2,817,938.96",
+      "source_value": "2817938.96",
+      "round": 0,
+      "verdict": "matches",
+      "note": "The statement prints 2,817,938.96 tCO2e; the corpus keeps 2,817,939 tCO2e, the same value rounded to the tonne (round: 0)."
     },
     {
       "id": "tef-08",
       "company": "Telefonica",
       "year": "2025",
       "document": "Telefonica - AENOR verification statement 2025",
-      "page": "Telefonica - AENOR verification statement 2025, p. 9",
+      "page": "Telefonica - AENOR verification statement 2025, printed p. 9 (PDF page 10) (read; the value is not on it)",
       "row_label": "Telefonica - Total market-based footprint, 2025, gross (marked D)",
       "kind": "source",
       "origin": "autonomous",
@@ -260,8 +289,10 @@
       "corpus_value": "2947371",
       "unit": "tCO2e",
       "card": "telefonica-aenor-2025",
+      "via": "page",
       "verdict": "not verifiable",
-      "reason": "Telefonica's Annual Reports 2023 and 2025 and its AENOR verification statement are not on disk in this pass (2026-12-09); only its climate action plan and CDP response are held."
+      "reason": "printed p. 9 (PDF page 10) was read: it prints Gross Scope 1 (80,176.83 tCO2e), Gross market-based Scope 2 (49,255.10 tCO2e) and Gross Scope 3 (2,817,938.96 tCO2e) and no total market-based footprint, so the 2,947,371 tCO2e sum kept in the corpus is not settled by one printed line",
+      "cloud_page": "PDF page 10 (printed p. 9)"
     },
     {
       "id": "ora-01",
@@ -340,11 +371,11 @@
       "corpus_value": "1862225",
       "unit": "tCO2e",
       "card": "bt-cdp-climate-response-2025",
-      "verdict": "matches",
       "evidence": "bt-158",
       "pdf_page": 158,
       "quoted_line": "1862225 ",
       "source_value": "1862225",
+      "verdict": "matches",
       "note": "Read in the CDP response of the same reporting year (ended 30 March 2025), held in the repository, rather than in the Carbon Reduction Plan table the card cites, which the publisher no longer serves: both print the same category value for FY25, and this reading is the one recorded here."
     },
     {
@@ -360,11 +391,11 @@
       "corpus_value": "225138",
       "unit": "tCO2e",
       "card": "bt-cdp-climate-response-2025",
-      "verdict": "matches",
       "evidence": "bt-159",
       "pdf_page": 159,
       "quoted_line": "225138 ",
       "source_value": "225138",
+      "verdict": "matches",
       "note": "Read in the CDP response of the same reporting year (ended 30 March 2025), held in the repository, rather than in the Carbon Reduction Plan table the card cites, which the publisher no longer serves: both print the same category value for FY25, and this reading is the one recorded here."
     },
     {
@@ -396,11 +427,11 @@
       "corpus_value": "207907",
       "unit": "tCO2e",
       "card": "bt-cdp-climate-response-2025",
-      "verdict": "matches",
       "evidence": "bt-166",
       "pdf_page": 166,
       "quoted_line": "207907 ",
       "source_value": "207907",
+      "verdict": "matches",
       "note": "Read in the CDP response of the same reporting year (ended 30 March 2025), held in the repository, rather than in the Carbon Reduction Plan table the card cites, which the publisher no longer serves: both print the same category value for FY25, and this reading is the one recorded here."
     },
     {
@@ -416,11 +447,11 @@
       "corpus_value": "220544",
       "unit": "tCO2e",
       "card": "bt-cdp-climate-response-2025",
-      "verdict": "matches",
       "evidence": "bt-167",
       "pdf_page": 167,
       "quoted_line": "220544 ",
       "source_value": "220544",
+      "verdict": "matches",
       "note": "Read in the CDP response of the same reporting year (ended 30 March 2025), held in the repository, rather than in the Carbon Reduction Plan table the card cites, which the publisher no longer serves: both print the same category value for FY25, and this reading is the one recorded here."
     },
     {
@@ -658,13 +689,13 @@
       "corpus_text": "7,831,938 tCO2e",
       "corpus_value": "7831938",
       "unit": "tCO2e",
-      "formula": "2836562 + 2214103 + 989006 + 745741 + 463597 + 325923 + 105733 + 78884 + 54746 + 17643",
       "card": "att-ghg-2025",
       "evidence": "att-9",
       "pdf_page": 9,
       "quoted_line": "Category 1: Purchased Goods & Services 2,836,562 1 36.2% 36.2%",
       "verdict": "matches",
       "note": "The ten category lines are printed on this page and add to 7,831,938 tCO2e, one tonne above the 7,831,937 the card reports; the addends are not separate quantities of the chapter, so the formula carries their printed values.",
+      "formula": "2836562 + 2214103 + 989006 + 745741 + 463597 + 325923 + 105733 + 78884 + 54746 + 17643",
       "chain": "Printed addends on att-9 (PDF page 9): 2,836,562 + 2,214,103 + 989,006 + 745,741 + 463,597 + 325,923 + 105,733 + 78,884 + 54,746 + 17,643 = 7,831,938; declared 7,831,938; exact. Arithmetic verified 2026-12-09: the row stays; the addends are printed lines of the same page, not separate ledger rows, so the formula carries their printed values (origin derived would need row references that do not exist)."
     },
     {
@@ -767,13 +798,13 @@
       "corpus_text": "1,162,229",
       "corpus_value": "1162229",
       "unit": "tCO2e",
-      "formula": "283397 + 878832",
       "card": "verizon-2025",
       "evidence": "vz-3",
       "pdf_page": 3,
       "quoted_line": "283,397",
       "verdict": "matches",
       "note": "The schedule prints Scope 1 of 283,397 MTCO2e and Scope 2 market-based of 878,832 MTCO2e and prints no Scope 1+2 total; the card adds them, and the tool evaluates that addition. Verified: 283397 + 878832 = 1162229, exact.",
+      "formula": "283397 + 878832",
       "chain": "Printed addends on vz-3 (PDF page 3): 283,397 + 878,832 = 1,162,229; declared 1,162,229; exact. Arithmetic verified 2026-12-09: the row stays; the two addends are printed lines of the same page with no ledger rows of their own, so the formula carries their printed values."
     },
     {
@@ -788,10 +819,10 @@
       "corpus_text": "13,161,463 (D)",
       "corpus_value": "13161463",
       "unit": "tCO2e",
-      "formula": "{vz-05} + {vz-06}",
-      "verdict": "matches",
       "card": "verizon-2025",
+      "verdict": "matches",
       "note": "The rows it names give 11,999,234 + 1,162,229 = 13,161,463; the tool rebuilds the total from them. Exact.",
+      "formula": "{vz-05} + {vz-06}",
       "chain": "vz-05 (11,999,234 tCO2e) + vz-06 (1,162,229 tCO2e) = 13,161,463; declared 13,161,463; exact at the printed precision (0 decimals). Arithmetic verified 2026-12-09: the row stays as a derived row naming its two mother rows."
     },
     {
@@ -843,8 +874,8 @@
       "pdf_page": 186,
       "quoted_line": "Total GHG emissions (market based) (tCO2eq) 1,099,324.23 456,936.04 319,086.58 (30) % (71) %",
       "source_value": "456936.04",
-      "verdict": "matches",
-      "round": 0
+      "round": 0,
+      "verdict": "matches"
     },
     {
       "id": "cx-02",
@@ -863,8 +894,8 @@
       "pdf_page": 186,
       "quoted_line": "336,730.76 346,206.87 340,798.08",
       "source_value": "346206.87",
-      "verdict": "matches",
-      "round": 0
+      "round": 0,
+      "verdict": "matches"
     },
     {
       "id": "cx-03",
@@ -1299,13 +1330,13 @@
       "corpus_text": "100 tCO2e below the printed",
       "corpus_value": "100",
       "unit": "tCO2e",
-      "formula": "1715200 - 1715100",
       "card": "equinix-2025",
       "evidence": "eq-3",
       "pdf_page": 3,
       "quoted_line": "1,655,800 1,508,100 1,715,200 1,888,100",
       "verdict": "matches",
       "note": "The printed total and the card's derived total are 100 tCO2e apart; the formula carries the two printed values.",
+      "formula": "1715200 - 1715100",
       "chain": "1715200 - 1715100 = 100; declared 100; exact. Arithmetic verified 2026-12-09: the row stays. The two addends are the printed total (eq-10, source 1,715,200) and the card total (eq-11 corpus 1,715,100), but eq-17 cannot be written as {eq-10} - {eq-11} because an autonomous row contributes its source value and eq-11 source value is 1,715,200, which would give 0; the formula therefore carries the two printed values."
     }
   ]

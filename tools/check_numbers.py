@@ -237,24 +237,31 @@ def page_line_of(text, quote):
     return None
 
 
-def page_line_carries_value(text, quote, canonical_source):
-    """True when the line of the page text that carries `quote` also carries the value.
+def page_line_carries_value(text, quote, canonical_source, radius=3):
+    """True when the quotation sits in a window of the page that carries the value.
 
     The page reading of a `via: page` row, checked the way a cell reading is
     checked in the workbook: the number must come out of the recorded page
-    text, not only out of the ledger. Quoted numbers are read with the same
-    grouping the corpus prints (commas, a decimal point) and compared at the
-    precision the source value shows, so a page that prints 240,827 carries
-    the source value 240827, and one that prints 0.14396 carries 0.14396.
+    text, not only out of the ledger. Many tables print one cell per line, so
+    the label and its value sit on neighbouring lines; the search therefore
+    covers the quoted line and the lines around it, but no further, so a
+    value from another row of the page cannot settle this row. Quoted numbers
+    are read with the same grouping the corpus prints (commas, a decimal
+    point) and compared at the precision the source value shows, so a page
+    that prints 240,827 carries the source value 240827, and one that prints
+    0.14396 carries 0.14396.
     """
     line = page_line_of(text, quote)
     if line is None:
         return False
-    line_text = str(text).split("\n")[line - 1]
-    for match in re.finditer(r"\d[\d,]*(?:\.\d+)?", line_text):
-        found = canonical_number(match.group(0))
-        if found is not None and same_at_printed_precision(found, canonical_source):
-            return True
+    lines = str(text).split("\n")
+    start = max(0, line - 1 - radius)
+    stop = min(len(lines), line + radius)
+    for window_line in lines[start:stop]:
+        for match in re.finditer(r"\d[\d,]*(?:\.\d+)?", window_line):
+            found = canonical_number(match.group(0))
+            if found is not None and same_at_printed_precision(found, canonical_source):
+                return True
     return False
 
 
@@ -471,8 +478,16 @@ def validate(ledger, chapter_text, card_digests, root=None, evidence=None, recor
 
         if row.get("verdict") == "differs" and not row.get("note"):
             problems.append("%s: a differs row must say what the source states" % rid)
+        if row.get("verdict") == "differs" and row.get("kind") == "source":
+            printed = canonical_number(row.get("source_value"))
+            if printed is None:
+                problems.append("%s: a differs source row must record the printed value in source_value" % rid)
+            elif value is not None and printed == value:
+                problems.append("%s: a differs row cannot print the corpus value" % rid)
         if row.get("verdict") == "not verifiable" and not row.get("reason"):
             problems.append("%s: a not verifiable row must say why" % rid)
+        if row.get("verdict") == "not verifiable" and row.get("source_value"):
+            problems.append("%s: a row the page does not settle must not record a source value" % rid)
 
         # Where the value was read: a worksheet cell, or text printed on a page.
         # The register must say which, and each kind carries its own locator.
@@ -486,8 +501,20 @@ def validate(ledger, chapter_text, card_digests, root=None, evidence=None, recor
                 if row.get("evidence"):
                     problems.append("%s: a cell row is checked in the workbook, it needs no page of text" % rid)
             elif via == "page":
-                if not row.get("evidence"):
-                    problems.append("%s: a page row names the recorded page it was read on" % rid)
+                if row.get("verdict") == "not verifiable":
+                    # The page was opened and read, and the figure is not on it:
+                    # the row says so, with the page it was read on and why it
+                    # does not settle the value. A page row with no recorded
+                    # text cannot be told apart from a row never checked.
+                    if not row.get("cloud_page"):
+                        problems.append("%s: a not verifiable page row names the page that was read" % rid)
+                    if row.get("evidence"):
+                        problems.append("%s: a not verifiable row records no page text" % rid)
+                    if not row.get("reason"):
+                        problems.append("%s: a not verifiable page row says why the page does not settle it" % rid)
+                else:
+                    if not row.get("evidence"):
+                        problems.append("%s: a page row names the recorded page it was read on" % rid)
                 if row.get("sheet") or row.get("cell"):
                     problems.append("%s: a page row has no worksheet cell" % rid)
 
@@ -526,7 +553,7 @@ def validate(ledger, chapter_text, card_digests, root=None, evidence=None, recor
             # A page reading must carry the value it claims, in the line it
             # quotes: the check a cell reading gets from the workbook, made on
             # the page text.
-            if via == "page" and row.get("verdict") == "matches" and quote:
+            if via == "page" and row.get("verdict") in ("matches", "differs") and quote:
                 source = canonical_number(row.get("source_value"))
                 if source is not None and not page_line_carries_value(entry.get("text") or "", quote, source):
                     problems.append(

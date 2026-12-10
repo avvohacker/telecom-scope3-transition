@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "entries": {
+    "eq-3": {
+      "page": 3,
+      "sha256": "671918e33325970f031d4e610446ca245d28b0e4f00d9e417a74155a2e95e049",
+      "text": "3\nEquinix.com/about/sustainability\nEquinix 2025 Sustainability Data Summary\nSection 1: Environment\nTo better reflect the climate impact of our operational footprint, we have updated our GHG boundary, and the resulting adjustments explain the minor discrepancies between current figures and historical values.  \nDue to rounding, some of the totals and breakouts may differ. \n \nGreenhouse gas (GHG) emissions \n2019 (baseline)\n2023\n2024\n2025\nGRI\nScope 1\n40,600\n27,600\n25,100\n30,200\nGRI 305-3\nScope 2\nLocation-based \n2,074,300\n2,536,000\n2,482,200\n2,478,700\nMarket-based\n307,700\n246,400\n248,100\n234,000\nSubtotal Scope 1 + Scope 2 (market-based)\n348,314\n273,970\n273,263\n264,179\nScope 3 (market-based)\n1,307,500\n1,234,100\n1,441,900\n1,623,900\nTotal emissions (Scope 1 + Scope 2 [market-based] + Scope 3  \n[market-based])\n1,655,800\n1,508,100\n1,715,200\n1,888,100\n2019 (baseline)\n2023\n2024\n2025\nGRI\nScope 1\nGRI 305-1\nAmericas\n16,700\n18,700\n15,800\n20,400\nAsia-Pacific\n8,100\n4,600\n4,600\n5,000\nEurope, the Middle East and Africa\n15,800\n4,300\n4,700\n4,800\nScope 2 (location-based)\nGRI 305-2\nAmericas\n825,500\n995,800\n911,100\n972,700\nAsia-Pacific\n641,300\n875,200\n885,400\n909,600\nEurope, the Middle East and Africa\n607,500\n665,000\n685,800\n596,400\nGHG emissions by scope  \n(mtCO2e)\nGHG emissions by region  \n(mtCO2e)\n"
+    }
+  }
+}

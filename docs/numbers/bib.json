@@ -23,8 +23,10 @@
       "corpus_value": "0.13",
       "unit": "kWh",
       "card": "gsmai-going-green-4e-2025",
+      "via": "page",
       "verdict": "not verifiable",
-      "reason": "the bibliography records that the publisher asks for a free account or a sign-in before it serves the report, and the public page shows the summary only, so page 11 was not read",
+      "reason": "file not downloaded: the publisher asks for a free GSMA Intelligence account or a sign-in before it serves the report (card gsmai-going-green-4e-2025, status metadata-only), so page 11 was not read and the 0.13 kWh per GB kept in the corpus is not settled by any page in the repository",
+      "cloud_page": "cited: gsmai-going-green-4e-2025; the file was not read",
       "page": "cited: gsmai-going-green-4e-2025; the file was not read"
     },
     {
@@ -36,9 +38,12 @@
       "corpus_value": "100",
       "unit": "tCO2e",
       "card": "equinix-2025",
+      "via": "page",
       "verdict": "not verifiable",
-      "reason": "the cited page prints no figure for the rounding precision; the 100 tCO2e is inferred from values that are all multiples of 100, so no printed line carries it",
-      "page": "cited: equinix-2025; the file was not read"
+      "reason": "page 3 was read: it says only that due to rounding some totals and breakouts may differ, and prints no figure for the rounding precision, so the nearest 100 tCO2e recorded in the corpus is not settled by this page",
+      "cloud_page": "PDF page 3",
+      "page": "Equinix - 2025 Sustainability Data Summary, p. 3 (read; the value is not on it)"
     }
-  ]
+  ],
+  "evidence": "docs/numbers/bib.evidence.json"
 }

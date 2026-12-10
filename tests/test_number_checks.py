@@ -592,6 +592,38 @@ class ViaTest(unittest.TestCase):
         problems = self.problems(self.ledger(via="footnote"))
         self.assertTrue(any("unknown via" in problem for problem in problems), problems)
 
+    def test_a_differs_page_reading_carries_the_printed_value(self):
+        ledger = self.ledger(verdict="differs", source_value="0.15000",
+                             quoted_line="Total consumed 0.15000 kgCO2e per kWh",
+                             note="The page prints 0.15000; the corpus keeps 0.14396.")
+        problems = self.problems(ledger, text="Header\nTotal consumed 0.15000 kgCO2e per kWh\n")
+        self.assertEqual(problems, [], problems)
+
+    def test_a_differs_row_without_the_printed_value_fails(self):
+        ledger = self.ledger(verdict="differs", source_value=None,
+                             note="The page prints another value.")
+        problems = self.problems(ledger)
+        self.assertTrue(any("must record the printed value" in problem for problem in problems), problems)
+
+    def test_a_differs_row_cannot_print_the_corpus_value(self):
+        ledger = self.ledger(verdict="differs", source_value="0.14396",
+                             note="The page prints the same value.")
+        problems = self.problems(ledger)
+        self.assertTrue(any("cannot print the corpus value" in problem for problem in problems), problems)
+
+    def test_a_not_verifiable_page_names_the_page_that_was_read(self):
+        ledger = self.ledger(verdict="not verifiable", source_value=None, evidence=None,
+                             quoted_line=None, pdf_page=None, cloud_page="PDF page 35",
+                             reason="page 35 was read; the value is not on it")
+        self.assertEqual(self.problems(ledger), [], self.problems(ledger))
+
+    def test_a_not_verifiable_page_without_the_page_fails(self):
+        ledger = self.ledger(verdict="not verifiable", source_value=None, evidence=None,
+                             quoted_line=None, pdf_page=None,
+                             reason="page 35 was read; the value is not on it")
+        problems = self.problems(ledger)
+        self.assertTrue(any("names the page that was read" in problem for problem in problems), problems)
+
 
 class PageLineTest(unittest.TestCase):
     """A quotation must name the line of the recorded page text that carries it."""
