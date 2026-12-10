@@ -45,15 +45,20 @@
       "corpus_text": "the published consumed figure is their sum, 0.14396 kgCO2e per kWh",
       "corpus_value": "0.14396",
       "unit": "kgCO2e per kWh",
-      "card": "desnz-2026",
-      "file": ".verify/desnz-2026.xlsx",
-      "sheet": null,
-      "cell": null,
-      "page": "no cell: the workbook publishes no consumed factor for 2026",
-      "row_label": "no such row",
-      "source_value": null,
-      "verdict": "differs",
-      "note": "No cell in the 40 worksheets holds 0.14396. The two published factors sum to 0.14395 (0.13096 + 0.01299), so the chapter's last digit does not come from the workbook. The methodology paper held in the repository (.verify/sources/desnz-methodology.pdf, PDF p.35, 2025 row of the historical table) does print 0.14396 as the total consumed factor, and its p.34 defines the consumed factor as generated plus losses; the row is nevertheless kept as differs against the workbook, which is the file the ledger checks, so the chapter's wording 'the published consumed figure' is corrected in substance: the figure is published in the methodology paper, not in the workbook."
+      "card": "desnz-2026-methodology",
+      "page": "DESNZ 2026 methodology paper (.verify/sources/desnz-methodology.pdf), PDF page 35, historical table, 2025 row, total under \"For electricity CONSUMED (includes grid losses)\"",
+      "row_label": "electricity consumed total (methodology paper)",
+      "source_value": "0.14396",
+      "verdict": "matches",
+      "note": "Read on the page, not in a workbook cell: the 2026 workbook publishes no consumed factor, while the methodology paper prints 0.14396 as the total under \"For electricity CONSUMED\" (PDF p.35, 2025 row; the same total is printed on PDF p.150) and defines the consumed factor as generated plus losses on PDF p.34. The workbook factors ef-01 and ef-02 still supply the two parts, which sum to 0.14395, so the printed total carries the last digit the sum does not.",
+      "origin": "autonomous",
+      "via": "page",
+      "file": ".verify/sources/desnz-methodology.pdf",
+      "file_sha256": "e15e575e3d54c75a723e32b7aebcbd4e294abe39267d585d6daa231fc5cbd7d7",
+      "evidence": "desnz-meth-35",
+      "pdf_page": 35,
+      "page_line": 220,
+      "quoted_line": "0.14227 0.00074 0.00095 0.14396 15.5%"
     },
     {
       "id": "ef-04",
@@ -180,5 +185,6 @@
       "origin": "derived",
       "chain": "ef-09 (0.13 kgCO2e per kWh) * 1000000 / 1000 = 130; declared 130; exact at the printed precision (0 decimals). Arithmetic verified 2026-12-09: the row stays as a derived row naming its mother row; 1 GWh = 1,000,000 kWh and 1000 kg = 1 t are true conversions."
     }
-  ]
+  ],
+  "evidence": "docs/numbers/emission-factors.evidence.json"
 }

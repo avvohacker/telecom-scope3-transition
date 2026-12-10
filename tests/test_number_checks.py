@@ -549,6 +549,50 @@ class EvidenceTest(unittest.TestCase):
                         "a row naming a record that does not exist must fail")
 
 
+class ViaTest(unittest.TestCase):
+    """A value may be read in a worksheet cell or printed on a page; the row says which."""
+
+    TEXT = "Header\nTotal consumed 0.14396 kgCO2e per kWh\n"
+
+    def ledger(self, **overrides):
+        row = {"id": "v1", "kind": "source", "origin": "autonomous",
+               "corpus_text": "0.14396 kgCO2e per kWh", "corpus_value": "0.14396",
+               "unit": "kgCO2e per kWh", "card": "card-a", "page": "PDF page 35",
+               "evidence": "e1", "pdf_page": 35, "via": "page",
+               "quoted_line": "Total consumed 0.14396 kgCO2e per kWh",
+               "source_value": "0.14396", "verdict": "matches"}
+        row.update(overrides)
+        return {"schema_version": "1.0", "chapter": "chapter.md", "checked_on": "2026-12-09",
+                "evidence": "evidence.json", "rows": [row]}
+
+    def problems(self, ledger=None, text=None):
+        evidence = {"e1": {"page": 35, "sha256": SHA, "text": text or self.TEXT}}
+        return check_numbers.validate(ledger or self.ledger(), "the sum is 0.14396 kgCO2e per kWh",
+                                      {"card-a": SHA}, evidence=evidence)
+
+    def test_a_page_reading_that_carries_its_value_passes(self):
+        self.assertEqual(self.problems(), [])
+
+    def test_a_quoted_line_without_the_value_fails(self):
+        problems = self.problems(text="Header\nTotal consumed something else\n")
+        self.assertTrue(any("does not carry the source value" in problem for problem in problems),
+                        problems)
+
+    def test_a_page_row_without_a_page_fails(self):
+        problems = self.problems(self.ledger(evidence=None))
+        self.assertTrue(any("a page row names the recorded page" in problem for problem in problems),
+                        problems)
+
+    def test_a_cell_row_with_a_page_fails(self):
+        problems = self.problems(self.ledger(via="cell", sheet="UK electricity", cell="E25"))
+        self.assertTrue(any("a cell row is checked in the workbook" in problem for problem in problems),
+                        problems)
+
+    def test_an_unknown_via_fails(self):
+        problems = self.problems(self.ledger(via="footnote"))
+        self.assertTrue(any("unknown via" in problem for problem in problems), problems)
+
+
 class PageLineTest(unittest.TestCase):
     """A quotation must name the line of the recorded page text that carries it."""
 

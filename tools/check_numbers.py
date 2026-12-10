@@ -26,7 +26,11 @@ The tool checks the ledger against the chapter and the register:
     a proof a reader can follow without opening the document;
   * when the evidence file is in the workspace, the cell named by a `matches`
     row is read out of the workbook and compared with the row, so the value is
-    not only copied from the ledger.
+    not only copied from the ledger;
+  * a value may instead come from text printed on a page (`via: page`): the
+    row then names the recorded page, quotes the line that carries the value,
+    and the checker confirms that the quoted line itself carries that value,
+    so a page reading is checked as strictly as a cell reading.
 
 The generated page is `docs/numbers.html`, built from the ledger. `--check`
 compares the page with the ledger and writes nothing, which is how continuous
@@ -61,6 +65,11 @@ DEFAULT_PAGE = os.path.join("docs", "numbers.html")
 
 VERDICTS = ("matches", "differs", "not verifiable")
 KINDS = ("source", "arithmetic", "illustrative")
+# How a source value is read out of its file: from a worksheet cell, or printed
+# on a page of text. The field is `via` on the row, and the verifier checks the
+# kind it names: a cell row must name sheet and cell, a page row must name the
+# recorded page and quote the line that carries the value.
+VIAS = ("cell", "page")
 # Where a number comes from: read in a source, calculated by us, or invented for
 # an example. A derived row must carry a formula written in row references, so
 # the tool can rebuild it from the values of the rows it names.
@@ -228,6 +237,27 @@ def page_line_of(text, quote):
     return None
 
 
+def page_line_carries_value(text, quote, canonical_source):
+    """True when the line of the page text that carries `quote` also carries the value.
+
+    The page reading of a `via: page` row, checked the way a cell reading is
+    checked in the workbook: the number must come out of the recorded page
+    text, not only out of the ledger. Quoted numbers are read with the same
+    grouping the corpus prints (commas, a decimal point) and compared at the
+    precision the source value shows, so a page that prints 240,827 carries
+    the source value 240827, and one that prints 0.14396 carries 0.14396.
+    """
+    line = page_line_of(text, quote)
+    if line is None:
+        return False
+    line_text = str(text).split("\n")[line - 1]
+    for match in re.finditer(r"\d[\d,]*(?:\.\d+)?", line_text):
+        found = canonical_number(match.group(0))
+        if found is not None and same_at_printed_precision(found, canonical_source):
+            return True
+    return False
+
+
 def same_at_printed_precision(cell_value, printed):
     """Compare a stored number with a printed one at the precision of the print.
 
@@ -359,11 +389,14 @@ def validate(ledger, chapter_text, card_digests, root=None, evidence=None, recor
 
         # The card is the evidence. A row that names one must name a card that
         # declares the same digest as the file recorded at the top of the ledger.
+        # A page row checked in a second file of the same ledger (via: page)
+        # declares that file in its own file_sha256 instead, and the recorded
+        # page text below is checked against the card that hashed that file.
         card = row.get("card")
         if card:
             if card not in card_digests:
                 problems.append("%s: card %s is not in the register" % (rid, card))
-            elif row.get("file") and ledger.get("source_file_sha256") \
+            elif row.get("file") and row.get("via") != "page" and ledger.get("source_file_sha256") \
                     and card_digests.get(card) != ledger.get("source_file_sha256"):
                 problems.append(
                     "%s: card %s declares %s but the ledger records the file as %s"
@@ -441,6 +474,23 @@ def validate(ledger, chapter_text, card_digests, root=None, evidence=None, recor
         if row.get("verdict") == "not verifiable" and not row.get("reason"):
             problems.append("%s: a not verifiable row must say why" % rid)
 
+        # Where the value was read: a worksheet cell, or text printed on a page.
+        # The register must say which, and each kind carries its own locator.
+        via = row.get("via")
+        if via is not None:
+            if via not in VIAS:
+                problems.append("%s: unknown via %r (want 'cell' or 'page')" % (rid, via))
+            elif via == "cell":
+                if not (row.get("sheet") and row.get("cell")):
+                    problems.append("%s: a cell row names its worksheet and cell" % rid)
+                if row.get("evidence"):
+                    problems.append("%s: a cell row is checked in the workbook, it needs no page of text" % rid)
+            elif via == "page":
+                if not row.get("evidence"):
+                    problems.append("%s: a page row names the recorded page it was read on" % rid)
+                if row.get("sheet") or row.get("cell"):
+                    problems.append("%s: a page row has no worksheet cell" % rid)
+
         # A row whose evidence is a page of text: the quoted printed line must
         # sit in that page text, and the page text must come from the file the
         # card hashed.
@@ -473,6 +523,15 @@ def validate(ledger, chapter_text, card_digests, root=None, evidence=None, recor
                                     % (rid, row.get("page_line"), expected))
             elif ledger.get("require_page_line"):
                 problems.append("%s: the ledger requires the page line of every quotation" % rid)
+            # A page reading must carry the value it claims, in the line it
+            # quotes: the check a cell reading gets from the workbook, made on
+            # the page text.
+            if via == "page" and row.get("verdict") == "matches" and quote:
+                source = canonical_number(row.get("source_value"))
+                if source is not None and not page_line_carries_value(entry.get("text") or "", quote, source):
+                    problems.append(
+                        "%s: the quoted line does not carry the source value %s"
+                        % (rid, row.get("source_value")))
 
         if row.get("page_line") is not None and not evidence_id:
             problems.append("%s: a page line needs a page of recorded text" % rid)
@@ -567,11 +626,12 @@ def summarise(ledger):
     counts = collections.Counter(row.get("verdict") for row in ledger["rows"])
     kinds = collections.Counter(row.get("kind") for row in ledger["rows"])
     cells = sum(1 for row in ledger["rows"] if row.get("sheet") and row.get("cell"))
-    return counts, kinds, cells
+    pages = sum(1 for row in ledger["rows"] if row.get("via") == "page")
+    return counts, kinds, cells, pages
 
 
 def render(ledger):
-    counts, kinds, cells = summarise(ledger)
+    counts, kinds, cells, pages = summarise(ledger)
     rows = ledger["rows"]
     total = len(rows)
 
@@ -733,7 +793,12 @@ def render(ledger):
         if meta.get("title"):
             page = re.sub(pattern, value.replace("\\", "\\\\"), page, count=1, flags=re.S)
 
-    if cells:
+    if cells and pages:
+        detail = ("%d rows name a worksheet cell, %d rows are read on a printed page "
+                  "(via: page, with the line that carries the value quoted); "
+                  "the rest are arithmetic on the factors above them, "
+                  "or an input the chapter marks illustrative." % (cells, pages))
+    elif cells:
         detail = ("%d rows name a worksheet cell; the rest are arithmetic on the factors above them, "
                   "or an input the chapter marks illustrative." % cells)
     else:
@@ -1606,10 +1671,12 @@ def main(argv=None):
         return 1
 
     rendered = render(ledger)
-    counts, _, cells = summarise(ledger)
+    counts, _, cells, pages = summarise(ledger)
     summary = ("%d rows: %d matches, %d differs, %d not verifiable; %d worksheet cells named"
                % (len(ledger["rows"]), counts.get("matches", 0), counts.get("differs", 0),
                   counts.get("not verifiable", 0), cells))
+    if pages:
+        summary += "; %d read on a page" % pages
     origins = collections.Counter(row.get("origin") for row in ledger["rows"] if row.get("origin"))
     if origins:
         summary += "; %d autonomous, %d derived, %d invented" % (

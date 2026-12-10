@@ -35,7 +35,7 @@
 
     <section>
       <h2>Result for this chapter</h2>
-      <p>Checked on 2026-12-09 against the file held by card <code>desnz-2026</code>, SHA-256 <code>b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205</code>. 11 rows: 10 match the source, 1 differ, 0 cannot be verified. 8 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
+      <p>Checked on 2026-12-09 against the file held by card <code>desnz-2026, desnz-2026-methodology</code>, SHA-256 <code>b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205</code>. 11 rows: 11 match the source, 0 differ, 0 cannot be verified. 8 rows name a worksheet cell, 1 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
       <p class="small">The evidence file is a workbook of 40 worksheets, so the locator is a worksheet and a cell rather than a page number. The workbook is not republished here: it stays with the publisher, and the card records its hash.</p>
     </section>
 
@@ -73,14 +73,14 @@
           <td>matches</td>
           <td>Published as a separate T&amp;D factor for UK electricity, reporting year 2026.</td>
         </tr>
-        <tr data-verdict="differs">
+        <tr data-verdict="matches">
           <td><code>0.14396</code></td>
           <td>kgCO2e per kWh</td>
-          <td><span class="small">not stated</span></td>
-          <td>no cell: the workbook publishes no consumed factor for 2026<br><span class="small">no such row</span></td>
-          <td><a href="sources.html">desnz-2026</a></td>
-          <td>differs</td>
-          <td>No cell in the 40 worksheets holds 0.14396. The two published factors sum to 0.14395 (0.13096 + 0.01299), so the chapter&#x27;s last digit does not come from the workbook. The methodology paper held in the repository (.verify/sources/desnz-methodology.pdf, PDF p.35, 2025 row of the historical table) does print 0.14396 as the total consumed factor, and its p.34 defines the consumed factor as generated plus losses; the row is nevertheless kept as differs against the workbook, which is the file the ledger checks, so the chapter&#x27;s wording &#x27;the published consumed figure&#x27; is corrected in substance: the figure is published in the methodology paper, not in the workbook.</td>
+          <td><code>0.14396</code></td>
+          <td>DESNZ 2026 methodology paper (.verify/sources/desnz-methodology.pdf), PDF page 35, historical table, 2025 row, total under &quot;For electricity CONSUMED (includes grid losses)&quot;<br><span class="small">&ldquo;0.14227 0.00074 0.00095 0.14396 15.5%&rdquo; <span class="small">line 220</span><br>electricity consumed total (methodology paper)</span></td>
+          <td><a href="sources.html">desnz-2026-methodology</a></td>
+          <td>matches</td>
+          <td>Read on the page, not in a workbook cell: the 2026 workbook publishes no consumed factor, while the methodology paper prints 0.14396 as the total under &quot;For electricity CONSUMED&quot; (PDF p.35, 2025 row; the same total is printed on PDF p.150) and defines the consumed factor as generated plus losses on PDF p.34. The workbook factors ef-01 and ef-02 still supply the two parts, which sum to 0.14395, so the printed total carries the last digit the sum does not.</td>
         </tr>
         <tr data-verdict="matches">
           <td><code>0.18231</code></td>
@@ -162,7 +162,7 @@
     <section>
       <h2>What does not match</h2>
       <ul>
-        <li><strong>Differs</strong> — <code>0.14396</code> kgCO2e per kWh: No cell in the 40 worksheets holds 0.14396. The two published factors sum to 0.14395 (0.13096 + 0.01299), so the chapter&#x27;s last digit does not come from the workbook. The methodology paper held in the repository (.verify/sources/desnz-methodology.pdf, PDF p.35, 2025 row of the historical table) does print 0.14396 as the total consumed factor, and its p.34 defines the consumed factor as generated plus losses; the row is nevertheless kept as differs against the workbook, which is the file the ledger checks, so the chapter&#x27;s wording &#x27;the published consumed figure&#x27; is corrected in substance: the figure is published in the methodology paper, not in the workbook.</li>
+
       </ul>
       <p class="small">The chapter is not edited to make these rows agree. A figure that differs stays in the corpus with the correction recorded here, so a reader can see both the claim and the evidence, and the next release can carry the change with its own note.</p>
     </section>
