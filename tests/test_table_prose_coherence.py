@@ -114,6 +114,41 @@ class TestTableProseCoherence(unittest.TestCase):
                        "DESNZ 2026"):
             self.assertIn(marker, committed)
 
+    def test_named_factor_must_print_its_value(self):
+        # Seventh pass: a fenced formula that multiplies by a named
+        # factor is judged; descriptive formulas are not. Every DESNZ
+        # workbook factor kind the ledger registers must print its
+        # (value, unit) in the corpus, except the four declared gaps
+        # (owner decisions, listed at the top of the report) and the
+        # unregistered factors (supplier footprints, EEIO values),
+        # which have no fixed value to print.
+        lines = tp.formula_factor_lines()
+        self.assertGreaterEqual(len(lines), 30)
+        for relative, number, text in lines:
+            self.assertTrue(
+                any(w in text.lower()
+                    for w in ("factor", "footprint", "eeio")),
+                "%s:%d names no factor: %s" % (relative, number, text))
+        printed, gaps = tp.factor_value_gaps()
+        gap_labels = {g["label"] for g in gaps}
+        self.assertEqual(gap_labels, {
+            "520.58 kgco2e per tonne",
+            "9.00687 kgco2e per tonne",
+            "0.07835 kgco2e per tonne-kilometre",
+            "0.15282 kgco2e per passenger-kilometre",
+        })
+        for gap in gaps:
+            self.assertIn(gap["label"], tp.FACTOR_FORMULA_PLACES)
+        for label in ("0.13096 kgco2e per kwh", "0.03682 kgco2e per kwh",
+                      "2.58354 kgco2e per litre",
+                      "0.17265 kgco2e per vehicle-kilometre"):
+            self.assertIn(label, {p["label"] for p in printed})
+        committed = (ROOT / "docs/reports/table-prose-coherence.md")\
+            .read_text(encoding="utf-8")
+        self.assertIn("## Factor gaps", committed)
+        for label in gap_labels:
+            self.assertIn(label.split()[0], committed)
+
     def test_same_sentence_guard_refuses_noun_measures(self):
         # Rule S guard: "113,801 sites" must not take the sentence's MWh.
         occurrences = tp.collect_sentence_occurrences(tp.corpus_files())

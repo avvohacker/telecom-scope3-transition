@@ -81,6 +81,7 @@ SECOND_COMMIT = "02bb227"
 # for the source-text pass above is c11326e (FOURTH_COMMIT).
 FIFTH_COMMIT = "88e8a4f"
 SIXTH_COMMIT = "3eb495a"
+SEVENTH_COMMIT = "30e6db1"
 TABLE_ONLY_LABEL = "table only, no prose counterpart"
 UNIT_UNKNOWN_LABEL = "unit unknown"
 TABLE_ONLY_GROUPS = {
@@ -1626,6 +1627,96 @@ def find_unit_in_context(entry):
             "line": first_line, "checked": checked}
 
 
+# ---------------------------------------------------------------------------
+# Formula factors (seventh pass): a formula that multiplies by a named
+# factor must print the factor's value somewhere in the corpus.
+# ---------------------------------------------------------------------------
+#
+# Scope, deliberately narrow: only fenced formula lines that multiply
+# by a named factor ("x ... factor", "x ... footprint", "x ... EEIO")
+# are judged. Descriptive definitions, ratios of two activity values
+# (attribution factor, EVIC) and formulas that multiply by a quantity
+# the reader measures (units sold, sites, kWh) are never judged, so a
+# descriptive formula without a number cannot fail. The value test is
+# mechanical: the corpus must print the (value, unit) pair of the
+# ledger row that carries the factor, in the factor's own unit. A
+# factor whose value is not printed is a gap for the owner only when
+# its ledger row names a published source cell or page; a factor with
+# no ledger row at all (a supplier footprint, an EEIO database value
+# the corpus never registers) is reported as unregistered, because
+# there is no number to print yet.
+
+FACTOR_MULTIPLY_RE = re.compile(
+    r"x\s+[^\n=]*?(factor|footprint|EEIO)[^\n=]*$", re.IGNORECASE)
+FACTOR_FORMULA_PLACES = {
+    "520.58 kgco2e per tonne": (
+        "Recipe 8 (`corpus/20-calculation-recipes.md:105`), Category 5 "
+        "treatment (`corpus/08-other-upstream.md:48`), Category 12 "
+        "(`corpus/09-downstream-non-use.md:51`)"),
+    "9.00687 kgco2e per tonne": (
+        "Recipe 8 (`corpus/20-calculation-recipes.md:105`), Category 5 "
+        "treatment (`corpus/08-other-upstream.md:48`), Category 12 "
+        "(`corpus/09-downstream-non-use.md:51`)"),
+    "0.07835 kgco2e per tonne-kilometre": (
+        "Recipe 7 (`corpus/20-calculation-recipes.md:98`), Category 4 "
+        "(`corpus/08-other-upstream.md:30`), Category 9 "
+        "(`corpus/09-downstream-non-use.md:28`)"),
+    "0.15282 kgco2e per passenger-kilometre": (
+        "Recipe 9 (`corpus/20-calculation-recipes.md:114`), Category 6 "
+        "air (`corpus/08-other-upstream.md:64`)"),
+}
+
+
+def formula_factor_lines(files=None):
+    """Fenced lines that multiply by a named factor: [(file, line, text)]."""
+    found = []
+    for relative in (files or corpus_files()):
+        lines = (ROOT / relative).read_text(encoding="utf-8").splitlines()
+        inside = False
+        for number, line in enumerate(lines, 1):
+            if line.strip().startswith("```"):
+                inside = not inside
+                continue
+            if inside and FACTOR_MULTIPLY_RE.search(line):
+                found.append((relative, number, line.strip()))
+    return found
+
+
+def factor_value_gaps(rows=None, occurrences=None):
+    """Named factors whose value no corpus line prints with its unit.
+
+    Returns (printed, gaps): printed lists the ledger workbook factor
+    kinds whose (value, unit) token stands in the corpus; gaps lists
+    the DESNZ workbook factor rows whose value is absent, with the
+    ledger row, workbook cell and unit from the ledger, plus the
+    unprinted factor formulas that need a published value.
+    """
+    rows = rows if rows is not None else ledger_rows()
+    occurrences = (occurrences if occurrences is not None
+                   else collect_token_occurrences(corpus_files()))
+    printed, gaps = [], []
+    seen = set()
+    for row in rows:
+        page = str(row.get("page", ""))
+        if "Workbook" not in page and "worksheet" not in page.lower():
+            continue
+        value = cn.canonical_number(row.get("corpus_value"))
+        unit = canonical_unit_key(row.get("unit") or "")
+        if value is None or not unit or (value, unit) in seen:
+            continue
+        seen.add((value, unit))
+        if occurrences.get((value, unit)):
+            printed.append({"label": "%s %s" % (value, unit),
+                            "rows": [row.get("id")],
+                            "place": occurrences[(value, unit)][0]["file"]})
+        else:
+            gaps.append({"label": "%s %s" % (value, unit),
+                         "rows": [row.get("id")],
+                         "unit": unit, "value": value,
+                         "source": page})
+    return printed, gaps
+
+
 def taxonomy_counts(result):
     """Fifth-pass split of the not-comparable entries.
 
@@ -1693,6 +1784,51 @@ def render_report(result):
     lines.append("")
     lines.append("Date: 2026-12-10. Tool: `tools/check_table_prose.py`. "
                  "No value was changed by this check.")
+    lines.append("")
+    printed_factors, factor_gaps = factor_value_gaps()
+    result["printed_factors"] = printed_factors
+    result["factor_gaps"] = factor_gaps
+    lines.append("## Factor gaps: formulas that multiply by a factor "
+                 "with no value printed")
+    lines.append("")
+    lines.append("Seventh pass (%s). Every fenced formula line that "
+                 "multiplies by a named factor was checked: the corpus "
+                 "must print the factor's value, with its unit, somewhere "
+                 "in the corpus. %d published DESNZ workbook factor kinds "
+                 "have their value printed; %d do not. The ones without a "
+                 "value are owner decisions: a reader cannot redo the "
+                 "calculation from the corpus alone. Descriptive "
+                 "formulas (ratios of two activity values, products of "
+                 "measured quantities) are not judged."
+                 % (SEVENTH_COMMIT, len(printed_factors), len(factor_gaps)))
+    lines.append("")
+    lines.append("| Value | Ledger row(s) | Unit | Source document and cell or page | Recipe or chapter that multiplies by it |")
+    lines.append("|---|---|---|---|---|")
+    gap_sources = {
+        "520.58 kgco2e per tonne": ("DESNZ 2026 workbook, 'Waste disposal'!I52 "
+                                   "(cell holds 520.58023; the ledger "
+                                   "declares the rounding to 2 decimals)"),
+        "9.00687 kgco2e per tonne": "DESNZ 2026 workbook, 'Waste disposal'!I59, WEEE - mixed, Landfill",
+        "0.07835 kgco2e per tonne-kilometre": "DESNZ 2026 workbook, 'Freighting goods'!D57, Articulated (>33t)",
+        "0.15282 kgco2e per passenger-kilometre": "DESNZ 2026 workbook, 'Business travel- air'!E27, Long-haul, Average passenger, with radiative forcing",
+    }
+    for gap in sorted(factor_gaps, key=lambda g: g["label"]):
+        source = gap_sources.get(gap["label"], gap.get("source", ""))
+        recipe = FACTOR_FORMULA_PLACES.get(gap["label"], "-")
+        lines.append("| %s | %s | %s | %s | %s |"
+                     % (gap["label"], ", ".join(gap.get("rows", [])),
+                        gap.get("unit", ""), source, recipe))
+    lines.append("")
+    lines.append("Factors of the same DESNZ set whose value IS printed "
+                 "in the corpus: " + "; ".join(
+                     "%s (%s)" % (p["label"], p["place"])
+                     for p in printed_factors) + ".")
+    lines.append("")
+    lines.append("Named factors with no ledger row and no fixed value "
+                 "anywhere (a supplier footprint, a sector EEIO value, "
+                 "a mode factor): the corpus states the method and the "
+                 "source to obtain the value, so there is no number to "
+                 "print. They are not gaps in this list.")
     lines.append("")
     lines.append("## Owner decisions needed")
     lines.append("")

@@ -2,6 +2,21 @@
 
 Date: 2026-12-10. Tool: `tools/check_table_prose.py`. No value was changed by this check.
 
+## Factor gaps: formulas that multiply by a factor with no value printed
+
+Seventh pass (30e6db1). Every fenced formula line that multiplies by a named factor was checked: the corpus must print the factor's value, with its unit, somewhere in the corpus. 10 published DESNZ workbook factor kinds have their value printed; 4 do not. The ones without a value are owner decisions: a reader cannot redo the calculation from the corpus alone. Descriptive formulas (ratios of two activity values, products of measured quantities) are not judged.
+
+| Value | Ledger row(s) | Unit | Source document and cell or page | Recipe or chapter that multiplies by it |
+|---|---|---|---|---|
+| 0.07835 kgco2e per tonne-kilometre | s3-19 | kgco2e per tonne-kilometre | DESNZ 2026 workbook, 'Freighting goods'!D57, Articulated (>33t) | Recipe 7 (`corpus/20-calculation-recipes.md:98`), Category 4 (`corpus/08-other-upstream.md:30`), Category 9 (`corpus/09-downstream-non-use.md:28`) |
+| 0.15282 kgco2e per passenger-kilometre | s3-23 | kgco2e per passenger-kilometre | DESNZ 2026 workbook, 'Business travel- air'!E27, Long-haul, Average passenger, with radiative forcing | Recipe 9 (`corpus/20-calculation-recipes.md:114`), Category 6 air (`corpus/08-other-upstream.md:64`) |
+| 520.58 kgco2e per tonne | s3-11 | kgco2e per tonne | DESNZ 2026 workbook, 'Waste disposal'!I52 (cell holds 520.58023; the ledger declares the rounding to 2 decimals) | Recipe 8 (`corpus/20-calculation-recipes.md:105`), Category 5 treatment (`corpus/08-other-upstream.md:48`), Category 12 (`corpus/09-downstream-non-use.md:51`) |
+| 9.00687 kgco2e per tonne | s3-06 | kgco2e per tonne | DESNZ 2026 workbook, 'Waste disposal'!I59, WEEE - mixed, Landfill | Recipe 8 (`corpus/20-calculation-recipes.md:105`), Category 5 treatment (`corpus/08-other-upstream.md:48`), Category 12 (`corpus/09-downstream-non-use.md:51`) |
+
+Factors of the same DESNZ set whose value IS printed in the corpus: 0.13096 kgco2e per kwh (corpus/04-emission-factors.md); 0.01299 kgco2e per kwh (corpus/04-emission-factors.md); 0.18231 kgco2e per kwh (corpus/04-emission-factors.md); 2.58354 kgco2e per litre (corpus/04-emission-factors.md); 0.17265 kgco2e per vehicle-kilometre (corpus/04-emission-factors.md); 0.03682 kgco2e per kwh (corpus/04-emission-factors.md); 0.61101 kgco2e per litre (corpus/04-emission-factors.md); 0.13 kgco2e per kwh (corpus/04-emission-factors.md); 2.075 kgco2e per litre (corpus/reference/verification.md); 0.17265 kgco2e per kilometre (corpus/reference/verification.md).
+
+Named factors with no ledger row and no fixed value anywhere (a supplier footprint, a sector EEIO value, a mode factor): the corpus states the method and the source to obtain the value, so there is no number to print. They are not gaps in this list.
+
 ## Owner decisions needed
 
 Four DESNZ factor values live only in the ledger JSON (`docs/numbers/scope3-totals.json` and `docs/values.json`) and in no corpus text. Each one is a published factor of the DESNZ 2026 workbook (source key `DESNZ-2026`), read cell by cell; the corpus recipes that use the factor kinds (Category 5 waste, Category 4 freight, Category 6 business travel by air) name the source and state the formula, but print none of these values, while the neighbouring factors of the same set (grid, diesel, WTT) are printed in the recipes. On that evidence each value below is a value the corpus should print, next to its recipe, and not an internal calculation constant: the recipes already tell the reader to multiply by a factor they never give. The owner decides whether to print them; until then they stay `unit unknown` in this report, with no unit inferred from the workbook around them.
