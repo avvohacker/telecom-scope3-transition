@@ -8,7 +8,7 @@ version: "Volume 177, pages 448–463; March 2018"
 url: https://www.sciencedirect.com/science/article/pii/S095965261733233X
 accessed: 2026-12-07
 status: metadata-only
-link_status: "2026-12-09 the ScienceDirect address answers HTTP 200 in a browser and is the Belkhir and Elmeligi article: title, authors and abstract of Journal of Cleaner Production 177:448-463, March 2018, with the full text behind the subscription. A scripted client gets HTTP 403. Address correct and kept."
+link_status: "2026-12-09 the ScienceDirect address answers HTTP 200 in a browser and is the Belkhir and Elmeligi article: title, authors and abstract of Journal of Cleaner Production 177:448-463, March 2018, with the full text behind the subscription. A scripted client gets HTTP 403. Address correct and kept. 2026-12-10 publisher access check: the ScienceDirect address is unchanged and correct; Elsevier answers a scripted client with HTTP 403 while the article page serves in a real browser, with the full text behind the subscription, so the document is reachable only with an access. No address change: publisher access, not a wrong address."
 sha256: ""
 licence: "No open licence. The article is published by Elsevier under its TDM and user licences, and the publisher's copyright notice applies; no file was obtained."
 corpus_keys: []
@@ -50,3 +50,5 @@ Abstract, *Journal of Cleaner Production* 177:448–463, 2018.
 - Corpus bibliography: no key cites this article.
 
 **Access recheck 2026-12-09.** Direct ScienceDirect URL: HTTP 403. Wayback snapshot 2020-02-28 (http://web.archive.org/web/20200228053201/https://www.sciencedirect.com/science/article/pii/S095965261733233X) opened HTTP 200; title and authors match this card. Cite the snapshot.
+
+**Address and access check, 2026-12-10.** 2026-12-10 publisher access check: the ScienceDirect address is unchanged and correct; Elsevier answers a scripted client with HTTP 403 while the article page serves in a real browser, with the full text behind the subscription, so the document is reachable only with an access. No address change: publisher access, not a wrong address.

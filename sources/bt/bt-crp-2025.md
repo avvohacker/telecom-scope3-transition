@@ -7,6 +7,7 @@ year: 2025
 url: https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-approach/our-policies-and-reports/bt-group-responsible-business-esg-2025.pdf
 accessed: 2026-12-07
 status: downloaded
+link_status: "2026-12-10 publisher access check: the official address is unchanged and correct; BT answers a scripted client with HTTP 403 (bot challenge) while the file serves in a real browser, so the document is reachable only with a browser access. No address change: publisher access, not a wrong address."
 sha256: e3d744e7aea0e8dd37368d13b24ec496e28d60b8bba16bac1ee344e23e50ae58
 bytes: 136719
 pages: 12
@@ -39,3 +40,5 @@ corpus_keys: [BT-CRP-2025]
 
 - PDF (direct download): <https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-approach/our-policies-and-reports/bt-group-responsible-business-esg-2025.pdf>
 - Corpus bibliography entry: `BT-CRP-2025`.
+
+**Address and access check, 2026-12-10.** 2026-12-10 publisher access check: the official address is unchanged and correct; BT answers a scripted client with HTTP 403 (bot challenge) while the file serves in a real browser, so the document is reachable only with a browser access. No address change: publisher access, not a wrong address.

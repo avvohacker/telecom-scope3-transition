@@ -7,6 +7,7 @@ year: 2025
 url: https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-bt-group-plc-esg-addendum.pdf
 accessed: 2026-12-07
 status: downloaded
+link_status: "2026-12-10 publisher access check: the official address is unchanged and correct; BT answers a scripted client with HTTP 403 (bot challenge) while the file serves in a real browser, so the document is reachable only with a browser access. No address change: publisher access, not a wrong address."
 sha256: 7e0f1bf756c8aba8769d5a2b2243e075f933a30eb1d79b3d350344288f0fec01
 bytes: 421424
 pages: 23
@@ -39,3 +40,5 @@ corpus_keys: [BT-ESG-2025]
 
 - PDF (direct download): <https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-bt-group-plc-esg-addendum.pdf>
 - Corpus bibliography entry: `BT-ESG-2025`.
+
+**Address and access check, 2026-12-10.** 2026-12-10 publisher access check: the official address is unchanged and correct; BT answers a scripted client with HTTP 403 (bot challenge) while the file serves in a real browser, so the document is reachable only with a browser access. No address change: publisher access, not a wrong address.

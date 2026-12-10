@@ -9,6 +9,7 @@ url: https://www.bt.com/about/digital-impact-and-sustainability/our-approach
 file_url: https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-approach/our-policies-and-reports/bt-cdp-response-2025.pdf
 accessed: 2026-12-07
 status: downloaded
+link_status: "2026-12-10 publisher access check: the official address is unchanged and correct; BT answers a scripted client with HTTP 403 (bot challenge) while the file serves in a real browser, so the document is reachable only with a browser access. No address change: publisher access, not a wrong address."
 sha256: cc17ab3c05a5764a3b62becbe6b2c0b2cc9118ef07063422431f793ff7cf0b0a
 bytes: 2279862
 pages: 601
@@ -45,3 +46,5 @@ corpus_keys: []
 - Reports and policies: <https://www.bt.com/about/digital-impact-and-sustainability/our-approach>
 - PDF: <https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-approach/our-policies-and-reports/bt-cdp-response-2025.pdf>
 - Corpus bibliography: no key cites the CDP response; the corpus cites the annual report, the ESG addendum and the carbon reduction plan.
+
+**Address and access check, 2026-12-10.** 2026-12-10 publisher access check: the official address is unchanged and correct; BT answers a scripted client with HTTP 403 (bot challenge) while the file serves in a real browser, so the document is reachable only with a browser access. No address change: publisher access, not a wrong address.

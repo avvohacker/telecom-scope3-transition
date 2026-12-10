@@ -7,6 +7,7 @@ year: 2025
 url: https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-bt-group-value-chain-scope3.pdf
 accessed: 2026-12-07
 status: downloaded
+link_status: "2026-12-10 publisher access check: the official address is unchanged and correct; BT answers a scripted client with HTTP 403 (bot challenge) while the file serves in a real browser, so the document is reachable only with a browser access. No address change: publisher access, not a wrong address."
 sha256: f8921e9ac02632c5c80e637271eeb323430bfe6700b39b0b211c0f3f07ab79fc
 bytes: 180174
 pages: 7
@@ -22,3 +23,5 @@ licence: "© BT Group plc, 2025. All rights reserved."
 ---
 
 **Coverage:** This key is **covered** — it appears in both `citation_counts` (from `dist/corpus.jsonl`) and `key_cards` (from corpus_keys in `.md` front matter). PDF verified with `%PDF` header and SHA-256 computed.
+
+**Address and access check, 2026-12-10.** 2026-12-10 publisher access check: the official address is unchanged and correct; BT answers a scripted client with HTTP 403 (bot challenge) while the file serves in a real browser, so the document is reachable only with a browser access. No address change: publisher access, not a wrong address.

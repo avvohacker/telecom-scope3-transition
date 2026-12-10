@@ -8,7 +8,7 @@ version: "Checked on Ericsson's public product pages, 2026-12-07"
 url: https://www.ericsson.com/en/ran/accelerate-5g-everywhere
 accessed: 2026-12-07
 status: metadata-only
-link_status: "2026-12-09 https://www.ericsson.com/en/ran/accelerate-5g-everywhere answers HTTP 200 in a browser and its title is 'Ericsson radios for capacity and energy efficiency': the page gives relative embodied-carbon reductions (Radio 4485 50%, Radio 4461HP 42%) and publishes no environmental product declaration and no product carbon footprint, which is this card's claim. A scripted client gets HTTP 403. Address correct and kept."
+link_status: "2026-12-09 https://www.ericsson.com/en/ran/accelerate-5g-everywhere answers HTTP 200 in a browser and its title is 'Ericsson radios for capacity and energy efficiency': the page gives relative embodied-carbon reductions (Radio 4485 50%, Radio 4461HP 42%) and publishes no environmental product declaration and no product carbon footprint, which is this card's claim. A scripted client gets HTTP 403. Address correct and kept. 2026-12-10 publisher access check: the Ericsson address is unchanged and correct; Ericsson answers a scripted client with HTTP 403 while the page serves in a real browser, so the page is reachable only with a browser access. The card's claim stands: the page publishes relative reductions only and no absolute per-product footprint. No address change: publisher access, not a wrong address."
 sha256: ""
 licence: "No document was obtained. The pages read are Ericsson's own, which carry Ericsson's copyright and reserve all rights."
 corpus_keys: []
@@ -47,3 +47,5 @@ Ericsson, "Ericsson radios for capacity and energy efficiency", accessed 2026-12
 - Corpus bibliography: no key cites an Ericsson product footprint.
 
 **Access recheck 2026-12-09.** Direct ericsson.com URL: HTTP 403. Wayback snapshot 2024-06-20 (http://web.archive.org/web/20240620033605/https://www.ericsson.com/en/ran/accelerate-5g-everywhere) opened HTTP 200, title 'Ericsson radios for capacity and energy efficiency' matches. Cite the snapshot.
+
+**Address and access check, 2026-12-10.** 2026-12-10 publisher access check: the Ericsson address is unchanged and correct; Ericsson answers a scripted client with HTTP 403 while the page serves in a real browser, so the page is reachable only with a browser access. The card's claim stands: the page publishes relative reductions only and no absolute per-product footprint. No address change: publisher access, not a wrong address.

@@ -9,6 +9,7 @@ url: https://www.bt.com/about/digital-impact-and-sustainability/our-approach/our
 file_url: https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-approach/our-policies-and-reports/bt-group-climate-transition-plan.pdf
 accessed: 2026-12-07
 status: downloaded
+link_status: "2026-12-10 publisher access check: the official address is unchanged and correct; BT answers a scripted client with HTTP 403 (bot challenge) while the file serves in a real browser, so the document is reachable only with a browser access. No address change: publisher access, not a wrong address."
 sha256: bbdf1bd131e83a0064f9d2b67e42276e88018e428031c3670233e00569da76f3
 bytes: 3211777
 pages: 31
@@ -52,3 +53,5 @@ BT Group plc Climate Transition Plan 2025, "Our supply chain" targets, p. 21.
 - Climate Transition Plan page: <https://www.bt.com/about/digital-impact-and-sustainability/our-approach/our-policies-and-report/climate-transition-plan>
 - PDF: <https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-approach/our-policies-and-reports/bt-group-climate-transition-plan.pdf>
 - Corpus bibliography: no key cites this plan; the corpus cites the annual report, the ESG addendum and the carbon reduction plan instead.
+
+**Address and access check, 2026-12-10.** 2026-12-10 publisher access check: the official address is unchanged and correct; BT answers a scripted client with HTTP 403 (bot challenge) while the file serves in a real browser, so the document is reachable only with a browser access. No address change: publisher access, not a wrong address.

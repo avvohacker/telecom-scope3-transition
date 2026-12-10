@@ -8,7 +8,7 @@ version: "Volume 48, issue 3, article 102701; published online 9 January 2024, A
 url: https://www.sciencedirect.com/science/article/pii/S0308596123002124
 accessed: 2026-12-07
 status: metadata-only
-link_status: "2026-12-09 the ScienceDirect address answers HTTP 200 in a browser and is the Malmodin, Lovehagen, Bergmark and Lunden article: title and abstract of Telecommunications Policy 48(3):102701, April 2024. A scripted client gets HTTP 403. Address correct and kept; the SSRN submitted version stays the only open copy."
+link_status: "2026-12-09 the ScienceDirect address answers HTTP 200 in a browser and is the Malmodin, Lovehagen, Bergmark and Lunden article: title and abstract of Telecommunications Policy 48(3):102701, April 2024. A scripted client gets HTTP 403. Address correct and kept; the SSRN submitted version stays the only open copy. 2026-12-10 publisher access check: the ScienceDirect address is unchanged and correct; Elsevier answers a scripted client with HTTP 403 while the article page serves in a real browser, with the full text behind the subscription, so the document is reachable only with an access. No address change: publisher access, not a wrong address."
 sha256: ""
 licence: "The article is published by Elsevier under its TDM and user licences; the article page offers no Creative Commons licence. A submitted version is deposited in SSRN as DOI 10.2139/ssrn.4424264."
 corpus_keys: []
@@ -55,3 +55,5 @@ Highlights, article page, *Telecommunications Policy* 48(3):102701.
 
 
 **Recovery attempts, 2026-12-10.** All three admissible routes were tried and none serves a readable publisher file. (1) Publisher address: `https://www.sciencedirect.com/science/article/pii/S0308596123002124` returned HTTP 403 to a scripted client, and `https://doi.org/10.1016/j.telpol.2023.102701` resolves only to the Elsevier linking hub page (2,699 bytes of HTML, no file). (2) Archived copy: the Wayback Machine holds no snapshot of the ScienceDirect article page (its captures of 2024-03-29 and 2024-11-27 are HTTP 403 pages) and no snapshot of the DOI or the Elsevier API address; the availability API returns no archived snapshot. (3) Catalogue page: Crossref and OpenAlex list the article metadata only, with no publisher PDF URL (`pdf_url` is null) and no open licence; the Elsevier API address `https://api.elsevier.com/content/article/pii/S0308596123002124` returned HTTP 406. The article is behind the publisher subscription and stays closed; no third-party or mirror copy was used.
+
+**Address and access check, 2026-12-10.** 2026-12-10 publisher access check: the ScienceDirect address is unchanged and correct; Elsevier answers a scripted client with HTTP 403 while the article page serves in a real browser, with the full text behind the subscription, so the document is reachable only with an access. No address change: publisher access, not a wrong address.

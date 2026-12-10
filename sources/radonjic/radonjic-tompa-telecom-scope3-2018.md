@@ -8,7 +8,7 @@ version: "Volume 98, pages 361–375; December 2018"
 url: https://www.sciencedirect.com/science/article/pii/S136403211830666X
 accessed: 2026-12-07
 status: metadata-only
-link_status: "2026-12-09 the ScienceDirect address answers HTTP 200 in a browser and is the Radonjic and Tompa article: title, authors and abstract of Renewable and Sustainable Energy Reviews 98:361-375, December 2018, with the full text behind the subscription. A scripted client gets HTTP 403. Address correct and kept."
+link_status: "2026-12-09 the ScienceDirect address answers HTTP 200 in a browser and is the Radonjic and Tompa article: title, authors and abstract of Renewable and Sustainable Energy Reviews 98:361-375, December 2018, with the full text behind the subscription. A scripted client gets HTTP 403. Address correct and kept. 2026-12-10 publisher access check: the ScienceDirect address is unchanged and correct; Elsevier answers a scripted client with HTTP 403 while the article page serves in a real browser, with the full text behind the subscription, so the document is reachable only with an access. No address change: publisher access, not a wrong address."
 sha256: ""
 licence: "No open licence. The article is published by Elsevier under its TDM and user licences, and the publisher's copyright notice applies; no file was obtained."
 corpus_keys: []
@@ -53,3 +53,5 @@ Abstract, *Renewable and Sustainable Energy Reviews* 98:361–375, 2018.
 
 
 **Recovery attempts, 2026-12-10.** All three admissible routes were tried and none serves a readable publisher file. (1) Publisher address: `https://www.sciencedirect.com/science/article/pii/S136403211830666X` returned HTTP 403 to a scripted client, and `https://doi.org/10.1016/j.rser.2018.09.018` resolves only to the Elsevier linking hub page (2,750 bytes of HTML, no file). (2) Archived copy: the Wayback Machine holds no snapshot of the ScienceDirect article page (its captures are HTTP 301/302 redirects only) and no snapshot of the DOI or the Elsevier API address; the availability API returns no archived snapshot. (3) Catalogue page: Crossref and OpenAlex list the article metadata only, with no publisher PDF URL (`pdf_url` is null) and no open licence; the Elsevier API address `https://api.elsevier.com/content/article/pii/S136403211830666X` returned HTTP 406. The article is behind the publisher subscription and stays closed; no third-party or mirror copy was used.
+
+**Address and access check, 2026-12-10.** 2026-12-10 publisher access check: the ScienceDirect address is unchanged and correct; Elsevier answers a scripted client with HTTP 403 while the article page serves in a real browser, with the full text behind the subscription, so the document is reachable only with an access. No address change: publisher access, not a wrong address.

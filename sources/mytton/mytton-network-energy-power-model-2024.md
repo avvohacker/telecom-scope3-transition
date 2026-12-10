@@ -8,7 +8,7 @@ version: "Volume 28, issue 4, pages 966–980; published 21 June 2024"
 url: https://onlinelibrary.wiley.com/doi/10.1111/jiec.13512
 accessed: 2026-12-07
 status: downloaded
-link_status: "2026-12-10 archived copy read: the Wayback Machine snapshot https://web.archive.org/web/20250213075443id_/https://onlinelibrary.wiley.com/doi/pdf/10.1111/jiec.13512 (2025-02-13) of the publisher PDF address serves the article PDF (903939 bytes, 15 pages, SHA-256 b1364d0f2780ce974420758f34ec7d890aec09b73d278928a9b4403010fa18fb). The live DOI and Wiley PDF addresses again returned HTTP 403 to a scripted client on 2026-12-10."
+link_status: "2026-12-10 archived copy read: the Wayback Machine snapshot https://web.archive.org/web/20250213075443id_/https://onlinelibrary.wiley.com/doi/pdf/10.1111/jiec.13512 (2025-02-13) of the publisher PDF address serves the article PDF (903939 bytes, 15 pages, SHA-256 b1364d0f2780ce974420758f34ec7d890aec09b73d278928a9b4403010fa18fb). The live DOI and Wiley PDF addresses again returned HTTP 403 to a scripted client on 2026-12-10. 2026-12-10 publisher access check: the Wiley address is unchanged and correct; Wiley answers a scripted client with HTTP 403 (bot challenge) while the article serves in a real browser, so the document is reachable only with an access. The bytes and hash recorded here were read from the dated Wayback snapshot named above. No address change: publisher access, not a wrong address."
 file_url: https://onlinelibrary.wiley.com/doi/pdf/10.1111/jiec.13512
 sha256: b1364d0f2780ce974420758f34ec7d890aec09b73d278928a9b4403010fa18fb
 bytes: 903939
@@ -50,3 +50,5 @@ corpus_keys: []
 
 
 **Archived copy read on 2026-12-10.** The Wayback Machine snapshot of 2025-02-13 07:54:43 UTC at <https://web.archive.org/web/20250213075443id_/https://onlinelibrary.wiley.com/doi/pdf/10.1111/jiec.13512> is an archived copy of the publisher's own PDF file. It serves 903,939 bytes, 15 pages, SHA-256 `b1364d0f2780ce974420758f34ec7d890aec09b73d278928a9b4403010fa18fb`. No numbers-ledger row cites this article with a unit-bearing quantity, so no row was changed by this recovery.
+
+**Address and access check, 2026-12-10.** 2026-12-10 publisher access check: the Wiley address is unchanged and correct; Wiley answers a scripted client with HTTP 403 (bot challenge) while the article serves in a real browser, so the document is reachable only with an access. The bytes and hash recorded here were read from the dated Wayback snapshot named above. No address change: publisher access, not a wrong address.

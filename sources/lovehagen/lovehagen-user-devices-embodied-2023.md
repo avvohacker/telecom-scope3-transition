@@ -8,7 +8,7 @@ version: "Volume 183, article 113422; September 2023 (available online 17 June 2
 url: https://www.sciencedirect.com/science/article/pii/S1364032123002794
 accessed: 2026-12-07
 status: metadata-only
-link_status: "2026-12-09 the ScienceDirect address answers HTTP 200 in a browser and is the Lovehagen, Malmodin, Bergmark and Matinfar article: title and abstract of Renewable and Sustainable Energy Reviews 183:113422, September 2023, marked Open access under a Creative Commons licence. A scripted client gets HTTP 403. Address correct and kept."
+link_status: "2026-12-09 the ScienceDirect address answers HTTP 200 in a browser and is the Lovehagen, Malmodin, Bergmark and Matinfar article: title and abstract of Renewable and Sustainable Energy Reviews 183:113422, September 2023, marked Open access under a Creative Commons licence. A scripted client gets HTTP 403. Address correct and kept. 2026-12-10 publisher access check: the ScienceDirect address is unchanged and correct; Elsevier answers a scripted client with HTTP 403 while the article page serves in a real browser, with the full text behind the subscription, so the document is reachable only with an access. No address change: publisher access, not a wrong address."
 sha256: ""
 licence: "Creative Commons Attribution-NonCommercial-NoDerivatives (CC BY-NC-ND) 4.0, as recorded by Crossref and printed on the article."
 corpus_keys: []
@@ -50,3 +50,5 @@ Abstract, *Renewable and Sustainable Energy Reviews* 183:113422, 2023.
 - Corpus bibliography: no key cites this article.
 
 **Access recheck 2026-12-09.** Direct ScienceDirect URL: HTTP 403. Wayback snapshot 2024-12-13 (http://web.archive.org/web/20241213123044/https://www.sciencedirect.com/science/article/pii/S1364032123002794) opened HTTP 200, title matches. Cite the snapshot.
+
+**Address and access check, 2026-12-10.** 2026-12-10 publisher access check: the ScienceDirect address is unchanged and correct; Elsevier answers a scripted client with HTTP 403 while the article page serves in a real browser, with the full text behind the subscription, so the document is reachable only with an access. No address change: publisher access, not a wrong address.

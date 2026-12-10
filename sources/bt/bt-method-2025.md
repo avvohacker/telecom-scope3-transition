@@ -7,6 +7,7 @@ year: 2025
 url: https://www.bt.com/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-our-social-and-environmental-reporting-methodology.pdf
 accessed: 2026-12-07
 status: downloaded
+link_status: "2026-12-10 publisher access check: the official address is unchanged and correct; BT answers a scripted client with HTTP 403 (bot challenge) while the file serves in a real browser, so the document is reachable only with a browser access. No address change: publisher access, not a wrong address."
 sha256: 1c8d4ad1f6eabfc08bd1066a8ae46d0cceb4e050edf1ae0c1f36678a67295bd4
 bytes: 119665
 pages: 3
@@ -22,3 +23,5 @@ licence: "© BT Group plc, 2025. All rights reserved."
 ---
 
 **Coverage:** This key is **covered** — it appears in both `citation_counts` (from `dist/corpus.jsonl`) and `key_cards` (from corpus_keys in `.md` front matter). PDF verified with `%PDF` header and SHA-256 computed.
+
+**Address and access check, 2026-12-10.** 2026-12-10 publisher access check: the official address is unchanged and correct; BT answers a scripted client with HTTP 403 (bot challenge) while the file serves in a real browser, so the document is reachable only with a browser access. No address change: publisher access, not a wrong address.
