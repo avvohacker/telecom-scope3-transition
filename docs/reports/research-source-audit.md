@@ -19,25 +19,25 @@ both unverified totals visible.
 
 ## Four counts
 
-The claim unit is one operator row. Coverage counts and category ranges are
-method descriptions, not total claims, so they are outside these four counts.
+The claim unit is one Scope 3 total. The five rows hold seven totals. Coverage
+counts and category ranges are method descriptions, not totals, so they are
+outside these four counts.
 
 | Result | Claims |
 |---|---:|
-| Confirmed | 3 |
+| Confirmed | 5 |
 | Wrong page | 0 |
 | Source absent | 0 |
 | Text not found | 2 |
-| **Total** | **5** |
+| **Total** | **7** |
 
-At the level of the seven Scope 3 totals, the split is 5 confirmed and 2 text
-not found. KDDI and Chunghwa contain one confirmed total and one total that is
-not printed. The row-level table counts each of those rows once as text not
-found, so it does not double-count the confirmed value.
+KDDI and Chunghwa each have one confirmed total and one total that is not
+printed. Three rows are fully confirmed and two rows contain a not-found total;
+the table counts the seven totals, not the rows.
 
 `Wrong page` is zero because the five rows had no page reference to correct; I
-added the verified pages. `Source absent` is zero for the five row claims
-because every row now names a card.
+added the verified pages. `Source absent` is zero because every total now names
+a card, including the two totals that were searched and not printed.
 
 ## Citations added
 
