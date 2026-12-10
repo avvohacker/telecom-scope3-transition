@@ -393,6 +393,41 @@ class CoverageTest(unittest.TestCase):
             code = check_numbers.main(["--coverage", "docs/numbers-coverage.html", "--check"])
         self.assertEqual(code, 0, buffer.getvalue())
 
+    # The 19 chapters the coverage page shows as `no figures` were read on
+    # 2026-12-10 for an operator total for 2025
+    # (docs/decisions/2026-12-10-nineteen-without-figures-operator-totals.md).
+    # None prints one, so none may carry a quantity the scanner counts
+    # without a ledger row behind it.
+    NO_FIGURE_CHAPTERS = (
+        "corpus/00-telecom-value-chain.md",
+        "corpus/01-scopes-boundaries-consolidation.md",
+        "corpus/02-scope3-categories.md",
+        "corpus/03-data-quality-uncertainty.md",
+        "corpus/05-cat1-purchased-goods-services.md",
+        "corpus/06-cat2-capital-goods.md",
+        "corpus/08-other-upstream.md",
+        "corpus/09-downstream-non-use.md",
+        "corpus/11-cat15-investments.md",
+        "corpus/14-circular-economy.md",
+        "corpus/15-supplier-engagement.md",
+        "corpus/16-target-setting-sbti.md",
+        "corpus/17-transition-plan-frameworks.md",
+        "corpus/18-transition-plan-components.md",
+        "corpus/19-measurement-workflow.md",
+        "corpus/21-enablement-avoided-emissions.md",
+        "corpus/22-csrd-esrs-2026.md",
+        "corpus/23-esrs-e1-1-transition-plan.md",
+        "corpus/reference/glossary.md",
+    )
+
+    def test_each_no_figures_chapter_carries_no_scanner_quantity(self):
+        for chapter in self.NO_FIGURE_CHAPTERS:
+            with open(chapter, encoding="utf-8") as handle:
+                tokens = check_numbers.scan_tokens(handle.read())
+            self.assertEqual(tokens, {},
+                             "%s holds a scanner quantity; read it for an "
+                             "operator total and add a ledger row, or remove it" % chapter)
+
 
 class SubstitutionTest(unittest.TestCase):
     """A substitution row pairs a sourced figure with its published value."""
