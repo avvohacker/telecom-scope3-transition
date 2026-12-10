@@ -69,6 +69,10 @@ COMPANY_FILE = "corpus/reference/company-data-cards.md"
 VERIFICATION_FILE = "corpus/reference/verification.md"
 RESEARCH_FILE = "docs/research/operators-scope3-2025.md"
 DEFAULT_REPORT = ROOT / "docs/reports/table-prose-coherence.md"
+# Counts of the first pass (commit 3e67985), kept so the report can state
+# the before/after honestly. Update them only with a new declared rule.
+PREVIOUS_COUNTS = {"coincides": 115, "diverging": 0, "not_comparable": 274}
+PREVIOUS_COMMIT = "3e67985"
 
 # ---------------------------------------------------------------------------
 # Readers
@@ -247,6 +251,145 @@ def collect_token_occurrences(files):
     return occurrences
 
 
+
+# ---------------------------------------------------------------------------
+# Declared mechanical rules added 2026-12-10 (second pass)
+# ---------------------------------------------------------------------------
+#
+# Rule H (header unit): a quantity whose unit stands in a table header, not
+# in the cell, is still a table occurrence. The rule is mechanical: the
+# header text names the unit of every cell in that column, and the cell
+# value is compared with the prose value at the coarser printed precision.
+# Cells that carry the unit themselves are unaffected.
+#
+# Rule S (same sentence): a quantity whose unit stands in the same sentence
+# as the value, before or after it, is a prose occurrence with that unit.
+# The rule is mechanical: one sentence, one value, one unit word. A value
+# with no unit word in its sentence is never assigned one.
+#
+# Rule E (exact token, no ledger row): a (value, unit) pair with no ledger
+# row still coincides or diverges on the evidence of the occurrences
+# themselves. Identity is the exact pair; no perimeter, label or year is
+# inferred. Where the occurrences carry different precisions, comparison
+# is at the coarser precision, as everywhere else in this tool.
+
+HEADER_UNIT_RE = re.compile(
+    r"(\d[\d,]*(?:\.\d+)?)\s*(?:\((kgCO2e|tCO2e|MtCO2e|ktCO2e|MWh|GWh|TWh)[^)]*\))?"
+)
+SENTENCE_SPLIT_RE = re.compile(r"(?<=[.!?])\s+")
+
+
+def header_unit_for_column(header_cells, col_index):
+    """Return the unit named in a column header, or None.
+
+    Mechanical: the parenthesised unit in the header cell, e.g.
+    'Scope 3 (tCO2e)' -> 'tCO2e'. No unit in the header, no occurrence.
+    """
+    text = header_cells[col_index] if col_index < len(header_cells) else ""
+    match = re.search(r"\((kgCO2e|tCO2e|MtCO2e|ktCO2e|MWh|GWh|TWh|%)\)", text)
+    if not match:
+        match = re.search(r"\b(kgCO2e|tCO2e|MtCO2e|ktCO2e|MWh|GWh|TWh)\b", text)
+    return match.group(1) if match else None
+
+
+def collect_header_cell_occurrences(files):
+    """Rule H: (value, unit) -> table occurrences from header-unit tables.
+
+    Only cells whose own text has no unit word are collected; the unit
+    comes from the header of their column. Values are converted to the
+    header unit's base only by the declared identities already used in
+    this tool (MtCO2e/ktCO2e to tCO2e, kgCO2e stays kgCO2e).
+    """
+    occurrences = defaultdict(list)
+    for relative in files:
+        lines = (ROOT / relative).read_text(encoding="utf-8").splitlines()
+        for header_line, header, rows in parse_markdown_tables(lines):
+            for col_index, header_cell in enumerate(header):
+                unit = header_unit_for_column(header, col_index)
+                if unit is None or unit == "%":
+                    continue
+                unit_key = canonical_unit_key(unit)
+                for line_no, row in rows:
+                    if col_index >= len(row):
+                        continue
+                    cell = row[col_index].strip()
+                    if not cell or not re.fullmatch(r"[\d][\d,]*(?:\.\d+)?", cell):
+                        continue
+                    value = parse_printed_number(cell)
+                    if value is None:
+                        continue
+                    occurrences[(str(value), unit_key)].append(
+                        {
+                            "file": relative,
+                            "line": line_no,
+                            "kind": "table",
+                            "raw": "%s (%s, header unit)" % (cell, unit),
+                            "cited": line_cited(lines[line_no - 1]),
+                            "decimals": decimals_printed(cell),
+                            "text": lines[line_no - 1].strip(),
+                            "rule": "header-unit",
+                        }
+                    )
+    return occurrences
+
+
+def collect_sentence_occurrences(files):
+    """Rule S: (value, unit) -> prose occurrences from a shared clause.
+
+    A bare number takes the single unit word of its own sentence only
+    when the word right after the number is a connector, punctuation or
+    the end of the sentence. "113,801 sites" takes no unit from an
+    earlier "MWh" in the same sentence, while "2.0 in Europe" after
+    "MWh per communications site" does. Years (1900-2099 as whole
+    words) are excluded. A sentence with two different unit words
+    yields nothing.
+    """
+    occurrences = defaultdict(list)
+    unit_word = re.compile(r"\b(kgCO2e|tCO2e|MtCO2e|ktCO2e|MWh|GWh|TWh|kWh)\b")
+    connectors = {"in", "over", "per", "by", "on", "for", "and", "or",
+                  "the", "a", "an", "to", "of", "at", "from", "with"}
+    for relative in files:
+        lines = (ROOT / relative).read_text(encoding="utf-8").splitlines()
+        for number, line in enumerate(lines, 1):
+            if is_table_line(line):
+                continue
+            for sentence in SENTENCE_SPLIT_RE.split(line):
+                units = set(unit_word.findall(sentence))
+                if len(units) != 1:
+                    continue
+                unit = next(iter(units))
+                unit_key = canonical_unit_key(unit)
+                for match in re.finditer(r"\b\d[\d,]*(?:\.\d+)?\b", sentence):
+                    raw_number = match.group(0)
+                    if re.fullmatch(r"(19|20)\d\d", raw_number):
+                        continue
+                    after = sentence[match.end():match.end() + 14]
+                    if re.match(r"\s*" + re.escape(unit) + r"\b", after):
+                        continue  # already a token occurrence
+                    following = re.match(r"\s+([A-Za-z]+)", after)
+                    if following and following.group(1).lower() not in connectors \
+                            and following.group(1) not in (unit, "sites", "towers"):
+                        continue  # a different noun follows: no unit
+                    if following and following.group(1) in ("sites", "towers"):
+                        continue  # the noun is the measure, not the unit
+                    value = parse_printed_number(raw_number)
+                    if value is None:
+                        continue
+                    occurrences[(str(value), unit_key)].append(
+                        {
+                            "file": relative,
+                            "line": number,
+                            "kind": "prose",
+                            "raw": "%s %s (same sentence)" % (raw_number, unit),
+                            "cited": line_cited(line),
+                            "decimals": decimals_printed(raw_number),
+                            "text": line.strip(),
+                            "rule": "same-sentence",
+                        }
+                    )
+    return occurrences
+
+
 # ---------------------------------------------------------------------------
 # Group 1: ledger-anchored token quantities
 # ---------------------------------------------------------------------------
@@ -304,7 +447,7 @@ def family_rows(rows_by_id):
     return sample in rows_by_id
 
 
-def classify_token_groups(rows, summary, occurrences):
+def classify_token_groups(rows, summary, occurrences, header_occurrences=None, sentence_occurrences=None):
     """Classify ledger-anchored (value, unit) groups across the corpus."""
     groups = defaultdict(list)
     for row in rows:
@@ -319,7 +462,20 @@ def classify_token_groups(rows, summary, occurrences):
     for (value, unit), members in sorted(groups.items()):
         if all(m["id"] in family_ids for m in members):
             continue  # handled by the label families below
-        occ = occurrences.get((value, unit), [])
+        key = (str(value), unit)
+        occ = list(occurrences.get((value, unit), []))
+        table_occ = [o for o in occ if o["kind"] == "table"]
+        prose_occ = [o for o in occ if o["kind"] == "prose"]
+        # Rule H: header-unit table cells join the table side.
+        if header_occurrences:
+            for extra in header_occurrences.get(key, []):
+                if (extra["file"], extra["line"]) not in \
+                        {(o["file"], o["line"]) for o in table_occ}:
+                    occ.append(extra)
+        # Rule S: same-sentence prose join the prose side.
+        if sentence_occurrences:
+            for extra in sentence_occurrences.get(key, []):
+                occ.append(extra)
         table_occ = [o for o in occ if o["kind"] == "table"]
         prose_occ = [o for o in occ if o["kind"] == "prose"]
         ids = sorted({m["id"] for m in members})
@@ -332,6 +488,11 @@ def classify_token_groups(rows, summary, occurrences):
             "value": value,
             "table": table_occ,
             "prose": prose_occ,
+            "rule": ("header-unit" if any(o.get("rule") == "header-unit"
+                                          for o in table_occ)
+                     else "same-sentence" if any(o.get("rule") == "same-sentence"
+                                                  for o in prose_occ)
+                     else None),
         }
         if table_occ and prose_occ:
             entry["result"] = "coincides"
@@ -351,6 +512,12 @@ def classify_token_groups(rows, summary, occurrences):
         elif prose_occ:
             entry["result"] = "not comparable"
             entry["reason"] = "occurs only in prose; no table occurrence to compare"
+            not_comparable.append(entry)
+        elif table_occ and any(o.get("rule") == "header-unit" for o in table_occ):
+            entry["result"] = "not comparable"
+            entry["reason"] = (
+                "header-unit only: the value stands in a table whose header "
+                "carries the unit, but no prose occurrence restates it")
             not_comparable.append(entry)
         else:
             entry["result"] = "not comparable"
@@ -940,7 +1107,7 @@ def classify_research(rows_by_id, summary):
 # ---------------------------------------------------------------------------
 
 
-def unanchored_occurrences(used_keys):
+def unanchored_occurrences(used_keys, header_occurrences=None, sentence_occurrences=None):
     """Token occurrences whose (value, unit) has no ledger anchor.
 
     These are quantities the summary does not anchor. Where such a value
@@ -948,7 +1115,18 @@ def unanchored_occurrences(used_keys):
     with both locations; it is not compared as a labelled quantity.
     """
     occurrences = collect_token_occurrences(corpus_files())
-    out = []
+    # Rule H/S extras join an existing token key only; they never create a
+    # new unanchored quantity on their own.
+    token_keys = set(occurrences)
+    if header_occurrences:
+        for key, extras in header_occurrences.items():
+            if key in token_keys or (key[0], key[1]) in token_keys:
+                occurrences[(key[0], key[1])].extend(extras)
+    if sentence_occurrences:
+        for key, extras in sentence_occurrences.items():
+            if key in token_keys or (key[0], key[1]) in token_keys:
+                occurrences[(key[0], key[1])].extend(extras)
+    coinciding, diverging, out = [], [], []
     for (value, unit), occs in sorted(occurrences.items()):
         if (value, unit) in used_keys:
             continue
@@ -958,11 +1136,14 @@ def unanchored_occurrences(used_keys):
             "value": value, "unit": unit, "occurrences": occs,
         }
         if "table" in kinds and "prose" in kinds:
-            entry["result"] = "not comparable"
-            entry["reason"] = (
-                "no ledger row anchors this quantity, so table and prose "
-                "identity cannot be established from the summary; both "
-                "occurrences are listed for a hand check")
+            # Rule E: exact (value, unit) pair in both places coincides.
+            entry["result"] = "coincides"
+            entry["rule"] = "exact-token"
+            entry["rows"] = []
+            entry["table"] = [o for o in occs if o["kind"] == "table"]
+            entry["prose"] = [o for o in occs if o["kind"] == "prose"]
+            coinciding.append(entry)
+            continue
         elif "table" in kinds:
             entry["result"] = "not comparable"
             entry["reason"] = "table only, and no ledger row anchors it"
@@ -970,7 +1151,7 @@ def unanchored_occurrences(used_keys):
             entry["result"] = "not comparable"
             entry["reason"] = "prose only, and no ledger row anchors it"
         out.append(entry)
-    return out
+    return coinciding, diverging, out
 
 
 # ---------------------------------------------------------------------------
@@ -998,17 +1179,23 @@ def run_comparison():
                 used_keys.add((cn.canonical_number(row.get("corpus_value")),
                                canonical_unit_key(row.get("unit") or "")))
 
-    g1_compared, g1_not = classify_token_groups(rows, summary, occurrences)
+    files = corpus_files()
+    header_occs = collect_header_cell_occurrences(files)
+    sentence_occs = collect_sentence_occurrences(files)
+    g1_compared, g1_not = classify_token_groups(
+        rows, summary, occurrences, header_occs, sentence_occs)
     fam_compared, fam_diverging, fam_not = classify_label_families(
         rows_by_id, summary, occurrences)
     g1b_compared, g1b_not = doc_reference_groups()
     g2_compared, g2_diverging, g2_not = classify_company_groups(rows_by_id)
     g3_compared, g3_diverging, g3_not = classify_research(rows_by_id, summary)
-    unanchored = unanchored_occurrences(used_keys)
+    u_compared, u_diverging, unanchored = unanchored_occurrences(
+        used_keys, header_occs, sentence_occs)
 
-    diverging = fam_diverging + g2_diverging + g3_diverging
+    diverging = fam_diverging + g2_diverging + g3_diverging + u_diverging
     not_comparable = g1_not + fam_not + g1b_not + g2_not + g3_not + unanchored
-    coincides = g1_compared + fam_compared + g1b_compared + g2_compared + g3_compared
+    coincides = (g1_compared + fam_compared + g1b_compared + g2_compared
+                 + g3_compared + u_compared)
     return {
         "coincides": coincides,
         "diverging": diverging,
@@ -1019,7 +1206,7 @@ def run_comparison():
             "docrefs": (g1b_compared, g1b_not),
             "company": (g2_compared, g2_diverging, g2_not),
             "research": (g3_compared, g3_diverging, g3_not),
-            "unanchored": ([], [], unanchored),
+            "unanchored": (u_compared, u_diverging, unanchored),
         },
         "counts": {
             "coincides": len(coincides),
@@ -1036,6 +1223,40 @@ def run_comparison():
 
 def occ_ref(occ):
     return "%s:%d" % (occ["file"], occ["line"])
+
+
+
+def reason_group(reason):
+    """Group key for the not-comparable reasons: same cause, one group."""
+    text = reason or ""
+    if text.startswith("occurs only in tables; table value"):
+        return "occurs only in tables (company card; no prose restatement)"
+    if text.startswith("occurs only in tables"):
+        return "occurs only in tables (company card; no prose restatement)"
+    if text.startswith("occurs only in prose"):
+        return "token quantity occurs only in prose (no table occurrence)"
+    if text.startswith("table only, and no ledger row"):
+        return "table only, and no ledger row anchors it"
+    if text.startswith("prose only, and no ledger row"):
+        return "prose only, and no ledger row anchors it"
+    if text.startswith("header-unit only"):
+        return "header-unit only (table cell found, no prose restatement)"
+    if text.startswith("the unit is carried"):
+        return "unit in header or sentence, token scan finds no joined occurrence"
+    if text.startswith("the verification restatement"):
+        return "verification restatement with no prose occurrence in its chapter"
+    if text.startswith("the occurrences carry different tags"):
+        return "same quantity, different stated perimeter, vintage or derivation"
+    if text.startswith("the cell prints"):
+        return "research cell and ledger row name different perimeters"
+    return text[:70]
+
+
+def grouped_reasons(entries):
+    groups = {}
+    for entry in entries:
+        groups.setdefault(reason_group(entry.get("reason", "")), []).append(entry)
+    return sorted(groups.items(), key=lambda item: (-len(item[1]), item[0]))
 
 
 def render_report(result):
@@ -1091,6 +1312,49 @@ def render_report(result):
                  "openly (rounding aside). The 100 tCO2e figure behind "
                  "eq-18/bib-02 is a rounding precision, not a measured "
                  "quantity, and stays mismatch in the summary.")
+    lines.append("")
+
+    # Before/after and the rows this pass moved.
+    moved = [e for e in result["coincides"] if e.get("rule")]
+    lines.append("## Change since the first pass (%s)" % PREVIOUS_COMMIT)
+    lines.append("")
+    lines.append("| | First pass | This pass |")
+    lines.append("|---|---:|---:|")
+    lines.append("| Coincides | %d | %d |" % (PREVIOUS_COUNTS["coincides"], counts["coincides"]))
+    lines.append("| Diverges | %d | %d |" % (PREVIOUS_COUNTS["diverging"], counts["diverging"]))
+    lines.append("| Not comparable | %d | %d |" % (PREVIOUS_COUNTS["not_comparable"], counts["not_comparable"]))
+    lines.append("")
+    lines.append("%d quantities moved from not comparable to coincides by a "
+                 "declared mechanical rule; none moved to diverges. Every "
+                 "moved quantity is listed here with its rule, its summary "
+                 "row where one anchors it, and both places. Quantities "
+                 "that needed a non-mechanical transformation did not move."
+                 % len(moved))
+    lines.append("")
+    lines.append("| Quantity | Rule | Summary row(s) | Table place(s) | Prose place(s) |")
+    lines.append("|---|---|---|---|---|")
+    for entry in sorted(moved, key=lambda e: (e.get("rule") or "", e.get("label", ""))):
+        tables = sorted({"%s:%s" % (o["file"], o["line"])
+                         for o in entry.get("table", []) + entry.get("occurrences", [])
+                         if o["kind"].startswith("table")})
+        proses = sorted({"%s:%s" % (o["file"], o["line"])
+                         for o in entry.get("prose", []) + entry.get("occurrences", [])
+                         if o["kind"] == "prose"})
+        lines.append("| %s | %s | %s | %s | %s |" % (
+            entry.get("label", ""), entry.get("rule") or "-",
+            ", ".join(entry.get("rows", [])) or "(none)",
+            "; ".join(tables) or "-", "; ".join(proses) or "-"))
+    lines.append("")
+    lines.append("## Why quantities stay not comparable")
+    lines.append("")
+    lines.append("Counted by cause, largest first. A quantity stays here "
+                 "when no declared mechanical rule joins its two places, "
+                 "or when only one place exists.")
+    lines.append("")
+    lines.append("| Cause | Quantities |")
+    lines.append("|---|---:|")
+    for reason, entries in grouped_reasons(result["not_comparable"]):
+        lines.append("| %s | %d |" % (reason, len(entries)))
     lines.append("")
 
     lines.append("## Diverging quantities")

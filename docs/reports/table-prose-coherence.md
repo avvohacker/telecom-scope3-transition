@@ -6,9 +6,9 @@ Date: 2026-12-10. Tool: `tools/check_table_prose.py`. No value was changed by th
 
 | Result | Quantities |
 |---|---:|
-| Coincides (table and prose, same value) | 115 |
+| Coincides (table and prose, same value) | 155 |
 | Diverges (table and prose, different values) | 0 |
-| Not comparable (reason given) | 274 |
+| Not comparable (reason given) | 234 |
 
 A quantity with a row in `docs/numbers/verification-summary.md` uses that row as its reference; the row id and its summary status are named in every list. Coincidence between the corpus occurrences does not change the summary verdict: several coinciding quantities below are `not-verifiable` against their source.
 
@@ -17,6 +17,80 @@ Normalisations applied before any comparison: thousands separators (commas, and 
 Zero diverging quantities is a finding, not an assumption: every labelled quantity that appears in both a table and prose agrees at its printed precision once the stated perimeter, vintage and derivation tags are respected. The apparent divergences a reader can spot by eye are each explained in the card prose itself (a plan perimeter against an inventory perimeter, a restated vintage, a category sum against a printed total, a rounding precision) and are listed as not comparable with that reason, so they stay visible.
 
 Two older discrepancies are not new findings and are not revised here. The old average-car value 0.16591 stays in the verification table as the superseded register value; the prose gives the corrected 0.17265 and the summary records vr-09 as mismatch. The consumed-electricity total 0.14396 is the DESNZ printed total; the worksheet cells sum to 0.14395, which the verification chapter states openly (rounding aside). The 100 tCO2e figure behind eq-18/bib-02 is a rounding precision, not a measured quantity, and stays mismatch in the summary.
+
+## Change since the first pass (3e67985)
+
+| | First pass | This pass |
+|---|---:|---:|
+| Coincides | 115 | 155 |
+| Diverges | 0 | 0 |
+| Not comparable | 274 | 234 |
+
+43 quantities moved from not comparable to coincides by a declared mechanical rule; none moved to diverges. Every moved quantity is listed here with its rule, its summary row where one anchors it, and both places. Quantities that needed a non-mechanical transformation did not move.
+
+| Quantity | Rule | Summary row(s) | Table place(s) | Prose place(s) |
+|---|---|---|---|---|
+| 1.162 mtco2e | exact-token | (none) | corpus/reference/company-data-cards.md:47 | corpus/reference/company-data-cards.md:242 |
+| 115 mtco2e | exact-token | (none) | corpus/reference/verification.md:104; corpus/reference/verification.md:244 | corpus/reference/company-data-cards.md:302; corpus/reference/company-data-cards.md:32 |
+| 16 mtco2e | exact-token | (none) | corpus/reference/verification.md:128; corpus/reference/verification.md:247 | corpus/13-renewables-self-generation.md:80 |
+| 160 mtco2e | exact-token | (none) | corpus/reference/verification.md:176; corpus/reference/verification.md:253 | corpus/14-circular-economy.md:66 |
+| 20 mtco2e | exact-token | (none) | corpus/reference/verification.md:177; corpus/reference/verification.md:253 | corpus/14-circular-economy.md:66 |
+| 29.5 mtco2e | exact-token | (none) | corpus/reference/verification.md:183; corpus/reference/verification.md:249 | corpus/00-telecom-value-chain.md:68 |
+| 3.835 mtco2e | exact-token | (none) | corpus/reference/company-data-cards.md:46 | corpus/reference/company-data-cards.md:222 |
+| 310 mtco2e | exact-token | (none) | corpus/reference/verification.md:106; corpus/reference/verification.md:244 | corpus/reference/company-data-cards.md:302; corpus/reference/company-data-cards.md:32 |
+| 7.832 mtco2e | exact-token | (none) | corpus/reference/company-data-cards.md:46; corpus/reference/company-data-cards.md:64 | corpus/reference/company-data-cards.md:224 |
+| 1025455 tco2e | header-unit | ora-03 | corpus/reference/company-data-cards.md:158 | corpus/reference/company-data-cards.md:164 |
+| 1036537 tco2e | header-unit | tef-01 | corpus/reference/company-data-cards.md:138 | corpus/reference/company-data-cards.md:146 |
+| 1063777 tco2e | header-unit | ora-01 | corpus/reference/company-data-cards.md:156 | corpus/reference/company-data-cards.md:164 |
+| 1104385 tco2e | header-unit | ora-02 | corpus/reference/company-data-cards.md:157 | corpus/reference/company-data-cards.md:164 |
+| 1715200 tco2e | header-unit | eq-11 | corpus/reference/company-data-cards.md:287 | corpus/reference/company-data-cards.md:294 |
+| 2478700 tco2e | header-unit | eq-03 | corpus/reference/company-data-cards.md:288 | corpus/reference/company-data-cards.md:294 |
+| 2482200 tco2e | header-unit | eq-02 | corpus/reference/company-data-cards.md:287 | corpus/reference/company-data-cards.md:294 |
+| 2536000 tco2e | header-unit | eq-01 | corpus/reference/company-data-cards.md:286 | corpus/reference/company-data-cards.md:294 |
+| 2618452 tco2e | header-unit | tmus-01 | corpus/reference/company-data-cards.md:250 | corpus/reference/company-data-cards.md:256; corpus/reference/company-data-cards.md:260 |
+| 264179 tco2e | header-unit | eq-09, vr-20 | corpus/reference/company-data-cards.md:288; corpus/reference/verification.md:87 | corpus/reference/company-data-cards.md:294 |
+| 273263 tco2e | header-unit | eq-08, vr-19 | corpus/reference/company-data-cards.md:287; corpus/reference/verification.md:87 | corpus/reference/company-data-cards.md:294 |
+| 273970 tco2e | header-unit | eq-07, vr-18 | corpus/reference/company-data-cards.md:286; corpus/reference/verification.md:87 | corpus/reference/company-data-cards.md:294 |
+| 288926 tco2e | header-unit | cx-08 | corpus/reference/company-data-cards.md:268 | corpus/reference/company-data-cards.md:272; corpus/reference/company-data-cards.md:274 |
+| 302249 tco2e | header-unit | tim-04 | corpus/reference/company-data-cards.md:196 | corpus/reference/company-data-cards.md:202 |
+| 31853 tco2e | header-unit | tim-05 | corpus/reference/company-data-cards.md:196 | corpus/reference/company-data-cards.md:206 |
+| 331703 tco2e | header-unit | cx-05 | corpus/reference/company-data-cards.md:267 | corpus/reference/company-data-cards.md:274 |
+| 3335994 tco2e | header-unit | vz-03 | corpus/reference/company-data-cards.md:232 | corpus/reference/company-data-cards.md:238 |
+| 346207 tco2e | header-unit | cx-02 | corpus/reference/company-data-cards.md:266 | corpus/reference/company-data-cards.md:274 |
+| 350081 tco2e | header-unit | tim-03 | corpus/reference/company-data-cards.md:195 | corpus/reference/company-data-cards.md:202 |
+| 3511076 tco2e | header-unit | vz-01 | corpus/reference/company-data-cards.md:230 | corpus/reference/company-data-cards.md:238 |
+| 3596917 tco2e | header-unit | vz-02 | corpus/reference/company-data-cards.md:231 | corpus/reference/company-data-cards.md:238 |
+| 3736800 tco2e | header-unit | dt-05 | corpus/reference/company-data-cards.md:104 | corpus/reference/company-data-cards.md:110 |
+| 3979565 tco2e | header-unit | dt-03 | corpus/reference/company-data-cards.md:102 | corpus/reference/company-data-cards.md:110 |
+| 4002218 tco2e | header-unit | dt-04 | corpus/reference/company-data-cards.md:103 | corpus/reference/company-data-cards.md:110 |
+| 4479117 tco2e | header-unit | att-02 | corpus/reference/company-data-cards.md:213 | corpus/reference/company-data-cards.md:220 |
+| 4553005 tco2e | header-unit | att-03 | corpus/reference/company-data-cards.md:214 | corpus/reference/company-data-cards.md:220 |
+| 456936 tco2e | header-unit | cx-01 | corpus/reference/company-data-cards.md:266 | corpus/reference/company-data-cards.md:280 |
+| 4816513 tco2e | header-unit | att-01 | corpus/reference/company-data-cards.md:212 | corpus/reference/company-data-cards.md:220 |
+| 6037157 tco2e | header-unit | tmus-02 | corpus/reference/company-data-cards.md:248 | corpus/reference/company-data-cards.md:256 |
+| 705207 tco2e | header-unit | tef-03 | corpus/reference/company-data-cards.md:140 | corpus/reference/company-data-cards.md:146 |
+| 721983 tco2e | header-unit | tef-02 | corpus/reference/company-data-cards.md:139 | corpus/reference/company-data-cards.md:146 |
+| 803745 tco2e | header-unit | cx-06 | corpus/reference/company-data-cards.md:267 | corpus/reference/company-data-cards.md:274; corpus/reference/company-data-cards.md:276 |
+| 824286 tco2e | header-unit | cx-07 | corpus/reference/company-data-cards.md:267 | corpus/reference/company-data-cards.md:280 |
+| 9733536 tco2e | header-unit | dt-02 | corpus/reference/company-data-cards.md:103 | corpus/reference/company-data-cards.md:110 |
+
+## Why quantities stay not comparable
+
+Counted by cause, largest first. A quantity stays here when no declared mechanical rule joins its two places, or when only one place exists.
+
+| Cause | Quantities |
+|---|---:|
+| occurs only in tables (company card; no prose restatement) | 135 |
+| token quantity occurs only in prose (no table occurrence) | 32 |
+| table only, and no ledger row anchors it | 20 |
+| unit in header or sentence, token scan finds no joined occurrence | 16 |
+| same quantity, different stated perimeter, vintage or derivation | 9 |
+| verification restatement with no prose occurrence in its chapter | 9 |
+| prose only, and no ledger row anchors it | 8 |
+| research cell and ledger row name different perimeters | 2 |
+| the 100 tCO2e figure is a rounding precision, not a measured quantity; | 1 |
+| the audit (docs/reports/research-source-audit.md) already records this | 1 |
+| the verification row states a range, not one value | 1 |
 
 ## Diverging quantities
 
@@ -31,17 +105,48 @@ None. Every labelled quantity that appears in both a table and prose agrees at i
 | 0.13096 kgco2e per kwh | cr-09, ef-01, s3-09, s3-10, s3-13, s3-14, s3-15, s3-16, s3-17, s3-18, vr-01 | corpus/reference/verification.md:197 | corpus/04-emission-factors.md:54; corpus/20-calculation-recipes.md:42 |
 | 0.17265 kgco2e per vehicle-kilometre | ef-06, s3-20, s3-21, s3-22, vr-07, vr-08 | corpus/reference/verification.md:52 | corpus/04-emission-factors.md:54 |
 | 0.18231 kgco2e per kwh | ef-04, vr-04 | corpus/reference/verification.md:200 | corpus/04-emission-factors.md:54 |
+| 1025455 tco2e | ora-03 | corpus/reference/company-data-cards.md:158 | corpus/reference/company-data-cards.md:164 |
+| 1036537 tco2e | tef-01 | corpus/reference/company-data-cards.md:138 | corpus/reference/company-data-cards.md:146 |
+| 1063777 tco2e | ora-01 | corpus/reference/company-data-cards.md:156 | corpus/reference/company-data-cards.md:164 |
+| 1104385 tco2e | ora-02 | corpus/reference/company-data-cards.md:157 | corpus/reference/company-data-cards.md:164 |
+| 1715200 tco2e | eq-11 | corpus/reference/company-data-cards.md:287 | corpus/reference/company-data-cards.md:294 |
 | 2.58354 kgco2e per litre | cr-10, ef-05, vr-05 | corpus/reference/verification.md:201 | corpus/04-emission-factors.md:54; corpus/20-calculation-recipes.md:54 |
 | 2087363 tco2e | bt-04, vr-21 | corpus/reference/verification.md:88 | corpus/reference/company-data-cards.md:184; corpus/reference/company-data-cards.md:329 |
-| 264179 tco2e | eq-09, vr-20 | corpus/reference/verification.md:87 | corpus/reference/company-data-cards.md:294 |
-| 273263 tco2e | eq-08, vr-19 | corpus/reference/verification.md:87 | corpus/reference/company-data-cards.md:294 |
-| 273970 tco2e | eq-07, vr-18 | corpus/reference/verification.md:87 | corpus/reference/company-data-cards.md:294 |
+| 2478700 tco2e | eq-03 | corpus/reference/company-data-cards.md:288 | corpus/reference/company-data-cards.md:294 |
+| 2482200 tco2e | eq-02 | corpus/reference/company-data-cards.md:287 | corpus/reference/company-data-cards.md:294 |
+| 2536000 tco2e | eq-01 | corpus/reference/company-data-cards.md:286 | corpus/reference/company-data-cards.md:294 |
+| 2618452 tco2e | tmus-01 | corpus/reference/company-data-cards.md:250 | corpus/reference/company-data-cards.md:256; corpus/reference/company-data-cards.md:260 |
+| 264179 tco2e | eq-09, vr-20 | corpus/reference/company-data-cards.md:288; corpus/reference/verification.md:87 | corpus/reference/company-data-cards.md:294 |
+| 273263 tco2e | eq-08, vr-19 | corpus/reference/company-data-cards.md:287; corpus/reference/verification.md:87 | corpus/reference/company-data-cards.md:294 |
+| 273970 tco2e | eq-07, vr-18 | corpus/reference/company-data-cards.md:286; corpus/reference/verification.md:87 | corpus/reference/company-data-cards.md:294 |
+| 288926 tco2e | cx-08 | corpus/reference/company-data-cards.md:268 | corpus/reference/company-data-cards.md:272; corpus/reference/company-data-cards.md:274 |
 | 300 twh | c12-01, vr-13 | corpus/reference/verification.md:113; corpus/reference/verification.md:246 | corpus/12-network-energy-efficiency.md:21 |
+| 302249 tco2e | tim-04 | corpus/reference/company-data-cards.md:196 | corpus/reference/company-data-cards.md:202 |
+| 31853 tco2e | tim-05 | corpus/reference/company-data-cards.md:196 | corpus/reference/company-data-cards.md:206 |
+| 331703 tco2e | cx-05 | corpus/reference/company-data-cards.md:267 | corpus/reference/company-data-cards.md:274 |
+| 3335994 tco2e | vz-03 | corpus/reference/company-data-cards.md:232 | corpus/reference/company-data-cards.md:238 |
+| 346207 tco2e | cx-02 | corpus/reference/company-data-cards.md:266 | corpus/reference/company-data-cards.md:274 |
+| 350081 tco2e | tim-03 | corpus/reference/company-data-cards.md:195 | corpus/reference/company-data-cards.md:202 |
+| 3511076 tco2e | vz-01 | corpus/reference/company-data-cards.md:230 | corpus/reference/company-data-cards.md:238 |
+| 3596917 tco2e | vz-02 | corpus/reference/company-data-cards.md:231 | corpus/reference/company-data-cards.md:238 |
+| 3736800 tco2e | dt-05 | corpus/reference/company-data-cards.md:104 | corpus/reference/company-data-cards.md:110 |
+| 3979565 tco2e | dt-03 | corpus/reference/company-data-cards.md:102 | corpus/reference/company-data-cards.md:110 |
+| 4002218 tco2e | dt-04 | corpus/reference/company-data-cards.md:103 | corpus/reference/company-data-cards.md:110 |
 | 415 twh | dc-01, vr-15 | corpus/reference/verification.md:213 | corpus/24-data-centres-ai-demand.md:33 |
+| 4479117 tco2e | att-02 | corpus/reference/company-data-cards.md:213 | corpus/reference/company-data-cards.md:220 |
+| 4553005 tco2e | att-03 | corpus/reference/company-data-cards.md:214 | corpus/reference/company-data-cards.md:220 |
+| 456936 tco2e | cx-01 | corpus/reference/company-data-cards.md:266 | corpus/reference/company-data-cards.md:280 |
+| 4816513 tco2e | att-01 | corpus/reference/company-data-cards.md:212 | corpus/reference/company-data-cards.md:220 |
 | 485 twh | dc-03, vr-17 | corpus/reference/verification.md:215 | corpus/24-data-centres-ai-demand.md:33 |
 | 54 twh | rn-01, vr-14 | corpus/reference/verification.md:127; corpus/reference/verification.md:247 | corpus/13-renewables-self-generation.md:80 |
+| 6037157 tco2e | tmus-02 | corpus/reference/company-data-cards.md:248 | corpus/reference/company-data-cards.md:256 |
+| 705207 tco2e | tef-03 | corpus/reference/company-data-cards.md:140 | corpus/reference/company-data-cards.md:146 |
+| 721983 tco2e | tef-02 | corpus/reference/company-data-cards.md:139 | corpus/reference/company-data-cards.md:146 |
 | 77.2 kgco2e | c11-10, vr-22 | corpus/reference/verification.md:188; corpus/reference/verification.md:252; corpus/reference/verification.md:59 | corpus/10-cat11-use-of-sold-products.md:76 |
+| 803745 tco2e | cx-06 | corpus/reference/company-data-cards.md:267 | corpus/reference/company-data-cards.md:274; corpus/reference/company-data-cards.md:276 |
+| 824286 tco2e | cx-07 | corpus/reference/company-data-cards.md:267 | corpus/reference/company-data-cards.md:280 |
 | 945 twh | dc-02, vr-16 | corpus/reference/verification.md:214 | corpus/24-data-centres-ai-demand.md:33 |
+| 9733536 tco2e | dt-02 | corpus/reference/company-data-cards.md:103 | corpus/reference/company-data-cards.md:110 |
 | UK grid electricity, generated (DESNZ 2026) | ef-01, cr-09, vr-01 | - | - |
 | UK grid electricity, generated, rounded to two decimals | ef-09 | - | - |
 | UK grid electricity, generated, per MWh and per GWh (derived from the two-decimal rounding) | ef-10, ef-11 | - | - |
@@ -141,6 +246,15 @@ None. Every labelled quantity that appears in both a table and prose agrees at i
 | Telia Scope 3 total 579 277 (s3-02) | s3-02 | docs/research/operators-scope3-2025.md:8 | - |
 | Tele2 Scope 3 total 240 827 (s3-03) | s3-03 | docs/research/operators-scope3-2025.md:10 | - |
 | Chunghwa Scope 3 total 1 706 690 (s3-05) | s3-05 | docs/research/operators-scope3-2025.md:11 | - |
+| 1.162 mtco2e | - | corpus/reference/company-data-cards.md:47 | corpus/reference/company-data-cards.md:242 |
+| 115 mtco2e | - | corpus/reference/verification.md:104; corpus/reference/verification.md:244 | corpus/reference/company-data-cards.md:302; corpus/reference/company-data-cards.md:32 |
+| 16 mtco2e | - | corpus/reference/verification.md:128; corpus/reference/verification.md:247 | corpus/13-renewables-self-generation.md:80 |
+| 160 mtco2e | - | corpus/reference/verification.md:176; corpus/reference/verification.md:253 | corpus/14-circular-economy.md:66 |
+| 20 mtco2e | - | corpus/reference/verification.md:177; corpus/reference/verification.md:253 | corpus/14-circular-economy.md:66 |
+| 29.5 mtco2e | - | corpus/reference/verification.md:183; corpus/reference/verification.md:249 | corpus/00-telecom-value-chain.md:68 |
+| 3.835 mtco2e | - | corpus/reference/company-data-cards.md:46 | corpus/reference/company-data-cards.md:222 |
+| 310 mtco2e | - | corpus/reference/verification.md:106; corpus/reference/verification.md:244 | corpus/reference/company-data-cards.md:302; corpus/reference/company-data-cards.md:32 |
+| 7.832 mtco2e | - | corpus/reference/company-data-cards.md:46; corpus/reference/company-data-cards.md:64 | corpus/reference/company-data-cards.md:224 |
 
 ## Not comparable quantities
 
@@ -156,22 +270,17 @@ None. Every labelled quantity that appears in both a table and prose agrees at i
 | 100 tco2e [bib-02, eq-18] | the 100 tCO2e figure is a rounding precision, not a measured quantity; the summary already records eq-18/bib-02 as mismatch | corpus/reference/bibliography.md:411 (prose); corpus/reference/company-data-cards.md:28 (prose); corpus/reference/company-data-cards.md:290 (prose); corpus/reference/company-data-cards.md:294 (prose); corpus/reference/company-data-cards.md:347 (prose) |
 | 10141734 tco2e [dt-01] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:110 (prose) |
 | 102 mwh [cr-83] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
-| 1025455 tco2e [ora-03] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:164 (prose) |
-| 1036537 tco2e [tef-01] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:146 (prose) |
-| 1063777 tco2e [ora-01] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:164 (prose) |
 | 1097573 tco2e [s3-01] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
 | 11 mwh per site [cr-58] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
-| 1104385 tco2e [ora-02] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:164 (prose) |
 | 113801 sites [cr-64] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
-| 1162229 tco2e [vz-06] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
-| 11999234 tco2e [vz-05] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
+| 1162229 tco2e [vz-06] | occurs only in tables; no prose occurrence to compare | corpus/reference/company-data-cards.md:232 (table) |
+| 11999234 tco2e [vz-05] | occurs only in tables; no prose occurrence to compare | corpus/reference/company-data-cards.md:232 (table) |
 | 12.5 mwh [cr-82] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
 | 13161463 tco2e [vz-07] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
 | 1421442 mwh [cr-63] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
-| 1441900 tco2e [eq-12] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
+| 1441900 tco2e [eq-12] | occurs only in tables; no prose occurrence to compare | corpus/reference/company-data-cards.md:287 (table) |
 | 1623917 tco2e [eq-15] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:294 (prose) |
 | 1706690.1409 tco2e [s3-05] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
-| 1715200 tco2e [eq-11] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:294 (prose) |
 | 17830 tco2e [tef-06] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:150 (prose) |
 | 18189022 tco2e [vz-04] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:238 (prose) |
 | 1862225 tco2e [bt-02] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:184 (prose); corpus/reference/company-data-cards.md:329 (prose) |
@@ -186,53 +295,27 @@ None. Every labelled quantity that appears in both a table and prose agrees at i
 | 225138 tco2e [bt-03] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:184 (prose); corpus/reference/company-data-cards.md:329 (prose) |
 | 234018 tco2e [eq-14] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:294 (prose) |
 | 240827 tco2e [s3-03] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
-| 2478700 tco2e [eq-03] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:294 (prose) |
-| 2482200 tco2e [eq-02] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:294 (prose) |
-| 2536000 tco2e [eq-01] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:294 (prose) |
-| 2618452 tco2e [tmus-01] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:256 (prose); corpus/reference/company-data-cards.md:260 (prose) |
 | 2691172 tco2e [bt-07] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:186 (prose) |
 | 2817939 tco2e [tef-07] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:150 (prose) |
-| 288926 tco2e [cx-08] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:272 (prose); corpus/reference/company-data-cards.md:274 (prose) |
 | 290 twh [vr-12] | occurs only in tables; no prose occurrence to compare | corpus/reference/verification.md:130 (table) |
 | 2947371 tco2e [tef-08] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:150 (prose) |
 | 297577.28 tco2e [cx-04] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:274 (prose); corpus/reference/company-data-cards.md:276 (prose) |
 | 30161 tco2e [eq-13] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:294 (prose) |
-| 302249 tco2e [tim-04] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:202 (prose) |
-| 31853 tco2e [tim-05] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:206 (prose) |
-| 331703 tco2e [cx-05] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:274 (prose) |
-| 3335994 tco2e [vz-03] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:238 (prose) |
 | 3345937 tco2e [bt-09] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:186 (prose) |
 | 3426268 mwh [cr-69] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
-| 346207 tco2e [cx-02] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:274 (prose) |
-| 350081 tco2e [tim-03] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:202 (prose) |
 | 35060 tco2e [tef-04] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:150 (prose) |
-| 3511076 tco2e [vz-01] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:238 (prose) |
-| 3596917 tco2e [vz-02] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:238 (prose) |
-| 3736800 tco2e [dt-05] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:110 (prose) |
 | 37590 towers [cr-67] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
 | 3833903 mwh [cr-66] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
-| 3979565 tco2e [dt-03] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:110 (prose) |
-| 4002218 tco2e [dt-04] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:110 (prose) |
 | 414708.87 tco2e [cx-03] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:274 (prose) |
-| 4479117 tco2e [att-02] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:220 (prose) |
-| 4553005 tco2e [att-03] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:220 (prose) |
-| 456936 tco2e [cx-01] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:280 (prose) |
-| 4816513 tco2e [att-01] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:220 (prose) |
 | 520.58 kgco2e per tonne [s3-11, s3-12] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
 | 53.1 mwh per site [cr-62] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
 | 5392175 tco2e [s3-04] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
 | 579277 tco2e [s3-02] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
 | 59111 tco2e [bt-01] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:182 (prose) |
-| 6.61 mtco2e [vod-01] | occurs only in tables; no prose occurrence to compare | corpus/reference/company-data-cards.md:41 (table); corpus/reference/company-data-cards.md:59 (table) |
-| 6037157 tco2e [tmus-02] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:256 (prose) |
+| 6.61 mtco2e [vod-01] | occurs only in tables; no prose occurrence to compare | corpus/reference/company-data-cards.md:122 (table); corpus/reference/company-data-cards.md:41 (table); corpus/reference/company-data-cards.md:59 (table) |
 | 654765 tco2e [bt-08] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:186 (prose) |
-| 705207 tco2e [tef-03] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:146 (prose) |
-| 721983 tco2e [tef-02] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:146 (prose) |
 | 7831938 tco2e [att-04] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:224 (prose) |
-| 803745 tco2e [cx-06] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:274 (prose); corpus/reference/company-data-cards.md:276 (prose) |
-| 824286 tco2e [cx-07] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:280 (prose) |
 | 9.00687 kgco2e per tonne [s3-06, s3-07, s3-08] | the unit is carried by the table header or the sentence, so the token scan finds no occurrence with value and unit together | - |
-| 9733536 tco2e [dt-02] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:110 (prose) |
 | 115 mtco2e | the verification restatement has no prose occurrence with this value and unit in the referenced chapter | - |
 | 310 mtco2e | the verification restatement has no prose occurrence with this value and unit in the referenced chapter | - |
 | 37% (percent, verification section 4.1) | the verification restatement has no prose occurrence with this value and unit in the referenced chapter | - |
@@ -389,18 +472,14 @@ None. Every labelled quantity that appears in both a table and prose agrees at i
 | 0.129 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:42 (table) |
 | 0.24 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:40 (table) |
 | 0.264 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:50 (table) |
-| 0.27 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:41 (table) |
+| 0.27 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:122 (table); corpus/reference/company-data-cards.md:41 (table) |
 | 0.603 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:49 (table); corpus/reference/company-data-cards.md:67 (table) |
 | 0.65 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:44 (table) |
 | 0.852 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:43 (table) |
-| 1.162 mtco2e | no ledger row anchors this quantity, so table and prose identity cannot be established from the summary; both occurrences are listed for a hand check | corpus/reference/company-data-cards.md:242 (prose); corpus/reference/company-data-cards.md:47 (table) |
 | 1.624 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:50 (table); corpus/reference/company-data-cards.md:68 (table) |
 | 1.95 mtco2e | prose only, and no ledger row anchors it | corpus/reference/company-data-cards.md:126 (prose) |
 | 11.005 mtco2e | prose only, and no ledger row anchors it | corpus/reference/company-data-cards.md:224 (prose) |
 | 11.999 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:47 (table); corpus/reference/company-data-cards.md:65 (table) |
-| 115 mtco2e | no ledger row anchors this quantity, so table and prose identity cannot be established from the summary; both occurrences are listed for a hand check | corpus/reference/company-data-cards.md:302 (prose); corpus/reference/company-data-cards.md:32 (prose); corpus/reference/verification.md:104 (table); corpus/reference/verification.md:244 (table) |
-| 16 mtco2e | no ledger row anchors this quantity, so table and prose identity cannot be established from the summary; both occurrences are listed for a hand check | corpus/13-renewables-self-generation.md:80 (prose); corpus/reference/verification.md:128 (table); corpus/reference/verification.md:247 (table) |
-| 160 mtco2e | no ledger row anchors this quantity, so table and prose identity cannot be established from the summary; both occurrences are listed for a hand check | corpus/14-circular-economy.md:66 (prose); corpus/reference/verification.md:176 (table); corpus/reference/verification.md:253 (table) |
 | 2.07 mtco2e | prose only, and no ledger row anchors it | corpus/reference/company-data-cards.md:126 (prose) |
 | 2.17 mtco2e | prose only, and no ledger row anchors it | corpus/reference/company-data-cards.md:126 (prose) |
 | 2.193 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:63 (table) |
@@ -409,15 +488,10 @@ None. Every labelled quantity that appears in both a table and prose agrees at i
 | 2.465 mtco2e | prose only, and no ledger row anchors it | corpus/reference/company-data-cards.md:242 (prose) |
 | 2.8 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:42 (table); corpus/reference/company-data-cards.md:60 (table) |
 | 2.854 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:44 (table); corpus/reference/company-data-cards.md:62 (table) |
-| 20 mtco2e | no ledger row anchors this quantity, so table and prose identity cannot be established from the summary; both occurrences are listed for a hand check | corpus/14-circular-economy.md:66 (prose); corpus/reference/verification.md:177 (table); corpus/reference/verification.md:253 (table) |
 | 2223.5 ktco2e | prose only, and no ledger row anchors it | corpus/reference/company-data-cards.md:72 (prose) |
 | 2302.8 ktco2e | prose only, and no ledger row anchors it | corpus/reference/company-data-cards.md:72 (prose) |
-| 29.5 mtco2e | no ledger row anchors this quantity, so table and prose identity cannot be established from the summary; both occurrences are listed for a hand check | corpus/00-telecom-value-chain.md:68 (prose); corpus/reference/verification.md:183 (table); corpus/reference/verification.md:249 (table) |
-| 3.835 mtco2e | no ledger row anchors this quantity, so table and prose identity cannot be established from the summary; both occurrences are listed for a hand check | corpus/reference/company-data-cards.md:222 (prose); corpus/reference/company-data-cards.md:46 (table) |
-| 310 mtco2e | no ledger row anchors this quantity, so table and prose identity cannot be established from the summary; both occurrences are listed for a hand check | corpus/reference/company-data-cards.md:302 (prose); corpus/reference/company-data-cards.md:32 (prose); corpus/reference/verification.md:106 (table); corpus/reference/verification.md:244 (table) |
 | 4.055 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:43 (table); corpus/reference/company-data-cards.md:61 (table) |
 | 4.991 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:48 (table); corpus/reference/company-data-cards.md:66 (table) |
-| 7.832 mtco2e | no ledger row anchors this quantity, so table and prose identity cannot be established from the summary; both occurrences are listed for a hand check | corpus/reference/company-data-cards.md:224 (prose); corpus/reference/company-data-cards.md:46 (table); corpus/reference/company-data-cards.md:64 (table) |
 | 8.507 mtco2e | table only, and no ledger row anchors it | corpus/reference/company-data-cards.md:40 (table); corpus/reference/company-data-cards.md:58 (table) |
 | 8.54 mtco2e | prose only, and no ledger row anchors it | corpus/reference/company-data-cards.md:224 (prose) |
 

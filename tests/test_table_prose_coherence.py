@@ -35,6 +35,31 @@ class TestTableProseCoherence(unittest.TestCase):
         self.assertIn("Diverges (table and prose, different values) | 0 |",
                       committed)
 
+    def test_header_unit_rule_moves_quantities(self):
+        # Rule H: a cell whose unit stands in the header joins its prose
+        # restatement (ora-01: table cell 1,063,777 vs prose "1,063,777 tCO2e").
+        result = tp.run_comparison()
+        moved = [e for e in result["coincides"] if e.get("rule") == "header-unit"]
+        self.assertGreaterEqual(len(moved), 31)
+        ora = [e for e in moved if e["label"].startswith("1063777")]
+        self.assertEqual(len(ora), 1)
+        self.assertEqual(ora[0]["rows"], ["ora-01"])
+        self.assertTrue(any(o.get("rule") == "header-unit"
+                            for o in ora[0].get("table", [])))
+        # Rule E: exact token pair with no ledger row.
+        exact = [e for e in result["coincides"] if e.get("rule") == "exact-token"]
+        self.assertGreaterEqual(len(exact), 9)
+        self.assertTrue(all(e.get("table") and e.get("prose") for e in exact))
+        # Before/after is pinned: the first pass counts stay in the report.
+        self.assertEqual(tp.PREVIOUS_COUNTS,
+                         {"coincides": 115, "diverging": 0, "not_comparable": 274})
+
+    def test_same_sentence_guard_refuses_noun_measures(self):
+        # Rule S guard: "113,801 sites" must not take the sentence's MWh.
+        occurrences = tp.collect_sentence_occurrences(tp.corpus_files())
+        self.assertNotIn(("113801", "mwh"), occurrences)
+        self.assertNotIn(("37590", "mwh"), occurrences)
+
     def test_token_coincidences_name_summary_rows(self):
         result = tp.run_comparison()
         token_entries = [e for e in result["coincides"] if e.get("rows")]
