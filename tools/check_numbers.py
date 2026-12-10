@@ -751,7 +751,7 @@ def render(ledger):
         if row.get("chain"):
             note_html += '<br><span class="small">Chain: %s</span>' % e(row["chain"])
         table.append(
-            "        <tr data-verdict=\"%s\">\n"
+            "        <tr data-verdict=\"%s\" data-ledger-row=\"%s\">\n"
             "          <td><code>%s</code></td>\n"
             "          <td>%s</td>\n"
             "          <td>%s</td>\n"
@@ -760,7 +760,7 @@ def render(ledger):
             "          <td>%s</td>\n"
             "          <td>%s</td>\n"
             "        </tr>" % (
-                e(verdict), e(row["corpus_value"]), e(row["unit"]), source_html,
+                e(verdict), e(row.get("id") or ""), e(row["corpus_value"]), e(row["unit"]), source_html,
                 e(row.get("page") or ""), detail, card_html,
                 e(verdict), note_html))
 

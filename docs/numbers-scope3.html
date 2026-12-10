@@ -55,7 +55,7 @@
             </tr>
           </thead>
           <tbody>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-01">
           <td><code>1097573</code></td>
           <td>tCO2e</td>
           <td><code>1,097,573</code></td>
@@ -64,7 +64,7 @@
           <td>matches</td>
           <td>The header line gives 2019 (base year), 2024 and 2025, so the third figure is the 2025 total, and the 8 % beside it is the change on 2024: 1,097,573 against 1,011,614. The table also prints a second total for continuing operations, 1,025,889, in a row below; this ledger keeps the headline total, which is the one the corpus cites.</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-02">
           <td><code>579277</code></td>
           <td>tCO2e</td>
           <td><code>579,277</code></td>
@@ -73,7 +73,7 @@
           <td>matches</td>
           <td>The columns are base year 2018, 2024 and 2025; 579,277 is the 2025 total, 5 % below 2024 and 35 % below the base year, as the two change columns print.</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-03">
           <td><code>240827</code></td>
           <td>tCO2e</td>
           <td><code>240,827</code></td>
@@ -82,7 +82,7 @@
           <td>matches</td>
           <td>This table prints the years in the order 2025, 2024, 2019, so the first figure is 2025, not the third; reading the row as if the years were ascending would take 290,483 for 2025. The last column is the share of total emissions, 99.5 % of 242,140, not a year.</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-04">
           <td><code>5392175</code></td>
           <td>tCO2e</td>
           <td><code>5,392,175</code></td>
@@ -91,7 +91,7 @@
           <td>matches</td>
           <td>The last column is FY25.3 and the boundary column says Non-consolidated, as the corpus records. The arithmetic agrees: 5,392,175 + 637,973 of Scope 1 and 2 gives the 6,030,148 printed on the next row, which is 89.42 % of it.</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-05">
           <td><code>1706690.1409</code></td>
           <td>tCO2e</td>
           <td><code>1,706,690.1409</code></td>
@@ -100,7 +100,7 @@
           <td>matches</td>
           <td>The four decimals are printed by the source, not computed here: the page states 1,706,690.1409 tCO2e, next to 18,253.1898 for Scope 1 and 578,527.4177 for Scope 2. The line does not name the reporting year; 2025 comes from docs/values.json and from the report year, and the same page reports reductions &#x27;achieved in 2025&#x27; in another block.</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-06">
           <td><code>9.00687</code></td>
           <td>kgCO2e per tonne</td>
           <td><code>9.00687</code></td>
@@ -109,7 +109,7 @@
           <td>matches</td>
           <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-07">
           <td><code>9.00687</code></td>
           <td>kgCO2e per tonne</td>
           <td><code>9.00687</code></td>
@@ -118,7 +118,7 @@
           <td>matches</td>
           <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-08">
           <td><code>9.00687</code></td>
           <td>kgCO2e per tonne</td>
           <td><code>9.00687</code></td>
@@ -127,7 +127,7 @@
           <td>matches</td>
           <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-09">
           <td><code>0.13096</code></td>
           <td>kgCO2e per kWh</td>
           <td><code>0.13096</code></td>
@@ -136,7 +136,7 @@
           <td>matches</td>
           <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-10">
           <td><code>0.13096</code></td>
           <td>kgCO2e per kWh</td>
           <td><code>0.13096</code></td>
@@ -145,7 +145,7 @@
           <td>matches</td>
           <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-11">
           <td><code>520.58</code></td>
           <td>kgCO2e per tonne</td>
           <td><code>520.58</code></td>
@@ -154,7 +154,7 @@
           <td>matches</td>
           <td>The workbook cell Waste disposal!I52 holds 520.58023000000003, shown in the evidence as 520.58023 with 5 decimal places (cell format 0.00000). This row and docs/values.json declare the rounding source_decimals 5 -&gt; declared_decimals 2: 520.58023 rounded half-up to 2 places is exactly 520.58, so verify_values.py reports ok by the declared rounding. The check_numbers cell read uses round 2 for the same reason. A different number (for example 521.9) would still fail.</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-12">
           <td><code>520.58</code></td>
           <td>kgCO2e per tonne</td>
           <td><code>520.58</code></td>
@@ -163,7 +163,7 @@
           <td>matches</td>
           <td>The workbook cell Waste disposal!I52 holds 520.58023000000003, shown in the evidence as 520.58023 with 5 decimal places (cell format 0.00000). This row and docs/values.json declare the rounding source_decimals 5 -&gt; declared_decimals 2: 520.58023 rounded half-up to 2 places is exactly 520.58, so verify_values.py reports ok by the declared rounding. The check_numbers cell read uses round 2 for the same reason. A different number (for example 521.9) would still fail.</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-13">
           <td><code>0.13096</code></td>
           <td>kgCO2e per kWh</td>
           <td><code>0.13096</code></td>
@@ -172,7 +172,7 @@
           <td>matches</td>
           <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-14">
           <td><code>0.13096</code></td>
           <td>kgCO2e per kWh</td>
           <td><code>0.13096</code></td>
@@ -181,7 +181,7 @@
           <td>matches</td>
           <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-15">
           <td><code>0.13096</code></td>
           <td>kgCO2e per kWh</td>
           <td><code>0.13096</code></td>
@@ -190,7 +190,7 @@
           <td>matches</td>
           <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-16">
           <td><code>0.13096</code></td>
           <td>kgCO2e per kWh</td>
           <td><code>0.13096</code></td>
@@ -199,7 +199,7 @@
           <td>matches</td>
           <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-17">
           <td><code>0.13096</code></td>
           <td>kgCO2e per kWh</td>
           <td><code>0.13096</code></td>
@@ -208,7 +208,7 @@
           <td>matches</td>
           <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-18">
           <td><code>0.13096</code></td>
           <td>kgCO2e per kWh</td>
           <td><code>0.13096</code></td>
@@ -217,7 +217,7 @@
           <td>matches</td>
           <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-19">
           <td><code>0.07835</code></td>
           <td>kgCO2e per tonne-kilometre</td>
           <td><code>0.07835</code></td>
@@ -226,7 +226,7 @@
           <td>matches</td>
           <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-20">
           <td><code>0.17265</code></td>
           <td>kgCO2e per vehicle-kilometre</td>
           <td><code>0.17265</code></td>
@@ -235,7 +235,7 @@
           <td>matches</td>
           <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-21">
           <td><code>0.17265</code></td>
           <td>kgCO2e per vehicle-kilometre</td>
           <td><code>0.17265</code></td>
@@ -244,7 +244,7 @@
           <td>matches</td>
           <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-22">
           <td><code>0.17265</code></td>
           <td>kgCO2e per vehicle-kilometre</td>
           <td><code>0.17265</code></td>
@@ -253,7 +253,7 @@
           <td>matches</td>
           <td>Workbook cell holds this factor; verify_values.py reads it on the declared page (worksheet row).</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="s3-23">
           <td><code>0.15282</code></td>
           <td>kgCO2e per passenger-kilometre</td>
           <td><code>0.15282</code></td>

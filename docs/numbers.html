@@ -55,7 +55,7 @@
             </tr>
           </thead>
           <tbody>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="ef-01">
           <td><code>0.13096</code></td>
           <td>kgCO2e per kWh</td>
           <td><code>0.13096</code></td>
@@ -64,7 +64,7 @@
           <td>matches</td>
           <td>The activity is &#x27;Electricity generated&#x27;, the country &#x27;Electricity: UK&#x27;, the reporting year 2026 and the unit kWh, so all four dimensions named in the chapter match.</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="ef-02">
           <td><code>0.01299</code></td>
           <td>kgCO2e per kWh</td>
           <td><code>0.01299</code></td>
@@ -73,7 +73,7 @@
           <td>matches</td>
           <td>Published as a separate T&amp;D factor for UK electricity, reporting year 2026.</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="ef-03">
           <td><code>0.14396</code></td>
           <td>kgCO2e per kWh</td>
           <td><code>0.14396</code></td>
@@ -82,7 +82,7 @@
           <td>matches</td>
           <td>Read on the page, not in a workbook cell: the 2026 workbook publishes no consumed factor, while the methodology paper prints 0.14396 as the total under &quot;For electricity CONSUMED&quot; (PDF p.35, 2025 row; the same total is printed on PDF p.150) and defines the consumed factor as generated plus losses on PDF p.34. The workbook factors ef-01 and ef-02 still supply the two parts, which sum to 0.14395, so the printed total carries the last digit the sum does not.</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="ef-04">
           <td><code>0.18231</code></td>
           <td>kgCO2e per kWh</td>
           <td><code>0.18231</code></td>
@@ -91,7 +91,7 @@
           <td>matches</td>
           <td>The row is the gross calorific value, as the chapter says; the net CV factor in row 41 is 0.20199.</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="ef-05">
           <td><code>2.58354</code></td>
           <td>kgCO2e per litre</td>
           <td><code>2.58354</code></td>
@@ -100,7 +100,7 @@
           <td>matches</td>
           <td>The mineral blend, the other diesel row, is 2.66155.</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="ef-06">
           <td><code>0.17265</code></td>
           <td>kgCO2e per vehicle-kilometre</td>
           <td><code>0.17265</code></td>
@@ -109,7 +109,7 @@
           <td>matches</td>
           <td>Column D of that block is diesel, so the word diesel is needed and correct: the petrol average car, in column H of the same row, is 0.16152.</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="ef-07">
           <td><code>0.03682</code></td>
           <td>kgCO2e per kWh</td>
           <td><code>0.03682</code></td>
@@ -118,7 +118,7 @@
           <td>matches</td>
           <td>The chapter files this factor under Category 3, which is where the source puts upstream generation: the worksheet states it is not a Scope 2 factor.</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="ef-08">
           <td><code>0.61101</code></td>
           <td>kgCO2e per litre</td>
           <td><code>0.61101</code></td>
@@ -127,7 +127,7 @@
           <td>matches</td>
           <td>Well-to-tank factor for the same fuel as ef-05, per litre.</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="ef-09">
           <td><code>0.13</code></td>
           <td>kgCO2e per kWh</td>
           <td><code>0.13096</code></td>
@@ -136,7 +136,7 @@
           <td>matches</td>
           <td>Rounded form of ef-01 to two decimals; the chapter uses it only to show how the unit changes, not as a factor to apply.</td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="ef-10">
           <td><code>130</code></td>
           <td>kgCO2e per MWh</td>
           <td><span class="small">{ef-09} * 1000</span></td>
@@ -145,7 +145,7 @@
           <td>matches</td>
           <td>One MWh is 1,000 kWh, so the factor per MWh is a thousand times the factor per kWh (ef-09, itself the DESNZ 0.13096 rounded to 2 decimals). Exact, no rounding field needed.<br><span class="small">Chain: ef-09 (0.13 kgCO2e per kWh) * 1000 = 130; declared 130; exact at the printed precision (0 decimals). Arithmetic verified 2026-12-09: the row stays as a derived row naming its mother row; the 1000 is the true unit conversion 1 MWh = 1,000 kWh.</span></td>
         </tr>
-        <tr data-verdict="matches">
+        <tr data-verdict="matches" data-ledger-row="ef-11">
           <td><code>130</code></td>
           <td>tCO2e per GWh</td>
           <td><span class="small">{ef-09} * 1000000 / 1000</span></td>
