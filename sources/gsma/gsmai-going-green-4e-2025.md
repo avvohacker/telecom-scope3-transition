@@ -49,3 +49,13 @@ The public page describes the project as one that "aims to quantify network ener
 
 - Report page: <https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition>
 - Corpus bibliography: no key cites this edition; `GSMAI-EE` cites the second edition.
+
+## Recovery attempts, 2026-12-10 (second pass)
+
+Three routes tried, all closed; no account created, no third-party copy used:
+
+1. **Official publisher PDF.** The catalogue page records the report as private media asset 63350, title "040325 Going Green". The official asset addresses answer HTTP 403: `https://www.gsmaintelligence.com/api/v1/media-assets/63350/download` (application/json, 75 bytes) and `https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf` (application/xml, 243 bytes); the guessed download path `https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download` answers HTTP 404.
+2. **Dated archived copy.** `https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition` answers HTTP 200 (text/html, 163,055 bytes) and is the catalogue page only; it says "Please sign in or register for a free public account to access this report". No PDF snapshot exists.
+3. **Official catalogue page.** `https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition` answers HTTP 200 (text/html, 188,728 bytes, read 2026-12-10) and is the same locked page ("Create a free account or sign in to access and download this report").
+
+Exact reason the rows stay `not verifiable`: the file needs a free GSMA Intelligence account; the owner must sign in at the catalogue address, download the PDF and lodge it with its hash. Until then p. 11 is unread and 0.13 kWh per GB is settled by no page in the repository. Rows: `bib-01`, `c12-05`, `vr-23`.

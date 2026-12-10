@@ -242,19 +242,23 @@
       "id": "tef-06",
       "company": "Telefonica",
       "year": "2025",
-      "document": "Telefonica - AENOR verification statement 2025",
-      "page": "Telefonica - AENOR verification statement 2025, printed p. 9 (PDF page 10) (read; the value is not on it)",
+      "document": "Telefonica - Consolidated Annual Report 2025",
+      "page": "Telefonica - Consolidated Annual Report 2025, printed p. 105 (PDF page 105), non-significant categories paragraph",
       "row_label": "Telefonica - Categories 5, 12 and 14 outside the 2025 headline",
       "kind": "source",
       "origin": "autonomous",
       "corpus_text": "17,830 tCO2e",
       "corpus_value": "17830",
       "unit": "tCO2e",
-      "card": "telefonica-aenor-2025",
+      "card": "telefonica-ar-2025",
       "via": "page",
-      "verdict": "not verifiable",
-      "reason": "printed p. 9 (PDF page 10) was read: it prints Category 5 (1,086.79 tCO2e), Category 12 (6,436.13 tCO2e) and Category 14 (10,306.63 tCO2e) separately and no total of 17,830 tCO2e, so the sum kept in the corpus is not settled by one printed line",
-      "cloud_page": "PDF page 10 (printed p. 9)"
+      "verdict": "matches",
+      "evidence": "tef-ar2025-105",
+      "pdf_page": 105,
+      "page_line": 6,
+      "quoted_line": "together amounted to 17,830 tCO2e in 2025.",
+      "source_value": "17830",
+      "note": "Read in the Consolidated Annual Report 2025 (card telefonica-ar-2025), printed p. 105 (PDF page 105) line 6, which prints the subtotal as one line: 'Category 5. Waste', 'Category 12. End-of-life treatment of sold products' and 'Category 14. Franchises', which together amounted to 17,830 tCO2e in 2025. The AENOR statement (printed p. 9) prints the three addends separately and no total, so the value is read in the different document of the same company, as recorded here. See docs/decisions/2026-12-10-seven-remnant-rows-second-pass.md."
     },
     {
       "id": "tef-07",
@@ -283,19 +287,19 @@
       "id": "tef-08",
       "company": "Telefonica",
       "year": "2025",
-      "document": "Telefonica - AENOR verification statement 2025",
-      "page": "Telefonica - AENOR verification statement 2025, printed p. 9 (PDF page 10) (read; the value is not on it)",
+      "document": "Telefonica - AENOR verification statement 2025 plus Consolidated Annual Report 2025",
+      "page": "Telefonica - AENOR verification statement 2025, printed p. 9 (PDF page 10), Gross Scope 1, market-based Scope 2 and Gross Scope 3 rows (via tef-07), plus Consolidated Annual Report 2025, printed p. 105 (via tef-06)",
       "row_label": "Telefonica - Total market-based footprint, 2025, gross (marked D)",
-      "kind": "source",
-      "origin": "autonomous",
+      "kind": "arithmetic",
+      "origin": "derived",
       "corpus_text": "2,947,371 tCO2e",
       "corpus_value": "2947371",
       "unit": "tCO2e",
       "card": "telefonica-aenor-2025",
-      "via": "page",
-      "verdict": "not verifiable",
-      "reason": "printed p. 9 (PDF page 10) was read: it prints Gross Scope 1 (80,176.83 tCO2e), Gross market-based Scope 2 (49,255.10 tCO2e) and Gross Scope 3 (2,817,938.96 tCO2e) and no total market-based footprint, so the 2,947,371 tCO2e sum kept in the corpus is not settled by one printed line",
-      "cloud_page": "PDF page 10 (printed p. 9)"
+      "verdict": "matches",
+      "formula": "{tef-07} + 129431.93",
+      "note": "The corpus total is the sum of the three AENOR gross scopes on printed p. 9 (PDF page 10): Gross Scope 3 (2,817,938.96 tCO2e, via tef-07, matches) + Gross Scope 1 (80,176.83) + market-based Scope 2 (49,255.10) = 129,431.93, giving 2,947,370.89 tCO2e, the 2,947,371 tCO2e kept in the corpus. The AENOR Gross Scope 3 already contains the Categories 5, 12 and 14 subtotal (17,830 tCO2e, printed in the Consolidated Annual Report 2025, printed p. 105, via tef-06, matches), so the subtotal is not added again. Equivalently, the Annual Report prints the headline market-based total 2,929,541 tCO2e on printed p. 103 (Scope 1 80,177 + market-based Scope 2 49,255 + significant Scope 3 2,800,109), states the non-significant categories are disclosed separately, and prints their subtotal 17,830 tCO2e on printed p. 105; 2,929,541 + 17,830 = 2,947,371. The row is derived from its printed addends. See docs/decisions/2026-12-10-seven-remnant-rows-second-pass.md.",
+      "round": 0
     },
     {
       "id": "ora-01",
@@ -1380,7 +1384,7 @@
       "company": "Equinix",
       "year": "2023",
       "document": "Equinix - 2025 Sustainability Data Summary",
-      "page": "Equinix - 2025 Sustainability Data Summary, p. 3 (read; the value is not on it)",
+      "page": "Equinix - 2025 Sustainability Data Summary, p. 3 (read; the value is not on it); Equinix - 2025 Sustainability Report (read in full; no rounding precision printed); see reason",
       "row_label": "Equinix - Rounding precision of the components",
       "kind": "source",
       "origin": "autonomous",
@@ -1391,7 +1395,7 @@
       "verdict": "not verifiable",
       "via": "page",
       "cloud_page": "PDF page 3",
-      "reason": "page 3 was read: it says only that due to rounding some totals and breakouts may differ, and prints no figure for the rounding precision, so the nearest 100 tCO2e recorded in the corpus is not settled by this page"
+      "reason": "page 3 was read: it says only that due to rounding some totals and breakouts may differ, and prints no figure for the rounding precision, so the nearest 100 tCO2e recorded in the corpus is not settled by this page. Second pass 2026-12-10: the official 2025 Sustainability Report (card equinix-report-2025) was read in full (70 pages) and prints no rounding or nearest-100 statement (its Scope 1, market-based Scope 2 and Scope 3 values on printed p. 14 are given to the tonne: 30,161, 234,018 and 1,623,917 tCO2e); the dated archived copy of the same official PDF (Wayback 2026-04-28, https://web.archive.org/web/20260428115744id_/https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/urn:aaid:aem:116e6fc1-6217-4132-8fcf-1dc7096396df/Equinix-Inc_2025_Sustainability-Report.pdf) is the identical file (17,677,510 bytes, SHA-256 65220ceaf02f0bbd5b4a443495d4dc9ac6eaff8b96d123ddae0af230a8934dca); the official document centre (https://www.equinix.com/about/sustainability/document-center, HTTP 200 on 2026-12-10) is the catalogue and prints no precision. Three routes tried (official PDF, archived copy, catalogue); none prints nearest 100 tCO2e, so the row stays not verifiable. No third-party copy was used."
     }
   ]
 }
