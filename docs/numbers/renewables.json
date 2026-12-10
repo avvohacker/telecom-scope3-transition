@@ -25,6 +25,7 @@
       "evidence": "gsma-33",
       "pdf_page": 33,
       "quoted_line": "Operators collectively purchased 54 TWh of renewable electricity in 2023,",
+      "anchor_line": "Operators collectively purchased 54 TWh of renewable electricity in 2023,",
       "page": "PDF page 33, figure on renewable purchases in 2023",
       "source_value": "54",
       "verdict": "matches"

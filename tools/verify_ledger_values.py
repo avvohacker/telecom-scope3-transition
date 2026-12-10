@@ -231,8 +231,7 @@ def main():
     ]
     for verdict in ("ok", "ok-ocr", "mismatch", "mismatch-ocr",
                     "not-locatable", "not-locatable-ocr", "never-verified"):
-        if verdict in total or verdict == "never-verified":
-            lines.append("| " + verdict + " | " + str(total.get(verdict, 0)) + " |")
+        lines.append("| " + verdict + " | " + str(total.get(verdict, 0)) + " |")
     coverage = {}
     try:
         coverage = json.loads((SUMMARY_PATH.parent / "ledger-values-coverage.json")
@@ -255,7 +254,7 @@ def main():
         "- Cards with a value reading: **" + str(covered_count) + " of 94**.",
         "- One value card is the accepted sum `att-ghg-2025`; the other 27 are read directly.",
         "- OCR: **" + str(ocr_count) + " of 94**; the image rows were read with RapidOCR.",
-        "- Hash+bytes only: **" + str(hash_only_count) + " of 94**.",
+        "- Archive only (hash+bytes, no published number): **" + str(hash_only_count) + " of 94**.",
         "- The six value cards: 23 entries in `docs/values.json`, all ok.",
         "- The ledger cards with at least one ok row: " + str(len(reading_cards)) + ".",
         "",

@@ -91,6 +91,25 @@
       "precision_source": "Cellnex Integrated Annual Report 2024, p. 186; OCR page 186; row cx-02 sets source_value 346206.87 and round: 0",
       "tolerance_basis": "half of the last published unit: 0.5 tCO2e"
     },
+    "cr-82": {
+      "kind": "ratio",
+      "result": 12.5,
+      "unit": "MWh per site",
+      "numerator": {
+        "value": 1421442,
+        "source": "Cellnex Integrated Annual Report 2025, PDF p. 100, 'Total energy consumption by source', 2025 column",
+        "line": "Total energy consumption 1,421,442 1,431,744 1,160,230"
+      },
+      "denominator": {
+        "value": 113801,
+        "source": "Cellnex Integrated Annual Report 2025, PDF p. 12",
+        "line": "portfolio of 113,801 sites - around 120k including"
+      },
+      "tolerance": 0.05,
+      "precision": "One decimal: 1,421,442 / 113,801 = 12.490593... rounds to 12.5.",
+      "precision_source": "Row cr-82 sets round: 1; the two components are rows cr-63 and cr-64.",
+      "tolerance_basis": "half of the last published decimal: 0.05 MWh per site"
+    },
     "tim-03": {
       "kind": "rounding",
       "result": 350081,

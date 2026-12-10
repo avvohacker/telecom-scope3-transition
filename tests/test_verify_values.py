@@ -304,6 +304,16 @@ ROUND_CASE = {
 }
 
 
+RATIO_ENTRY = {
+    "id": "ratio-case", "value": 12.5, "unit": "MWh per site",
+}
+RATIO_CASE = {
+    "kind": "ratio", "result": 12.5, "tolerance": 0.05,
+    "numerator": {"value": 1421442, "source": "p. 100", "line": "Total energy"},
+    "denominator": {"value": 113801, "source": "p. 12", "line": "sites"},
+}
+
+
 class DeclaredArithmeticTest(unittest.TestCase):
     def test_ocr_match_never_returns_plain_ok(self):
         result = check_value(ENTRY, TEXT, CARD, ocr=True)
@@ -319,6 +329,17 @@ class DeclaredArithmeticTest(unittest.TestCase):
         result = check_value(SUM_ENTRY, SUM_TEXT, None, {"sum-case": case})
         self.assertEqual(result["verdict"], "mismatch")
         self.assertIn("remainder 40", result["detail"])
+
+    def test_declared_ratio_without_a_page_is_ok(self):
+        result = check_value(RATIO_ENTRY, None, None, {"ratio-case": RATIO_CASE})
+        self.assertEqual(result["verdict"], "ok")
+        self.assertEqual(result["arithmetic"], "ratio-case")
+
+    def test_declared_ratio_with_a_wrong_denominator_is_mismatch(self):
+        case = dict(RATIO_CASE, denominator={"value": 100000})
+        result = check_value(RATIO_ENTRY, None, None, {"ratio-case": case})
+        self.assertEqual(result["verdict"], "mismatch")
+        self.assertIn("outside 0.05", result["detail"])
 
     def test_declared_rounding_inside_tolerance_is_ok(self):
         text = "===== PDFPAGE 1 =====\nReported emissions 100.4\n"

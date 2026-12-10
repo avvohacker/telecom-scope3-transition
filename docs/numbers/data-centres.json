@@ -25,6 +25,7 @@
       "evidence": "iea-63-415",
       "pdf_page": 63,
       "quoted_line": "This is more than double the estimated approximately 415 TWh for 2024 (Figure 2.10), which",
+      "anchor_line": "This is more than double the estimated approximately 415 TWh for 2024 (Figure 2.10), which",
       "page": "PDF page 63, chapter 2",
       "source_value": "415",
       "verdict": "matches"
@@ -40,6 +41,7 @@
       "evidence": "iea-63-945",
       "pdf_page": 63,
       "quoted_line": "Global electricity consumption by data centres is projected to reach around 945 TWh by 2030",
+      "anchor_line": "Global electricity consumption by data centres is projected to reach around 945 TWh by 2030",
       "page": "PDF page 63, chapter 2",
       "source_value": "945",
       "verdict": "matches"

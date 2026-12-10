@@ -249,11 +249,16 @@ def gather_verdicts(cards, state_data, report_verdicts=None):
 
         verdict, is_never = resolve_verdict(key, state_data, report_verdicts)
 
+        evidence = evidence_for(verdict, key, coverage)
+        if (evidence == "hash+bytes" and verdict == "ok"
+                and key not in coverage.get("value_cards", [])
+                and key not in coverage.get("ocr_cards", [])):
+            evidence = "archive only"
         results.append({
             "key": key,
             "card_state": card_state,
             "verdict": verdict,
-            "evidence": evidence_for(verdict, key, coverage),
+            "evidence": evidence,
             "is_never_verified": is_never,
             "file": card["file"],
             "files": card["files"],
@@ -408,6 +413,7 @@ def generate_verification_md(check_mode=False):
         "  hash+bytes       — SHA-256 e byte dichiarati coincidono con un file scaricato (o con un download registrato per ok-external)",
         "  value            — il numero compare vicino all'ancora della scheda nel testo estratto (tools/verify_values.py)",
         "  ocr              — il numero è stato letto con OCR da una pagina immagine; può scambiare una cifra",
+        "  archive only     — il file è integro (hash + byte), ma la scheda non alimenta nessun numero pubblicato: non è un numero verificato",
         "  page             — la fonte è una pagina web che ha risposto; nessun valore letto",
         "  none             — nessuna prova di file o di valore",
     ]
@@ -453,7 +459,7 @@ def generate_verification_md(check_mode=False):
     for v in ["ok", "ok-external", "ok-page", "mismatch", "unreachable", "wrong-endpoint", "blocked-by-cdn", "no-file", "no-url", "never-verified"]:
         c = verdict_counts.get(v, 0)
         summary += "| verdict     | " + v + " | " + str(c) + " |\n"
-    for v in ["hash+bytes", "value", "ocr", "page", "none"]:
+    for v in ["hash+bytes", "value", "ocr", "archive only", "page", "none"]:
         c = evidence_counts.get(v, 0)
         summary += "| evidence    | " + v + " | " + str(c) + " |\n"
     summary += "| **Total** | **" + str(total) + "** |\n"
@@ -499,10 +505,10 @@ def generate_verification_md(check_mode=False):
            + (" del " + report_date if report_date else "")
            + ", dove la chiave compare; altrimenti da `verification-state.json` (2026-12-09). "
            + "La colonna `evidence` dice su cosa poggia ogni verdetto: `hash+bytes` è un confronto di file, "
-           + "`value` è la lettura del numero vicino all'ancora (`tools/verify_values.py`, "
-           + "report `docs/reports/verify-values.md`, run 2026-12-10: 23 `ok`, 0 `never-verified`; "
-           + "6 schede su 94 `ok` hanno anche questa lettura, le altre 88 restano `hash+bytes`), "
-           + "`page` è una pagina web che ha risposto, `none` è nessuna prova.*\n")
+           + "`value` è la lettura del numero vicino all'ancora (`tools/verify_values.py`), "
+           + "`ocr` è una lettura OCR, `archive only` indica 64 schede su 94 `ok` che hanno il file integro "
+           + "ma non alimentano numeri pubblicati, `page` è una pagina web che ha risposto, "
+           + "`none` è nessuna prova.*\n")
 
     # Append Retirement candidates section
     if classification:

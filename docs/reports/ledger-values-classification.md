@@ -109,7 +109,28 @@ below confidence 0.5 were dropped. The text is in `.verify/text/ocr/`.
 Every OCR verdict keeps its `-ocr` suffix. The register evidence for
 `cellnex-2024` and `orange-urd-2025` is `ocr`, not `value`.
 
-## The ledgers with no `ok`
+## Anchors restored — 5 rows
+
+The five rows that were `not-locatable` had no `anchor_line`; the checker
+had only the card, and the card does not print the number. The ledger rows
+now name the printed line. Each result is `ok`.
+
+| Row | Page | Anchor line | Result |
+|---|---|---|---|
+| cr-63 | 100 | `Total energy consumption 1,421,442 1,431,744 1,160,230` | `ok` |
+| cr-64 | 12 | `portfolio of 113,801 sites - around 120k including` | `ok` |
+| dc-01 | 63 | `This is more than double the estimated approximately 415 TWh for 2024 (Figure 2.10), which` | `ok` |
+| dc-02 | 63 | `Global electricity consumption by data centres is projected to reach around 945 TWh by 2030` | `ok` |
+| rn-01 | 33 | `Operators collectively purchased 54 TWh of renewable electricity in 2023,` | `ok` |
+
+## `cr-82` — arithmetic with a source
+
+`cr-82` has no page. It is `1,421,442 MWh / 113,801 sites = 12.490593...`,
+printed as `12.5`. Both mother rows, `cr-63` and `cr-64`, have a printed
+line and a page. The ratio is in `declared-arith.json` with tolerance
+0.05, half of the printed decimal. It is `ok`, not `derived, no source`.
+
+## Cards that rest on OCR or arithmetic
 
 After both passes every ledger card has at least one `ok` or `ok-ocr`
 row. `cellnex-2024` and `orange-urd-2025` rest on OCR; their four and three
@@ -129,22 +150,22 @@ The three real categories of the 94 are:
 |---|---:|
 | value read | 28 |
 | OCR | 2 |
-| hash+bytes (file checked, no value read) | 64 |
+| archive only (hash+bytes, no published number) | 64 |
 
 The 28 value cards are the 6 value cards plus 22 ledger cards; `att-ghg-2025`
-is the accepted sum. The 11 declared cases are 5 sums/conversions and 6
-roundings (4 TIM plus `cx-01` and `cx-02`).
+is the accepted sum. The 12 declared cases are 5 sums/conversions, 6
+roundings (4 TIM plus `cx-01` and `cx-02`) and the `cr-82` ratio.
 
 ## Final table
 
 | Verdict | Rows |
 |---|---:|
-| ok | 60 |
+| ok | 66 |
 | ok-ocr | 7 |
 | mismatch | 2 |
-| not-locatable | 5 |
-| never-verified | 1 |
-| declared arithmetic cases | 11 |
+| not-locatable | 0 |
+| never-verified | 0 |
+| declared arithmetic cases | 12 |
 
 No published number was changed. The only number the source does not print
 is `100 tCO2e` in `bib-02` and `eq-18`; it stays `mismatch` and is the open

@@ -453,7 +453,7 @@ def load_declared_arithmetic(path=None):
         if not isinstance(case, dict):
             continue
         kind = case.get("kind")
-        if kind not in ("sum", "conversion", "rounding"):
+        if kind not in ("sum", "conversion", "ratio", "rounding"):
             continue
         if normalize_number(case.get("result")) is None:
             continue
@@ -469,6 +469,18 @@ def load_declared_arithmetic(path=None):
                 divisor = normalize_number(case.get("divisor"))
                 if divisor is None or divisor == 0:
                     continue
+        elif kind == "ratio":
+            fields_ok = True
+            for field in ("numerator", "denominator"):
+                item = case.get(field)
+                if (not isinstance(item, dict)
+                        or normalize_number(item.get("value")) is None):
+                    fields_ok = False
+            tolerance = normalize_number(case.get("tolerance", 0))
+            if not fields_ok or tolerance is None or tolerance < 0:
+                continue
+            valid[str(key)] = case
+            continue
         else:
             if normalize_number(case.get("source_value")) is None:
                 continue
@@ -507,12 +519,25 @@ def _declared_arithmetic(entry, case):
         if kind == "conversion":
             total = total / Decimal(str(normalize_number(case.get("divisor"))))
         difference = Decimal(str(value)) - total
-        if difference == 0:
+        tolerance = normalize_number(case.get("tolerance", 0)) or 0
+        if abs(difference) <= Decimal(str(tolerance)):
             return ("ok", "declared " + kind + " of " + str(len(components))
                     + " printed component(s) gives " + str(total)
-                    + "; remainder 0")
+                    + "; difference " + str(difference) + " within " + str(tolerance))
         return ("mismatch", "declared " + kind + " gives " + str(total)
                 + "; remainder " + str(difference) + " is not declared")
+    if kind == "ratio":
+        numerator = Decimal(str(normalize_number(case["numerator"]["value"])))
+        denominator = Decimal(str(normalize_number(case["denominator"]["value"])))
+        total = numerator / denominator
+        difference = Decimal(str(value)) - total
+        tolerance = Decimal(str(normalize_number(case.get("tolerance", 0)) or 0))
+        if abs(difference) <= tolerance:
+            return ("ok", "declared ratio " + str(numerator) + " / "
+                    + str(denominator) + " gives " + str(total)
+                    + "; difference " + str(difference) + " within " + str(tolerance))
+        return ("mismatch", "declared ratio gives " + str(total)
+                + "; difference " + str(difference) + " is outside " + str(tolerance))
     source = normalize_number(case.get("source_value"))
     divisor = normalize_number(case.get("source_divisor")) or 1
     source = float(Decimal(str(source)) / Decimal(str(divisor)))
@@ -540,6 +565,13 @@ def _check_value(entry, text, card_text=None, arithmetic=None):
     """
     value = entry["value"]
     page = entry.get("pdf_page")
+    declared = (arithmetic or {}).get(entry.get("id"))
+    if (page is None or text is None) and declared \
+            and declared.get("kind") != "rounding":
+        verdict, detail = _declared_arithmetic(entry, declared)
+        return {"verdict": verdict, "matched_numbers": [],
+                "arithmetic": entry.get("id"),
+                "detail": detail + " (case " + str(entry.get("id")) + ")"}
     if page is None:
         return {"verdict": "never-verified", "matched_numbers": [],
                 "detail": "no page specified"}
@@ -591,7 +623,6 @@ def _check_value(entry, text, card_text=None, arithmetic=None):
                                    + str(source_places) + ") in " + scope
                                    + " near the anchor: " + anchor["line"][:160])}
 
-    declared = (arithmetic or {}).get(entry.get("id"))
     if declared:
         if declared.get("kind") == "rounding":
             source_value = normalize_number(declared.get("source_value"))

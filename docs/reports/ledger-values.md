@@ -16,33 +16,35 @@ non-value cards. The earlier note said 73 rows; the ledgers hold
 
 | Verdict | Rows |
 |---|---:|
-| ok | 60 |
+| ok | 66 |
 | ok-ocr | 7 |
 | mismatch | 2 |
-| not-locatable | 5 |
-| never-verified | 1 |
+| mismatch-ocr | 0 |
+| not-locatable | 0 |
+| not-locatable-ocr | 0 |
+| never-verified | 0 |
 
 ## Declared arithmetic
 
-- Cases in `docs/numbers/declared-arith.json`: 11.
-- Cases applied in this run: 11.
+- Cases in `docs/numbers/declared-arith.json`: 12.
+- Cases applied in this run: 12.
 
 ## Register coverage
 
 - Cards with a value reading: **28 of 94**.
 - One value card is the accepted sum `att-ghg-2025`; the other 27 are read directly.
 - OCR: **2 of 94**; the image rows were read with RapidOCR.
-- Hash+bytes only: **64 of 94**.
+- Archive only (hash+bytes, no published number): **64 of 94**.
 - The six value cards: 23 entries in `docs/values.json`, all ok.
 - The ledger cards with at least one ok row: 22.
 
 ## Per-ledger reports
 
 - `docs/numbers/emission-factors.json` (1 rows; `docs/numbers.html`): ok 1, ok-ocr 0, mismatch 0, mismatch-ocr 0, not-locatable 0, not-locatable-ocr 0, never-verified 0
-- `docs/numbers/renewables.json` (1 rows; `docs/numbers-renewables.html`): ok 0, ok-ocr 0, mismatch 0, mismatch-ocr 0, not-locatable 1, not-locatable-ocr 0, never-verified 0
-- `docs/numbers/calculation-recipes.json` (8 rows; `docs/numbers-recipes.html`): ok 5, ok-ocr 0, mismatch 0, mismatch-ocr 0, not-locatable 2, not-locatable-ocr 0, never-verified 1
+- `docs/numbers/renewables.json` (1 rows; `docs/numbers-renewables.html`): ok 1, ok-ocr 0, mismatch 0, mismatch-ocr 0, not-locatable 0, not-locatable-ocr 0, never-verified 0
+- `docs/numbers/calculation-recipes.json` (8 rows; `docs/numbers-recipes.html`): ok 8, ok-ocr 0, mismatch 0, mismatch-ocr 0, not-locatable 0, not-locatable-ocr 0, never-verified 0
 - `docs/numbers/esrs-e1-1.json` (0 rows; `docs/numbers-e1-1.html`): ok 0, ok-ocr 0, mismatch 0, mismatch-ocr 0, not-locatable 0, not-locatable-ocr 0, never-verified 0
-- `docs/numbers/data-centres.json` (2 rows; `docs/numbers-data-centres.html`): ok 0, ok-ocr 0, mismatch 0, mismatch-ocr 0, not-locatable 2, not-locatable-ocr 0, never-verified 0
+- `docs/numbers/data-centres.json` (2 rows; `docs/numbers-data-centres.html`): ok 2, ok-ocr 0, mismatch 0, mismatch-ocr 0, not-locatable 0, not-locatable-ocr 0, never-verified 0
 - `docs/numbers/company-data-cards.json` (52 rows; `docs/numbers-company-cards.html`): ok 44, ok-ocr 7, mismatch 1, mismatch-ocr 0, not-locatable 0, not-locatable-ocr 0, never-verified 0
 - `docs/numbers/cat1.json` (0 rows; `docs/numbers-cat1.html`): ok 0, ok-ocr 0, mismatch 0, mismatch-ocr 0, not-locatable 0, not-locatable-ocr 0, never-verified 0
 - `docs/numbers/cat3.json` (0 rows; `docs/numbers-cat3.html`): ok 0, ok-ocr 0, mismatch 0, mismatch-ocr 0, not-locatable 0, not-locatable-ocr 0, never-verified 0
@@ -58,4 +60,4 @@ non-value cards. The earlier note said 73 rows; the ledgers hold
 
 ## Never verified
 
-- cr-82 (`cellnex-2025`): no page specified
+None.

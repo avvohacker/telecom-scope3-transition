@@ -182,7 +182,8 @@
       "note": "The chapter cites p. 101; the figure is printed on page 100, whose footer reads '< 100 >'.",
       "evidence": "cellnex-100",
       "pdf_page": 100,
-      "quoted_line": "Total energy consumption 1,421,442 1,431,744 1,160,230"
+      "quoted_line": "Total energy consumption 1,421,442 1,431,744 1,160,230",
+      "anchor_line": "Total energy consumption 1,421,442 1,431,744 1,160,230"
     },
     {
       "id": "cr-64",
@@ -197,7 +198,8 @@
       "note": "The chapter gives p. 101 for this count as well; the count is on page 12, and page 67 repeats it in a table.",
       "evidence": "cellnex-12",
       "pdf_page": 12,
-      "quoted_line": "portfolio of 113,801 sites - around 120k including"
+      "quoted_line": "portfolio of 113,801 sites - around 120k including",
+      "anchor_line": "portfolio of 113,801 sites - around 120k including"
     },
     {
       "id": "cr-66",
