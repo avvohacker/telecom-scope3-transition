@@ -59,13 +59,14 @@
   }
  ],
  "totals": {
-  "sources": 137,
-  "downloaded": 121,
+  "sources": 138,
+  "downloaded": 122,
   "metadata_only": 16,
   "domains": 7
  },
  "rows": [
 {"id": "att-2025", "title": "2025 Sustainability Update", "domain": "net-zero", "host": "sustainability.att.com", "publisher": "AT&T Inc.", "year": 2026, "url": "https://sustainability.att.com/Media/2025SustainabilityUpdate.pdf", "sha256": "12d7782269f6c69433f5cbb1a34ef1f2a0c8878a71a7e663b8ec9c32eaed5862", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/att/att-2025.md"},
+{"id": "att-crkpi-2025", "title": "AT&T Corporate Responsibility KPIs", "domain": "net-zero", "host": "sustainability.att.com", "publisher": "AT&T Inc.", "year": 2026, "url": "https://sustainability.att.com/progress/corporate-responsibility-kpis", "sha256": "7f821cd33c1dcd88d485824ea94020b1b08f7e21306a77175935c397cbc2707b", "accessed": "2026-12-10", "status": "downloaded", "card": "sources/att/att-crkpi-2025.md"},
 {"id": "att-ghg-2025", "title": "Basis of Calculations for Greenhouse Gas Emissions Data: 2025", "domain": "net-zero", "host": "sustainability.att.com", "publisher": "AT&T Inc.", "year": 2026, "url": "https://sustainability.att.com/Media/ATT-GHG-Basis-of-Calculations-2025.pdf", "sha256": "eabc39f970de6cfcf911d1291e4f12a309b4dd1ac44b12861635f8344198b460", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/att/att-ghg-2025.md"},
 {"id": "bt-ar-2026", "title": "BT Group plc Annual Report 2026", "domain": "net-zero", "host": "bt.com", "publisher": "BT Group plc", "year": 2026, "url": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/annual-reports/2026/2026-bt-group-annual-report.pdf", "sha256": "42f0f92b9d245108422ef4946954871559823958b8449f4e0f18d92b0b9d565c", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/bt/bt-ar-2026.md"},
 {"id": "cellnex-2025", "title": "Cellnex Telecom, S.A. 2025 Integrated Annual Report", "domain": "net-zero", "host": "informeanualintegrado.cellnex.com", "publisher": "Cellnex Telecom, S.A.", "year": 2026, "url": "https://informeanualintegrado.cellnex.com/files/2025/Informe%20Anual%20Integrado%202025_EN.pdf", "sha256": "cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d", "accessed": "2026-12-07", "status": "downloaded", "card": "sources/cellnex/cellnex-2025.md"},

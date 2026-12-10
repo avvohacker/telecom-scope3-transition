@@ -1812,6 +1812,21 @@
       "computed_pages": null,
       "verdict": "no-file",
       "pages_missing": false
+    },
+    {
+      "key": "att-crkpi-2025",
+      "title": "\"AT&T Corporate Responsibility KPIs\"",
+      "url": "https://sustainability.att.com/progress/corporate-responsibility-kpis",
+      "declared_sha": "7f821cd33c1dcd88d485824ea94020b1b08f7e21306a77175935c397cbc2707b",
+      "declared_bytes": 66214,
+      "declared_pages": null,
+      "computed_sha": "7f821cd33c1dcd88d485824ea94020b1b08f7e21306a77175935c397cbc2707b",
+      "computed_bytes": 66214,
+      "computed_pages": null,
+      "verdict": "ok",
+      "method": "direct-fetch",
+      "observed": "2026-12-10",
+      "pages_missing": false
     }
   ]
 }

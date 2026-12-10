@@ -6,7 +6,7 @@ Access date of every link check in this file: **2026-12-07**.
 
 ## 1. What the cycle imported
 
-<!-- archive-counts:start -->**137 cards**, of which **121 carry a downloaded and hashed file** and **16 are metadata-only** (the publisher serves the document only through an account, a form or a paywall, and the card records the reason instead of a hash). The register has **7 domains** and one card per source.<!-- archive-counts:end -->
+<!-- archive-counts:start -->**138 cards**, of which **122 carry a downloaded and hashed file** and **16 are metadata-only** (the publisher serves the document only through an account, a form or a paywall, and the card records the reason instead of a hash). The register has **7 domains** and one card per source.<!-- archive-counts:end -->
 
 ### By domain
 
