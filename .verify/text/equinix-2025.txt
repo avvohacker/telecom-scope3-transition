@@ -1,0 +1,781 @@
+===== PDFPAGE 1 =====
+Sustainability 
+Data Summary
+Data Sheet
+===== PDFPAGE 2 =====
+Equinix.com/about/sustainability 2 Equinix 2025 Sustainability Data Summary
+Contents
+SECTION 1: 
+Environment 3
+Greenhouse gas (GHG) emissions 3
+GHG emissions by scope 3
+GHG emissions by region 3
+Operational carbon intensity 4
+Reduction of GHG emissions 4
+Energy 5
+Energy consumption within Equinix 5
+Renewable energy utilization within Equinix 5
+Renewable energy coverage by region 5
+Renewable energy coverage by type 5
+Power purchase agreements (PPAs) 6
+Energy intensity 6
+Power usage effectiveness (PUE) 6
+Reduction of energy consumption 6
+Water 7
+Water withdrawal 7
+Water discharge 7
+Water consumption 7
+Water usage effectiveness (WUE) 7
+Green building certifications 8
+SECTION 2: 
+People 9
+Employee count 9
+Other workers count 10
+Collective bargaining 10
+Philanthropic activities 10
+Job opportunities created 10
+New hires and turnover 10
+Health and safety 11
+Employee training 11
+Performance reviews 11
+Employee demographics 11
+Remuneration ratio 12
+Incidents of discrimination and corrective actions taken 12
+Employee satisfaction 13
+SECTION 3: 
+Governance 14
+Organizational details 14
+Activities, value chain and business model 14
+Governance structure and oversight 15
+Ethics, integrity and compliance 15
+Strategy, policies and management approach 16
+Stakeholder engagement 17
+SECTION 4: 
+Stakeholder engagement 19
+SECTION 5: 
+UN Sustainable
+Development Goals 20
+All metrics are global unless otherwise stated. Equinix has reported with reference to the GRI Standards for the period January 1, 2025, to December 31, 2025.
+===== PDFPAGE 3 =====
+Equinix.com/about/sustainability 3 Equinix 2025 Sustainability Data Summary
+Section 1: Environment
+To better reflect the climate impact of our operational footprint, we have updated our GHG boundary, and the resulting adjustments explain the minor discrepancies between current figures and historical values. 
+Due to rounding, some of the totals and breakouts may differ. 
+Greenhouse gas (GHG) emissions 
+2019 (baseline) 2023 2024 2025 GRI
+Scope 1 40,600 27,600 25,100 30,200
+GRI 305-3
+Scope 2
+Location-based 2,074,300 2,536,000 2,482,200 2,478,700
+Market-based 307,700 246,400 248,100 234,000
+Subtotal Scope 1 + Scope 2 (market-based) 348,314 273,970 273,263 264,179
+Scope 3 (market-based) 1,307,500 1,234,100 1,441,900 1,623,900
+Total emissions (Scope 1 + Scope 2 [market-based] + Scope 3 
+[market-based]) 1,655,800 1,508,100 1,715,200 1,888,100
+2019 (baseline) 2023 2024 2025 GRI
+Scope 1
+GRI 305-1
+Americas 16,700 18,700 15,800 20,400
+Asia-Pacific 8,100 4,600 4,600 5,000
+Europe, the Middle East and Africa 15,800 4,300 4,700 4,800
+Scope 2 (location-based)
+GRI 305-2
+Americas 825,500 995,800 911,100 972,700
+Asia-Pacific 641,300 875,200 885,400 909,600
+Europe, the Middle East and Africa 607,500 665,000 685,800 596,400
+GHG emissions by scope 
+(mtCO2e)
+GHG emissions by region 
+(mtCO2e)
+===== PDFPAGE 4 =====
+Equinix.com/about/sustainability 4 Equinix 2025 Sustainability Data Summary
+GHG emissions by region 
+(mtCO2e) (continued)
+Operational carbon 
+intensity (mtCO2e/
+million USD revenue)
+Reduction of GHG 
+emissions
+2019 (baseline) 2023 2024 2025 GRI
+Scope 2 (market-based)
+GRI 305-2
+Americas 78,400 5,800 10,800 12,800
+Asia-Pacific 209,000 238,700 235,300 219,800
+Europe, the Middle East and Africa 20,300 1,900 2,000 1,400
+2019 (baseline) 2023 2024 2025 GRI
+Scope 1 + Scope 2 (location-based) 380 313 287 272
+GRI 305-4
+Scope 1 + Scope 2 (market-based) 63 33 31 29
+2019 (baseline) 2023 2024 2025 GRI
+Scope 1  - -32% -38% -26%
+GRI 305-5
+Scope 2 (location-based) - +22% +20% +19%
+Scope 2 (market-based) - -20% -19% -24%
+Operational emissions changes (Scope 1 + Scope 2 [market-based])  - -21% -22% -24%
+Scope 3 - -6% +10% +24%
+Section 1: Environment
+===== PDFPAGE 5 =====
+Equinix.com/about/sustainability 5 Equinix 2025 Sustainability Data Summary
+Renewable energy 
+utilization within 
+Equinix (GWh)
+Renewable energy 
+coverage by region
+Section 1: Environment
+2019 (baseline) 2023 2024 2025 GRI
+Americas 2,500 3,400 3,400 2,843
+GRI 302-1
+Asia-Pacific 1,200 1,300 1,400 1,449
+Europe, the Middle East and Africa 2,100 2,800 2,800 3,658
+Global 5,800 7,500 7,600 7,950
+2019 (baseline) 2023 2024 2025 GRI
+Americas 93% 100% 100% 100%
+GRI 302-1
+Asia-Pacific 75% 81% 82% 82%
+Europe, the Middle East and Africa 100% 100% 100% 100%
+Global 92% 96% 96% 96%
+Energy consumption 
+within Equinix (GWh)
+2019 (baseline) 2023 2024 2025 GRI
+Americas 2,500 3,400 3,500 3,700
+GRI 302-1
+Asia-Pacific 1,200 1,700 1,800 1,800
+Europe, the Middle East and Africa 2,100 2,800 2,800 2,900
+Global 5,800 7,900 8,100 8,400
+Energy
+Renewable energy 
+coverage by type
+2019 (baseline) 2023 2024 2025 GRI
+Power purchase agreements (PPAs) 16% 10% 11% 13%
+GRI 302-1
+Unbundled energy attribute certificates (EACs) 41% 46% 47% 59%
+Utility-supplied EACs 35% 40% 38% 24%
+Total 92% 96% 96% 96%
+1. Renewable energy coverage is calculated using electricity consumption (including electric power from grid and fuel cells operated under power purchase agreements). 
+2. Unbundled EACs represent the purchase of EACs that are decoupled from the underlying electricity contract.
+3. Utility-supplied EACs represent the purchase of EACs that are bundled with a supply contract for electricity.
+===== PDFPAGE 6 =====
+Equinix.com/about/sustainability 6 Equinix 2025 Sustainability Data Summary
+Energy intensity
+Power usage 
+effectiveness (PUE)  
+Reduction of energy 
+consumption
+Section 1: Environment
+2019 (baseline) 2023 2024 2025 GRI
+Global energy intensity (GWh/million USD revenue)  1.03 0.97 0.90 0.90
+GRI 302-3
+Global energy intensity (GWh/million square feet)  160 222 222 233
+2019 (baseline) 2023 2024 2025 GRI
+Global 1.54 1.42 1.39 1.37 Equinix internal metric
+2019 (baseline) 2023 2024 2025 GRI
+Investments in energy efficiency (million USD) $78 $51 $36
+GRI 302-4
+Savings in energy consumption (kW/year) 7,600 6,600 5,449
+Power purchase 
+agreements (PPAs)   
+Figures include both operational projects 
+and those in development that are slated 
+for operation between 2025 and 2029.
+2019 (baseline) 2023 2024 2025 GRI
+PPAs in operation (#) 2 4  18
+GRI 302-1
+PPAs in operation (MW) 225 299 854
+Total PPAs (#) 20 25 29
+Total PPAs (MW) 912 1,285 1,472
+===== PDFPAGE 7 =====
+Equinix.com/about/sustainability 7 Equinix 2025 Sustainability Data Summary
+Section 1: Environment
+Water withdrawal 
+(megaliters)
+Water discharge 
+(megaliters) 
+Water consumption 
+(megaliters)
+Water usage effectiveness 
+(WUE)   
+For more transparency, Equinix discloses 
+two WUE metrics: the WUE for our 
+entire portfolio and, separately, the 
+WUE exclusively for data centers 
+where water is used for cooling.
+Water
+2019 (baseline) 2023 2024 2025 GRI
+Total withdrawal 5,970 5,440 6,040
+GRI 303-3
+From third party (municipal supply) 5,860 5,140 5,740
+From groundwater 110 300 300
+Withdrawal from areas with high baseline water stress 1,910 2,140 2,110
+Reclaimed source (%) 23% 31% 21%
+2019 (baseline) 2023 2024 2025 GRI
+Total discharge 2,390 1,260 1,440
+GRI 303-4
+To third party (municipal sewage) 2,390 1,190 1,350
+To surface water – 70 90
+Discharge to areas with high baseline water stress 970 460 480
+2019 (baseline) 2023 2024 2025 GRI
+Total consumption 3,580 4,180 4,600
+GRI 303-5
+Consumption from areas with high baseline water stress 1,120 1,680 1,630
+2019 (baseline) 2023 2024 2025 GRI
+All data centers 1.07 0.95 0.91
+Equinix internal metric
+All data centers with evaporative cooling 1.63 1.55 1.41
+===== PDFPAGE 8 =====
+Equinix.com/about/sustainability 8 Equinix 2025 Sustainability Data Summary
+Section 1: Environment
+Green building 
+certifications  
+Total certifications include: LEED, 
+Green Globes, SS 564 Singapore 
+Green Data Centre Standard, BCA 
+Green Mark and NABERS.
+Green building certifications
+2023 2024 2025 GRI
+Total certifications (cumulative) 60 68 78
+Equinix internal metric
+Total data centers with a LEED certification 51 58 68
+===== PDFPAGE 9 =====
+Equinix.com/about/sustainability
+9 Equinix 2025 Sustainability Data Summary
+Section 2: People
+2023 2024 2025 GRI
+Total 13,772 13,606 13,726
+GRI 2-7
+Permanent 13,192 13,267 13,359
+Men 9,541 9,494 9,521
+Women 3,590 3,707 3,774
+Decline to identify 61 66 64
+Temporary 580 339 367
+Men 382 237 274
+Women 193 107 91
+Decline to identify
+5
+0
+2
+2023 2024 2025 GRI
+Permanent 13,192 13,267 13,359
+GRI 2-7
+Americas 5,833 5,935 5,910
+Asia-Pacific 2,971 2,937 3,041
+Europe, the Middle East and Africa 4,388 4,395 4,408
+Temporary 580 339 367
+Americas 115 17 10
+Asia-Pacific 144 64 56
+Europe, the Middle East and Africa 321 258 301
+Non-guaranteed N/A N/A N/A
+Full-time 13,502 13,466 13,616
+Americas 5,813 5,922 5,900
+Asia-Pacific 3,092 2,985 3,085
+Europe, the Middle East and Africa 4,597 4,559 4,631
+Part-time 270 140 110
+Americas 135 30 20
+Asia-Pacific 23 16 12
+Europe, the Middle East and Africa 112 94 78
+Employee count by type 
+and gender
+Figures may differ from 10-K 
+numbers due to retroactive changes 
+across different data systems.
+Employee count by 
+type and region
+===== PDFPAGE 10 =====
+Equinix.com/about/sustainability 10 Equinix 2025 Sustainability Data Summary
+Equinix recognizes and supports the rights of employees regarding formal representation either via works councils or union membership and representation. In 
+addition, Equinix employees in several locations are covered by the scope of industry bargaining agreements, which Equinix fully complies with. In the Americas, 
+both Brazil and Canada have collective bargaining. In Brazil, 100% of the workforce is covered by collective bargaining with the union. In Canada, 2.2% of the 
+workforce is unionized. In Asia-Pacific, Equinix employees are not covered by collective bargaining or labor unions. However, in Japan, China and Korea, for any 
+change in benefit or employment terms, Equinix must go through an employee consultation process and obtain employee consent. In EMEA, the countries of 
+Finland, France, Germany, the Netherlands, Spain and Sweden have formal works councils or representative employee bodies. France has collective bargaining in 
+place, with the current scope applying to 65% of employees. Additionally, in Finland, Italy, Spain and Sweden, Equinix is subject to industry collective agreements 
+governing terms and conditions of employment. Globally, 21.2% of employees are covered by collective agreements.
+GRI 2-30
+2023 2024 2025 GRI
+Workers who are not employees 5,673 5,072 5,416 GRI 2-8
+The total number of workers who are not employees includes the following: staff augmentation—temp/agency workers, independent contractors/small business contractors, professional services consultants, outsourced services and 
+outsourced security officers, and employees of a joint venture.e. All of the above categories are not included in the full-time employee headcount.
+Other workers count
+Collective bargaining
+Section 2: People
+2023 2024 2025 GRI
+Employee donations, corporate matching and grants 
+(million USD) $1.9 $4.2 $4.9
+GRI 203-1 Volunteer hours 25,266 37,689 54,491
+Nonprofits supported 1,602 2,389 2,913
+2023 2024 2025 GRI
+Total open positions 3,040 2,177 3,160
+Total external hires 2,318 1,507 1,658 GRI 203-2
+Total internal hires 947 158 213
+This metric helps determine how many job opportunities were created in 2025, both as a result of growth and from a need to replace leaving employees. A total of 1,658 employees were hired externally in 2025 against the 3,160 open positions. 
+213 positions were filled internally, and the remaining positions were unfilled, carried forward to 2026 or canceled.
+2023 2024 2025 GRI
+Total new hires 2,318 1,662 1,658
+New-hire rate 18.1% 12.0% 12.1% GRI 401-1
+Turnover rate 10% 12% 13%
+Philanthropic activities
+Job opportunities created
+New hires and turnover
+===== PDFPAGE 11 =====
+Equinix.com/about/sustainability 11 Equinix 2025 Sustainability Data Summary
+Section 2: People
+2023 2024 2025 GRI
+Average training cost (USD) $741 $669 $889 
+GRI 404-1; GRI 404-2
+Average training hours 40 51 36
+2025 GRI
+Employees receiving year-end assessment 99% GRI 404-3
+2023 2024 2025 GRI
+Employment by region
+GRI 405-1
+Americas 43.2% 43.7% 43.1%
+Asia-Pacific 22.3% 22.1% 22.6%
+Europe, the Middle East and Africa 34.5% 34.2% 34.3%
+Gender diversity
+Men 72.3% 71.5% 71.4%
+Women 27.3% 28.0% 28.2%
+Declined to identify 0.4% 0.5% 0.5%
+Race/ethnic diversity
+Black/African American 7.9% 8.1% 8.2%
+Hispanic/Latinx 14.0% 16.3% 16.7%
+Asian 24.1% 23.0% 22.7%
+White 45.3% 45.1% 44.5%
+Other 4.9% 4.1% 4.0%
+Declined to identify 3.9% 3.4% 3.9%
+Employee training
+Performance reviews
+Employee demographics
+2023 2024 2025 GRI
+Fatalities 0 0 0
+GRI 403-9
+High-consequence work-related injury rate 0% 0% 0%
+Work-related injury rate 0.26 0.19 0.39
+Lost-time injury frequency rate (LTIFR) 0.17 0.10 0.28
+Health and safety
+===== PDFPAGE 12 =====
+Equinix.com/about/sustainability 12 Equinix 2025 Sustainability Data Summary
+2023 2024 2025 GRI
+Age diversity
+GRI 405-1
+Under 30 years old 15% 14% 14%
+30–50 years old 65% 65% 65%
+Over 50 years old 20% 21% 21%
+Declined to identify 0% 0% 0%
+Women by level (U.S. employees)
+VP and above 32% 35% 37%
+Manager to senior director 28% 29% 30%
+Below manager 27% 27% 27%
+Women in technical roles 16% 13% 13%
+2023 2024 2025 GRI
+Level by race/ethnicity 
+(U.S. employees)
+VP and 
+above Manager Below 
+manager
+VP and
+above Manager Below 
+manager
+VP and 
+above Manager Below 
+manager
+GRI 405-1
+Black/African 
+American 3.6% 4.1% 11.6% 3.8% 4.4% 12.0% 2.8% 4.5% 12.3%
+Hispanic/Latinx 7.1% 7.3% 20.6% 8.6% 8.9% 23.9% 3.7% 9.1% 25.2%
+Asian 11.6% 28.5% 20.7% 12.4% 27.5% 19.7% 13.8% 27.4% 18.4%
+White 68.8% 52.5% 37.2% 68.6% 52.9% 36.2% 71.6% 52.5% 34.8%
+Other 1.8% 3.6% 6.3% 1.9% 2.7% 5.5% 1.8% 2.8% 5.3%
+Declined to identify 7.1% 3.9% 3.6% 4.8% 3.5% 3.2% 6.4% 3.7% 4.0%
+Employee demographics 
+(continued)
+Remuneration ratio
+Section 2: People
+We are advocates of pay equity—our Rewards and Compensation team engages in regular market studies about pay, and, since 2017, our global guidance for hiring 
+managers is to refrain from asking candidates about their salary history and to focus instead on the appropriate pay for the job being offered. Globally, Equinix’s 
+representation of women in the workforce and in leadership roles is on par with our peers in the industry.
+GRI 405-2
+2023 2024 2025 GRI
+Global 0 0 0 GRI 406-1
+Incidents of discrimination 
+and corrective actions taken
+===== PDFPAGE 13 =====
+Equinix.com/about/sustainability 13 Equinix 2025 Sustainability Data Summary
+2023 2024 2025 GRI
+Q1 84 82 78
+Equinix internal metric
+Q2 84 82 79
+Q3 83 81 78
+Q4 83 80 77
+Average 83 81 78
+2023 2024 2025 GRI
+Average 82% 80% 75% Equinix internal metric
+Employee satisfaction
+Employee satisfaction 
+survey response rate 
+Section 2: People
+===== PDFPAGE 14 =====
+Equinix.com/about/sustainability 14 Equinix 2025 Sustainability Data Summary
+Section 3: Governance
+Organizational details Equinix, Inc. (Nasdaq: EQIX) is a real estate investment trust (REIT) and is publicly traded on the Nasdaq Stock Market. Our headquarters is located at One Lagoon Drive, 
+Redwood City, California 94065, U.S. Equinix operates 280 International Business Exchange™ (IBX®) and xScale® data centers in 77 strategic markets in 36 countries across 
+the Americas; Asia-Pacific; and Europe, the Middle East and Africa (EMEA). Equinix operates in:
+• Americas: Brazil, Canada, Chile, Colombia, Mexico, Peru and the U.S.
+• Asia-Pacific: Australia, China, India, Indonesia, Japan, Malaysia, Philippines, Singapore and South Korea
+• EMEA: Bulgaria, Côte d’Ivoire, Finland, France, Germany, Ghana, Ireland, Italy, Netherlands, Nigeria, Oman, Poland, Portugal, South Africa, Spain, Sweden, Switzerland, 
+Türkiye, UAE and the U.K.
+GRI 2-1
+Entities included in 
+the organization’s 
+sustainability reporting
+All entities listed in our 2025 Form 10-K. 
+GRI 2-2
+Reporting period, frequency 
+and contact point
+Reporting for the 2025 calendar year; Equinix publishes its sustainability report annually. This report was released in April 2026 and covers 2025 data. 
+For questions regarding the report, please contact:
+Sustainability Program Office
+sustainability@equinix.com
+1.800.322.9280
+GRI 2-3
+Restatements of information None GRI 2-4
+External assurance This report does not have external assurance; however, Equinix’s energy, renewable energy, greenhouse gas (GHG) emissions and water data have been externally verified 
+to Limited Assurance Standards ISO 14064-3. GRI 2-5
+Activities, value chain and 
+other business relationships
+Equinix provides a variety of IBX and xScale data centers as well as interconnection solutions and managed IT infrastructure services. Additional details are available in our 
+2025 Form 10-K. Equinix operates in 77 strategic markets across the Americas, Asia-Pacific and EMEA with more than 10,500 customers, including a diversified mix of cloud 
+and IT service providers, content providers, enterprises, financial companies, and network and mobile service providers. In 2025, we opened 16 new data centers, including 
+new sites added via our joint ventures and acquisitions. These openings included sites in the following metros: Chennai, Chicago, Dublin, Frankfurt, Jakarta, Lisbon, Madrid, 
+Manila, Monterrey, Mumbai, Salalah, São Paulo and Washington, D.C. See 2025 Form 10-K, Item 1 for details. 
+Our global, state-of-the-art data centers meet strict standards of security, reliability, certification and sustainability. Our footprint consists of 280 data centers worldwide:
+• IBX data centers are our carrier-neutral colocation data centers, providing our customers with the secure, reliable and robust environments (including space and power) 
+necessary to aggregate and distribute information and connect digital and business ecosystems globally. IBX data centers provide access to vital ecosystems where 
+enterprises, network, cloud and SaaS providers, and business partners can directly and securely interconnect to each other.
+• xScale data centers are designed to serve the unique core workload deployment needs of a targeted group of hyperscale companies, which includes the world’s largest 
+cloud service providers. Hyperscalers require infrastructure to support demanding workload requirements for cloud and AI initiatives. 
+With xScale data centers, which are developed and operated through our joint venture partnership arrangements, hyperscale customers add to their core hyperscale data 
+center deployments and existing customer access points at Equinix, allowing streamlined expansion with a single global vendor.
+GRI 2-6
+===== PDFPAGE 15 =====
+Equinix.com/about/sustainability 15 Equinix 2025 Sustainability Data Summary
+Activities, value chain and other 
+business relationships (continued)
+Our supply chain consists of the materials and utilities contracts needed to provide the space, power and cooling that we offer our customers. The space consists of the 
+materials used to build our data centers and the contractors we hire during the construction phases. The power and cooling infrastructure consists of equipment inside the 
+sites that brings power to our customers’ electronic equipment reliably (including backup generators and UPS units) and maintains the necessary temperatures, airflow 
+and humidity needed to keep our customers’ equipment running effectively and reliably (HVAC equipment). Our power supply chain is monitored and managed for both 
+price and environmental concerns. We also use a variety of suppliers who help us maintain some aspects of data center operations and reliability, such as physical security 
+measures and security personnel, janitors, waste management companies, etc. In addition, we use a variety of consultants and suppliers to help us improve our business 
+strategy and processes. We are committed to ensuring that our suppliers maintain high standards of ethics and environmental compliance. Our Business Partner Code of 
+Conduct details our supplier sustainability requirements.
+GRI 2-6
+Governance structure 
+and composition
+See our 2026 Proxy Statement. GRI 2-9
+Nomination and selection of 
+the highest governance body
+See our 2026 Proxy Statement. GRI 2-10
+Chair of the highest 
+governance body
+See our 2026 Proxy Statement. GRI 2-11
+Role of the highest governance 
+body in overseeing the 
+management of impact
+Delegation of responsibility 
+for managing impacts
+Role of the highest governance 
+body in sustainability reporting
+The Nominating and Governance Committee is responsible for sustainability oversight. It reviews strategies, policies, practices, performance and reporting related to 
+corporate sustainability matters and provides periodic updates to the full Equinix Board of Directors. This committee receives updates from the Sustainability Program Office 
+(SPO), on behalf of the Sustainability Executive Steering Committee, at least annually. These briefings include progress against environmental metrics and serve as strategic 
+forums to highlight sustainability risks and opportunities. The committee receives quarterly updates on key risks identified through Equinix’s Enterprise Risk Management 
+(ERM) program. These can include cybersecurity, data center outages, competitive pressures and climate-related risks. 
+The Sustainability Executive Steering Committee reviews broader sustainability objectives, key results and initiatives to ensure their alignment with organizational goals 
+and priorities. The committee includes the Executive Chairman; Chief Executive Officer (CEO) and President; Chief Financial Officer (CFO); Executive Vice President, 
+Global Operations; Chief Business Officer; and Chief Legal Officer, who are responsible for delegating sustainability topics to other senior executives and employees. 
+The Sustainability Executive Steering Committee meets annually and is updated on progress, impacts and priorities by the SPO.
+The Sustainability Vice President Steering Committee reports to the Sustainability Executive Steering Committee and meets quarterly to drive regular program decision￾making and strategies across functions. This cross-functional committee is made up of representatives at the vice-president and senior vice-president levels from 
+Procurement; Global Design and Construction; Operations; the Global Regulatory and Public Policy Office; and Global Markets and Product. Specifically, the committee acts 
+as a decision-making mechanism for matters related to executing the company’s sustainability strategy. 
+Equinix’s SPO is led by the Vice President, Sustainability. The SPO has a dedicated team that is responsible for the day-to-day oversight of Equinix’s sustainability strategy. 
+The SPO provides thought leadership, subject-matter knowledge and program management to ensure Equinix has the people, programs and systems in place to evolve its 
+sustainability-related risk management across a range of topics. The SPO reports to the CFO and engages with the CEO and President through the Sustainability Executive 
+Steering Committee.
+Equinix’s Investor Relations (IR) team meets with numerous investors around the world by attending and hosting investor events. In 2025, IR attended or hosted over 
+25 investor conferences, non-deal road shows and investor group events. Certain investors also requested engagement meetings to discuss topics related to our 
+corporate governance model, key sustainability issues or our executive compensation program. Additionally, Equinix’s IR team proactively reached out for meetings with 
+our 25 largest stockholders in late 2025 to discuss these topics and solicit feedback.
+Equinix’s corporate governance structure can be found on Equinix’s Investor Relations website under Corporate Governance. Additional details are available in our 
+2026 Proxy Statement.
+GRI 2-12
+GRI 2-13
+GRI 2-14
+Conflicts of interest See our 2026 Proxy Statement. GRI 2-15
+Section 3: Governance
+===== PDFPAGE 16 =====
+Equinix.com/about/sustainability 16 Equinix 2025 Sustainability Data Summary
+Section 3: Governance
+Communication of 
+critical concerns
+For a description of our Board’s oversight of risk management, please refer to our 2026 Proxy Statement. We do not report the total number and nature of the critical 
+concerns presented to the Board. GRI 2-16
+Collective knowledge of the 
+highest governance body
+Within our 2026 Proxy Statement, we have provided a matrix of the particular skills and experience our directors bring to the Board. Please refer to the Equinix Corporate 
+Governance Guidelines for continuing education of our Board members. All directors will be offered the opportunity and are encouraged to participate in continuing 
+education programs, with any associated expenses to be reimbursed by the company. It is the intent of the Board that at least one member of the Board shall attend such 
+a program at least once every two years.
+GRI 2-17
+Evaluation of the performance 
+of the highest governance body
+See our 2026 Proxy Statement. A self-assessment of the Board is also conducted annually, at which time each member is free to evaluate and comment as to whether they 
+feel this leadership structure continues to be appropriate. GRI 2-18
+Remuneration policies See our 2026 Proxy Statement. GRI 2-19
+Process to determine 
+remuneration
+See our 2026 Proxy Statement. GRI 2-20
+Annual total compensation ratio See our 2026 Proxy Statement. GRI 2-21
+Statement on sustainable 
+development strategy
+See A Message from our CEO and President in our 2025 Sustainability Report. GRI 2-22
+Policy commitments Good corporate governance—from strong Board oversight and management leadership to advocacy and collaboration—is not just a competitive advantage. It is a key driver 
+of Equinix’s culture of trust—one that is built with our customers, suppliers and employees. Our foundation of strong corporate values and ethical business practices makes 
+it easy for Equinix to do what’s right to lead the way with purpose and integrity.
+Our Code of Business Conduct outlines our expectations for ethical behavior in the workplace. It provides us with the information, resources and tools we need to create 
+clear, consistent global standards for ethical business conduct and compliance with laws. All officers, directors and employees are expected to know the code and to use 
+it to guide their daily interactions. It is designed to help Equinix employees make the right choices when we encounter challenging ethical situations. Equinix employees 
+all have the right and the responsibility to protect our company culture from any conduct that threatens our values or harms our reputation. 
+We foster a safe and supportive environment where employees and stakeholders are encouraged to speak up if they have concerns that our Code of Business Conduct 
+is being violated. Anyone can report potential compliance or ethical issues confidentially or anonymously to our ethics and compliance hotline without fear of 
+retaliation. Hosted by an independent third party, the hotline is available online and by phone (in select countries) and offers translation services to accommodate 
+our global workforce.
+GRI 2-23
+Embedding policy commitments Our employee training program—offered both virtually and in person—enables everyone at Equinix to understand our policies and fulfill their ethical and legal 
+responsibilities. We require all new hires to complete mandatory ethics and compliance training within 180 days of joining the company. This training includes modules 
+on our Code of Business Conduct, conflicts of interest, and anti-bribery and corruption. Additionally, to maintain our high standards, all employees must complete 
+refresher training on these topics at least once every two years. 
+The Equinix Code of Business Conduct applies to every Equinix officer, director and employee, including part-time and temporary employees. It should also be 
+followed by those acting on Equinix’s behalf, such as agents, representatives and consultants. We are all expected to comply with the letter and the spirit of the 
+Code of Business Conduct.
+Equinix maintains a Business Partner Code of Conduct, which applies to all business partners, including suppliers, resellers, consulting partners and service providers. 
+It states our expectations from our business partners and their employees, agents and subcontractors when conducting business with or on behalf of Equinix.
+GRI 2-24
+===== PDFPAGE 17 =====
+Equinix.com/about/sustainability 17 Equinix 2025 Sustainability Data Summary
+Section 3: Governance
+Processes to remediate 
+negative impacts
+Our reputation as an ethical company depends on all of us working together to ensure our high ethical standards are upheld. When a concern is raised, Equinix follows a 
+structured and documented process to ensure timely investigation and remediation. Concerns—whether received through the ethics and compliance hotline, internal or 
+external channels, or management escalation—are triaged by the Ethics and Compliance Office (ECO), which has day-to-day responsibility for managing the company’s 
+ethics and compliance program. Investigations typically involve scoping the allegation, collecting and reviewing evidence, conducting interviews and documenting findings. 
+ECO works closely with Legal, the People team and, where appropriate, Internal Audit, to ensure independence and thoroughness. Information provided is only shared with 
+people who need to know it to resolve the issue. Remediation measures may include disciplinary action, process or control enhancements, additional employee training and, 
+where required, external reporting to regulators. Our Whistleblower Policy outlines how to raise a concern and the protections available to those reporting an issue, so that 
+everyone can feel confident that Equinix will take their concerns seriously and investigate appropriately. The policy is available in multiple languages, making it accessible 
+to employees across our organization.
+GRI 2-25
+Mechanisms for seeking 
+advice and raising concerns
+At Equinix, there are a number of ways for employees to speak up about questions or concerns they may have, including:
+• Talking to their manager
+• Contacting their representative from the People team
+• Raising a case with the People team
+• Emailing the Ethics and Compliance Office at ethicsandcompliance@equinix.com
+• Reaching out to a local legal representative
+• Accessing the Ethics and Compliance Helpline at equinix.ethicspoint.com
+GRI 2-26
+Compliance with laws 
+and regulations
+As a global company, Equinix must comply with the laws in all the places we do business. Our Code of Business Conduct makes clear that all employees are responsible for 
+understanding and complying with the laws and regulations that affect their jobs—and our employees receive training that explains this. Various functions across Equinix 
+share responsibility for maintaining compliance with local, national and international regulations. The Global Regulatory and Public Policy Office (GRPO) brings together 
+specialist expertise in areas of strategic and regulatory significance for our business and customers to oversee these efforts. In 2025, Equinix received no significant or 
+material fines or nonmonetary sanctions for noncompliance with laws and regulations.
+GRI 2-27
+Membership associations Like most multinational companies, Equinix belongs to trade and industry associations in the United States and internationally. Membership in these organizations does not 
+indicate our agreement with all views and positions taken by the association but supports us in remaining up to date on emerging trends, evaluating policy development 
+and helping shape the future of our industry. 
+In 2025, we belonged to more than 73 associations and related organizations, including 15 in the United States, Canada and Latin America; 38 in Europe, the Middle East 
+and Africa; and 20 in Asia-Pacific.
+We are active in many of these organizations, including holding leadership roles in the Asia-Pacific Data Centre Association (APDCA) and European Data Centre Association 
+(EUDCA). Other industry collaborations included Clean Energy Buyers Association (CEBA), Data Center Coalition (DCC), Information Technology Industry Council (ITI), 
+National Association of Real Estate Investment Trusts (Nareit) and TechUK.
+GRI 2-28
+Approach to stakeholder 
+engagement
+We engage internal and external stakeholders to collaborate on our sustainability strategy and performance, fostering dialogue about shared priorities. See the 
+supplementary stakeholder engagement table (Page 20) to learn more about our key stakeholders, engagement methods and frequency of engagement. GRI 2-29
+Direct economic value 
+generated and distributed
+2025 Form 10-K, Item 7
+GRI 201-1
+Financial implications and 
+other risks and opportunities 
+due to climate change
+Equinix Global Climate Risk Report
+GRI 201-2
+===== PDFPAGE 18 =====
+Equinix.com/about/sustainability 18 Equinix 2025 Sustainability Data Summary
+Section 3: Governance
+Operations assessed for 
+risks related to corruption
+Equinix has implemented a comprehensive governance and control framework designed to prevent, detect and respond to risks related to fraud and corruption. This 
+includes: (i) a tone from the top that emphasizes integrity and ethical conduct; (ii) the Code of Business Conduct for all employees and the Business Partner Code of 
+Conduct for suppliers; (iii) anti-bribery and corruption policies, as well as global purchasing policies; (iv) the Ethics and Compliance Office as a dedicated function with day￾to-day responsibility for managing Equinix’s ethics program, including investigations, policy implementation, training and reporting to senior management and the Board; 
+(v) a confidential whistleblower hotline (EthicsPoint) managed by a third party, available globally and supported by strict nonretaliation policies; (vi) the Internal Audit 
+function, which independently reviews financial and operational controls and reports findings to senior management and the Audit Committee.
+We continually review our business operations and market environment to assess the various risks that have the potential to adversely affect our business. These risks, 
+including those related to corruption, are reported annually in the risk factors section of our SEC reporting. Please refer to our 2025 Form 10-K.
+GRI 205-1
+Communication and training 
+about anti-corruption 
+policies and procedures
+We require all new hires to complete mandatory ethics and compliance training within 180 days of joining the company. This training includes modules on our Code of 
+Business Conduct, conflicts of interest, and anti-bribery and corruption. Additionally, to maintain our high standards, all employees must complete refresher training on 
+these topics at least once every two years. Trainings are available in multiple languages through a software program that enables us to reach 100% of Equinix employees. 
+New Board members receive training on anti-bribery and corruption risk and policies as part of their onboarding orientation session. Equinix’s management team also 
+participates in all employee mandatory trainings described above. In 2025, 100% of employees completed the required ethics and compliance training. The Ethics and 
+Compliance Office provides additional training on specific topics as required to support commercial and regional priorities, especially in high-risk markets.
+GRI 205-2
+Confirmed incidents of 
+corruption and actions taken
+Please review our SEC filings for detailed reporting on corruption, ethics and compliance issues. Equinix strives to avoid duplicate reporting. In 2025, Equinix had no verified 
+violations of applicable anti-bribery and corruption laws. GRI 205-3
+Occupational health and 
+safety management system
+See our 2025 Sustainability Report. GRI 403-1
+Worker training on occupational 
+health and safety
+See our 2025 Sustainability Report. GRI 403-5
+Substantiated complaints 
+concerning breaches of 
+customer privacy and 
+losses of customer data
+In 2025, no material complaints concerning breaches of data privacy impacting our customers or losses of customer data were substantiated.
+GRI 418-1
+Total customer uptime in 
+a given year as measured 
+in yearly availability
+Equinix IBX data centers feature advanced design, security, power and cooling elements to provide customers with industry-leading reliability, including average uptime 
+of 99.9999%+ availability globally in 2025. All Equinix IBX data centers are equipped with UPS power, backup systems and N+1 (or greater) redundancy. The company 
+guarantees certain service levels, such as uptime, as outlined in individual customer contracts. Equinix internal metric
+===== PDFPAGE 19 =====
+Equinix.com/about/sustainability 19 Equinix 2025 Sustainability Data Summary
+Section 4: Stakeholder engagement
+Who When How Purpose of engagement GRI
+Employees Regular meetings; 
+midyear and year-end 
+assessment meetings; 
+quarterly surveys
+Third‑party-administered 
+pulse survey platform; 
+performance management 
+tools; management 
+relationships, including 
+regular 1:1 meetings
+We engage employees through ongoing activities to understand their experience, gather feedback and support continuous improvement in 
+performance, wellbeing and culture. This includes quarterly all‑employee pulse surveys that collect confidential feedback on organizational 
+health, culture, belonging, wellbeing and overall employee experience, as well as surveys at key stages of the employee life cycle, such 
+as onboarding and exit, to identify recurring themes and challenges. Employee engagement is further supported through a structured 
+performance management process that includes regular, informal 1:1 conversations to align on priorities and provide feedback; a formal 
+mid‑year discussion to review progress; and year‑end summary discussions to conclude annual performance evaluations.
+GRI 2-29
+Customers Ad hoc, monthly 
+and annual global 
+customer surveys; 
+annual CAB meetings
+In-person and virtual meetings; 
+emails and surveys
+Through our Global Customer Care team, we provide multiple channels for customer engagement, including open-ended feedback forms, 
+face-to-face meetings and our ongoing Net Promoter Score (NPS) survey, through which we aim to reach 100% of customers and support 
+continuous listening and learning across all relationships. Customer feedback identifies opportunities for improvement and serves as a 
+mechanism to ensure global consistency across Equinix’s systems, policies, processes and procedures, helping to enhance the overall customer 
+experience and maintain high service standards. In addition, we engage customers through our annual Customer Advisory Board (CAB), an 
+open forum for customers to share feedback, advise on various aspects of the business, identify growth opportunities and exchange insights 
+with peers, with engagement continuing throughout the year through virtual interactions to share updates and track progress on agreed 
+priorities.
+Suppliers 
+and service 
+providers 
+Ad hoc  Account management and 
+supplier selection process 
+Equinix engages suppliers through its Know Your Supplier (KYS) risk management program to identify and manage risks across the supplier life 
+cycle that can affect the organization. KYS draws on proprietary data sources and supplier due diligence assessments and covers topics related 
+to sustainability, security, data privacy, and health and safety. During this assessment, current and potential suppliers are contacted to provide 
+complete and accurate information. If elevated risks are identified, Equinix engages in conversations with suppliers to mitigate the risk.
+Investors, 
+analysts and 
+third-party 
+rating groups 
+Quarterly, annually 
+and ad hoc 
+In-person and virtual meetings; 
+Analyst Day; voluntary 
+disclosure in investor surveys; 
+participation in investor events 
+and coalitions
+Equinix engages investors through regular communication led by the Investor Relations team. This includes routine dialogue with investors and 
+equity research analysts; participation in investor conferences, non‑deal road shows and investor group events; and responding to information 
+requests from investors and investor‑focused third‑party rating organizations.
+Advocacy 
+and non￾governmental 
+organizations 
+(NGOs) 
+Ad hoc  Conference calls; in-person and 
+virtual conferences; signatures 
+on white papers and letters
+Like most multinational companies, Equinix belongs to trade and industry associations in the United States and internationally. Membership 
+in these organizations does not indicate our agreement with all views and positions taken by the association but supports us in remaining 
+up to date on emerging trends, evaluating policy development and helping shape the future of our industry. We advocate for public policy 
+and regulations in the interests of our business, customers and other key stakeholders, focusing on clean and renewable energy, energy 
+efficiency, digital safety and security, and increased transparency and comparability in sustainability reporting. By engaging with peers, industry 
+associations and regulators, we aim to build international consensus on how to develop more sustainable digital infrastructure.
+Government 
+and regulatory 
+bodies 
+Ad hoc  Conference calls; conferences; 
+signatures on white papers; 
+public comments and letters; 
+in-person advocacy at country, 
+state and local levels 
+We advocate for public policy and regulations in the interest of our business, customers and other key stakeholders, focusing on clean and 
+renewable energy, energy efficiency, digital safety and security, and increased transparency and comparability in sustainability reporting. By 
+engaging with government agencies and regulators through government reviews, consultations, conferences, calls for evidence and other 
+forms of engagement, we aim to build international consensus on how to develop more sustainable digital infrastructure.
+Local 
+communities
+Ad hoc In-person interactions; virtual 
+meetings
+Community engagement begins in site development and continues through construction and operations. When entering new communities, 
+we seek to understand community needs and concerns by engaging with nonprofit leaders, elected officials and other local stakeholders. We 
+tailor engagement during operations through local managers who serve as points of contact as needed. Site‑based community days further 
+support awareness and dialogue. Community impact is also advanced through the Equinix Foundation, which supports digital inclusion and 
+environmental sustainability through grantmaking and employee engagement programs.
+===== PDFPAGE 20 =====
+Equinix.com/about/sustainability 20 Equinix 2025 Sustainability Data Summary
+Section 5: UN Sustainable Development Goals
+SDG Our contribution
+Equinix is dedicated to fostering a culture of belonging for all. We adhere to our nondiscrimination policies and promote equal 
+opportunity in our workforce.
+Equinix works to maintain and enforce optimal water efficiency across our operations to reduce our water footprint and to ensure 
+responsible use of water. 
+Equinix is a founding member of the Clean Energy Buyers Alliance (CEBA). We have a goal to reach 100% clean and renewable 
+energy coverage across our retail IBX data centers by 2030, and we advocate for the transition to a low-carbon economy.
+Equinix strives to offer purpose-driven work to our employees and to support their physical, mental and emotional wellbeing, 
+providing long-lasting and meaningful careers.
+Equinix builds resilient infrastructure that enables digital businesses to transform, collaborate and thrive in ways that fuel 
+economic growth and innovation. We strive to design the Data Center of the Future centered on innovation, efficiency and 
+integration to clean energy grids.
+We are building a people-centered culture where every employee feels safe, valued and respected. We also look at ways to 
+leverage our business and partners to advance digital inclusion, promote workforce development and increase technical skills 
+across the communities in which we live and operate.
+We evaluate opportunities to minimize waste going to landfills through resource reduction, recycling and reuse. Equinix 
+integrates circularity to minimize the environmental impact of electronic waste.
+We are addressing the urgency of global climate change through our targets. We have set decarbonization goals, including 
+a Science Based Targets initiative-approved, long-term target to achieve net-zero greenhouse gas emissions by 2040. 
+We continuously work to assess and mitigate the risk our business faces from climate change.
+Equinix pursues opportunities to preserve and enhance ecosystems surrounding our data centers. Our Global Design Standards 
+require all new builds to dedicate a portion of site area to green space, supporting biodiversity and employee wellbeing, and we 
+empower employees to lead biodiversity initiatives at their sites.
+To drive progress on critical global social and environmental challenges, we align our business and strategy with the United Nations Sustainable Development Goals (SDGs) in areas where we can have 
+the most significant impact. Our work supports the following SDGs:

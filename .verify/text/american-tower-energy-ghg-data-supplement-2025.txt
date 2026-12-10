@@ -1,0 +1,110 @@
+===== PDFPAGE 1 =====
+American Tower| 2025 Sustainability Report
+Energy and Greenhouse Gas Emissions Data1
+Global Operational Energy Usage2
+Performance Indicator Unit 2023 2024 2025
+On-site generated energy (diesel, kerosene, natural gas, 
+propane, etc.) MWh 1,401,209 1,377,651 1,450,102
+On-site generated renewable energy3 MWh 37,815 50,641 58,775
+Vehicle fuel (diesel, ethanol, gasoline, etc.) MWh 23,452 21,169 21,429
+Grid-based electricity MWh 400,345 426,716 446,899
+Grid-based purchased renewable electricity3 MWh 53,992 35,534 38,246
+Fuel cell-based electricity MWh 11,512 13,852 15,943
+Total Energy MWh 1,928,325 1,925,563 2,031,394
+MWh = megawatt hours
+1
+For more detail regarding American Tower’s energy and greenhouse gas (GHG) emissions boundaries and calculation methodologies, see the Climate Action section within our Global Reporting Initiative Content Index.
+2 Operational energy use reflects activities and assets controlled by American Tower, including on-site generators, company vehicles and other American Tower-owned equipment (e.g., common area lighting and 
+cooling) at our communications sites, data centers and offices. Energy consumed by customer equipment is not included.
+3 The Company generates and procures renewable energy for both American Tower and customer operations. In 2025, the Company generated and procured 133,149 MWh and 294,916 MWh of renewable energy, 
+respectively; however, only the portion of the renewable energy used by American Tower operations is reported in this table. The remainder was used by customer operations.
+===== PDFPAGE 2 =====
+American Tower| 2025 Sustainability Report
+Global GHG Emissions4,5,6,7,8,9,10,11 (scope 1, scope 2, scope 3)
+Performance Indicator Unit 2023 2024 2025
+On-site generators (diesel, kerosene, natural gas, propane, etc.) MTCO2e 349,172 344,842 363,163
+Vehicles (diesel, ethanol, gasoline, etc.) MTCO2e 5,515 4,849 4,856
+Refrigerants MTCO2e 11,073 14,436 13,375
+Total scope 1 emissions MTCO2e 365,760 364,127 381,394
+Total scope 2 emissions (market-based method) MTCO2e 124,463 135,605 135,880
+Total scope 2 emissions (location-based method) MTCO2e 126,180 136,862 144,032
+Total scope 1 and 2 (market-based) emissions MTCO2e 490,223 499,732 517,274
+Total scope 3 emissions MTCO2e 1,946,252 1,888,202 1,989,460
+MTCO2e = metric tons of carbon dioxide equivalent
+4 Our scope 1 and 2 GHG emissions inventory includes American Tower’s global asset portfolio (towers, rooftops, distributed antenna systems, fiber operations, offices and data centers) under our operational control
+and excludes energy consumed by customer equipment at American Tower sites. This customer-related energy consumption is reported in our scope 3, category 13 downstream leased assets GHG emissions.
+5 Assets that fall under American Tower’s operational control due to an acquisition are included in the energy and GHG emissions footprint boundary in the year of acquisition, unless the acquisition does not have a
+material impact on the Company’s footprint per the established thresholds in the Company’s GHG Emissions Accounting Policy.
+6 GHG emissions data for 2023 through 2025 have been adjusted to reflect American Tower’s organizational growth and structural changes, including acquisitions and the addition of sites from existing third-party 
+networks, in accordance with The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard (Revised Edition) (GHG Protocol) and the Company’s Greenhouse Gas Emissions Inventory 
+Management Plan. These adjustments are made to ensure consistent, comparable reporting by reflecting emissions from assets that were operational in prior periods and are now included within the Company’s 
+portfolio.
+7 Assets that are removed from American Tower’s operational control due to a divestiture are removed from current year and prior years’ GHG emissions footprint boundary in the year of divestiture, as allowable 
+per the GHG Protocol and the Company’s Greenhouse Gas Emissions Inventory Management Plan.
+===== PDFPAGE 3 =====
+American Tower| 2025 Sustainability Report
+8 American Towerreferences the following emission-factor sources to calculate the GHG emissions: International Energy Agency (IEA) Emission Factors, Environmental Protection Agency (EPA) Emissions &
+Generation Resource Integrated Database (eGRID), Department for Energy Security and Net Zero (DESNZ) U.K. Government GHG Conversion Factors for Company Reporting, Green-e® Verification Report and
+Association of Issuing Bodies’ European Residual Mixes. The Company applies the most recent available emission-factor datasets that are representative of the reporting period, using year-specific data where 
+available or the closest applicable prior-year dataset. 
+9 Scope 1 emissions total includes communications and other sites’fuel consumption, mobile fuel consumption and fugitive emissions. Fugitive emissions figures in some markets are based on estimates. We continue
+to make efforts to improve data collection regarding fugitive emissions. Scope 1 emissions were calculated per the GHG Protocol.
+10Scope 2 emissions total includes electricity used by American Tower operations at communications sites, data centers, offices and other business segments from both the grid and third-party fuel cells. 
+American Tower calculates both location-based and market-based scope 2 emissions per the GHG Protocol. Scope 2 GHG emissions presented throughout the Company’s reporting were calculated 
+using the Market-based Method (MBM), unless otherwise labeled.
+11
+In 2025, we advanced our scope 3 GHG emissions calculation methodologies. For scope 3 categories that employ spend-based calculation methodologies, the EPA Environmentally-Extended Input-Output 
+emission factors were utilized. For scope 3 GHG emissions, category 3 fuel- and energy-related activities emissions, DESNZ well-to-tank emission factors were used for fuels and IEA upstream and downstream 
+emission factors were used for grid consumption. For our largest source of scope 3 GHG emissions, category 13 downstream leased assets, the methodology remained the same as prior years. 
+===== PDFPAGE 4 =====
+American Tower| 2025 Sustainability Report
+Regional Property Segment Operational Energy and GHG Emissions12
+Region 2025 Total Energy (MWh) 2025 Total Scope 1 and 2 (MTCO2e)
+Africa and Asia-Pacific 1,480,338 366,292
+Europe 63,775 9,148
+Latin America 24,975 5,017
+U.S. andCanada13 83,701 26,335
+Data Center Segment Operational Energy and GHG Emissions12
+Business segment 2025 Total Energy (MWh) 2025 Total Scope 1 and 2 (MTCO2e)
+Data Centers 378,604 110,481
+Regional Property Segment Operational Energy Intensity by Communications Site12,14 (MWh)
+Region 2023 2024 2025
+Africa and Asia-Pacific 55.6 52.1 53.1
+Europe 3.2 2.1 2.0
+Latin America 0.6 0.6 0.5
+U.S. and Canada13 2.0 2.2 1.9
+Company-wide 10.9 10.6 11.0
+12 Operational energy use reflects activities and assets controlled by American Tower, including on-site generators, company vehicles and other American Tower-owned equipment (e.g., common area lighting and cooling) 
+at our communications sites, data centers and offices. Energy consumed by customer equipment is not included.
+13 Edge data center assets are included in the U.S. and Canada energy and GHG emissions inventory. 
+14 Communications sites include towers, rooftops, distributed antenna systems and fiber operations. Data centers are not included in this table. Data center performance is included in the Power Usage Effectiveness table 
+below.
+===== PDFPAGE 5 =====
+American Tower| 2025 Sustainability Report
+Regional Property Segment Operational GHG (Scope 1 and 2) Emissions Intensity by Communications Site15
+(MTCO2e)
+Region 2023 2024 2025
+Africa and Asia-Pacific 13.7 13.0 13.1
+Europe 0.4 0.3 0.3
+Latin America 0.2 0.1 0.1
+U.S. and Canada 0.6 0.7 0.6
+Company-wide 2.7 2.6 2.7
+GHG Emissions (MTCO2e) per MWh Procured or Generated16
+Region Unit 2025
+Africa and Asia-Pacific MTCO2e/MWh 0.53
+Europe MTCO2e/MWh 0.07
+Latin America MTCO2e/MWh 0.16
+U.S. and Canada MTCO2e/MWh 0.33
+Data Center Segment MTCO2e/MWh 0.28
+Average MTCO2e/MWh 0.36
+On-site Renewable Energy Generation (MWh)
+2023 2024 2025
+On-site renewable energy generation 93,371 121,738 133,149
+Data Center Power Usage Effectiveness (PUE)
+2023 2024 2025
+PUE 1.36 1.36 1.35
+15 Communications sites include towers, rooftops, distributed antenna systems and fiber operations. Data centers are not included in this table. Data center performance is included in the Power Usage Effectiveness table.
+16 Emissions intensity reflects GHG emissions per unit of energy consumption associated with American Tower–controlled energy supply, inclusive of both on-site generation and procured electricity. The metric includes 
+energy consumed by American Tower operations and customer equipment at sites where the Company owns or controls the electricity meter, and covers scope 1, scope 2 and scope 3 (category 13, downstream leased 
+assets) emissions associated with that energy. Energy consumption and related GHG emissions from sites where customers maintain their own electricity meters are excluded. Scope 2 emissions include a limited amount of 
+estimated electricity consumption associated with American Tower–controlled equipment at certain sites where the Company does not own the meter.

@@ -300,6 +300,40 @@ def anchor_for(entry, card_text):
     return {"terms": terms, "phrases": phrases, "line": line}, None
 
 
+def card_table_conflict(entry, card_text):
+    """Return a card table row that contradicts the entry's value.
+
+    Some workbook cards repeat a worksheet value in a Markdown table. When
+    the entry names the worksheet and the unit, that row is the card's own
+    claim. If the row has the same worksheet and unit but not the value, the
+    card and the inventory disagree. The workbook locator must not hide that:
+    a reader checks the card before the workbook.
+    """
+    sheet = str(entry.get("workbook_sheet") or "").strip()
+    unit = str(entry.get("unit") or "").strip()
+    target = normalize_number(entry.get("value"))
+    if not card_text or not sheet or not unit or target is None:
+        return None
+    body = card_text
+    if body.startswith("---"):
+        parts = body.split("---", 2)
+        if len(parts) >= 3:
+            body = parts[2]
+    for line in body.splitlines():
+        stripped = line.strip()
+        if not stripped.startswith("|"):
+            continue
+        cells = [cell.strip() for cell in stripped.strip("|").split("|")]
+        if len(cells) < 2:
+            continue
+        if cells[0].lower() != sheet.lower() or cells[-1].lower() != unit.lower():
+            continue
+        numbers = [normalize_number(token) for token in NUMBER_TOKEN.findall(stripped)]
+        if not any(number == target for number in numbers):
+            return stripped
+    return None
+
+
 def _window_matches(window, anchor):
     """Return the anchor terms and phrases that occur in one page window."""
     words = _word_tokens(window)
@@ -402,6 +436,12 @@ def check_value(entry, text, card_text=None):
     if text is None:
         return {"verdict": "never-verified", "matched_numbers": [],
                 "detail": "no extracted text supplied"}
+
+    conflict = card_table_conflict(entry, card_text)
+    if conflict:
+        return {"verdict": "mismatch", "matched_numbers": [],
+                "detail": ("source card table states a different value for "
+                           + str(entry.get("workbook_sheet")) + ": " + conflict)}
 
     anchor, reason = anchor_for(entry, card_text)
     if anchor is None:
@@ -525,6 +565,13 @@ def write_markdown_report(path, results, text_dir, counts):
         "no extracted text for that source, so the value was not checked.",
         "",
     ]
+    backlog_path = os.path.join(os.path.dirname(os.path.abspath(path)),
+                                "verify-values-backlog.md")
+    if os.path.exists(backlog_path):
+        with open(backlog_path, "r", encoding="utf-8") as handle:
+            backlog = handle.read().strip()
+        if backlog:
+            lines += [backlog, ""]
     report_dir = os.path.dirname(os.path.abspath(path))
     os.makedirs(report_dir, exist_ok=True)
     with open(path, "w", encoding="utf-8") as handle:

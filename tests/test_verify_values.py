@@ -243,5 +243,37 @@ Business travel | row 27 | Long-haul | 9.00687 | kgCO2e per passenger-kilometre
         self.assertIn("not near the anchor", result["detail"])
 
 
+CARD_TABLE_ENTRY = {
+    "id": "desnz-table",
+    "citation_key": "DESNZ-2026",
+    "value": 0.13096,
+    "unit": "kgCO2e per kWh",
+    "pdf_page": 25,
+    "workbook_sheet": "UK electricity",
+    "workbook_line": "row 25, UK electricity, column E",
+    "workbook_cell": "E25",
+}
+
+CARD_TABLE_TEXT = """===== PDFPAGE 25 =====
+UK electricity | row 25 | Electricity generated | kg CO2e: 0.13096 | cell E25
+"""
+
+CARD_TABLE_CARD = """---
+id: desnz-2026
+---
+
+| Worksheet | Row | Value | Unit |
+|---|---|---|---|
+| UK electricity | Electricity generated | 1.3096 | kgCO2e per kWh |
+"""
+
+
+class CardTableConflictTest(unittest.TestCase):
+    def test_card_table_must_state_the_expected_value(self):
+        result = check_value(CARD_TABLE_ENTRY, CARD_TABLE_TEXT, CARD_TABLE_CARD)
+        self.assertEqual(result["verdict"], "mismatch")
+        self.assertIn("1.3096", result["detail"])
+
+
 if __name__ == "__main__":
     unittest.main()
