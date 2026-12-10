@@ -32,6 +32,7 @@ from collections import Counter
 from pathlib import Path
 
 import build_sources
+import build_verification
 
 ROOT = Path(__file__).resolve().parent.parent
 README = "README.md"
@@ -82,9 +83,19 @@ def archive_numbers() -> dict[str, object]:
     """Compute every number the published status lines need."""
     cards = build_sources.read_cards()
     state = json.loads((ROOT / STATE).read_text(encoding="utf-8"))
-    verdicts = Counter(entry["verdict"] for entry in state["cards"])
+    report_verdicts, report_date = build_verification.load_report_verdicts()
 
-    verdict_by_card = {entry["key"]: entry["verdict"] for entry in state["cards"]}
+    # The latest address report takes precedence over the dated state snapshot,
+    # exactly as it does in build_verification.py.  Without this, a source that
+    # changed from ok to unreachable leaves the README block stating the old
+    # verdict counts even though the register already shows the new ones.
+    verdicts = Counter()
+    verdict_by_card = {}
+    for card in cards:
+        key = str(card["id"])
+        verdict, _ = build_verification.resolve_verdict(key, state, report_verdicts)
+        verdicts[verdict] += 1
+        verdict_by_card[key] = verdict
 
     keys = bibliography_keys()
     backed_keys = set()
@@ -106,9 +117,9 @@ def archive_numbers() -> dict[str, object]:
         "domains": len({card["domain"] for card in cards}),
         "downloaded": sum(1 for card in cards if card["status"] == "downloaded"),
         "metadata_only": sum(1 for card in cards if card["status"] == "metadata-only"),
-        "state_date": state.get("generated", ""),
+        "state_date": report_date or state.get("generated", ""),
         "verdicts": verdicts,
-        "verdict_total": len(state["cards"]),
+        "verdict_total": len(cards),
         "keys": len(keys),
         "backed_keys": len(backed_keys),
         "backed_references": sum(count for key, count in references.items() if key in backed_keys),

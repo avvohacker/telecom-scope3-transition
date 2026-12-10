@@ -54,7 +54,7 @@ On 2026-12-10 I copied the workspace to `/tmp/mutation` and multiplied the card 
 
 ## Published-number dependency of the 88 hash+bytes cards
 
-The 23 entries in `docs/values.json` use six cards: Telenor, Telia, Tele2, KDDI, Chunghwa and DESNZ. They are not part of the 88. `docs/research/operators-scope3-2025.md` uses the five operator cards and no card from the 88. The published numbers that depend on the 88 are the 73 rows of the 17 number ledgers behind the site pages. Twenty-four of the 88 cards feed at least one of those rows; 64 feed none.
+The 23 entries in `docs/values.json` use six cards: Telenor, Telia, Tele2, KDDI, Chunghwa and DESNZ. They are not part of the 88. `docs/research/operators-scope3-2025.md` uses the five operator cards and no card from the 88. The published numbers that depend on the 88 are the 75 rows of the 17 number ledgers behind the site pages. Twenty-four of the 88 cards feed at least one of those rows; 64 feed none.
 
 Priority is the number of ledger rows that depend on the card. The first four are extracted; the next 17 still need a text; three already have a text in `.verify/text` under the name in the table.
 

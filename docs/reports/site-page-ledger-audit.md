@@ -259,6 +259,19 @@ One aggregate did not return: the note on `numbers-company-cards.html` said `the
 | Page summary counts that return | 8 of 8 |
 | Stale page aggregates found | 1, corrected |
 
+## Counts that are not the same total
+
+The phrase "132 rows in the table" has more than one reading. This audit does not choose one for the owner:
+
+| Reading | Count |
+|---|---:|
+| Rows in the 17 registered ledgers | 132 |
+| Rows in the 8 pages that carry published values | 128 |
+| Rows in all 18 number pages | 155 |
+| Published values | 75 |
+
+The 132 ledger rows include `cat3` and `cat11`, whose rows sit on the other number pages. The 8 published pages carry 128 rows; the extra 4 are those two ledgers. No page table row count is substituted for the ledger count.
+
 ## Permanent checks
 
 The tests in `tests/test_page_ledger_provenance.py` fail when:
