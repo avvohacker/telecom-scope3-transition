@@ -1,0 +1,89 @@
+# Reports index — start here
+
+Date: 2026-12-10. One row per report file in `docs/reports/`, newest
+topic first, audits and generators together. Every date below is
+2026-12-10 unless a report states otherwise. “Numbers from” names the
+file that produces the count in the outcome column; a report that
+changes no value says so.
+
+## Decisions for the owner
+
+1. **CI concurrency fix.** The workflow cancels a running pipeline when
+   a new push arrives, because its concurrency group is per branch with
+   `cancel-in-progress: true`. A deploy job was cancelled in practice.
+   Proposed, not applied: a per-commit group, or `false` with queued
+   runs. Discussion: [ci-cancellation.md](ci-cancellation.md).
+2. **Four DESNZ emission factors have no value printed in the corpus.**
+   `520.58 kgCO2e per tonne` (s3-11), `9.00687 kgCO2e per tonne`
+   (s3-06/07/08), `0.07835 kgCO2e per tonne-kilometre` (s3-19),
+   `0.15282 kgCO2e per passenger-kilometre` (s3-23). A reader cannot
+   redo those calculations from the corpus alone. Discussion:
+   [table-prose-coherence.md](table-prose-coherence.md), section
+   “Factor gaps”.
+3. **Equinix precision `100 tCO2e` is not printed by any official
+   Equinix document.** Rows `bib-02` and `eq-18` publish it as a
+   rounding precision and stay `mismatch`; no value was changed. The
+   two options are at the end of the classification report.
+   Discussion: [ledger-values-classification.md](ledger-values-classification.md);
+   see also [ledger-values.md](ledger-values.md).
+4. **Which row count is the official one.** The readings differ:
+   132 rows in the 17 ledgers, 128 rows on the 8 pages that carry
+   published values, 155 rows on all 18 number pages, 75 published
+   values. The audits keep all readings and choose none. Discussion:
+   [site-page-ledger-audit.md](site-page-ledger-audit.md) and
+   [declared-counts-audit.md](declared-counts-audit.md), section
+   “Ambiguous, left to the owner”.
+
+## Reports
+
+| Report | Date | Question in one sentence | Outcome in numbers | Numbers from |
+|---|---|---|---|---|
+| [ci-cancellation.md](ci-cancellation.md) | 2026-12-10 | Why do runs of `main` rarely finish, and which job is interrupted? | Last 30 runs on `main`: 24 `success`, 5 `cancelled`, 1 running; all 5 cancellations hit only `verify-sources`; the deploy of `1ffb24f` was cancelled after 11 seconds | `.github/workflows/pages.yml`; GitHub Actions run history |
+| [published-gap.md](published-gap.md) | 2026-12-10 | Which commit does the published site serve, and how far behind `main` is it? | At 22:48Z: deployed `1ffb24f`, 2 commits behind `main`, `ci-cancellation.md` answering 404; at 22:49Z: gap 0 against `9b274d0`, all 174 files under `docs/` byte-identical | Live site responses; `docs/` at each commit |
+| [table-prose-coherence.md](table-prose-coherence.md) | 2026-12-10 | Do table values and prose values of the same quantity agree? | 155 coincide / 0 diverge / 89 truly not comparable / 135 table only / 10 unit unknown = 389 compared; 4 named DESNZ factors print no value | `tools/check_table_prose.py` over `corpus/` and `docs/numbers/*.json` |
+| [unprovenanced-numbers.md](unprovenanced-numbers.md) | 2026-12-10 | Which prose numbers have no ledger row or summary row anchoring them? | Of 24 searched quantities: 22 anchored in their declared source, 2 searched and not found (`0.005 mtco2e`, `2.193 mtco2e`); 0 prose numbers left unlisted | `docs/reports/source-text-evidence.json`; `docs/numbers/verification-summary.md` |
+| [source-text-evidence.json](source-text-evidence.json) | 2026-12-10 | Where in each declared source text was each searched number found or not found? | 24 entries with method and page counts (data file for the report above) | Searches recorded by `tools/check_table_prose.py` pass four |
+| [number-row-verdicts.md](number-row-verdicts.md) | 2026-12-10 | Does every row on the 18 number pages carry a verification status? | 155 rows: 124 `ok` / 3 `mismatch` / 28 `not-verifiable`; 0 rows silent | `docs/numbers/verification-summary.md` |
+| [published-summary-links.md](published-summary-links.md) | 2026-12-10 | Does every published number link to its verification-summary row? | 75 of 75 published numbers link; 155 summary rows in total | `docs/numbers/verification-summary.md`; the 8 number pages |
+| [site-page-ledger-audit.md](site-page-ledger-audit.md) | 2026-12-10 | Does each published number agree between its ledger row and its page table row? | 75 published numbers followed; the one disagreeing aggregate (“72 rows” vs 68) was corrected; four row-count readings kept (132 / 128 / 155 / 75) | `docs/numbers/*.json` ledgers; the 18 number pages |
+| [declared-counts-audit.md](declared-counts-audit.md) | 2026-12-10 | Does every count declared in README, docs and site pages match the file that produces it? | Contradicted counts corrected (examples: 136 → 138 source cards; 162 → 149 rows across 12 tables; emission factors 18 → 11 rows); ambiguous counts left to the owner | Manifests, table export, ledgers, source cards (`sources/`), address report |
+| [ledger-values.md](ledger-values.md) | 2026-12-10 | Does each of the 75 published ledger values stand near its source anchor? | 66 `ok` / 7 `ok-ocr` / 2 `mismatch` / 0 `mismatch-ocr`; the 2 mismatches are the Equinix `100 tCO2e` precision rows | `tools/verify_ledger_values.py`; `docs/numbers/*.json` (17 ledgers) |
+| [ledger-values-classification.md](ledger-values-classification.md) | 2026-12-10 | Why did the first raw check flag 20 rows, and what remains open? | Of 20 flagged rows: 18 now `ok` or `ok-ocr` (4 rounding, 7 derived, 7 image rows), 2 remain `mismatch` (Equinix `100`) | Source texts in `.verify/text`; source cards in `sources/` |
+| [ledger-values-mutation.md](ledger-values-mutation.md) | 2026-12-10 | Does the ledger check catch a deliberately changed value? | 2 rows multiplied by 10 (`dt-01`, `tef-01`): both caught as `mismatch` after the change; 0 false `ok` left | Run on a copy (`/tmp/ledger-mutation`), not on repository data |
+| [ledger-values-coverage.json](ledger-values-coverage.json) | 2026-12-10 | Which cards carry a value card, and which carry OCR text? (data file) | Keys: `value_cards`, `ocr_cards`, `ocr_note` | Manually maintained register beside `ledger-values.md` |
+| [verify-values.md](verify-values.md) | 2026-12-10 | Does each card-declared value stand near its anchor in the extracted source text? | 23 entries on 6 cards, all `ok` | `tools/verify_values.py`; `docs/values.json` |
+| [verify-values-backlog.md](verify-values-backlog.md) | 2026-12-10 | Which of the 88 hash+bytes cards still need an extracted text, in what priority? | 88 cards: 24 feed at least one published ledger row, 64 feed none; mutation check caught before and after the fix (2 of 2) | `docs/values.json`; `docs/research/operators-scope3-2025.md`; the 17 ledgers |
+| [verify-sources.md](verify-sources.md) | 2026-12-10 | Can every registered source address still be fetched, and does it match? | 138 of 138 cards checked: 94 `ok` / 19 `ok-external` / 4 `ok-page` / 1 `mismatch` / 17 `unreachable` / 3 `no-file`; 0 not checked | `tools/verify_sources.py` over `sources/index.json` |
+| [priority-texts.md](priority-texts.md) | 2026-12-10 | Were the 17 priority source texts downloaded intact? | 17 of 17 downloaded with HTTP 200 and matching byte count and SHA-256; 0 failures | Downloads in `.verify/text/`; byte counts and hashes in the report |
+| [research-source-audit.md](research-source-audit.md) | 2026-12-10 | Do the totals in `docs/research/` have a source page behind them? | 2 totals remain without a source page (KDDI `10 370 447`; Chunghwa `1 787 620`); neither removed nor replaced | Citations in `docs/research/operators-scope3-2025.md`; the two source documents |
+
+## Per-ledger value reports (`ledger-values/`)
+
+One file per ledger, produced by the same run as
+[ledger-values.md](ledger-values.md). Each lists its ledger JSON, its
+site page and the verdict of every row; the outcome column gives the
+row count and verdict counts from the file itself.
+
+| Report | Date | Question in one sentence | Outcome in numbers | Numbers from |
+|---|---|---|---|---|
+| [bib.md](ledger-values/bib.md) | 2026-12-10 | Do the bibliography ledger values stand near their anchors? | Per-file verdict counts in the file’s summary block | `docs/numbers/bib.json` |
+| [calculation-recipes.md](ledger-values/calculation-recipes.md) | 2026-12-10 | Do the calculation-recipe values stand near their anchors? | 8 rows: 8 `ok` | `docs/numbers/calculation-recipes.json` |
+| [cat1.md](ledger-values/cat1.md) | 2026-12-10 | Do the Category 1 values stand near their anchors? | Per-file verdict counts in the file’s summary block | `docs/numbers/cat1.json` |
+| [cat11.md](ledger-values/cat11.md) | 2026-12-10 | Do the Category 11 values stand near their anchors? | Per-file verdict counts in the file’s summary block | `docs/numbers/cat11.json` |
+| [cat2.md](ledger-values/cat2.md) | 2026-12-10 | Do the Category 2 values stand near their anchors? | Per-file verdict counts in the file’s summary block | `docs/numbers/cat2.json` |
+| [cat3.md](ledger-values/cat3.md) | 2026-12-10 | Do the Category 3 values stand near their anchors? | Per-file verdict counts in the file’s summary block | `docs/numbers/cat3.json` |
+| [company-data-cards.md](ledger-values/company-data-cards.md) | 2026-12-10 | Do the company data-card values stand near their anchors? | Per-file verdict counts in the file’s summary block | `docs/numbers/company-data-cards.json` |
+| [data-centres.md](ledger-values/data-centres.md) | 2026-12-10 | Do the data-centre values stand near their anchors? | Per-file verdict counts in the file’s summary block | `docs/numbers/data-centres.json` |
+| [dn09.md](ledger-values/dn09.md) | 2026-12-10 | Do the downstream non-use values stand near their anchors? | Per-file verdict counts in the file’s summary block | `docs/numbers/dn09.json` |
+| [emission-factors.md](ledger-values/emission-factors.md) | 2026-12-10 | Do the emission-factor values stand near their anchors? | 1 row: 1 `ok` | `docs/numbers/emission-factors.json` |
+| [en21.md](ledger-values/en21.md) | 2026-12-10 | Do the enablement values stand near their anchors? | Per-file verdict counts in the file’s summary block | `docs/numbers/en21.json` |
+| [es22.md](ledger-values/es22.md) | 2026-12-10 | Do the CSRD/ESRS values stand near their anchors? | Per-file verdict counts in the file’s summary block | `docs/numbers/es22.json` |
+| [esrs-e1-1.md](ledger-values/esrs-e1-1.md) | 2026-12-10 | Do the ESRS E1-1 values stand near their anchors? | 0 rows: 0 in every verdict | `docs/numbers/esrs-e1-1.json` |
+| [in11.md](ledger-values/in11.md) | 2026-12-10 | Do the Category 15 values stand near their anchors? | Per-file verdict counts in the file’s summary block | `docs/numbers/in11.json` |
+| [net12.md](ledger-values/net12.md) | 2026-12-10 | Do the network-efficiency values stand near their anchors? | Per-file verdict counts in the file’s summary block | `docs/numbers/net12.json` |
+| [renewables.md](ledger-values/renewables.md) | 2026-12-10 | Do the renewables values stand near their anchors? | 1 row: 1 `ok` | `docs/numbers/renewables.json` |
+| [verification.md](ledger-values/verification.md) | 2026-12-10 | Do the verification-register values stand near their anchors? | Per-file verdict counts in the file’s summary block | `docs/numbers/verification.json` |
+
+Coverage note: the guard test `tests/test_reports_index.py` fails when
+a file under `docs/reports/` (other than this index) is missing from
+this index, so a new report cannot stay unlisted.
