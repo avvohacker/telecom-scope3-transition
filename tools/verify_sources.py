@@ -40,6 +40,13 @@ verdict counts, and `unchecked`: how many of the register's cards were
 outside this block and therefore not checked by this run. The report is
 the honest summary a schedule or a page can publish; the console is only
 for a person watching.
+
+`--output-markdown PATH` writes the same run as a Markdown report with one
+row per checked card (key, address, verdict, reason or `ok`) and the run
+date in the header. The workflow merges the four block reports into the
+versioned file `docs/reports/verify-sources.md` before it exits, so every
+run leaves the proof inside the repository, not only in an artifact that
+needs credentials to download. The JSON artifact stays as an extra.
 """
 
 import argparse
@@ -610,6 +617,30 @@ def run_report_rows(results, timeout=REQUEST_TIMEOUT):
     return rows
 
 
+def markdown_report_lines(report):
+    """Markdown lines for one run report: date, totals, one row per card.
+
+    Pure: takes the report dict (the shape `--output-report` writes) and
+    returns lines. The workflow calls it per block and also to merge the
+    blocks into the versioned file; the same lines are printed to the log.
+    """
+    lines = [
+        f"# Source address check — {report['date']}",
+        "",
+        f"Checked: {report['checked']} of {report['checked'] + report['unchecked']} "
+        f"register cards; not checked: {report['unchecked']}. "
+        f"Wait per request: {report['timeout_seconds']:g} seconds.",
+        "",
+        "| Key | Address | Verdict | Reason |",
+        "|---|---|---|---|",
+    ]
+    for row in report["rows"]:
+        reason = row.get("reason") or "ok"
+        url = row.get("url") or ""
+        lines.append(f"| {row['key']} | {url} | {row['verdict']} | {reason} |")
+    return lines
+
+
 def chunk_keys(keys, chunk_size, chunk_index):
     """Return the chunk_index-th block (0-based) of chunk_size neighbouring keys."""
     if chunk_size is None:
@@ -660,6 +691,8 @@ def main():
     parser.add_argument("--cache", default="sources_cache")
     parser.add_argument("--output-report", default=None,
                         help="write a JSON run report (one row per card, with reason and unchecked count)")
+    parser.add_argument("--output-markdown", default=None,
+                        help="write the run as a Markdown report, one row per card")
     parser.add_argument("--output-state", default=None,
                         help="Path to write verification-state.json")
     parser.add_argument("--ignore-observations", action="store_true",
@@ -742,6 +775,15 @@ def main():
             fh.write("\n")
         print(f"Run report: {args.output_report} ({len(rows)} checked, "
               f"{report['unchecked']} unchecked)")
+        if args.output_markdown:
+            report_dir = os.path.dirname(os.path.abspath(args.output_markdown))
+            os.makedirs(report_dir, exist_ok=True)
+            lines = markdown_report_lines(report)
+            with open(args.output_markdown, "w", encoding="utf-8") as fh:
+                fh.write("\n".join(lines) + "\n")
+            print(f"Markdown report: {args.output_markdown}")
+            for line in lines:
+                print(line)
 
     # Write state file if requested. With --chunk-* the file holds this block
     # only; merging blocks is the caller's job, and the file must not be read

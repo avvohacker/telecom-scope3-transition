@@ -157,7 +157,7 @@ jobs:
           fail=0
           for i in 0 1 2 3; do
             echo "### Block $((i+1)) of 4"
-            if python3 tools/verify_sources.py --chunk-size 35 --chunk-index "$i" --timeout 15 --output-report "verify-runs/report-$i.json"; then
+            if python3 tools/verify_sources.py --chunk-size 35 --chunk-index "$i" --timeout 15 --output-report "verify-runs/report-$i.json" --output-markdown "verify-runs/report-$i.md"; then
               echo "block $i finished"
             else
               echo "::error::block $i exited with an error"
@@ -183,6 +183,34 @@ jobs:
               for row in report["rows"]:
                   if row["verdict"] not in ("ok", "ok-external", "ok-page", "no-file"):
                       problem_rows.append(row)
+          # The versioned proof: one file in the repository, one row per
+          # card, written before the step exits. The artifact below stays
+          # as an extra; this file is what a reader can check without keys.
+          ok_rows = []
+          for report in reports:
+              for row in report["rows"]:
+                  if row["verdict"] in ("ok", "ok-external", "ok-page", "no-file"):
+                      ok_rows.append(row)
+          merged = {
+              "date": reports[0]["date"] if reports else "",
+              "timeout_seconds": reports[0]["timeout_seconds"] if reports else 15,
+              "checked": checked, "unchecked": unchecked,
+              "counts": counts,
+              "rows": sorted(ok_rows + problem_rows, key=lambda r: r["key"]),
+          }
+          header = (
+              "# Source address check\n\n"
+              f"Date: {merged['date']}. Checked {checked} of {register} register cards; "
+              f"not checked: {unchecked}. Wait per request: {merged['timeout_seconds']:g} seconds.\n\n"
+              f"Verdicts: {counts}\n\n"
+          )
+          with open("/tmp/verify-sources-merged.md", "w", encoding="utf-8") as handle:
+              handle.write(header)
+              handle.write("| Key | Address | Verdict | Reason |\n|---|---|---|---|\n")
+              for row in merged["rows"]:
+                  reason = row.get("reason") or "ok"
+                  url = row.get("url") or ""
+                  handle.write(f"| {row['key']} | {url} | {row['verdict']} | {reason} |\n")
           summary = ["", "## Source address check", "",
                      f"- Register cards: {register}; checked in this run: {checked}; not checked: {unchecked}",
                      f"- Verdicts: {counts}", "",
@@ -196,6 +224,17 @@ jobs:
           PYEOF
           if [ -s verify-runs/summary.md ]; then cat verify-runs/summary.md >> "$GITHUB_STEP_SUMMARY"; fi
           if [ "$fail" -ne 0 ]; then exit 1; fi
+      - name: Keep the merged source check report in the repository
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p docs/reports
+          if [ -s /tmp/verify-sources-merged.md ]; then
+            cp /tmp/verify-sources-merged.md docs/reports/verify-sources.md
+            echo "merged report: docs/reports/verify-sources.md"
+          else
+            echo "::warning::merged report missing; keeping the block reports only"
+          fi
       - name: Keep the run reports
         if: always()
         uses: actions/upload-artifact@v4
