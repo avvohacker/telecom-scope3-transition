@@ -180,6 +180,32 @@ def main():
                         help="Check only these ledger paths")
     args = parser.parse_args()
 
+    # The OCR verdicts rest on texts in .verify/text/ocr/ produced by
+    # tools/ocr_image_pages.py, which needs rapidocr-onnxruntime,
+    # pypdfium2 and numpy (pinned in requirements.txt). Without the
+    # OCR texts those rows are counted mismatch-ocr instead of
+    # ok-ocr, silently. Stop with instructions instead.
+    _ocr_cards = ocr_card_ids()
+    if _ocr_cards:
+        _missing = [card for card in sorted(_ocr_cards)
+                    if not (OCR_TEXT_DIR / (text_name(card) + ".txt")).is_file()]
+        if _missing:
+            sys.stderr.write(
+                "verify_ledger_values.py: OCR texts are missing for "
+                "cards %s in %s.\n"
+                "Those texts are produced by tools/ocr_image_pages.py, "
+                "which needs the OCR packages pinned in requirements.txt.\n"
+                "Install them, then re-run the OCR step, for example:\n"
+                "    pip install -r requirements.txt\n"
+                "    python3 tools/ocr_image_pages.py --pdf <pdf> "
+                "--pages <pages> --output .verify/text/ocr/<card>.txt\n"
+                "Without the OCR texts the affected rows would be "
+                "counted mismatch-ocr instead of ok-ocr, so the run "
+                "stops here rather than printing wrong counts.\n"
+                % (", ".join(_missing), OCR_TEXT_DIR)
+            )
+            sys.exit(2)
+
     register = set(ok_cards())
     values = value_cards()
     declarations = v.load_declared_arithmetic(str(DECLARED_ARITH_PATH))

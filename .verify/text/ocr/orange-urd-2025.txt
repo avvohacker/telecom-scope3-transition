@@ -1,0 +1,360 @@
+===== PDFPAGE 383 =====
+Sustainabilitystatement
+Environment
+DisclosureRequirementE1-6-GrossScopes1,2,3andTotalGHGEmissions
+PILLAR A (NZI)/
+Sector Units
+2025
+2024
+%
+2023
+Gross GHG emissions
+com-
+N/
+com-
+scopes1+2+3
+parable
+N-1
+parable
+basis
+basis
+France
+Restof
+MEA
+OB
+TOTEM
+Corporate
+Group
+Group
+Group
+Group
+(OFR)
+Europe
+Scope1
+Gross GHG emissions
+from scope1
+AlIl
+tons CO2eq
+8,702
+38,255 214,159
+4,804
+38,249
+2,162
+31,830
+338,160
+350,581
+-4%
+325,510
+Percentage of Scope 1
+GHG emissions from regulated
+emission trading schemes
+%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+0%
+Scope 2
+Gross GHG emissions from
+scope 2(location based)
+AlIl
+tonsCOeq
+76,778367,704568,736
+12,124
+112
+1,025,455
+1,104,385
+-7% 1,063,777
+GrossGHGemissionsfrom
+scope 2(market based)
+All
+tons COeq
+68,443
+24,023
+3410,096
+10,774
+112
+513,447
+679,483
+-24%
+655,526
+Scopes 1 and 2
+GHG emissions
+from scopes 1 and 2
+(location based)
+All
+tonsCOeq
+85,480
+405,959
+782,895
+16,928
+38,361
+2,162
+31,830
+1,363,615
+1,454,966
+-6% 1,389,287
+GHG emissions
+from scopes 1 and 2
+(market based)
+AlIl
+tonsCOeq
+77,144
+62,278
+624,255
+15,578
+38,361
+2,162
+31,830
+851,608
+1,030,064
+-17%
+981,036
+o/w Digital sector
+ Digital tons COzeq
+77,144
+62,278
+624,255
+15,578
+38,361
+2,162
+31,830
+851,608
+1,030,064
+-17%
+981,036
+Scope 3
+Gross GHG emissions from
+scope 3 (location based)
+AlIl
+tons COeq
+1,309,727
+977,625
+924,965
+637,190
+60,022
+32,916
+180,866
+4,123,312
+4,371,476
+-6% 4,833,436
+Gross GHG emissions from
+scope 3 (market based)
+All
+tonsCOeq
+1,316,586
+918,077
+909,114
+637,346
+60,027
+32,916
+180,866
+4,054,932
+4,330,724
+-6% 4,742,048
+o/w Digital sector
+Digital tons COeq
+1,316,586
+918,077
+909,114
+637,346
+60,027
+32,916
+180,866
+4,054,932
+4,330,724
+-6% 4,742,048
+3.1. Purchases of goods
+&services
+All
+tons COzeq
+748,624
+422,186
+292,528
+482,052
+34,964
+20,889
+106,936
+2,108,179
+2,227,496
+-5% 2,889,078
+3.2. Fixed assets
+All
+tons COeq
+349,840
+213,596
+243,572
+25,714
+13,474
+10,482
+53,235
+909,913
+1,028,688
+-12%
+784,629
+3.3. Energy: upstream
+(market based)
+All
+tons COeq
+41,030
+27,266
+146,219
+3,799
+6,882
+458
+6,951
+232,604
+268,262
+-13%
+308,550
+ 3.4. Upstream tranpsortation
+ and distribution
+All
+tons COzeq
+7,091
+9,169
+8,174
+6,241
+30,675
+30,091
+2%
+30,006
+3.5.Waste generated
+in operations
+All
+tons CO2eq
+57,426
+19,268
+1,830
+149
+2,270
+816
+81,759
+73,666
+11%
+58,758
+3.6. Business travel
+All
+tons COeq
+5,183
+1,657
+1,161
+2,296
+817
+57
+3,114
+14,286
+14,867
+-4%
+14,548
+3.7. Employee commuting
+All
+tons COeq
+41,306
+10,492
+25,163
+30,995
+1,620
+213
+10,629
+120,418
+131,080
+-8%
+148,218
+3.9. Downstream
+transportation and distribution All 
+tons COeq
+12,045
+1,703
+702
+14,449
+14,295
+1%
+15,545
+3.11. Use of sold products All
+tons COeq
+3,155
+52,723
+83,559
+63,062
+202,499
+165,925
+22%
+144,804
+3.13. Use of leased assets All
+tons COeq
+50,886
+160,017
+106,208
+23,038
+340,149
+376,355
+-10%
+347,912
+Scopes 1,2 and 3
+Gross GHG emissions
+from scope 1,2 and 3
+(location based)
+AlIl
+tons CO2eq
+1,395,207 1,383,584 1,707,861
+654,118
+98,384
+35,078
+212,696
+5,486,927
+5,826,441
+6,222,722
+Gross GHG emissions
+from scope 1, 2 and 3
+(market based)
+AlIl
+1,393,730
+980,354 1,533,369
+652,924
+98,388
+35,078
+212,696
+4,906,540
+5,360,789
+5,723,084
+o/w Digital sector
+Digital tons CO2eq
+1,393,730
+980,354 1,533,369
+652,924
+98,388
+35,078
+212,696
+4,906,540
+5,360,789
+5,723,084
+Percentage of
+Scope 3 calculated
+using primary data
+%
+79%
+Total GHG emissions
+(location-based)
+pernetrevenue
+tons COeq/E
+0.00014
+Total GHG emissions
+(market-based)
+per net revenue
+tons COzeq/E
+0.00012
+Net revenue used to
+calculate GHG intensity
+40,396,196,664
+Net revenue (other)
+Total netrevenue
+(in financial statements)
+40,396,196,664
+The coverage rate for the reporting on Scope 1 and 2 is 99% of Orange's 2025 consolidated energy OPEX.
+The coverage rate for the reporting on Scope 3 is 100% of Orange's 2025 consolidated revenues, with the exception of Orange Energia, which was disposed of in 2025.
+Orange—2025 Universal Registration Document
+381

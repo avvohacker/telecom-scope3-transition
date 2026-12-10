@@ -14,9 +14,19 @@ Example:
 import argparse
 import sys
 
-import numpy as np
-import pypdfium2 as pdfium
-from rapidocr_onnxruntime import RapidOCR
+try:
+    import numpy as np
+    import pypdfium2 as pdfium
+    from rapidocr_onnxruntime import RapidOCR
+except ImportError as exc:
+    raise SystemExit(
+        "ocr_image_pages.py needs the OCR packages, which are not "
+        "installed here (%s). Install them with:\n"
+        "    pip install -r requirements.txt\n"
+        "(requirements.txt pins rapidocr-onnxruntime, pypdfium2 and "
+        "numpy to the exact versions this repository is verified "
+        "against)." % exc
+    ) from exc
 
 
 def parse_pages(spec):
@@ -40,7 +50,14 @@ def main():
     parser.add_argument("--output", required=True)
     parser.add_argument("--dpi", type=int, default=300)
     parser.add_argument("--min-score", type=float, default=0.5)
+    parser.add_argument("--check-imports", action="store_true",
+                        help="only prove the OCR packages import; "
+                             "exit 0 without reading --pdf")
     args = parser.parse_args()
+    if args.check_imports:
+        print("OCR packages import OK (numpy, pypdfium2, "
+              "rapidocr_onnxruntime)")
+        return 0
 
     document = pdfium.PdfDocument(args.pdf)
     engine = RapidOCR()

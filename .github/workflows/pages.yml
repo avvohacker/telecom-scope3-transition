@@ -253,8 +253,40 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # requirements.txt pins the OCR stack (rapidocr-onnxruntime,
+      # pypdfium2, numpy) to exact versions: the committed ledger
+      # report's ok-ocr counts only reproduce with them installed.
+      - name: Install pinned dependencies
+        run: python3 -m pip install -r requirements.txt
+
       - name: Run the Python test suite
         run: python3 -m unittest discover -s tests -p 'test_*.py'
+
+      # The OCR import guard lives here, not in the unit tests: the
+      # test suite must stay runnable without the OCR stack installed
+      # (see tests/test_ocr_*.py, which uses import stubs).
+      - name: Check OCR imports
+        run: python3 tools/ocr_image_pages.py --pdf unused.pdf --pages 1 --output /tmp/unused.txt --check-imports
+
+      # The committed ledger report claims ok-ocr 7 / mismatch-ocr 0.
+      # That state needs the OCR texts in .verify/text/ocr/ *and* the
+      # pinned OCR packages; without either, 7 rows flip to
+      # mismatch-ocr (the failure seen in the clean-clone proof,
+      # docs/reports/clean-clone-reproduction.md). Print the counts
+      # so the log shows them, and fail unless they match exactly.
+      - name: Check ledger OCR verdict counts
+        run: |
+          out=$(python3 tools/verify_ledger_values.py --text-dir .verify/text)
+          echo "$out"
+          ok_ocr=$(echo "$out" | sed -n 's/^ok-ocr: //p')
+          mismatch_ocr=$(echo "$out" | sed -n 's/^mismatch-ocr: //p')
+          echo "ok-ocr=$ok_ocr mismatch-ocr=$mismatch_ocr (expected 7 / 0)"
+          test "$ok_ocr" = "7" && test "$mismatch_ocr" = "0"
 
   test-node:
     runs-on: ubuntu-latest

@@ -1,0 +1,141 @@
+===== PDFPAGE 186 =====
+cellnex
+Cellnex
+General Information
+Environment
+Social
+Governance
+Specific Topics
+References & tables
+Annexes
+E1-6/AR 48
+Scope 1 GHG emissions
+Retrospective
+2020
+2023
+2024
+(Base year)
+%2024/2023
+%2024/2020
+GrossScope 1GHGemissions(tCO2eq)
+6,028.14
+5,088.03
+4,979.96
+(2)%
+(17)%
+PercentageofScope 1GHGemissionsfromregulatedemissiontradingschemes(%)
+*Cellnex has no emissions of CO2 from regulated emission trading schemes under Scope 1
+Scope 2 GHG emissions
+Retrospective
+2020
+2023
+2024
+%2024/2023
+%2024/2020
+(Base year)
+Gross location-based Scope 2 GHG emissions (tCO2eq)
+336,730.76
+346,206.87
+340,798.08
+(2)%
+1 %
+emissions (tCO2eq)
+440,463.56
+37,139.14
+16,529.34
+(55)%
+(96)%
+BiogenicemissionsofCO2eq frombiomass(CH4)
+7.35
+3.33
+(55)%
+Biogenic emissions of CO2eq from biomass (NO2)
+0.92
+0.42
+(55)%
+Significant scope 3 GHG emissions
+Retrospective
+2020
+2023
+2024
+%2024/2023
+%2024/2020
+(Base year)
+Total Gross indirect (Scope 3) GHG emissions (tCO2eq)
+652,832.52
+414,708.87
+297,577.28
+(28)%
+(54)%
+3.1Purchased goods and services
+49,442.83
+43,860.11
+40,194.43
+(8)%
+(19)%
+3.2 Capital goods
+52,329.40
+46,462.44
+41,789.62
+(10)%
+(20)%
+3.3 Fuel and energy-related Activities (not included in Scope1 or Scope 2)
+89,929.82
+53,574.30
+44,239.24
+(17)%
+(51)%
+3.6 Business traveling
+656.76
+1,020.90
+1,244.18
+22 %
+89 %
+3.7 Employee commuting
+1,885.55
+2,889.31
+3,295.84
+14 %
+75 %
+3.8 Upstream leased assets
+115,683.58
+103,999.57
+99,031.48
+(5)%
+(14)%
+3.13Downstreamleasedassets
+342,098.25
+162,737.27
+67,628.73
+(58)%
+(80)%
+3.15 Investments
+806.33
+164.97
+153.76
+(7)%
+(81)%
+Total GHG emissions
+Retrospective
+2020
+2023
+2024
+%2024/2023
+%2024/2020
+(Base year)
+Total GHG emissions (location based) (tCO2eq)
+995,591.42
+766,003.77
+643,355.32
+(16)%
+(35)%
+Total GHGemissions(marketbased)(tCO2eq)
+1,099,324.23
+456,936.04
+319,086.58
+(30)%
+(71)%
+2024
+Integrated Annual Report
+186
+Consolidated Management Report

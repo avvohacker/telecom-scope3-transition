@@ -1,0 +1,30 @@
+# Third-party dependencies of the tools in tools/.
+#
+# Every other tool and every test uses only the Python standard library,
+# so this file lists only what the OCR path needs:
+#   tools/ocr_image_pages.py  (numpy, pypdfium2, rapidocr_onnxruntime)
+#   tools/verify_ledger_values.py  (reads the OCR texts it produces;
+#                                    without them 7 rows flip verdict)
+# Versions are pinned exactly (==), never ranges: the committed ledger
+# report's ok-ocr counts must reproduce byte for byte.
+#
+# Install:  pip install -r requirements.txt
+# System libraries: opencv needs none in the headless build below; a
+# regular opencv-python install needs libxcb/libGL on Linux runners.
+#
+# Direct dependencies (the exact versions verified 2026-12-10):
+rapidocr-onnxruntime==1.4.4
+pypdfium2==5.15.2
+numpy==2.5.5
+# Transitive dependencies of rapidocr-onnxruntime, pinned so the
+# install is reproducible:
+onnxruntime==1.32.0
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+pyclipper==1.4.0
+shapely==2.2.0
+PyYAML==6.0.4
+six==1.17.0
+flatbuffers==25.12.19
+packaging==26.4
+protobuf==7.37.0
