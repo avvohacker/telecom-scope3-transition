@@ -181,3 +181,26 @@ price of deploy latency.
   this report's own push (`bb6f9b2`, 22:46Z) arrived inside that window
   and therefore cancelled its deploy. `bb6f9b2` has no check-runs yet
   at the last read.
+
+## Decision
+
+Date: 2026-12-11.
+
+The owner chose the queue: Option B, `cancel-in-progress: false` with the
+per-branch group. `.github/workflows/pages.yml` now carries that setting,
+and the comment above it states the reason.
+
+Why the queue rather than Option A: two push runs that run at the same
+time can finish their deploys in the wrong order, so the older commit
+can replace the newer one on the site. With the queue, a push waits for
+the run ahead of it and the deploys land in push order. The queue also
+turns today's killed `verify-sources` runs into finished ones: no run is
+cancelled by a later push.
+
+The cost is the wait described in section 4, Option B: a push made
+during a running pipeline starts its own run only after that pipeline
+ends, so the site update can arrive minutes after the push. The known
+limit of the rule: GitHub keeps one run running and one run waiting per
+concurrency group, so a third push in a row replaces the waiting one.
+That waiting run is cancelled, and its commit is deployed only by a
+later push or a manual re-run.

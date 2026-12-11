@@ -10,10 +10,12 @@ on:
 permissions:
   contents: read
 
-# Keep a pull-request run from cancelling a deployment of main.
+# Let runs of the same branch queue instead of cancelling one another: two
+# simultaneous push runs could finish a deploy out of order. The owner chose
+# the queue on 2026-12-11.
 concurrency:
   group: pages-${{ github.event_name }}-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   validate:

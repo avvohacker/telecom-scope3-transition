@@ -16,7 +16,7 @@ questions: ["Which sources support a claim?", "Where can I find a source?", "How
 
 # Bibliography
 
-Every citation key used in the corpus resolves to an entry below. The bibliography has 87 entries, all cited in the corpus. Access date is 2026-12-05 unless stated. Prefer a stable publisher page that identifies the cited document; where that page is generic, shared by several documents or no longer serves the cited edition, link the document file directly.
+Every citation key used in the corpus resolves to an entry below. The bibliography has 88 entries, all cited in the corpus. Access date is 2026-12-05 unless stated. Prefer a stable publisher page that identifies the cited document; where that page is generic, shared by several documents or no longer serves the cited edition, link the document file directly.
 
 ## Standards and protocol guidance
 
@@ -69,6 +69,15 @@ Published: 2026.
 GHG Protocol. "GHG Protocol Announces Key Standard Development Updates", 29 July 2026, with the accompanying *Corporate Standard – Standard Development Plan*, version 2.0, 29 July 2026. The announcement sets out the consolidation of the Corporate Standard, Scope 2 Guidance, Scope 3 Standard and Actions and Market Instruments workstream with ISO 14064-1 into one co-branded corporate standard. Accessed 2026-12-05.
 <https://ghgprotocol.org/blog/ghg-protocol-announces-key-standard-development-updates>
 <https://ghgprotocol.org/sites/default/files/2026-07/Consolidated-StandardDevelopmentPlan%28SDP%29-2026.07.29.pdf>
+
+### GHGP-S3-ISO-2026
+
+Published: 2026.
+
+GHG Protocol. *Scope 3 Technical Working Group Meeting, Full TWG Phase 3, Meeting 2: presentation*, 8 October 2026. Published in the Standards Development and Governance Repository as “Scope 3 - Presentation - 2026.10.08”, 820.33 KB. Meeting material for a draft: the cover says “Working draft, do not cite”, and the pages are marked “Draft for TWG discussion” or “CONFIDENTIAL”. Accessed 2026-12-11.
+<https://ghgprotocol.org/sites/default/files/2026-10/S3-ISOGHGPConsolidation-Meeting2-Presentation-20261008.pdf>
+
+Access: no source card — the file is read from the publisher's own copy in the GHG Protocol Standards Development and Governance Repository; no card in `sources/` declares this key, and the corpus keeps the address only.
 
 ### GHGP-PRODUCT
 

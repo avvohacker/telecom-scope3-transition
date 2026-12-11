@@ -124,8 +124,8 @@ level: foundational
 scope3_categories: [1, 2, 3, 8, 13, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: []
-key_sources: [GHGP-CORP, GHGP-S2, GHGP-S3, GHGP-CS-P1-2025, GHGP-ISO-2026, ITU-L1450, ITU-SUP57, ITU-SUP64, NGMN-ESR, CKH-GHG]
-last_reviewed: 2026-12-05
+key_sources: [GHGP-CORP, GHGP-S2, GHGP-S3, GHGP-CS-P1-2025, GHGP-ISO-2026, GHGP-S3-ISO-2026, ITU-L1450, ITU-SUP57, ITU-SUP64, NGMN-ESR, CKH-GHG]
+last_reviewed: 2026-12-11
 status: v0.6
 part: foundations
 order: 2
@@ -216,6 +216,8 @@ The current standard is qualitative: the completeness principle requires a compa
 The March 2026 Scope 3 progress update repeats the 95% rule as Revision B1, requires total required Scope 3 emissions to be quantified to show that exclusions stay within 5% (Revision B2), allows de minimis exclusions inside the same 5% (Revision B5), and requires required and optional emissions to be reported separately (Revision B7). `[GHGP-S3-P1-2026, §3.2; Revisions B1, B2, B5, B7]` The threshold would not apply to optional emissions. `[GHGP-S3-P1-2026, §3.2]`
 
 For a telecom, the practical consequence is that a boundary statement would need to demonstrate coverage numerically, not only describe the perimeter. A group that excludes a joint venture, a small tower entity or an outsourced activity would have to size the exclusion against total required emissions.
+
+The Scope 3 technical working group printed the state of that text at its second meeting of the consolidation phase on 8 October 2026 `[GHGP-S3-ISO-2026, p. 1]`. The pages call the material a working draft, do not cite it, and mark it draft for group discussion: this is meeting material for a draft, not a standard in force `[GHGP-S3-ISO-2026, p. 1; p. 2]`. The meeting records that the group weighed the GHG Protocol 95% threshold against the ISO significance test and chose to build a hybrid four-step text rather than poll between the two options `[GHGP-S3-ISO-2026, p. 11]`. The four steps are inclusion on qualitative criteria, screening of every Scope 3 subcategory and class, evaluation of significance against pre-determined magnitude criteria, and justification of exclusions `[GHGP-S3-ISO-2026, p. 16]`, and the page points to clause 6.4.4 for the full process `[GHGP-S3-ISO-2026, §6.4.4, p. 16]`. The ISO text declares no fixed percentage for itself: the exclusion threshold should not exceed a percentage the organisation sets in advance and discloses, measured against total estimated Scope 3 emissions from the Step 2 screening `[GHGP-S3-ISO-2026, §6.4.4, p. 16; p. 17]`. The presentation adds that no fixed percentage appears in the normative text, and that the 5% worked example in Annex A shows compatibility with the other side as one admissible choice `[GHGP-S3-ISO-2026, p. 17]`.
 
 ## The consolidated standard (announced, not in force)
 
@@ -3545,7 +3547,7 @@ The table above records the v0.2 verification pass. The table below records the 
 ### 2.2 Bibliographic corrections
 
 - `ITU-L1420` was dated 2021 in the bibliography. The current edition is ITU-T L.1420 (02/2012), approved on 6 February 2012; the entry and the citation in Document 19 now use that edition.
-- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 87 entries, all cited.
+- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 88 entries, all cited.
 
 ## 3. Verified figures
 

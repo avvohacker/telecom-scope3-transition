@@ -33,7 +33,7 @@ from test_page_ledger_provenance import page_pairs, published_pages, table_rows 
 EXPECTED = {
     "manifest_documents": 28,
     "manifest_chunks": 339,
-    "bibliography_keys": 87,
+    "bibliography_keys": 88,
     "table_count": 12,
     "table_rows": 149,
     "ledger_rows": 132,

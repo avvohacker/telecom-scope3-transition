@@ -2,10 +2,10 @@
  "schema": 2,
  "counts": {
   "pages": 34,
-  "numbers": 1567,
-  "excluded": 3790,
-  "register": 613,
-  "text": 783,
+  "numbers": 1569,
+  "excluded": 3803,
+  "register": 614,
+  "text": 784,
   "shapes": 165,
   "orphans": 6
  },
@@ -17,6 +17,14 @@
    "sentence": "0.5 4 December 2026 ESRS E1-1 transition plan document; editorial renumbering (22 CSRD, 23 E1-1, 24 data centres); summaries and questions; stable section identifiers, content hashes and structured citations; routing and corrections exports; Data, Gaps and Cite pages; generated bibliography and glossary; v0.5 snapshot and checksums.",
    "block": "0.5 4 December 2026 ESRS E1-1 transition plan document; editorial renumbering (22 CSRD, 23 E1-1, 24 data centres); summaries and questions; stable section identifiers, content hashes and structured citations; routing and corrections exports; Data, Gaps and Cite pages; generated bibliography and glossary; v0.5 snapshot and checksums.",
    "key": "cr-61"
+  },
+  {
+   "page": "bibliography.html",
+   "number": "2",
+   "unit": "",
+   "sentence": "Scope 3 Technical Working Group Meeting, Full TWG Phase 3, Meeting 2: presentation, 8 October 2026.",
+   "block": "GHGP-S3-ISO-2026 — GHG Protocol. Scope 3 Technical Working Group Meeting, Full TWG Phase 3, Meeting 2: presentation, 8 October 2026. Published in the Standards Development and Governance Repository as “Scope 3 - Presentation - 2026.10.08”, 820.33 KB. Meeting material for a draft: the cover says “Working draft, do not cite”, and the pages are marked “Draft for TWG discussion” or “CONFIDENTIAL”. Acc",
+   "key": "cr-59"
   },
   {
    "page": "bibliography.html",
@@ -5003,6 +5011,14 @@
    "sentence": "0.6 4 December 2026 Independent E1-1/IFRS S2 check and four corrections; expanded visual summaries; local-link, JSON-LD and duplicate-ID check; refreshed exports in a separate v0.6 snapshot while v0.5 remains in place.",
    "block": "0.6 4 December 2026 Independent E1-1/IFRS S2 check and four corrections; expanded visual summaries; local-link, JSON-LD and duplicate-ID check; refreshed exports in a separate v0.6 snapshot while v0.5 remains in place.",
    "reason": "a page, section or table locator in the block"
+  },
+  {
+   "page": "bibliography.html",
+   "number": "820.33",
+   "unit": "",
+   "sentence": "Published in the Standards Development and Governance Repository as “Scope 3 - Presentation - 2026.10.08”, 820.33 KB.",
+   "block": "GHGP-S3-ISO-2026 — GHG Protocol. Scope 3 Technical Working Group Meeting, Full TWG Phase 3, Meeting 2: presentation, 8 October 2026. Published in the Standards Development and Governance Repository as “Scope 3 - Presentation - 2026.10.08”, 820.33 KB. Meeting material for a draft: the cover says “Working draft, do not cite”, and the pages are marked “Draft for TWG discussion” or “CONFIDENTIAL”. Acc",
+   "reason": "a bibliography entry key"
   },
   {
    "page": "bibliography.html",
@@ -11184,50 +11200,50 @@
  "shapes": [
   {
    "page": "bibliography.html",
-   "number": "87",
+   "number": "88",
    "unit": "",
-   "sentence": "The 87 sources cited in the corpus.",
-   "block": "The 87 sources cited in the corpus. Each entry has a stable key, a publication year and, where available, a link.",
+   "sentence": "The 88 sources cited in the corpus.",
+   "block": "The 88 sources cited in the corpus. Each entry has a stable key, a publication year and, where available, a link.",
    "shape": "build count"
   },
   {
    "page": "bibliography.html",
-   "number": "87",
+   "number": "88",
    "unit": "",
-   "sentence": "This page renders the 87 entries in the bibliography register.",
-   "block": "This page renders the 87 entries in the bibliography register. The Markdown file remains the canonical source. Every entry is cited in the corpus; the build fails if a key is not cited or if a citation has no locator.",
+   "sentence": "This page renders the 88 entries in the bibliography register.",
+   "block": "This page renders the 88 entries in the bibliography register. The Markdown file remains the canonical source. Every entry is cited in the corpus; the build fails if a key is not cited or if a citation has no locator.",
    "shape": "build count"
   },
   {
    "page": "corpus.html",
    "number": "28",
    "unit": "",
-   "sentence": "The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text.",
-   "block": "The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text. The build script validates the frontmatter, the citation keys, the presence of a locator on every citation, bibliography coverage and the published counts, then writes a retrieval corpus in JSON Lines for use with language models.",
+   "sentence": "The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text.",
+   "block": "The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text. The build script validates the frontmatter, the citation keys, the presence of a locator on every citation, bibliography coverage and the published counts, then writes a retrieval corpus in JSON Lines for use with language models.",
    "shape": "build summary"
   },
   {
    "page": "corpus.html",
    "number": "339",
    "unit": "",
-   "sentence": "The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text.",
-   "block": "The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text. The build script validates the frontmatter, the citation keys, the presence of a locator on every citation, bibliography coverage and the published counts, then writes a retrieval corpus in JSON Lines for use with language models.",
+   "sentence": "The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text.",
+   "block": "The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text. The build script validates the frontmatter, the citation keys, the presence of a locator on every citation, bibliography coverage and the published counts, then writes a retrieval corpus in JSON Lines for use with language models.",
    "shape": "build summary"
   },
   {
    "page": "corpus.html",
-   "number": "87",
+   "number": "88",
    "unit": "",
-   "sentence": "The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text.",
-   "block": "The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text. The build script validates the frontmatter, the citation keys, the presence of a locator on every citation, bibliography coverage and the published counts, then writes a retrieval corpus in JSON Lines for use with language models.",
+   "sentence": "The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text.",
+   "block": "The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text. The build script validates the frontmatter, the citation keys, the presence of a locator on every citation, bibliography coverage and the published counts, then writes a retrieval corpus in JSON Lines for use with language models.",
    "shape": "build summary"
   },
   {
    "page": "corpus.html",
-   "number": "87",
+   "number": "88",
    "unit": "",
-   "sentence": "The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text.",
-   "block": "The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text. The build script validates the frontmatter, the citation keys, the presence of a locator on every citation, bibliography coverage and the published counts, then writes a retrieval corpus in JSON Lines for use with language models.",
+   "sentence": "The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text.",
+   "block": "The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text. The build script validates the frontmatter, the citation keys, the presence of a locator on every citation, bibliography coverage and the published counts, then writes a retrieval corpus in JSON Lines for use with language models.",
    "shape": "build summary"
   },
   {
@@ -11488,10 +11504,10 @@
   },
   {
    "page": "corpus.html",
-   "number": "87",
+   "number": "88",
    "unit": "",
-   "sentence": "Bibliography The 87 bibliography entries, all cited in the corpus, with identifiers and links.",
-   "block": "Bibliography The 87 bibliography entries, all cited in the corpus, with identifiers and links. —",
+   "sentence": "Bibliography The 88 bibliography entries, all cited in the corpus, with identifiers and links.",
+   "block": "Bibliography The 88 bibliography entries, all cited in the corpus, with identifiers and links. —",
    "shape": "build count"
   },
   {
@@ -11754,24 +11770,24 @@
    "page": "index.html",
    "number": "28",
    "unit": "",
-   "sentence": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 87 bibliography entries are cited in the text.",
-   "block": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 87 bibliography entries are cited in the text. The canonical text is in the corpus directory; this site is a reading guide.",
+   "sentence": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 88 bibliography entries are cited in the text.",
+   "block": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 88 bibliography entries are cited in the text. The canonical text is in the corpus directory; this site is a reading guide.",
    "shape": "build count"
   },
   {
    "page": "index.html",
    "number": "339",
    "unit": "",
-   "sentence": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 87 bibliography entries are cited in the text.",
-   "block": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 87 bibliography entries are cited in the text. The canonical text is in the corpus directory; this site is a reading guide.",
+   "sentence": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 88 bibliography entries are cited in the text.",
+   "block": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 88 bibliography entries are cited in the text. The canonical text is in the corpus directory; this site is a reading guide.",
    "shape": "build count"
   },
   {
    "page": "index.html",
-   "number": "87",
+   "number": "88",
    "unit": "",
-   "sentence": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 87 bibliography entries are cited in the text.",
-   "block": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 87 bibliography entries are cited in the text. The canonical text is in the corpus directory; this site is a reading guide.",
+   "sentence": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 88 bibliography entries are cited in the text.",
+   "block": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 88 bibliography entries are cited in the text. The canonical text is in the corpus directory; this site is a reading guide.",
    "shape": "build count"
   },
   {

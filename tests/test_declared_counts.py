@@ -58,7 +58,7 @@ EXPECTED = {
     "manifest_indexed_document_count": 28,
     "manifest_markdown_file_count": 29,
     "manifest_chunk_count": 339,
-    "manifest_bibliography_keys": 87,
+    "manifest_bibliography_keys": 88,
     # Source register cards, read by verify_sources.collect_keys() over
     # sources/. The same 138 is declared in README.md, in
     # docs/sources.html and in docs/reports/verify-sources.md.

@@ -13,12 +13,12 @@ Structural numbers are excluded from every list: years, page and section locator
 
 | List | Numbers |
 |---|---:|
-| in the register | 613 |
-| declared text | 783 |
+| in the register | 614 |
+| declared text | 784 |
 | excluded by shape | 165 |
 | orphans | 6 |
-| structural, excluded | 3790 |
-| number tokens read | 1567 |
+| structural, excluded | 3803 |
+| number tokens read | 1569 |
 
 Pages read: 34.
 
@@ -33,7 +33,7 @@ The previous report (`beeb0ac`) listed 624 orphans. The same 624 occurrences now
 | now structure, because a new identifier or locator rule masks it | 158 |
 | still an orphan | 6 |
 
-The register list also fell from 638 to 613: 19 identifier tokens such as a corpus path, `S3-TEL-23` or `11 categories` used to equal a register value by accident and are now masked as structure.
+The register list also fell from 638 to 614: 19 identifier tokens such as a corpus path, `S3-TEL-23` or `11 categories` used to equal a register value by accident and are now masked as structure.
 
 The four lists are in `site-numbers.json`: `register`, `text`, `shapes` and `orphans`, one entry per number with its page and sentence. The shape and orphan lists are printed here in full.
 
@@ -54,12 +54,12 @@ Every rule lives in `tools/check_site_numbers.py` (`shape_of`, `BUILD_SUMMARY`, 
 
 | Page | Number | Unit | Shape | Sentence |
 |---|---:|---|---|---|
-| `bibliography.html` | 87 |   | build count | The 87 sources cited in the corpus. |
-| `bibliography.html` | 87 |   | build count | This page renders the 87 entries in the bibliography register. |
-| `corpus.html` | 28 |   | build summary | The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text. |
-| `corpus.html` | 339 |   | build summary | The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text. |
-| `corpus.html` | 87 |   | build summary | The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text. |
-| `corpus.html` | 87 |   | build summary | The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text. |
+| `bibliography.html` | 88 |   | build count | The 88 sources cited in the corpus. |
+| `bibliography.html` | 88 |   | build count | This page renders the 88 entries in the bibliography register. |
+| `corpus.html` | 28 |   | build summary | The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text. |
+| `corpus.html` | 339 |   | build summary | The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text. |
+| `corpus.html` | 88 |   | build summary | The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text. |
+| `corpus.html` | 88 |   | build summary | The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text. |
 | `corpus.html` | 1 |   | category ordinal | 1–15 |
 | `corpus.html` | 15 |   | category ordinal | 1–15 |
 | `corpus.html` | 1 |   | category ordinal | 1–7, 11 |
@@ -92,7 +92,7 @@ Every rule lives in `tools/check_site_numbers.py` (`shape_of`, `BUILD_SUMMARY`, 
 | `corpus.html` | 15 |   | category ordinal | 1–3, 11, 15 |
 | `corpus.html` | 1 |   | category ordinal | 1–3, 11 |
 | `corpus.html` | 3, |   | category ordinal | 1–3, 11 |
-| `corpus.html` | 87 |   | build count | Bibliography The 87 bibliography entries, all cited in the corpus, with identifiers and links. |
+| `corpus.html` | 88 |   | build count | Bibliography The 88 bibliography entries, all cited in the corpus, with identifiers and links. |
 | `corpus.html` | 33 |   | build count | The cards become 33 rows, one per company and year, with Scope 3, share, Scope 2 basis and normalised values. |
 | `data.html` | 339 |   | build count | corpus.jsonl 339 retrieval chunks. |
 | `data.html` | 28 |   | build count | manifest.json The 28 indexed documents, their editorial order, summary, questions, categories, chunk counts, word counts and file checksums; the bibliography is listed as an auxiliary, non-indexed document. |
@@ -125,9 +125,9 @@ Every rule lives in `tools/check_site_numbers.py` (`shape_of`, `BUILD_SUMMARY`, 
 | `estimates.html` | 0.17 | kgCO2e | worked-example input | 0.17 kgCO2e/km average car; 0.15 tCO2e/t waste; 0.5 tCO2e/t e-waste; 1.5% refrigerant leakage Calculation recipes |
 | `estimates.html` | 0.15 | tCO2e | worked-example input | 0.17 kgCO2e/km average car; 0.15 tCO2e/t waste; 0.5 tCO2e/t e-waste; 1.5% refrigerant leakage Calculation recipes |
 | `estimates.html` | 1.5 |   | worked-example input | 0.17 kgCO2e/km average car; 0.15 tCO2e/t waste; 0.5 tCO2e/t e-waste; 1.5% refrigerant leakage Calculation recipes |
-| `index.html` | 28 |   | build count | The corpus contains 28 indexed documents and 339 retrieval chunks; all 87 bibliography entries are cited in the text. |
-| `index.html` | 339 |   | build count | The corpus contains 28 indexed documents and 339 retrieval chunks; all 87 bibliography entries are cited in the text. |
-| `index.html` | 87 |   | build count | The corpus contains 28 indexed documents and 339 retrieval chunks; all 87 bibliography entries are cited in the text. |
+| `index.html` | 28 |   | build count | The corpus contains 28 indexed documents and 339 retrieval chunks; all 88 bibliography entries are cited in the text. |
+| `index.html` | 339 |   | build count | The corpus contains 28 indexed documents and 339 retrieval chunks; all 88 bibliography entries are cited in the text. |
+| `index.html` | 88 |   | build count | The corpus contains 28 indexed documents and 339 retrieval chunks; all 88 bibliography entries are cited in the text. |
 | `method.html` | 138 |   | build count | The sources verification register is documented at docs/sources/verification.md, which contains a table of 138 source cards with verdicts, hash status, and verification reasons. |
 | `numbers-bib.html` | 0 |   | build summary | 2 rows: 0 match the source, 0 differ, 2 cannot be verified. |
 | `numbers-bib.html` | 0 |   | build summary | 2 rows: 0 match the source, 0 differ, 2 cannot be verified. |
@@ -236,7 +236,7 @@ Every rule lives in `tools/check_site_numbers.py` (`shape_of`, `BUILD_SUMMARY`, 
 | Page | Register | Text | Shapes | Orphans |
 |---|---:|---:|---:|---:|
 | `about.html` | 1 | 11 | 0 | 0 |
-| `bibliography.html` | 9 | 35 | 2 | 0 |
+| `bibliography.html` | 10 | 36 | 2 | 0 |
 | `corpus.html` | 13 | 16 | 38 | 0 |
 | `data.html` | 0 | 2 | 6 | 0 |
 | `estimates.html` | 20 | 93 | 25 | 0 |

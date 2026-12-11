@@ -4,7 +4,7 @@
   "canonical_url": "https://avvohacker.github.io/telecom-scope3-transition/",
   "license": "All rights reserved.",
   "source": "corpus/reference/bibliography.md",
-  "entry_count": 87,
+  "entry_count": 88,
   "entries": {
     "GHGP-CORP": {
       "key": "GHGP-CORP",
@@ -54,6 +54,13 @@
       "year": 2026,
       "url": "https://ghgprotocol.org/blog/ghg-protocol-announces-key-standard-development-updates",
       "citation": "GHG Protocol. \"GHG Protocol Announces Key Standard Development Updates\", 29 July 2026, with the accompanying *Corporate Standard – Standard Development Plan*, version 2.0, 29 July 2026. The announcement sets out the consolidation of the Corporate Standard, Scope 2 Guidance, Scope 3 Standard and Actions and Market Instruments workstream with ISO 14064-1 into one co-branded corporate standard. Accessed 2026-12-05.\n<https://ghgprotocol.org/blog/ghg-protocol-announces-key-standard-development-updates>\n<https://ghgprotocol.org/sites/default/files/2026-07/Consolidated-StandardDevelopmentPlan%28SDP%29-2026.07.29.pdf>"
+    },
+    "GHGP-S3-ISO-2026": {
+      "key": "GHGP-S3-ISO-2026",
+      "section": "Standards and protocol guidance",
+      "year": 2026,
+      "url": "https://ghgprotocol.org/sites/default/files/2026-10/S3-ISOGHGPConsolidation-Meeting2-Presentation-20261008.pdf",
+      "citation": "GHG Protocol. *Scope 3 Technical Working Group Meeting, Full TWG Phase 3, Meeting 2: presentation*, 8 October 2026. Published in the Standards Development and Governance Repository as “Scope 3 - Presentation - 2026.10.08”, 820.33 KB. Meeting material for a draft: the cover says “Working draft, do not cite”, and the pages are marked “Draft for TWG discussion” or “CONFIDENTIAL”. Accessed 2026-12-11.\n<https://ghgprotocol.org/sites/default/files/2026-10/S3-ISOGHGPConsolidation-Meeting2-Presentation-20261008.pdf>\n\nAccess: no source card — the file is read from the publisher's own copy in the GHG Protocol Standards Development and Governance Repository; no card in `sources/` declares this key, and the corpus keeps the address only."
     },
     "GHGP-PRODUCT": {
       "key": "GHGP-PRODUCT",

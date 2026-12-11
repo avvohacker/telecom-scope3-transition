@@ -85,17 +85,18 @@
         "GHGP-S3",
         "GHGP-CS-P1-2025",
         "GHGP-ISO-2026",
+        "GHGP-S3-ISO-2026",
         "ITU-L1450",
         "ITU-SUP57",
         "ITU-SUP64",
         "NGMN-ESR",
         "CKH-GHG"
       ],
-      "last_reviewed": "2026-12-05",
+      "last_reviewed": "2026-12-11",
       "chunks": 11,
-      "words": 1782,
-      "tokens_est": 2372,
-      "sha256": "cf27825d3514d15b47dc5ecc10c34f2894e7ddce63d3d352114ddc76a2347285"
+      "words": 2001,
+      "tokens_est": 2663,
+      "sha256": "e7706daef0151229410c45e65affa2fd30122393c7f4b4c567227da7381ab2a0"
     },
     {
       "id": "S3-TEL-02",
@@ -1208,7 +1209,7 @@
       "chunks": 22,
       "words": 5599,
       "tokens_est": 7448,
-      "sha256": "2c486031fe49c794c208fcd430aa45fe2b6c31f6e047058a9ebdfcea4c8f618f"
+      "sha256": "69e8edb8d651b91e44f332168a87a85a2544437b870717f6efa6f6a1a694be9b"
     },
     {
       "id": "S3-TEL-REF-04",

@@ -33,7 +33,7 @@ These are the v0.6 snapshots. Each URL is versioned; a later release adds a new 
 - [Data and machine contract](https://avvohacker.github.io/telecom-scope3-transition/data.html): exports, identifiers, schemas, checksums and validation commands.
 - [Gaps and open questions](https://avvohacker.github.io/telecom-scope3-transition/gaps.html): deliberate omissions, evidence limits and the questions that would change the work.
 - [Cite the work](https://avvohacker.github.io/telecom-scope3-transition/cite.html): citation formats for the corpus, a document, a chunk and the data.
-- [Bibliography](https://avvohacker.github.io/telecom-scope3-transition/bibliography.html): the 87 sources, with identifiers, publication years and links.
+- [Bibliography](https://avvohacker.github.io/telecom-scope3-transition/bibliography.html): the 88 sources, with identifiers, publication years and links.
 - [Glossary](https://avvohacker.github.io/telecom-scope3-transition/glossary.html): terms and acronyms used in the corpus.
 - [Search](https://avvohacker.github.io/telecom-scope3-transition/search.html): shareable client-side search of the retrieval chunks by Scope 3 category, telecom segment and company, with a coverage matrix.
 - [About](https://avvohacker.github.io/telecom-scope3-transition/about.html): purpose, audience, independence, version and rights.
@@ -43,7 +43,7 @@ These are the v0.6 snapshots. Each URL is versioned; a later release adds a new 
 - [README](https://github.com/avvohacker/telecom-scope3-transition/blob/main/README.md): structure, build and validation commands.
 - [Changelog](https://github.com/avvohacker/telecom-scope3-transition/blob/main/CHANGELOG.md): release history and the changes through v0.6.
 - [Citation file](https://github.com/avvohacker/telecom-scope3-transition/blob/main/CITATION.cff): machine-readable citation metadata.
-- [Bibliography](https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/bibliography.md): 87 entries, all cited in the corpus, with identifiers and links.
+- [Bibliography](https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/bibliography.md): 88 entries, all cited in the corpus, with identifiers and links.
 - [Company data cards](https://github.com/avvohacker/telecom-scope3-transition/blob/main/corpus/reference/company-data-cards.md): reported 2023-2025 Scope 3 data for Deutsche Telekom, Vodafone, Telefónica, Orange, BT, TIM, AT&T, Verizon, T-Mobile US, Cellnex and Equinix.
 
 ## Notes
