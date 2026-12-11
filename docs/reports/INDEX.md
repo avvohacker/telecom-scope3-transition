@@ -23,7 +23,13 @@ changes no value says so.
 3. **Equinix precision `100 tCO2e` is not printed by any official
    Equinix document.** Rows `bib-02` and `eq-18` publish it as a
    rounding precision and stay `mismatch`; no value was changed. The
-   two options are at the end of the classification report.
+   document value is `100 tCO2e`. The declared source, the *2025
+   Sustainability Data Summary*, p. 3, prints no figure for it and says
+   only: “Due to rounding, some of the totals and breakouts may differ.”
+   The 2023-2025 cells on that page are multiples of 100, so `100` is
+   compatible with them, but the source refers to a note and not to a
+   printed number. Page read again on 2026-12-11. The two options are at
+   the end of the classification report.
    Discussion: [ledger-values-classification.md](ledger-values-classification.md);
    see also [ledger-values.md](ledger-values.md).
 4. **Which row count is the official one.** The readings differ:
