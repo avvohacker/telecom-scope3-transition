@@ -94,11 +94,22 @@ changes no value says so.
    are archive problems, not data problems. No status was changed. The owner
    decides whether to record the archive reads as evidence and whether a 403
    paywall or bot challenge should count as `unreachable`.
+10. **The 28 `not-verifiable` rows are triaged, not reclassified.**
+   [not-verifiable-triage.md](not-verifiable-triage.md) returns to each
+   declared page and reads the held file: 21 rows are `tool-limit` (the
+   figure is printed and a direct page read finds it; the card's text extract
+   was missing), 4 are `missing-in-source` (the source prints the parts, not
+   the total; the sums are exact), and 3 are `unresolved` (the GSMA report is
+   locked and no held document prints 0.13 kWh/GB). No ledger status or value
+   changed. The owner decides whether to record the page reads as evidence,
+   whether to keep the derived totals as declared arithmetic, and whether to
+   obtain the GSMA PDF.
 
 ## Reports
 
 | Report | Date | Question in one sentence | Outcome in numbers | Numbers from |
 |---|---|---|---|---|
+| [not-verifiable-triage.md](not-verifiable-triage.md) | 2026-12-11 | What do the 28 `not-verifiable` rows mean: a tool limit, a missing number or an undecided case? | 21 `tool-limit` (figure printed; direct page read finds it), 4 `missing-in-source` (derived totals the source does not print; sums exact), 3 `unresolved` (GSMA report locked, no held copy of 0.13 kWh/GB) | Page-level reread of the held PDFs, page text and KPI table; [not-verifiable-triage.json](not-verifiable-triage.json) |
 | [source-retry.md](source-retry.md) | 2026-12-11 | Are the 9 `unreachable` and 3 `no-file` sources still unreachable today, and does any of them support a published number? | 12 retried: 0 valid PDFs from the registered URL (10 HTTP 403, 2 HTML), 3 archive copies 200 `%PDF` with matching SHA-256; 2 cited with a number, 1 published value (**77.2 kgCO2e**), 0 unverifiable today; 3 `no-file` are links to pages, not empty files | Live HTTP GET on 2026-12-11, 02:12-02:25 UTC; archive fallback; [retry-2026-12-11.json](../sources/retry-2026-12-11.json) |
 | [row-anchors.md](row-anchors.md) | 2026-12-11 | Do the `row-<id>` links on the published pages reach a row anchor on the served site, and does the row exist in the register? | 34 live pages, 143 ids, 0 `row-` ids; 75 row links, 0 internal; 0 resolve on the site, 75 resolve on GitHub; 75 publication gaps, 0 register errors; full list in [row-anchors.json](row-anchors.json) | Live site over HTTPS; GitHub-rendered `docs/numbers/verification-summary.md`; `docs/numbers/*.json` |
 | [orphan-rules-audit.md](orphan-rules-audit.md) | 2026-12-11 | Did the `header-unit` and `exact-token` rules move the right quantities, for the reason they declare? | 10 sampled rows: 9 right, 1 wrong (`20 MtCO2e` is a range bound); 2 of 9 `exact-token` rows are range bounds; 7 of 34 `header-unit` rows sampled | `docs/reports/table-prose-coherence.md`; source PDFs and the AT&T KPI page named in the ledger rows |

@@ -1,0 +1,235 @@
+{
+ "date": "2026-12-11",
+ "source": "docs/numbers/verification-summary.md",
+ "counts": {
+  "tool-limit": 21,
+  "missing-in-source": 4,
+  "unresolved": 3
+ },
+ "rows": [
+  {
+   "id": "cr-66",
+   "value": "3833903",
+   "card": "ihs-towers-sustainability-report-2025",
+   "page": "31",
+   "class": "tool-limit",
+   "evidence": "p. 31, row Total, last column: \"Total 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903\""
+  },
+  {
+   "id": "cr-67",
+   "value": "37590",
+   "card": "ihs-towers-sustainability-report-2025",
+   "page": "4",
+   "class": "tool-limit",
+   "evidence": "p. 4: \"of 37,590 positions us as one of the largest\""
+  },
+  {
+   "id": "cr-69",
+   "value": "3426268",
+   "card": "ihs-towers-sustainability-report-2025",
+   "page": "31",
+   "class": "tool-limit",
+   "evidence": "p. 31, row Diesel (tower), last column: \"3,680,063 3,705,906 3,505,107 3,427,040 3,426,268\""
+  },
+  {
+   "id": "cr-83",
+   "value": "102.0",
+   "card": "ihs-towers-sustainability-report-2025",
+   "page": "arithmetic on cr-66 and cr-67",
+   "class": "missing-in-source",
+   "evidence": "3,833,903 / 37,590 = 101.99, printed as 102.0; \"102.0\" is not printed in the report"
+  },
+  {
+   "id": "dc-03",
+   "value": "485",
+   "card": "iea-key-ai-2026",
+   "page": "10",
+   "class": "tool-limit",
+   "evidence": "p. 10: \"consumption from data centres roughly doubling from 485 TWh in 2025 to 950 TWh in 2030\""
+  },
+  {
+   "id": "tef-07",
+   "value": "2817939",
+   "card": "telefonica-aenor-2025",
+   "page": "10",
+   "class": "tool-limit",
+   "evidence": "PDF p. 10 (printed p. 9): \"Gross Scope 3 emissions tCO2e ... 2,817,938.96\""
+  },
+  {
+   "id": "tef-08",
+   "value": "2947371",
+   "card": "telefonica-aenor-2025",
+   "page": "arithmetic",
+   "class": "missing-in-source",
+   "evidence": "80,176.83 + 49,255.10 + 2,817,938.96 = 2,947,370.89; the AENOR statement prints the three rows, not the total"
+  },
+  {
+   "id": "bt-01",
+   "value": "59111",
+   "card": "bt-ar-2025",
+   "page": "73",
+   "class": "tool-limit",
+   "evidence": "PDF p. 73 (printed p. 71), Scope 2 block, FY25 non-UK column: \"... 2,123 443,863 182 59,111\""
+  },
+  {
+   "id": "bt-02",
+   "value": "1862225",
+   "card": "bt-cdp-climate-response-2025",
+   "page": "158",
+   "class": "tool-limit",
+   "evidence": "PDF p. 158 (printed 157), Category 1 row, question 7.8.2: 1862225"
+  },
+  {
+   "id": "bt-03",
+   "value": "225138",
+   "card": "bt-cdp-climate-response-2025",
+   "page": "159",
+   "class": "tool-limit",
+   "evidence": "PDF p. 159 (printed 158), Category 2 row: 225138"
+  },
+  {
+   "id": "bt-04",
+   "value": "2087363",
+   "card": "bt-cdp-climate-response-2025",
+   "page": "arithmetic",
+   "class": "missing-in-source",
+   "evidence": "1,862,225 + 225,138 = 2,087,363; no held document prints the combined total"
+  },
+  {
+   "id": "bt-05",
+   "value": "207907",
+   "card": "bt-cdp-climate-response-2025",
+   "page": "166",
+   "class": "tool-limit",
+   "evidence": "PDF p. 166, category row: 207907"
+  },
+  {
+   "id": "bt-06",
+   "value": "220544",
+   "card": "bt-cdp-climate-response-2025",
+   "page": "167",
+   "class": "tool-limit",
+   "evidence": "PDF p. 167, category row: 220544"
+  },
+  {
+   "id": "bt-07",
+   "value": "2691172",
+   "card": "bt-ar-2026",
+   "page": "65",
+   "class": "tool-limit",
+   "evidence": "PDF p. 65: \"Total Scope 3 Tonnes CO2e 2,504,064 2,691,172\""
+  },
+  {
+   "id": "bt-08",
+   "value": "654765",
+   "card": "bt-ar-2026",
+   "page": "65",
+   "class": "tool-limit",
+   "evidence": "PDF p. 65: \"Total Scopes 1 & 2 (Location-based) ... 589,583 65,182 654,765\""
+  },
+  {
+   "id": "bt-09",
+   "value": "3345937",
+   "card": "bt-ar-2026",
+   "page": "65",
+   "class": "tool-limit",
+   "evidence": "PDF p. 65: \"Total emissions (Scopes 1,2,3) Tonnes CO2e 3,027,197 3,345,937\""
+  },
+  {
+   "id": "att-01",
+   "value": "4816513",
+   "card": "att-crkpi-2025",
+   "page": "GHG table, 2023 column",
+   "class": "tool-limit",
+   "evidence": "KPI page, row \"Scope 2 location-based GHG emissions (MT CO2e)\": 4,816,513 (2023)"
+  },
+  {
+   "id": "att-02",
+   "value": "4479117",
+   "card": "att-crkpi-2025",
+   "page": "GHG table, 2024 column",
+   "class": "tool-limit",
+   "evidence": "KPI page: 4,479,117 (2024)"
+  },
+  {
+   "id": "att-03",
+   "value": "4553005",
+   "card": "att-crkpi-2025",
+   "page": "GHG table, 2025 column",
+   "class": "tool-limit",
+   "evidence": "KPI page: 4,553,005 (2025)"
+  },
+  {
+   "id": "tmus-01",
+   "value": "2618452",
+   "card": "tmobile-2025",
+   "page": "3",
+   "class": "tool-limit",
+   "evidence": "p. 3: \"Location-based Scope 2 emissions 2,618,452 2,808,693 3,031,681 3,197,671 2,953,103\""
+  },
+  {
+   "id": "tmus-02",
+   "value": "6037157",
+   "card": "tmobile-2025",
+   "page": "3",
+   "class": "tool-limit",
+   "evidence": "p. 3: \"Total Scope 1, 2, and 3 emissions ... 5,085,464 5,324,973 6,037,157 7,236,962 9,525,178\""
+  },
+  {
+   "id": "vr-17",
+   "value": "485",
+   "card": "iea-key-ai-2026",
+   "page": "10",
+   "class": "tool-limit",
+   "evidence": "Same page and line as dc-03"
+  },
+  {
+   "id": "vr-21",
+   "value": "2087363",
+   "card": "bt-cdp-climate-response-2025",
+   "page": "arithmetic",
+   "class": "missing-in-source",
+   "evidence": "Same rows as bt-04; the combined total is not printed"
+  },
+  {
+   "id": "vr-22",
+   "value": "77.2",
+   "card": "cordella-2021",
+   "page": "8",
+   "class": "tool-limit",
+   "evidence": "Archived PDF p. 8 (printed p. 455), section 3.1.1: \"A CF of 77.2 kg CO2,eq over 4.5 years (equivalent to 17.2 kg CO2,eq/year)\""
+  },
+  {
+   "id": "vr-23",
+   "value": "0.13",
+   "card": "gsmai-going-green-4e-2025",
+   "page": "locked",
+   "class": "unresolved",
+   "evidence": "Official asset HTTP 403, archived catalogue copy has no PDF, free account required; no held GSMA document prints 0.13 kWh/GB"
+  },
+  {
+   "id": "c11-10",
+   "value": "77.2",
+   "card": "cordella-2021",
+   "page": "8",
+   "class": "tool-limit",
+   "evidence": "Same page and line as vr-22"
+  },
+  {
+   "id": "c12-05",
+   "value": "0.13",
+   "card": "gsmai-going-green-4e-2025",
+   "page": "locked",
+   "class": "unresolved",
+   "evidence": "Same as vr-23; the 0.13 kWh/GB is kept in net12 and has no readable source"
+  },
+  {
+   "id": "bib-01",
+   "value": "0.13",
+   "card": "gsmai-going-green-4e-2025",
+   "page": "locked",
+   "class": "unresolved",
+   "evidence": "Same as vr-23"
+  }
+ ]
+}
