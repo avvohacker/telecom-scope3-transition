@@ -56,7 +56,17 @@ changes no value says so.
    "The 1 MWh in the instruments table is a definition of a certificate,
    not a measurement." The nearest register row is more than 25% away in
    every case, or absent. Discussion: [site-numbers.md](site-numbers.md).
-6. **Which row count is the official one.** The readings differ:
+6. **The `exact-token` rule counts two range bounds as quantities.** The
+   audit in [orphan-rules-audit.md](orphan-rules-audit.md) re-read 10 of the
+   43 rows moved by `header-unit` and `exact-token`. Nine are right; one is
+   wrong: `20 MtCO2e` is the upper bound of `10-20 MtCO2e` at
+   `corpus/reference/verification.md:177` and `:253`, not a quantity. The
+   same error can hit `160 MtCO2e`, the upper bound of `80-160 MtCO2e` at
+   `corpus/reference/verification.md:176` and `:253`: 2 of the 9
+   `exact-token` rows. No rule was changed. The owner decides whether to
+   exclude range bounds and whether to re-read the 27 `header-unit` rows not
+   in the sample.
+7. **Which row count is the official one.** The readings differ:
    132 rows in the 17 ledgers, 128 rows on the 8 pages that carry
    published values, 155 rows on all 18 number pages, 75 published
    values. The audits keep all readings and choose none. Discussion:
@@ -68,6 +78,7 @@ changes no value says so.
 
 | Report | Date | Question in one sentence | Outcome in numbers | Numbers from |
 |---|---|---|---|---|
+| [orphan-rules-audit.md](orphan-rules-audit.md) | 2026-12-11 | Did the `header-unit` and `exact-token` rules move the right quantities, for the reason they declare? | 10 sampled rows: 9 right, 1 wrong (`20 MtCO2e` is a range bound); 2 of 9 `exact-token` rows are range bounds; 7 of 34 `header-unit` rows sampled | `docs/reports/table-prose-coherence.md`; source PDFs and the AT&T KPI page named in the ledger rows |
 | [site-numbers.md](site-numbers.md) | 2026-12-11 | Does every number on a published page exist in the value register, or is it declared text, a build shape or an orphan? | 613 in the register / 783 declared text / 165 excluded by shape / 6 orphans / 3790 structural tokens excluded; 34 pages read; 624 orphans in `beeb0ac` before the rules; full lists in [site-numbers.json](site-numbers.json) | `tools/check_site_numbers.py` over `docs/*.html`, `docs/values.json` and the ledgers |
 | [ci-cancellation.md](ci-cancellation.md) | 2026-12-10 | Why do runs of `main` rarely finish, and which job is interrupted? | Last 30 runs on `main`: 24 `success`, 5 `cancelled`, 1 running; all 5 cancellations hit only `verify-sources`; the deploy of `1ffb24f` was cancelled after 11 seconds | `.github/workflows/pages.yml`; GitHub Actions run history |
 | [published-gap.md](published-gap.md) | 2026-12-10 | Which commit does the published site serve, and how far behind `main` is it? | At 22:48Z: deployed `1ffb24f`, 2 commits behind `main`, `ci-cancellation.md` answering 404; at 22:49Z: gap 0 against `9b274d0`, all 174 files under `docs/` byte-identical | Live site responses; `docs/` at each commit |
