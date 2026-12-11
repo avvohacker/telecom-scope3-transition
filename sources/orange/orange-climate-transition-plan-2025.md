@@ -36,7 +36,7 @@ corpus_keys: []
 
 - Target years and perimeter: net zero carbon across all activities by 2040, defined as a 90% reduction across scopes 1, 2 and 3 against 2020 and sequestration of the residual 10% (p. 6).
 - Base years: 2020 for the 2030 and 2040 targets; 2015 for the 2025 scope 1 and 2 target (−30%) and 2018 for the 2025 scope 3 target (−14%), which are the interim step the plan reports as previously set.
-- Declared values, p. 15: group emissions fell from 6.5 Mt GHG in 2020 to about 5.4 Mt in 2024, a reduction of almost 18%, and the identified levers are projected to deliver about 33% by 2030 against 2020.
+- Declared values, p. 14: group emissions fell from 6.5 Mt GHG in 2020 to about 5.4 Mt in 2024, a reduction of almost 18%, and the identified levers are projected to deliver about 33% by 2030 against 2020.
 - The plan says the scope 3 assessment covers all 15 GHG Protocol categories, with a declared 100% coverage rate for scope 3 data and external verification of group emissions each year.
 - Supply chain: suppliers are one of the plan's named levers, through the Partners to Net Zero Carbon programme launched in 2024, alongside energy efficiency, decarbonised electricity and circular economy measures.
 - The plan also carries the adaptation half of the disclosure: climate risk screening by division, exposure to heat stress by 2030 and 2050, and the carbon credit trajectory to 2040.

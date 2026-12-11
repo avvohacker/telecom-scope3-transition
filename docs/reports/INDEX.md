@@ -120,15 +120,19 @@ on the row with that id, 75 of 75.
    ledger row, and 55 have none. No figure was read and no value changed. The
    owner decides whether the 55 are the next reading queue and whether the 2
    text cards are closed without a read.
-12. **Two placings stay as registered; neither is settled here.** The card and
-   the page name different places, and no card and no page was corrected.
-    - `itu-l1037`: the card says clause 8, “Handling: collection to final
-      disposal”, is on p. 10; the page prints that heading on printed p. 7
+12. **Two placings were corrected in the card, not in the page.** The card is our
+   note and the document is the evidence, so the owner ruled on 2026-12-11 that
+   the card was wrong. No page and no published value changed.
+    - `itu-l1037`: the card said clause 8, “Handling: collection to final
+      disposal”, was on p. 10; the page prints that heading on printed p. 7
       (PDF p. 13; clause 8.1 “Collection” on printed p. 8).
-    - `orange-climate-transition-plan-2025`: the card says “6.5 Mt GHG in
+    - `orange-climate-transition-plan-2025`: the card said “6.5 Mt GHG in
       2020”, “around 5.4 Mt GHG in 2024, almost 18% below 2020” and “around
-      33% reduction between 2020 and 2030” are on p. 15; the page prints all
+      33% reduction between 2020 and 2030” were on p. 15; the page prints all
       three on p. 14 (PDF p. 14).
+   Both cards now carry the printed page: `itu-l1037` p. 7 (PDF p. 13) and
+   `orange-climate-transition-plan-2025` p. 14. No locator elsewhere repeated the
+   old page: no ledger row and no register row names either card.
    Discussion: [card-reading.md](card-reading.md).
 
 ## Reports

@@ -262,12 +262,12 @@
   },
   {
    "card": "adem-arcep",
-   "figure": "Téléphones 116 578 847 (2020)",
+   "figure": "T\u00e9l\u00e9phones 116 578 847 (2020)",
    "page_printed": "51",
    "page_pdf": "51",
    "card_says": "-",
    "state": "no card value",
-   "note": "Tableau récapitulatif, nombre d'unités",
+   "note": "Tableau r\u00e9capitulatif, nombre d'unit\u00e9s",
    "card_page": "-"
   },
   {
@@ -282,7 +282,7 @@
   },
   {
    "card": "adem-arcep",
-   "figure": "Objets connectés IoT 244 520 241 (2020)",
+   "figure": "Objets connect\u00e9s IoT 244 520 241 (2020)",
    "page_printed": "51",
    "page_pdf": "51",
    "card_says": "-",
@@ -1395,30 +1395,30 @@
    "figure": "6.5 Mt GHG in 2020",
    "page_printed": "14",
    "page_pdf": "14",
-   "card_page": "p. 15",
+   "card_page": "p. 14",
    "card_says": "6.5 Mt in 2020",
    "state": "match",
-   "note": "the card places the declared values on p. 15; the page that prints them is p. 14"
+   "note": ""
   },
   {
    "card": "orange-climate-transition-plan-2025",
    "figure": "around 5.4 Mt GHG in 2024, almost 18% below 2020",
    "page_printed": "14",
    "page_pdf": "14",
-   "card_page": "p. 15",
+   "card_page": "p. 14",
    "card_says": "about 5.4 Mt in 2024, a reduction of almost 18%",
    "state": "match",
-   "note": "the card places the declared values on p. 15; the page that prints them is p. 14"
+   "note": ""
   },
   {
    "card": "orange-climate-transition-plan-2025",
    "figure": "around 33% reduction between 2020 and 2030 from the identified levers",
    "page_printed": "14",
    "page_pdf": "14",
-   "card_page": "p. 15",
+   "card_page": "p. 14",
    "card_says": "about 33% by 2030 against 2020",
    "state": "match",
-   "note": "the card places the declared values on p. 15; the page that prints them is p. 14"
+   "note": ""
   },
   {
    "card": "sbti-cnzs-v2-2026",
@@ -1765,10 +1765,10 @@
    "figure": "clause 8 heading, Handling: collection, transportation, storage, dismantling, valorization and final disposal",
    "page_printed": "7",
    "page_pdf": "13",
-   "card_page": "p. 10",
-   "card_says": "clause 8 runs from p. 10",
-   "state": "differ",
-   "note": "the heading prints on printed p. 7; clause 8.1 Collection starts on printed p. 8"
+   "card_page": "p. 7",
+   "card_says": "clause 8 runs from p. 7 (PDF p. 13)",
+   "state": "match",
+   "note": "the card said p. 10 until 2026-12-11; the heading prints on printed p. 7 (PDF p. 13), and clause 8.1 Collection starts on printed p. 8"
   },
   {
    "card": "itu-l1037",
@@ -2214,9 +2214,9 @@
    "image_only": 0,
    "note": 0,
    "checkable": "readable",
-   "placings": 1,
+   "placings": 0,
    "rests": "page",
-   "rests_note": "yes, 8 figures read; 1 placing differs"
+   "rests_note": "yes, 8 figures read; the card's page holds"
   },
   "sbti-cnzs-v2-2026": {
    "figures_read": 1,
@@ -2412,15 +2412,15 @@
   },
   "itu-l1037": {
    "figures_read": 2,
-   "match": 1,
-   "differ": 1,
+   "match": 2,
+   "differ": 0,
    "no_card_value": 0,
    "image_only": 0,
    "note": 0,
    "checkable": "readable",
    "placings": 0,
    "rests": "page",
-   "rests_note": "yes, 2 rows read; 1 placing differs"
+   "rests_note": "yes, 2 rows read; the card's page holds"
   },
   "itu-l1420-2012": {
    "figures_read": 1,
@@ -2486,13 +2486,13 @@
  "totals": {
   "cards": 55,
   "figures": 185,
-  "match": 104,
-  "differ": 2,
+  "match": 105,
+  "differ": 1,
   "no_card_value": 75,
   "image_only": 1,
   "note": 3,
-  "placings": 5,
-  "placing_rows": 10,
+  "placings": 3,
+  "placing_rows": 6,
   "readable": 22,
   "no_figure_named": 32,
   "image_only_cards": 1,
@@ -2655,34 +2655,38 @@
    "page_prints": "8",
    "pdf": "14",
    "figure": "clause 9 'AI-based energy saving for 5G RAN' heads the page printed 8"
-  },
-  {
-   "card": "orange-climate-transition-plan-2025",
-   "card_says": "p. 15",
-   "page_prints": "14",
-   "pdf": "14",
-   "figure": "6.5 Mt GHG in 2020"
-  },
-  {
-   "card": "orange-climate-transition-plan-2025",
-   "card_says": "p. 15",
-   "page_prints": "14",
-   "pdf": "14",
-   "figure": "around 5.4 Mt GHG in 2024, almost 18% below 2020"
-  },
-  {
-   "card": "orange-climate-transition-plan-2025",
-   "card_says": "p. 15",
-   "page_prints": "14",
-   "pdf": "14",
-   "figure": "around 33% reduction between 2020 and 2030 from the identified levers"
-  },
+  }
+ ],
+ "corrections": [
   {
    "card": "itu-l1037",
-   "card_says": "p. 10",
-   "page_prints": "7",
-   "pdf": "13",
-   "figure": "clause 8 heading, Handling: collection to final disposal"
+   "ruled_on": "2026-12-11",
+   "card_said": "p. 10",
+   "page_prints": "p. 7",
+   "pdf_page": "13",
+   "card_now": "printed p. 7 (PDF p. 13)",
+   "clause_8_1": "printed p. 8 (PDF p. 14)",
+   "changed": [
+    "sources/itu/itu-l1037.md",
+    "docs/reports/card-reading.json",
+    "docs/reports/card-reading.md",
+    "docs/reports/INDEX.md"
+   ]
+  },
+  {
+   "card": "orange-climate-transition-plan-2025",
+   "ruled_on": "2026-12-11",
+   "card_said": "p. 15",
+   "page_prints": "p. 14",
+   "pdf_page": "14",
+   "card_now": "p. 14",
+   "figures": 3,
+   "changed": [
+    "sources/orange/orange-climate-transition-plan-2025.md",
+    "docs/reports/card-reading.json",
+    "docs/reports/card-reading.md",
+    "docs/reports/INDEX.md"
+   ]
   }
  ]
 }

@@ -5,7 +5,9 @@ read. All fifty-five of them are read here, in the order [card-figure-inventory.
 (card-figure-inventory.md) lists them: five batches of ten, and a last batch of fifteen. Each figure row gives
 the value as the document prints it, the page it prints on (printed page and PDF
 page), the page or place the card names, and whether the card's value matches. No
-card, ledger row or site page changed.
+ledger row and no site page changed. Two card placings were corrected afterwards,
+by the owner's ruling of 2026-12-11, and the cards now name the printed page (see
+Placings corrected).
 
 ## Result
 
@@ -13,12 +15,12 @@ card, ledger row or site page changed.
 |---|---:|
 | Cards read | 55 |
 | Figures registered in total | 185 |
-| Card value matches the page | 104 |
-| Card value differs from the page | 2 |
+| Card value matches the page | 105 |
+| Card value differs from the page | 1 |
 | No card value to compare (the card names no figure) | 75 |
 | Image-only table (page opened, no text) | 1 |
 | Card and page differ in something other than the figure | 3 |
-| Page placings that differ from what the card says | 5 (10 figure rows) |
+| Page placings that differ from what the card says | 3 (6 figure rows) |
 | Documents that could not be opened | 0 |
 
 **Can the figures the cards name be checked against the text layer?**
@@ -266,9 +268,9 @@ page, table or chapter the card names for it, or `-` when it names none. `State`
 | `orange-climate-transition-plan-2025` | -30% for scopes 1 and 2 by 2025 against 2015 | 6 / 6 | p. 6 | -30% by 2025 on a 2015 base | `match` |  |
 | `orange-climate-transition-plan-2025` | -14% for scope 3 by 2025 against 2018 | 6 / 6 | p. 6 | -14% by 2025 on a 2018 base | `match` |  |
 | `orange-climate-transition-plan-2025` | -45% across all three scopes by 2030 against 2020 | 6 / 6 | - | - | `no card value` | the card does not name the 2030 interim target of -45% |
-| `orange-climate-transition-plan-2025` | 6.5 Mt GHG in 2020 | 14 / 14 | p. 15 | 6.5 Mt in 2020 | `match` | the card places the declared values on p. 15; the page that prints them is p. 14 |
-| `orange-climate-transition-plan-2025` | around 5.4 Mt GHG in 2024, almost 18% below 2020 | 14 / 14 | p. 15 | about 5.4 Mt in 2024, a reduction of almost 18% | `match` | the card places the declared values on p. 15; the page that prints them is p. 14 |
-| `orange-climate-transition-plan-2025` | around 33% reduction between 2020 and 2030 from the identified levers | 14 / 14 | p. 15 | about 33% by 2030 against 2020 | `match` | the card places the declared values on p. 15; the page that prints them is p. 14 |
+| `orange-climate-transition-plan-2025` | 6.5 Mt GHG in 2020 | 14 / 14 | p. 14 | 6.5 Mt in 2020 | `match` |  |
+| `orange-climate-transition-plan-2025` | around 5.4 Mt GHG in 2024, almost 18% below 2020 | 14 / 14 | p. 14 | about 5.4 Mt in 2024, a reduction of almost 18% | `match` |  |
+| `orange-climate-transition-plan-2025` | around 33% reduction between 2020 and 2030 from the identified levers | 14 / 14 | p. 14 | about 33% by 2030 against 2020 | `match` |  |
 | `sbti-cnzs-v2-2026` | A.4: transition companies to net-zero scope 1 emissions by 2050 or sooner | 7 / 13 | - | - | `no card value` | the card names no page; section A.4 prints on printed p. 7 |
 | `malmodin-lunden-ict-em-2018` | Table 6, ICT sector: 730 Mt CO2e, 1.4% of global emissions | 28 / 28 | Table 6 | 730 MtCO2e, 1.4% of global greenhouse gas emissions | `match` |  |
 | `malmodin-lunden-ict-em-2018` | Table 6, ICT sector: 805 TWh, 3.6% of global electricity | 28 / 28 | Table 6 | 805 TWh, 3.6% of global electricity | `match` |  |
@@ -304,7 +306,7 @@ page, table or chapter the card names for it, or `-` when it names none. `State`
 | `gsma-circ` | by 2030, used mobile devices collected through operator take-back schemes at least 20% of new mobile devices distributed directly to customers | 2 / 2 | p. 2 | at least 20% by 2030 | `match` | the page prints no page number; the card places the target on p. 2 of a four-page file |
 | `gsma-circ` | by 2030, 100% of used mobile devices collected through operator take-back schemes repaired, reused or recycled | 2 / 2 | p. 2 | 100% repaired, reused or recycled by 2030 | `match` |  |
 | `ifrs-transition-guidance` | transition-plan disclosure: body(s) or individual(s) responsible for oversight | 17 / 17 | - | - | `no card value` | the card names no figure and no page; the page prints no page number |
-| `itu-l1037` | clause 8 heading, Handling: collection, transportation, storage, dismantling, valorization and final disposal | 7 / 13 | p. 10 | clause 8 runs from p. 10 | `differ` | the heading prints on printed p. 7; clause 8.1 Collection starts on printed p. 8 |
+| `itu-l1037` | clause 8 heading, Handling: collection, transportation, storage, dismantling, valorization and final disposal | 7 / 13 | p. 7 | clause 8 runs from p. 7 (PDF p. 13) | `match` | the card said p. 10 until 2026-12-11; the heading prints on printed p. 7 (PDF p. 13), and clause 8.1 Collection starts on printed p. 8 |
 | `itu-l1037` | Appendix I, product information relevant for WEEE collection | 17 / 23 | p. 17 | Appendix I from p. 17 | `match` |  |
 | `itu-l1420-2012` | operational boundaries to be defined for all selected ICT goods, networks and services | 5 / 11 | - | - | `no card value` | the card names no figure and no page |
 | `ngmn-esr` | leased sites: use emissions of the operator's own equipment and the split of shared-site emissions between lessees | 15 / 15 | p. 15 | the leased-site allocation passage is in section 2.2, p. 15 | `match` |  |
@@ -316,26 +318,51 @@ page, table or chapter the card names for it, or `-` when it names none. `State`
 
 ## Page placings that differ
 
-5 placings differ from what the card says. Each is counted once,
-however many figures it carries. All are registered and none is corrected.
+3 placings differ from what the card says. Each is counted once,
+however many figures it carries. None of the three is corrected. Two more placings
+stood in the first reading; both were corrected in the card on 2026-12-11.
 
 | Card | Card says | Page prints | Figures carried |
 |---|---|---|---:|
 | `att-2025` | website KPI table | p. 13 | 4 |
 | `telefonica-climate-action-plan-2026` | p. 11 | p. 10 | 1 |
 | `itu-l1390` | p. 9 | p. 8 | 1 |
-| `orange-climate-transition-plan-2025` | p. 15 | p. 14 | 3 |
-| `itu-l1037` | p. 10 | p. 7 | 1 |
 
 The first entry is the AT&T card: it sends the 2023-2025 values to the Corporate
 Responsibility KPIs table on the publisher's website, while the PDF prints the 2025
 bars in the chart on p. 13. The second is Telefonica's location-based 575,478 tCO2e,
 printed on p. 10 and placed on p. 11. The third is ITU L.1390 clause 9, which the
-card dates from p. 9 and which heads the page printed 8. The fourth is Orange: the
-card places the declared 2020-2024 values on p. 15, and p. 14 prints them, under
-2.3 The 2030 carbon emissions trajectory. The fifth is ITU-T L.1037: the card dates
-clause 8 from p. 10, and the clause heading prints on the page printed 7, with
-clause 8.1 Collection starting on the page printed 8.
+card dates from p. 9 and which heads the page printed 8.
+
+Two more placings stood in the first reading and are no longer placings. The fourth
+is Orange: the card places the declared 2020-2024 values on p. 15, and p. 14 prints
+them, under 2.3 The 2030 carbon emissions trajectory. The fifth is ITU-T L.1037: the
+card dates clause 8 from p. 10, and the clause heading prints on the page printed 7,
+with clause 8.1 Collection starting on the page printed 8. Both cards were corrected
+on 2026-12-11, and the earlier readings stay in Placings corrected.
+
+## Placings corrected
+
+The owner ruled on 2026-12-11 that the card is our note and the document is the
+evidence, so the card is what was wrong. Two cards were brought to the printed
+page. No document, no ledger row and no published value was changed. The text
+layer of the named page was read again before the change: ITU-T L.1037 PDF p. 13
+carries "8 Handling: Collection, transportation, storage, dismantling, valorization
+and final", with clause 8.1 Collection on PDF p. 14; the Orange plan PDF p. 14
+carries "almost 18%, going from 6,5 Mt GHG to around 5,4 Mt GHG" and "around 33%".
+
+| Card | The card said | The page prints | What changed, and where |
+|---|---|---|---|
+| `itu-l1037` | clause 8, "Handling: collection to final disposal", on p. 10 | printed p. 7 (PDF p. 13); clause 8.1 Collection on printed p. 8 (PDF p. 14) | the card now says printed p. 7 and names PDF p. 13, in the clause list and in the quotation locator (`sources/itu/itu-l1037.md`); the reading row above and the placing table follow |
+| `orange-climate-transition-plan-2025` | the three declared values on p. 15 | p. 14 (PDF p. 14), under 2.3 The 2030 carbon emissions trajectory | the card now says p. 14 (`sources/orange/orange-climate-transition-plan-2025.md`); the three reading rows above and the placing table follow |
+
+The earlier readings are kept here and in the row above, never deleted: the card
+said p. 10, and the card said p. 15.
+
+One count moved with the correction besides the placings. The `itu-l1037` row was
+`differ` only because of its placing, so it is now `match`: match 104 to 105 and
+differ 2 to 1. Every other count is unchanged, and the placings fall from 5 to 3
+(10 figure rows to 6), which is the four figure rows of the two corrected cards.
 
 ## Cards
 
@@ -377,7 +404,7 @@ the text layer, and whether the card now rests on a read page.
 
 | `itu-sup64` | 1 | 0 | 0 | 1 | 0 | `no figure named` | yes, Table 8-3 read; the card names no value |
 | `sbti-cnzs-2026` | 1 | 0 | 0 | 1 | 0 | `no figure named` | yes, p. 18 read; the card names no value |
-| `orange-climate-transition-plan-2025` | 8 | 7 | 0 | 1 | 0 | `readable` | yes, 8 figures read; 1 placing differs |
+| `orange-climate-transition-plan-2025` | 8 | 7 | 0 | 1 | 0 | `readable` | yes, 8 figures read; the card's page holds |
 | `sbti-cnzs-v2-2026` | 1 | 0 | 0 | 1 | 0 | `no figure named` | yes, p. 7 read; the card names no page |
 | `malmodin-lunden-ict-em-2018` | 9 | 9 | 0 | 0 | 0 | `readable` | yes, 9 figures read; the card names the tables and no page |
 | `connect-europe-2026` | 3 | 0 | 0 | 3 | 0 | `no figure named` | yes, p. 5 read; the card names no figure |
@@ -394,7 +421,7 @@ the text layer, and whether the card now rests on a read page.
 | `ghgp-iso-2026` | 1 | 0 | 0 | 1 | 0 | `no figure named` | yes, p. 4 read; the card names no figure |
 | `gsma-circ` | 2 | 2 | 0 | 0 | 0 | `readable` | yes, 2 figures read; the card's page holds |
 | `ifrs-transition-guidance` | 1 | 0 | 0 | 1 | 0 | `no figure named` | yes, p. 17 read; the card names no figure |
-| `itu-l1037` | 2 | 1 | 1 | 0 | 0 | `readable` | yes, 2 rows read; 1 placing differs |
+| `itu-l1037` | 2 | 2 | 0 | 0 | 0 | `readable` | yes, 2 rows read; the card's page holds |
 | `itu-l1420-2012` | 1 | 0 | 0 | 1 | 0 | `no figure named` | yes, p. 5 read; the card names no figure |
 | `ngmn-esr` | 1 | 1 | 0 | 0 | 0 | `readable` | yes, 1 figure read; the card's page holds |
 | `oecd-networks` | 1 | 0 | 0 | 1 | 0 | `no figure named` | yes, p. 4 read; the card names no figure |
@@ -437,6 +464,6 @@ and both pages the card names were read. The card is unchanged.
 ## Decision
 
 The owner decides: whether to keep the SBA card's 1.2 MWh per tower or to cite the
-published 0.8 beside it; whether the three note rows and the five placings need a card
-change; whether the `ghgp-corp-2004` image table should be read by machine, and by
-which tool; and whether the card-reading round is now complete.
+published 0.8 beside it; whether the three note rows and the three remaining
+placings need a card change; whether the `ghgp-corp-2004` image table should be read
+by machine, and by which tool; and whether the card-reading round is now complete.
