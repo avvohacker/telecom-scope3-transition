@@ -486,8 +486,8 @@
    "page_printed": "10",
    "page_pdf": "10",
    "card_says": "342,014",
-   "state": "note",
-   "note": "The page itself explains the difference as rounding; not a card error.",
+   "state": "match",
+   "note": "The page prints: \"due to rounding to whole numbers, the total shown on this page is 2 units higher than calculated value\" (note 2, p. 10). The card's total is the calculated value that note describes.",
    "card_page": "-"
   },
   {
@@ -1048,7 +1048,7 @@
    "card_page": "-",
    "card_says": "113,801 sites",
    "state": "note",
-   "note": "the page prints the country counts and their intensities and no group total; the card's 113,801 is their arithmetic"
+   "note": "Our reading - arithmetic: the page prints the ten country site counts and their intensities and no group total, so the card's site total is their sum."
   },
   {
    "card": "cellnex-climate-transition-plan-2026",
@@ -1073,12 +1073,12 @@
   {
    "card": "cellnex-climate-transition-plan-2026",
    "figure": "400 GWh/year, 28% of 2025 electricity consumption, 10-year Virtual PPA signed in 2024",
-   "page_printed": "5",
-   "page_pdf": "5",
-   "card_page": "-",
+   "page_printed": "12",
+   "page_pdf": "14",
+   "card_page": "p. 3",
    "card_says": "400 GWh/year power purchase agreement (PPA) to 2035",
-   "state": "note",
-   "note": "the figure matches; the page dates a 10-year virtual PPA to 2024 and the card says to 2035, so the end year is not the one printed"
+   "state": "match",
+   "note": "The end year is printed on printed p. 3 (PDF p. 5): \"PPA 400 GWh/year of renewable electricity until 2035\". The row cites printed p. 12 (PDF p. 14), where the 400 GWh/year, the 28% and the 10-year term signed in 2024 are printed."
   },
   {
    "card": "tim-brasil-cdp-climate-response-2026",
@@ -2613,50 +2613,7 @@
   "sbti-cnzs-criteria-2026",
   "sbti-near-term-criteria-2026"
  ],
- "placeings": [
-  {
-   "card": "att-2025",
-   "card_says": "website KPI table",
-   "page_prints": "13",
-   "pdf": "13",
-   "figure": "Scope 1 0.53M (million MT CO2e, 2025 bar)"
-  },
-  {
-   "card": "att-2025",
-   "card_says": "website KPI table",
-   "page_prints": "13",
-   "pdf": "13",
-   "figure": "Scope 2 (market-based) 3.31M"
-  },
-  {
-   "card": "att-2025",
-   "card_says": "website KPI table",
-   "page_prints": "13",
-   "pdf": "13",
-   "figure": "Scope 3 7.83M"
-  },
-  {
-   "card": "att-2025",
-   "card_says": "website KPI table",
-   "page_prints": "13",
-   "pdf": "13",
-   "figure": "Total reported emissions 11.67M (2025)"
-  },
-  {
-   "card": "telefonica-climate-action-plan-2026",
-   "card_says": "p. 11",
-   "page_prints": "10",
-   "pdf": "10",
-   "figure": "Using the location-based method ... would have amounted to 575,478 tCO2e"
-  },
-  {
-   "card": "itu-l1390",
-   "card_says": "p. 9",
-   "page_prints": "8",
-   "pdf": "14",
-   "figure": "clause 9 'AI-based energy saving for 5G RAN' heads the page printed 8"
-  }
- ],
+ "placeings": [],
  "corrections": [
   {
    "card": "itu-l1037",
@@ -2683,6 +2640,66 @@
    "figures": 3,
    "changed": [
     "sources/orange/orange-climate-transition-plan-2025.md",
+    "docs/reports/card-reading.json",
+    "docs/reports/card-reading.md",
+    "docs/reports/INDEX.md"
+   ]
+  },
+  {
+   "card": "att-2025",
+   "ruled_on": "2026-12-11",
+   "card_said": "website KPI table",
+   "page_prints": "p. 13",
+   "pdf_page": "13",
+   "card_now": "printed p. 13, the year-over-year chart; the KPI table stays as a second published place",
+   "figures": 4,
+   "changed": [
+    "sources/att/att-2025.md",
+    "docs/reports/card-reading.json",
+    "docs/reports/card-reading.md",
+    "docs/reports/INDEX.md"
+   ]
+  },
+  {
+   "card": "telefonica-climate-action-plan-2026",
+   "ruled_on": "2026-12-11",
+   "card_said": "p. 11",
+   "page_prints": "p. 10",
+   "pdf_page": "10",
+   "card_now": "the location-based 575,478 tCO2e on p. 10; the inventory stays on p. 11",
+   "figures": 1,
+   "changed": [
+    "sources/telefonica/telefonica-climate-action-plan-2026.md",
+    "docs/reports/card-reading.json",
+    "docs/reports/card-reading.md",
+    "docs/reports/INDEX.md"
+   ]
+  },
+  {
+   "card": "itu-l1390",
+   "ruled_on": "2026-12-11",
+   "card_said": "p. 9",
+   "page_prints": "p. 8",
+   "pdf_page": "14",
+   "card_now": "printed p. 8 (PDF p. 14) for the clause heading; 9.1 on printed p. 9 (PDF p. 15)",
+   "figures": 1,
+   "changed": [
+    "sources/itu/itu-l1390.md",
+    "docs/reports/card-reading.json",
+    "docs/reports/card-reading.md",
+    "docs/reports/INDEX.md"
+   ]
+  },
+  {
+   "card": "cellnex-climate-transition-plan-2026",
+   "ruled_on": "2026-12-11",
+   "card_said": "the 400 GWh PPA row on p. 5",
+   "page_prints": "p. 12",
+   "pdf_page": "14",
+   "card_now": "printed p. 12 (PDF p. 14) for the 400 GWh/year, 28% and 10-year term; the end year 2035 is printed on p. 3",
+   "figures": 1,
+   "changed": [
+    "sources/cellnex/cellnex-climate-transition-plan-2026.md",
     "docs/reports/card-reading.json",
     "docs/reports/card-reading.md",
     "docs/reports/INDEX.md"

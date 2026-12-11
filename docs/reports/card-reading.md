@@ -5,8 +5,8 @@ read. All fifty-five of them are read here, in the order [card-figure-inventory.
 (card-figure-inventory.md) lists them: five batches of ten, and a last batch of fifteen. Each figure row gives
 the value as the document prints it, the page it prints on (printed page and PDF
 page), the page or place the card names, and whether the card's value matches. No
-ledger row and no site page changed. Two card placings were corrected afterwards,
-by the owner's ruling of 2026-12-11, and the cards now name the printed page (see
+ledger row and no site page changed. Five card placings were corrected afterwards,
+by the owner's rulings of 2026-12-11, and the cards now name the printed page (see
 Placings corrected).
 
 ## Result
@@ -15,12 +15,12 @@ Placings corrected).
 |---|---:|
 | Cards read | 55 |
 | Figures registered in total | 185 |
-| Card value matches the page | 106 |
+| Card value matches the page | 108 |
 | Card value differs from the page | 0 |
 | No card value to compare (the card names no figure) | 75 |
 | Image-only table (page opened, no text) | 1 |
-| Card and page differ in something other than the figure | 3 |
-| Page placings that differ from what the card says | 3 (6 figure rows) |
+| Card and page differ in something other than the figure | 1 |
+| Page placings that differ from what the card says | 0 (0 figure rows) |
 | Documents that could not be opened | 0 |
 
 **Can the figures the cards name be checked against the text layer?**
@@ -177,7 +177,7 @@ page, table or chapter the card names for it, or `-` when it names none. `State`
 | `vantage-towers-sustainability-report-fy25` | Category 13 Downstream leased assets 120 022 | p. 46 / 46 | - | 120,022 | `match` |  |
 | `vantage-towers-sustainability-report-fy25` | Category 15 Investments 35 543 | p. 46 / 46 | - | 35,543 | `match` |  |
 | `vantage-towers-sustainability-report-fy25` | Total 342 014 tCO2e | p. 46 / 46 | - | 342,014 | `match` | p. 10 prints a footprint total of 342 016 and states that rounding makes the page total 2 units higher than the calculated value |
-| `vantage-towers-sustainability-report-fy25` | GHG Footprint (2) 342 016 tCO2e | p. 10 / 10 | - | 342,014 | `note` | The page itself explains the difference as rounding; not a card error. |
+| `vantage-towers-sustainability-report-fy25` | GHG Footprint (2) 342 016 tCO2e | p. 10 / 10 | p. 10 | 342,014, the calculated value | `match` | the page prints: "due to rounding to whole numbers, the total shown on this page is 2 units higher than calculated value" (note 2, p. 10) |
 | `att-2025` | Scope 1 0.53M (million MT CO2e, 2025 bar) | p. 13 / 13 | website KPI table | - | `no card value` | AT&T GHG inventory chart, labels read from the page |
 | `att-2025` | Scope 2 (market-based) 3.31M | p. 13 / 13 | website KPI table | - | `no card value` | same chart |
 | `att-2025` | Scope 3 7.83M | p. 13 / 13 | website KPI table | - | `no card value` | same chart; 0.53 + 3.31 + 7.83 = 11.67 |
@@ -233,10 +233,10 @@ page, table or chapter the card names for it, or `-` when it names none. `State`
 | `ghgp-scope3-calculation-guidance-2013` | Figure 1.1: the four calculation methods for category 1, supplier-specific, hybrid, average-data and spend-based [no value printed] | p. 21 / 21 | - | - | `no card value` | the card names no figure and no page for one |
 | `ghgp-scope3-calculation-guidance-2013` | Figure 3.1: energy emission factors to use for category 3 [no value printed] | p. 43 / 43 | - | - | `no card value` |  |
 | `cellnex-climate-transition-plan-2026` | GHG intensity per site (tCO2e/site, market-based): 1 tCO2e/site in the lowest country, 12 tCO2e/site in the highest | p. 11 / 13 | - | 1 to 12 tCO2e/site by country in 2025 | `match` | ten countries, each with its site count and its intensity |
-| `cellnex-climate-transition-plan-2026` | the ten country site counts of p. 11 sum to 113,801 sites | p. 11 / 13 | - | 113,801 sites | `note` | the page prints the country counts and their intensities and no group total; the card's 113,801 is their arithmetic |
+| `cellnex-climate-transition-plan-2026` | the ten country site counts of p. 11 sum to 113,801 sites | p. 11 / 13 | - | 113,801 sites | `note` | Our reading - arithmetic: the page prints the ten country site counts and their intensities and no group total, so the card's site total is their sum. |
 | `cellnex-climate-transition-plan-2026` | Scope 1 5,137 tCO2e, c.1% of the total, mainly generators, fleet and fugitive refrigerant | p. 12 / 12 | - | 5,137 tCO2e | `match` |  |
 | `cellnex-climate-transition-plan-2026` | Scope 2 28 tCO2e, attributable to purchased district cooling | p. 12 / 12 | - | 28 tCO2e | `match` |  |
-| `cellnex-climate-transition-plan-2026` | 400 GWh/year, 28% of 2025 electricity consumption, 10-year Virtual PPA signed in 2024 | p. 5 / 5 | - | 400 GWh/year power purchase agreement (PPA) to 2035 | `note` | the figure matches; the page dates a 10-year virtual PPA to 2024 and the card says to 2035, so the end year is not the one printed |
+| `cellnex-climate-transition-plan-2026` | 400 GWh/year, 28% of 2025 electricity consumption, 10-year Virtual PPA signed in 2024 | p. 12 / 14 | p. 3 | 400 GWh/year power purchase agreement (PPA) to 2035 | `match` | the end year is printed on printed p. 3 (PDF p. 5): "PPA 400 GWh/year of renewable electricity until 2035"; the 400 GWh/year, the 28% and the 10-year term are printed on printed p. 12 (PDF p. 14) |
 | `tim-brasil-cdp-climate-response-2026` | gross Scope 1 emissions 12,008.147 tCO2e for the year ended 31 December 2025 | p. 150 (PDF 151) / 151 | C7.6 | 12,008.147 tCO2e | `match` | the export prints its page numbers one lower than the PDF page |
 | `tim-brasil-cdp-climate-response-2026` | location-based Scope 2 11,876.429 tCO2e, from 257,716.35 MWh purchased | p. 136 (PDF 137) / 137 | C7.7 | 11,876.429 tCO2e | `match` | the printed number is one lower than the PDF page, as on p. 150 |
 | `tim-brasil-cdp-climate-response-2026` | market-based Scope 2 remained at zero | p. 103 (PDF 104) / 104 | C7.7 | 0 tCO2e | `match` |  |
@@ -316,56 +316,62 @@ page, table or chapter the card names for it, or `-` when it names none. `State`
 | `esrs-2023-2772` | ESRS E1-6, gross scopes 1, 2, 3 and total GHG emissions: disclosure requirement heading | 72 / 72 | p. 72 | E1-6 starts on page 72 | `match` |  |
 | `esrs-2023-2772` | E1-6 paragraph 44: disclosure in metric tonnes of CO2eq | 80 / 80 | p. 80 | E1-6 paragraph 44 sits on PDF page 80 | `match` |  |
 
-## Page placings that differ
+## Page placings
 
-3 placings differ from what the card says. Each is counted once,
-however many figures it carries. None of the three is corrected. Two more placings
-stood in the first reading; both were corrected in the card on 2026-12-11.
+No placing differs from what the card says. Five placings stood in the first
+reading, and all five were corrected in the cards on 2026-12-11, by the owner's
+ruling that the document is the evidence and the card is our note. The old reading
+of each stays in Placings corrected, never deleted.
 
-| Card | Card says | Page prints | Figures carried |
-|---|---|---|---:|
-| `att-2025` | website KPI table | p. 13 | 4 |
-| `telefonica-climate-action-plan-2026` | p. 11 | p. 10 | 1 |
-| `itu-l1390` | p. 9 | p. 8 | 1 |
+The three settled in this round, each read again from the text layer of the page:
+the AT&T card sent the 2023-2025 values to the Corporate Responsibility KPIs table
+on the publisher's website, while printed p. 13 prints them in the year-over-year
+chart; Telefonica's location-based 575,478 tCO2e prints on p. 10, not on p. 11;
+ITU L.1390 clause 9 heads printed p. 8 (PDF p. 14), and clause 9.1 follows on
+printed p. 9.
 
-The first entry is the AT&T card: it sends the 2023-2025 values to the Corporate
-Responsibility KPIs table on the publisher's website, while the PDF prints the 2025
-bars in the chart on p. 13. The second is Telefonica's location-based 575,478 tCO2e,
-printed on p. 10 and placed on p. 11. The third is ITU L.1390 clause 9, which the
-card dates from p. 9 and which heads the page printed 8.
-
-Two more placings stood in the first reading and are no longer placings. The fourth
-is Orange: the card places the declared 2020-2024 values on p. 15, and p. 14 prints
-them, under 2.3 The 2030 carbon emissions trajectory. The fifth is ITU-T L.1037: the
-card dates clause 8 from p. 10, and the clause heading prints on the page printed 7,
-with clause 8.1 Collection starting on the page printed 8. Both cards were corrected
-on 2026-12-11, and the earlier readings stay in Placings corrected.
+Two more were settled in the first round: Orange's three declared values print on
+p. 14, not p. 15; ITU-T L.1037 clause 8 heads printed p. 7 (PDF p. 13), not p. 10.
 
 ## Placings corrected
 
 The owner ruled on 2026-12-11 that the card is our note and the document is the
-evidence, so the card is what was wrong. Two cards were brought to the printed
+evidence, so the card is what was wrong. Five cards were brought to the printed
 page. No document, no ledger row and no published value was changed. The text
-layer of the named page was read again before the change: ITU-T L.1037 PDF p. 13
+layer of the named page was read again before each change: ITU-T L.1037 PDF p. 13
 carries "8 Handling: Collection, transportation, storage, dismantling, valorization
 and final", with clause 8.1 Collection on PDF p. 14; the Orange plan PDF p. 14
-carries "almost 18%, going from 6,5 Mt GHG to around 5,4 Mt GHG" and "around 33%".
+carries "almost 18%, going from 6,5 Mt GHG to around 5,4 Mt GHG" and "around 33%";
+the AT&T update PDF p. 13 prints the 2025 bars, Scope 1 0.53M, Scope 2 market-based
+3.31M, Scope 3 7.83M and total 11.67M; the Telefonica plan PDF p. 10 prints "GHG
+emissions in 2025 would have amounted to 575,478 tCO2e"; the Cellnex plan PDF p. 14
+prints "10-year Virtual PPA signed in 2024 400 GWh/year | 28% of 2025 electricity
+consumption", and PDF p. 5 prints "PPA 400 GWh/year of renewable electricity until
+2035"; ITU L.1390 PDF p. 14 prints "9 AI-based energy saving for 5G RAN".
 
 | Card | The card said | The page prints | What changed, and where |
 |---|---|---|---|
 | `itu-l1037` | clause 8, "Handling: collection to final disposal", on p. 10 | printed p. 7 (PDF p. 13); clause 8.1 Collection on printed p. 8 (PDF p. 14) | the card now says printed p. 7 and names PDF p. 13, in the clause list and in the quotation locator (`sources/itu/itu-l1037.md`); the reading row above and the placing table follow |
 | `orange-climate-transition-plan-2025` | the three declared values on p. 15 | p. 14 (PDF p. 14), under 2.3 The 2030 carbon emissions trajectory | the card now says p. 14 (`sources/orange/orange-climate-transition-plan-2025.md`); the three reading rows above and the placing table follow |
+| `att-2025` | the 2023-2025 values in the website KPI table | printed p. 13 (PDF p. 13), in the year-over-year chart, and no page was named for the website table | the card now names printed p. 13 and keeps the KPI table as a second published place (`sources/att/att-2025.md`); the four reading rows above follow |
+| `telefonica-climate-action-plan-2026` | the location-based 575,478 tCO2e on p. 11 | printed p. 10 (PDF p. 10), in the note on the market-based method | the card now gives p. 10 for that figure and keeps the inventory on p. 11 (`sources/telefonica/telefonica-climate-action-plan-2026.md`); the reading row above follows |
+| `itu-l1390` | clause 9 from p. 9 | the heading and opening paragraph on printed p. 8 (PDF p. 14); clause 9.1 AI technology on printed p. 9 (PDF p. 15) | the card now says printed p. 8 (PDF p. 14) and names p. 9 for 9.1 (`sources/itu/itu-l1390.md`); the placing is settled from the heading, not from where the numbered subsections start |
+| `cellnex-climate-transition-plan-2026` | the 400 GWh PPA row on p. 5 | printed p. 12 (PDF p. 14): "10-year Virtual PPA signed in 2024 400 GWh/year | 28% of 2025 electricity consumption"; the end year 2035 prints on p. 3 (PDF p. 5) | the row now cites printed p. 12 (PDF p. 14) and the card names both pages (`sources/cellnex/cellnex-climate-transition-plan-2026.md`); the old note said the end year was not printed, which was wrong |
 
-The earlier readings are kept here and in the row above, never deleted: the card
-said p. 10, and the card said p. 15.
+The earlier readings are kept here and in the rows above, never deleted: the card
+said p. 10, the card said p. 15, the card said the website KPI table, the card said
+p. 11, and the card said p. 9.
 
-One count moved with the correction besides the placings. The `itu-l1037` row was
-`differ` only because of its placing, so it is now `match`: match 104 to 105 and
-differ 2 to 1. The row was never a value disagreement: the heading the page
-prints is the heading the card quotes, and only the page number was wrong. The
-owner accepted this move on 2026-12-11 and the row stays `match`. Every other
-count is unchanged, and the placings fall from 5 to 3 (10 figure rows to 6),
-which is the four figure rows of the two corrected cards.
+Two counts moved with the corrections. The `itu-l1037` row was `differ` only
+because of its placing, so it became `match`: match 104 to 105 and differ 2 to 1.
+The row was never a value disagreement: the heading the page prints is the heading
+the card quotes, and only the page number was wrong. The SBA figure was settled the
+same day on the source's side: the card's 1.2 was corrected to the printed 0.8,
+which took the last `differ` to `match`, 105 to 106. This round moved two rows from
+`note` to `match`, the Vantage total and the Cellnex power purchase agreement, and
+one Cellnex note stands: match 106 to 108, differ 0, notes 3 to 1. The placings
+fall from 5 to 0 (10 figure rows to 0), which is the ten figure rows of the five
+corrected cards.
 
 ## Cards
 
@@ -375,10 +381,10 @@ the text layer, and whether the card now rests on a read page.
 | Card | Figures | Match | Differ | No card value | Image-only | Checkable | Rests on a read page |
 |---|---:|---:|---:|---:|---:|---|---|
 | `telefonica-ar-2024` | 7 | 0 | 0 | 7 | 0 | `no figure named` | yes, 7 figures read; the card names no value |
-| `sba-sustainability-report-2025` | 19 | 18 | 1 | 0 | 0 | `readable` | yes, 18 of 19 named values matched; 1 differs |
+| `sba-sustainability-report-2025` | 19 | 19 | 0 | 0 | 0 | `readable` | yes, 19 of 19 named values matched |
 | `adem-arcep` | 3 | 0 | 0 | 3 | 0 | `no figure named` | yes, 3 figures read; the card names no value |
 | `itu-l1470-2020` | 3 | 0 | 0 | 3 | 0 | `no figure named` | yes, 3 figures read; the card names no value |
-| `vantage-towers-sustainability-report-fy25` | 17 | 16 | 0 | 0 | 0 | `readable` | yes, 16 figures matched |
+| `vantage-towers-sustainability-report-fy25` | 17 | 17 | 0 | 0 | 0 | `readable` | yes, 17 figures matched; one carries the page's rounding note |
 | `att-2025` | 5 | 0 | 0 | 5 | 0 | `readable` | yes, 5 figures read; the card names no value |
 | `ghgp-corp-2004` | 1 | 0 | 0 | 0 | 1 | `image-only` | partly: the page was opened, its table is an image |
 | `ghgp-scope3-standard-2011` | 2 | 0 | 0 | 2 | 0 | `no figure named` | yes, 2 figures read; the card names no value |
@@ -396,14 +402,14 @@ the text layer, and whether the card now rests on a read page.
 | `lunden-european-telecom-operators-2022` | 8 | 8 | 0 | 0 | 0 | `readable` | yes, 8 of 8 named values matched |
 | `unctad-der-2024` | 3 | 0 | 0 | 3 | 0 | `no figure named` | yes, 3 figures read; the card names chapter III and no figure |
 | `ghgp-scope3-calculation-guidance-2013` | 2 | 0 | 0 | 2 | 0 | `no figure named` | yes, 2 figures read; the card names no figure |
-| `cellnex-climate-transition-plan-2026` | 5 | 3 | 0 | 0 | 0 | `readable` | yes, 3 of 3 named values matched; 2 notes |
+| `cellnex-climate-transition-plan-2026` | 5 | 4 | 0 | 0 | 0 | `readable` | yes, 4 of 4 named values matched; 1 note, our arithmetic on the site total |
 | `ghgp-faq` | 0 | 0 | 0 | 0 | 0 | `no figure named` | yes, pages read; the card names no figure |
 | `tim-brasil-cdp-climate-response-2026` | 3 | 3 | 0 | 0 | 0 | `readable` | yes, 3 of 3 named values matched |
 | `dt-cr-2025` | 2 | 2 | 0 | 0 | 0 | `readable` | yes, 2 of 2 named values matched; both on the page the card names |
 | `tpt-disclosure-framework-2023` | 1 | 0 | 0 | 1 | 0 | `no figure named` | yes, 1 figure read; the card names no figure |
 | `american-tower-sustainability-report-2025` | 11 | 11 | 0 | 0 | 0 | `readable` | yes, 11 of 11 named values matched |
 | `gsmai-true-north-2024` | 3 | 0 | 0 | 3 | 0 | `no figure named` | yes, 3 figures read; the card names no figure |
-| `itu-l1390` | 4 | 0 | 0 | 4 | 0 | `readable` | yes, 4 rows read; 1 placing differs |
+| `itu-l1390` | 4 | 0 | 0 | 4 | 0 | `readable` | yes, 4 rows read; the clause 9 placing now names printed p. 8 |
 
 | `itu-sup64` | 1 | 0 | 0 | 1 | 0 | `no figure named` | yes, Table 8-3 read; the card names no value |
 | `sbti-cnzs-2026` | 1 | 0 | 0 | 1 | 0 | `no figure named` | yes, p. 18 read; the card names no value |
@@ -443,10 +449,29 @@ Our 1.2 was wrong for this quantity: the 54.5 thousand MWh also covers data cent
 towers' electricity alone (38.5 thousand MWh) by the tower count. The row is now
 `match`, and no figure in the fifty-five cards differs from the page.
 
-Three further differences are not in the figure but in what surrounds it: Cellnex's
-site total is the sum of the ten printed country counts, its 400 GWh PPA is dated
-2024 by the page and 2035 by the card, and Vantage's p. 10 total of 342,016 carries
-the page's own rounding note. All three are rows with `note`.
+## Note rows
+
+Three rows carried a note in the first reading. The owner ruled on 2026-12-11 that
+the document is the evidence and our note is not, so each note now says what it is,
+in its first words:
+
+- `vantage-towers-sustainability-report-fy25`, p. 10: a normal citation. The page
+  prints its own rounding note, "due to rounding to whole numbers, the total shown
+  on this page is 2 units higher than calculated value", and the card's calculated
+  value is what that note describes. The row is now `match`, and the quoted sentence
+  is its note.
+- `cellnex-climate-transition-plan-2026`, the site total: our reading - arithmetic.
+  The page prints the ten country site counts and no group total, so the card's site
+  total is their sum. The note says so in its first words and carries no figure the
+  page does not print.
+- `cellnex-climate-transition-plan-2026`, the power purchase agreement: neither, so
+  it goes. The page prints "PPA 400 GWh/year of renewable electricity until 2035" on
+  printed p. 3, and the old note said the end year was not printed, which was wrong;
+  the note also named p. 5 for a passage printed on p. 12. The row now cites printed
+  p. 12 (PDF p. 14) and carries the p. 3 end year, both quotations and no reading of
+  ours.
+
+No note now carries a figure the cited page does not print.
 
 ## Image-only
 
@@ -470,8 +495,9 @@ and both pages the card names were read. The card is unchanged.
 
 ## Decision
 
-The owner decides: whether the three note rows and the three remaining
-placings need a card change; whether the `ghgp-corp-2004` image table should be read
-by machine, and by which tool; and whether the card-reading round is now complete.
-The SBA figure is settled: the owner ruled on 2026-12-11 that the source wins, and
-the card now names the printed 0.8.
+The owner decides: whether the `ghgp-corp-2004` image table should be read by
+machine, and by which tool; and whether the card-reading round is now complete.
+Three matters are settled by the owner's rulings of 2026-12-11: the SBA figure, where
+the source wins and the card names the printed 0.8; the three note rows, where the
+page is the evidence and our reading says so; and the three remaining placings, where
+the cards now name the printed page.

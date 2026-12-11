@@ -34,7 +34,7 @@ corpus_keys: []
 
 - Target years and perimeter: net zero by 2040 including value chain emissions, with a 90% absolute reduction across scopes 1, 2 and 3 and neutralisation of the remaining 10% (p. 8).
 - Base years: 2015 for scope 1 and 2, 2016 for scope 3, stated in the note to the target chart on p. 8. Interim targets are −90% for scope 1 and 2 and −56% for scope 3 by 2030 on those bases.
-- 2025 inventory, p. 11: scope 1 61,860 tCO2e, scope 2 market-based 17,864 tCO2e, scope 3 2,373,258 tCO2e, total 2,452,982 tCO2e; scope 2 location-based would be 575,478 tCO2e.
+- 2025 inventory, p. 11: scope 1 61,860 tCO2e, scope 2 market-based 17,864 tCO2e, scope 3 2,373,258 tCO2e, total 2,452,982 tCO2e. The scope 2 location-based figure, 575,478 tCO2e, is printed on p. 10, in the note on the market-based method.
 - The plan states that 96.7% of total emissions are indirect value chain emissions, and that nine scope 3 categories cover 99% of them, with a category breakdown by company on p. 11.
 - Supply chain: a named supplier-engagement lever for decarbonising procurement, and scope 3 category 1 (purchased goods and services) as the largest single line of the inventory.
 - Governance and risk: climate risks and opportunities screened over 2030, 2040 and 2050 horizons, and the economic impact of each modelled in the plan.
