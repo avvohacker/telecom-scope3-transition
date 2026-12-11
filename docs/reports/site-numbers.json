@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "counts": {
-  "pages": 34,
-  "numbers": 1599,
-  "excluded": 3830,
-  "register": 639,
-  "text": 795,
-  "shapes": 165,
+  "pages": 35,
+  "numbers": 1747,
+  "excluded": 4367,
+  "register": 759,
+  "text": 821,
+  "shapes": 167,
   "orphans": 0
  },
  "register": [
@@ -4617,6 +4617,966 @@
    "sentence": "Chain: ef-09 (0.13 kgCO2e per kWh) * 1000000 / 1000 = 130; declared 130; exact at the printed precision (0 decimals).",
    "block": "130 tCO2e per GWh {ef-09} * 1000000 / 1000 arithmetic on ef-09 desnz-2026 matches One GWh is one million kWh; 0.13 kg each gives 130,000 kg, which is 130 tonnes. Exact, no rounding field needed. Chain: ef-09 (0.13 kgCO2e per kWh) * 1000000 / 1000 = 130; declared 130; exact at the printed precision (0 decimals). Arithmetic verified 2026-12-09: the row stays as a derived row naming its mother row; 1",
    "key": "ef-10"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.13096",
+   "unit": "kgCO2e",
+   "sentence": "ef-01 0.13096 kgCO2e per kWh desnz-2026 worksheet 'UK electricity', row 25 (cell E25) ok",
+   "block": "ef-01 0.13096 kgCO2e per kWh desnz-2026 worksheet 'UK electricity', row 25 (cell E25) ok",
+   "key": "desnz-2026-rn-06-e25"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.01299",
+   "unit": "kgCO2e",
+   "sentence": "ef-02 0.01299 kgCO2e per kWh desnz-2026 worksheet 'Transmission and distribution', row 22 (cell E22) ok",
+   "block": "ef-02 0.01299 kgCO2e per kWh desnz-2026 worksheet 'Transmission and distribution', row 22 (cell E22) ok",
+   "key": "cr-13"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.14396",
+   "unit": "kgCO2e",
+   "sentence": "ef-03 0.14396 kgCO2e per kWh desnz-2026-methodology p.",
+   "block": "ef-03 0.14396 kgCO2e per kWh desnz-2026-methodology p. 35 ok",
+   "key": "ef-03"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.18231",
+   "unit": "kgCO2e",
+   "sentence": "ef-04 0.18231 kgCO2e per kWh desnz-2026 worksheet 'Fuels', row 42 (cell D42) ok",
+   "block": "ef-04 0.18231 kgCO2e per kWh desnz-2026 worksheet 'Fuels', row 42 (cell D42) ok",
+   "key": "ef-04"
+  },
+  {
+   "page": "rows.html",
+   "number": "2.58354",
+   "unit": "kgCO2e",
+   "sentence": "ef-05 2.58354 kgCO2e per litre desnz-2026 worksheet 'Fuels', row 72 (cell D72) ok",
+   "block": "ef-05 2.58354 kgCO2e per litre desnz-2026 worksheet 'Fuels', row 72 (cell D72) ok",
+   "key": "cr-10"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.17265",
+   "unit": "kgCO2e",
+   "sentence": "ef-06 0.17265 kgCO2e per vehicle-kilometre desnz-2026 worksheet 'Passenger vehicles', row 54 (cell D54) ok",
+   "block": "ef-06 0.17265 kgCO2e per vehicle-kilometre desnz-2026 worksheet 'Passenger vehicles', row 54 (cell D54) ok",
+   "key": "desnz-2026-cr-52-d54"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.03682",
+   "unit": "kgCO2e",
+   "sentence": "ef-07 0.03682 kgCO2e per kWh desnz-2026 worksheet 'WTT- UK electricity', row 19 (cell E19) ok",
+   "block": "ef-07 0.03682 kgCO2e per kWh desnz-2026 worksheet 'WTT- UK electricity', row 19 (cell E19) ok",
+   "key": "cr-12"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.61101",
+   "unit": "kgCO2e",
+   "sentence": "ef-08 0.61101 kgCO2e per litre desnz-2026 worksheet 'WTT- fuels', row 71 (cell D71) ok",
+   "block": "ef-08 0.61101 kgCO2e per litre desnz-2026 worksheet 'WTT- fuels', row 71 (cell D71) ok",
+   "key": "cr-11"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.13",
+   "unit": "kgCO2e",
+   "sentence": "ef-09 0.13 kgCO2e per kWh desnz-2026 worksheet 'UK electricity', row 25 (cell E25), rounded ok",
+   "block": "ef-09 0.13 kgCO2e per kWh desnz-2026 worksheet 'UK electricity', row 25 (cell E25), rounded ok",
+   "key": "bib-01"
+  },
+  {
+   "page": "rows.html",
+   "number": "130",
+   "unit": "kgCO2e",
+   "sentence": "ef-10 130 kgCO2e per MWh desnz-2026 arithmetic on ef-09 ok",
+   "block": "ef-10 130 kgCO2e per MWh desnz-2026 arithmetic on ef-09 ok",
+   "key": "ef-10"
+  },
+  {
+   "page": "rows.html",
+   "number": "130",
+   "unit": "tCO2e",
+   "sentence": "ef-11 130 tCO2e per GWh desnz-2026 arithmetic on ef-09 ok",
+   "block": "ef-11 130 tCO2e per GWh desnz-2026 arithmetic on ef-09 ok",
+   "key": "ef-10"
+  },
+  {
+   "page": "rows.html",
+   "number": "54",
+   "unit": "TWh",
+   "sentence": "rn-01 54 TWh gsma-mnz-2025 p.",
+   "block": "rn-01 54 TWh gsma-mnz-2025 p. 33 ok",
+   "key": "rn-01"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.13096",
+   "unit": "kgCO2e",
+   "sentence": "cr-09 0.13096 kgCO2e per kWh desnz-2026 worksheet 'UK electricity', row 25 (cell E25) ok",
+   "block": "cr-09 0.13096 kgCO2e per kWh desnz-2026 worksheet 'UK electricity', row 25 (cell E25) ok",
+   "key": "desnz-2026-rn-06-e25"
+  },
+  {
+   "page": "rows.html",
+   "number": "2.58354",
+   "unit": "kgCO2e",
+   "sentence": "cr-10 2.58354 kgCO2e per litre desnz-2026 worksheet 'Fuels', row 72 (cell D72) ok",
+   "block": "cr-10 2.58354 kgCO2e per litre desnz-2026 worksheet 'Fuels', row 72 (cell D72) ok",
+   "key": "cr-10"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.61101",
+   "unit": "kgCO2e",
+   "sentence": "cr-11 0.61101 kgCO2e per litre desnz-2026 worksheet 'WTT- fuels', row 71 (cell D71) ok",
+   "block": "cr-11 0.61101 kgCO2e per litre desnz-2026 worksheet 'WTT- fuels', row 71 (cell D71) ok",
+   "key": "cr-11"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.03682",
+   "unit": "kgCO2e",
+   "sentence": "cr-12 0.03682 kgCO2e per kWh desnz-2026 worksheet 'WTT- UK electricity', row 19 (cell E19) ok",
+   "block": "cr-12 0.03682 kgCO2e per kWh desnz-2026 worksheet 'WTT- UK electricity', row 19 (cell E19) ok",
+   "key": "cr-12"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.01299",
+   "unit": "kgCO2e",
+   "sentence": "cr-13 0.01299 kgCO2e per kWh desnz-2026 worksheet 'Transmission and distribution', row 22 (cell E22) ok",
+   "block": "cr-13 0.01299 kgCO2e per kWh desnz-2026 worksheet 'Transmission and distribution', row 22 (cell E22) ok",
+   "key": "cr-13"
+  },
+  {
+   "page": "rows.html",
+   "number": "11.0",
+   "unit": "MWh",
+   "sentence": "cr-58 11.0 MWh per site american-tower-energy-ghg-data-supplement-2025 p.",
+   "block": "cr-58 11.0 MWh per site american-tower-energy-ghg-data-supplement-2025 p. 4 ok",
+   "key": "cr-58"
+  },
+  {
+   "page": "rows.html",
+   "number": "2.0",
+   "unit": "MWh",
+   "sentence": "cr-59 2.0 MWh per site american-tower-energy-ghg-data-supplement-2025 p.",
+   "block": "cr-59 2.0 MWh per site american-tower-energy-ghg-data-supplement-2025 p. 4 ok",
+   "key": "cr-59"
+  },
+  {
+   "page": "rows.html",
+   "number": "1.9",
+   "unit": "MWh",
+   "sentence": "cr-60 1.9 MWh per site american-tower-energy-ghg-data-supplement-2025 p.",
+   "block": "cr-60 1.9 MWh per site american-tower-energy-ghg-data-supplement-2025 p. 4 ok",
+   "key": "cr-60"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.5",
+   "unit": "MWh",
+   "sentence": "cr-61 0.5 MWh per site american-tower-energy-ghg-data-supplement-2025 p.",
+   "block": "cr-61 0.5 MWh per site american-tower-energy-ghg-data-supplement-2025 p. 4 ok",
+   "key": "cr-61"
+  },
+  {
+   "page": "rows.html",
+   "number": "53.1",
+   "unit": "MWh",
+   "sentence": "cr-62 53.1 MWh per site american-tower-energy-ghg-data-supplement-2025 p.",
+   "block": "cr-62 53.1 MWh per site american-tower-energy-ghg-data-supplement-2025 p. 4 ok",
+   "key": "cr-62"
+  },
+  {
+   "page": "rows.html",
+   "number": "113801",
+   "unit": "",
+   "sentence": "cr-64 113801 sites cellnex-2025 p.",
+   "block": "cr-64 113801 sites cellnex-2025 p. 12 ok",
+   "key": "cr-64"
+  },
+  {
+   "page": "rows.html",
+   "number": "37590",
+   "unit": "",
+   "sentence": "cr-67 37590 towers ihs-towers-sustainability-report-2025 p.",
+   "block": "cr-67 37590 towers ihs-towers-sustainability-report-2025 p. 4 not verifiable",
+   "key": "cr-67"
+  },
+  {
+   "page": "rows.html",
+   "number": "12.5",
+   "unit": "MWh",
+   "sentence": "cr-82 12.5 MWh cellnex-2025 arithmetic on cr-63 and cr-64 ok",
+   "block": "cr-82 12.5 MWh cellnex-2025 arithmetic on cr-63 and cr-64 ok",
+   "key": "cr-82"
+  },
+  {
+   "page": "rows.html",
+   "number": "102.0",
+   "unit": "MWh",
+   "sentence": "cr-83 102.0 MWh ihs-towers-sustainability-report-2025 arithmetic on cr-66 and cr-67 not verifiable",
+   "block": "cr-83 102.0 MWh ihs-towers-sustainability-report-2025 arithmetic on cr-66 and cr-67 not verifiable",
+   "key": "cr-83"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.07835",
+   "unit": "kgCO2e",
+   "sentence": "cr-90 0.07835 kgCO2e per tonne-kilometre desnz-2026 worksheet 'Freighting goods', row 57 (cell D57) ok",
+   "block": "cr-90 0.07835 kgCO2e per tonne-kilometre desnz-2026 worksheet 'Freighting goods', row 57 (cell D57) ok",
+   "key": "desnz-2026-cr-40-d57"
+  },
+  {
+   "page": "rows.html",
+   "number": "520.58",
+   "unit": "kgCO2e",
+   "sentence": "cr-91 520.58 kgCO2e per tonne desnz-2026 worksheet 'Waste disposal', row 52 (cell I52) ok",
+   "block": "cr-91 520.58 kgCO2e per tonne desnz-2026 worksheet 'Waste disposal', row 52 (cell I52) ok",
+   "key": "desnz-2026-cr-42-i52"
+  },
+  {
+   "page": "rows.html",
+   "number": "9.00687",
+   "unit": "kgCO2e",
+   "sentence": "cr-92 9.00687 kgCO2e per tonne desnz-2026 worksheet 'Waste disposal', row 59 (cell I59) ok",
+   "block": "cr-92 9.00687 kgCO2e per tonne desnz-2026 worksheet 'Waste disposal', row 59 (cell I59) ok",
+   "key": "desnz-2026-cr-78-i59"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.15282",
+   "unit": "kgCO2e",
+   "sentence": "cr-93 0.15282 kgCO2e per passenger-kilometre desnz-2026 worksheet 'Business travel- air', row 27 (cell E27) ok",
+   "block": "cr-93 0.15282 kgCO2e per passenger-kilometre desnz-2026 worksheet 'Business travel- air', row 27 (cell E27) ok",
+   "key": "desnz-2026-cr-45-e27"
+  },
+  {
+   "page": "rows.html",
+   "number": "415",
+   "unit": "TWh",
+   "sentence": "dc-01 415 TWh iea-energy-ai p.",
+   "block": "dc-01 415 TWh iea-energy-ai p. 63 ok",
+   "key": "dc-01"
+  },
+  {
+   "page": "rows.html",
+   "number": "945",
+   "unit": "TWh",
+   "sentence": "dc-02 945 TWh iea-energy-ai p.",
+   "block": "dc-02 945 TWh iea-energy-ai p. 63 ok",
+   "key": "dc-02"
+  },
+  {
+   "page": "rows.html",
+   "number": "485",
+   "unit": "TWh",
+   "sentence": "dc-03 485 TWh iea-key-ai-2026 p.",
+   "block": "dc-03 485 TWh iea-key-ai-2026 p. 10 not verifiable",
+   "key": "dc-03"
+  },
+  {
+   "page": "rows.html",
+   "number": "6.61",
+   "unit": "MtCO2e",
+   "sentence": "vod-01 6.61 MtCO2e vodafone-cdp-climate-response-2025 p.",
+   "block": "vod-01 6.61 MtCO2e vodafone-cdp-climate-response-2025 p. 137 ok",
+   "key": "vod-01"
+  },
+  {
+   "page": "rows.html",
+   "number": "721983",
+   "unit": "tCO2e",
+   "sentence": "tef-02 721983 tCO2e telefonica-cdp-climate-response-2026 p.",
+   "block": "tef-02 721983 tCO2e telefonica-cdp-climate-response-2026 p. 153 ok",
+   "key": "tef-02"
+  },
+  {
+   "page": "rows.html",
+   "number": "705207",
+   "unit": "tCO2e",
+   "sentence": "tef-03 705207 tCO2e telefonica-cdp-climate-response-2026 p.",
+   "block": "tef-03 705207 tCO2e telefonica-cdp-climate-response-2026 p. 152 ok",
+   "key": "tef-03"
+  },
+  {
+   "page": "rows.html",
+   "number": "35060",
+   "unit": "tCO2e",
+   "sentence": "tef-04 35060 tCO2e telefonica-ar-2023 p.",
+   "block": "tef-04 35060 tCO2e telefonica-ar-2023 p. 114 ok",
+   "key": "tef-04"
+  },
+  {
+   "page": "rows.html",
+   "number": "17830",
+   "unit": "tCO2e",
+   "sentence": "tef-06 17830 tCO2e telefonica-ar-2025 p.",
+   "block": "tef-06 17830 tCO2e telefonica-ar-2025 p. 105 ok",
+   "key": "tef-06"
+  },
+  {
+   "page": "rows.html",
+   "number": "59111",
+   "unit": "tCO2e",
+   "sentence": "bt-01 59111 tCO2e bt-ar-2025 p.",
+   "block": "bt-01 59111 tCO2e bt-ar-2025 p. 73 not verifiable",
+   "key": "bt-01"
+  },
+  {
+   "page": "rows.html",
+   "number": "225138",
+   "unit": "tCO2e",
+   "sentence": "bt-03 225138 tCO2e bt-cdp-climate-response-2025 p.",
+   "block": "bt-03 225138 tCO2e bt-cdp-climate-response-2025 p. 159 not verifiable",
+   "key": "bt-03"
+  },
+  {
+   "page": "rows.html",
+   "number": "207907",
+   "unit": "tCO2e",
+   "sentence": "bt-05 207907 tCO2e bt-cdp-climate-response-2025 p.",
+   "block": "bt-05 207907 tCO2e bt-cdp-climate-response-2025 p. 166 not verifiable",
+   "key": "bt-05"
+  },
+  {
+   "page": "rows.html",
+   "number": "220544",
+   "unit": "tCO2e",
+   "sentence": "bt-06 220544 tCO2e bt-cdp-climate-response-2025 p.",
+   "block": "bt-06 220544 tCO2e bt-cdp-climate-response-2025 p. 167 not verifiable",
+   "key": "bt-06"
+  },
+  {
+   "page": "rows.html",
+   "number": "654765",
+   "unit": "tCO2e",
+   "sentence": "bt-08 654765 tCO2e bt-ar-2026 p.",
+   "block": "bt-08 654765 tCO2e bt-ar-2026 p. 65 not verifiable",
+   "key": "bt-08"
+  },
+  {
+   "page": "rows.html",
+   "number": "350081",
+   "unit": "tCO2e",
+   "sentence": "tim-03 350081 tCO2e tim-ar-2025 p.",
+   "block": "tim-03 350081 tCO2e tim-ar-2025 p. 188 ok",
+   "key": "tim-03"
+  },
+  {
+   "page": "rows.html",
+   "number": "302249",
+   "unit": "tCO2e",
+   "sentence": "tim-04 302249 tCO2e tim-ar-2025 p.",
+   "block": "tim-04 302249 tCO2e tim-ar-2025 p. 188 ok",
+   "key": "tim-04"
+  },
+  {
+   "page": "rows.html",
+   "number": "31853",
+   "unit": "tCO2e",
+   "sentence": "tim-05 31853 tCO2e tim-ar-2025 p.",
+   "block": "tim-05 31853 tCO2e tim-ar-2025 p. 188 ok",
+   "key": "tim-05"
+  },
+  {
+   "page": "rows.html",
+   "number": "408430.773",
+   "unit": "tCO2e",
+   "sentence": "tim-06 408430.773 tCO2e tim-sr-2023 p.",
+   "block": "tim-06 408430.773 tCO2e tim-sr-2023 p. 138 ok",
+   "key": "tim-06"
+  },
+  {
+   "page": "rows.html",
+   "number": "408431",
+   "unit": "tCO2e",
+   "sentence": "tim-08 408431 tCO2e tim-sr-2023 p.",
+   "block": "tim-08 408431 tCO2e tim-sr-2023 p. 138 ok",
+   "key": "tim-08"
+  },
+  {
+   "page": "rows.html",
+   "number": "456936",
+   "unit": "tCO2e",
+   "sentence": "cx-01 456936 tCO2e cellnex-2024 p.",
+   "block": "cx-01 456936 tCO2e cellnex-2024 p. 186 ok",
+   "key": "cx-01"
+  },
+  {
+   "page": "rows.html",
+   "number": "346207",
+   "unit": "tCO2e",
+   "sentence": "cx-02 346207 tCO2e cellnex-2024 p.",
+   "block": "cx-02 346207 tCO2e cellnex-2024 p. 186 ok",
+   "key": "cx-02"
+  },
+  {
+   "page": "rows.html",
+   "number": "414708.87",
+   "unit": "tCO2e",
+   "sentence": "cx-03 414708.87 tCO2e cellnex-2024 p.",
+   "block": "cx-03 414708.87 tCO2e cellnex-2024 p. 186 ok",
+   "key": "cx-03"
+  },
+  {
+   "page": "rows.html",
+   "number": "297577.28",
+   "unit": "tCO2e",
+   "sentence": "cx-04 297577.28 tCO2e cellnex-2024 p.",
+   "block": "cx-04 297577.28 tCO2e cellnex-2024 p. 186 ok",
+   "key": "cx-04"
+  },
+  {
+   "page": "rows.html",
+   "number": "331703",
+   "unit": "tCO2e",
+   "sentence": "cx-05 331703 tCO2e cellnex-2025 p.",
+   "block": "cx-05 331703 tCO2e cellnex-2025 p. 101 ok",
+   "key": "cx-05"
+  },
+  {
+   "page": "rows.html",
+   "number": "803745",
+   "unit": "tCO2e",
+   "sentence": "cx-06 803745 tCO2e cellnex-2025 p.",
+   "block": "cx-06 803745 tCO2e cellnex-2025 p. 101 ok",
+   "key": "cx-06"
+  },
+  {
+   "page": "rows.html",
+   "number": "824286",
+   "unit": "tCO2e",
+   "sentence": "cx-07 824286 tCO2e cellnex-2025 p.",
+   "block": "cx-07 824286 tCO2e cellnex-2025 p. 101 ok",
+   "key": "cx-07"
+  },
+  {
+   "page": "rows.html",
+   "number": "288926",
+   "unit": "tCO2e",
+   "sentence": "cx-08 288926 tCO2e cellnex-2025 p.",
+   "block": "cx-08 288926 tCO2e cellnex-2025 p. 101 ok",
+   "key": "cx-08"
+  },
+  {
+   "page": "rows.html",
+   "number": "273970",
+   "unit": "tCO2e",
+   "sentence": "eq-07 273970 tCO2e equinix-2025 p.",
+   "block": "eq-07 273970 tCO2e equinix-2025 p. 3 ok",
+   "key": "eq-07"
+  },
+  {
+   "page": "rows.html",
+   "number": "273263",
+   "unit": "tCO2e",
+   "sentence": "eq-08 273263 tCO2e equinix-2025 p.",
+   "block": "eq-08 273263 tCO2e equinix-2025 p. 3 ok",
+   "key": "eq-08"
+  },
+  {
+   "page": "rows.html",
+   "number": "264179",
+   "unit": "tCO2e",
+   "sentence": "eq-09 264179 tCO2e equinix-2025 p.",
+   "block": "eq-09 264179 tCO2e equinix-2025 p. 3 ok",
+   "key": "eq-09"
+  },
+  {
+   "page": "rows.html",
+   "number": "30161",
+   "unit": "tCO2e",
+   "sentence": "eq-13 30161 tCO2e equinix-report-2025 p.",
+   "block": "eq-13 30161 tCO2e equinix-report-2025 p. 14 ok",
+   "key": "eq-13"
+  },
+  {
+   "page": "rows.html",
+   "number": "234018",
+   "unit": "tCO2e",
+   "sentence": "eq-14 234018 tCO2e equinix-report-2025 p.",
+   "block": "eq-14 234018 tCO2e equinix-report-2025 p. 14 ok",
+   "key": "eq-14"
+  },
+  {
+   "page": "rows.html",
+   "number": "100",
+   "unit": "tCO2e",
+   "sentence": "eq-18 100 tCO2e equinix-2025 p.",
+   "block": "eq-18 100 tCO2e equinix-2025 p. 3 mismatch",
+   "key": "bib-02"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.03682",
+   "unit": "kgCO2e",
+   "sentence": "c3-01 0.03682 kgCO2e per kWh desnz-2026 DESNZ 2026 conversion factors, worksheet 'WTT- UK electricity', cell E19 ok",
+   "block": "c3-01 0.03682 kgCO2e per kWh desnz-2026 DESNZ 2026 conversion factors, worksheet 'WTT- UK electricity', cell E19 ok",
+   "key": "cr-12"
+  },
+  {
+   "page": "rows.html",
+   "number": "02",
+   "unit": "",
+   "sentence": "c3-02 0.01299 kgCO2e per kWh desnz-2026 DESNZ 2026 conversion factors, worksheet 'Transmission and distribution', cell E22 ok",
+   "block": "c3-02 0.01299 kgCO2e per kWh desnz-2026 DESNZ 2026 conversion factors, worksheet 'Transmission and distribution', cell E22 ok",
+   "key": "cr-59"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.01299",
+   "unit": "kgCO2e",
+   "sentence": "c3-02 0.01299 kgCO2e per kWh desnz-2026 DESNZ 2026 conversion factors, worksheet 'Transmission and distribution', cell E22 ok",
+   "block": "c3-02 0.01299 kgCO2e per kWh desnz-2026 DESNZ 2026 conversion factors, worksheet 'Transmission and distribution', cell E22 ok",
+   "key": "cr-13"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.61101",
+   "unit": "kgCO2e",
+   "sentence": "c3-03 0.61101 kgCO2e per litre desnz-2026 DESNZ 2026 conversion factors, worksheet 'WTT- fuels', cell D71 ok",
+   "block": "c3-03 0.61101 kgCO2e per litre desnz-2026 DESNZ 2026 conversion factors, worksheet 'WTT- fuels', cell D71 ok",
+   "key": "cr-11"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.13096",
+   "unit": "kgCO2e",
+   "sentence": "vr-01 0.13096 kgCO2e per kWh desnz-2026 DESNZ 2026 conversion factors, worksheet 'UK electricity', cell E25 ok",
+   "block": "vr-01 0.13096 kgCO2e per kWh desnz-2026 DESNZ 2026 conversion factors, worksheet 'UK electricity', cell E25 ok",
+   "key": "desnz-2026-rn-06-e25"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.14396",
+   "unit": "kgCO2e",
+   "sentence": "vr-02 0.14396 kgCO2e per kWh desnz-2026-methodology p.",
+   "block": "vr-02 0.14396 kgCO2e per kWh desnz-2026-methodology p. 35 ok",
+   "key": "ef-03"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.01299",
+   "unit": "kgCO2e",
+   "sentence": "vr-03 0.01299 kgCO2e per kWh desnz-2026 DESNZ 2026 conversion factors, worksheet 'Transmission and distribution', cell E22 ok",
+   "block": "vr-03 0.01299 kgCO2e per kWh desnz-2026 DESNZ 2026 conversion factors, worksheet 'Transmission and distribution', cell E22 ok",
+   "key": "cr-13"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.18231",
+   "unit": "kgCO2e",
+   "sentence": "vr-04 0.18231 kgCO2e per kWh desnz-2026 DESNZ 2026 conversion factors, worksheet 'Fuels', cell D42 ok",
+   "block": "vr-04 0.18231 kgCO2e per kWh desnz-2026 DESNZ 2026 conversion factors, worksheet 'Fuels', cell D42 ok",
+   "key": "ef-04"
+  },
+  {
+   "page": "rows.html",
+   "number": "2.58354",
+   "unit": "kgCO2e",
+   "sentence": "vr-05 2.58354 kgCO2e per litre desnz-2026 DESNZ 2026 conversion factors, worksheet 'Fuels', cell D72 ok",
+   "block": "vr-05 2.58354 kgCO2e per litre desnz-2026 DESNZ 2026 conversion factors, worksheet 'Fuels', cell D72 ok",
+   "key": "cr-10"
+  },
+  {
+   "page": "rows.html",
+   "number": "2.075",
+   "unit": "kgCO2e",
+   "sentence": "vr-06 2.075 kgCO2e per litre desnz-2026 DESNZ 2026 conversion factors, worksheet 'Fuels', cell D96 ok",
+   "block": "vr-06 2.075 kgCO2e per litre desnz-2026 DESNZ 2026 conversion factors, worksheet 'Fuels', cell D96 ok",
+   "key": "vr-06"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.17265",
+   "unit": "kgCO2e",
+   "sentence": "vr-07 0.17265 kgCO2e per vehicle-kilometre desnz-2026 DESNZ 2026 conversion factors, worksheet 'Passenger vehicles', cell D54 ok",
+   "block": "vr-07 0.17265 kgCO2e per vehicle-kilometre desnz-2026 DESNZ 2026 conversion factors, worksheet 'Passenger vehicles', cell D54 ok",
+   "key": "desnz-2026-cr-52-d54"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.17265",
+   "unit": "kgCO2e",
+   "sentence": "vr-08 0.17265 kgCO2e per vehicle-kilometre desnz-2026 DESNZ 2026 conversion factors, worksheet 'Passenger vehicles', cell D54 ok",
+   "block": "vr-08 0.17265 kgCO2e per vehicle-kilometre desnz-2026 DESNZ 2026 conversion factors, worksheet 'Passenger vehicles', cell D54 ok",
+   "key": "desnz-2026-cr-52-d54"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.03682",
+   "unit": "kgCO2e",
+   "sentence": "vr-10 0.03682 kgCO2e per kWh desnz-2026 DESNZ 2026 conversion factors, worksheet 'WTT- UK electricity', cell E19 ok",
+   "block": "vr-10 0.03682 kgCO2e per kWh desnz-2026 DESNZ 2026 conversion factors, worksheet 'WTT- UK electricity', cell E19 ok",
+   "key": "cr-12"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.61101",
+   "unit": "kgCO2e",
+   "sentence": "vr-11 0.61101 kgCO2e per litre desnz-2026 DESNZ 2026 conversion factors, worksheet 'WTT- fuels', cell D71 ok",
+   "block": "vr-11 0.61101 kgCO2e per litre desnz-2026 DESNZ 2026 conversion factors, worksheet 'WTT- fuels', cell D71 ok",
+   "key": "cr-11"
+  },
+  {
+   "page": "rows.html",
+   "number": "290",
+   "unit": "TWh",
+   "sentence": "vr-12 290 TWh gsma-mnz-2025 p.",
+   "block": "vr-12 290 TWh gsma-mnz-2025 p. 6 ok",
+   "key": "vr-12"
+  },
+  {
+   "page": "rows.html",
+   "number": "300",
+   "unit": "TWh",
+   "sentence": "vr-13 300 TWh gsma-mnz-2026 p.",
+   "block": "vr-13 300 TWh gsma-mnz-2026 p. 5 ok",
+   "key": "c12-01"
+  },
+  {
+   "page": "rows.html",
+   "number": "54",
+   "unit": "TWh",
+   "sentence": "vr-14 54 TWh gsma-mnz-2025 p.",
+   "block": "vr-14 54 TWh gsma-mnz-2025 p. 33 ok",
+   "key": "rn-01"
+  },
+  {
+   "page": "rows.html",
+   "number": "415",
+   "unit": "TWh",
+   "sentence": "vr-15 415 TWh iea-energy-ai p.",
+   "block": "vr-15 415 TWh iea-energy-ai p. 63 ok",
+   "key": "dc-01"
+  },
+  {
+   "page": "rows.html",
+   "number": "945",
+   "unit": "TWh",
+   "sentence": "vr-16 945 TWh iea-energy-ai p.",
+   "block": "vr-16 945 TWh iea-energy-ai p. 63 ok",
+   "key": "dc-02"
+  },
+  {
+   "page": "rows.html",
+   "number": "485",
+   "unit": "TWh",
+   "sentence": "vr-17 485 TWh iea-key-ai-2026 p.",
+   "block": "vr-17 485 TWh iea-key-ai-2026 p. 10 not verifiable",
+   "key": "dc-03"
+  },
+  {
+   "page": "rows.html",
+   "number": "273970",
+   "unit": "tCO2e",
+   "sentence": "vr-18 273970 tCO2e equinix-2025 p.",
+   "block": "vr-18 273970 tCO2e equinix-2025 p. 3 ok",
+   "key": "eq-07"
+  },
+  {
+   "page": "rows.html",
+   "number": "273263",
+   "unit": "tCO2e",
+   "sentence": "vr-19 273263 tCO2e equinix-2025 p.",
+   "block": "vr-19 273263 tCO2e equinix-2025 p. 3 ok",
+   "key": "eq-08"
+  },
+  {
+   "page": "rows.html",
+   "number": "264179",
+   "unit": "tCO2e",
+   "sentence": "vr-20 264179 tCO2e equinix-2025 p.",
+   "block": "vr-20 264179 tCO2e equinix-2025 p. 3 ok",
+   "key": "eq-09"
+  },
+  {
+   "page": "rows.html",
+   "number": "77.2",
+   "unit": "kgCO2e",
+   "sentence": "vr-22 77.2 kgCO2e cordella-2021 p.",
+   "block": "vr-22 77.2 kgCO2e cordella-2021 p. 8 not verifiable",
+   "key": "c11-10"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.13",
+   "unit": "kWh",
+   "sentence": "vr-23 0.13 kWh gsmai-going-green-4e-2025 cited: gsmai-going-green-4e-2025; the file was not read (official page requires a free account); second pass 2026-12-10: official asset HTTP 403, archived catalogue copy has no PDF, catalogue locked; see reason not verifiable",
+   "block": "vr-23 0.13 kWh gsmai-going-green-4e-2025 cited: gsmai-going-green-4e-2025; the file was not read (official page requires a free account); second pass 2026-12-10: official asset HTTP 403, archived catalogue copy has no PDF, catalogue locked; see reason not verifiable",
+   "key": "bib-01"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.17265",
+   "unit": "kgCO2e",
+   "sentence": "vr-47 0.17265 kgCO2e per km desnz-2026 DESNZ 2026 conversion factors, worksheet 'Passenger vehicles', cell D54 ok",
+   "block": "vr-47 0.17265 kgCO2e per km desnz-2026 DESNZ 2026 conversion factors, worksheet 'Passenger vehicles', cell D54 ok",
+   "key": "desnz-2026-cr-52-d54"
+  },
+  {
+   "page": "rows.html",
+   "number": "520.58",
+   "unit": "kgCO2e",
+   "sentence": "vr-48 520.58 kgCO2e per tonne desnz-2026 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I52 ok",
+   "block": "vr-48 520.58 kgCO2e per tonne desnz-2026 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I52 ok",
+   "key": "desnz-2026-cr-42-i52"
+  },
+  {
+   "page": "rows.html",
+   "number": "9.00687",
+   "unit": "kgCO2e",
+   "sentence": "vr-49 9.00687 kgCO2e per tonne desnz-2026 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I59 ok",
+   "block": "vr-49 9.00687 kgCO2e per tonne desnz-2026 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I59 ok",
+   "key": "desnz-2026-cr-78-i59"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.07835",
+   "unit": "kgCO2e",
+   "sentence": "vr-50 0.07835 kgCO2e per tonne-kilometre desnz-2026 DESNZ 2026 conversion factors, worksheet 'Freighting goods', cell D57 ok",
+   "block": "vr-50 0.07835 kgCO2e per tonne-kilometre desnz-2026 DESNZ 2026 conversion factors, worksheet 'Freighting goods', cell D57 ok",
+   "key": "desnz-2026-cr-40-d57"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.15282",
+   "unit": "kgCO2e",
+   "sentence": "vr-51 0.15282 kgCO2e per passenger-kilometre desnz-2026 DESNZ 2026 conversion factors, worksheet 'Business travel- air', cell E27 ok",
+   "block": "vr-51 0.15282 kgCO2e per passenger-kilometre desnz-2026 DESNZ 2026 conversion factors, worksheet 'Business travel- air', cell E27 ok",
+   "key": "desnz-2026-cr-45-e27"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.16591",
+   "unit": "kgCO2e",
+   "sentence": "vr-09 0.16591 kgCO2e per vehicle-kilometre desnz-2026 web mismatch",
+   "block": "vr-09 0.16591 kgCO2e per vehicle-kilometre desnz-2026 web mismatch",
+   "key": "vr-09"
+  },
+  {
+   "page": "rows.html",
+   "number": "77.2",
+   "unit": "kgCO2e",
+   "sentence": "c11-10 77.2 kgCO2e cordella-2021 p.",
+   "block": "c11-10 77.2 kgCO2e cordella-2021 p. 8 not verifiable",
+   "key": "c11-10"
+  },
+  {
+   "page": "rows.html",
+   "number": "300",
+   "unit": "TWh",
+   "sentence": "c12-01 300 TWh gsma-mnz-2026 p.",
+   "block": "c12-01 300 TWh gsma-mnz-2026 p. 5 ok",
+   "key": "c12-01"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.13",
+   "unit": "kWh",
+   "sentence": "c12-05 0.13 kWh gsmai-going-green-4e-2025 cited: gsmai-going-green-4e-2025; the file was not read (official page requires a free account); second pass 2026-12-10: official asset HTTP 403, archived catalogue copy has no PDF, catalogue locked; see reason; same quantity not found in any other held GSMA document (2026-12-10 search, see reason) not verifiable",
+   "block": "c12-05 0.13 kWh gsmai-going-green-4e-2025 cited: gsmai-going-green-4e-2025; the file was not read (official page requires a free account); second pass 2026-12-10: official asset HTTP 403, archived catalogue copy has no PDF, catalogue locked; see reason; same quantity not found in any other held GSMA document (2026-12-10 search, see reason) not verifiable",
+   "key": "bib-01"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.13",
+   "unit": "kWh",
+   "sentence": "bib-01 0.13 kWh gsmai-going-green-4e-2025 cited: gsmai-going-green-4e-2025; the file was not read (official page requires a free account); second pass 2026-12-10: official asset HTTP 403, archived catalogue copy has no PDF, catalogue locked; see reason not verifiable",
+   "block": "bib-01 0.13 kWh gsmai-going-green-4e-2025 cited: gsmai-going-green-4e-2025; the file was not read (official page requires a free account); second pass 2026-12-10: official asset HTTP 403, archived catalogue copy has no PDF, catalogue locked; see reason not verifiable",
+   "key": "bib-01"
+  },
+  {
+   "page": "rows.html",
+   "number": "100",
+   "unit": "tCO2e",
+   "sentence": "bib-02 100 tCO2e equinix-2025 p.",
+   "block": "bib-02 100 tCO2e equinix-2025 p. 3 mismatch",
+   "key": "bib-02"
+  },
+  {
+   "page": "rows.html",
+   "number": "02",
+   "unit": "",
+   "sentence": "s3-02 579277 tCO2e telia-ar-2025 p.",
+   "block": "s3-02 579277 tCO2e telia-ar-2025 p. 86 ok",
+   "key": "cr-59"
+  },
+  {
+   "page": "rows.html",
+   "number": "579277",
+   "unit": "tCO2e",
+   "sentence": "s3-02 579277 tCO2e telia-ar-2025 p.",
+   "block": "s3-02 579277 tCO2e telia-ar-2025 p. 86 ok",
+   "key": "telia-2025-s3-total"
+  },
+  {
+   "page": "rows.html",
+   "number": "240827",
+   "unit": "tCO2e",
+   "sentence": "s3-03 240827 tCO2e tele2-2025 p.",
+   "block": "s3-03 240827 tCO2e tele2-2025 p. 74 ok",
+   "key": "tele2-2025-s3-total"
+  },
+  {
+   "page": "rows.html",
+   "number": "9.00687",
+   "unit": "kgCO2e",
+   "sentence": "s3-06 9.00687 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 59, WEEE - mixed, column I (Landfill) ok",
+   "block": "s3-06 9.00687 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 59, WEEE - mixed, column I (Landfill) ok",
+   "key": "desnz-2026-cr-78-i59"
+  },
+  {
+   "page": "rows.html",
+   "number": "9.00687",
+   "unit": "kgCO2e",
+   "sentence": "s3-07 9.00687 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 59, WEEE - mixed, column I (Landfill) ok",
+   "block": "s3-07 9.00687 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 59, WEEE - mixed, column I (Landfill) ok",
+   "key": "desnz-2026-cr-78-i59"
+  },
+  {
+   "page": "rows.html",
+   "number": "9.00687",
+   "unit": "kgCO2e",
+   "sentence": "s3-08 9.00687 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 59, WEEE - mixed, column I (Landfill) ok",
+   "block": "s3-08 9.00687 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 59, WEEE - mixed, column I (Landfill) ok",
+   "key": "desnz-2026-cr-78-i59"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.13096",
+   "unit": "kgCO2e",
+   "sentence": "s3-09 0.13096 kgCO2e per kWh desnz-2026 p.",
+   "block": "s3-09 0.13096 kgCO2e per kWh desnz-2026 p. 25 ok",
+   "key": "desnz-2026-rn-06-e25"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.13096",
+   "unit": "kgCO2e",
+   "sentence": "s3-10 0.13096 kgCO2e per kWh desnz-2026 p.",
+   "block": "s3-10 0.13096 kgCO2e per kWh desnz-2026 p. 25 ok",
+   "key": "desnz-2026-rn-06-e25"
+  },
+  {
+   "page": "rows.html",
+   "number": "11",
+   "unit": "",
+   "sentence": "s3-11 520.58 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill) ok",
+   "block": "s3-11 520.58 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill) ok",
+   "key": "cr-58"
+  },
+  {
+   "page": "rows.html",
+   "number": "520.58",
+   "unit": "kgCO2e",
+   "sentence": "s3-11 520.58 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill) ok",
+   "block": "s3-11 520.58 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill) ok",
+   "key": "desnz-2026-cr-42-i52"
+  },
+  {
+   "page": "rows.html",
+   "number": "520.58",
+   "unit": "kgCO2e",
+   "sentence": "s3-12 520.58 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill) ok",
+   "block": "s3-12 520.58 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill) ok",
+   "key": "desnz-2026-cr-42-i52"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.13096",
+   "unit": "kgCO2e",
+   "sentence": "s3-13 0.13096 kgCO2e per kWh desnz-2026 p.",
+   "block": "s3-13 0.13096 kgCO2e per kWh desnz-2026 p. 25 ok",
+   "key": "desnz-2026-rn-06-e25"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.13096",
+   "unit": "kgCO2e",
+   "sentence": "s3-14 0.13096 kgCO2e per kWh desnz-2026 p.",
+   "block": "s3-14 0.13096 kgCO2e per kWh desnz-2026 p. 25 ok",
+   "key": "desnz-2026-rn-06-e25"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.13096",
+   "unit": "kgCO2e",
+   "sentence": "s3-15 0.13096 kgCO2e per kWh desnz-2026 p.",
+   "block": "s3-15 0.13096 kgCO2e per kWh desnz-2026 p. 25 ok",
+   "key": "desnz-2026-rn-06-e25"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.13096",
+   "unit": "kgCO2e",
+   "sentence": "s3-16 0.13096 kgCO2e per kWh desnz-2026 p.",
+   "block": "s3-16 0.13096 kgCO2e per kWh desnz-2026 p. 25 ok",
+   "key": "desnz-2026-rn-06-e25"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.13096",
+   "unit": "kgCO2e",
+   "sentence": "s3-17 0.13096 kgCO2e per kWh desnz-2026 p.",
+   "block": "s3-17 0.13096 kgCO2e per kWh desnz-2026 p. 25 ok",
+   "key": "desnz-2026-rn-06-e25"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.13096",
+   "unit": "kgCO2e",
+   "sentence": "s3-18 0.13096 kgCO2e per kWh desnz-2026 p.",
+   "block": "s3-18 0.13096 kgCO2e per kWh desnz-2026 p. 25 ok",
+   "key": "desnz-2026-rn-06-e25"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.07835",
+   "unit": "kgCO2e",
+   "sentence": "s3-19 0.07835 kgCO2e per tonne-kilometre desnz-2026 Workbook 'Freighting goods', row 57, Articulated (>33t), column D ok",
+   "block": "s3-19 0.07835 kgCO2e per tonne-kilometre desnz-2026 Workbook 'Freighting goods', row 57, Articulated (>33t), column D ok",
+   "key": "desnz-2026-cr-40-d57"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.17265",
+   "unit": "kgCO2e",
+   "sentence": "s3-20 0.17265 kgCO2e per vehicle-kilometre desnz-2026 p.",
+   "block": "s3-20 0.17265 kgCO2e per vehicle-kilometre desnz-2026 p. 54 ok",
+   "key": "desnz-2026-cr-52-d54"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.17265",
+   "unit": "kgCO2e",
+   "sentence": "s3-21 0.17265 kgCO2e per vehicle-kilometre desnz-2026 p.",
+   "block": "s3-21 0.17265 kgCO2e per vehicle-kilometre desnz-2026 p. 54 ok",
+   "key": "desnz-2026-cr-52-d54"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.17265",
+   "unit": "kgCO2e",
+   "sentence": "s3-22 0.17265 kgCO2e per vehicle-kilometre desnz-2026 p.",
+   "block": "s3-22 0.17265 kgCO2e per vehicle-kilometre desnz-2026 p. 54 ok",
+   "key": "desnz-2026-cr-52-d54"
+  },
+  {
+   "page": "rows.html",
+   "number": "0.15282",
+   "unit": "kgCO2e",
+   "sentence": "s3-23 0.15282 kgCO2e per passenger-kilometre desnz-2026 Workbook 'Business travel- air', row 27, Long-haul, Average passenger, column E (with radiative forcing) ok",
+   "block": "s3-23 0.15282 kgCO2e per passenger-kilometre desnz-2026 Workbook 'Business travel- air', row 27, Long-haul, Average passenger, column E (with radiative forcing) ok",
+   "key": "desnz-2026-cr-45-e27"
   },
   {
    "page": "sources.html",
@@ -10109,6 +11069,214 @@
    "reason": "a link to the sources or bibliography page"
   },
   {
+   "page": "rows.html",
+   "number": "01",
+   "unit": "",
+   "sentence": "c3-01 0.03682 kgCO2e per kWh desnz-2026 DESNZ 2026 conversion factors, worksheet 'WTT- UK electricity', cell E19 ok",
+   "block": "c3-01 0.03682 kgCO2e per kWh desnz-2026 DESNZ 2026 conversion factors, worksheet 'WTT- UK electricity', cell E19 ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "03",
+   "unit": "",
+   "sentence": "c3-03 0.61101 kgCO2e per litre desnz-2026 DESNZ 2026 conversion factors, worksheet 'WTT- fuels', cell D71 ok",
+   "block": "c3-03 0.61101 kgCO2e per litre desnz-2026 DESNZ 2026 conversion factors, worksheet 'WTT- fuels', cell D71 ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "10",
+   "unit": "",
+   "sentence": "c11-10 77.2 kgCO2e cordella-2021 p.",
+   "block": "c11-10 77.2 kgCO2e cordella-2021 p. 8 not verifiable",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "01",
+   "unit": "",
+   "sentence": "c12-01 300 TWh gsma-mnz-2026 p.",
+   "block": "c12-01 300 TWh gsma-mnz-2026 p. 5 ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "05",
+   "unit": "",
+   "sentence": "c12-05 0.13 kWh gsmai-going-green-4e-2025 cited: gsmai-going-green-4e-2025; the file was not read (official page requires a free account); second pass 2026-12-10: official asset HTTP 403, archived catalogue copy has no PDF, catalogue locked; see reason; same quantity not found in any other held GSMA document (2026-12-10 search, see reason) not verifiable",
+   "block": "c12-05 0.13 kWh gsmai-going-green-4e-2025 cited: gsmai-going-green-4e-2025; the file was not read (official page requires a free account); second pass 2026-12-10: official asset HTTP 403, archived catalogue copy has no PDF, catalogue locked; see reason; same quantity not found in any other held GSMA document (2026-12-10 search, see reason) not verifiable",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "01",
+   "unit": "",
+   "sentence": "s3-01 1097573 tCO2e telenor-2025 p.",
+   "block": "s3-01 1097573 tCO2e telenor-2025 p. 94 ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "03",
+   "unit": "",
+   "sentence": "s3-03 240827 tCO2e tele2-2025 p.",
+   "block": "s3-03 240827 tCO2e tele2-2025 p. 74 ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "04",
+   "unit": "",
+   "sentence": "s3-04 5392175 tCO2e kddi-2025 p.",
+   "block": "s3-04 5392175 tCO2e kddi-2025 p. 86 ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "05",
+   "unit": "",
+   "sentence": "s3-05 1706690.1409 tCO2e chunghwa-2025 p.",
+   "block": "s3-05 1706690.1409 tCO2e chunghwa-2025 p. 30 ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "06",
+   "unit": "",
+   "sentence": "s3-06 9.00687 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 59, WEEE - mixed, column I (Landfill) ok",
+   "block": "s3-06 9.00687 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 59, WEEE - mixed, column I (Landfill) ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "07",
+   "unit": "",
+   "sentence": "s3-07 9.00687 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 59, WEEE - mixed, column I (Landfill) ok",
+   "block": "s3-07 9.00687 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 59, WEEE - mixed, column I (Landfill) ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "08",
+   "unit": "",
+   "sentence": "s3-08 9.00687 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 59, WEEE - mixed, column I (Landfill) ok",
+   "block": "s3-08 9.00687 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 59, WEEE - mixed, column I (Landfill) ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "09",
+   "unit": "",
+   "sentence": "s3-09 0.13096 kgCO2e per kWh desnz-2026 p.",
+   "block": "s3-09 0.13096 kgCO2e per kWh desnz-2026 p. 25 ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "10",
+   "unit": "",
+   "sentence": "s3-10 0.13096 kgCO2e per kWh desnz-2026 p.",
+   "block": "s3-10 0.13096 kgCO2e per kWh desnz-2026 p. 25 ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "12",
+   "unit": "",
+   "sentence": "s3-12 520.58 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill) ok",
+   "block": "s3-12 520.58 kgCO2e per tonne desnz-2026 Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill) ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "13",
+   "unit": "",
+   "sentence": "s3-13 0.13096 kgCO2e per kWh desnz-2026 p.",
+   "block": "s3-13 0.13096 kgCO2e per kWh desnz-2026 p. 25 ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "14",
+   "unit": "",
+   "sentence": "s3-14 0.13096 kgCO2e per kWh desnz-2026 p.",
+   "block": "s3-14 0.13096 kgCO2e per kWh desnz-2026 p. 25 ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "15",
+   "unit": "",
+   "sentence": "s3-15 0.13096 kgCO2e per kWh desnz-2026 p.",
+   "block": "s3-15 0.13096 kgCO2e per kWh desnz-2026 p. 25 ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "16",
+   "unit": "",
+   "sentence": "s3-16 0.13096 kgCO2e per kWh desnz-2026 p.",
+   "block": "s3-16 0.13096 kgCO2e per kWh desnz-2026 p. 25 ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "17",
+   "unit": "",
+   "sentence": "s3-17 0.13096 kgCO2e per kWh desnz-2026 p.",
+   "block": "s3-17 0.13096 kgCO2e per kWh desnz-2026 p. 25 ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "18",
+   "unit": "",
+   "sentence": "s3-18 0.13096 kgCO2e per kWh desnz-2026 p.",
+   "block": "s3-18 0.13096 kgCO2e per kWh desnz-2026 p. 25 ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "19",
+   "unit": "",
+   "sentence": "s3-19 0.07835 kgCO2e per tonne-kilometre desnz-2026 Workbook 'Freighting goods', row 57, Articulated (>33t), column D ok",
+   "block": "s3-19 0.07835 kgCO2e per tonne-kilometre desnz-2026 Workbook 'Freighting goods', row 57, Articulated (>33t), column D ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "20",
+   "unit": "",
+   "sentence": "s3-20 0.17265 kgCO2e per vehicle-kilometre desnz-2026 p.",
+   "block": "s3-20 0.17265 kgCO2e per vehicle-kilometre desnz-2026 p. 54 ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "21",
+   "unit": "",
+   "sentence": "s3-21 0.17265 kgCO2e per vehicle-kilometre desnz-2026 p.",
+   "block": "s3-21 0.17265 kgCO2e per vehicle-kilometre desnz-2026 p. 54 ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "22",
+   "unit": "",
+   "sentence": "s3-22 0.17265 kgCO2e per vehicle-kilometre desnz-2026 p.",
+   "block": "s3-22 0.17265 kgCO2e per vehicle-kilometre desnz-2026 p. 54 ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "rows.html",
+   "number": "23",
+   "unit": "",
+   "sentence": "s3-23 0.15282 kgCO2e per passenger-kilometre desnz-2026 Workbook 'Business travel- air', row 27, Long-haul, Average passenger, column E (with radiative forcing) ok",
+   "block": "s3-23 0.15282 kgCO2e per passenger-kilometre desnz-2026 Workbook 'Business travel- air', row 27, Long-haul, Average passenger, column E (with radiative forcing) ok",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
    "page": "sources.html",
    "number": "64",
    "unit": "",
@@ -12764,6 +13932,22 @@
    "unit": "",
    "sentence": "The evidence file is a workbook of 40 worksheets, so the locator is a worksheet and a cell rather than a page number.",
    "block": "The evidence file is a workbook of 40 worksheets, so the locator is a worksheet and a cell rather than a page number. The workbook is not republished here: it stays with the publisher, and the card records its hash.",
+   "shape": "build count"
+  },
+  {
+   "page": "rows.html",
+   "number": "163",
+   "unit": "",
+   "sentence": "163 rows, one per ledger row of the eighteen number pages; 75 published rows carry a value on a page.",
+   "block": "163 rows, one per ledger row of the eighteen number pages; 75 published rows carry a value on a page. This page reports; it decides nothing and corrects no claim.",
+   "shape": "build count"
+  },
+  {
+   "page": "rows.html",
+   "number": "75",
+   "unit": "",
+   "sentence": "163 rows, one per ledger row of the eighteen number pages; 75 published rows carry a value on a page.",
+   "block": "163 rows, one per ledger row of the eighteen number pages; 75 published rows carry a value on a page. This page reports; it decides nothing and corrects no claim.",
    "shape": "build count"
   },
   {

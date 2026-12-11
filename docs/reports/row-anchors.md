@@ -95,3 +95,19 @@ publishes no `row-` id and no summary page, so an on-site anchor resolves 0 of
 75 times. If the intent is that a reader stays on the site, all 75 links are
 publication gaps; if the intent is a pointer to the register on GitHub, they
 work as written.
+
+## Published on the site, 2026-12-11
+
+The owner chose the first option: publish the summary as a site page with the
+anchors. `docs/rows.html` now carries one table row per ledger row of the
+eighteen number pages, and each row carries `id="row-<id>"` exactly as the
+links name it. The page prints the row identifier, the value as published,
+the unit, the source card and locator, and the row's state; a row without a
+status prints `unclassified`. The page is rebuilt by
+`python3 tools/build_rows_page.py`, and the verification page links to it.
+
+Resolution check against [row-anchors.json](row-anchors.json), read as built:
+75 links, 75 unique row ids, **75 of 75 resolve** to an `id` on the page, and
+163 unique ids stand on the page. No id was renamed and no link was changed.
+The counts stand: 163 summary rows, 75 published values, no ledger row added
+or removed. The site number census reports 0 orphans.

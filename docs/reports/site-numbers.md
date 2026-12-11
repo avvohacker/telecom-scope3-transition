@@ -13,14 +13,14 @@ Structural numbers are excluded from every list: years, page and section locator
 
 | List | Numbers |
 |---|---:|
-| in the register | 639 |
-| declared text | 795 |
-| excluded by shape | 165 |
+| in the register | 759 |
+| declared text | 821 |
+| excluded by shape | 167 |
 | orphans | 0 |
-| structural, excluded | 3830 |
-| number tokens read | 1599 |
+| structural, excluded | 4367 |
+| number tokens read | 1747 |
 
-Pages read: 34.
+Pages read: 35.
 
 ## Before and after
 
@@ -33,7 +33,7 @@ The previous report (`beeb0ac`) listed 624 orphans. The same 624 occurrences now
 | now structure, because a new identifier or locator rule masks it | 158 |
 | still an orphan | 6 |
 
-The register list also fell from 638 to 639: 19 identifier tokens such as a corpus path, `S3-TEL-23` or `11 categories` used to equal a register value by accident and are now masked as structure.
+The register list also fell from 638 to 759: 19 identifier tokens such as a corpus path, `S3-TEL-23` or `11 categories` used to equal a register value by accident and are now masked as structure.
 
 The four lists are in `site-numbers.json`: `register`, `text`, `shapes` and `orphans`, one entry per number with its page and sentence. The shape and orphan lists are printed here in full.
 
@@ -42,7 +42,7 @@ The four lists are in `site-numbers.json`: `register`, `text`, `shapes` and `orp
 | Shape | Numbers | Rule |
 |---|---:|---|
 | build summary | 53 | the block carries a tally the build writes over the ledgers (`N rows: X match the source, Y differ`), so all its numbers are counts, not values. |
-| build count | 51 | the number is immediately followed by a count noun that names a build output (row, document, chunk, correction, citation key, source card, worksheet, table, entry, section, question), by a bibliographic page count in parentheses, or it sits in the run of bare counts of a coverage table row. |
+| build count | 53 | the number is immediately followed by a count noun that names a build output (row, document, chunk, correction, citation key, source card, worksheet, table, entry, section, question), by a bibliographic page count in parentheses, or it sits in the run of bare counts of a coverage table row. |
 | quoted earlier claim | 1 | the number sits inside quotation marks, or the block says it removed or replaced the earlier statement, so it repeats a claim instead of asserting a value. |
 | version history | 0 | the block names a `Version 0.x` release, so its numbers are release counts. |
 | category ordinal | 35 | the number is part of a list or count of taxonomy members (`Categories 1-14`, `13 categories`), or the whole block is a cell of ordinals no larger than 20. |
@@ -214,6 +214,8 @@ Every rule lives in `tools/check_site_numbers.py` (`shape_of`, `BUILD_SUMMARY`, 
 | `numbers-scope3.html` | 0 |   | build summary | 23 rows: 23 match the source, 0 differ, 0 cannot be verified. |
 | `numbers-scope3.html` | 18 |   | build summary | 18 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative. |
 | `numbers.html` | 40 |   | build count | The evidence file is a workbook of 40 worksheets, so the locator is a worksheet and a cell rather than a page number. |
+| `rows.html` | 163 |   | build count | 163 rows, one per ledger row of the eighteen number pages; 75 published rows carry a value on a page. |
+| `rows.html` | 75 |   | build count | 163 rows, one per ledger row of the eighteen number pages; 75 published rows carry a value on a page. |
 | `substitutions.html` | 3 |   | build summary | 3 figures have a published value beside them: 2 in the workbook and 1 in a registered report. |
 | `substitutions.html` | 1 |   | build summary | 3 figures have a published value beside them: 2 in the workbook and 1 in a registered report. |
 | `verification.html` | 40 |   | quoted earlier claim | NGMN cooling Removed the statement that cooling can be up to 40% of RAN energy; the cited report contains no such share. |
@@ -256,6 +258,7 @@ None.
 | `numbers-scope3.html` | 83 | 49 | 5 | 0 |
 | `numbers-verification.html` | 88 | 41 | 0 | 0 |
 | `numbers.html` | 41 | 28 | 1 | 0 |
+| `rows.html` | 120 | 26 | 2 | 0 |
 | `sources.html` | 1 | 33 | 0 | 0 |
 | `substitutions.html` | 18 | 5 | 2 | 0 |
 | `verification.html` | 44 | 134 | 3 | 0 |

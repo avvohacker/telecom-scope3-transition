@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Row verification summary · Scope 3 in Telecommunications</title>
+  <meta name="description" content="Every ledger row behind the number pages: its anchor, the value as published, the unit, the source card and locator, and its state.">
+  <link rel="canonical" href="https://avvohacker.github.io/telecom-scope3-transition/rows.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Row verification summary">
+  <meta property="og:url" content="https://avvohacker.github.io/telecom-scope3-transition/rows.html">
+  <link rel="stylesheet" href="assets/style.css?v=20261209a">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Scope 3 in Telecommunications</a>
+    <nav>
+      <a href="findings.html">Findings</a>
+      <a href="verification.html">Verification</a>
+      <a href="estimates.html">Estimates</a>
+      <a href="method.html">Method</a>
+      <a href="corpus.html">Corpus</a>
+      <a href="sources.html">Sources</a>
+      <a href="data.html">Data</a>
+      <a href="gaps.html">Gaps</a>
+      <a href="search.html">Search</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="kicker">Numbers · Row summary</p>
+    <h1>The verification summary, row by row</h1>
+    <p class="lede">The number pages link a published value to a row with a fragment of the form <code>#row-&lt;id&gt;</code>. This page carries every one of those anchors, so the fragment lands on the row instead of leaving the site. Each row prints the identifier, the value as the ledger publishes it, the unit, the source card and the locator, and the state the summary records.</p>
+
+    <section>
+      <h2>What this page is</h2>
+      <p>163 rows, one per ledger row of the eighteen number pages; 75 published rows carry a value on a page. This page reports; it decides nothing and corrects no claim.</p>
+      <p class="small">The source is <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/numbers/verification-summary.md">docs/numbers/verification-summary.md</a>, rebuilt by <code>tools/build_rows_page.py</code>. A row whose summary line carries no status is printed <code>unclassified</code>.</p>
+    </section>
+
+    <section>
+      <h2>Rows</h2>
+      <div class="table-scroll">
+        <table class="company-table" id="rows-table">
+          <thead>
+            <tr>
+              <th scope="col">Row</th>
+              <th scope="col">Value as published</th>
+              <th scope="col">Unit</th>
+              <th scope="col">Source document</th>
+              <th scope="col">Page or cell</th>
+              <th scope="col">State</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr id="row-ef-01"><td><code>ef-01</code></td><td><code>0.13096</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>worksheet &#x27;UK electricity&#x27;, row 25 (cell E25)</td><td>ok</td></tr>
+            <tr id="row-ef-02"><td><code>ef-02</code></td><td><code>0.01299</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>worksheet &#x27;Transmission and distribution&#x27;, row 22 (cell E22)</td><td>ok</td></tr>
+            <tr id="row-ef-03"><td><code>ef-03</code></td><td><code>0.14396</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026-methodology</code></td><td>p. 35</td><td>ok</td></tr>
+            <tr id="row-ef-04"><td><code>ef-04</code></td><td><code>0.18231</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>worksheet &#x27;Fuels&#x27;, row 42 (cell D42)</td><td>ok</td></tr>
+            <tr id="row-ef-05"><td><code>ef-05</code></td><td><code>2.58354</code></td><td>kgCO2e per litre</td><td><code>desnz-2026</code></td><td>worksheet &#x27;Fuels&#x27;, row 72 (cell D72)</td><td>ok</td></tr>
+            <tr id="row-ef-06"><td><code>ef-06</code></td><td><code>0.17265</code></td><td>kgCO2e per vehicle-kilometre</td><td><code>desnz-2026</code></td><td>worksheet &#x27;Passenger vehicles&#x27;, row 54 (cell D54)</td><td>ok</td></tr>
+            <tr id="row-ef-07"><td><code>ef-07</code></td><td><code>0.03682</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>worksheet &#x27;WTT- UK electricity&#x27;, row 19 (cell E19)</td><td>ok</td></tr>
+            <tr id="row-ef-08"><td><code>ef-08</code></td><td><code>0.61101</code></td><td>kgCO2e per litre</td><td><code>desnz-2026</code></td><td>worksheet &#x27;WTT- fuels&#x27;, row 71 (cell D71)</td><td>ok</td></tr>
+            <tr id="row-ef-09"><td><code>ef-09</code></td><td><code>0.13</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>worksheet &#x27;UK electricity&#x27;, row 25 (cell E25), rounded</td><td>ok</td></tr>
+            <tr id="row-ef-10"><td><code>ef-10</code></td><td><code>130</code></td><td>kgCO2e per MWh</td><td><code>desnz-2026</code></td><td>arithmetic on ef-09</td><td>ok</td></tr>
+            <tr id="row-ef-11"><td><code>ef-11</code></td><td><code>130</code></td><td>tCO2e per GWh</td><td><code>desnz-2026</code></td><td>arithmetic on ef-09</td><td>ok</td></tr>
+            <tr id="row-rn-01"><td><code>rn-01</code></td><td><code>54</code></td><td>TWh</td><td><code>gsma-mnz-2025</code></td><td>p. 33</td><td>ok</td></tr>
+            <tr id="row-cr-09"><td><code>cr-09</code></td><td><code>0.13096</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>worksheet &#x27;UK electricity&#x27;, row 25 (cell E25)</td><td>ok</td></tr>
+            <tr id="row-cr-10"><td><code>cr-10</code></td><td><code>2.58354</code></td><td>kgCO2e per litre</td><td><code>desnz-2026</code></td><td>worksheet &#x27;Fuels&#x27;, row 72 (cell D72)</td><td>ok</td></tr>
+            <tr id="row-cr-11"><td><code>cr-11</code></td><td><code>0.61101</code></td><td>kgCO2e per litre</td><td><code>desnz-2026</code></td><td>worksheet &#x27;WTT- fuels&#x27;, row 71 (cell D71)</td><td>ok</td></tr>
+            <tr id="row-cr-12"><td><code>cr-12</code></td><td><code>0.03682</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>worksheet &#x27;WTT- UK electricity&#x27;, row 19 (cell E19)</td><td>ok</td></tr>
+            <tr id="row-cr-13"><td><code>cr-13</code></td><td><code>0.01299</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>worksheet &#x27;Transmission and distribution&#x27;, row 22 (cell E22)</td><td>ok</td></tr>
+            <tr id="row-cr-58"><td><code>cr-58</code></td><td><code>11.0</code></td><td>MWh per site</td><td><code>american-tower-energy-ghg-data-supplement-2025</code></td><td>p. 4</td><td>ok</td></tr>
+            <tr id="row-cr-59"><td><code>cr-59</code></td><td><code>2.0</code></td><td>MWh per site</td><td><code>american-tower-energy-ghg-data-supplement-2025</code></td><td>p. 4</td><td>ok</td></tr>
+            <tr id="row-cr-60"><td><code>cr-60</code></td><td><code>1.9</code></td><td>MWh per site</td><td><code>american-tower-energy-ghg-data-supplement-2025</code></td><td>p. 4</td><td>ok</td></tr>
+            <tr id="row-cr-61"><td><code>cr-61</code></td><td><code>0.5</code></td><td>MWh per site</td><td><code>american-tower-energy-ghg-data-supplement-2025</code></td><td>p. 4</td><td>ok</td></tr>
+            <tr id="row-cr-62"><td><code>cr-62</code></td><td><code>53.1</code></td><td>MWh per site</td><td><code>american-tower-energy-ghg-data-supplement-2025</code></td><td>p. 4</td><td>ok</td></tr>
+            <tr id="row-cr-63"><td><code>cr-63</code></td><td><code>1421442</code></td><td>MWh</td><td><code>cellnex-2025</code></td><td>p. 100</td><td>ok</td></tr>
+            <tr id="row-cr-64"><td><code>cr-64</code></td><td><code>113801</code></td><td>sites</td><td><code>cellnex-2025</code></td><td>p. 12</td><td>ok</td></tr>
+            <tr id="row-cr-66"><td><code>cr-66</code></td><td><code>3833903</code></td><td>MWh</td><td><code>ihs-towers-sustainability-report-2025</code></td><td>p. 31</td><td>not verifiable</td></tr>
+            <tr id="row-cr-67"><td><code>cr-67</code></td><td><code>37590</code></td><td>towers</td><td><code>ihs-towers-sustainability-report-2025</code></td><td>p. 4</td><td>not verifiable</td></tr>
+            <tr id="row-cr-69"><td><code>cr-69</code></td><td><code>3426268</code></td><td>MWh</td><td><code>ihs-towers-sustainability-report-2025</code></td><td>p. 31</td><td>not verifiable</td></tr>
+            <tr id="row-cr-82"><td><code>cr-82</code></td><td><code>12.5</code></td><td>MWh</td><td><code>cellnex-2025</code></td><td>arithmetic on cr-63 and cr-64</td><td>ok</td></tr>
+            <tr id="row-cr-83"><td><code>cr-83</code></td><td><code>102.0</code></td><td>MWh</td><td><code>ihs-towers-sustainability-report-2025</code></td><td>arithmetic on cr-66 and cr-67</td><td>not verifiable</td></tr>
+            <tr id="row-cr-90"><td><code>cr-90</code></td><td><code>0.07835</code></td><td>kgCO2e per tonne-kilometre</td><td><code>desnz-2026</code></td><td>worksheet &#x27;Freighting goods&#x27;, row 57 (cell D57)</td><td>ok</td></tr>
+            <tr id="row-cr-91"><td><code>cr-91</code></td><td><code>520.58</code></td><td>kgCO2e per tonne</td><td><code>desnz-2026</code></td><td>worksheet &#x27;Waste disposal&#x27;, row 52 (cell I52)</td><td>ok</td></tr>
+            <tr id="row-cr-92"><td><code>cr-92</code></td><td><code>9.00687</code></td><td>kgCO2e per tonne</td><td><code>desnz-2026</code></td><td>worksheet &#x27;Waste disposal&#x27;, row 59 (cell I59)</td><td>ok</td></tr>
+            <tr id="row-cr-93"><td><code>cr-93</code></td><td><code>0.15282</code></td><td>kgCO2e per passenger-kilometre</td><td><code>desnz-2026</code></td><td>worksheet &#x27;Business travel- air&#x27;, row 27 (cell E27)</td><td>ok</td></tr>
+            <tr id="row-dc-01"><td><code>dc-01</code></td><td><code>415</code></td><td>TWh</td><td><code>iea-energy-ai</code></td><td>p. 63</td><td>ok</td></tr>
+            <tr id="row-dc-02"><td><code>dc-02</code></td><td><code>945</code></td><td>TWh</td><td><code>iea-energy-ai</code></td><td>p. 63</td><td>ok</td></tr>
+            <tr id="row-dc-03"><td><code>dc-03</code></td><td><code>485</code></td><td>TWh</td><td><code>iea-key-ai-2026</code></td><td>p. 10</td><td>not verifiable</td></tr>
+            <tr id="row-dt-01"><td><code>dt-01</code></td><td><code>10141734</code></td><td>tCO2e</td><td><code>dt-ar-2024</code></td><td>p. 135</td><td>ok</td></tr>
+            <tr id="row-dt-02"><td><code>dt-02</code></td><td><code>9733536</code></td><td>tCO2e</td><td><code>dt-ar-2025</code></td><td>p. 133</td><td>ok</td></tr>
+            <tr id="row-dt-03"><td><code>dt-03</code></td><td><code>3979565</code></td><td>tCO2e</td><td><code>telekom-climate-transition-plan-2025</code></td><td>p. 5</td><td>ok</td></tr>
+            <tr id="row-dt-04"><td><code>dt-04</code></td><td><code>4002218</code></td><td>tCO2e</td><td><code>telekom-cdp-climate-response-2025</code></td><td>p. 438</td><td>ok</td></tr>
+            <tr id="row-dt-05"><td><code>dt-05</code></td><td><code>3736800</code></td><td>tCO2e</td><td><code>telekom-climate-transition-plan-2025</code></td><td>p. 5</td><td>ok</td></tr>
+            <tr id="row-vod-01"><td><code>vod-01</code></td><td><code>6.61</code></td><td>MtCO2e</td><td><code>vodafone-cdp-climate-response-2025</code></td><td>p. 137</td><td>ok</td></tr>
+            <tr id="row-tef-01"><td><code>tef-01</code></td><td><code>1036537</code></td><td>tCO2e</td><td><code>telefonica-ar-2023</code></td><td>p. 113</td><td>ok</td></tr>
+            <tr id="row-tef-02"><td><code>tef-02</code></td><td><code>721983</code></td><td>tCO2e</td><td><code>telefonica-cdp-climate-response-2026</code></td><td>p. 153</td><td>ok</td></tr>
+            <tr id="row-tef-03"><td><code>tef-03</code></td><td><code>705207</code></td><td>tCO2e</td><td><code>telefonica-cdp-climate-response-2026</code></td><td>p. 152</td><td>ok</td></tr>
+            <tr id="row-tef-04"><td><code>tef-04</code></td><td><code>35060</code></td><td>tCO2e</td><td><code>telefonica-ar-2023</code></td><td>p. 114</td><td>ok</td></tr>
+            <tr id="row-tef-05"><td><code>tef-05</code></td><td><code>2005643</code></td><td>tCO2e</td><td><code>telefonica-ar-2023</code></td><td>p. 113</td><td>ok</td></tr>
+            <tr id="row-tef-06"><td><code>tef-06</code></td><td><code>17830</code></td><td>tCO2e</td><td><code>telefonica-ar-2025</code></td><td>p. 105</td><td>ok</td></tr>
+            <tr id="row-tef-07"><td><code>tef-07</code></td><td><code>2817939</code></td><td>tCO2e</td><td><code>telefonica-aenor-2025</code></td><td>p. 10</td><td>not verifiable</td></tr>
+            <tr id="row-tef-08"><td><code>tef-08</code></td><td><code>2947371</code></td><td>tCO2e</td><td><code>telefonica-aenor-2025</code></td><td>Telefonica - AENOR verification statement 2025, printed p. 9 (PDF page 10), Gross Scope 1, market-based Scope 2 and Gross Scope 3 rows (via tef-07), plus Consolidated Annual Report 2025, printed p. 105 (via tef-06)</td><td>not verifiable</td></tr>
+            <tr id="row-ora-01"><td><code>ora-01</code></td><td><code>1063777</code></td><td>tCO2e</td><td><code>orange-urd-2025</code></td><td>p. 383</td><td>ok</td></tr>
+            <tr id="row-ora-02"><td><code>ora-02</code></td><td><code>1104385</code></td><td>tCO2e</td><td><code>orange-urd-2025</code></td><td>p. 383</td><td>ok</td></tr>
+            <tr id="row-ora-03"><td><code>ora-03</code></td><td><code>1025455</code></td><td>tCO2e</td><td><code>orange-urd-2025</code></td><td>p. 383</td><td>ok</td></tr>
+            <tr id="row-bt-01"><td><code>bt-01</code></td><td><code>59111</code></td><td>tCO2e</td><td><code>bt-ar-2025</code></td><td>p. 73</td><td>not verifiable</td></tr>
+            <tr id="row-bt-02"><td><code>bt-02</code></td><td><code>1862225</code></td><td>tCO2e</td><td><code>bt-cdp-climate-response-2025</code></td><td>p. 158</td><td>not verifiable</td></tr>
+            <tr id="row-bt-03"><td><code>bt-03</code></td><td><code>225138</code></td><td>tCO2e</td><td><code>bt-cdp-climate-response-2025</code></td><td>p. 159</td><td>not verifiable</td></tr>
+            <tr id="row-bt-04"><td><code>bt-04</code></td><td><code>2087363</code></td><td>tCO2e</td><td><code>bt-cdp-climate-response-2025</code></td><td>BT Group 2025 CDP Corporate Questionnaire, PDF page 158 (Category 1) and PDF page 159 (Category 2), question 7.8.2</td><td>not verifiable</td></tr>
+            <tr id="row-bt-05"><td><code>bt-05</code></td><td><code>207907</code></td><td>tCO2e</td><td><code>bt-cdp-climate-response-2025</code></td><td>p. 166</td><td>not verifiable</td></tr>
+            <tr id="row-bt-06"><td><code>bt-06</code></td><td><code>220544</code></td><td>tCO2e</td><td><code>bt-cdp-climate-response-2025</code></td><td>p. 167</td><td>not verifiable</td></tr>
+            <tr id="row-bt-07"><td><code>bt-07</code></td><td><code>2691172</code></td><td>tCO2e</td><td><code>bt-ar-2026</code></td><td>p. 65</td><td>not verifiable</td></tr>
+            <tr id="row-bt-08"><td><code>bt-08</code></td><td><code>654765</code></td><td>tCO2e</td><td><code>bt-ar-2026</code></td><td>p. 65</td><td>not verifiable</td></tr>
+            <tr id="row-bt-09"><td><code>bt-09</code></td><td><code>3345937</code></td><td>tCO2e</td><td><code>bt-ar-2026</code></td><td>p. 65</td><td>not verifiable</td></tr>
+            <tr id="row-tim-01"><td><code>tim-01</code></td><td><code>2025399.85</code></td><td>tCO2e</td><td><code>tim-ar-2024</code></td><td>p. 193</td><td>ok</td></tr>
+            <tr id="row-tim-02"><td><code>tim-02</code></td><td><code>2170925.37</code></td><td>tCO2e</td><td><code>tim-ar-2025</code></td><td>p. 188</td><td>ok</td></tr>
+            <tr id="row-tim-03"><td><code>tim-03</code></td><td><code>350081</code></td><td>tCO2e</td><td><code>tim-ar-2025</code></td><td>p. 188</td><td>ok</td></tr>
+            <tr id="row-tim-04"><td><code>tim-04</code></td><td><code>302249</code></td><td>tCO2e</td><td><code>tim-ar-2025</code></td><td>p. 188</td><td>ok</td></tr>
+            <tr id="row-tim-05"><td><code>tim-05</code></td><td><code>31853</code></td><td>tCO2e</td><td><code>tim-ar-2025</code></td><td>p. 188</td><td>ok</td></tr>
+            <tr id="row-tim-06"><td><code>tim-06</code></td><td><code>408430.773</code></td><td>tCO2e</td><td><code>tim-sr-2023</code></td><td>p. 138</td><td>ok</td></tr>
+            <tr id="row-tim-07"><td><code>tim-07</code></td><td><code>408430773</code></td><td>kgCO2e</td><td><code>tim-sr-2023</code></td><td>p. 138</td><td>ok</td></tr>
+            <tr id="row-tim-08"><td><code>tim-08</code></td><td><code>408431</code></td><td>tCO2e</td><td><code>tim-sr-2023</code></td><td>p. 138</td><td>ok</td></tr>
+            <tr id="row-att-01"><td><code>att-01</code></td><td><code>4816513</code></td><td>tCO2e</td><td><code>att-crkpi-2025</code></td><td>p. 1</td><td>not verifiable</td></tr>
+            <tr id="row-att-02"><td><code>att-02</code></td><td><code>4479117</code></td><td>tCO2e</td><td><code>att-crkpi-2025</code></td><td>p. 1</td><td>not verifiable</td></tr>
+            <tr id="row-att-03"><td><code>att-03</code></td><td><code>4553005</code></td><td>tCO2e</td><td><code>att-crkpi-2025</code></td><td>p. 1</td><td>not verifiable</td></tr>
+            <tr id="row-att-04"><td><code>att-04</code></td><td><code>7831938</code></td><td>tCO2e</td><td><code>att-ghg-2025</code></td><td>p. 9</td><td>ok</td></tr>
+            <tr id="row-vz-01"><td><code>vz-01</code></td><td><code>3511076</code></td><td>tCO2e</td><td><code>verizon-2024</code></td><td>p. 18</td><td>ok</td></tr>
+            <tr id="row-vz-02"><td><code>vz-02</code></td><td><code>3596917</code></td><td>tCO2e</td><td><code>verizon-2024</code></td><td>p. 18</td><td>ok</td></tr>
+            <tr id="row-vz-03"><td><code>vz-03</code></td><td><code>3335994</code></td><td>tCO2e</td><td><code>verizon-2025</code></td><td>p. 3</td><td>ok</td></tr>
+            <tr id="row-vz-04"><td><code>vz-04</code></td><td><code>18189022</code></td><td>tCO2e</td><td><code>verizon-2025</code></td><td>p. 6</td><td>ok</td></tr>
+            <tr id="row-vz-05"><td><code>vz-05</code></td><td><code>11999234</code></td><td>tCO2e</td><td><code>verizon-2025</code></td><td>p. 3</td><td>ok</td></tr>
+            <tr id="row-vz-06"><td><code>vz-06</code></td><td><code>1162229</code></td><td>tCO2e</td><td><code>verizon-2025</code></td><td>p. 3</td><td>ok</td></tr>
+            <tr id="row-vz-07"><td><code>vz-07</code></td><td><code>13161463</code></td><td>tCO2e</td><td><code>verizon-2025</code></td><td>p. 3</td><td>ok</td></tr>
+            <tr id="row-tmus-01"><td><code>tmus-01</code></td><td><code>2618452</code></td><td>tCO2e</td><td><code>tmobile-2025</code></td><td>p. 3</td><td>not verifiable</td></tr>
+            <tr id="row-tmus-02"><td><code>tmus-02</code></td><td><code>6037157</code></td><td>tCO2e</td><td><code>tmobile-2025</code></td><td>p. 3</td><td>not verifiable</td></tr>
+            <tr id="row-cx-01"><td><code>cx-01</code></td><td><code>456936</code></td><td>tCO2e</td><td><code>cellnex-2024</code></td><td>p. 186</td><td>ok</td></tr>
+            <tr id="row-cx-02"><td><code>cx-02</code></td><td><code>346207</code></td><td>tCO2e</td><td><code>cellnex-2024</code></td><td>p. 186</td><td>ok</td></tr>
+            <tr id="row-cx-03"><td><code>cx-03</code></td><td><code>414708.87</code></td><td>tCO2e</td><td><code>cellnex-2024</code></td><td>p. 186</td><td>ok</td></tr>
+            <tr id="row-cx-04"><td><code>cx-04</code></td><td><code>297577.28</code></td><td>tCO2e</td><td><code>cellnex-2024</code></td><td>p. 186</td><td>ok</td></tr>
+            <tr id="row-cx-05"><td><code>cx-05</code></td><td><code>331703</code></td><td>tCO2e</td><td><code>cellnex-2025</code></td><td>p. 101</td><td>ok</td></tr>
+            <tr id="row-cx-06"><td><code>cx-06</code></td><td><code>803745</code></td><td>tCO2e</td><td><code>cellnex-2025</code></td><td>p. 101</td><td>ok</td></tr>
+            <tr id="row-cx-07"><td><code>cx-07</code></td><td><code>824286</code></td><td>tCO2e</td><td><code>cellnex-2025</code></td><td>p. 101</td><td>ok</td></tr>
+            <tr id="row-cx-08"><td><code>cx-08</code></td><td><code>288926</code></td><td>tCO2e</td><td><code>cellnex-2025</code></td><td>p. 101</td><td>ok</td></tr>
+            <tr id="row-eq-01"><td><code>eq-01</code></td><td><code>2536000</code></td><td>tCO2e</td><td><code>equinix-2025</code></td><td>p. 3</td><td>ok</td></tr>
+            <tr id="row-eq-02"><td><code>eq-02</code></td><td><code>2482200</code></td><td>tCO2e</td><td><code>equinix-2025</code></td><td>p. 3</td><td>ok</td></tr>
+            <tr id="row-eq-03"><td><code>eq-03</code></td><td><code>2478700</code></td><td>tCO2e</td><td><code>equinix-2025</code></td><td>p. 3</td><td>ok</td></tr>
+            <tr id="row-eq-07"><td><code>eq-07</code></td><td><code>273970</code></td><td>tCO2e</td><td><code>equinix-2025</code></td><td>p. 3</td><td>ok</td></tr>
+            <tr id="row-eq-08"><td><code>eq-08</code></td><td><code>273263</code></td><td>tCO2e</td><td><code>equinix-2025</code></td><td>p. 3</td><td>ok</td></tr>
+            <tr id="row-eq-09"><td><code>eq-09</code></td><td><code>264179</code></td><td>tCO2e</td><td><code>equinix-2025</code></td><td>p. 3</td><td>ok</td></tr>
+            <tr id="row-eq-11"><td><code>eq-11</code></td><td><code>1715200</code></td><td>tCO2e</td><td><code>equinix-2025</code></td><td>p. 3</td><td>ok</td></tr>
+            <tr id="row-eq-12"><td><code>eq-12</code></td><td><code>1441900</code></td><td>tCO2e</td><td><code>equinix-2025</code></td><td>p. 3</td><td>ok</td></tr>
+            <tr id="row-eq-13"><td><code>eq-13</code></td><td><code>30161</code></td><td>tCO2e</td><td><code>equinix-report-2025</code></td><td>p. 14</td><td>ok</td></tr>
+            <tr id="row-eq-14"><td><code>eq-14</code></td><td><code>234018</code></td><td>tCO2e</td><td><code>equinix-report-2025</code></td><td>p. 14</td><td>ok</td></tr>
+            <tr id="row-eq-15"><td><code>eq-15</code></td><td><code>1623917</code></td><td>tCO2e</td><td><code>equinix-report-2025</code></td><td>p. 14</td><td>ok</td></tr>
+            <tr id="row-eq-16"><td><code>eq-16</code></td><td><code>1888096</code></td><td>tCO2e</td><td><code>equinix-report-2025</code></td><td>p. 14</td><td>ok</td></tr>
+            <tr id="row-eq-18"><td><code>eq-18</code></td><td><code>100</code></td><td>tCO2e</td><td><code>equinix-2025</code></td><td>p. 3</td><td>mismatch</td></tr>
+            <tr id="row-c3-01"><td><code>c3-01</code></td><td><code>0.03682</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>DESNZ 2026 conversion factors, worksheet &#x27;WTT- UK electricity&#x27;, cell E19</td><td>ok</td></tr>
+            <tr id="row-c3-02"><td><code>c3-02</code></td><td><code>0.01299</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>DESNZ 2026 conversion factors, worksheet &#x27;Transmission and distribution&#x27;, cell E22</td><td>ok</td></tr>
+            <tr id="row-c3-03"><td><code>c3-03</code></td><td><code>0.61101</code></td><td>kgCO2e per litre</td><td><code>desnz-2026</code></td><td>DESNZ 2026 conversion factors, worksheet &#x27;WTT- fuels&#x27;, cell D71</td><td>ok</td></tr>
+            <tr id="row-vr-01"><td><code>vr-01</code></td><td><code>0.13096</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>DESNZ 2026 conversion factors, worksheet &#x27;UK electricity&#x27;, cell E25</td><td>ok</td></tr>
+            <tr id="row-vr-02"><td><code>vr-02</code></td><td><code>0.14396</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026-methodology</code></td><td>p. 35</td><td>ok</td></tr>
+            <tr id="row-vr-03"><td><code>vr-03</code></td><td><code>0.01299</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>DESNZ 2026 conversion factors, worksheet &#x27;Transmission and distribution&#x27;, cell E22</td><td>ok</td></tr>
+            <tr id="row-vr-04"><td><code>vr-04</code></td><td><code>0.18231</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>DESNZ 2026 conversion factors, worksheet &#x27;Fuels&#x27;, cell D42</td><td>ok</td></tr>
+            <tr id="row-vr-05"><td><code>vr-05</code></td><td><code>2.58354</code></td><td>kgCO2e per litre</td><td><code>desnz-2026</code></td><td>DESNZ 2026 conversion factors, worksheet &#x27;Fuels&#x27;, cell D72</td><td>ok</td></tr>
+            <tr id="row-vr-06"><td><code>vr-06</code></td><td><code>2.075</code></td><td>kgCO2e per litre</td><td><code>desnz-2026</code></td><td>DESNZ 2026 conversion factors, worksheet &#x27;Fuels&#x27;, cell D96</td><td>ok</td></tr>
+            <tr id="row-vr-07"><td><code>vr-07</code></td><td><code>0.17265</code></td><td>kgCO2e per vehicle-kilometre</td><td><code>desnz-2026</code></td><td>DESNZ 2026 conversion factors, worksheet &#x27;Passenger vehicles&#x27;, cell D54</td><td>ok</td></tr>
+            <tr id="row-vr-08"><td><code>vr-08</code></td><td><code>0.17265</code></td><td>kgCO2e per vehicle-kilometre</td><td><code>desnz-2026</code></td><td>DESNZ 2026 conversion factors, worksheet &#x27;Passenger vehicles&#x27;, cell D54</td><td>ok</td></tr>
+            <tr id="row-vr-10"><td><code>vr-10</code></td><td><code>0.03682</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>DESNZ 2026 conversion factors, worksheet &#x27;WTT- UK electricity&#x27;, cell E19</td><td>ok</td></tr>
+            <tr id="row-vr-11"><td><code>vr-11</code></td><td><code>0.61101</code></td><td>kgCO2e per litre</td><td><code>desnz-2026</code></td><td>DESNZ 2026 conversion factors, worksheet &#x27;WTT- fuels&#x27;, cell D71</td><td>ok</td></tr>
+            <tr id="row-vr-12"><td><code>vr-12</code></td><td><code>290</code></td><td>TWh</td><td><code>gsma-mnz-2025</code></td><td>p. 6</td><td>ok</td></tr>
+            <tr id="row-vr-13"><td><code>vr-13</code></td><td><code>300</code></td><td>TWh</td><td><code>gsma-mnz-2026</code></td><td>p. 5</td><td>ok</td></tr>
+            <tr id="row-vr-14"><td><code>vr-14</code></td><td><code>54</code></td><td>TWh</td><td><code>gsma-mnz-2025</code></td><td>p. 33</td><td>ok</td></tr>
+            <tr id="row-vr-15"><td><code>vr-15</code></td><td><code>415</code></td><td>TWh</td><td><code>iea-energy-ai</code></td><td>p. 63</td><td>ok</td></tr>
+            <tr id="row-vr-16"><td><code>vr-16</code></td><td><code>945</code></td><td>TWh</td><td><code>iea-energy-ai</code></td><td>p. 63</td><td>ok</td></tr>
+            <tr id="row-vr-17"><td><code>vr-17</code></td><td><code>485</code></td><td>TWh</td><td><code>iea-key-ai-2026</code></td><td>p. 10</td><td>not verifiable</td></tr>
+            <tr id="row-vr-18"><td><code>vr-18</code></td><td><code>273970</code></td><td>tCO2e</td><td><code>equinix-2025</code></td><td>p. 3</td><td>ok</td></tr>
+            <tr id="row-vr-19"><td><code>vr-19</code></td><td><code>273263</code></td><td>tCO2e</td><td><code>equinix-2025</code></td><td>p. 3</td><td>ok</td></tr>
+            <tr id="row-vr-20"><td><code>vr-20</code></td><td><code>264179</code></td><td>tCO2e</td><td><code>equinix-2025</code></td><td>p. 3</td><td>ok</td></tr>
+            <tr id="row-vr-21"><td><code>vr-21</code></td><td><code>2087363</code></td><td>tCO2e</td><td><code>bt-cdp-climate-response-2025</code></td><td>BT Group 2025 CDP Corporate Questionnaire, PDF page 158 (Category 1) and PDF page 159 (Category 2), question 7.8.2</td><td>not verifiable</td></tr>
+            <tr id="row-vr-22"><td><code>vr-22</code></td><td><code>77.2</code></td><td>kgCO2e</td><td><code>cordella-2021</code></td><td>p. 8</td><td>not verifiable</td></tr>
+            <tr id="row-vr-23"><td><code>vr-23</code></td><td><code>0.13</code></td><td>kWh</td><td><code>gsmai-going-green-4e-2025</code></td><td>cited: gsmai-going-green-4e-2025; the file was not read (official page requires a free account); second pass 2026-12-10: official asset HTTP 403, archived catalogue copy has no PDF, catalogue locked; see reason</td><td>not verifiable</td></tr>
+            <tr id="row-vr-47"><td><code>vr-47</code></td><td><code>0.17265</code></td><td>kgCO2e per km</td><td><code>desnz-2026</code></td><td>DESNZ 2026 conversion factors, worksheet &#x27;Passenger vehicles&#x27;, cell D54</td><td>ok</td></tr>
+            <tr id="row-vr-48"><td><code>vr-48</code></td><td><code>520.58</code></td><td>kgCO2e per tonne</td><td><code>desnz-2026</code></td><td>DESNZ 2026 conversion factors, worksheet &#x27;Waste disposal&#x27;, cell I52</td><td>ok</td></tr>
+            <tr id="row-vr-49"><td><code>vr-49</code></td><td><code>9.00687</code></td><td>kgCO2e per tonne</td><td><code>desnz-2026</code></td><td>DESNZ 2026 conversion factors, worksheet &#x27;Waste disposal&#x27;, cell I59</td><td>ok</td></tr>
+            <tr id="row-vr-50"><td><code>vr-50</code></td><td><code>0.07835</code></td><td>kgCO2e per tonne-kilometre</td><td><code>desnz-2026</code></td><td>DESNZ 2026 conversion factors, worksheet &#x27;Freighting goods&#x27;, cell D57</td><td>ok</td></tr>
+            <tr id="row-vr-51"><td><code>vr-51</code></td><td><code>0.15282</code></td><td>kgCO2e per passenger-kilometre</td><td><code>desnz-2026</code></td><td>DESNZ 2026 conversion factors, worksheet &#x27;Business travel- air&#x27;, cell E27</td><td>ok</td></tr>
+            <tr id="row-vr-09"><td><code>vr-09</code></td><td><code>0.16591</code></td><td>kgCO2e per vehicle-kilometre</td><td><code>desnz-2026</code></td><td>web</td><td>mismatch</td></tr>
+            <tr id="row-c11-10"><td><code>c11-10</code></td><td><code>77.2</code></td><td>kgCO2e</td><td><code>cordella-2021</code></td><td>p. 8</td><td>not verifiable</td></tr>
+            <tr id="row-c12-01"><td><code>c12-01</code></td><td><code>300</code></td><td>TWh</td><td><code>gsma-mnz-2026</code></td><td>p. 5</td><td>ok</td></tr>
+            <tr id="row-c12-05"><td><code>c12-05</code></td><td><code>0.13</code></td><td>kWh</td><td><code>gsmai-going-green-4e-2025</code></td><td>cited: gsmai-going-green-4e-2025; the file was not read (official page requires a free account); second pass 2026-12-10: official asset HTTP 403, archived catalogue copy has no PDF, catalogue locked; see reason; same quantity not found in any other held GSMA document (2026-12-10 search, see reason)</td><td>not verifiable</td></tr>
+            <tr id="row-bib-01"><td><code>bib-01</code></td><td><code>0.13</code></td><td>kWh</td><td><code>gsmai-going-green-4e-2025</code></td><td>cited: gsmai-going-green-4e-2025; the file was not read (official page requires a free account); second pass 2026-12-10: official asset HTTP 403, archived catalogue copy has no PDF, catalogue locked; see reason</td><td>not verifiable</td></tr>
+            <tr id="row-bib-02"><td><code>bib-02</code></td><td><code>100</code></td><td>tCO2e</td><td><code>equinix-2025</code></td><td>p. 3</td><td>mismatch</td></tr>
+            <tr id="row-s3-01"><td><code>s3-01</code></td><td><code>1097573</code></td><td>tCO2e</td><td><code>telenor-2025</code></td><td>p. 94</td><td>ok</td></tr>
+            <tr id="row-s3-02"><td><code>s3-02</code></td><td><code>579277</code></td><td>tCO2e</td><td><code>telia-ar-2025</code></td><td>p. 86</td><td>ok</td></tr>
+            <tr id="row-s3-03"><td><code>s3-03</code></td><td><code>240827</code></td><td>tCO2e</td><td><code>tele2-2025</code></td><td>p. 74</td><td>ok</td></tr>
+            <tr id="row-s3-04"><td><code>s3-04</code></td><td><code>5392175</code></td><td>tCO2e</td><td><code>kddi-2025</code></td><td>p. 86</td><td>ok</td></tr>
+            <tr id="row-s3-05"><td><code>s3-05</code></td><td><code>1706690.1409</code></td><td>tCO2e</td><td><code>chunghwa-2025</code></td><td>p. 30</td><td>ok</td></tr>
+            <tr id="row-s3-06"><td><code>s3-06</code></td><td><code>9.00687</code></td><td>kgCO2e per tonne</td><td><code>desnz-2026</code></td><td>Workbook &#x27;Waste disposal&#x27;, row 59, WEEE - mixed, column I (Landfill)</td><td>ok</td></tr>
+            <tr id="row-s3-07"><td><code>s3-07</code></td><td><code>9.00687</code></td><td>kgCO2e per tonne</td><td><code>desnz-2026</code></td><td>Workbook &#x27;Waste disposal&#x27;, row 59, WEEE - mixed, column I (Landfill)</td><td>ok</td></tr>
+            <tr id="row-s3-08"><td><code>s3-08</code></td><td><code>9.00687</code></td><td>kgCO2e per tonne</td><td><code>desnz-2026</code></td><td>Workbook &#x27;Waste disposal&#x27;, row 59, WEEE - mixed, column I (Landfill)</td><td>ok</td></tr>
+            <tr id="row-s3-09"><td><code>s3-09</code></td><td><code>0.13096</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>p. 25</td><td>ok</td></tr>
+            <tr id="row-s3-10"><td><code>s3-10</code></td><td><code>0.13096</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>p. 25</td><td>ok</td></tr>
+            <tr id="row-s3-11"><td><code>s3-11</code></td><td><code>520.58</code></td><td>kgCO2e per tonne</td><td><code>desnz-2026</code></td><td>Workbook &#x27;Waste disposal&#x27;, row 52, Commercial and industrial waste, column I (Landfill)</td><td>ok</td></tr>
+            <tr id="row-s3-12"><td><code>s3-12</code></td><td><code>520.58</code></td><td>kgCO2e per tonne</td><td><code>desnz-2026</code></td><td>Workbook &#x27;Waste disposal&#x27;, row 52, Commercial and industrial waste, column I (Landfill)</td><td>ok</td></tr>
+            <tr id="row-s3-13"><td><code>s3-13</code></td><td><code>0.13096</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>p. 25</td><td>ok</td></tr>
+            <tr id="row-s3-14"><td><code>s3-14</code></td><td><code>0.13096</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>p. 25</td><td>ok</td></tr>
+            <tr id="row-s3-15"><td><code>s3-15</code></td><td><code>0.13096</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>p. 25</td><td>ok</td></tr>
+            <tr id="row-s3-16"><td><code>s3-16</code></td><td><code>0.13096</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>p. 25</td><td>ok</td></tr>
+            <tr id="row-s3-17"><td><code>s3-17</code></td><td><code>0.13096</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>p. 25</td><td>ok</td></tr>
+            <tr id="row-s3-18"><td><code>s3-18</code></td><td><code>0.13096</code></td><td>kgCO2e per kWh</td><td><code>desnz-2026</code></td><td>p. 25</td><td>ok</td></tr>
+            <tr id="row-s3-19"><td><code>s3-19</code></td><td><code>0.07835</code></td><td>kgCO2e per tonne-kilometre</td><td><code>desnz-2026</code></td><td>Workbook &#x27;Freighting goods&#x27;, row 57, Articulated (&gt;33t), column D</td><td>ok</td></tr>
+            <tr id="row-s3-20"><td><code>s3-20</code></td><td><code>0.17265</code></td><td>kgCO2e per vehicle-kilometre</td><td><code>desnz-2026</code></td><td>p. 54</td><td>ok</td></tr>
+            <tr id="row-s3-21"><td><code>s3-21</code></td><td><code>0.17265</code></td><td>kgCO2e per vehicle-kilometre</td><td><code>desnz-2026</code></td><td>p. 54</td><td>ok</td></tr>
+            <tr id="row-s3-22"><td><code>s3-22</code></td><td><code>0.17265</code></td><td>kgCO2e per vehicle-kilometre</td><td><code>desnz-2026</code></td><td>p. 54</td><td>ok</td></tr>
+            <tr id="row-s3-23"><td><code>s3-23</code></td><td><code>0.15282</code></td><td>kgCO2e per passenger-kilometre</td><td><code>desnz-2026</code></td><td>Workbook &#x27;Business travel- air&#x27;, row 27, Long-haul, Average passenger, column E (with radiative forcing)</td><td>ok</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <p>Version 0.6 · 11 December 2026 · <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/LICENSE">All rights reserved</a>.</p>
+      <p><a href="verification.html">Verification register</a> · <a href="numbers.html">Number checks</a> · <a href="method.html">Method</a></p>
+    </footer>
+  </main>
+</body>
+</html>
