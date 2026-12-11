@@ -1,8 +1,9 @@
 """Guard the route from a published number to its verification-summary row.
 
 The eight pages that carry the 75 published numbers must put a superscript
-link beside every published value. The link must name an existing stable
-anchor in ``docs/numbers/verification-summary.md``. The same pages must keep
+link beside every published value. The link must stay on the site: a relative
+path to ``docs/rows.html`` with a fragment that names an existing stable
+anchor of ``docs/numbers/verification-summary.md``. The same pages must keep
 the table form the reader needs: a header, scoped header cells, no nested or
 unclosed table, and the published value inside a table cell.
 
@@ -19,10 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SUMMARY = ROOT / "docs" / "numbers" / "verification-summary.md"
-SUMMARY_URL = (
-    "https://github.com/avvohacker/telecom-scope3-transition/blob/main/"
-    "docs/numbers/verification-summary.md"
-)
+ROWS = ROOT / "docs" / "rows.html"
 
 ANCHOR_RE = re.compile(
     r'<a id="row-([^"]+)" data-published="(true|false)"></a>'
@@ -85,23 +83,30 @@ def link_problems(page_texts, anchors, required_anchors=None, require_all=True):
                 )
                 continue
             href = links[0]
-            if not href.startswith(SUMMARY_URL + "#"):
+            target, _, fragment = href.partition("#")
+            # The href must resolve, from the page's own directory, to the row
+            # table of the site, so a click cannot take the reader off the site.
+            if not target or (page_path.parent / target).resolve() != ROWS.resolve():
                 problems.append(
-                    "%s: row %s links to %r, not to the summary"
+                    "%s: row %s links to %r, not to the on-site row table"
                     % (page_path.name, row_id, href)
                 )
                 continue
-            fragment = href.split("#", 1)[1]
-            target = fragment[len("user-content-"):] if fragment.startswith("user-content-") else fragment
-            if target not in anchors:
+            if not fragment:
+                problems.append(
+                    "%s: row %s links to %r with no fragment"
+                    % (page_path.name, row_id, href)
+                )
+                continue
+            if fragment not in anchors:
                 problems.append(
                     "%s: row %s links to unknown anchor %r"
                     % (page_path.name, row_id, fragment)
                 )
-            elif target != anchor:
+            elif fragment != anchor:
                 problems.append(
                     "%s: row %s links to %r, not %r"
-                    % (page_path.name, row_id, target, anchor)
+                    % (page_path.name, row_id, fragment, anchor)
                 )
             seen.add(anchor)
     if require_all:
@@ -194,13 +199,29 @@ class PublishedSummaryLinksTest(unittest.TestCase):
         page_path = next(path for path in self.pages
                          if LINK_RE.search(self.texts[path]))
         broken = self.texts[page_path].replace(
-            "#user-content-row-", "#user-content-row-does-not-exist-", 1
+            "rows.html#row-", "rows.html#row-does-not-exist-", 1
         )
         problems = link_problems({page_path: broken}, self.anchors,
                                   self.published, require_all=False)
         self.assertTrue(
             any("unknown anchor" in problem for problem in problems),
             "a link to a row not in the summary must fail: %r" % problems,
+        )
+
+    def test_a_link_to_the_github_summary_is_rejected(self):
+        page_path = next(path for path in self.pages
+                         if LINK_RE.search(self.texts[path]))
+        broken = self.texts[page_path].replace(
+            'href="rows.html#row-',
+            'href="https://github.com/avvohacker/telecom-scope3-transition/'
+            'blob/main/docs/numbers/verification-summary.md#user-content-row-',
+            1,
+        )
+        problems = link_problems({page_path: broken}, self.anchors,
+                                  self.published, require_all=False)
+        self.assertTrue(
+            any("not to the on-site row table" in problem for problem in problems),
+            "an absolute link to the GitHub summary must fail: %r" % problems,
         )
 
     def test_the_eight_published_pages_keep_the_table_form(self):

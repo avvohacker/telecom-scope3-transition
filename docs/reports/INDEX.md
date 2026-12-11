@@ -86,7 +86,9 @@ changes no value says so.
    served-page check on 2026-12-11 finds 163 row ids, 75 of 75 anchors holding,
    0 missing and 0 on the wrong row (see the same report). The number pages
    still link to the GitHub summary, so a click on a number page still leaves
-   the site.
+   the site. Decided 2026-12-11: the 75 links now stay on the site, the
+generator writing `rows.html#row-<id>`, and a browser click on each one lands
+on the row with that id, 75 of 75.
 9. **The 12 unreachable or no-file sources keep their status; the retry is
    recorded.** The audit in [source-retry.md](source-retry.md) tried all 12
    again on 2026-12-11 with one method: 0 served a valid PDF from the

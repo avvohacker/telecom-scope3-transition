@@ -146,12 +146,39 @@ Each anchor was also checked against its card: the row id cell equals the
 anchor id, the printed value equals the register value, and the source card,
 unit and location equal the ledger row. All 75 agree.
 
-One fact is recorded here, not corrected: the served number pages still
-link to `docs/numbers/verification-summary.md` on GitHub with a
-`#user-content-row-<id>` fragment. They do not link to `rows.html#row-<id>`.
-So the anchors stand and answer on `rows.html`, but a reader who clicks a
-superscript on a number page still leaves the site. The page is reachable
-from [verification.html](../verification.html).
+One fact was recorded at the time of that pass, not corrected: the served
+number pages still linked to `docs/numbers/verification-summary.md` on GitHub
+with a `#user-content-row-<id>` fragment. The anchors stood and answered on
+`rows.html`, but a reader who clicked a superscript on a number page left the
+site. That gap is closed in the next section.
+
+### Retargeted to the on-site row anchors, 2026-12-11
+
+The 75 superscript links now stay on the site. The target is
+`rows.html#row-<id>`. The number pages sit in `docs/`, beside
+`docs/rows.html`, so the relative path a browser resolves from a number page
+is `rows.html`: one step, no `../`. The generator computes it from the page's
+own directory (`os.path.relpath` between `docs/rows.html` and the directory
+of the page being written), so a rebuild writes the same target, and a page
+moved to a subdirectory would still reach the table. The link text (`note`)
+and the title are unchanged. `tools/check_numbers.py` emits the link, and
+`tests/test_published_summary_links.py` fails when a link leaves the site or
+names an anchor the summary does not hold.
+
+**75 links changed**, on 8 pages: `numbers-company-cards.html` 52,
+`numbers-verification.html` 9, `numbers-recipes.html` 8,
+`numbers-data-centres.html` 2, `numbers.html` 1, `numbers-bib.html` 1,
+`numbers-net12.html` 1, `numbers-renewables.html` 1. All 75 now read
+`href="rows.html#row-<id>"`. No link to
+`docs/numbers/verification-summary.md` with a `#user-content-row-<id>`
+fragment remains in `docs/*.html`.
+
+The site was built locally (`docs/` served over HTTP) and every superscript
+link was clicked in a browser (Chromium 160, headless) from its number page:
+**75 of 75 landed on `/rows.html`**, each time on a `tr` whose `id` is the
+fragment, each time with the row in the viewport. 0 left the site, 0 landed on
+a row of another id, 0 fragments failed. The row-level record is
+[row-anchors.json](row-anchors.json), key `served.retarget`.
 
 ### Every one of the 75 anchors, as served
 

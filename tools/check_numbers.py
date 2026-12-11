@@ -63,8 +63,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_LEDGER = os.path.join("docs", "numbers", "emission-factors.json")
 DEFAULT_PAGE = os.path.join("docs", "numbers.html")
 SUMMARY_REL = "docs/numbers/verification-summary.md"
-SUMMARY_URL = ("https://github.com/avvohacker/telecom-scope3-transition/blob/main/"
-               + SUMMARY_REL)
+# The site page that carries the row anchors. A number page links to it by the
+# relative path computed in `main`, so a rebuild keeps the reader on the site.
+ROWS_REL = "docs/rows.html"
 SUMMARY_ANCHOR_RE = re.compile(
     r'<a id="row-([^"]+)" data-published="true"></a>')
 
@@ -734,7 +735,7 @@ def summarise(ledger):
     return counts, kinds, cells, pages
 
 
-def render(ledger, summary_ids=()):
+def render(ledger, summary_ids=(), rows_href="rows.html"):
     counts, kinds, cells, pages = summarise(ledger)
     rows = ledger["rows"]
     total = len(rows)
@@ -773,9 +774,9 @@ def render(ledger, summary_ids=()):
         if row.get("id") in summary_ids:
             linked = True
             summary_link = (
-                '<sup class="summary-link"><a href="%s#user-content-row-%s"'
+                '<sup class="summary-link"><a href="%s#row-%s"'
                 ' title="Summary note for row %s: card, page and evidence type">note</a></sup>'
-                % (e(SUMMARY_URL), e(row["id"]), e(row["id"])))
+                % (e(rows_href), e(row["id"]), e(row["id"])))
         table.append(
             "        <tr data-verdict=\"%s\" data-ledger-row=\"%s\">\n"
             "          <td class=\"value-cell\"><code>%s</code>%s</td>\n"
@@ -932,9 +933,9 @@ def render(ledger, summary_ids=()):
             "      </div>\n    </section>\n\n    <section>\n      <h2>What does not match",
             "      </div>\n"
             "      <p class=\"small\">A superscript <strong>note</strong> on a published number "
-            "opens its row in the <a href=\"%s\">verification summary</a>, with the card, "
+            "opens its row in the <a href=\"%s\">row table</a> on this site, with the card, "
             "page and evidence type.</p>\n"
-            "    </section>\n\n    <section>\n      <h2>What does not match" % e(SUMMARY_URL),
+            "    </section>\n\n    <section>\n      <h2>What does not match" % e(rows_href),
             1)
     return page
 
@@ -1943,7 +1944,9 @@ def main(argv=None):
         print("FAIL: %d problem(s) in %s" % (len(problems), args.ledger), file=sys.stderr)
         return 1
 
-    rendered = render(ledger, verification_summary_ids())
+    rows_href = os.path.relpath(os.path.join(args.root, ROWS_REL),
+                                os.path.dirname(page_path)).replace(os.sep, "/")
+    rendered = render(ledger, verification_summary_ids(), rows_href)
     counts, _, cells, pages = summarise(ledger)
     summary = ("%d rows: %d matches, %d differs, %d not verifiable; %d worksheet cells named"
                % (len(ledger["rows"]), counts.get("matches", 0), counts.get("differs", 0),

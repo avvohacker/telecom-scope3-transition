@@ -1689,6 +1689,477 @@
     "link_target_status": "200",
     "verdict": "holds"
    }
-  ]
+  ],
+  "retarget": {
+   "checked_on": "2026-12-11",
+   "target_form": "rows.html#row-<id>",
+   "relative_path_from": "docs/<page>.html",
+   "relative_path_to": "docs/rows.html",
+   "links_changed": 75,
+   "pages": 8,
+   "old_fragment_form": "#user-content-row-<id>",
+   "old_fragments_left": 0,
+   "browser": {
+    "engine": "Chromium 160 (headless), Playwright",
+    "served_from": "docs/ served over HTTP on 127.0.0.1:3001",
+    "clicked": 75,
+    "landed_on_tr": 75,
+    "off_site": 0,
+    "wrong_row": 0,
+    "missing": 0
+   },
+   "links": [
+    {
+     "page": "numbers-bib.html",
+     "href": "rows.html#row-bib-02",
+     "anchor": "row-bib-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-dt-01",
+     "anchor": "row-dt-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-dt-02",
+     "anchor": "row-dt-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-dt-03",
+     "anchor": "row-dt-03",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-dt-04",
+     "anchor": "row-dt-04",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-dt-05",
+     "anchor": "row-dt-05",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-vod-01",
+     "anchor": "row-vod-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tef-01",
+     "anchor": "row-tef-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tef-02",
+     "anchor": "row-tef-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tef-03",
+     "anchor": "row-tef-03",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tef-04",
+     "anchor": "row-tef-04",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tef-05",
+     "anchor": "row-tef-05",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tef-06",
+     "anchor": "row-tef-06",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-ora-01",
+     "anchor": "row-ora-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-ora-02",
+     "anchor": "row-ora-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-ora-03",
+     "anchor": "row-ora-03",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tim-01",
+     "anchor": "row-tim-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tim-02",
+     "anchor": "row-tim-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tim-03",
+     "anchor": "row-tim-03",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tim-04",
+     "anchor": "row-tim-04",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tim-05",
+     "anchor": "row-tim-05",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tim-06",
+     "anchor": "row-tim-06",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tim-07",
+     "anchor": "row-tim-07",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-tim-08",
+     "anchor": "row-tim-08",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-att-04",
+     "anchor": "row-att-04",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-vz-01",
+     "anchor": "row-vz-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-vz-02",
+     "anchor": "row-vz-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-vz-03",
+     "anchor": "row-vz-03",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-vz-04",
+     "anchor": "row-vz-04",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-vz-05",
+     "anchor": "row-vz-05",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-vz-06",
+     "anchor": "row-vz-06",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-vz-07",
+     "anchor": "row-vz-07",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-cx-01",
+     "anchor": "row-cx-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-cx-02",
+     "anchor": "row-cx-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-cx-03",
+     "anchor": "row-cx-03",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-cx-04",
+     "anchor": "row-cx-04",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-cx-05",
+     "anchor": "row-cx-05",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-cx-06",
+     "anchor": "row-cx-06",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-cx-07",
+     "anchor": "row-cx-07",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-cx-08",
+     "anchor": "row-cx-08",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-01",
+     "anchor": "row-eq-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-02",
+     "anchor": "row-eq-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-03",
+     "anchor": "row-eq-03",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-07",
+     "anchor": "row-eq-07",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-08",
+     "anchor": "row-eq-08",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-09",
+     "anchor": "row-eq-09",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-11",
+     "anchor": "row-eq-11",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-12",
+     "anchor": "row-eq-12",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-13",
+     "anchor": "row-eq-13",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-14",
+     "anchor": "row-eq-14",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-15",
+     "anchor": "row-eq-15",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-16",
+     "anchor": "row-eq-16",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-company-cards.html",
+     "href": "rows.html#row-eq-18",
+     "anchor": "row-eq-18",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-data-centres.html",
+     "href": "rows.html#row-dc-01",
+     "anchor": "row-dc-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-data-centres.html",
+     "href": "rows.html#row-dc-02",
+     "anchor": "row-dc-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-net12.html",
+     "href": "rows.html#row-c12-01",
+     "anchor": "row-c12-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-recipes.html",
+     "href": "rows.html#row-cr-58",
+     "anchor": "row-cr-58",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-recipes.html",
+     "href": "rows.html#row-cr-59",
+     "anchor": "row-cr-59",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-recipes.html",
+     "href": "rows.html#row-cr-60",
+     "anchor": "row-cr-60",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-recipes.html",
+     "href": "rows.html#row-cr-61",
+     "anchor": "row-cr-61",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-recipes.html",
+     "href": "rows.html#row-cr-62",
+     "anchor": "row-cr-62",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-recipes.html",
+     "href": "rows.html#row-cr-63",
+     "anchor": "row-cr-63",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-recipes.html",
+     "href": "rows.html#row-cr-64",
+     "anchor": "row-cr-64",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-recipes.html",
+     "href": "rows.html#row-cr-82",
+     "anchor": "row-cr-82",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-renewables.html",
+     "href": "rows.html#row-rn-01",
+     "anchor": "row-rn-01",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-verification.html",
+     "href": "rows.html#row-vr-02",
+     "anchor": "row-vr-02",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-verification.html",
+     "href": "rows.html#row-vr-12",
+     "anchor": "row-vr-12",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-verification.html",
+     "href": "rows.html#row-vr-13",
+     "anchor": "row-vr-13",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-verification.html",
+     "href": "rows.html#row-vr-14",
+     "anchor": "row-vr-14",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-verification.html",
+     "href": "rows.html#row-vr-15",
+     "anchor": "row-vr-15",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-verification.html",
+     "href": "rows.html#row-vr-16",
+     "anchor": "row-vr-16",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-verification.html",
+     "href": "rows.html#row-vr-18",
+     "anchor": "row-vr-18",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-verification.html",
+     "href": "rows.html#row-vr-19",
+     "anchor": "row-vr-19",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers-verification.html",
+     "href": "rows.html#row-vr-20",
+     "anchor": "row-vr-20",
+     "landed_on_tr": true
+    },
+    {
+     "page": "numbers.html",
+     "href": "rows.html#row-ef-03",
+     "anchor": "row-ef-03",
+     "landed_on_tr": true
+    }
+   ]
+  }
  }
 }
