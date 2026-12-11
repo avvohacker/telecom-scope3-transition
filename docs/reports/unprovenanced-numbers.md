@@ -38,3 +38,48 @@ Outcome summary: 22 anchored in the source text, 2 searched and not found (`0.00
 | 4.991 mtco2e | corpus/reference/company-data-cards.md:48; corpus/reference/company-data-cards.md:66 | TMOBILE-2025, p. 3 | \| T-Mobile US \| 2025 \| 4.991 MtCO2e \| 0.094 MtCO2e (market) \| 98.1% \| [TMOBILE-2025, p. 3] \| | Found: TMOBILE-2025, p. 3, Total Scope 3 emissions (sum of categories) 4,991,221 tCO2e (2025) = 4.991 MtCO2e. 5 pages checked. |
 | 8.507 mtco2e | corpus/reference/company-data-cards.md:40; corpus/reference/company-data-cards.md:58 | DT-AR-2025, p. 133 | \| Deutsche Telekom \| 2025 \| 8.507 MtCO2e \| 0.240 MtCO2e (market) \| 97.3% \| [DT-AR-2025, p. 133] \| | Found: DT-AR-2025, p. 133, Scope 3 (total) 8,507,234 tCO2e (2025) = 8.507 MtCO2e. 382 pages checked. |
 | 8.54 mtco2e | corpus/reference/company-data-cards.md:224 | ATT-2025, KPI table | **Caveat.** Scope 3 fell from 11.005 MtCO2e in 2023 to 8.540 MtCO2e in 2024 and 7.832 MtCO2e in 2025, but 2024 was restated for a methodology adjustment, so the first step is not a pure reduction. The 2025 category lines sum to 7,831,938 tCO2e, one tonne above the reported total. [ATT-2... | Found: AT&T corporate-responsibility KPI table, Scope 3 GHG emissions 8,540,371 MT CO2e (2024 column) = 8.540 MtCO2e. 1 page checked. |
+
+## The published site, 2026-12-11
+
+Date: 2026-12-11. Second scope of this register: the numbers printed on the
+published pages under `docs/` that have no register row and no source in
+their block. The owner named six of them and called the set twelve: six
+"orphans in `site-numbers.json`" and six page figures. The six named figures
+are the six entries in [site-numbers.json](site-numbers.json) — the same six,
+not a further six — so this scope covers six numbers. The count before the
+pass was six orphans; it is now zero.
+
+No ledger status, verdict or value changed. No claim about an operator was
+added or widened. The two numbers that a document prints keep their place
+and now name the document and the page in the sentence; the four that no
+document prints lost the figure and keep their sentence.
+
+How a number is "registered" here: the page sentence carries the source key
+and the page (`[KEY, p. N]`), which is the form the site already uses for a
+prose number, and the bibliography entry carries the document. No ledger row
+was added: the ledgers of these chapters hold no row, and a new row would
+change the published row counts (75 of 155, 163 rows), which this pass must
+not touch. `check_site_numbers.py` now lists both numbers under "declared
+text", attributed to that document and page.
+
+| # | Number and page | Outcome | Source with page, or the searches and what they returned |
+|---|---|---|---|
+| 1 | 80% in `glossary.html` ("The RAN typically accounts for about 80% of network energy use") | rewritten without the figure | No source could be opened. Repository: `corpus/reference/glossary.md:79` and `docs/glossary.html` carry the sentence with `[ERICSSON-RAN, "Breaking the energy curve in RAN"]`; the card `sources/ericsson/ericsson-ran.md` declares 8 pages, 268,831 bytes, SHA-256 `151e0d77…`; there is no text extract and no held PDF for it. The card's PDF address `https://www.ericsson.com/49cbbd/assets/local/reports-papers/ericsson-technology-review/docs/2026/breaking-the-energy-curve-in-ran.pdf` answered HTTP 403 with 5,519 bytes of HTML on 2026-12-11; the article page answered HTTP 403 with 5,448 bytes; the Wayback index (CDX query for both addresses) returned no snapshot (`[]`). A web search for "Ericsson Breaking the energy curve RAN 80 percent network energy consumption" returned the 2026 article with a traffic-growth quote and no 80% sentence, and two other Ericsson pages that do print the claim: `/en/core-network/energy-efficiency` ("more than 80 percent of the energy consumed in mobile networks comes from radio access networks") and `/en/reports-and-papers/mobility-report/articles/improving-ran-energy-efficiency-with-ai` ("the RAN accounts for more than 80 percent of mobile network energy consumption"). Neither is the cited document, both answer 403 to a scripted client, and citing them would need a new source key, which this pass does not add. The sentence now reads: "The RAN accounts for most of a mobile network's energy use." with the same citation. |
+| 2 | 37% in `numbers-cat1.html` | registered (source named on the page; already cited by the chapter) | GSMA, *Mobile Net Zero 2026*, printed p. 33 (PDF p. 35), held as `.verify/sources/gsma-2026.pdf`. The page prints: "Four key Scope 3 categories – 1) Purchased goods and services; 2) Capital goods; 3) Fuel- and energy-related activities; and 11) Use of sold products – accounted for more than 70% of operators' overall Scope 3 emissions, with Category 1 accounting for 37% and Category 2 for 15%." `corpus/05-cat1-purchased-goods-services.md:23` already cites it as `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]`. The page sentence now adds "The chapter takes the share from [GSMA-MNZ-2026, p. 33]." |
+| 3 | 29.5 MtCO2e in `numbers-coverage.html` | registered (source named on the page; already cited by the chapter) | ADEME–Arcep, *Évaluation de l'impact environnemental du numérique en France*, 2025 update, p. 4, held as `.verify/sources/ademe-arcep-2025.pdf`. The page prints: "The carbon footprint generated by one year's consumption of digital goods and services in France in 2022 represents the equivalent of 4.4% of the national carbon footprint, or 29.5 Mt CO2eq, which is slightly less than the total emissions of the heavy goods vehicle sector." `corpus/00-telecom-value-chain.md:68` already cites it as `[ADEME-ARCEP, p. 4]`. The coverage note now adds `[ADEME-ARCEP, p. 4]`. |
+| 4 | 0.17 kgCO2e in `numbers-en21.html` | rewritten without the figure | No document prints it: it was an invented input of the teleworking example, which the chapter removed. Searches: `grep -n "0.17" corpus/21-*.md` returned no line; `docs/numbers/en21.json` holds 0 rows; the page lede says the worked example "was built entirely on invented figures and has been removed". The sentence now reads: "The teleworking example stated a car factor per kilometre with no fuel named, so the page records a method and not a fuel basis." |
+| 5 | 30% in `numbers-in11.html` | rewritten without the figure | No document prints it: it was the stake of the joint-venture worked example, which the chapter removed as illustrative. Searches: `grep -n "30%\|stake" corpus/11-*.md` returns the attribution table and the GSMA Category 15 share, no 30% stake; `docs/numbers/in11.json` holds 0 rows; the page lede says the example "was built on an invented figure and has been removed". The sentence now reads: "The joint-venture stake is carried in the formula, not in a row of its own." |
+| 6 | 1 MWh in `numbers-renewables.html` | rewritten without the figure | No document is cited for the certificate size: `corpus/13-renewables-self-generation.md:35` says "Tradable attribute representing one megawatt-hour" in the instruments table with no citation, and `docs/numbers/renewables.json` holds one row (`rn-01`, 54 TWh) and no certificate-size row. The sentence now reads: "The instruments table defines a certificate as one megawatt-hour; that is a definition, not a measurement." — the size stays as words, with no figure to defend. |
+
+After the pass, `python3 tools/check_site_numbers.py` reports 34 pages,
+1,599 numbers, register 639, declared text 795 (the two registered numbers
+moved here), shapes 165, orphans 0, structural 3,830.
+
+Files changed: `corpus/reference/glossary.md` (and, rebuilt,
+`docs/glossary.html`, `dist/corpus.md`, `docs/llms-full.txt`),
+`docs/numbers/cat1.json` (and `docs/numbers-cat1.html`),
+`tools/check_numbers.py` (the coverage note, and `docs/numbers-coverage.html`),
+`docs/numbers/en21.json`, `docs/numbers/in11.json`,
+`docs/numbers/renewables.json` (and their three pages), plus the rebuilt
+`docs/reports/site-numbers.md` and `.json`. The DESNZ factors, the AT&T KPI
+row and the three archived cards were not touched.

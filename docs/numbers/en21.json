@@ -11,7 +11,7 @@
     "heading": "No sourced number remains in the enablement chapter",
     "lede": "The teleworking worked example was built entirely on invented figures and has been removed. The chapter states the avoided-emissions method in named quantities; no sourced unit-bearing quantity remains.",
     "context": "against the arithmetic of the worked example, which the chapter labels illustrative",
-    "note": "No row here rests on a document: the chapter says the numbers are invented. The car factor is written as 0.17 kgCO2e per kilometre with no fuel named, so the row records the figure and not a fuel basis."
+    "note": "No row here rests on a document: the chapter says the numbers are invented. The teleworking example stated a car factor per kilometre with no fuel named, so the page records a method and not a fuel basis."
   },
   "rows": [],
   "no_sourced_quantities": true,

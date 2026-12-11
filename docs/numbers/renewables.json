@@ -11,7 +11,7 @@
     "heading": "Every sourced number of the renewables chapter",
     "lede": "One figure is read in a published report: the 54 TWh that operators bought from renewables in 2023. The worked example that used invented inputs has been removed from the chapter; the formulas remain as named inputs.",
     "context": "against page 33 of the GSMA Mobile Net Zero 2025 report, held by card <code>gsma-mnz-2025</code> with SHA-256 <code>4dc1fa012ed6169c029f1bd8056f1324a970f5a01c1c90a1024c9cb820bd766b</code>",
-    "note": "The worked example is labelled invented by the chapter itself, so its six inputs are recorded as invented and its five results as derived. The 1 MWh in the instruments table is a definition of a certificate, not a measurement."
+    "note": "The worked example is labelled invented by the chapter itself, so its six inputs are recorded as invented and its five results as derived. The instruments table defines a certificate as one megawatt-hour; that is a definition, not a measurement."
   },
   "rows": [
     {

@@ -960,7 +960,7 @@ def render(ledger, summary_ids=()):
 METHOD_DOCUMENTS = {
     "corpus/00-telecom-value-chain.md": (
         "Sector context",
-        "Industry and national shares only, including 29.5 MtCO2e for France; no company's 2025 emissions total."),
+        "Industry and national shares only, including 29.5 MtCO2e for France [ADEME-ARCEP, p. 4]; no company's 2025 emissions total."),
     "corpus/01-scopes-boundaries-consolidation.md": (
         "Method (boundaries)",
         "Definitions of Scopes 1 to 3 and consolidation approaches; no company figure."),

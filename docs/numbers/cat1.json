@@ -11,7 +11,7 @@
     "heading": "No sourced number remains in the Category 1 chapter",
     "lede": "The worked example was built entirely on invented figures and has been removed. The chapter states Category 1 in named quantities; no sourced unit-bearing quantity remains.",
     "context": "against the GSMA Mobile Net Zero 2026 report for the one share, and the arithmetic of the worked example for the rest",
-    "note": "The 37% Category 1 share is a percentage, not a unit-bearing quantity, so it has no row; the scanner counts only figures with a unit. Every invented input is labelled I in the chapter, and every result is derived from the rows named in its formula."
+    "note": "The 37% Category 1 share is a percentage, not a unit-bearing quantity, so it has no row; the scanner counts only figures with a unit. The chapter takes the share from [GSMA-MNZ-2026, p. 33]. Every invented input is labelled I in the chapter, and every result is derived from the rows named in its formula."
   },
   "rows": [],
   "no_sourced_quantities": true,

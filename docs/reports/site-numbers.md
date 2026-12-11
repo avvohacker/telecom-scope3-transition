@@ -14,11 +14,11 @@ Structural numbers are excluded from every list: years, page and section locator
 | List | Numbers |
 |---|---:|
 | in the register | 639 |
-| declared text | 793 |
+| declared text | 795 |
 | excluded by shape | 165 |
-| orphans | 6 |
-| structural, excluded | 3827 |
-| number tokens read | 1603 |
+| orphans | 0 |
+| structural, excluded | 3830 |
+| number tokens read | 1599 |
 
 Pages read: 34.
 
@@ -222,14 +222,7 @@ Every rule lives in `tools/check_site_numbers.py` (`shape_of`, `BUILD_SUMMARY`, 
 
 ## Orphans
 
-| Page | Number | Unit | Full sentence | Source that should cover it |
-|---|---:|---|---|---|
-| `glossary.html` | 80 |   | The RAN typically accounts for about 80% of network energy use. | nearest register row `c11-10` is 3.6% away; not the same value |
-| `numbers-cat1.html` | 37 |   | The 37% Category 1 share is a percentage, not a unit-bearing quantity, so it has no row; the scanner counts only figures with a unit. | no register row and no citation in the block |
-| `numbers-coverage.html` | 29.5 | MtCO2e | corpus/00-telecom-value-chain.md Sector context No Industry and national shares only, including 29.5 MtCO2e for France; no company's 2025 emissions total. | no register row and no citation in the block |
-| `numbers-en21.html` | 0.17 | kgCO2e | The car factor is written as 0.17 kgCO2e per kilometre with no fuel named, so the row records the figure and not a fuel basis. | no register row and no citation in the block |
-| `numbers-in11.html` | 30 |   | The 30% stake is carried in the formula, not in a row of its own. | no register row and no citation in the block |
-| `numbers-renewables.html` | 1 | MWh | The 1 MWh in the instruments table is a definition of a certificate, not a measurement. | no register row and no citation in the block |
+None.
 
 ## Per page
 
@@ -241,25 +234,25 @@ Every rule lives in `tools/check_site_numbers.py` (`shape_of`, `BUILD_SUMMARY`, 
 | `data.html` | 0 | 2 | 6 | 0 |
 | `estimates.html` | 20 | 93 | 25 | 0 |
 | `findings.html` | 11 | 64 | 0 | 0 |
-| `glossary.html` | 3 | 11 | 0 | 1 |
+| `glossary.html` | 3 | 11 | 0 | 0 |
 | `index.html` | 4 | 27 | 3 | 0 |
 | `method.html` | 0 | 5 | 1 | 0 |
 | `numbers-bib.html` | 19 | 16 | 2 | 0 |
-| `numbers-cat1.html` | 0 | 4 | 0 | 1 |
+| `numbers-cat1.html` | 0 | 5 | 0 | 0 |
 | `numbers-cat11.html` | 4 | 7 | 4 | 0 |
 | `numbers-cat2.html` | 0 | 0 | 4 | 0 |
 | `numbers-cat3.html` | 6 | 5 | 0 | 0 |
 | `numbers-company-cards.html` | 169 | 102 | 0 | 0 |
-| `numbers-coverage.html` | 5 | 5 | 49 | 1 |
+| `numbers-coverage.html` | 5 | 6 | 49 | 0 |
 | `numbers-data-centres.html` | 10 | 5 | 0 | 0 |
 | `numbers-dn09.html` | 0 | 0 | 4 | 0 |
 | `numbers-e1-1.html` | 0 | 0 | 4 | 0 |
-| `numbers-en21.html` | 0 | 0 | 4 | 1 |
+| `numbers-en21.html` | 0 | 0 | 4 | 0 |
 | `numbers-es22.html` | 0 | 0 | 4 | 0 |
-| `numbers-in11.html` | 0 | 0 | 4 | 1 |
+| `numbers-in11.html` | 0 | 0 | 4 | 0 |
 | `numbers-net12.html` | 21 | 45 | 0 | 0 |
 | `numbers-recipes.html` | 65 | 45 | 0 | 0 |
-| `numbers-renewables.html` | 3 | 4 | 0 | 1 |
+| `numbers-renewables.html` | 3 | 4 | 0 | 0 |
 | `numbers-scope3.html` | 83 | 49 | 5 | 0 |
 | `numbers-verification.html` | 88 | 41 | 0 | 0 |
 | `numbers.html` | 41 | 28 | 1 | 0 |
