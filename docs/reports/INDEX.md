@@ -104,11 +104,22 @@ changes no value says so.
    changed. The owner decides whether to record the page reads as evidence,
    whether to keep the derived totals as declared arithmetic, and whether to
    obtain the GSMA PDF.
+11. **The 66 cards without a direct value reading are inventoried, not read.**
+   [card-figure-inventory.md](card-figure-inventory.md) opens the held file of
+   each of the 66 of the 94 `ok` cards that carry no direct value reading: 63
+   are `has-figures`, 2 are `text-only` (`ckh-ghg`, `ifrs-s2`) and 1 is
+   `unreadable` (`jrc-2020`, the publisher rejects automated clients). Of the
+   63, 8 already have at least one figure cited with a page in a report or in a
+   ledger row, and 55 have none. No figure was read and no value changed. The
+   owner decides whether the 55 are the next reading queue and whether the 2
+   text cards are closed without a read.
 
 ## Reports
 
 | Report | Date | Question in one sentence | Outcome in numbers | Numbers from |
 |---|---|---|---|---|
+| [card-figure-inventory.md](card-figure-inventory.md) | 2026-12-11 | Which of the 66 cards without a direct value reading hold images or printed-value tables, and how many? | 63 `has-figures`, 2 `text-only`, 1 `unreadable`; of the 63, 8 have a cited figure and 55 have none; 66 files: 35 already held, 30 re-fetched with matching SHA-256, 1 unavailable | SHA-256 match against `docs/sources/verification.md`; per-page inventory with PyMuPDF; [card-figure-inventory.json](card-figure-inventory.json) |
+| [card-figure-inventory.json](card-figure-inventory.json) | 2026-12-11 | Which card has how many images and value tables? (data file) | 66 rows with measured pages, images, tables, figures, class and citation | Same run as the report above |
 | [not-verifiable-triage.md](not-verifiable-triage.md) | 2026-12-11 | What do the 28 `not-verifiable` rows mean: a tool limit, a missing number or an undecided case? | 21 `tool-limit` (figure printed; direct page read finds it), 4 `missing-in-source` (derived totals the source does not print; sums exact), 3 `unresolved` (GSMA report locked, no held copy of 0.13 kWh/GB) | Page-level reread of the held PDFs, page text and KPI table; [not-verifiable-triage.json](not-verifiable-triage.json) |
 | [source-retry.md](source-retry.md) | 2026-12-11 | Are the 9 `unreachable` and 3 `no-file` sources still unreachable today, and does any of them support a published number? | 12 retried: 0 valid PDFs from the registered URL (10 HTTP 403, 2 HTML), 3 archive copies 200 `%PDF` with matching SHA-256; 2 cited with a number, 1 published value (**77.2 kgCO2e**), 0 unverifiable today; 3 `no-file` are links to pages, not empty files | Live HTTP GET on 2026-12-11, 02:12-02:25 UTC; archive fallback; [retry-2026-12-11.json](../sources/retry-2026-12-11.json) |
 | [row-anchors.md](row-anchors.md) | 2026-12-11 | Do the `row-<id>` links on the published pages reach a row anchor on the served site, and does the row exist in the register? | 34 live pages, 143 ids, 0 `row-` ids; 75 row links, 0 internal; 0 resolve on the site, 75 resolve on GitHub; 75 publication gaps, 0 register errors; full list in [row-anchors.json](row-anchors.json) | Live site over HTTPS; GitHub-rendered `docs/numbers/verification-summary.md`; `docs/numbers/*.json` |
