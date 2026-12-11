@@ -82,11 +82,24 @@ changes no value says so.
    intent is an on-site anchor. No site page was changed. The owner decides
    whether to publish the summary as a site page with the anchors, or to keep
    the GitHub links and stop treating them as internal.
+9. **The 12 unreachable or no-file sources keep their status; the retry is
+   recorded.** The audit in [source-retry.md](source-retry.md) tried all 12
+   again on 2026-12-11 with one method: 0 served a valid PDF from the
+   registered URL, 10 answered HTTP 403 and 2 answered HTML. Three hold a
+   dated archive copy that answered 200 with a valid PDF today, and each
+   SHA-256 matches the card. Two of the 12 are cited with a number:
+   `cordella-2021` supports **77.2 kgCO2e** per smartphone, which stays
+   verifiable today through the archive; `iso-30134-2` supports the 12-month
+   PUE definition and has no public copy. The other 10 support no number and
+   are archive problems, not data problems. No status was changed. The owner
+   decides whether to record the archive reads as evidence and whether a 403
+   paywall or bot challenge should count as `unreachable`.
 
 ## Reports
 
 | Report | Date | Question in one sentence | Outcome in numbers | Numbers from |
 |---|---|---|---|---|
+| [source-retry.md](source-retry.md) | 2026-12-11 | Are the 9 `unreachable` and 3 `no-file` sources still unreachable today, and does any of them support a published number? | 12 retried: 0 valid PDFs from the registered URL (10 HTTP 403, 2 HTML), 3 archive copies 200 `%PDF` with matching SHA-256; 2 cited with a number, 1 published value (**77.2 kgCO2e**), 0 unverifiable today; 3 `no-file` are links to pages, not empty files | Live HTTP GET on 2026-12-11, 02:12-02:25 UTC; archive fallback; [retry-2026-12-11.json](../sources/retry-2026-12-11.json) |
 | [row-anchors.md](row-anchors.md) | 2026-12-11 | Do the `row-<id>` links on the published pages reach a row anchor on the served site, and does the row exist in the register? | 34 live pages, 143 ids, 0 `row-` ids; 75 row links, 0 internal; 0 resolve on the site, 75 resolve on GitHub; 75 publication gaps, 0 register errors; full list in [row-anchors.json](row-anchors.json) | Live site over HTTPS; GitHub-rendered `docs/numbers/verification-summary.md`; `docs/numbers/*.json` |
 | [orphan-rules-audit.md](orphan-rules-audit.md) | 2026-12-11 | Did the `header-unit` and `exact-token` rules move the right quantities, for the reason they declare? | 10 sampled rows: 9 right, 1 wrong (`20 MtCO2e` is a range bound); 2 of 9 `exact-token` rows are range bounds; 7 of 34 `header-unit` rows sampled | `docs/reports/table-prose-coherence.md`; source PDFs and the AT&T KPI page named in the ledger rows |
 | [site-numbers.md](site-numbers.md) | 2026-12-11 | Does every number on a published page exist in the value register, or is it declared text, a build shape or an orphan? | 613 in the register / 783 declared text / 165 excluded by shape / 6 orphans / 3790 structural tokens excluded; 34 pages read; 624 orphans in `beeb0ac` before the rules; full lists in [site-numbers.json](site-numbers.json) | `tools/check_site_numbers.py` over `docs/*.html`, `docs/values.json` and the ledgers |
