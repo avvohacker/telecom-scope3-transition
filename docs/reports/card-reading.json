@@ -1561,16 +1561,6 @@
    "note": "the card names the separate mobile, fixed and data-centre trajectories and no value"
   },
   {
-   "card": "esrs-2023-2772",
-   "figure": "ESRS E1-6 paragraph 44, and the start of disclosure requirement E1-6",
-   "page_printed": "80",
-   "page_pdf": "80",
-   "card_page": "p. 80",
-   "card_says": "E1-6 paragraph 44 sits on PDF page 80 and E1-6 starts on page 72",
-   "state": "note",
-   "note": "not checked: the document could not be opened on 2026-12-11 (see Documents not opened)"
-  },
-  {
    "card": "ghgp-s3-p1-2026",
    "figure": "at least 95% of total required scope 3 emissions reported, with a 5% exclusion threshold (Revision B1)",
    "page_printed": "7",
@@ -1589,6 +1579,276 @@
    "card_says": "-",
    "state": "no card value",
    "note": "the card names no figure and no page"
+  },
+  {
+   "card": "eu-dc-2024",
+   "figure": "KPI definition WIN-POT, total potable water input in cubic metres",
+   "page_printed": "10",
+   "page_pdf": "10",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the card names no figure and no page"
+  },
+  {
+   "card": "itu-sup57-2023",
+   "figure": "abbreviations and symbols: EEIO, Environmentally Extended Input-Output Analysis",
+   "page_printed": "2",
+   "page_pdf": "12",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the card names no figure and no page"
+  },
+  {
+   "card": "vodafone-climate-transition-plan-2025-2027",
+   "figure": "net zero across the value chain by 2040 with an absolute reduction of at least 90%",
+   "page_printed": "4",
+   "page_pdf": "5",
+   "card_page": "-",
+   "card_says": "net zero by 2040 with at least -90% from the base year",
+   "state": "match",
+   "note": "the card names no page"
+  },
+  {
+   "card": "vodafone-climate-transition-plan-2025-2027",
+   "figure": "pathway table, total scope 1 and 2 (market-based): at least -90% in 2030, 2035 and 2040 against 2020",
+   "page_printed": "8",
+   "page_pdf": "9",
+   "card_page": "-",
+   "card_says": "at least -90% for scopes 1 and 2 by 2030",
+   "state": "match",
+   "note": "the card names no page; the pathway table is on printed p. 8"
+  },
+  {
+   "card": "vodafone-climate-transition-plan-2025-2027",
+   "figure": "pathway table, total scope 3: -50% in 2030 against 2020",
+   "page_printed": "8",
+   "page_pdf": "9",
+   "card_page": "-",
+   "card_says": "-50% for scope 3 by 2030",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "vodafone-climate-transition-plan-2025-2027",
+   "figure": "pathway table, base year (31 March 2020): total scope 1 and 2 market-based 1.70 MtCO2e",
+   "page_printed": "8",
+   "page_pdf": "9",
+   "card_page": "-",
+   "card_says": "base-year scope 1 and 2 (market-based) 1.70 MtCO2e",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "vodafone-climate-transition-plan-2025-2027",
+   "figure": "pathway table, base year: total scope 3 5.05 MtCO2e",
+   "page_printed": "8",
+   "page_pdf": "9",
+   "card_page": "-",
+   "card_says": "base-year scope 3 5.05 MtCO2e",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "vodafone-climate-transition-plan-2025-2027",
+   "figure": "FY24 total scope 1 and 2 emissions 0.69 MtCO2e",
+   "page_printed": "9",
+   "page_pdf": "10",
+   "card_page": "-",
+   "card_says": "FY24 scope 1 and 2 0.69 MtCO2e",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "vodafone-climate-transition-plan-2025-2027",
+   "figure": "FY24 total scope 3 emissions 6.07 MtCO2e",
+   "page_printed": "9",
+   "page_pdf": "10",
+   "card_page": "-",
+   "card_says": "FY24 scope 3 6.07 MtCO2e",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "vodafone-climate-transition-plan-2025-2027",
+   "figure": "pathway table, total scope 3: +20% in FY24 against 2020",
+   "page_printed": "8",
+   "page_pdf": "9",
+   "card_page": "-",
+   "card_says": "scope 3 rose 20% against the base year to FY24",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "ecorating-methodology",
+   "figure": "16 environmental impact categories and six circular economy and material efficiency criteria",
+   "page_printed": "5",
+   "page_pdf": "5",
+   "card_page": "-",
+   "card_says": "16 environmental impact areas and 6 material efficiency criteria",
+   "state": "match",
+   "note": "the card names the counts and no page; the page prints no page number"
+  },
+  {
+   "card": "ecorating-methodology",
+   "figure": "single score scale from 0 (very poor) to 100 (very good)",
+   "page_printed": "7",
+   "page_pdf": "7",
+   "card_page": "-",
+   "card_says": "a single Eco Rating score from 0 to 100",
+   "state": "match",
+   "note": "the card names no page"
+  },
+  {
+   "card": "world-bank-greentel",
+   "figure": "refurbished network equipment as a cost-effective alternative to new equipment, and Case 2: Egypt, refurbished network equipment",
+   "page_printed": "13",
+   "page_pdf": "17",
+   "card_page": "p. 13",
+   "card_says": "the refurbished-equipment and secondary-market passage is on p. 13",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "ghgp-cs-p1-2025",
+   "figure": "a complete draft revised Corporate Standard to be released in mid-2026 for public consultation",
+   "page_printed": "1",
+   "page_pdf": "1",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the card states the release plan and names no page"
+  },
+  {
+   "card": "ghgp-iso-2026",
+   "figure": "ISO 14064-1 named among the standards to be consolidated into one co-branded corporate standard",
+   "page_printed": "4",
+   "page_pdf": "4",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the card names no figure and no page"
+  },
+  {
+   "card": "gsma-circ",
+   "figure": "by 2030, used mobile devices collected through operator take-back schemes at least 20% of new mobile devices distributed directly to customers",
+   "page_printed": "2",
+   "page_pdf": "2",
+   "card_page": "p. 2",
+   "card_says": "at least 20% by 2030",
+   "state": "match",
+   "note": "the page prints no page number; the card places the target on p. 2 of a four-page file"
+  },
+  {
+   "card": "gsma-circ",
+   "figure": "by 2030, 100% of used mobile devices collected through operator take-back schemes repaired, reused or recycled",
+   "page_printed": "2",
+   "page_pdf": "2",
+   "card_page": "p. 2",
+   "card_says": "100% repaired, reused or recycled by 2030",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "ifrs-transition-guidance",
+   "figure": "transition-plan disclosure: body(s) or individual(s) responsible for oversight",
+   "page_printed": "17",
+   "page_pdf": "17",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the card names no figure and no page; the page prints no page number"
+  },
+  {
+   "card": "itu-l1037",
+   "figure": "clause 8 heading, Handling: collection, transportation, storage, dismantling, valorization and final disposal",
+   "page_printed": "7",
+   "page_pdf": "13",
+   "card_page": "p. 10",
+   "card_says": "clause 8 runs from p. 10",
+   "state": "differ",
+   "note": "the heading prints on printed p. 7; clause 8.1 Collection starts on printed p. 8"
+  },
+  {
+   "card": "itu-l1037",
+   "figure": "Appendix I, product information relevant for WEEE collection",
+   "page_printed": "17",
+   "page_pdf": "23",
+   "card_page": "p. 17",
+   "card_says": "Appendix I from p. 17",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "itu-l1420-2012",
+   "figure": "operational boundaries to be defined for all selected ICT goods, networks and services",
+   "page_printed": "5",
+   "page_pdf": "11",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the card names no figure and no page"
+  },
+  {
+   "card": "ngmn-esr",
+   "figure": "leased sites: use emissions of the operator's own equipment and the split of shared-site emissions between lessees",
+   "page_printed": "15",
+   "page_pdf": "15",
+   "card_page": "p. 15",
+   "card_says": "the leased-site allocation passage is in section 2.2, p. 15",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "oecd-networks",
+   "figure": "business continuity management and continuous staff training as resilience measures",
+   "page_printed": "4",
+   "page_pdf": "4",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the card names no figure and no page"
+  },
+  {
+   "card": "sbti-cnzs-criteria-2026",
+   "figure": "the letter C marks a criterion and the letter R marks a recommendation",
+   "page_printed": "6",
+   "page_pdf": "6",
+   "card_page": "p. 6",
+   "card_says": "the criteria use C and R prefixes",
+   "state": "match",
+   "note": "the page prints no page number; the card places the passage on p. 6 of a 25-page file"
+  },
+  {
+   "card": "sbti-near-term-criteria-2026",
+   "figure": "version 5.3.1 in effect as of 14 April 2026",
+   "page_printed": "7",
+   "page_pdf": "8",
+   "card_page": "p. 7",
+   "card_says": "the criteria are in effect from 14 April 2026",
+   "state": "match",
+   "note": "the page prints no page number; the card places the sentence on p. 7 of a 24-page file"
+  },
+  {
+   "card": "esrs-2023-2772",
+   "figure": "ESRS E1-6, gross scopes 1, 2, 3 and total GHG emissions: disclosure requirement heading",
+   "page_printed": "72",
+   "page_pdf": "72",
+   "card_page": "p. 72",
+   "card_says": "E1-6 starts on page 72",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "esrs-2023-2772",
+   "figure": "E1-6 paragraph 44: disclosure in metric tonnes of CO2eq",
+   "page_printed": "80",
+   "page_pdf": "80",
+   "card_page": "p. 80",
+   "card_says": "E1-6 paragraph 44 sits on PDF page 80",
+   "state": "match",
+   "note": ""
   }
  ],
  "cards": {
@@ -2007,16 +2267,16 @@
    "rests_note": "yes, p. 20 read; the card names no value"
   },
   "esrs-2023-2772": {
-   "figures_read": 1,
-   "match": 0,
+   "figures_read": 2,
+   "match": 2,
    "differ": 0,
    "no_card_value": 0,
    "image_only": 0,
-   "note": 1,
-   "checkable": "not opened",
+   "note": 0,
+   "checkable": "readable",
    "placings": 0,
-   "rests": "nothing",
-   "rests_note": "no, the document could not be opened"
+   "rests": "page",
+   "rests_note": "yes, 2 figures read after the file opened by route C5"
   },
   "ghgp-s3-p1-2026": {
    "figures_read": 1,
@@ -2041,25 +2301,205 @@
    "placings": 0,
    "rests": "page",
    "rests_note": "yes, p. 64 read; the card names no figure"
+  },
+  "eu-dc-2024": {
+   "figures_read": 1,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 1,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, p. 10 read; the card names no figure"
+  },
+  "itu-sup57-2023": {
+   "figures_read": 1,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 1,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, p. 2 read; the card names no figure"
+  },
+  "vodafone-climate-transition-plan-2025-2027": {
+   "figures_read": 8,
+   "match": 8,
+   "differ": 0,
+   "no_card_value": 0,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "readable",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, 8 figures read; the card names no page"
+  },
+  "ecorating-methodology": {
+   "figures_read": 2,
+   "match": 2,
+   "differ": 0,
+   "no_card_value": 0,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "readable",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, 2 figures read; the card names no page"
+  },
+  "world-bank-greentel": {
+   "figures_read": 1,
+   "match": 1,
+   "differ": 0,
+   "no_card_value": 0,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "readable",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, 1 figure read; the card's page holds"
+  },
+  "ghgp-cs-p1-2025": {
+   "figures_read": 1,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 1,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, p. 1 read; the card names no figure"
+  },
+  "ghgp-iso-2026": {
+   "figures_read": 1,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 1,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, p. 4 read; the card names no figure"
+  },
+  "gsma-circ": {
+   "figures_read": 2,
+   "match": 2,
+   "differ": 0,
+   "no_card_value": 0,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "readable",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, 2 figures read; the card's page holds"
+  },
+  "ifrs-transition-guidance": {
+   "figures_read": 1,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 1,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, p. 17 read; the card names no figure"
+  },
+  "itu-l1037": {
+   "figures_read": 2,
+   "match": 1,
+   "differ": 1,
+   "no_card_value": 0,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "readable",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, 2 rows read; 1 placing differs"
+  },
+  "itu-l1420-2012": {
+   "figures_read": 1,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 1,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, p. 5 read; the card names no figure"
+  },
+  "ngmn-esr": {
+   "figures_read": 1,
+   "match": 1,
+   "differ": 0,
+   "no_card_value": 0,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "readable",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, 1 figure read; the card's page holds"
+  },
+  "oecd-networks": {
+   "figures_read": 1,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 1,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, p. 4 read; the card names no figure"
+  },
+  "sbti-cnzs-criteria-2026": {
+   "figures_read": 1,
+   "match": 1,
+   "differ": 0,
+   "no_card_value": 0,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "readable",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, 1 figure read; the card's page holds"
+  },
+  "sbti-near-term-criteria-2026": {
+   "figures_read": 1,
+   "match": 1,
+   "differ": 0,
+   "no_card_value": 0,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "readable",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, 1 figure read; the card's page holds"
   }
  },
  "totals": {
-  "cards": 40,
-  "figures": 159,
-  "match": 85,
-  "differ": 1,
-  "no_card_value": 68,
+  "cards": 55,
+  "figures": 185,
+  "match": 104,
+  "differ": 2,
+  "no_card_value": 75,
   "image_only": 1,
-  "note": 4,
-  "placings": 4,
-  "readable": 13,
-  "no_figure_named": 25,
+  "note": 3,
+  "placings": 5,
+  "placing_rows": 10,
+  "readable": 22,
+  "no_figure_named": 32,
   "image_only_cards": 1,
-  "not_opened": 1,
-  "rests_page": 36,
+  "not_opened": 0,
+  "rests_page": 52,
   "rests_partly": 3,
-  "rests_nothing": 1,
-  "placing_rows": 9
+  "rests_nothing": 0
  },
  "batch": {
   "1": [
@@ -2097,6 +2537,23 @@
    "esrs-2023-2772",
    "ghgp-s3-p1-2026",
    "itu-e-2025"
+  ],
+  "5": [
+   "eu-dc-2024",
+   "itu-sup57-2023",
+   "vodafone-climate-transition-plan-2025-2027",
+   "ecorating-methodology",
+   "world-bank-greentel",
+   "ghgp-cs-p1-2025",
+   "ghgp-iso-2026",
+   "gsma-circ",
+   "ifrs-transition-guidance",
+   "itu-l1037",
+   "itu-l1420-2012",
+   "ngmn-esr",
+   "oecd-networks",
+   "sbti-cnzs-criteria-2026",
+   "sbti-near-term-criteria-2026"
   ]
  },
  "order": [
@@ -2139,7 +2596,22 @@
   "sbti-ict-2020",
   "esrs-2023-2772",
   "ghgp-s3-p1-2026",
-  "itu-e-2025"
+  "itu-e-2025",
+  "eu-dc-2024",
+  "itu-sup57-2023",
+  "vodafone-climate-transition-plan-2025-2027",
+  "ecorating-methodology",
+  "world-bank-greentel",
+  "ghgp-cs-p1-2025",
+  "ghgp-iso-2026",
+  "gsma-circ",
+  "ifrs-transition-guidance",
+  "itu-l1037",
+  "itu-l1420-2012",
+  "ngmn-esr",
+  "oecd-networks",
+  "sbti-cnzs-criteria-2026",
+  "sbti-near-term-criteria-2026"
  ],
  "placeings": [
   {
@@ -2204,6 +2676,13 @@
    "page_prints": "14",
    "pdf": "14",
    "figure": "around 33% reduction between 2020 and 2030 from the identified levers"
+  },
+  {
+   "card": "itu-l1037",
+   "card_says": "p. 10",
+   "page_prints": "7",
+   "pdf": "13",
+   "figure": "clause 8 heading, Handling: collection to final disposal"
   }
  ]
 }

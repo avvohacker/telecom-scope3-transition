@@ -102,3 +102,51 @@ today. No card status changed and no address changed.
 - `cordella-2021`: the read is now recorded on the card, `sources/cordella-2021.md`.
 - `bieser-2024`: the read is now recorded on the card, `sources/bieser/bieser-2024.md`.
 - `mytton-network-energy-power-model-2024`: the read is now recorded on the card, `sources/mytton/mytton-network-energy-power-model-2024.md`.
+
+## Retry for `esrs-2023-2772` (later the same day, 2026-12-11)
+
+The card [esrs-2023-2772](../../sources/eu/esrs-2023-2772.md) declares 6,104,209
+bytes, 284 pages and SHA-256
+`6ec2d176f65db389a9ff0f29c3dadd92dd9e40903a7e6126d234f3da3cdb37d6` at the
+Publications Office address `publications.europa.eu/resource/celex/32023R2772`.
+That address answered with a 662,651-byte RDF record, not the PDF, so three
+further routes were tried. Requests used `curl`, a browser user agent, no login,
+a referrer page where the server expects one, and a 60-second timeout. "Bytes"
+is the length of the response body; the SHA-256 is of that body.
+
+| Route | Address (https, prefix dropped) | Request header | HTTP | Bytes | Body |
+|---|---|---|---:|---:|---|
+| A. EUR-Lex HTML view | `eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R2772` | none | 202 | 0 | empty |
+| A. EUR-Lex HTML view by chapter, OJ id | `eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202302772` | none | 202 | 0 | empty |
+| A. EUR-Lex ELI HTML view | `eur-lex.europa.eu/eli/reg_del/2023/2772/oj/eng` | none | 202 | 0 | empty |
+| B. OJ PDF, EUR-Lex | `eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202302772` | none | 202 | 0 | empty |
+| B. OJ PDF, Publications Office | `publications.europa.eu/resource/oj/L_202302772` | `Accept: application/pdf` | 400 | 205 | error page |
+| B. ELI OJ, Publications Office | `publications.europa.eu/resource/eli/reg_del/2023/2772/oj` | `Accept: application/pdf` | 404 | 34 | "Resource not found" |
+| B. consolidated text | `publications.europa.eu/resource/consolidation/2023R2772%2F20231222_0000060` | `Accept: application/pdf` | 400 | 205 | error page |
+| B. consolidated text, without the header | same | none | 200 | 15,068 | RDF |
+| B. corrigendum of 2024-08-12 | `publications.europa.eu/resource/cellar/af29cf4e-5877-11ef-acbc-01aa75ed71a1.0006` | `Accept: application/pdf` | 200 | 447,360 | PDF, a corrigendum of the act |
+| C. CELEX download endpoint | `publications.europa.eu/resource/celex/32023R2772` | none | 200 | 662,651 | `application/rdf+xml` |
+| C. same, asking for a PDF | same | `Accept: application/pdf` | 400 | 205 | error page |
+| C. Cellar work | `publications.europa.eu/resource/cellar/98029000-a070-11ee-b164-01aa75ed71a1` | none | 200 | 662,651 | RDF |
+| C. Cellar manifestation, no header | `…/cellar/98029000-a070-11ee-b164-01aa75ed71a1.0006` | none | 200 | 3,602 | RDF |
+| C. Cellar manifestation, PDF | `…/cellar/98029000-a070-11ee-b164-01aa75ed71a1.0006` | `Accept: application/pdf` | 200 | 6,104,209 | `%PDF-1.7` |
+
+**What each route gave.** Route A, the EUR-Lex HTML view and its chapter-split
+form, answered HTTP 202 (Accepted) with an empty body on every variant: the
+server queued the request and sent no content. Route B, the Official Journal
+successor formats, gave no file of the act; the RDF record lists ten corrigenda,
+`32023R2772R(01)` to `R(10)`, and a consolidated version, and both answered
+without a PDF. The 447,360-byte corrigendum PDF is a different instrument and
+was not read for this card. Route C, the Publications Office download endpoint
+with a plain browser user agent, returned the RDF record at the CELEX address;
+the record names the Cellar work `98029000-a070-11ee-b164-01aa75ed71a1`, and its
+manifestation with the suffix `.0006` answered with the declared file when the
+request asked for `application/pdf`.
+
+**Verification.** The last row has 6,104,209 bytes, 284 pages, starts with
+`%PDF-1.7`, and its SHA-256 is
+`6ec2d176f65db389a9ff0f29c3dadd92dd9e40903a7e6126d234f3da3cdb37d6`, equal to the
+hash the card declares. It was read with a PDF text extractor. The card's two
+page claims hold: disclosure requirement E1-6 heads the page printed 72, and
+E1-6 paragraph 44 prints on the page printed 80. Both rows are in
+[card-reading.md](card-reading.md). No card was changed.
