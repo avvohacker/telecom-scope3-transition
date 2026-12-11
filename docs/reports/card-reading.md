@@ -361,8 +361,11 @@ said p. 10, and the card said p. 15.
 
 One count moved with the correction besides the placings. The `itu-l1037` row was
 `differ` only because of its placing, so it is now `match`: match 104 to 105 and
-differ 2 to 1. Every other count is unchanged, and the placings fall from 5 to 3
-(10 figure rows to 6), which is the four figure rows of the two corrected cards.
+differ 2 to 1. The row was never a value disagreement: the heading the page
+prints is the heading the card quotes, and only the page number was wrong. The
+owner accepted this move on 2026-12-11 and the row stays `match`. Every other
+count is unchanged, and the placings fall from 5 to 3 (10 figure rows to 6),
+which is the four figure rows of the two corrected cards.
 
 ## Cards
 
