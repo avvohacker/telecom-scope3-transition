@@ -492,7 +492,7 @@
    "page_printed": "30",
    "page_pdf": "30",
    "card_says": "-",
-   "state": "not readable",
+   "state": "image-only",
    "note": "The page was opened and its text extracted; the table is a picture, so no figure is confirmed from it."
   },
   {
@@ -548,6 +548,339 @@
    "card_says": "-",
    "state": "no card value",
    "note": "Table B.2"
+  },
+  {
+   "card": "ghgp-scope2-guidance-2015",
+   "figure": "U.S. operations 5,000 MWh: 1,000 MWh PPA with REC retention, 2,000 MWh REC bundled with energy, 1,000 MWh REC not bundled, 1,000 MWh remaining energy without contractual instruments, each at 0 mt CO2e",
+   "page_printed": "51",
+   "page_pdf": "53",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "worked example in chapter 6, Calculating Emissions"
+  },
+  {
+   "card": "ghgp-scope2-guidance-2015",
+   "figure": "total energy consumption 10,000 mwh; total scope 2 emissions for market-based method 2,250 mt co2e",
+   "page_printed": "51",
+   "page_pdf": "53",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "same example; the card names the eight quality criteria and no value"
+  },
+  {
+   "card": "gsma-mnz-2024",
+   "figure": "Operational emissions fell in most regions between 2019 and 2022, led by a 50% reduction in Europe",
+   "page_printed": "6",
+   "page_pdf": "6",
+   "card_says": "-",
+   "state": "no card value",
+   "note": ""
+  },
+  {
+   "card": "gsma-mnz-2024",
+   "figure": "operators reduced their emissions by 20-30% [North America, Latin America, Middle East and North Africa]",
+   "page_printed": "6",
+   "page_pdf": "6",
+   "card_says": "-",
+   "state": "no card value",
+   "note": ""
+  },
+  {
+   "card": "gsma-mnz-2024",
+   "figure": "the industry's overall emissions, including Scope 3, [must] fall by around 7% per year to 2030",
+   "page_printed": "6",
+   "page_pdf": "6",
+   "card_says": "-",
+   "state": "no card value",
+   "note": ""
+  },
+  {
+   "card": "gsma-mnz-2024",
+   "figure": "combined Scope 1 and 2 (market-based) emissions fell 6% [2019-2022]",
+   "page_printed": "6",
+   "page_pdf": "6",
+   "card_says": "-",
+   "state": "no card value",
+   "note": ""
+  },
+  {
+   "card": "gsma-mnz-2024",
+   "figure": "the average connection consumed around 30 kWh in 2022",
+   "page_printed": "6",
+   "page_pdf": "6",
+   "card_says": "-",
+   "state": "no card value",
+   "note": ""
+  },
+  {
+   "card": "gsma-mnz-2024",
+   "figure": "Operators disclosing to CDP purchased 50 TWh of renewable electricity in 2022 - one-third of their purchased electricity, up from 14% in 2019",
+   "page_printed": "6",
+   "page_pdf": "6",
+   "card_says": "-",
+   "state": "no card value",
+   "note": ""
+  },
+  {
+   "card": "pcaf-2025",
+   "figure": "Table 5.1-1: for reports published in 2025 onwards, every NACE Level 2 sector [scope 3 required]",
+   "page_printed": "41",
+   "page_pdf": "41",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the table the card names is on the page it names"
+  },
+  {
+   "card": "pcaf-2025",
+   "figure": "Table 5.1-2: score 1 = highest data quality, score 5 = lowest data quality",
+   "page_printed": "46",
+   "page_pdf": "46",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the table the card names is on the page it names"
+  },
+  {
+   "card": "itu-l1450",
+   "figure": "Table X.3, company data: 229 TWh electricity; 30 TWh renewables; 111 Mt CO2e scope 2; 8.4 Mt CO2e scope 1; 3.3 Mt CO2e selected scope 3",
+   "page_printed": "83",
+   "page_pdf": "91",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "networks, 2020 baseline"
+  },
+  {
+   "card": "itu-l1450",
+   "figure": "Table X.3, total: 270 TWh; 24 TWh renewables; 122 Mt CO2e scope 2; 18 Mt CO2e scope 1; 30 Mt CO2e scope 3",
+   "page_printed": "83",
+   "page_pdf": "91",
+   "card_says": "-",
+   "state": "no card value",
+   "note": ""
+  },
+  {
+   "card": "itu-l1450",
+   "figure": "Table X.3, original study total: 244 TWh; 24 TWh; 106 Mt CO2e; 18 Mt CO2e; 30 Mt CO2e",
+   "page_printed": "83",
+   "page_pdf": "91",
+   "card_says": "-",
+   "state": "no card value",
+   "note": ""
+  },
+  {
+   "card": "itu-l1450",
+   "figure": "Table X.3, data centres: -23 TWh; -6 TWh renewables; -8.7 Mt CO2e scope 2; -0.8 Mt CO2e scope 1",
+   "page_printed": "83",
+   "page_pdf": "91",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the study allocates data-centre load away from networks"
+  },
+  {
+   "card": "itu-l1450-2025",
+   "figure": "Table X.3, total: 270 TWh and 122 Mt CO2e scope 2 for the sector baseline",
+   "page_printed": "83",
+   "page_pdf": "91",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "same file and SHA-256 as itu-l1450; one fetch served both cards"
+  },
+  {
+   "card": "telefonica-climate-action-plan-2026",
+   "figure": "Scope 1 61,860 tCO2e",
+   "page_printed": "11",
+   "page_pdf": "11",
+   "card_says": "61,860",
+   "state": "match",
+   "note": "2025 inventory"
+  },
+  {
+   "card": "telefonica-climate-action-plan-2026",
+   "figure": "Scope 2 (market) 17,864 tCO2e",
+   "page_printed": "11",
+   "page_pdf": "11",
+   "card_says": "17,864",
+   "state": "match",
+   "note": "2025 inventory"
+  },
+  {
+   "card": "telefonica-climate-action-plan-2026",
+   "figure": "Scope 3 2,373,258 tCO2e",
+   "page_printed": "11",
+   "page_pdf": "11",
+   "card_says": "2,373,258",
+   "state": "match",
+   "note": "2025 inventory"
+  },
+  {
+   "card": "telefonica-climate-action-plan-2026",
+   "figure": "Total GHG emissions 2,452,982 tCO2e",
+   "page_printed": "11",
+   "page_pdf": "11",
+   "card_says": "2,452,982",
+   "state": "match",
+   "note": "2025 inventory"
+  },
+  {
+   "card": "telefonica-climate-action-plan-2026",
+   "figure": "Category 1 1,555,706 tCO2e",
+   "page_printed": "11",
+   "page_pdf": "11",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the card says category 1 is the largest single line and names no value"
+  },
+  {
+   "card": "telefonica-climate-action-plan-2026",
+   "figure": "96.7% of total emissions are currently indirect emissions from Telefonica's value chain",
+   "page_printed": "10",
+   "page_pdf": "10",
+   "card_says": "96.7%",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "telefonica-climate-action-plan-2026",
+   "figure": "Using the location-based method ... would have amounted to 575,478 tCO2e",
+   "page_printed": "10",
+   "page_pdf": "10",
+   "card_says": "575,478",
+   "state": "match",
+   "note": "the card places this figure on p. 11; the page that prints it is p. 10"
+  },
+  {
+   "card": "telefonica-climate-action-plan-2026",
+   "figure": "Reduce total emissions by 90% (-90%) and -56% [scope 3]",
+   "page_printed": "8",
+   "page_pdf": "8",
+   "card_says": "-90% for scopes 1 and 2 and -56% for scope 3 by 2030",
+   "state": "match",
+   "note": "interim targets on the 2015 and 2016 bases"
+  },
+  {
+   "card": "itu-l1410",
+   "figure": "80 = (1-40%)x80+40%x((0x10+(1-0)x80x1/1))",
+   "page_printed": "112",
+   "page_pdf": "124",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "worked example of the 100/0 and 0/100 methods, Figure VI.1"
+  },
+  {
+   "card": "itu-l1410",
+   "figure": "66 = (1-40%)x80+40%x((0.5x10+(1-0.5)x80x1/1))",
+   "page_printed": "112",
+   "page_pdf": "124",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "worked example of the 50/50 method, Figure VI.2"
+  },
+  {
+   "card": "itu-l1410",
+   "figure": "-35.55 = (1-0.5)x90%x(1-80x1/1)",
+   "page_printed": "112",
+   "page_pdf": "124",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "same example"
+  },
+  {
+   "card": "gsma-esg-metrics-2024",
+   "figure": "Environment KPI table: GSMA-ENV-01, 1.1a and 1.1b, science-based targets and net zero target [Yes/No]",
+   "page_printed": "22",
+   "page_pdf": "22",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the framework prints definitions and no measured value"
+  },
+  {
+   "card": "ghgp-ict-sector-guidance-2017",
+   "figure": "ECD = 5,600 MWh/day >> EVoD = 17 MWh/day, 0.3 percent of the customer-domain energy use",
+   "page_printed": "2-14",
+   "page_pdf": "52",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "screening test 1, telecommunications network services"
+  },
+  {
+   "card": "ghgp-ict-sector-guidance-2017",
+   "figure": "EVoD = 1,000 Gbps x 4 kWh/day-Gbps = 4,000 kWh/day or 4 MWh/day, 0.07 percent",
+   "page_printed": "2-14",
+   "page_pdf": "52",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "screening test 2"
+  },
+  {
+   "card": "lunden-european-telecom-operators-2022",
+   "figure": "Table 12, electricity consumption (TWh): 14.5 [ETNO Europe], 38.4 [EU-28], 39.5 [Europe-30], 2018",
+   "page_printed": "18",
+   "page_pdf": "18",
+   "card_says": "14.5 TWh, 38.4 TWh, 39.5 TWh",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "lunden-european-telecom-operators-2022",
+   "figure": "Table 12, total CO2 emissions (Mt): 3.36 [ETNO Europe], 13.5 [EU-28], 14 [Europe-30]",
+   "page_printed": "18",
+   "page_pdf": "18",
+   "card_says": "3.36 Mt, 13.5 Mt, 14 Mt",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "lunden-european-telecom-operators-2022",
+   "figure": "Table 12, additional fuel and energy supply CO2e (scope 3) based on LCA (Mt CO2e): 0.67 [ETNO], 2.5 [Europe-30]",
+   "page_printed": "18",
+   "page_pdf": "18",
+   "card_says": "0.67 Mt for ETNO Europe and 2.5 Mt for Europe-30",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "lunden-european-telecom-operators-2022",
+   "figure": "EU-27 total electricity consumption estimated at about 29 TWh for 2020, covering about 865 million subscriptions",
+   "page_printed": "19",
+   "page_pdf": "19",
+   "card_says": "EU-27 estimated at 29 TWh for 2020",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "lunden-european-telecom-operators-2022",
+   "figure": "Electricity consumption decreased 1% (from 14.5 TWh in 2018 to 14.3 TWh in 2020); renewable electricity rose from 10.3 to 12.2 TWh",
+   "page_printed": "16",
+   "page_pdf": "16",
+   "card_says": "ETNO operators' consumption fell from 14.5 to 14.3 TWh while renewable electricity rose from 10.3 to 12.2 TWh",
+   "state": "match",
+   "note": "also Table 13, 14,257 GWh and 12,200 GWh for 2020, p. 18"
+  },
+  {
+   "card": "lunden-european-telecom-operators-2022",
+   "figure": "operational carbon intensity of the operators equaled 6.6-kg CO2 eq per subscription (excluding embodied emissions)",
+   "page_printed": "24",
+   "page_pdf": "24",
+   "card_says": "6.6 kgCO2e per subscription in 2018",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "lunden-european-telecom-operators-2022",
+   "figure": "a total average of 26 kWh/subscription",
+   "page_printed": "24",
+   "page_pdf": "24",
+   "card_says": "26 kWh per subscription",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "lunden-european-telecom-operators-2022",
+   "figure": "an average EU electricity emission factor of 0.3-kg CO2e/kWh",
+   "page_printed": "17",
+   "page_pdf": "17",
+   "card_says": "average EU factor of 0.3 kgCO2e/kWh",
+   "state": "match",
+   "note": ""
   }
  ],
  "cards": {
@@ -556,7 +889,7 @@
    "match": 0,
    "differ": 0,
    "no_card_value": 7,
-   "not_readable": 0,
+   "image_only": 0,
    "note": 0
   },
   "sba-sustainability-report-2025": {
@@ -564,7 +897,7 @@
    "match": 18,
    "differ": 1,
    "no_card_value": 0,
-   "not_readable": 0,
+   "image_only": 0,
    "note": 0
   },
   "adem-arcep": {
@@ -572,7 +905,7 @@
    "match": 0,
    "differ": 0,
    "no_card_value": 3,
-   "not_readable": 0,
+   "image_only": 0,
    "note": 0
   },
   "itu-l1470-2020": {
@@ -580,7 +913,7 @@
    "match": 0,
    "differ": 0,
    "no_card_value": 3,
-   "not_readable": 0,
+   "image_only": 0,
    "note": 0
   },
   "vantage-towers-sustainability-report-fy25": {
@@ -588,7 +921,7 @@
    "match": 16,
    "differ": 0,
    "no_card_value": 0,
-   "not_readable": 0,
+   "image_only": 0,
    "note": 1
   },
   "att-2025": {
@@ -596,7 +929,7 @@
    "match": 0,
    "differ": 0,
    "no_card_value": 5,
-   "not_readable": 0,
+   "image_only": 0,
    "note": 0
   },
   "ghgp-corp-2004": {
@@ -604,7 +937,7 @@
    "match": 0,
    "differ": 0,
    "no_card_value": 0,
-   "not_readable": 1,
+   "image_only": 1,
    "note": 0
   },
   "ghgp-scope3-standard-2011": {
@@ -612,7 +945,7 @@
    "match": 0,
    "differ": 0,
    "no_card_value": 2,
-   "not_readable": 0,
+   "image_only": 0,
    "note": 0
   },
   "itu-l1480": {
@@ -620,7 +953,7 @@
    "match": 0,
    "differ": 0,
    "no_card_value": 2,
-   "not_readable": 0,
+   "image_only": 0,
    "note": 0
   },
   "ghgp-product-standard-2011": {
@@ -628,8 +961,123 @@
    "match": 0,
    "differ": 0,
    "no_card_value": 2,
-   "not_readable": 0,
+   "image_only": 0,
+   "note": 0
+  },
+  "ghgp-scope2-guidance-2015": {
+   "figures_read": 2,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 2,
+   "image_only": 0,
+   "note": 0
+  },
+  "gsma-mnz-2024": {
+   "figures_read": 6,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 6,
+   "image_only": 0,
+   "note": 0
+  },
+  "pcaf-2025": {
+   "figures_read": 2,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 2,
+   "image_only": 0,
+   "note": 0
+  },
+  "itu-l1450": {
+   "figures_read": 4,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 4,
+   "image_only": 0,
+   "note": 0
+  },
+  "itu-l1450-2025": {
+   "figures_read": 1,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 1,
+   "image_only": 0,
+   "note": 0
+  },
+  "telefonica-climate-action-plan-2026": {
+   "figures_read": 8,
+   "match": 7,
+   "differ": 0,
+   "no_card_value": 1,
+   "image_only": 0,
+   "note": 0
+  },
+  "itu-l1410": {
+   "figures_read": 3,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 3,
+   "image_only": 0,
+   "note": 0
+  },
+  "gsma-esg-metrics-2024": {
+   "figures_read": 1,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 1,
+   "image_only": 0,
+   "note": 0
+  },
+  "ghgp-ict-sector-guidance-2017": {
+   "figures_read": 2,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 2,
+   "image_only": 0,
+   "note": 0
+  },
+  "lunden-european-telecom-operators-2022": {
+   "figures_read": 8,
+   "match": 8,
+   "differ": 0,
+   "no_card_value": 0,
+   "image_only": 0,
    "note": 0
   }
+ },
+ "totals": {
+  "cards": 20,
+  "figures": 98,
+  "match": 49,
+  "differ": 1,
+  "no_card_value": 46,
+  "image_only": 1,
+  "note": 1
+ },
+ "batch": {
+  "1": [
+   "telefonica-ar-2024",
+   "sba-sustainability-report-2025",
+   "adem-arcep",
+   "itu-l1470-2020",
+   "vantage-towers-sustainability-report-fy25",
+   "att-2025",
+   "ghgp-corp-2004",
+   "ghgp-scope3-standard-2011",
+   "itu-l1480",
+   "ghgp-product-standard-2011"
+  ],
+  "2": [
+   "ghgp-scope2-guidance-2015",
+   "gsma-mnz-2024",
+   "pcaf-2025",
+   "itu-l1450",
+   "itu-l1450-2025",
+   "telefonica-climate-action-plan-2026",
+   "itu-l1410",
+   "gsma-esg-metrics-2024",
+   "ghgp-ict-sector-guidance-2017",
+   "lunden-european-telecom-operators-2022"
+  ]
  }
 }
