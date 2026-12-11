@@ -111,3 +111,125 @@ Resolution check against [row-anchors.json](row-anchors.json), read as built:
 163 unique ids stand on the page. No id was renamed and no link was changed.
 The counts stand: 163 summary rows, 75 published values, no ledger row added
 or removed. The site number census reports 0 orphans.
+
+## Measured on the served page, 2026-12-11
+
+This pass reads the site from the outside. It requests the served page, then
+follows each fragment as a browser does. The counts below are the counts of
+the served page, not of the file on disk.
+
+`GET https://avvohacker.github.io/telecom-scope3-transition/rows.html` returned
+HTTP 200, 35,809 bytes, SHA-256
+`e02ec05f1dd4f9cffb7e27bb388253cf7f3f7c9e7897f7b1ed4be94143735972`. The file `docs/rows.html` has the same SHA-256
+(`e02ec05f1dd4f9cffb7e27bb388253cf7f3f7c9e7897f7b1ed4be94143735972`), so the served page and the local file are the same
+bytes, and no anchor differs between them. The count measured on the served
+page is **163 `row-` ids**; the local file also holds 163.
+
+| Item | Served page |
+|---|---:|
+| `row-` ids in the served document | 163 |
+| the 75 anchors named by the links, element present | 75 |
+| anchors that hold (element present, row matches the card, target answers) | 75 |
+| anchors missing | 0 |
+| anchors on the wrong row | 0 |
+| anchors whose link target answered HTTP 200 | 75 |
+| origin pages fetched (the 8 number pages that carry the links) | 8 |
+| origin pages byte-identical to `docs/` | 8 |
+| fragments followed in a real browser, on the served page | 163 |
+| fragments that scrolled to a `tr` with that id | 163 |
+
+The browser pass set `location.hash` to each of the 163 ids of the served
+page. Every time, `document.getElementById(id)` returned a `tr` and the row
+scrolled into view. The 75 link anchors are a subset of those 163 ids.
+
+Each anchor was also checked against its card: the row id cell equals the
+anchor id, the printed value equals the register value, and the source card,
+unit and location equal the ledger row. All 75 agree.
+
+One fact is recorded here, not corrected: the served number pages still
+link to `docs/numbers/verification-summary.md` on GitHub with a
+`#user-content-row-<id>` fragment. They do not link to `rows.html#row-<id>`.
+So the anchors stand and answer on `rows.html`, but a reader who clicks a
+superscript on a number page still leaves the site. The page is reachable
+from [verification.html](../verification.html).
+
+### Every one of the 75 anchors, as served
+
+| # | Page | Anchor | Element on served page | Row for the card | Link target | Verdict |
+|---|---|---|---|---|---|---|
+| 1 | `numbers-bib.html` | `row-bib-02` | present | yes | HTTP 200 | holds |
+| 2 | `numbers-company-cards.html` | `row-dt-01` | present | yes | HTTP 200 | holds |
+| 3 | `numbers-company-cards.html` | `row-dt-02` | present | yes | HTTP 200 | holds |
+| 4 | `numbers-company-cards.html` | `row-dt-03` | present | yes | HTTP 200 | holds |
+| 5 | `numbers-company-cards.html` | `row-dt-04` | present | yes | HTTP 200 | holds |
+| 6 | `numbers-company-cards.html` | `row-dt-05` | present | yes | HTTP 200 | holds |
+| 7 | `numbers-company-cards.html` | `row-vod-01` | present | yes | HTTP 200 | holds |
+| 8 | `numbers-company-cards.html` | `row-tef-01` | present | yes | HTTP 200 | holds |
+| 9 | `numbers-company-cards.html` | `row-tef-02` | present | yes | HTTP 200 | holds |
+| 10 | `numbers-company-cards.html` | `row-tef-03` | present | yes | HTTP 200 | holds |
+| 11 | `numbers-company-cards.html` | `row-tef-04` | present | yes | HTTP 200 | holds |
+| 12 | `numbers-company-cards.html` | `row-tef-05` | present | yes | HTTP 200 | holds |
+| 13 | `numbers-company-cards.html` | `row-tef-06` | present | yes | HTTP 200 | holds |
+| 14 | `numbers-company-cards.html` | `row-ora-01` | present | yes | HTTP 200 | holds |
+| 15 | `numbers-company-cards.html` | `row-ora-02` | present | yes | HTTP 200 | holds |
+| 16 | `numbers-company-cards.html` | `row-ora-03` | present | yes | HTTP 200 | holds |
+| 17 | `numbers-company-cards.html` | `row-tim-01` | present | yes | HTTP 200 | holds |
+| 18 | `numbers-company-cards.html` | `row-tim-02` | present | yes | HTTP 200 | holds |
+| 19 | `numbers-company-cards.html` | `row-tim-03` | present | yes | HTTP 200 | holds |
+| 20 | `numbers-company-cards.html` | `row-tim-04` | present | yes | HTTP 200 | holds |
+| 21 | `numbers-company-cards.html` | `row-tim-05` | present | yes | HTTP 200 | holds |
+| 22 | `numbers-company-cards.html` | `row-tim-06` | present | yes | HTTP 200 | holds |
+| 23 | `numbers-company-cards.html` | `row-tim-07` | present | yes | HTTP 200 | holds |
+| 24 | `numbers-company-cards.html` | `row-tim-08` | present | yes | HTTP 200 | holds |
+| 25 | `numbers-company-cards.html` | `row-att-04` | present | yes | HTTP 200 | holds |
+| 26 | `numbers-company-cards.html` | `row-vz-01` | present | yes | HTTP 200 | holds |
+| 27 | `numbers-company-cards.html` | `row-vz-02` | present | yes | HTTP 200 | holds |
+| 28 | `numbers-company-cards.html` | `row-vz-03` | present | yes | HTTP 200 | holds |
+| 29 | `numbers-company-cards.html` | `row-vz-04` | present | yes | HTTP 200 | holds |
+| 30 | `numbers-company-cards.html` | `row-vz-05` | present | yes | HTTP 200 | holds |
+| 31 | `numbers-company-cards.html` | `row-vz-06` | present | yes | HTTP 200 | holds |
+| 32 | `numbers-company-cards.html` | `row-vz-07` | present | yes | HTTP 200 | holds |
+| 33 | `numbers-company-cards.html` | `row-cx-01` | present | yes | HTTP 200 | holds |
+| 34 | `numbers-company-cards.html` | `row-cx-02` | present | yes | HTTP 200 | holds |
+| 35 | `numbers-company-cards.html` | `row-cx-03` | present | yes | HTTP 200 | holds |
+| 36 | `numbers-company-cards.html` | `row-cx-04` | present | yes | HTTP 200 | holds |
+| 37 | `numbers-company-cards.html` | `row-cx-05` | present | yes | HTTP 200 | holds |
+| 38 | `numbers-company-cards.html` | `row-cx-06` | present | yes | HTTP 200 | holds |
+| 39 | `numbers-company-cards.html` | `row-cx-07` | present | yes | HTTP 200 | holds |
+| 40 | `numbers-company-cards.html` | `row-cx-08` | present | yes | HTTP 200 | holds |
+| 41 | `numbers-company-cards.html` | `row-eq-01` | present | yes | HTTP 200 | holds |
+| 42 | `numbers-company-cards.html` | `row-eq-02` | present | yes | HTTP 200 | holds |
+| 43 | `numbers-company-cards.html` | `row-eq-03` | present | yes | HTTP 200 | holds |
+| 44 | `numbers-company-cards.html` | `row-eq-07` | present | yes | HTTP 200 | holds |
+| 45 | `numbers-company-cards.html` | `row-eq-08` | present | yes | HTTP 200 | holds |
+| 46 | `numbers-company-cards.html` | `row-eq-09` | present | yes | HTTP 200 | holds |
+| 47 | `numbers-company-cards.html` | `row-eq-11` | present | yes | HTTP 200 | holds |
+| 48 | `numbers-company-cards.html` | `row-eq-12` | present | yes | HTTP 200 | holds |
+| 49 | `numbers-company-cards.html` | `row-eq-13` | present | yes | HTTP 200 | holds |
+| 50 | `numbers-company-cards.html` | `row-eq-14` | present | yes | HTTP 200 | holds |
+| 51 | `numbers-company-cards.html` | `row-eq-15` | present | yes | HTTP 200 | holds |
+| 52 | `numbers-company-cards.html` | `row-eq-16` | present | yes | HTTP 200 | holds |
+| 53 | `numbers-company-cards.html` | `row-eq-18` | present | yes | HTTP 200 | holds |
+| 54 | `numbers-data-centres.html` | `row-dc-01` | present | yes | HTTP 200 | holds |
+| 55 | `numbers-data-centres.html` | `row-dc-02` | present | yes | HTTP 200 | holds |
+| 56 | `numbers-net12.html` | `row-c12-01` | present | yes | HTTP 200 | holds |
+| 57 | `numbers-recipes.html` | `row-cr-58` | present | yes | HTTP 200 | holds |
+| 58 | `numbers-recipes.html` | `row-cr-59` | present | yes | HTTP 200 | holds |
+| 59 | `numbers-recipes.html` | `row-cr-60` | present | yes | HTTP 200 | holds |
+| 60 | `numbers-recipes.html` | `row-cr-61` | present | yes | HTTP 200 | holds |
+| 61 | `numbers-recipes.html` | `row-cr-62` | present | yes | HTTP 200 | holds |
+| 62 | `numbers-recipes.html` | `row-cr-63` | present | yes | HTTP 200 | holds |
+| 63 | `numbers-recipes.html` | `row-cr-64` | present | yes | HTTP 200 | holds |
+| 64 | `numbers-recipes.html` | `row-cr-82` | present | yes | HTTP 200 | holds |
+| 65 | `numbers-renewables.html` | `row-rn-01` | present | yes | HTTP 200 | holds |
+| 66 | `numbers-verification.html` | `row-vr-02` | present | yes | HTTP 200 | holds |
+| 67 | `numbers-verification.html` | `row-vr-12` | present | yes | HTTP 200 | holds |
+| 68 | `numbers-verification.html` | `row-vr-13` | present | yes | HTTP 200 | holds |
+| 69 | `numbers-verification.html` | `row-vr-14` | present | yes | HTTP 200 | holds |
+| 70 | `numbers-verification.html` | `row-vr-15` | present | yes | HTTP 200 | holds |
+| 71 | `numbers-verification.html` | `row-vr-16` | present | yes | HTTP 200 | holds |
+| 72 | `numbers-verification.html` | `row-vr-18` | present | yes | HTTP 200 | holds |
+| 73 | `numbers-verification.html` | `row-vr-19` | present | yes | HTTP 200 | holds |
+| 74 | `numbers-verification.html` | `row-vr-20` | present | yes | HTTP 200 | holds |
+| 75 | `numbers.html` | `row-ef-03` | present | yes | HTTP 200 | holds |
+

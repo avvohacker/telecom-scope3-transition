@@ -81,9 +81,12 @@ changes no value says so.
    pages: 143 ids, 0 of them `row-`, and 75 row links. On the site 0 links
    resolve; at the GitHub destination all 75 resolve; all 75 row ids exist in
    the register, so 0 are register errors and 75 are publication gaps if the
-   intent is an on-site anchor. No site page was changed. The owner decides
-   whether to publish the summary as a site page with the anchors, or to keep
-   the GitHub links and stop treating them as internal.
+   intent is an on-site anchor. No site page was changed. The owner decided to
+   publish the summary as a site page: `rows.html` carries the anchors, and a
+   served-page check on 2026-12-11 finds 163 row ids, 75 of 75 anchors holding,
+   0 missing and 0 on the wrong row (see the same report). The number pages
+   still link to the GitHub summary, so a click on a number page still leaves
+   the site.
 9. **The 12 unreachable or no-file sources keep their status; the retry is
    recorded.** The audit in [source-retry.md](source-retry.md) tried all 12
    again on 2026-12-11 with one method: 0 served a valid PDF from the
@@ -115,6 +118,16 @@ changes no value says so.
    ledger row, and 55 have none. No figure was read and no value changed. The
    owner decides whether the 55 are the next reading queue and whether the 2
    text cards are closed without a read.
+12. **Two placings stay as registered; neither is settled here.** The card and
+   the page name different places, and no card and no page was corrected.
+    - `itu-l1037`: the card says clause 8, “Handling: collection to final
+      disposal”, is on p. 10; the page prints that heading on printed p. 7
+      (PDF p. 13; clause 8.1 “Collection” on printed p. 8).
+    - `orange-climate-transition-plan-2025`: the card says “6.5 Mt GHG in
+      2020”, “around 5.4 Mt GHG in 2024, almost 18% below 2020” and “around
+      33% reduction between 2020 and 2030” are on p. 15; the page prints all
+      three on p. 14 (PDF p. 14).
+   Discussion: [card-reading.md](card-reading.md).
 
 ## Reports
 
@@ -125,7 +138,7 @@ changes no value says so.
 | [card-figure-inventory.json](card-figure-inventory.json) | 2026-12-11 | Which card has how many images and value tables? (data file) | 66 rows with measured pages, images, tables, figures, class and citation | Same run as the report above |
 | [not-verifiable-triage.md](not-verifiable-triage.md) | 2026-12-11 | What do the 28 `not-verifiable` rows mean: a tool limit, a missing number or an undecided case? | 21 `tool-limit` (figure printed; direct page read finds it), 4 `missing-in-source` (derived totals the source does not print; sums exact), 3 `unresolved` (GSMA report locked, no held copy of 0.13 kWh/GB) | Page-level reread of the held PDFs, page text and KPI table; [not-verifiable-triage.json](not-verifiable-triage.json) |
 | [source-retry.md](source-retry.md) | 2026-12-11 | Are the 9 `unreachable` and 3 `no-file` sources still unreachable today, and does any of them support a published number? | 12 retried: 0 valid PDFs from the registered URL (10 HTTP 403, 2 HTML), 3 archive copies 200 `%PDF` with matching SHA-256; 2 cited with a number, 1 published value (**77.2 kgCO2e**), 0 unverifiable today; 3 `no-file` are links to pages, not empty files; added later the same day: 14 routes tried for `esrs-2023-2772`, 1 file returned (6,104,209 bytes, matching SHA-256) from the Cellar manifestation address | Live HTTP GET on 2026-12-11, 02:12-02:25 UTC; archive fallback; [retry-2026-12-11.json](../sources/retry-2026-12-11.json); Cellar content negotiation for the ESRS file |
-| [row-anchors.md](row-anchors.md) | 2026-12-11 | Do the `row-<id>` links on the published pages reach a row anchor on the served site, and does the row exist in the register? | 34 live pages, 143 ids, 0 `row-` ids; 75 row links, 0 internal; 0 resolve on the site, 75 resolve on GitHub; 75 publication gaps, 0 register errors; full list in [row-anchors.json](row-anchors.json) | Live site over HTTPS; GitHub-rendered `docs/numbers/verification-summary.md`; `docs/numbers/*.json` |
+| [row-anchors.md](row-anchors.md) | 2026-12-11 | Do the `row-<id>` links on the published pages reach a row anchor on the served site, and does the row exist in the register? | First pass: 34 live pages, 143 ids, 0 `row-` ids; 75 row links, 0 internal; 0 resolve on the site, 75 resolve on GitHub; 75 publication gaps, 0 register errors. After `rows.html` was published: served page HTTP 200, 35,809 bytes, SHA-256 equal to the local file, 163 `row-` ids (163 local); 75 anchors checked, 75 hold, 0 missing, 0 wrong row, 75 link targets answer HTTP 200; 163 of 163 fragments followed in a browser; 8 origin pages byte-identical; full list in [row-anchors.json](row-anchors.json) | Live site over HTTPS; served `rows.html` and the 8 number pages that carry the links; GitHub-rendered `docs/numbers/verification-summary.md`; `docs/numbers/*.json` |
 | [orphan-rules-audit.md](orphan-rules-audit.md) | 2026-12-11 | Did the `header-unit` and `exact-token` rules move the right quantities, for the reason they declare? | 10 sampled rows: 9 right, 1 wrong (`20 MtCO2e` is a range bound); 2 of 9 `exact-token` rows are range bounds; 7 of 34 `header-unit` rows sampled | `docs/reports/table-prose-coherence.md`; source PDFs and the AT&T KPI page named in the ledger rows |
 | [site-numbers.md](site-numbers.md) | 2026-12-11 | Does every number on a published page exist in the value register, or is it declared text, a build shape or an orphan? | 639 in the register / 793 declared text / 165 excluded by shape / 6 orphans / 3827 structural tokens excluded; 34 pages read; 624 orphans in `beeb0ac` before the rules; full lists in [site-numbers.json](site-numbers.json) | `tools/check_site_numbers.py` over `docs/*.html`, `docs/values.json` and the ledgers |
 | [ci-cancellation.md](ci-cancellation.md) | 2026-12-10 | Why do runs of `main` rarely finish, and which job is interrupted? | Last 30 runs on `main`: 24 `success`, 5 `cancelled`, 1 running; all 5 cancellations hit only `verify-sources`; the deploy of `1ffb24f` was cancelled after 11 seconds | `.github/workflows/pages.yml`; GitHub Actions run history |
