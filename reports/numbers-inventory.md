@@ -6,10 +6,10 @@ Corpus release: `0.6`. Schema version: `1`.
 
 ## Headline
 
-- **4574 values** in 30 files.
-- **1999 in tables**, **2538 in prose**, **37 in fenced code blocks**.
+- **4573 values** in 30 files.
+- **1999 in tables**, **2537 in prose**, **37 in fenced code blocks**.
 - 28 indexed corpus documents, the bibliography register (29 Markdown files under `corpus/`) and the export `dist/tables.csv`.
-- 310 values carry a note: an approximation, a range, a separator that can be read two ways or a derived marker.
+- 309 values carry a note: an approximation, a range, a separator that can be read two ways or a derived marker.
 
 ## Ten files with the most values
 
@@ -31,7 +31,7 @@ Corpus release: `0.6`. Schema version: `1`.
 | Meaning | Values | What it covers |
 |---|---:|---|
 | emission | 537 | A mass of greenhouse gas, in a CO2e unit (tCO2e, ktCO2e, MtCO2e, kgCO2e). |
-| share | 237 | A proportion of a stated whole (a share of a total, in per cent). |
+| share | 236 | A proportion of a stated whole (a share of a total, in per cent). |
 | percentage | 442 | A percentage that is not a share of a stated whole: a rate, a change or a target. |
 | year | 1012 | A calendar year, a fiscal year, a date or a target year. |
 | count | 606 | A number of things: operators, sites, categories, countries, units of equipment. |
@@ -74,10 +74,10 @@ Corpus release: `0.6`. Schema version: `1`.
 | `corpus/24-data-centres-ai-demand.md` | 88 | 0 | 88 | 0 |
 | `corpus/reference/bibliography.md` | 465 | 0 | 465 | 0 |
 | `corpus/reference/company-data-cards.md` | 1571 | 579 | 992 | 0 |
-| `corpus/reference/glossary.md` | 27 | 0 | 27 | 0 |
+| `corpus/reference/glossary.md` | 26 | 0 | 26 | 0 |
 | `corpus/reference/verification.md` | 573 | 528 | 45 | 0 |
 | `dist/tables.csv` | 563 | 563 | 0 | 0 |
-| **Total** | **4574** | **1999** | **2538** | **37** |
+| **Total** | **4573** | **1999** | **2537** | **37** |
 
 ## Exported table values by source column
 
@@ -102,7 +102,7 @@ A value is never adjusted here. Where the printed form can be read in more than 
 | Note | Values |
 |---|---:|
 | printed as a range | 145 |
-| stated approximately | 143 |
+| stated approximately | 142 |
 | marked derived | 13 |
 | dot and three decimals: could be a thousands separator, read as printed | 11 |
 | percentage points, not per cent | 1 |
