@@ -1,197 +1,272 @@
 # Card reading, 2026-12-11
 
 Date: 2026-12-11. Question: decision 11 left 55 cards whose figures nobody had
-read. Twenty of them are read here, in the order [card-figure-inventory.md]
-(card-figure-inventory.md) lists them: batches 1 and 2, ten cards each. Each figure
-row gives the value as the document prints it, the printed page and the PDF page,
-and whether the card's value matches. No card, ledger row or site page changed.
+read. Thirty of them are read here, in the order [card-figure-inventory.md]
+(card-figure-inventory.md) lists them: three batches of ten. Each figure row gives
+the value as the document prints it, the page it prints on (printed page and PDF
+page), the page or place the card names, and whether the card's value matches. No
+card, ledger row or site page changed.
 
 ## Result
 
 | Figures | Count |
 |---|---:|
-| Cards read | 20 |
-| Figures registered in total | 98 |
-| Card value matches the page | 49 |
+| Cards read | 30 |
+| Figures registered in total | 132 |
+| Card value matches the page | 68 |
 | Card value differs from the page | 1 |
-| No card value to compare (the card names no figure) | 46 |
+| No card value to compare (the card names no figure) | 59 |
 | Image-only table (page opened, no text) | 1 |
-| Rounding note the page itself explains | 1 |
+| Card and page differ in something other than the figure | 3 |
+| Page placings that differ from what the card says | 3 (6 figure rows) |
 | Documents that could not be opened | 0 |
 
-**Nineteen of the twenty cards rest on a read page; one rests partly**
-(`ghgp-corp-2004`, whose counted tables are images). No card rests on nothing.
+**Can the figures the cards name be checked against the text layer?**
 
-## The twenty cards
+| State | Cards |
+|---|---:|
+| `readable` | 10 |
+| `no figure named` | 19 |
+| `image-only` | 1 |
 
-Batch 1, in the inventory's order: `telefonica-ar-2024`,
-`sba-sustainability-report-2025`, `adem-arcep`, `itu-l1470-2020`,
-`vantage-towers-sustainability-report-fy25`, `att-2025`, `ghgp-corp-2004`,
-`ghgp-scope3-standard-2011`, `itu-l1480`, `ghgp-product-standard-2011`.
+Twenty-nine of the thirty cards rest on a read page; `ghgp-corp-2004` rests
+partly, because its counted tables are images. No card rests on nothing.
 
-Batch 2, next in the same order: `ghgp-scope2-guidance-2015`, `gsma-mnz-2024`,
-`pcaf-2025`, `itu-l1450`, `itu-l1450-2025`, `telefonica-climate-action-plan-2026`,
-`itu-l1410`, `gsma-esg-metrics-2024`, `ghgp-ict-sector-guidance-2017`,
+## The thirty cards
+
+Batch 1: `telefonica-ar-2024`, `sba-sustainability-report-2025`, `adem-arcep`,
+`itu-l1470-2020`, `vantage-towers-sustainability-report-fy25`, `att-2025`,
+`ghgp-corp-2004`, `ghgp-scope3-standard-2011`, `itu-l1480`,
+`ghgp-product-standard-2011`.
+
+Batch 2: `ghgp-scope2-guidance-2015`, `gsma-mnz-2024`, `pcaf-2025`, `itu-l1450`,
+`itu-l1450-2025`, `telefonica-climate-action-plan-2026`, `itu-l1410`,
+`gsma-esg-metrics-2024`, `ghgp-ict-sector-guidance-2017`,
 `lunden-european-telecom-operators-2022`.
+
+Batch 3, cards twenty-one to thirty: `unctad-der-2024`,
+`ghgp-scope3-calculation-guidance-2013`, `cellnex-climate-transition-plan-2026`,
+`ghgp-faq`, `tim-brasil-cdp-climate-response-2026`, `dt-cr-2025`,
+`tpt-disclosure-framework-2023`, `american-tower-sustainability-report-2025`,
+`gsmai-true-north-2024`, `itu-l1390`.
 
 ## Method
 
-Each card names one file and its SHA-256. Eight of the twenty files were held
-under `.verify/`. The other eight downloads, made on 2026-12-11 with a browser user
-agent and the publisher's own page as referrer, all answered HTTP 200 (the request
-succeeded):
+Each card names one file and its SHA-256. The thirteen downloads made for this report
+(2026-12-11) all answered HTTP 200 (the request succeeded) and matched the checksum
+the card declares. The files of batch 3:
 
 | Card | HTTP | Bytes | SHA-256 against the card |
 |---|---:|---:|---|
-| `telefonica-ar-2024` | 200 | 41,273,417 | matches `b6c56d0a…3ba02d` |
-| `adem-arcep` | 200 | 4,023,320 | matches `b8e8030e…629b4` |
-| `itu-l1480` | 200 | 6,110,757 | matches `92e65a41…df83f` |
-| `ghgp-product-standard-2011` | 200 | 3,427,182 | matches `fdc21b79…d3c0c` |
-| `gsma-mnz-2024` | 200 | 7,737,292 | matches `551f39b0…d55f4` |
-| `itu-l1450` | 200 | 4,009,826 | matches `6b616b22…4cf218` |
-| `itu-l1410` | 200 | 5,129,958 | matches `34bb02a2…061d2a` |
-| `gsma-esg-metrics-2024` | 200 | 3,442,403 | matches `5b80120e…bab74f` |
+| `unctad-der-2024` | 200 | 12,405,084 | matches `122eba07…f9fe4` |
+| `ghgp-scope3-calculation-guidance-2013` | 200 | 2,134,603 | matches `d231248e…65432` |
+| `dt-cr-2025` | 200 | 6,208,897 | matches `e3abed95…7d30` |
+| `gsmai-true-north-2024` | 200 | 1,353,039 | matches `8d84fe68…11970` |
+| `itu-l1390` | 200 | 1,487,891 | matches `0b43373f…38862` |
 
-`itu-l1450` and `itu-l1450-2025` are two cards for one file: the SHA-256 is the same,
-so the file was fetched once and read once for both cards. No second fetch was made.
+No fetch was repeated for a document that had already matched. `itu-l1450` and
+`itu-l1450-2025` remain one file for two cards.
+
 Every read is the text layer of the named page, extracted page by page with PyPDF
 (a Python library that reads PDF pages). Where a figure sits in a chart, its label
 is text on the page and is read the same way. A table that exists only as a picture
-is reported `image-only`; no machine reading of an image was run this turn.
+is reported `image-only`; no machine reading of an image was run.
 
 ## Figures
 
-One row per figure. `Card says` is the value the card states for that figure, or
-`-` when the card states none. `State`: `match`, `differ`, `no card value`,
-`image-only`, `note`.
+One row per figure. `Page prints` is where the figure is. `Card says page` is the
+page, table or chapter the card names for it, or `-` when it names none. `State`:
+`match`, `differ`, `no card value`, `image-only`, `note`.
 
-| Card | Figure as the document prints it | Page (printed / PDF) | Card says | State | Note |
-|---|---|---|---|---|---|
-| `telefonica-ar-2024` | Scope 1: 122,874 tCO2e (2024) | p. 206 / 433 | - | `no card value` | Table 3, GHG emissions breakdown |
-| `telefonica-ar-2024` | Scope 2 (location-based method): 939,452 tCO2e | p. 206 / 433 | - | `no card value` | Table 3 |
-| `telefonica-ar-2024` | Scope 2 (market-based method): 152,327 tCO2e | p. 206 / 433 | - | `no card value` | Table 3 |
-| `telefonica-ar-2024` | Scope 1+2 (market-based method): 275,201 tCO2e | p. 206 / 433 | - | `no card value` | Table 3 |
-| `telefonica-ar-2024` | Scope 3, significant categories: 1,962,411 tCO2e | p. 206 / 433 | - | `no card value` | Table 3 |
-| `telefonica-ar-2024` | Total GHG emissions (Scope 1+2+3; market-based): 2,237,611 tCO2e | p. 206 / 433 | - | `no card value` | Table 3 |
-| `telefonica-ar-2024` | Total energy consumption: 6,059,374 MWh (2024) | p. 206 / 433 | - | `no card value` | Table 2, energy consumption evolution |
-| `sba-sustainability-report-2025` | we owned 46,328 towers (as of December 31, 2025) | p. 5 / 5 | 46,328 towers | `match` | also printed on p. 130 as IF-RE-000.A |
-| `sba-sustainability-report-2025` | 17,394 wireless towers in the United States and its territories | p. 6 / 6 | 17,394 | `match` |  |
-| `sba-sustainability-report-2025` | 28,934 towers in [nine countries, South Africa and Tanzania] | p. 6 / 6 | 28,934 | `match` |  |
-| `sba-sustainability-report-2025` | each of our towers had an average of 1.8 tenants | p. 5 / 5 | 1.8 tenants per tower | `match` | also p. 130 |
-| `sba-sustainability-report-2025` | Scope 1 9.3 (thousands of mtCO2e, 2025) | p. 112 / 114 | 9.3 | `match` | Table 6, Emissions |
-| `sba-sustainability-report-2025` | Scope 2 (location-based) 22.6 | p. 112 / 114 | 22.6 location-based | `match` | Table 6 |
-| `sba-sustainability-report-2025` | Scope 2 (market-based) 14.6 | p. 112 / 114 | 14.6 market-based | `match` | Table 6; the statement on p. 117 prints 14,643 t |
-| `sba-sustainability-report-2025` | Total scope 1 and scope 2 (market-based) 23.9 | p. 112 / 114 | 23.9 | `match` | Table 6 |
-| `sba-sustainability-report-2025` | Category 1: Purchased goods and services 45.3 | p. 112 / 114 | 45.3 | `match` | Table 6 |
-| `sba-sustainability-report-2025` | Category 13: Downstream leased assets 127.5 | p. 112 / 114 | 127.5 | `match` | Table 6 |
-| `sba-sustainability-report-2025` | Total scope 3 216.4 | p. 112 / 114 | 216.4 | `match` | Table 6 |
-| `sba-sustainability-report-2025` | GHG intensity per tower 0.5 (mtCO2e) | p. 112 / 114 | 0.5 tCO2e per tower | `match` | Table 6 |
-| `sba-sustainability-report-2025` | Total electricity consumption 54.5 (thousands of MWh) | p. 113 / 115 | 54.5 thousand MWh | `match` | Table 7, Energy |
-| `sba-sustainability-report-2025` | Electricity from renewable sources 22.3 | p. 113 / 115 | 22.3 | `match` | Table 7 |
-| `sba-sustainability-report-2025` | Electricity from non-renewable sources 32.1 | p. 113 / 115 | 32.1 | `match` | Table 7 |
-| `sba-sustainability-report-2025` | Total fuel consumption 35.5 | p. 113 / 115 | 35.5 | `match` | Table 7 |
-| `sba-sustainability-report-2025` | savings per U.S. tower are approximately 1.5-2.0 MWh annually, equivalent to nearly 1 metric tonne of CO2e | p. 89 / 91 | 1.5 to 2.0 MWh per U.S. tower per year | `match` |  |
-| `sba-sustainability-report-2025` | More than 5,200 of our U.S. towers have LED lighting systems | p. 89 / 91 | more than 5,200 towers converted | `match` |  |
-| `sba-sustainability-report-2025` | Electricity intensity per tower (MWh/towers) 0.8 | p. 113 / 115 | 1.2 MWh per tower, by the card's own arithmetic | `differ` | The card says its 1.2 is arithmetic on 54.5 GWh over 46,328 towers and not a figure SBA publishes; the report prints its own intensity, 0.8 MWh per tower. The two differ by the data-centre and office load the 54.5 contains. Left unchanged for the owner. |
-| `adem-arcep` | Téléphones 116 578 847 (2020) | p. 51 / 51 | - | `no card value` | Tableau récapitulatif, nombre d'unités |
-| `adem-arcep` | Smartphones 69 600 000 (2020) | p. 51 / 51 | - | `no card value` | same table |
-| `adem-arcep` | Objets connectés IoT 244 520 241 (2020) | p. 51 / 51 | - | `no card value` | same table; 776 083 961 for 2030 and 3 552 333 067 for 2050 |
-| `itu-l1470-2020` | Emission factors including supply chain and grid losses, 2025: 0.351 kg CO2e/kWh (perspective A) | p. 6 / 14 | - | `no card value` | Table 1, electricity emission factors |
-| `itu-l1470-2020` | Emission factors used for the SBT initiative, 2025: 0.281 kg CO2e/kWh (perspective B) | p. 6 / 14 | - | `no card value` | Table 1; the card names the two perspectives and no value |
-| `itu-l1470-2020` | Mobile network electricity consumption 90 TWh, 48 Mt CO2e in both perspectives (2015) | p. 7 / 15 | - | `no card value` | Table 2, ICT sector baseline for 2015 |
-| `vantage-towers-sustainability-report-fy25` | Towers 48 167 (count) | p. 10 / 10 | 48,167 towers | `match` | Our Global Footprint |
-| `vantage-towers-sustainability-report-fy25` | 16 979 GBT sites | p. 8 / 8 | 16,979 ground-based towers | `match` |  |
-| `vantage-towers-sustainability-report-fy25` | 29 424 RTT sites | p. 8 / 8 | 29,424 rooftop towers | `match` |  |
-| `vantage-towers-sustainability-report-fy25` | 1 764 DAS and Small Cell sites | p. 8 / 8 | 1,764 DAS and small-cell sites | `match` |  |
-| `vantage-towers-sustainability-report-fy25` | Total Energy consumption 164 315 MWh | p. 46 / 46 | 164,315 MWh | `match` |  |
-| `vantage-towers-sustainability-report-fy25` | Renewable energy consumption 159 686 MWh | p. 46 / 46 | 159,686 MWh | `match` |  |
-| `vantage-towers-sustainability-report-fy25` | Non-renewable energy consumption 4 629 MWh | p. 46 / 46 | 4,629 MWh | `match` |  |
-| `vantage-towers-sustainability-report-fy25` | Total energy production 3 427 MWh | p. 46 / 46 | 3,427 MWh | `match` |  |
-| `vantage-towers-sustainability-report-fy25` | Scope 1 3 273 tCO2e | p. 46 / 46 | 3,273 | `match` |  |
-| `vantage-towers-sustainability-report-fy25` | Scope 2 (Market-based) 165 tCO2e | p. 46 / 46 | 165 | `match` |  |
-| `vantage-towers-sustainability-report-fy25` | Scope 3 338 575 tCO2e | p. 46 / 46 | 338,575 | `match` |  |
-| `vantage-towers-sustainability-report-fy25` | Category 1 Goods & Services 26 383 | p. 46 / 46 | 26,383 | `match` |  |
-| `vantage-towers-sustainability-report-fy25` | Category 2 Capital Goods 141 161 | p. 46 / 46 | 141,161 | `match` |  |
-| `vantage-towers-sustainability-report-fy25` | Category 13 Downstream leased assets 120 022 | p. 46 / 46 | 120,022 | `match` |  |
-| `vantage-towers-sustainability-report-fy25` | Category 15 Investments 35 543 | p. 46 / 46 | 35,543 | `match` |  |
-| `vantage-towers-sustainability-report-fy25` | Total 342 014 tCO2e | p. 46 / 46 | 342,014 | `match` | p. 10 prints a footprint total of 342 016 and states that rounding makes the page total 2 units higher than the calculated value |
-| `vantage-towers-sustainability-report-fy25` | GHG Footprint (2) 342 016 tCO2e | p. 10 / 10 | 342,014 | `note` | The page itself explains the difference as rounding; not a card error. |
-| `att-2025` | Scope 1 0.53M (million MT CO2e, 2025 bar) | p. 13 / 13 | - | `no card value` | AT&T GHG inventory chart, labels read from the page |
-| `att-2025` | Scope 2 (market-based) 3.31M | p. 13 / 13 | - | `no card value` | same chart |
-| `att-2025` | Scope 3 7.83M | p. 13 / 13 | - | `no card value` | same chart; 0.53 + 3.31 + 7.83 = 11.67 |
-| `att-2025` | Total reported emissions 11.67M (2025) | p. 13 / 13 | - | `no card value` | same chart |
-| `att-2025` | 459,700 MT CO2e and 4,386,172 MT CO2e | p. 13 / 13 | - | `no card value` | the two callout figures on the page |
-| `ghgp-corp-2004` | Table 1, Table 2, Figure 4 and the other counted tables are images: the text layer of the page holds no value | p. 30 / 30 | - | `image-only` | The page was opened and its text extracted; the table is a picture, so no figure is confirmed from it. |
-| `ghgp-scope3-standard-2011` | Figure 5.4: coal mining 5 t CO2e; generator 100 t CO2e for 100 MWh; T&D losses 10 t CO2e; end user 90 t CO2e | p. 42 / 44 | - | `no card value` | the standard says all numbers are illustrative only; emission factor 1 t CO2e/MWh |
-| `ghgp-scope3-standard-2011` | Emission factor of the electricity sold by Company B: 1 t CO2e/MWh | p. 42 / 44 | - | `no card value` | same figure |
-| `itu-l1480` | avoided carbon emissions of 31.0 T over this lifetime (offshore wind turbine) | p. 115 / 125 | - | `no card value` | Table VII.6, quantification of effect 2.a.1.a) |
-| `itu-l1480` | Emission factor 0.826 kgCO2e/km (light commercial vehicle, diesel, 7% biodiesel) | p. 115 / 125 | - | `no card value` | consequence 2.a.1.b, maintenance travel |
-| `ghgp-product-standard-2011` | Coconuts 327,812 ha in 1988, 174,000 ha in 2008, difference -153,812 ha | p. 124 / 126 | - | `no card value` | Table B.2, worked example on land-use change |
-| `ghgp-product-standard-2011` | % growth that can be covered by crop to crop conversion 27.4 | p. 124 / 126 | - | `no card value` | Table B.2 |
-| `ghgp-scope2-guidance-2015` | U.S. operations 5,000 MWh: 1,000 MWh PPA with REC retention, 2,000 MWh REC bundled with energy, 1,000 MWh REC not bundled, 1,000 MWh remaining energy without contractual instruments, each at 0 mt CO2e | p. 51 / 53 | - | `no card value` | worked example in chapter 6, Calculating Emissions |
-| `ghgp-scope2-guidance-2015` | total energy consumption 10,000 mwh; total scope 2 emissions for market-based method 2,250 mt co2e | p. 51 / 53 | - | `no card value` | same example; the card names the eight quality criteria and no value |
-| `gsma-mnz-2024` | Operational emissions fell in most regions between 2019 and 2022, led by a 50% reduction in Europe | p. 6 / 6 | - | `no card value` |  |
-| `gsma-mnz-2024` | operators reduced their emissions by 20-30% [North America, Latin America, Middle East and North Africa] | p. 6 / 6 | - | `no card value` |  |
-| `gsma-mnz-2024` | the industry's overall emissions, including Scope 3, [must] fall by around 7% per year to 2030 | p. 6 / 6 | - | `no card value` |  |
-| `gsma-mnz-2024` | combined Scope 1 and 2 (market-based) emissions fell 6% [2019-2022] | p. 6 / 6 | - | `no card value` |  |
-| `gsma-mnz-2024` | the average connection consumed around 30 kWh in 2022 | p. 6 / 6 | - | `no card value` |  |
-| `gsma-mnz-2024` | Operators disclosing to CDP purchased 50 TWh of renewable electricity in 2022 - one-third of their purchased electricity, up from 14% in 2019 | p. 6 / 6 | - | `no card value` |  |
-| `pcaf-2025` | Table 5.1-1: for reports published in 2025 onwards, every NACE Level 2 sector [scope 3 required] | p. 41 / 41 | - | `no card value` | the table the card names is on the page it names |
-| `pcaf-2025` | Table 5.1-2: score 1 = highest data quality, score 5 = lowest data quality | p. 46 / 46 | - | `no card value` | the table the card names is on the page it names |
-| `itu-l1450` | Table X.3, company data: 229 TWh electricity; 30 TWh renewables; 111 Mt CO2e scope 2; 8.4 Mt CO2e scope 1; 3.3 Mt CO2e selected scope 3 | p. 83 / 91 | - | `no card value` | networks, 2020 baseline |
-| `itu-l1450` | Table X.3, total: 270 TWh; 24 TWh renewables; 122 Mt CO2e scope 2; 18 Mt CO2e scope 1; 30 Mt CO2e scope 3 | p. 83 / 91 | - | `no card value` |  |
-| `itu-l1450` | Table X.3, original study total: 244 TWh; 24 TWh; 106 Mt CO2e; 18 Mt CO2e; 30 Mt CO2e | p. 83 / 91 | - | `no card value` |  |
-| `itu-l1450` | Table X.3, data centres: -23 TWh; -6 TWh renewables; -8.7 Mt CO2e scope 2; -0.8 Mt CO2e scope 1 | p. 83 / 91 | - | `no card value` | the study allocates data-centre load away from networks |
-| `itu-l1450-2025` | Table X.3, total: 270 TWh and 122 Mt CO2e scope 2 for the sector baseline | p. 83 / 91 | - | `no card value` | same file and SHA-256 as itu-l1450; one fetch served both cards |
-| `telefonica-climate-action-plan-2026` | Scope 1 61,860 tCO2e | p. 11 / 11 | 61,860 | `match` | 2025 inventory |
-| `telefonica-climate-action-plan-2026` | Scope 2 (market) 17,864 tCO2e | p. 11 / 11 | 17,864 | `match` | 2025 inventory |
-| `telefonica-climate-action-plan-2026` | Scope 3 2,373,258 tCO2e | p. 11 / 11 | 2,373,258 | `match` | 2025 inventory |
-| `telefonica-climate-action-plan-2026` | Total GHG emissions 2,452,982 tCO2e | p. 11 / 11 | 2,452,982 | `match` | 2025 inventory |
-| `telefonica-climate-action-plan-2026` | Category 1 1,555,706 tCO2e | p. 11 / 11 | - | `no card value` | the card says category 1 is the largest single line and names no value |
-| `telefonica-climate-action-plan-2026` | 96.7% of total emissions are currently indirect emissions from Telefonica's value chain | p. 10 / 10 | 96.7% | `match` |  |
-| `telefonica-climate-action-plan-2026` | Using the location-based method ... would have amounted to 575,478 tCO2e | p. 10 / 10 | 575,478 | `match` | the card places this figure on p. 11; the page that prints it is p. 10 |
-| `telefonica-climate-action-plan-2026` | Reduce total emissions by 90% (-90%) and -56% [scope 3] | p. 8 / 8 | -90% for scopes 1 and 2 and -56% for scope 3 by 2030 | `match` | interim targets on the 2015 and 2016 bases |
-| `itu-l1410` | 80 = (1-40%)x80+40%x((0x10+(1-0)x80x1/1)) | p. 112 / 124 | - | `no card value` | worked example of the 100/0 and 0/100 methods, Figure VI.1 |
-| `itu-l1410` | 66 = (1-40%)x80+40%x((0.5x10+(1-0.5)x80x1/1)) | p. 112 / 124 | - | `no card value` | worked example of the 50/50 method, Figure VI.2 |
-| `itu-l1410` | -35.55 = (1-0.5)x90%x(1-80x1/1) | p. 112 / 124 | - | `no card value` | same example |
-| `gsma-esg-metrics-2024` | Environment KPI table: GSMA-ENV-01, 1.1a and 1.1b, science-based targets and net zero target [Yes/No] | p. 22 / 22 | - | `no card value` | the framework prints definitions and no measured value |
-| `ghgp-ict-sector-guidance-2017` | ECD = 5,600 MWh/day >> EVoD = 17 MWh/day, 0.3 percent of the customer-domain energy use | p. 2-14 / 52 | - | `no card value` | screening test 1, telecommunications network services |
-| `ghgp-ict-sector-guidance-2017` | EVoD = 1,000 Gbps x 4 kWh/day-Gbps = 4,000 kWh/day or 4 MWh/day, 0.07 percent | p. 2-14 / 52 | - | `no card value` | screening test 2 |
-| `lunden-european-telecom-operators-2022` | Table 12, electricity consumption (TWh): 14.5 [ETNO Europe], 38.4 [EU-28], 39.5 [Europe-30], 2018 | p. 18 / 18 | 14.5 TWh, 38.4 TWh, 39.5 TWh | `match` |  |
-| `lunden-european-telecom-operators-2022` | Table 12, total CO2 emissions (Mt): 3.36 [ETNO Europe], 13.5 [EU-28], 14 [Europe-30] | p. 18 / 18 | 3.36 Mt, 13.5 Mt, 14 Mt | `match` |  |
-| `lunden-european-telecom-operators-2022` | Table 12, additional fuel and energy supply CO2e (scope 3) based on LCA (Mt CO2e): 0.67 [ETNO], 2.5 [Europe-30] | p. 18 / 18 | 0.67 Mt for ETNO Europe and 2.5 Mt for Europe-30 | `match` |  |
-| `lunden-european-telecom-operators-2022` | EU-27 total electricity consumption estimated at about 29 TWh for 2020, covering about 865 million subscriptions | p. 19 / 19 | EU-27 estimated at 29 TWh for 2020 | `match` |  |
-| `lunden-european-telecom-operators-2022` | Electricity consumption decreased 1% (from 14.5 TWh in 2018 to 14.3 TWh in 2020); renewable electricity rose from 10.3 to 12.2 TWh | p. 16 / 16 | ETNO operators' consumption fell from 14.5 to 14.3 TWh while renewable electricity rose from 10.3 to 12.2 TWh | `match` | also Table 13, 14,257 GWh and 12,200 GWh for 2020, p. 18 |
-| `lunden-european-telecom-operators-2022` | operational carbon intensity of the operators equaled 6.6-kg CO2 eq per subscription (excluding embodied emissions) | p. 24 / 24 | 6.6 kgCO2e per subscription in 2018 | `match` |  |
-| `lunden-european-telecom-operators-2022` | a total average of 26 kWh/subscription | p. 24 / 24 | 26 kWh per subscription | `match` |  |
-| `lunden-european-telecom-operators-2022` | an average EU electricity emission factor of 0.3-kg CO2e/kWh | p. 17 / 17 | average EU factor of 0.3 kgCO2e/kWh | `match` |  |
+| Card | Figure as the document prints it | Page prints (printed / PDF) | Card says page | Card says | State | Note |
+|---|---|---|---|---|---|---|
+| `telefonica-ar-2024` | Scope 1: 122,874 tCO2e (2024) | p. 206 / 433 | - | - | `no card value` | Table 3, GHG emissions breakdown |
+| `telefonica-ar-2024` | Scope 2 (location-based method): 939,452 tCO2e | p. 206 / 433 | - | - | `no card value` | Table 3 |
+| `telefonica-ar-2024` | Scope 2 (market-based method): 152,327 tCO2e | p. 206 / 433 | - | - | `no card value` | Table 3 |
+| `telefonica-ar-2024` | Scope 1+2 (market-based method): 275,201 tCO2e | p. 206 / 433 | - | - | `no card value` | Table 3 |
+| `telefonica-ar-2024` | Scope 3, significant categories: 1,962,411 tCO2e | p. 206 / 433 | - | - | `no card value` | Table 3 |
+| `telefonica-ar-2024` | Total GHG emissions (Scope 1+2+3; market-based): 2,237,611 tCO2e | p. 206 / 433 | - | - | `no card value` | Table 3 |
+| `telefonica-ar-2024` | Total energy consumption: 6,059,374 MWh (2024) | p. 206 / 433 | - | - | `no card value` | Table 2, energy consumption evolution |
+| `sba-sustainability-report-2025` | we owned 46,328 towers (as of December 31, 2025) | p. 5 / 5 | - | 46,328 towers | `match` | also printed on p. 130 as IF-RE-000.A |
+| `sba-sustainability-report-2025` | 17,394 wireless towers in the United States and its territories | p. 6 / 6 | - | 17,394 | `match` |  |
+| `sba-sustainability-report-2025` | 28,934 towers in [nine countries, South Africa and Tanzania] | p. 6 / 6 | - | 28,934 | `match` |  |
+| `sba-sustainability-report-2025` | each of our towers had an average of 1.8 tenants | p. 5 / 5 | - | 1.8 tenants per tower | `match` | also p. 130 |
+| `sba-sustainability-report-2025` | Scope 1 9.3 (thousands of mtCO2e, 2025) | p. 112 / 114 | - | 9.3 | `match` | Table 6, Emissions |
+| `sba-sustainability-report-2025` | Scope 2 (location-based) 22.6 | p. 112 / 114 | - | 22.6 location-based | `match` | Table 6 |
+| `sba-sustainability-report-2025` | Scope 2 (market-based) 14.6 | p. 112 / 114 | - | 14.6 market-based | `match` | Table 6; the statement on p. 117 prints 14,643 t |
+| `sba-sustainability-report-2025` | Total scope 1 and scope 2 (market-based) 23.9 | p. 112 / 114 | - | 23.9 | `match` | Table 6 |
+| `sba-sustainability-report-2025` | Category 1: Purchased goods and services 45.3 | p. 112 / 114 | - | 45.3 | `match` | Table 6 |
+| `sba-sustainability-report-2025` | Category 13: Downstream leased assets 127.5 | p. 112 / 114 | - | 127.5 | `match` | Table 6 |
+| `sba-sustainability-report-2025` | Total scope 3 216.4 | p. 112 / 114 | - | 216.4 | `match` | Table 6 |
+| `sba-sustainability-report-2025` | GHG intensity per tower 0.5 (mtCO2e) | p. 112 / 114 | - | 0.5 tCO2e per tower | `match` | Table 6 |
+| `sba-sustainability-report-2025` | Total electricity consumption 54.5 (thousands of MWh) | p. 113 / 115 | - | 54.5 thousand MWh | `match` | Table 7, Energy |
+| `sba-sustainability-report-2025` | Electricity from renewable sources 22.3 | p. 113 / 115 | - | 22.3 | `match` | Table 7 |
+| `sba-sustainability-report-2025` | Electricity from non-renewable sources 32.1 | p. 113 / 115 | - | 32.1 | `match` | Table 7 |
+| `sba-sustainability-report-2025` | Total fuel consumption 35.5 | p. 113 / 115 | - | 35.5 | `match` | Table 7 |
+| `sba-sustainability-report-2025` | savings per U.S. tower are approximately 1.5-2.0 MWh annually, equivalent to nearly 1 metric tonne of CO2e | p. 89 / 91 | - | 1.5 to 2.0 MWh per U.S. tower per year | `match` |  |
+| `sba-sustainability-report-2025` | More than 5,200 of our U.S. towers have LED lighting systems | p. 89 / 91 | - | more than 5,200 towers converted | `match` |  |
+| `sba-sustainability-report-2025` | Electricity intensity per tower (MWh/towers) 0.8 | p. 113 / 115 | - | 1.2 MWh per tower, by the card's own arithmetic | `differ` | The card says its 1.2 is arithmetic on 54.5 GWh over 46,328 towers and not a figure SBA publishes; the report prints its own intensity, 0.8 MWh per tower. The two differ by the data-centre and office load the 54.5 contains. Left unchanged for the owner. |
+| `adem-arcep` | Téléphones 116 578 847 (2020) | p. 51 / 51 | - | - | `no card value` | Tableau récapitulatif, nombre d'unités |
+| `adem-arcep` | Smartphones 69 600 000 (2020) | p. 51 / 51 | - | - | `no card value` | same table |
+| `adem-arcep` | Objets connectés IoT 244 520 241 (2020) | p. 51 / 51 | - | - | `no card value` | same table; 776 083 961 for 2030 and 3 552 333 067 for 2050 |
+| `itu-l1470-2020` | Emission factors including supply chain and grid losses, 2025: 0.351 kg CO2e/kWh (perspective A) | p. 6 / 14 | - | - | `no card value` | Table 1, electricity emission factors |
+| `itu-l1470-2020` | Emission factors used for the SBT initiative, 2025: 0.281 kg CO2e/kWh (perspective B) | p. 6 / 14 | - | - | `no card value` | Table 1; the card names the two perspectives and no value |
+| `itu-l1470-2020` | Mobile network electricity consumption 90 TWh, 48 Mt CO2e in both perspectives (2015) | p. 7 / 15 | - | - | `no card value` | Table 2, ICT sector baseline for 2015 |
+| `vantage-towers-sustainability-report-fy25` | Towers 48 167 (count) | p. 10 / 10 | - | 48,167 towers | `match` | Our Global Footprint |
+| `vantage-towers-sustainability-report-fy25` | 16 979 GBT sites | p. 8 / 8 | - | 16,979 ground-based towers | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | 29 424 RTT sites | p. 8 / 8 | - | 29,424 rooftop towers | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | 1 764 DAS and Small Cell sites | p. 8 / 8 | - | 1,764 DAS and small-cell sites | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Total Energy consumption 164 315 MWh | p. 46 / 46 | - | 164,315 MWh | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Renewable energy consumption 159 686 MWh | p. 46 / 46 | - | 159,686 MWh | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Non-renewable energy consumption 4 629 MWh | p. 46 / 46 | - | 4,629 MWh | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Total energy production 3 427 MWh | p. 46 / 46 | - | 3,427 MWh | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Scope 1 3 273 tCO2e | p. 46 / 46 | - | 3,273 | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Scope 2 (Market-based) 165 tCO2e | p. 46 / 46 | - | 165 | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Scope 3 338 575 tCO2e | p. 46 / 46 | - | 338,575 | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Category 1 Goods & Services 26 383 | p. 46 / 46 | - | 26,383 | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Category 2 Capital Goods 141 161 | p. 46 / 46 | - | 141,161 | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Category 13 Downstream leased assets 120 022 | p. 46 / 46 | - | 120,022 | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Category 15 Investments 35 543 | p. 46 / 46 | - | 35,543 | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Total 342 014 tCO2e | p. 46 / 46 | - | 342,014 | `match` | p. 10 prints a footprint total of 342 016 and states that rounding makes the page total 2 units higher than the calculated value |
+| `vantage-towers-sustainability-report-fy25` | GHG Footprint (2) 342 016 tCO2e | p. 10 / 10 | - | 342,014 | `note` | The page itself explains the difference as rounding; not a card error. |
+| `att-2025` | Scope 1 0.53M (million MT CO2e, 2025 bar) | p. 13 / 13 | website KPI table | - | `no card value` | AT&T GHG inventory chart, labels read from the page |
+| `att-2025` | Scope 2 (market-based) 3.31M | p. 13 / 13 | website KPI table | - | `no card value` | same chart |
+| `att-2025` | Scope 3 7.83M | p. 13 / 13 | website KPI table | - | `no card value` | same chart; 0.53 + 3.31 + 7.83 = 11.67 |
+| `att-2025` | Total reported emissions 11.67M (2025) | p. 13 / 13 | website KPI table | - | `no card value` | same chart |
+| `att-2025` | 459,700 MT CO2e and 4,386,172 MT CO2e | p. 13 / 13 | p. 13 | - | `no card value` | the two callout figures on the page |
+| `ghgp-corp-2004` | Table 1, Table 2, Figure 4 and the other counted tables are images: the text layer of the page holds no value | p. 30 / 30 | - | - | `image-only` | The page was opened and its text extracted; the table is a picture, so no figure is confirmed from it. |
+| `ghgp-scope3-standard-2011` | Figure 5.4: coal mining 5 t CO2e; generator 100 t CO2e for 100 MWh; T&D losses 10 t CO2e; end user 90 t CO2e | p. 42 / 44 | - | - | `no card value` | the standard says all numbers are illustrative only; emission factor 1 t CO2e/MWh |
+| `ghgp-scope3-standard-2011` | Emission factor of the electricity sold by Company B: 1 t CO2e/MWh | p. 42 / 44 | - | - | `no card value` | same figure |
+| `itu-l1480` | avoided carbon emissions of 31.0 T over this lifetime (offshore wind turbine) | p. 115 / 125 | - | - | `no card value` | Table VII.6, quantification of effect 2.a.1.a) |
+| `itu-l1480` | Emission factor 0.826 kgCO2e/km (light commercial vehicle, diesel, 7% biodiesel) | p. 115 / 125 | - | - | `no card value` | consequence 2.a.1.b, maintenance travel |
+| `ghgp-product-standard-2011` | Coconuts 327,812 ha in 1988, 174,000 ha in 2008, difference -153,812 ha | p. 124 / 126 | - | - | `no card value` | Table B.2, worked example on land-use change |
+| `ghgp-product-standard-2011` | % growth that can be covered by crop to crop conversion 27.4 | p. 124 / 126 | - | - | `no card value` | Table B.2 |
+| `ghgp-scope2-guidance-2015` | U.S. operations 5,000 MWh: 1,000 MWh PPA with REC retention, 2,000 MWh REC bundled with energy, 1,000 MWh REC not bundled, 1,000 MWh remaining energy without contractual instruments, each at 0 mt CO2e | p. 51 / 53 | - | - | `no card value` | worked example in chapter 6, Calculating Emissions |
+| `ghgp-scope2-guidance-2015` | total energy consumption 10,000 mwh; total scope 2 emissions for market-based method 2,250 mt co2e | p. 51 / 53 | - | - | `no card value` | same example; the card names the eight quality criteria and no value |
+| `gsma-mnz-2024` | Operational emissions fell in most regions between 2019 and 2022, led by a 50% reduction in Europe | p. 6 / 6 | - | - | `no card value` |  |
+| `gsma-mnz-2024` | operators reduced their emissions by 20-30% [North America, Latin America, Middle East and North Africa] | p. 6 / 6 | - | - | `no card value` |  |
+| `gsma-mnz-2024` | the industry's overall emissions, including Scope 3, [must] fall by around 7% per year to 2030 | p. 6 / 6 | - | - | `no card value` |  |
+| `gsma-mnz-2024` | combined Scope 1 and 2 (market-based) emissions fell 6% [2019-2022] | p. 6 / 6 | - | - | `no card value` |  |
+| `gsma-mnz-2024` | the average connection consumed around 30 kWh in 2022 | p. 6 / 6 | - | - | `no card value` |  |
+| `gsma-mnz-2024` | Operators disclosing to CDP purchased 50 TWh of renewable electricity in 2022 - one-third of their purchased electricity, up from 14% in 2019 | p. 6 / 6 | - | - | `no card value` |  |
+| `pcaf-2025` | Table 5.1-1: for reports published in 2025 onwards, every NACE Level 2 sector [scope 3 required] | p. 41 / 41 | p. 41 | - | `no card value` | the table the card names is on the page it names |
+| `pcaf-2025` | Table 5.1-2: score 1 = highest data quality, score 5 = lowest data quality | p. 46 / 46 | p. 46 | - | `no card value` | the table the card names is on the page it names |
+| `itu-l1450` | Table X.3, company data: 229 TWh electricity; 30 TWh renewables; 111 Mt CO2e scope 2; 8.4 Mt CO2e scope 1; 3.3 Mt CO2e selected scope 3 | p. 83 / 91 | - | - | `no card value` | networks, 2020 baseline |
+| `itu-l1450` | Table X.3, total: 270 TWh; 24 TWh renewables; 122 Mt CO2e scope 2; 18 Mt CO2e scope 1; 30 Mt CO2e scope 3 | p. 83 / 91 | - | - | `no card value` |  |
+| `itu-l1450` | Table X.3, original study total: 244 TWh; 24 TWh; 106 Mt CO2e; 18 Mt CO2e; 30 Mt CO2e | p. 83 / 91 | - | - | `no card value` |  |
+| `itu-l1450` | Table X.3, data centres: -23 TWh; -6 TWh renewables; -8.7 Mt CO2e scope 2; -0.8 Mt CO2e scope 1 | p. 83 / 91 | - | - | `no card value` | the study allocates data-centre load away from networks |
+| `itu-l1450-2025` | Table X.3, total: 270 TWh and 122 Mt CO2e scope 2 for the sector baseline | p. 83 / 91 | - | - | `no card value` | same file and SHA-256 as itu-l1450; one fetch served both cards |
+| `telefonica-climate-action-plan-2026` | Scope 1 61,860 tCO2e | p. 11 / 11 | p. 11 | 61,860 | `match` | 2025 inventory |
+| `telefonica-climate-action-plan-2026` | Scope 2 (market) 17,864 tCO2e | p. 11 / 11 | p. 11 | 17,864 | `match` | 2025 inventory |
+| `telefonica-climate-action-plan-2026` | Scope 3 2,373,258 tCO2e | p. 11 / 11 | p. 11 | 2,373,258 | `match` | 2025 inventory |
+| `telefonica-climate-action-plan-2026` | Total GHG emissions 2,452,982 tCO2e | p. 11 / 11 | p. 11 | 2,452,982 | `match` | 2025 inventory |
+| `telefonica-climate-action-plan-2026` | Category 1 1,555,706 tCO2e | p. 11 / 11 | - | - | `no card value` | the card says category 1 is the largest single line and names no value |
+| `telefonica-climate-action-plan-2026` | 96.7% of total emissions are currently indirect emissions from Telefonica's value chain | p. 10 / 10 | - | 96.7% | `match` |  |
+| `telefonica-climate-action-plan-2026` | Using the location-based method ... would have amounted to 575,478 tCO2e | p. 10 / 10 | p. 11 | 575,478 | `match` | the card places this figure on p. 11; the page that prints it is p. 10 |
+| `telefonica-climate-action-plan-2026` | Reduce total emissions by 90% (-90%) and -56% [scope 3] | p. 8 / 8 | p. 8 | -90% for scopes 1 and 2 and -56% for scope 3 by 2030 | `match` | interim targets on the 2015 and 2016 bases |
+| `itu-l1410` | 80 = (1-40%)x80+40%x((0x10+(1-0)x80x1/1)) | p. 112 / 124 | - | - | `no card value` | worked example of the 100/0 and 0/100 methods, Figure VI.1 |
+| `itu-l1410` | 66 = (1-40%)x80+40%x((0.5x10+(1-0.5)x80x1/1)) | p. 112 / 124 | - | - | `no card value` | worked example of the 50/50 method, Figure VI.2 |
+| `itu-l1410` | -35.55 = (1-0.5)x90%x(1-80x1/1) | p. 112 / 124 | - | - | `no card value` | same example |
+| `gsma-esg-metrics-2024` | Environment KPI table: GSMA-ENV-01, 1.1a and 1.1b, science-based targets and net zero target [Yes/No] | p. 22 / 22 | - | - | `no card value` | the framework prints definitions and no measured value |
+| `ghgp-ict-sector-guidance-2017` | ECD = 5,600 MWh/day >> EVoD = 17 MWh/day, 0.3 percent of the customer-domain energy use | p. 2-14 / 52 | - | - | `no card value` | screening test 1, telecommunications network services |
+| `ghgp-ict-sector-guidance-2017` | EVoD = 1,000 Gbps x 4 kWh/day-Gbps = 4,000 kWh/day or 4 MWh/day, 0.07 percent | p. 2-14 / 52 | - | - | `no card value` | screening test 2 |
+| `lunden-european-telecom-operators-2022` | Table 12, electricity consumption (TWh): 14.5 [ETNO Europe], 38.4 [EU-28], 39.5 [Europe-30], 2018 | p. 18 / 18 | - | 14.5 TWh, 38.4 TWh, 39.5 TWh | `match` |  |
+| `lunden-european-telecom-operators-2022` | Table 12, total CO2 emissions (Mt): 3.36 [ETNO Europe], 13.5 [EU-28], 14 [Europe-30] | p. 18 / 18 | - | 3.36 Mt, 13.5 Mt, 14 Mt | `match` |  |
+| `lunden-european-telecom-operators-2022` | Table 12, additional fuel and energy supply CO2e (scope 3) based on LCA (Mt CO2e): 0.67 [ETNO], 2.5 [Europe-30] | p. 18 / 18 | - | 0.67 Mt for ETNO Europe and 2.5 Mt for Europe-30 | `match` |  |
+| `lunden-european-telecom-operators-2022` | EU-27 total electricity consumption estimated at about 29 TWh for 2020, covering about 865 million subscriptions | p. 19 / 19 | - | EU-27 estimated at 29 TWh for 2020 | `match` |  |
+| `lunden-european-telecom-operators-2022` | Electricity consumption decreased 1% (from 14.5 TWh in 2018 to 14.3 TWh in 2020); renewable electricity rose from 10.3 to 12.2 TWh | p. 16 / 16 | - | ETNO operators' consumption fell from 14.5 to 14.3 TWh while renewable electricity rose from 10.3 to 12.2 TWh | `match` | also Table 13, 14,257 GWh and 12,200 GWh for 2020, p. 18 |
+| `lunden-european-telecom-operators-2022` | operational carbon intensity of the operators equaled 6.6-kg CO2 eq per subscription (excluding embodied emissions) | p. 24 / 24 | - | 6.6 kgCO2e per subscription in 2018 | `match` |  |
+| `lunden-european-telecom-operators-2022` | a total average of 26 kWh/subscription | p. 24 / 24 | - | 26 kWh per subscription | `match` |  |
+| `lunden-european-telecom-operators-2022` | an average EU electricity emission factor of 0.3-kg CO2e/kWh | p. 17 / 17 | - | average EU factor of 0.3 kgCO2e/kWh | `match` |  |
+| `unctad-der-2024` | Table III.1, Liu et al. (2020): 450-550 TWh in 2017; 600-800 TWh in 2020 (projection) | p. 79 / 109 | chapter III | - | `no card value` | the card names chapter III and no figure |
+| `unctad-der-2024` | Table III.1, Hintemann (2020): 310-330 TWh in 2018 (400 TWh including cryptocurrency) | p. 79 / 109 | chapter III | - | `no card value` |  |
+| `unctad-der-2024` | Table III.1, Hintemann and Hinterholzer (2022): 270-380 TWh in 2020 (350-500 TWh including cryptocurrency) | p. 79 / 109 | chapter III | - | `no card value` |  |
+| `ghgp-scope3-calculation-guidance-2013` | Figure 1.1: the four calculation methods for category 1, supplier-specific, hybrid, average-data and spend-based [no value printed] | p. 21 / 21 | - | - | `no card value` | the card names no figure and no page for one |
+| `ghgp-scope3-calculation-guidance-2013` | Figure 3.1: energy emission factors to use for category 3 [no value printed] | p. 43 / 43 | - | - | `no card value` |  |
+| `cellnex-climate-transition-plan-2026` | GHG intensity per site (tCO2e/site, market-based): 1 tCO2e/site in the lowest country, 12 tCO2e/site in the highest | p. 11 / 13 | - | 1 to 12 tCO2e/site by country in 2025 | `match` | ten countries, each with its site count and its intensity |
+| `cellnex-climate-transition-plan-2026` | the ten country site counts of p. 11 sum to 113,801 sites | p. 11 / 13 | - | 113,801 sites | `note` | the page prints the country counts and their intensities and no group total; the card's 113,801 is their arithmetic |
+| `cellnex-climate-transition-plan-2026` | Scope 1 5,137 tCO2e, c.1% of the total, mainly generators, fleet and fugitive refrigerant | p. 12 / 12 | - | 5,137 tCO2e | `match` |  |
+| `cellnex-climate-transition-plan-2026` | Scope 2 28 tCO2e, attributable to purchased district cooling | p. 12 / 12 | - | 28 tCO2e | `match` |  |
+| `cellnex-climate-transition-plan-2026` | 400 GWh/year, 28% of 2025 electricity consumption, 10-year Virtual PPA signed in 2024 | p. 5 / 5 | - | 400 GWh/year power purchase agreement (PPA) to 2035 | `note` | the figure matches; the page dates a 10-year virtual PPA to 2024 and the card says to 2035, so the end year is not the one printed |
+| `tim-brasil-cdp-climate-response-2026` | gross Scope 1 emissions 12,008.147 tCO2e for the year ended 31 December 2025 | p. 150 (PDF 151) / 151 | C7.6 | 12,008.147 tCO2e | `match` | the export prints its page numbers one lower than the PDF page |
+| `tim-brasil-cdp-climate-response-2026` | location-based Scope 2 11,876.429 tCO2e, from 257,716.35 MWh purchased | p. 136 (PDF 137) / 137 | C7.7 | 11,876.429 tCO2e | `match` | the printed number is one lower than the PDF page, as on p. 150 |
+| `tim-brasil-cdp-climate-response-2026` | market-based Scope 2 remained at zero | p. 103 (PDF 104) / 104 | C7.7 | 0 tCO2e | `match` |  |
+| `dt-cr-2025` | Fixed line devices refurbishing 2,451,124 | p. 58 / 58 | p. 58 | 2,451,124 | `match` |  |
+| `dt-cr-2025` | Mobile devices refurbishing 224,077 | p. 58 / 58 | p. 58 | 224,077 | `match` |  |
+| `tpt-disclosure-framework-2023` | the Framework breaks five Elements down into 19 Sub-Elements | p. 21 / 21 | - | 19 sub-elements | `no card value` | the card names the count and no figure |
+| `american-tower-sustainability-report-2025` | ~150,000 communications sites at 31 December 2025 | p. 3 / 3 | - | about 150,000 communications sites | `match` |  |
+| `american-tower-sustainability-report-2025` | 42,000+ sites in the United States and Canada | p. 3 / 3 | - | 42,000+ in the United States and Canada | `match` |  |
+| `american-tower-sustainability-report-2025` | 107,000+ sites in international markets | p. 3 / 3 | - | 107,000+ in international markets | `match` |  |
+| `american-tower-sustainability-report-2025` | 30 data center facilities across 11 United States markets | p. 3 / 3 | - | 30 data-centre facilities | `match` |  |
+| `american-tower-sustainability-report-2025` | 30% reduction in GHG emissions intensity per MWh procured or generated by 2035 from a 2025 base year | p. 2 / 2 | - | 30% reduction in greenhouse gas emissions intensity per MWh by 2035 | `match` |  |
+| `american-tower-sustainability-report-2025` | 25% increase in on-site renewable energy generation over the same period | p. 2 / 2 | - | 25% increase in on-site renewable generation | `match` |  |
+| `american-tower-sustainability-report-2025` | more than 20 countries | p. 2 / 2 | - | across 20+ countries | `match` |  |
+| `american-tower-sustainability-report-2025` | 15% reduction in GHG emissions intensity relative to energy consumed company-wide since 2020 | p. 8 / 8 | - | 15% reduction in Scope 1 and 2 emissions intensity since 2020 | `match` |  |
+| `american-tower-sustainability-report-2025` | ~133 GWh of on-site clean energy generated in 2025 | p. 8 / 8 | - | about 133 GWh of on-site clean energy generated in 2025 | `match` |  |
+| `american-tower-sustainability-report-2025` | renewable capacity of approximately 147 MW across nearly 19,000 sites | p. 8 / 8 | - | renewable capacity at about 147 MW across nearly 19,000 sites | `match` |  |
+| `american-tower-sustainability-report-2025` | approximately 25,500 sites equipped with lithium-ion batteries | p. 8 / 8 | - | lithium-ion batteries at about 25,500 sites | `match` |  |
+| `gsmai-true-north-2024` | the industry accounts for around 1% of energy use worldwide | p. 3 / 5 | - | - | `no card value` | the card names no figure |
+| `gsmai-true-north-2024` | around 115 megatonnes of carbon | p. 3 / 5 | - | - | `no card value` |  |
+| `gsmai-true-north-2024` | a lower share of the global total (0.3%) than for energy | p. 3 / 5 | - | - | `no card value` |  |
+| `itu-l1390` | Table III.1, traditional antenna: -101.63 dBm average RSRP, 6.56 average SINR, 79.19% LTE coverage ratio | p. 17 / 23 | - | - | `no card value` | appendix III worked example |
+| `itu-l1390` | Table III.1, lens antenna: -94.33 dBm average RSRP, 11.75 average SINR, 99.25% LTE coverage ratio | p. 17 / 23 | - | - | `no card value` | same table |
+| `itu-l1390` | clause 8 'Energy saving technologies for 5G RAN' heads the page printed 6 | p. 6 / 12 | p. 6 | - | `no card value` | the placing the card names for clause 8 is the page that prints it |
+| `itu-l1390` | clause 9 'AI-based energy saving for 5G RAN' heads the page printed 8 | p. 8 / 14 | p. 9 | - | `no card value` | the card says clause 9 runs 'from p. 9'; the heading prints on printed p. 8 |
+
+## Page placings that differ
+
+3 placings differ from what the card says. Each is counted once,
+however many figures it carries. All are registered and none is corrected.
+
+| Card | Card says | Page prints | Figures carried |
+|---|---|---|---:|
+| `att-2025` | website KPI table | p. 13 | 4 |
+| `telefonica-climate-action-plan-2026` | p. 11 | p. 10 | 1 |
+| `itu-l1390` | p. 9 | p. 8 | 1 |
+
+The first entry is the AT&T card: it sends the 2023-2025 values to the Corporate
+Responsibility KPIs table on the publisher's website, while the PDF prints the 2025
+bars in the chart on p. 13. The second is Telefonica's location-based 575,478 tCO2e,
+printed on p. 10 and placed on p. 11. The third is ITU L.1390 clause 9, which the
+card dates from p. 9 and which heads the page printed 8.
 
 ## Cards
 
-One row per card: what was read, and whether the card now rests on a read page.
+One row per card: what was read, whether the figures it names can be checked against
+the text layer, and whether the card now rests on a read page.
 
-| Card | Class | Figures | Match | Differ | No card value | Image-only | Rests on a read page |
-|---|---|---:|---:|---:|---:|---:|---|
-| `telefonica-ar-2024` | `has-figures` | 7 | 0 | 0 | 7 | 0 | yes, 7 figures read; the card names no value |
-| `sba-sustainability-report-2025` | `has-figures` | 19 | 18 | 1 | 0 | 0 | yes, 18 of 19 named values matched; 1 differs |
-| `adem-arcep` | `has-figures` | 3 | 0 | 0 | 3 | 0 | yes, 3 figures read; the card names no value |
-| `itu-l1470-2020` | `has-figures` | 3 | 0 | 0 | 3 | 0 | yes, 3 figures read; the card names no value |
-| `vantage-towers-sustainability-report-fy25` | `has-figures` | 17 | 16 | 0 | 0 | 0 | yes, 16 figures matched |
-| `att-2025` | `has-figures` | 5 | 0 | 0 | 5 | 0 | yes, 5 figures read; the card names no value |
-| `ghgp-corp-2004` | `has-figures` | 1 | 0 | 0 | 0 | 1 | partly: the page was opened, its table is an image |
-| `ghgp-scope3-standard-2011` | `has-figures` | 2 | 0 | 0 | 2 | 0 | yes, 2 figures read; the card names no value |
-| `itu-l1480` | `has-figures` | 2 | 0 | 0 | 2 | 0 | yes, 2 figures read; the card names no value |
-| `ghgp-product-standard-2011` | `has-figures` | 2 | 0 | 0 | 2 | 0 | yes, 2 figures read; the card names no value |
-| `ghgp-scope2-guidance-2015` | `has-figures` | 2 | 0 | 0 | 2 | 0 | yes, 2 figures read; the card names no value |
-| `gsma-mnz-2024` | `has-figures` | 6 | 0 | 0 | 6 | 0 | yes, 6 figures read; the card names no value |
-| `pcaf-2025` | `has-figures` | 2 | 0 | 0 | 2 | 0 | yes, the two tables the card names are on the pages it names; it names no value |
-| `itu-l1450` | `has-figures` | 4 | 0 | 0 | 4 | 0 | yes, 4 figures read; the card names no value |
-| `itu-l1450-2025` | `has-figures` | 1 | 0 | 0 | 1 | 0 | yes, 1 figure read from the same file as `itu-l1450`; no value named |
-| `telefonica-climate-action-plan-2026` | `has-figures` | 8 | 7 | 0 | 1 | 0 | yes, 7 of 7 named values matched |
-| `itu-l1410` | `has-figures` | 3 | 0 | 0 | 3 | 0 | yes, 3 figures read; the card names no value |
-| `gsma-esg-metrics-2024` | `has-figures` | 1 | 0 | 0 | 1 | 0 | yes, 1 page read; the card names no value |
-| `ghgp-ict-sector-guidance-2017` | `has-figures` | 2 | 0 | 0 | 2 | 0 | yes, 2 figures read; the card names no value |
-| `lunden-european-telecom-operators-2022` | `has-figures` | 8 | 8 | 0 | 0 | 0 | yes, 8 of 8 named values matched |
+| Card | Figures | Match | Differ | No card value | Image-only | Checkable | Rests on a read page |
+|---|---:|---:|---:|---:|---:|---|---|
+| `telefonica-ar-2024` | 7 | 0 | 0 | 7 | 0 | `no figure named` | yes, 7 figures read; the card names no value |
+| `sba-sustainability-report-2025` | 19 | 18 | 1 | 0 | 0 | `readable` | yes, 18 of 19 named values matched; 1 differs |
+| `adem-arcep` | 3 | 0 | 0 | 3 | 0 | `no figure named` | yes, 3 figures read; the card names no value |
+| `itu-l1470-2020` | 3 | 0 | 0 | 3 | 0 | `no figure named` | yes, 3 figures read; the card names no value |
+| `vantage-towers-sustainability-report-fy25` | 17 | 16 | 0 | 0 | 0 | `readable` | yes, 16 figures matched |
+| `att-2025` | 5 | 0 | 0 | 5 | 0 | `readable` | yes, 5 figures read; the card names no value |
+| `ghgp-corp-2004` | 1 | 0 | 0 | 0 | 1 | `image-only` | partly: the page was opened, its table is an image |
+| `ghgp-scope3-standard-2011` | 2 | 0 | 0 | 2 | 0 | `no figure named` | yes, 2 figures read; the card names no value |
+| `itu-l1480` | 2 | 0 | 0 | 2 | 0 | `no figure named` | yes, 2 figures read; the card names no value |
+| `ghgp-product-standard-2011` | 2 | 0 | 0 | 2 | 0 | `no figure named` | yes, 2 figures read; the card names no value |
+| `ghgp-scope2-guidance-2015` | 2 | 0 | 0 | 2 | 0 | `no figure named` | yes, 2 figures read; the card names no value |
+| `gsma-mnz-2024` | 6 | 0 | 0 | 6 | 0 | `no figure named` | yes, 6 figures read; the card names no value |
+| `pcaf-2025` | 2 | 0 | 0 | 2 | 0 | `no figure named` | yes, the two tables the card names are on the pages it names; it names no value |
+| `itu-l1450` | 4 | 0 | 0 | 4 | 0 | `no figure named` | yes, 4 figures read; the card names no value |
+| `itu-l1450-2025` | 1 | 0 | 0 | 1 | 0 | `no figure named` | yes, 1 figure read from the same file as `itu-l1450`; no value named |
+| `telefonica-climate-action-plan-2026` | 8 | 7 | 0 | 1 | 0 | `readable` | yes, 7 of 7 named values matched |
+| `itu-l1410` | 3 | 0 | 0 | 3 | 0 | `no figure named` | yes, 3 figures read; the card names no value |
+| `gsma-esg-metrics-2024` | 1 | 0 | 0 | 1 | 0 | `no figure named` | yes, 1 page read; the card names no value |
+| `ghgp-ict-sector-guidance-2017` | 2 | 0 | 0 | 2 | 0 | `no figure named` | yes, 2 figures read; the card names no value |
+| `lunden-european-telecom-operators-2022` | 8 | 8 | 0 | 0 | 0 | `readable` | yes, 8 of 8 named values matched |
+| `unctad-der-2024` | 3 | 0 | 0 | 3 | 0 | `no figure named` | yes, 3 figures read; the card names chapter III and no figure |
+| `ghgp-scope3-calculation-guidance-2013` | 2 | 0 | 0 | 2 | 0 | `no figure named` | yes, 2 figures read; the card names no figure |
+| `cellnex-climate-transition-plan-2026` | 5 | 3 | 0 | 0 | 0 | `readable` | yes, 3 of 3 named values matched; 2 notes |
+| `ghgp-faq` | 0 | 0 | 0 | 0 | 0 | `no figure named` | yes, pages read; the card names no figure |
+| `tim-brasil-cdp-climate-response-2026` | 3 | 3 | 0 | 0 | 0 | `readable` | yes, 3 of 3 named values matched |
+| `dt-cr-2025` | 2 | 2 | 0 | 0 | 0 | `readable` | yes, 2 of 2 named values matched; both on the page the card names |
+| `tpt-disclosure-framework-2023` | 1 | 0 | 0 | 1 | 0 | `no figure named` | yes, 1 figure read; the card names no figure |
+| `american-tower-sustainability-report-2025` | 11 | 11 | 0 | 0 | 0 | `readable` | yes, 11 of 11 named values matched |
+| `gsmai-true-north-2024` | 3 | 0 | 0 | 3 | 0 | `no figure named` | yes, 3 figures read; the card names no figure |
+| `itu-l1390` | 4 | 0 | 0 | 4 | 0 | `readable` | yes, 4 rows read; 1 placing differs |
 
 ## The one difference
 
@@ -200,36 +275,34 @@ over 46,328 towers is about **1.2 MWh per tower**, and says in the same sentence
 the quotient is the card's arithmetic and not a value SBA publishes. The report prints
 its own electricity intensity per tower on p. 113 (PDF 115): **0.8 MWh/tower**, because
 the 54.5 thousand MWh also covers data centres (13.2) and offices and warehouses (4.8).
-Both statements are true of the figures they use; the two intensities answer different
-questions. The card is left unchanged, and the owner decides whether the card should
-name 0.8 beside its own 1.2.
+The card is unchanged; the owner decides whether it should name 0.8 beside its 1.2.
 
-No other card's figure differs from its page. Two page placings in cards are off by
-one page and are registered, not corrected: Telefonica's 575,478 tCO2e prints on p. 10
-and the card puts it on p. 11, and `att-2025` points at a table on the publisher's
-website while the PDF prints the same 2025 bars in the chart on p. 13.
+Three further differences are not in the figure but in what surrounds it: Cellnex's
+site total is the sum of the ten printed country counts, its 400 GWh PPA is dated
+2024 by the page and 2035 by the card, and Vantage's p. 10 total of 342,016 carries
+the page's own rounding note. All three are rows with `note`.
 
 ## Image-only
 
-`ghgp-corp-2004`, p. 30 (PDF 30): the page carries the standard's worked example as a
-picture, so its figures are not in the text layer. The row is `image-only` and the page
-is named. No optical character recognition (a machine reading of the picture) was run.
+`ghgp-corp-2004`, p. 30 (PDF 30): the worked example is a picture, so no figure is
+confirmed from it. No optical character recognition (a machine reading of the picture)
+was run. No other page in the thirty cards needed that treatment.
 
 ## Documents not opened
 
-None. Every download answered HTTP 200 and matched the SHA-256 the card declares, so
-every figure above comes from a page of the declared file.
+None. Every download answered HTTP 200 and matched the SHA-256 the card declares.
 
 ## Not read
 
 - The image-only table of `ghgp-corp-2004` (p. 30), until the owner decides on a
   machine reading of the image.
-- The Corporate Responsibility KPIs page on the AT&T website, which the `att-2025` card
-  names beside the PDF.
-- The remaining 35 cards of the 55.
+- The Corporate Responsibility KPIs page on the AT&T website, which the `att-2025`
+  card names beside the PDF.
+- The remaining 25 cards of the 55.
 
 ## Decision
 
 The owner decides: whether to keep the SBA card's 1.2 MWh per tower or to cite the
-published 0.8 beside it; whether the `ghgp-corp-2004` image table should be read by
-machine, and by which tool; and whether the next batch is the 35 cards that remain.
+published 0.8 beside it; whether the three note rows and the three placings need a card
+change; whether the `ghgp-corp-2004` image table should be read by machine, and by
+which tool; and whether the next batch is the 25 cards that remain.

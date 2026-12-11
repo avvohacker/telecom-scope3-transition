@@ -7,7 +7,8 @@
    "page_pdf": "433",
    "card_says": "-",
    "state": "no card value",
-   "note": "Table 3, GHG emissions breakdown"
+   "note": "Table 3, GHG emissions breakdown",
+   "card_page": "-"
   },
   {
    "card": "telefonica-ar-2024",
@@ -16,7 +17,8 @@
    "page_pdf": "433",
    "card_says": "-",
    "state": "no card value",
-   "note": "Table 3"
+   "note": "Table 3",
+   "card_page": "-"
   },
   {
    "card": "telefonica-ar-2024",
@@ -25,7 +27,8 @@
    "page_pdf": "433",
    "card_says": "-",
    "state": "no card value",
-   "note": "Table 3"
+   "note": "Table 3",
+   "card_page": "-"
   },
   {
    "card": "telefonica-ar-2024",
@@ -34,7 +37,8 @@
    "page_pdf": "433",
    "card_says": "-",
    "state": "no card value",
-   "note": "Table 3"
+   "note": "Table 3",
+   "card_page": "-"
   },
   {
    "card": "telefonica-ar-2024",
@@ -43,7 +47,8 @@
    "page_pdf": "433",
    "card_says": "-",
    "state": "no card value",
-   "note": "Table 3"
+   "note": "Table 3",
+   "card_page": "-"
   },
   {
    "card": "telefonica-ar-2024",
@@ -52,7 +57,8 @@
    "page_pdf": "433",
    "card_says": "-",
    "state": "no card value",
-   "note": "Table 3"
+   "note": "Table 3",
+   "card_page": "-"
   },
   {
    "card": "telefonica-ar-2024",
@@ -61,7 +67,8 @@
    "page_pdf": "433",
    "card_says": "-",
    "state": "no card value",
-   "note": "Table 2, energy consumption evolution"
+   "note": "Table 2, energy consumption evolution",
+   "card_page": "-"
   },
   {
    "card": "sba-sustainability-report-2025",
@@ -70,7 +77,8 @@
    "page_pdf": "5",
    "card_says": "46,328 towers",
    "state": "match",
-   "note": "also printed on p. 130 as IF-RE-000.A"
+   "note": "also printed on p. 130 as IF-RE-000.A",
+   "card_page": "-"
   },
   {
    "card": "sba-sustainability-report-2025",
@@ -79,7 +87,8 @@
    "page_pdf": "6",
    "card_says": "17,394",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "sba-sustainability-report-2025",
@@ -88,7 +97,8 @@
    "page_pdf": "6",
    "card_says": "28,934",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "sba-sustainability-report-2025",
@@ -97,7 +107,8 @@
    "page_pdf": "5",
    "card_says": "1.8 tenants per tower",
    "state": "match",
-   "note": "also p. 130"
+   "note": "also p. 130",
+   "card_page": "-"
   },
   {
    "card": "sba-sustainability-report-2025",
@@ -106,7 +117,8 @@
    "page_pdf": "114",
    "card_says": "9.3",
    "state": "match",
-   "note": "Table 6, Emissions"
+   "note": "Table 6, Emissions",
+   "card_page": "-"
   },
   {
    "card": "sba-sustainability-report-2025",
@@ -115,7 +127,8 @@
    "page_pdf": "114",
    "card_says": "22.6 location-based",
    "state": "match",
-   "note": "Table 6"
+   "note": "Table 6",
+   "card_page": "-"
   },
   {
    "card": "sba-sustainability-report-2025",
@@ -124,7 +137,8 @@
    "page_pdf": "114",
    "card_says": "14.6 market-based",
    "state": "match",
-   "note": "Table 6; the statement on p. 117 prints 14,643 t"
+   "note": "Table 6; the statement on p. 117 prints 14,643 t",
+   "card_page": "-"
   },
   {
    "card": "sba-sustainability-report-2025",
@@ -133,7 +147,8 @@
    "page_pdf": "114",
    "card_says": "23.9",
    "state": "match",
-   "note": "Table 6"
+   "note": "Table 6",
+   "card_page": "-"
   },
   {
    "card": "sba-sustainability-report-2025",
@@ -142,7 +157,8 @@
    "page_pdf": "114",
    "card_says": "45.3",
    "state": "match",
-   "note": "Table 6"
+   "note": "Table 6",
+   "card_page": "-"
   },
   {
    "card": "sba-sustainability-report-2025",
@@ -151,7 +167,8 @@
    "page_pdf": "114",
    "card_says": "127.5",
    "state": "match",
-   "note": "Table 6"
+   "note": "Table 6",
+   "card_page": "-"
   },
   {
    "card": "sba-sustainability-report-2025",
@@ -160,7 +177,8 @@
    "page_pdf": "114",
    "card_says": "216.4",
    "state": "match",
-   "note": "Table 6"
+   "note": "Table 6",
+   "card_page": "-"
   },
   {
    "card": "sba-sustainability-report-2025",
@@ -169,7 +187,8 @@
    "page_pdf": "114",
    "card_says": "0.5 tCO2e per tower",
    "state": "match",
-   "note": "Table 6"
+   "note": "Table 6",
+   "card_page": "-"
   },
   {
    "card": "sba-sustainability-report-2025",
@@ -178,7 +197,8 @@
    "page_pdf": "115",
    "card_says": "54.5 thousand MWh",
    "state": "match",
-   "note": "Table 7, Energy"
+   "note": "Table 7, Energy",
+   "card_page": "-"
   },
   {
    "card": "sba-sustainability-report-2025",
@@ -187,7 +207,8 @@
    "page_pdf": "115",
    "card_says": "22.3",
    "state": "match",
-   "note": "Table 7"
+   "note": "Table 7",
+   "card_page": "-"
   },
   {
    "card": "sba-sustainability-report-2025",
@@ -196,7 +217,8 @@
    "page_pdf": "115",
    "card_says": "32.1",
    "state": "match",
-   "note": "Table 7"
+   "note": "Table 7",
+   "card_page": "-"
   },
   {
    "card": "sba-sustainability-report-2025",
@@ -205,7 +227,8 @@
    "page_pdf": "115",
    "card_says": "35.5",
    "state": "match",
-   "note": "Table 7"
+   "note": "Table 7",
+   "card_page": "-"
   },
   {
    "card": "sba-sustainability-report-2025",
@@ -214,7 +237,8 @@
    "page_pdf": "91",
    "card_says": "1.5 to 2.0 MWh per U.S. tower per year",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "sba-sustainability-report-2025",
@@ -223,7 +247,8 @@
    "page_pdf": "91",
    "card_says": "more than 5,200 towers converted",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "sba-sustainability-report-2025",
@@ -232,7 +257,8 @@
    "page_pdf": "115",
    "card_says": "1.2 MWh per tower, by the card's own arithmetic",
    "state": "differ",
-   "note": "The card says its 1.2 is arithmetic on 54.5 GWh over 46,328 towers and not a figure SBA publishes; the report prints its own intensity, 0.8 MWh per tower. The two differ by the data-centre and office load the 54.5 contains. Left unchanged for the owner."
+   "note": "The card says its 1.2 is arithmetic on 54.5 GWh over 46,328 towers and not a figure SBA publishes; the report prints its own intensity, 0.8 MWh per tower. The two differ by the data-centre and office load the 54.5 contains. Left unchanged for the owner.",
+   "card_page": "-"
   },
   {
    "card": "adem-arcep",
@@ -241,7 +267,8 @@
    "page_pdf": "51",
    "card_says": "-",
    "state": "no card value",
-   "note": "Tableau récapitulatif, nombre d'unités"
+   "note": "Tableau récapitulatif, nombre d'unités",
+   "card_page": "-"
   },
   {
    "card": "adem-arcep",
@@ -250,7 +277,8 @@
    "page_pdf": "51",
    "card_says": "-",
    "state": "no card value",
-   "note": "same table"
+   "note": "same table",
+   "card_page": "-"
   },
   {
    "card": "adem-arcep",
@@ -259,7 +287,8 @@
    "page_pdf": "51",
    "card_says": "-",
    "state": "no card value",
-   "note": "same table; 776 083 961 for 2030 and 3 552 333 067 for 2050"
+   "note": "same table; 776 083 961 for 2030 and 3 552 333 067 for 2050",
+   "card_page": "-"
   },
   {
    "card": "itu-l1470-2020",
@@ -268,7 +297,8 @@
    "page_pdf": "14",
    "card_says": "-",
    "state": "no card value",
-   "note": "Table 1, electricity emission factors"
+   "note": "Table 1, electricity emission factors",
+   "card_page": "-"
   },
   {
    "card": "itu-l1470-2020",
@@ -277,7 +307,8 @@
    "page_pdf": "14",
    "card_says": "-",
    "state": "no card value",
-   "note": "Table 1; the card names the two perspectives and no value"
+   "note": "Table 1; the card names the two perspectives and no value",
+   "card_page": "-"
   },
   {
    "card": "itu-l1470-2020",
@@ -286,7 +317,8 @@
    "page_pdf": "15",
    "card_says": "-",
    "state": "no card value",
-   "note": "Table 2, ICT sector baseline for 2015"
+   "note": "Table 2, ICT sector baseline for 2015",
+   "card_page": "-"
   },
   {
    "card": "vantage-towers-sustainability-report-fy25",
@@ -295,7 +327,8 @@
    "page_pdf": "10",
    "card_says": "48,167 towers",
    "state": "match",
-   "note": "Our Global Footprint"
+   "note": "Our Global Footprint",
+   "card_page": "-"
   },
   {
    "card": "vantage-towers-sustainability-report-fy25",
@@ -304,7 +337,8 @@
    "page_pdf": "8",
    "card_says": "16,979 ground-based towers",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "vantage-towers-sustainability-report-fy25",
@@ -313,7 +347,8 @@
    "page_pdf": "8",
    "card_says": "29,424 rooftop towers",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "vantage-towers-sustainability-report-fy25",
@@ -322,7 +357,8 @@
    "page_pdf": "8",
    "card_says": "1,764 DAS and small-cell sites",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "vantage-towers-sustainability-report-fy25",
@@ -331,7 +367,8 @@
    "page_pdf": "46",
    "card_says": "164,315 MWh",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "vantage-towers-sustainability-report-fy25",
@@ -340,7 +377,8 @@
    "page_pdf": "46",
    "card_says": "159,686 MWh",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "vantage-towers-sustainability-report-fy25",
@@ -349,7 +387,8 @@
    "page_pdf": "46",
    "card_says": "4,629 MWh",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "vantage-towers-sustainability-report-fy25",
@@ -358,7 +397,8 @@
    "page_pdf": "46",
    "card_says": "3,427 MWh",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "vantage-towers-sustainability-report-fy25",
@@ -367,7 +407,8 @@
    "page_pdf": "46",
    "card_says": "3,273",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "vantage-towers-sustainability-report-fy25",
@@ -376,7 +417,8 @@
    "page_pdf": "46",
    "card_says": "165",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "vantage-towers-sustainability-report-fy25",
@@ -385,7 +427,8 @@
    "page_pdf": "46",
    "card_says": "338,575",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "vantage-towers-sustainability-report-fy25",
@@ -394,7 +437,8 @@
    "page_pdf": "46",
    "card_says": "26,383",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "vantage-towers-sustainability-report-fy25",
@@ -403,7 +447,8 @@
    "page_pdf": "46",
    "card_says": "141,161",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "vantage-towers-sustainability-report-fy25",
@@ -412,7 +457,8 @@
    "page_pdf": "46",
    "card_says": "120,022",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "vantage-towers-sustainability-report-fy25",
@@ -421,7 +467,8 @@
    "page_pdf": "46",
    "card_says": "35,543",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "vantage-towers-sustainability-report-fy25",
@@ -430,7 +477,8 @@
    "page_pdf": "46",
    "card_says": "342,014",
    "state": "match",
-   "note": "p. 10 prints a footprint total of 342 016 and states that rounding makes the page total 2 units higher than the calculated value"
+   "note": "p. 10 prints a footprint total of 342 016 and states that rounding makes the page total 2 units higher than the calculated value",
+   "card_page": "-"
   },
   {
    "card": "vantage-towers-sustainability-report-fy25",
@@ -439,7 +487,8 @@
    "page_pdf": "10",
    "card_says": "342,014",
    "state": "note",
-   "note": "The page itself explains the difference as rounding; not a card error."
+   "note": "The page itself explains the difference as rounding; not a card error.",
+   "card_page": "-"
   },
   {
    "card": "att-2025",
@@ -448,7 +497,8 @@
    "page_pdf": "13",
    "card_says": "-",
    "state": "no card value",
-   "note": "AT&T GHG inventory chart, labels read from the page"
+   "note": "AT&T GHG inventory chart, labels read from the page",
+   "card_page": "website KPI table"
   },
   {
    "card": "att-2025",
@@ -457,7 +507,8 @@
    "page_pdf": "13",
    "card_says": "-",
    "state": "no card value",
-   "note": "same chart"
+   "note": "same chart",
+   "card_page": "website KPI table"
   },
   {
    "card": "att-2025",
@@ -466,7 +517,8 @@
    "page_pdf": "13",
    "card_says": "-",
    "state": "no card value",
-   "note": "same chart; 0.53 + 3.31 + 7.83 = 11.67"
+   "note": "same chart; 0.53 + 3.31 + 7.83 = 11.67",
+   "card_page": "website KPI table"
   },
   {
    "card": "att-2025",
@@ -475,7 +527,8 @@
    "page_pdf": "13",
    "card_says": "-",
    "state": "no card value",
-   "note": "same chart"
+   "note": "same chart",
+   "card_page": "website KPI table"
   },
   {
    "card": "att-2025",
@@ -484,7 +537,8 @@
    "page_pdf": "13",
    "card_says": "-",
    "state": "no card value",
-   "note": "the two callout figures on the page"
+   "note": "the two callout figures on the page",
+   "card_page": "p. 13"
   },
   {
    "card": "ghgp-corp-2004",
@@ -493,7 +547,8 @@
    "page_pdf": "30",
    "card_says": "-",
    "state": "image-only",
-   "note": "The page was opened and its text extracted; the table is a picture, so no figure is confirmed from it."
+   "note": "The page was opened and its text extracted; the table is a picture, so no figure is confirmed from it.",
+   "card_page": "-"
   },
   {
    "card": "ghgp-scope3-standard-2011",
@@ -502,7 +557,8 @@
    "page_pdf": "44",
    "card_says": "-",
    "state": "no card value",
-   "note": "the standard says all numbers are illustrative only; emission factor 1 t CO2e/MWh"
+   "note": "the standard says all numbers are illustrative only; emission factor 1 t CO2e/MWh",
+   "card_page": "-"
   },
   {
    "card": "ghgp-scope3-standard-2011",
@@ -511,7 +567,8 @@
    "page_pdf": "44",
    "card_says": "-",
    "state": "no card value",
-   "note": "same figure"
+   "note": "same figure",
+   "card_page": "-"
   },
   {
    "card": "itu-l1480",
@@ -520,7 +577,8 @@
    "page_pdf": "125",
    "card_says": "-",
    "state": "no card value",
-   "note": "Table VII.6, quantification of effect 2.a.1.a)"
+   "note": "Table VII.6, quantification of effect 2.a.1.a)",
+   "card_page": "-"
   },
   {
    "card": "itu-l1480",
@@ -529,7 +587,8 @@
    "page_pdf": "125",
    "card_says": "-",
    "state": "no card value",
-   "note": "consequence 2.a.1.b, maintenance travel"
+   "note": "consequence 2.a.1.b, maintenance travel",
+   "card_page": "-"
   },
   {
    "card": "ghgp-product-standard-2011",
@@ -538,7 +597,8 @@
    "page_pdf": "126",
    "card_says": "-",
    "state": "no card value",
-   "note": "Table B.2, worked example on land-use change"
+   "note": "Table B.2, worked example on land-use change",
+   "card_page": "-"
   },
   {
    "card": "ghgp-product-standard-2011",
@@ -547,7 +607,8 @@
    "page_pdf": "126",
    "card_says": "-",
    "state": "no card value",
-   "note": "Table B.2"
+   "note": "Table B.2",
+   "card_page": "-"
   },
   {
    "card": "ghgp-scope2-guidance-2015",
@@ -556,7 +617,8 @@
    "page_pdf": "53",
    "card_says": "-",
    "state": "no card value",
-   "note": "worked example in chapter 6, Calculating Emissions"
+   "note": "worked example in chapter 6, Calculating Emissions",
+   "card_page": "-"
   },
   {
    "card": "ghgp-scope2-guidance-2015",
@@ -565,7 +627,8 @@
    "page_pdf": "53",
    "card_says": "-",
    "state": "no card value",
-   "note": "same example; the card names the eight quality criteria and no value"
+   "note": "same example; the card names the eight quality criteria and no value",
+   "card_page": "-"
   },
   {
    "card": "gsma-mnz-2024",
@@ -574,7 +637,8 @@
    "page_pdf": "6",
    "card_says": "-",
    "state": "no card value",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "gsma-mnz-2024",
@@ -583,7 +647,8 @@
    "page_pdf": "6",
    "card_says": "-",
    "state": "no card value",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "gsma-mnz-2024",
@@ -592,7 +657,8 @@
    "page_pdf": "6",
    "card_says": "-",
    "state": "no card value",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "gsma-mnz-2024",
@@ -601,7 +667,8 @@
    "page_pdf": "6",
    "card_says": "-",
    "state": "no card value",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "gsma-mnz-2024",
@@ -610,7 +677,8 @@
    "page_pdf": "6",
    "card_says": "-",
    "state": "no card value",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "gsma-mnz-2024",
@@ -619,7 +687,8 @@
    "page_pdf": "6",
    "card_says": "-",
    "state": "no card value",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "pcaf-2025",
@@ -628,7 +697,8 @@
    "page_pdf": "41",
    "card_says": "-",
    "state": "no card value",
-   "note": "the table the card names is on the page it names"
+   "note": "the table the card names is on the page it names",
+   "card_page": "p. 41"
   },
   {
    "card": "pcaf-2025",
@@ -637,7 +707,8 @@
    "page_pdf": "46",
    "card_says": "-",
    "state": "no card value",
-   "note": "the table the card names is on the page it names"
+   "note": "the table the card names is on the page it names",
+   "card_page": "p. 46"
   },
   {
    "card": "itu-l1450",
@@ -646,7 +717,8 @@
    "page_pdf": "91",
    "card_says": "-",
    "state": "no card value",
-   "note": "networks, 2020 baseline"
+   "note": "networks, 2020 baseline",
+   "card_page": "-"
   },
   {
    "card": "itu-l1450",
@@ -655,7 +727,8 @@
    "page_pdf": "91",
    "card_says": "-",
    "state": "no card value",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "itu-l1450",
@@ -664,7 +737,8 @@
    "page_pdf": "91",
    "card_says": "-",
    "state": "no card value",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "itu-l1450",
@@ -673,7 +747,8 @@
    "page_pdf": "91",
    "card_says": "-",
    "state": "no card value",
-   "note": "the study allocates data-centre load away from networks"
+   "note": "the study allocates data-centre load away from networks",
+   "card_page": "-"
   },
   {
    "card": "itu-l1450-2025",
@@ -682,7 +757,8 @@
    "page_pdf": "91",
    "card_says": "-",
    "state": "no card value",
-   "note": "same file and SHA-256 as itu-l1450; one fetch served both cards"
+   "note": "same file and SHA-256 as itu-l1450; one fetch served both cards",
+   "card_page": "-"
   },
   {
    "card": "telefonica-climate-action-plan-2026",
@@ -691,7 +767,8 @@
    "page_pdf": "11",
    "card_says": "61,860",
    "state": "match",
-   "note": "2025 inventory"
+   "note": "2025 inventory",
+   "card_page": "p. 11"
   },
   {
    "card": "telefonica-climate-action-plan-2026",
@@ -700,7 +777,8 @@
    "page_pdf": "11",
    "card_says": "17,864",
    "state": "match",
-   "note": "2025 inventory"
+   "note": "2025 inventory",
+   "card_page": "p. 11"
   },
   {
    "card": "telefonica-climate-action-plan-2026",
@@ -709,7 +787,8 @@
    "page_pdf": "11",
    "card_says": "2,373,258",
    "state": "match",
-   "note": "2025 inventory"
+   "note": "2025 inventory",
+   "card_page": "p. 11"
   },
   {
    "card": "telefonica-climate-action-plan-2026",
@@ -718,7 +797,8 @@
    "page_pdf": "11",
    "card_says": "2,452,982",
    "state": "match",
-   "note": "2025 inventory"
+   "note": "2025 inventory",
+   "card_page": "p. 11"
   },
   {
    "card": "telefonica-climate-action-plan-2026",
@@ -727,7 +807,8 @@
    "page_pdf": "11",
    "card_says": "-",
    "state": "no card value",
-   "note": "the card says category 1 is the largest single line and names no value"
+   "note": "the card says category 1 is the largest single line and names no value",
+   "card_page": "-"
   },
   {
    "card": "telefonica-climate-action-plan-2026",
@@ -736,7 +817,8 @@
    "page_pdf": "10",
    "card_says": "96.7%",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "telefonica-climate-action-plan-2026",
@@ -745,7 +827,8 @@
    "page_pdf": "10",
    "card_says": "575,478",
    "state": "match",
-   "note": "the card places this figure on p. 11; the page that prints it is p. 10"
+   "note": "the card places this figure on p. 11; the page that prints it is p. 10",
+   "card_page": "p. 11"
   },
   {
    "card": "telefonica-climate-action-plan-2026",
@@ -754,7 +837,8 @@
    "page_pdf": "8",
    "card_says": "-90% for scopes 1 and 2 and -56% for scope 3 by 2030",
    "state": "match",
-   "note": "interim targets on the 2015 and 2016 bases"
+   "note": "interim targets on the 2015 and 2016 bases",
+   "card_page": "p. 8"
   },
   {
    "card": "itu-l1410",
@@ -763,7 +847,8 @@
    "page_pdf": "124",
    "card_says": "-",
    "state": "no card value",
-   "note": "worked example of the 100/0 and 0/100 methods, Figure VI.1"
+   "note": "worked example of the 100/0 and 0/100 methods, Figure VI.1",
+   "card_page": "-"
   },
   {
    "card": "itu-l1410",
@@ -772,7 +857,8 @@
    "page_pdf": "124",
    "card_says": "-",
    "state": "no card value",
-   "note": "worked example of the 50/50 method, Figure VI.2"
+   "note": "worked example of the 50/50 method, Figure VI.2",
+   "card_page": "-"
   },
   {
    "card": "itu-l1410",
@@ -781,7 +867,8 @@
    "page_pdf": "124",
    "card_says": "-",
    "state": "no card value",
-   "note": "same example"
+   "note": "same example",
+   "card_page": "-"
   },
   {
    "card": "gsma-esg-metrics-2024",
@@ -790,7 +877,8 @@
    "page_pdf": "22",
    "card_says": "-",
    "state": "no card value",
-   "note": "the framework prints definitions and no measured value"
+   "note": "the framework prints definitions and no measured value",
+   "card_page": "-"
   },
   {
    "card": "ghgp-ict-sector-guidance-2017",
@@ -799,7 +887,8 @@
    "page_pdf": "52",
    "card_says": "-",
    "state": "no card value",
-   "note": "screening test 1, telecommunications network services"
+   "note": "screening test 1, telecommunications network services",
+   "card_page": "-"
   },
   {
    "card": "ghgp-ict-sector-guidance-2017",
@@ -808,7 +897,8 @@
    "page_pdf": "52",
    "card_says": "-",
    "state": "no card value",
-   "note": "screening test 2"
+   "note": "screening test 2",
+   "card_page": "-"
   },
   {
    "card": "lunden-european-telecom-operators-2022",
@@ -817,7 +907,8 @@
    "page_pdf": "18",
    "card_says": "14.5 TWh, 38.4 TWh, 39.5 TWh",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "lunden-european-telecom-operators-2022",
@@ -826,7 +917,8 @@
    "page_pdf": "18",
    "card_says": "3.36 Mt, 13.5 Mt, 14 Mt",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "lunden-european-telecom-operators-2022",
@@ -835,7 +927,8 @@
    "page_pdf": "18",
    "card_says": "0.67 Mt for ETNO Europe and 2.5 Mt for Europe-30",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "lunden-european-telecom-operators-2022",
@@ -844,7 +937,8 @@
    "page_pdf": "19",
    "card_says": "EU-27 estimated at 29 TWh for 2020",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "lunden-european-telecom-operators-2022",
@@ -853,7 +947,8 @@
    "page_pdf": "16",
    "card_says": "ETNO operators' consumption fell from 14.5 to 14.3 TWh while renewable electricity rose from 10.3 to 12.2 TWh",
    "state": "match",
-   "note": "also Table 13, 14,257 GWh and 12,200 GWh for 2020, p. 18"
+   "note": "also Table 13, 14,257 GWh and 12,200 GWh for 2020, p. 18",
+   "card_page": "-"
   },
   {
    "card": "lunden-european-telecom-operators-2022",
@@ -862,7 +957,8 @@
    "page_pdf": "24",
    "card_says": "6.6 kgCO2e per subscription in 2018",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "lunden-european-telecom-operators-2022",
@@ -871,7 +967,8 @@
    "page_pdf": "24",
    "card_says": "26 kWh per subscription",
    "state": "match",
-   "note": ""
+   "note": "",
+   "card_page": "-"
   },
   {
    "card": "lunden-european-telecom-operators-2022",
@@ -880,7 +977,348 @@
    "page_pdf": "17",
    "card_says": "average EU factor of 0.3 kgCO2e/kWh",
    "state": "match",
+   "note": "",
+   "card_page": "-"
+  },
+  {
+   "card": "unctad-der-2024",
+   "figure": "Table III.1, Liu et al. (2020): 450-550 TWh in 2017; 600-800 TWh in 2020 (projection)",
+   "page_printed": "79",
+   "page_pdf": "109",
+   "card_page": "chapter III",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the card names chapter III and no figure"
+  },
+  {
+   "card": "unctad-der-2024",
+   "figure": "Table III.1, Hintemann (2020): 310-330 TWh in 2018 (400 TWh including cryptocurrency)",
+   "page_printed": "79",
+   "page_pdf": "109",
+   "card_page": "chapter III",
+   "card_says": "-",
+   "state": "no card value",
    "note": ""
+  },
+  {
+   "card": "unctad-der-2024",
+   "figure": "Table III.1, Hintemann and Hinterholzer (2022): 270-380 TWh in 2020 (350-500 TWh including cryptocurrency)",
+   "page_printed": "79",
+   "page_pdf": "109",
+   "card_page": "chapter III",
+   "card_says": "-",
+   "state": "no card value",
+   "note": ""
+  },
+  {
+   "card": "ghgp-scope3-calculation-guidance-2013",
+   "figure": "Figure 1.1: the four calculation methods for category 1, supplier-specific, hybrid, average-data and spend-based [no value printed]",
+   "page_printed": "21",
+   "page_pdf": "21",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the card names no figure and no page for one"
+  },
+  {
+   "card": "ghgp-scope3-calculation-guidance-2013",
+   "figure": "Figure 3.1: energy emission factors to use for category 3 [no value printed]",
+   "page_printed": "43",
+   "page_pdf": "43",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": ""
+  },
+  {
+   "card": "cellnex-climate-transition-plan-2026",
+   "figure": "GHG intensity per site (tCO2e/site, market-based): 1 tCO2e/site in the lowest country, 12 tCO2e/site in the highest",
+   "page_printed": "11",
+   "page_pdf": "13",
+   "card_page": "-",
+   "card_says": "1 to 12 tCO2e/site by country in 2025",
+   "state": "match",
+   "note": "ten countries, each with its site count and its intensity"
+  },
+  {
+   "card": "cellnex-climate-transition-plan-2026",
+   "figure": "the ten country site counts of p. 11 sum to 113,801 sites",
+   "page_printed": "11",
+   "page_pdf": "13",
+   "card_page": "-",
+   "card_says": "113,801 sites",
+   "state": "note",
+   "note": "the page prints the country counts and their intensities and no group total; the card's 113,801 is their arithmetic"
+  },
+  {
+   "card": "cellnex-climate-transition-plan-2026",
+   "figure": "Scope 1 5,137 tCO2e, c.1% of the total, mainly generators, fleet and fugitive refrigerant",
+   "page_printed": "12",
+   "page_pdf": "12",
+   "card_page": "-",
+   "card_says": "5,137 tCO2e",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "cellnex-climate-transition-plan-2026",
+   "figure": "Scope 2 28 tCO2e, attributable to purchased district cooling",
+   "page_printed": "12",
+   "page_pdf": "12",
+   "card_page": "-",
+   "card_says": "28 tCO2e",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "cellnex-climate-transition-plan-2026",
+   "figure": "400 GWh/year, 28% of 2025 electricity consumption, 10-year Virtual PPA signed in 2024",
+   "page_printed": "5",
+   "page_pdf": "5",
+   "card_page": "-",
+   "card_says": "400 GWh/year power purchase agreement (PPA) to 2035",
+   "state": "note",
+   "note": "the figure matches; the page dates a 10-year virtual PPA to 2024 and the card says to 2035, so the end year is not the one printed"
+  },
+  {
+   "card": "tim-brasil-cdp-climate-response-2026",
+   "figure": "gross Scope 1 emissions 12,008.147 tCO2e for the year ended 31 December 2025",
+   "page_printed": "150 (PDF 151)",
+   "page_pdf": "151",
+   "card_page": "C7.6",
+   "card_says": "12,008.147 tCO2e",
+   "state": "match",
+   "note": "the export prints its page numbers one lower than the PDF page"
+  },
+  {
+   "card": "tim-brasil-cdp-climate-response-2026",
+   "figure": "location-based Scope 2 11,876.429 tCO2e, from 257,716.35 MWh purchased",
+   "page_printed": "136 (PDF 137)",
+   "page_pdf": "137",
+   "card_page": "C7.7",
+   "card_says": "11,876.429 tCO2e",
+   "state": "match",
+   "note": "the printed number is one lower than the PDF page, as on p. 150"
+  },
+  {
+   "card": "tim-brasil-cdp-climate-response-2026",
+   "figure": "market-based Scope 2 remained at zero",
+   "page_printed": "103 (PDF 104)",
+   "page_pdf": "104",
+   "card_page": "C7.7",
+   "card_says": "0 tCO2e",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "dt-cr-2025",
+   "figure": "Fixed line devices refurbishing 2,451,124",
+   "page_printed": "58",
+   "page_pdf": "58",
+   "card_page": "p. 58",
+   "card_says": "2,451,124",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "dt-cr-2025",
+   "figure": "Mobile devices refurbishing 224,077",
+   "page_printed": "58",
+   "page_pdf": "58",
+   "card_page": "p. 58",
+   "card_says": "224,077",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "tpt-disclosure-framework-2023",
+   "figure": "the Framework breaks five Elements down into 19 Sub-Elements",
+   "page_printed": "21",
+   "page_pdf": "21",
+   "card_page": "-",
+   "card_says": "19 sub-elements",
+   "state": "no card value",
+   "note": "the card names the count and no figure"
+  },
+  {
+   "card": "american-tower-sustainability-report-2025",
+   "figure": "~150,000 communications sites at 31 December 2025",
+   "page_printed": "3",
+   "page_pdf": "3",
+   "card_page": "-",
+   "card_says": "about 150,000 communications sites",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "american-tower-sustainability-report-2025",
+   "figure": "42,000+ sites in the United States and Canada",
+   "page_printed": "3",
+   "page_pdf": "3",
+   "card_page": "-",
+   "card_says": "42,000+ in the United States and Canada",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "american-tower-sustainability-report-2025",
+   "figure": "107,000+ sites in international markets",
+   "page_printed": "3",
+   "page_pdf": "3",
+   "card_page": "-",
+   "card_says": "107,000+ in international markets",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "american-tower-sustainability-report-2025",
+   "figure": "30 data center facilities across 11 United States markets",
+   "page_printed": "3",
+   "page_pdf": "3",
+   "card_page": "-",
+   "card_says": "30 data-centre facilities",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "american-tower-sustainability-report-2025",
+   "figure": "30% reduction in GHG emissions intensity per MWh procured or generated by 2035 from a 2025 base year",
+   "page_printed": "2",
+   "page_pdf": "2",
+   "card_page": "-",
+   "card_says": "30% reduction in greenhouse gas emissions intensity per MWh by 2035",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "american-tower-sustainability-report-2025",
+   "figure": "25% increase in on-site renewable energy generation over the same period",
+   "page_printed": "2",
+   "page_pdf": "2",
+   "card_page": "-",
+   "card_says": "25% increase in on-site renewable generation",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "american-tower-sustainability-report-2025",
+   "figure": "more than 20 countries",
+   "page_printed": "2",
+   "page_pdf": "2",
+   "card_page": "-",
+   "card_says": "across 20+ countries",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "american-tower-sustainability-report-2025",
+   "figure": "15% reduction in GHG emissions intensity relative to energy consumed company-wide since 2020",
+   "page_printed": "8",
+   "page_pdf": "8",
+   "card_page": "-",
+   "card_says": "15% reduction in Scope 1 and 2 emissions intensity since 2020",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "american-tower-sustainability-report-2025",
+   "figure": "~133 GWh of on-site clean energy generated in 2025",
+   "page_printed": "8",
+   "page_pdf": "8",
+   "card_page": "-",
+   "card_says": "about 133 GWh of on-site clean energy generated in 2025",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "american-tower-sustainability-report-2025",
+   "figure": "renewable capacity of approximately 147 MW across nearly 19,000 sites",
+   "page_printed": "8",
+   "page_pdf": "8",
+   "card_page": "-",
+   "card_says": "renewable capacity at about 147 MW across nearly 19,000 sites",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "american-tower-sustainability-report-2025",
+   "figure": "approximately 25,500 sites equipped with lithium-ion batteries",
+   "page_printed": "8",
+   "page_pdf": "8",
+   "card_page": "-",
+   "card_says": "lithium-ion batteries at about 25,500 sites",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "gsmai-true-north-2024",
+   "figure": "the industry accounts for around 1% of energy use worldwide",
+   "page_printed": "3",
+   "page_pdf": "5",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the card names no figure"
+  },
+  {
+   "card": "gsmai-true-north-2024",
+   "figure": "around 115 megatonnes of carbon",
+   "page_printed": "3",
+   "page_pdf": "5",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": ""
+  },
+  {
+   "card": "gsmai-true-north-2024",
+   "figure": "a lower share of the global total (0.3%) than for energy",
+   "page_printed": "3",
+   "page_pdf": "5",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": ""
+  },
+  {
+   "card": "itu-l1390",
+   "figure": "Table III.1, traditional antenna: -101.63 dBm average RSRP, 6.56 average SINR, 79.19% LTE coverage ratio",
+   "page_printed": "17",
+   "page_pdf": "23",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "appendix III worked example"
+  },
+  {
+   "card": "itu-l1390",
+   "figure": "Table III.1, lens antenna: -94.33 dBm average RSRP, 11.75 average SINR, 99.25% LTE coverage ratio",
+   "page_printed": "17",
+   "page_pdf": "23",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "same table"
+  },
+  {
+   "card": "itu-l1390",
+   "figure": "clause 8 'Energy saving technologies for 5G RAN' heads the page printed 6",
+   "page_printed": "6",
+   "page_pdf": "12",
+   "card_page": "p. 6",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the placing the card names for clause 8 is the page that prints it"
+  },
+  {
+   "card": "itu-l1390",
+   "figure": "clause 9 'AI-based energy saving for 5G RAN' heads the page printed 8",
+   "page_printed": "8",
+   "page_pdf": "14",
+   "card_page": "p. 9",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the card says clause 9 runs 'from p. 9'; the heading prints on printed p. 8"
   }
  ],
  "cards": {
@@ -890,7 +1328,9 @@
    "differ": 0,
    "no_card_value": 7,
    "image_only": 0,
-   "note": 0
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0
   },
   "sba-sustainability-report-2025": {
    "figures_read": 19,
@@ -898,7 +1338,9 @@
    "differ": 1,
    "no_card_value": 0,
    "image_only": 0,
-   "note": 0
+   "note": 0,
+   "checkable": "readable",
+   "placings": 0
   },
   "adem-arcep": {
    "figures_read": 3,
@@ -906,7 +1348,9 @@
    "differ": 0,
    "no_card_value": 3,
    "image_only": 0,
-   "note": 0
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0
   },
   "itu-l1470-2020": {
    "figures_read": 3,
@@ -914,7 +1358,9 @@
    "differ": 0,
    "no_card_value": 3,
    "image_only": 0,
-   "note": 0
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0
   },
   "vantage-towers-sustainability-report-fy25": {
    "figures_read": 17,
@@ -922,7 +1368,9 @@
    "differ": 0,
    "no_card_value": 0,
    "image_only": 0,
-   "note": 1
+   "note": 1,
+   "checkable": "readable",
+   "placings": 0
   },
   "att-2025": {
    "figures_read": 5,
@@ -930,7 +1378,9 @@
    "differ": 0,
    "no_card_value": 5,
    "image_only": 0,
-   "note": 0
+   "note": 0,
+   "checkable": "readable",
+   "placings": 4
   },
   "ghgp-corp-2004": {
    "figures_read": 1,
@@ -938,7 +1388,9 @@
    "differ": 0,
    "no_card_value": 0,
    "image_only": 1,
-   "note": 0
+   "note": 0,
+   "checkable": "image-only",
+   "placings": 0
   },
   "ghgp-scope3-standard-2011": {
    "figures_read": 2,
@@ -946,7 +1398,9 @@
    "differ": 0,
    "no_card_value": 2,
    "image_only": 0,
-   "note": 0
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0
   },
   "itu-l1480": {
    "figures_read": 2,
@@ -954,7 +1408,9 @@
    "differ": 0,
    "no_card_value": 2,
    "image_only": 0,
-   "note": 0
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0
   },
   "ghgp-product-standard-2011": {
    "figures_read": 2,
@@ -962,7 +1418,9 @@
    "differ": 0,
    "no_card_value": 2,
    "image_only": 0,
-   "note": 0
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0
   },
   "ghgp-scope2-guidance-2015": {
    "figures_read": 2,
@@ -970,7 +1428,9 @@
    "differ": 0,
    "no_card_value": 2,
    "image_only": 0,
-   "note": 0
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0
   },
   "gsma-mnz-2024": {
    "figures_read": 6,
@@ -978,7 +1438,9 @@
    "differ": 0,
    "no_card_value": 6,
    "image_only": 0,
-   "note": 0
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0
   },
   "pcaf-2025": {
    "figures_read": 2,
@@ -986,7 +1448,9 @@
    "differ": 0,
    "no_card_value": 2,
    "image_only": 0,
-   "note": 0
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0
   },
   "itu-l1450": {
    "figures_read": 4,
@@ -994,7 +1458,9 @@
    "differ": 0,
    "no_card_value": 4,
    "image_only": 0,
-   "note": 0
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0
   },
   "itu-l1450-2025": {
    "figures_read": 1,
@@ -1002,7 +1468,9 @@
    "differ": 0,
    "no_card_value": 1,
    "image_only": 0,
-   "note": 0
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0
   },
   "telefonica-climate-action-plan-2026": {
    "figures_read": 8,
@@ -1010,7 +1478,9 @@
    "differ": 0,
    "no_card_value": 1,
    "image_only": 0,
-   "note": 0
+   "note": 0,
+   "checkable": "readable",
+   "placings": 1
   },
   "itu-l1410": {
    "figures_read": 3,
@@ -1018,7 +1488,9 @@
    "differ": 0,
    "no_card_value": 3,
    "image_only": 0,
-   "note": 0
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0
   },
   "gsma-esg-metrics-2024": {
    "figures_read": 1,
@@ -1026,7 +1498,9 @@
    "differ": 0,
    "no_card_value": 1,
    "image_only": 0,
-   "note": 0
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0
   },
   "ghgp-ict-sector-guidance-2017": {
    "figures_read": 2,
@@ -1034,7 +1508,9 @@
    "differ": 0,
    "no_card_value": 2,
    "image_only": 0,
-   "note": 0
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0
   },
   "lunden-european-telecom-operators-2022": {
    "figures_read": 8,
@@ -1042,17 +1518,123 @@
    "differ": 0,
    "no_card_value": 0,
    "image_only": 0,
-   "note": 0
+   "note": 0,
+   "checkable": "readable",
+   "placings": 0
+  },
+  "unctad-der-2024": {
+   "figures_read": 3,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 3,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0
+  },
+  "ghgp-scope3-calculation-guidance-2013": {
+   "figures_read": 2,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 2,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0
+  },
+  "cellnex-climate-transition-plan-2026": {
+   "figures_read": 5,
+   "match": 3,
+   "differ": 0,
+   "no_card_value": 0,
+   "image_only": 0,
+   "note": 2,
+   "checkable": "readable",
+   "placings": 0
+  },
+  "ghgp-faq": {
+   "figures_read": 0,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 0,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0
+  },
+  "tim-brasil-cdp-climate-response-2026": {
+   "figures_read": 3,
+   "match": 3,
+   "differ": 0,
+   "no_card_value": 0,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "readable",
+   "placings": 0
+  },
+  "dt-cr-2025": {
+   "figures_read": 2,
+   "match": 2,
+   "differ": 0,
+   "no_card_value": 0,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "readable",
+   "placings": 0
+  },
+  "tpt-disclosure-framework-2023": {
+   "figures_read": 1,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 1,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0
+  },
+  "american-tower-sustainability-report-2025": {
+   "figures_read": 11,
+   "match": 11,
+   "differ": 0,
+   "no_card_value": 0,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "readable",
+   "placings": 0
+  },
+  "gsmai-true-north-2024": {
+   "figures_read": 3,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 3,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0
+  },
+  "itu-l1390": {
+   "figures_read": 4,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 4,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "readable",
+   "placings": 1
   }
  },
  "totals": {
-  "cards": 20,
-  "figures": 98,
-  "match": 49,
+  "cards": 30,
+  "figures": 132,
+  "match": 68,
   "differ": 1,
-  "no_card_value": 46,
+  "no_card_value": 59,
   "image_only": 1,
-  "note": 1
+  "note": 3,
+  "placings": 6,
+  "readable": 10,
+  "no_figure_named": 19,
+  "image_only_cards": 1
  },
  "batch": {
   "1": [
@@ -1079,5 +1661,81 @@
    "ghgp-ict-sector-guidance-2017",
    "lunden-european-telecom-operators-2022"
   ]
- }
+ },
+ "order": [
+  "telefonica-ar-2024",
+  "sba-sustainability-report-2025",
+  "adem-arcep",
+  "itu-l1470-2020",
+  "vantage-towers-sustainability-report-fy25",
+  "att-2025",
+  "ghgp-corp-2004",
+  "ghgp-scope3-standard-2011",
+  "itu-l1480",
+  "ghgp-product-standard-2011",
+  "ghgp-scope2-guidance-2015",
+  "gsma-mnz-2024",
+  "pcaf-2025",
+  "itu-l1450",
+  "itu-l1450-2025",
+  "telefonica-climate-action-plan-2026",
+  "itu-l1410",
+  "gsma-esg-metrics-2024",
+  "ghgp-ict-sector-guidance-2017",
+  "lunden-european-telecom-operators-2022",
+  "unctad-der-2024",
+  "ghgp-scope3-calculation-guidance-2013",
+  "cellnex-climate-transition-plan-2026",
+  "ghgp-faq",
+  "tim-brasil-cdp-climate-response-2026",
+  "dt-cr-2025",
+  "tpt-disclosure-framework-2023",
+  "american-tower-sustainability-report-2025",
+  "gsmai-true-north-2024",
+  "itu-l1390"
+ ],
+ "placeings": [
+  {
+   "card": "att-2025",
+   "card_says": "website KPI table",
+   "page_prints": "13",
+   "pdf": "13",
+   "figure": "Scope 1 0.53M (million MT CO2e, 2025 bar)"
+  },
+  {
+   "card": "att-2025",
+   "card_says": "website KPI table",
+   "page_prints": "13",
+   "pdf": "13",
+   "figure": "Scope 2 (market-based) 3.31M"
+  },
+  {
+   "card": "att-2025",
+   "card_says": "website KPI table",
+   "page_prints": "13",
+   "pdf": "13",
+   "figure": "Scope 3 7.83M"
+  },
+  {
+   "card": "att-2025",
+   "card_says": "website KPI table",
+   "page_prints": "13",
+   "pdf": "13",
+   "figure": "Total reported emissions 11.67M (2025)"
+  },
+  {
+   "card": "telefonica-climate-action-plan-2026",
+   "card_says": "p. 11",
+   "page_prints": "10",
+   "pdf": "10",
+   "figure": "Using the location-based method ... would have amounted to 575,478 tCO2e"
+  },
+  {
+   "card": "itu-l1390",
+   "card_says": "p. 9",
+   "page_prints": "8",
+   "pdf": "14",
+   "figure": "clause 9 'AI-based energy saving for 5G RAN' heads the page printed 8"
+  }
+ ]
 }
