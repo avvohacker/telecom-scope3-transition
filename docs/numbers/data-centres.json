@@ -57,6 +57,7 @@
       "page": "PDF page 10, executive summary of the 2026 update",
       "verdict": "matches",
       "evidence": "iea-10-485",
+      "page_read": "2026-12-11, page 10: 'roughly doubling from 485 TWh in 2025 to 950 TWh in 2030' prints 485; page read; the card's text extract was missing the figure.",
       "pdf_page": 10,
       "quoted_line": "consumption from data centres roughly doubling from 485 TWh in 2025 to 950 TWh in 2030,",
       "source_value": "485"

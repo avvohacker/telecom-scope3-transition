@@ -90,3 +90,15 @@ The status of the 12 stays as it is. The owner decides whether to record the
 three archive reads as evidence in the state, whether to change the three
 `no-file` cards to a link type, and whether the 403 on a paywall or a bot
 challenge should count as `unreachable` in a future pass.
+
+## Recorded reads (2026-12-11)
+
+The owner asked for the three archive reads to be recorded on the cards.
+Each card now carries a dated line with the archive address, the HTTP 200
+answer, the `%PDF` check, the byte count, the page count and the SHA-256,
+and the sentence that the registered address does not serve the file
+today. No card status changed and no address changed.
+
+- `cordella-2021`: the read is now recorded on the card, `sources/cordella-2021.md`.
+- `bieser-2024`: the read is now recorded on the card, `sources/bieser/bieser-2024.md`.
+- `mytton-network-energy-power-model-2024`: the read is now recorded on the card, `sources/mytton/mytton-network-energy-power-model-2024.md`.

@@ -213,6 +213,7 @@
       "verdict": "matches",
       "note": "Total energy for 2025, the last column of the table.",
       "evidence": "ihs-31",
+      "page_read": "2026-12-11, page 31: the Total row of the table 'Energy consumption (MWh)' prints 3,833,903 in the 2025 column; page read; the card's text extract was missing the figure.",
       "pdf_page": 31,
       "quoted_line": "Total 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903"
     },
@@ -228,6 +229,7 @@
       "verdict": "matches",
       "note": "The chapter gives p. 31 for this count; the count is on page 4, and page 6 repeats it.",
       "evidence": "ihs-4",
+      "page_read": "2026-12-11, page 4: 'of 37,590 positions us as one of the largest' prints 37,590; page read; the card's text extract was missing the figure.",
       "pdf_page": 4,
       "quoted_line": "of 37,590 positions us as one of the largest"
     },
@@ -243,6 +245,7 @@
       "verdict": "matches",
       "note": "The diesel row of the same table, 2025 column.",
       "evidence": "ihs-31",
+      "page_read": "2026-12-11, page 31: the 'Diesel (tower)' row of the table 'Energy consumption (MWh)' prints 3,426,268 in the 2025 column; page read; the card's text extract was missing the figure.",
       "pdf_page": 31,
       "quoted_line": "Total 3,915,085 3,991,324 3,869,806 3,819,455 3,833,903"
     },

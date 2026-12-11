@@ -284,6 +284,7 @@
       "unit": "TWh",
       "card": "iea-key-ai-2026",
       "evidence": "iea-10",
+      "page_read": "2026-12-11, page 10: 'roughly doubling from 485 TWh in 2025 to 950 TWh in 2030' prints 485; page read; the card's text extract was missing the figure.",
       "pdf_page": 10,
       "quoted_line": "consumption from data centres roughly doubling from 485 TWh in 2025 to 950 TWh in 2030,",
       "source_value": "485",
@@ -376,7 +377,8 @@
       "page_line": 44,
       "quoted_line": "A CF of 77.2 kg CO2,eq over 4.5 years (equivalent to 17.2 kg CO2,eq/year) was quantified.",
       "source_value": "77.2",
-      "evidence": "vr-22-p455"
+      "evidence": "vr-22-p455",
+      "page_read": "2026-12-11, page 8: 'A CF of 77.2 kg CO2,eq over 4.5 years' prints 77.2; page read; the card's text extract was missing the figure."
     },
     {
       "id": "vr-23",

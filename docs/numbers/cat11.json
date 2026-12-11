@@ -31,7 +31,8 @@
       "page_line": 44,
       "quoted_line": "A CF of 77.2 kg CO2,eq over 4.5 years (equivalent to 17.2 kg CO2,eq/year) was quantified.",
       "source_value": "77.2",
-      "evidence": "c11-10-p455"
+      "evidence": "c11-10-p455",
+      "page_read": "2026-12-11, page 8: 'A CF of 77.2 kg CO2,eq over 4.5 years' prints 77.2; page read; the card's text extract was missing the figure."
     }
   ],
   "evidence": "docs/numbers/cat11.evidence.json"
