@@ -18,22 +18,22 @@ The owner decided on 2026-12-11 that the four DESNZ 2026 factors the recipes mul
 
 | Result | Quantities |
 |---|---:|
-| Coincides (table and prose, same value) | 159 |
+| Coincides (table and prose, same value) | 156 |
 | Diverges (table and prose, different values) | 0 |
-| Not comparable (reason given) | 230 |
+| Not comparable (reason given) | 229 |
 
 Sixth pass (3eb495a): the shared-clause rule (Rule C) joins a bare value to the single unit expression of its clause run. Four of the six quantities that the fifth pass found beside their unit are now joined to a prose occurrence (2.0, 1.9, 0.5 and 53.1 MWh per site, all at `corpus/20-calculation-recipes.md:138`); they stay not comparable because no table occurrence exists to compare them against. Two stay unjoined (113,801 sites and 37,590 towers): their noun is the measure of the count, and an energy unit stands in the same sentence, so the rule refuses to borrow it. No quantity moved to coincides or diverges.
 
-Taxonomy since the fifth pass (88e8a4f): the not-comparable count mixes two different things. 135 quantities occur only in a card table and have no prose counterpart to compare against (table only, no prose counterpart): the prose never repeats them, so there is nothing to check for coherence, and they are not a defect. 6 quantities have no unit word next to the printed value (unit unknown): that is a true limit of this scan, and each one is listed below with the full line that carries the value. The true not-comparable remainder is 89. Coincides + diverging + true not comparable + table only + unit unknown = 389, the compared total.
+Taxonomy since the fifth pass (88e8a4f): the not-comparable count mixes two different things. 135 quantities occur only in a card table and have no prose counterpart to compare against (table only, no prose counterpart): the prose never repeats them, so there is nothing to check for coherence, and they are not a defect. 6 quantities have no unit word next to the printed value (unit unknown): that is a true limit of this scan, and each one is listed below with the full line that carries the value. The true not-comparable remainder is 88. Coincides + diverging + true not comparable + table only + unit unknown = 385, the compared total.
 
 | Taxonomy | Quantities |
 |---|---:|
-| Coincides | 159 |
+| Coincides | 156 |
 | Diverges | 0 |
-| Not comparable (true) | 89 |
+| Not comparable (true) | 88 |
 | Table only, no prose counterpart | 135 |
 | Unit unknown | 6 |
-| Total | 389 |
+| Total | 385 |
 
 A quantity with a row in `docs/numbers/verification-summary.md` uses that row as its reference; the row id and its summary status are named in every list. Coincidence between the corpus occurrences does not change the summary verdict: several coinciding quantities below are `not-verifiable` against their source.
 
@@ -47,19 +47,17 @@ Two older discrepancies are not new findings and are not revised here. The old a
 
 | | First pass | This pass |
 |---|---:|---:|
-| Coincides | 115 | 159 |
+| Coincides | 115 | 156 |
 | Diverges | 0 | 0 |
-| Not comparable | 274 | 230 |
+| Not comparable | 274 | 229 |
 
-43 quantities moved from not comparable to coincides by a declared mechanical rule; none moved to diverges. Every moved quantity is listed here with its rule, its summary row where one anchors it, and both places. Quantities that needed a non-mechanical transformation did not move.
+41 quantities moved from not comparable to coincides by a declared mechanical rule; none moved to diverges. Every moved quantity is listed here with its rule, its summary row where one anchors it, and both places. Quantities that needed a non-mechanical transformation did not move.
 
 | Quantity | Rule | Summary row(s) | Table place(s) | Prose place(s) |
 |---|---|---|---|---|
 | 1.162 mtco2e | exact-token | (none) | corpus/reference/company-data-cards.md:47 | corpus/reference/company-data-cards.md:242 |
 | 115 mtco2e | exact-token | (none) | corpus/reference/verification.md:104; corpus/reference/verification.md:248 | corpus/reference/company-data-cards.md:302; corpus/reference/company-data-cards.md:32 |
 | 16 mtco2e | exact-token | (none) | corpus/reference/verification.md:128; corpus/reference/verification.md:251 | corpus/13-renewables-self-generation.md:80 |
-| 160 mtco2e | exact-token | (none) | corpus/reference/verification.md:176; corpus/reference/verification.md:257 | corpus/14-circular-economy.md:66 |
-| 20 mtco2e | exact-token | (none) | corpus/reference/verification.md:177; corpus/reference/verification.md:257 | corpus/14-circular-economy.md:66 |
 | 29.5 mtco2e | exact-token | (none) | corpus/reference/verification.md:183; corpus/reference/verification.md:253 | corpus/00-telecom-value-chain.md:68 |
 | 3.835 mtco2e | exact-token | (none) | corpus/reference/company-data-cards.md:46 | corpus/reference/company-data-cards.md:222 |
 | 310 mtco2e | exact-token | (none) | corpus/reference/verification.md:106; corpus/reference/verification.md:248 | corpus/reference/company-data-cards.md:302; corpus/reference/company-data-cards.md:32 |
@@ -103,9 +101,9 @@ Two older discrepancies are not new findings and are not revised here. The old a
 
 | | Second pass | This pass |
 |---|---:|---:|
-| Coincides | 155 | 159 |
+| Coincides | 155 | 156 |
 | Diverges | 0 | 0 |
-| Not comparable | 234 | 230 |
+| Not comparable | 234 | 229 |
 
 An anchor is a ledger row that states the same quantity with its document and page. Rule A anchors a mass quantity printed in MtCO2e or ktCO2e when exactly one ledger row for the same company, in the same chapter, converts to the printed value rounded at the printed precision. Anchoring does not move a quantity between categories; it records which quantities had no anchor and what was done with each.
 
@@ -198,7 +196,6 @@ Counted by cause, largest first. A quantity stays here when no declared mechanic
 | unit found next to the value, token scan still unjoined | 2 |
 | the 100 tCO2e figure is a rounding precision, not a measured quantity; | 1 |
 | the audit (docs/reports/research-source-audit.md) already records this | 1 |
-| the verification row states a range, not one value | 1 |
 
 ## Diverging quantities
 
@@ -289,7 +286,6 @@ None. Every labelled quantity that appears in both a table and prose agrees at i
 | 77.2 kgco2e | - | - | - |
 | 76% (percent, verification section 4.1) | - | - | - |
 | 11% (percent, verification section 4.1) | - | - | - |
-| 20 mtco2e | - | - | - |
 | 25% (percent, verification section 4.1) | - | - | - |
 | AT&T, 2023, Scope 2 location | - | corpus/reference/company-data-cards.md:212 | corpus/reference/company-data-cards.md:220 |
 | AT&T, 2023, Scope 3 | - | corpus/reference/company-data-cards.md:212 | corpus/reference/company-data-cards.md:224 |
@@ -361,8 +357,6 @@ None. Every labelled quantity that appears in both a table and prose agrees at i
 | 1.162 mtco2e | - | corpus/reference/company-data-cards.md:47 | corpus/reference/company-data-cards.md:242 |
 | 115 mtco2e | - | corpus/reference/verification.md:104; corpus/reference/verification.md:248 | corpus/reference/company-data-cards.md:302; corpus/reference/company-data-cards.md:32 |
 | 16 mtco2e | - | corpus/reference/verification.md:128; corpus/reference/verification.md:251 | corpus/13-renewables-self-generation.md:80 |
-| 160 mtco2e | - | corpus/reference/verification.md:176; corpus/reference/verification.md:257 | corpus/14-circular-economy.md:66 |
-| 20 mtco2e | - | corpus/reference/verification.md:177; corpus/reference/verification.md:257 | corpus/14-circular-economy.md:66 |
 | 29.5 mtco2e | - | corpus/reference/verification.md:183; corpus/reference/verification.md:253 | corpus/00-telecom-value-chain.md:68 |
 | 3.835 mtco2e | - | corpus/reference/company-data-cards.md:46 | corpus/reference/company-data-cards.md:222 |
 | 310 mtco2e | - | corpus/reference/verification.md:106; corpus/reference/verification.md:248 | corpus/reference/company-data-cards.md:302; corpus/reference/company-data-cards.md:32 |
@@ -430,7 +424,6 @@ Each quantity below was searched in the surrounding corpus text for its unit wor
 | 15% (percent, verification section 4.1) | the verification restatement has no prose occurrence with this value and unit in the referenced chapter | - |
 | 4% (percent, verification section 4.1) | the verification restatement has no prose occurrence with this value and unit in the referenced chapter | - |
 | 1.4% (percent, verification section 4.1) | the verification restatement has no prose occurrence with this value and unit in the referenced chapter | - |
-| 160 mtco2e | the verification row states a range, not one value | - |
 | 33% (percent, verification section 4.1) | the verification restatement has no prose occurrence with this value and unit in the referenced chapter | - |
 | 45% (percent, verification section 4.1) | the verification restatement has no prose occurrence with this value and unit in the referenced chapter | - |
 | 7% (percent, verification section 4.1) | the verification restatement has no prose occurrence with this value and unit in the referenced chapter | - |

@@ -46,9 +46,10 @@ class TestTableProseCoherence(unittest.TestCase):
         self.assertEqual(ora[0]["rows"], ["ora-01"])
         self.assertTrue(any(o.get("rule") == "header-unit"
                             for o in ora[0].get("table", [])))
-        # Rule E: exact token pair with no ledger row.
+        # Rule E: exact token pair with no ledger row. A printed range has
+        # no quantity of its own, so 10-20 and 80-160 leave 7 rows, not 9.
         exact = [e for e in result["coincides"] if e.get("rule") == "exact-token"]
-        self.assertGreaterEqual(len(exact), 9)
+        self.assertGreaterEqual(len(exact), 7)
         self.assertTrue(all(e.get("table") and e.get("prose") for e in exact))
         # Before/after is pinned: the first pass counts stay in the report.
         self.assertEqual(tp.PREVIOUS_COUNTS,
@@ -59,15 +60,15 @@ class TestTableProseCoherence(unittest.TestCase):
         # tables with no prose counterpart (nothing to compare, not a
         # defect); 6 have no unit word next to the printed value
         # (unit unknown, a true scan limit, each with its full line);
-        # 89 stay truly not comparable. The five counts sum to 389.
+        # 88 stay truly not comparable. The five counts sum to 385.
         result = tp.run_comparison()
         table_only, unit_unknown, true_nc = tp.taxonomy_counts(result)
         self.assertEqual(len(table_only), 135)
         self.assertEqual(len(unit_unknown), 6)
-        self.assertEqual(len(true_nc), 89)
+        self.assertEqual(len(true_nc), 88)
         total = (result["counts"]["coincides"] + result["counts"]["diverging"]
                  + len(true_nc) + len(table_only) + len(unit_unknown))
-        self.assertEqual(total, 389)
+        self.assertEqual(total, 385)
         for entry in unit_unknown:
             self.assertTrue(entry.get("unit_search"))
             self.assertFalse(entry["unit_search"].get("found"))
@@ -82,8 +83,8 @@ class TestTableProseCoherence(unittest.TestCase):
             .read_text(encoding="utf-8")
         self.assertIn("Table only, no prose counterpart | 135 |", committed)
         self.assertIn("Unit unknown | 6 |", committed)
-        self.assertIn("Not comparable (true) | 89 |", committed)
-        self.assertIn("Total | 389 |", committed)
+        self.assertIn("Not comparable (true) | 88 |", committed)
+        self.assertIn("Total | 385 |", committed)
         self.assertIn("## Unit unknown quantities", committed)
 
     def test_shared_clause_rule_joins_regional_intensities(self):
@@ -106,7 +107,7 @@ class TestTableProseCoherence(unittest.TestCase):
         self.assertEqual(len(joined), 4)
         counts = result["counts"]
         self.assertEqual(counts["coincides"] + counts["diverging"]
-                         + counts["not_comparable"], 389)
+                         + counts["not_comparable"], 385)
         committed = (ROOT / "docs/reports/table-prose-coherence.md")\
             .read_text(encoding="utf-8")
         self.assertIn("## Factor gaps closed", committed)
@@ -150,6 +151,29 @@ class TestTableProseCoherence(unittest.TestCase):
             if label.split()[0] in ("0.13096", "0.03682", "2.58354", "0.17265",
                                     "0.07835", "520.58", "9.00687", "0.15282"):
                 self.assertIn(label.split()[0], committed)
+
+    def test_range_bounds_are_not_quantities(self):
+        # Rule E reads a printed range as one expression: neither bound is
+        # a quantity of its own, on either side of the dash, hyphen or "to".
+        # 20 MtCO2e is the upper bound of 10-20 and 160 MtCO2e of 80-160.
+        for text in (
+            "L.1024 modem reuse avoids about 10-20 MtCO2e per year.",
+            "L.1024 lifetime extension avoids 80-160 MtCO2e globally.",
+            "L.1024 modem reuse avoids about 10 to 20 MtCO2e per year.",
+            "| Scope | 80-160 MtCO2e |",
+            "| Scope | 10\u201320 MtCO2e |",
+            "| Scope | 20 MtCO2e to 30 MtCO2e |",
+        ):
+            self.assertEqual(tp.scan_line_tokens(text), [],
+                             "a range bound was counted as a quantity: %r" % text)
+        standalone = tp.scan_line_tokens("L.1024 modem reuse avoids 20 MtCO2e per year.")
+        self.assertEqual(len(standalone), 1,
+                         "a standalone 20 MtCO2e must stay a quantity")
+        self.assertEqual(standalone[0][0], "20")
+        # A time series is not a range: the year does not make the value a bound.
+        self.assertEqual(
+            len(tp.scan_line_tokens("It fell from 2023 to 8.540 MtCO2e in 2024.")),
+            1, "a year before 'to' must not turn the value into a range bound")
 
     def test_same_sentence_guard_refuses_noun_measures(self):
         # Rule S guard: "113,801 sites" must not take the sentence's MWh.
@@ -195,7 +219,7 @@ class TestTableProseCoherence(unittest.TestCase):
         # were re-searched in every ledger at scale and re-checked in
         # their declared source text. 4 anchor by register row (Rule
         # A), 14 in the source text, 2 searched everywhere and not
-        # found; all 20 stay table-only in the taxonomy, total 389.
+        # found; all 20 stay table-only in the taxonomy, total 385.
         twenty = [e for e in result["not_comparable"]
                   if str(e.get("reason", "")).startswith(
                       "table only, and no ledger row")]

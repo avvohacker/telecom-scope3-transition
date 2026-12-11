@@ -255,10 +255,56 @@ def agrees_at_coarser(a_value, a_decimals, b_value, b_decimals):
 # ---------------------------------------------------------------------------
 
 
+# A printed range, such as "10-20 MtCO2e", "80–160 MtCO2e" or "10 to 20
+# MtCO2e", is one expression, not two quantities. A number that sits on
+# either side of the dash, hyphen or "to" is a bound of that expression;
+# it is not counted as a quantity of its own. The check is textual and
+# local: the range mark stands immediately before the number (after the
+# digit or the unit that ends the lower bound) or immediately after the
+# unit that ends the upper bound.
+RANGE_BEFORE_RE = re.compile(r"(?<![A-Za-z0-9.,])(\d[\d,]*(?:\.\d+)?)\s*(?:-|\u2013|\u2014)\s*$")
+RANGE_BEFORE_TO_RE = re.compile(
+    r"(?<![A-Za-z0-9.,])(\d[\d,]*(?:\.\d+)?)\s*"
+    r"(?:kgCO2e|tCO2e|MtCO2e|ktCO2e|MWh|GWh|TWh)?\s+to\s+$",
+    re.IGNORECASE)
+RANGE_AFTER_RE = re.compile(r"^\s*(?:-|\u2013|\u2014)\s*\d")
+RANGE_AFTER_TO_RE = re.compile(r"^\s+to\s+\d", re.IGNORECASE)
+
+
+def _year_like(text):
+    """True for a four-digit year (1900-2099): never a range bound."""
+    return bool(re.fullmatch(r"\d{4}", text)) and 1900 <= int(text) <= 2099
+
+
+def in_printed_range(line, start, end):
+    """True when the match at [start, end) is a bound of a printed range.
+
+    A dash, en dash or em dash must stand immediately after the digits of
+    the bound (spaces allowed), so a change column or a year elsewhere in
+    the line cannot make a quantity a bound. "to" needs a bare number
+    directly before it, and a four-digit year is not a bound: "from 2023
+    to 8.540 MtCO2e" is a time series, not a range.
+    """
+    prefix = line[:start]
+    if RANGE_BEFORE_RE.search(prefix):
+        return True
+    match = RANGE_BEFORE_TO_RE.search(prefix)
+    if match and not _year_like(match.group(1)):
+        return True
+    suffix = line[end:]
+    return bool(RANGE_AFTER_RE.match(suffix) or RANGE_AFTER_TO_RE.match(suffix))
+
+
 def scan_line_tokens(line):
-    """Return [(canonical value, canonical unit key, raw text, decimals)]."""
+    """Return [(canonical value, canonical unit key, raw text, decimals)].
+
+    A number that is a bound of a printed range is not returned: the
+    range is one expression and has no quantity of its own.
+    """
     found = []
     for match in TOKEN_RE.finditer(line):
+        if in_printed_range(line, match.start(), match.end()):
+            continue
         value = cn.canonical_number(match.group("num"))
         unit = canonical_unit_key(match.group("unit"), match.group("per"))
         found.append((value, unit, match.group(0), decimals_printed(match.group("num"))))
