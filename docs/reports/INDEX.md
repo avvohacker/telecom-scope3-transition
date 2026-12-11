@@ -32,18 +32,31 @@ changes no value says so.
    the end of the classification report.
    Discussion: [ledger-values-classification.md](ledger-values-classification.md);
    see also [ledger-values.md](ledger-values.md).
-4. **624 numbers on the published pages have no register row.** Every
-   published number must be a registered value or declared text. The
-   census in [site-numbers.md](site-numbers.md) finds 638 registered
-   numbers, 522 declared-text numbers and 624 orphans. An orphan is a
-   number that has no register row and no source declaration in its
-   sentence: page counters, quoted earlier claims, category ordinals and
-   estimates. No value was changed. The report gives the page, the number,
-   the sentence and where the number seems to come from; the owner decides
-   whether to register, attribute or remove each one. The test
-   `tests/test_site_numbers.py` fails if a page gains an orphan that the
-   report does not list.
-5. **Which row count is the official one.** The readings differ:
+4. **The orphan list is down to six numbers, and each one is a decision.**
+   The census in [site-numbers.md](site-numbers.md) now applies six
+   declared shape rules before it calls a number an orphan. Of the 624
+   orphans in `beeb0ac`, 165 are excluded by shape, 295 move to declared
+   text because a locator, a card key, a bibliography key or a publisher
+   names the source, and 158 are masked as structure; 6 remain. The
+   register holds 613 numbers, declared text 783. No value was changed.
+   The test `tests/test_site_numbers.py` fails if a page gains a number
+   that none of the four lists holds, and it exercises every rule on a
+   matching and a non-matching block.
+5. **Six numbers on the published pages have no register row and no source
+   in their block.** The owner decides whether to register, attribute or
+   leave each one; the census does not add a value. Page and sentence:
+   `glossary.html` 80%, "The RAN typically accounts for about 80% of
+   network energy use."; `numbers-cat1.html` 37%, "The 37% Category 1
+   share is a percentage, not a unit-bearing quantity, so it has no row";
+   `numbers-coverage.html` 29.5 MtCO2e, "Industry and national shares only,
+   including 29.5 MtCO2e for France"; `numbers-en21.html` 0.17 kgCO2e,
+   "The car factor is written as 0.17 kgCO2e per kilometre with no fuel
+   named"; `numbers-in11.html` 30%, "The 30% stake is carried in the
+   formula, not in a row of its own"; `numbers-renewables.html` 1 MWh,
+   "The 1 MWh in the instruments table is a definition of a certificate,
+   not a measurement." The nearest register row is more than 25% away in
+   every case, or absent. Discussion: [site-numbers.md](site-numbers.md).
+6. **Which row count is the official one.** The readings differ:
    132 rows in the 17 ledgers, 128 rows on the 8 pages that carry
    published values, 155 rows on all 18 number pages, 75 published
    values. The audits keep all readings and choose none. Discussion:
@@ -55,7 +68,7 @@ changes no value says so.
 
 | Report | Date | Question in one sentence | Outcome in numbers | Numbers from |
 |---|---|---|---|---|
-| [site-numbers.md](site-numbers.md) | 2026-12-11 | Does every number on a published page exist in the value register, or is it declared text? | 638 in the register / 522 declared text / 624 orphans / 3573 structural tokens excluded; 34 pages read | `tools/check_site_numbers.py` over `docs/*.html`, `docs/values.json` and the ledgers |
+| [site-numbers.md](site-numbers.md) | 2026-12-11 | Does every number on a published page exist in the value register, or is it declared text, a build shape or an orphan? | 613 in the register / 783 declared text / 165 excluded by shape / 6 orphans / 3790 structural tokens excluded; 34 pages read; 624 orphans in `beeb0ac` before the rules; full lists in [site-numbers.json](site-numbers.json) | `tools/check_site_numbers.py` over `docs/*.html`, `docs/values.json` and the ledgers |
 | [ci-cancellation.md](ci-cancellation.md) | 2026-12-10 | Why do runs of `main` rarely finish, and which job is interrupted? | Last 30 runs on `main`: 24 `success`, 5 `cancelled`, 1 running; all 5 cancellations hit only `verify-sources`; the deploy of `1ffb24f` was cancelled after 11 seconds | `.github/workflows/pages.yml`; GitHub Actions run history |
 | [published-gap.md](published-gap.md) | 2026-12-10 | Which commit does the published site serve, and how far behind `main` is it? | At 22:48Z: deployed `1ffb24f`, 2 commits behind `main`, `ci-cancellation.md` answering 404; at 22:49Z: gap 0 against `9b274d0`, all 174 files under `docs/` byte-identical | Live site responses; `docs/` at each commit |
 | [table-prose-coherence.md](table-prose-coherence.md) | 2026-12-10 | Do table values and prose values of the same quantity agree? | 155 coincide / 0 diverge / 89 truly not comparable / 135 table only / 10 unit unknown = 389 compared; of the 20 table-only quantities with no ledger row: 4 anchored by register row, 14 in declared source text, 2 searched and not found; 4 named DESNZ factors print no value | `tools/check_table_prose.py` over `corpus/` and `docs/numbers/*.json` |

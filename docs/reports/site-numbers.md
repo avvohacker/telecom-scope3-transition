@@ -1,688 +1,268 @@
-# Site numbers — register, text or orphan
+# Site numbers — register, text, build shape or orphan
 
-Date: 2026-12-11. One tool: `python3 tools/check_site_numbers.py`. It reads every published page under `docs/`, extracts each number in the body and in the tables, and asks three questions in order.
+Date: 2026-12-11. One tool: `python3 tools/check_site_numbers.py`. It reads every published page under `docs/`, extracts each number in the body and in the tables, and asks four questions in order.
 
 1. **Register.** Does the number equal a registered value, with the same precision or inside the rounding the card declares?
-2. **Text.** Is the number inside a block that the page attributes to a source (a `Sources:` line, an inline citation key, a link to the sources or bibliography page)?
-3. **Orphan.** Neither. The list below is the result. No value is changed.
+2. **Text.** Is the number inside a block that the page attributes to a source (a `Sources:` line, a link to the sources or bibliography page, a page or section locator, a source-card key, a bibliography entry key or a named publisher)?
+3. **Shape.** Does a declared rule show that the build wrote the number, or that it repeats a quoted or illustrative number, rather than a value? The rules are listed below.
+4. **Orphan.** None of the above. This is the set that needs a decision. No value is changed.
 
-Structural numbers are excluded from all three lists: years, page and section locators, legal and standard references, row identifiers, versions, hashes, HTTP status codes and list ordinals.
+Structural numbers are excluded from every list: years, page and section locators, legal and standard references, corpus and document identifiers, versions, hashes, HTTP status codes and list or category ordinals.
 
 ## Counts
 
 | List | Numbers |
 |---|---:|
-| in the register | 638 |
-| declared text | 522 |
-| orphans | 624 |
-| structural, excluded | 3573 |
-| number tokens read | 1784 |
+| in the register | 613 |
+| declared text | 783 |
+| excluded by shape | 165 |
+| orphans | 6 |
+| structural, excluded | 3790 |
+| number tokens read | 1567 |
 
 Pages read: 34.
-The three lists are in `site-numbers.json`: `register`, `text` and `orphans`, one entry per number with its page and sentence. This page prints the orphan list in full and the other two per page.
+
+## Before and after
+
+The previous report (`beeb0ac`) listed 624 orphans. The same 624 occurrences now fall into:
+
+| Where the number went | Numbers |
+|---|---:|
+| excluded by a shape rule | 165 |
+| moved to declared text, because a locator, a card key, a bibliography key or a publisher names the source | 295 |
+| now structure, because a new identifier or locator rule masks it | 158 |
+| still an orphan | 6 |
+
+The register list also fell from 638 to 613: 19 identifier tokens such as a corpus path, `S3-TEL-23` or `11 categories` used to equal a register value by accident and are now masked as structure.
+
+The four lists are in `site-numbers.json`: `register`, `text`, `shapes` and `orphans`, one entry per number with its page and sentence. The shape and orphan lists are printed here in full.
+
+## Shapes and their rules
+
+| Shape | Numbers | Rule |
+|---|---:|---|
+| build summary | 53 | the block carries a tally the build writes over the ledgers (`N rows: X match the source, Y differ`), so all its numbers are counts, not values. |
+| build count | 51 | the number is immediately followed by a count noun that names a build output (row, document, chunk, correction, citation key, source card, worksheet, table, entry, section, question), by a bibliographic page count in parentheses, or it sits in the run of bare counts of a coverage table row. |
+| quoted earlier claim | 1 | the number sits inside quotation marks, or the block says it removed or replaced the earlier statement, so it repeats a claim instead of asserting a value. |
+| version history | 0 | the block names a `Version 0.x` release, so its numbers are release counts. |
+| category ordinal | 35 | the number is part of a list or count of taxonomy members (`Categories 1-14`, `13 categories`), or the whole block is a cell of ordinals no larger than 20. |
+| worked-example input | 25 | the page declares an estimate key and the block says `example`, `illustrative` or `Calculation recipes`, so the number is an invented input to show arithmetic. |
+
+Every rule lives in `tools/check_site_numbers.py` (`shape_of`, `BUILD_SUMMARY`, `COUNT_NOUN`, `BIB_PAGES`, `COVERAGE_ROW`, `VERSION_HISTORY`, `TAXONOMY_COUNT`, `ORDINAL_CELL`, `ORDINAL_TAIL`, `EXAMPLE_HINT`, `RETRACTED`), and `tests/test_site_numbers.py` checks each rule on a matching block and on a block that must not match.
+
+## Excluded by shape
+
+| Page | Number | Unit | Shape | Sentence |
+|---|---:|---|---|---|
+| `bibliography.html` | 87 |   | build count | The 87 sources cited in the corpus. |
+| `bibliography.html` | 87 |   | build count | This page renders the 87 entries in the bibliography register. |
+| `corpus.html` | 28 |   | build summary | The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text. |
+| `corpus.html` | 339 |   | build summary | The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text. |
+| `corpus.html` | 87 |   | build summary | The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text. |
+| `corpus.html` | 87 |   | build summary | The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text. |
+| `corpus.html` | 1 |   | category ordinal | 1–15 |
+| `corpus.html` | 15 |   | category ordinal | 1–15 |
+| `corpus.html` | 1 |   | category ordinal | 1–7, 11 |
+| `corpus.html` | 7, |   | category ordinal | 1–7, 11 |
+| `corpus.html` | 1 |   | category ordinal | 1 |
+| `corpus.html` | 3 |   | category ordinal | 3 |
+| `corpus.html` | 4 |   | category ordinal | 4–8 |
+| `corpus.html` | 8 |   | category ordinal | 4–8 |
+| `corpus.html` | 9, |   | category ordinal | 9, 10, 12–14 |
+| `corpus.html` | 10, |   | category ordinal | 9, 10, 12–14 |
+| `corpus.html` | 12 |   | category ordinal | 9, 10, 12–14 |
+| `corpus.html` | 14 |   | category ordinal | 9, 10, 12–14 |
+| `corpus.html` | 15 |   | category ordinal | 15 |
+| `corpus.html` | 3, |   | category ordinal | 2, 3, 11 |
+| `corpus.html` | 1 |   | category ordinal | 1–3 |
+| `corpus.html` | 3 |   | category ordinal | 1–3 |
+| `corpus.html` | 1, |   | category ordinal | 1, 2, 5, 12 |
+| `corpus.html` | 5, |   | category ordinal | 1, 2, 5, 12 |
+| `corpus.html` | 12 |   | category ordinal | 1, 2, 5, 12 |
+| `corpus.html` | 1 |   | category ordinal | 1–2 |
+| `corpus.html` | 1 |   | category ordinal | 1–8, 11, 12, 15 |
+| `corpus.html` | 8, |   | category ordinal | 1–8, 11, 12, 15 |
+| `corpus.html` | 12, |   | category ordinal | 1–8, 11, 12, 15 |
+| `corpus.html` | 15 |   | category ordinal | 1–8, 11, 12, 15 |
+| `corpus.html` | 1 |   | category ordinal | 1–3, 11, 15 |
+| `corpus.html` | 3, |   | category ordinal | 1–3, 11, 15 |
+| `corpus.html` | 15 |   | category ordinal | 1–3, 11, 15 |
+| `corpus.html` | 1 |   | category ordinal | 1–3, 11, 15 |
+| `corpus.html` | 3, |   | category ordinal | 1–3, 11, 15 |
+| `corpus.html` | 15 |   | category ordinal | 1–3, 11, 15 |
+| `corpus.html` | 1 |   | category ordinal | 1–3, 11 |
+| `corpus.html` | 3, |   | category ordinal | 1–3, 11 |
+| `corpus.html` | 87 |   | build count | Bibliography The 87 bibliography entries, all cited in the corpus, with identifiers and links. |
+| `corpus.html` | 33 |   | build count | The cards become 33 rows, one per company and year, with Scope 3, share, Scope 2 basis and normalised values. |
+| `data.html` | 339 |   | build count | corpus.jsonl 339 retrieval chunks. |
+| `data.html` | 28 |   | build count | manifest.json The 28 indexed documents, their editorial order, summary, questions, categories, chunk counts, word counts and file checksums; the bibliography is listed as an auxiliary, non-indexed document. |
+| `data.html` | 87 |   | build count | bibliography.json The 87 citation keys with reference text, publication year, bibliography section and URL. |
+| `data.html` | 33 |   | build count | corrections.json The 33 corrections recorded in the verification register, with the original text, the correction, the version and the source locator. |
+| `data.html` | 149 |   | build count | tables.csv 149 quantitative rows across 12 tables, one row per value or company-year observation. |
+| `data.html` | 12 |   | build count | tables.csv 149 quantitative rows across 12 tables, one row per value or company-year observation. |
+| `estimates.html` | 45 | kgCO2e | worked-example input | 45 kgCO2e per router; EUR 0.18 per euro of services; 100,000 routers; EUR 20 million services Category 1 worked example |
+| `estimates.html` | 0.18 |   | worked-example input | 45 kgCO2e per router; EUR 0.18 per euro of services; 100,000 routers; EUR 20 million services Category 1 worked example |
+| `estimates.html` | 100,000 |   | worked-example input | 45 kgCO2e per router; EUR 0.18 per euro of services; 100,000 routers; EUR 20 million services Category 1 worked example |
+| `estimates.html` | 20 | million | worked-example input | 45 kgCO2e per router; EUR 0.18 per euro of services; 100,000 routers; EUR 20 million services Category 1 worked example |
+| `estimates.html` | 12 | tCO2e | worked-example input | 12 tCO2e per macro site; 1.5 tCO2e per km of fibre; 0.28 tCO2e per m³ of concrete; 500 sites; 2,000 km; 8,000 m³ Category 2 worked example |
+| `estimates.html` | 1.5 | tCO2e | worked-example input | 12 tCO2e per macro site; 1.5 tCO2e per km of fibre; 0.28 tCO2e per m³ of concrete; 500 sites; 2,000 km; 8,000 m³ Category 2 worked example |
+| `estimates.html` | 0.28 | tCO2e | worked-example input | 12 tCO2e per macro site; 1.5 tCO2e per km of fibre; 0.28 tCO2e per m³ of concrete; 500 sites; 2,000 km; 8,000 m³ Category 2 worked example |
+| `estimates.html` | 500 |   | worked-example input | 12 tCO2e per macro site; 1.5 tCO2e per km of fibre; 0.28 tCO2e per m³ of concrete; 500 sites; 2,000 km; 8,000 m³ Category 2 worked example |
+| `estimates.html` | 2,000 | km | worked-example input | 12 tCO2e per macro site; 1.5 tCO2e per km of fibre; 0.28 tCO2e per m³ of concrete; 500 sites; 2,000 km; 8,000 m³ Category 2 worked example |
+| `estimates.html` | 8,000 |   | worked-example input | 12 tCO2e per macro site; 1.5 tCO2e per km of fibre; 0.28 tCO2e per m³ of concrete; 500 sites; 2,000 km; 8,000 m³ Category 2 worked example |
+| `estimates.html` | 0.548 | kgCO2e | worked-example input | 0.548 kgCO2e/litre WTT diesel and the other WTT values in the table Category 3 example |
+| `estimates.html` | 8 |   | worked-example input | 8 W set-top box; 24 hours/day; 5-year life; 0.25 kgCO2e/kWh; 100,000 units Category 11 worked example |
+| `estimates.html` | 24 |   | worked-example input | 8 W set-top box; 24 hours/day; 5-year life; 0.25 kgCO2e/kWh; 100,000 units Category 11 worked example |
+| `estimates.html` | 5 |   | worked-example input | 8 W set-top box; 24 hours/day; 5-year life; 0.25 kgCO2e/kWh; 100,000 units Category 11 worked example |
+| `estimates.html` | 0.25 | kgCO2e | worked-example input | 8 W set-top box; 24 hours/day; 5-year life; 0.25 kgCO2e/kWh; 100,000 units Category 11 worked example |
+| `estimates.html` | 100,000 |   | worked-example input | 8 W set-top box; 24 hours/day; 5-year life; 0.25 kgCO2e/kWh; 100,000 units Category 11 worked example |
+| `estimates.html` | 2,000 | PB | worked-example input | 2,000 PB; 260 GWh Network intensity example |
+| `estimates.html` | 260 | GWh | worked-example input | 2,000 PB; 260 GWh Network intensity example |
+| `estimates.html` | 10,000 | MWh | worked-example input | 10,000 MWh; 0.40 kgCO2e/kWh grid; 6,000 MWh PPA; 0.55 kgCO2e/kWh residual mix Scope 2 market-based example |
+| `estimates.html` | 0.40 | kgCO2e | worked-example input | 10,000 MWh; 0.40 kgCO2e/kWh grid; 6,000 MWh PPA; 0.55 kgCO2e/kWh residual mix Scope 2 market-based example |
+| `estimates.html` | 6,000 | MWh | worked-example input | 10,000 MWh; 0.40 kgCO2e/kWh grid; 6,000 MWh PPA; 0.55 kgCO2e/kWh residual mix Scope 2 market-based example |
+| `estimates.html` | 0.55 | kgCO2e | worked-example input | 10,000 MWh; 0.40 kgCO2e/kWh grid; 6,000 MWh PPA; 0.55 kgCO2e/kWh residual mix Scope 2 market-based example |
+| `estimates.html` | 0.17 | kgCO2e | worked-example input | 0.17 kgCO2e/km average car; 0.15 tCO2e/t waste; 0.5 tCO2e/t e-waste; 1.5% refrigerant leakage Calculation recipes |
+| `estimates.html` | 0.15 | tCO2e | worked-example input | 0.17 kgCO2e/km average car; 0.15 tCO2e/t waste; 0.5 tCO2e/t e-waste; 1.5% refrigerant leakage Calculation recipes |
+| `estimates.html` | 1.5 |   | worked-example input | 0.17 kgCO2e/km average car; 0.15 tCO2e/t waste; 0.5 tCO2e/t e-waste; 1.5% refrigerant leakage Calculation recipes |
+| `index.html` | 28 |   | build count | The corpus contains 28 indexed documents and 339 retrieval chunks; all 87 bibliography entries are cited in the text. |
+| `index.html` | 339 |   | build count | The corpus contains 28 indexed documents and 339 retrieval chunks; all 87 bibliography entries are cited in the text. |
+| `index.html` | 87 |   | build count | The corpus contains 28 indexed documents and 339 retrieval chunks; all 87 bibliography entries are cited in the text. |
+| `method.html` | 138 |   | build count | The sources verification register is documented at docs/sources/verification.md, which contains a table of 138 source cards with verdicts, hash status, and verification reasons. |
+| `numbers-bib.html` | 0 |   | build summary | 2 rows: 0 match the source, 0 differ, 2 cannot be verified. |
+| `numbers-bib.html` | 0 |   | build summary | 2 rows: 0 match the source, 0 differ, 2 cannot be verified. |
+| `numbers-cat11.html` | 1 |   | build summary | 1 rows: 1 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-cat11.html` | 1 |   | build summary | 1 rows: 1 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-cat11.html` | 0 |   | build summary | 1 rows: 1 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-cat11.html` | 0 |   | build summary | 1 rows: 1 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-cat2.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-cat2.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-cat2.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-cat2.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-coverage.html` | 6 |   | build summary | 6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. |
+| `numbers-coverage.html` | 10 |   | build summary | 6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. |
+| `numbers-coverage.html` | 4 |   | build summary | 6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. |
+| `numbers-coverage.html` | 0 |   | build summary | 6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. |
+| `numbers-coverage.html` | 19 |   | build summary | 6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. |
+| `numbers-coverage.html` | 117 |   | build summary | Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else. |
+| `numbers-coverage.html` | 112 |   | build summary | Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else. |
+| `numbers-coverage.html` | 5 |   | build summary | Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else. |
+| `numbers-coverage.html` | 0 |   | build summary | Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else. |
+| `numbers-coverage.html` | 10 |   | build summary | These 10 documents carry unit-bearing quantities, so a ledger can check them. |
+| `numbers-coverage.html` | 6 |   | build summary | 6 are covered and 4 are partial. |
+| `numbers-coverage.html` | 4 |   | build summary | 6 are covered and 4 are partial. |
+| `numbers-coverage.html` | 0 |   | build count | corpus/04-emission-factors.md 11 11 0 0 — covered |
+| `numbers-coverage.html` | 0 |   | build count | corpus/04-emission-factors.md 11 11 0 0 — covered |
+| `numbers-coverage.html` | 3 |   | build count | corpus/07-cat3-fuel-energy-related.md 3 3 0 0 — covered |
+| `numbers-coverage.html` | 3 |   | build count | corpus/07-cat3-fuel-energy-related.md 3 3 0 0 — covered |
+| `numbers-coverage.html` | 0 |   | build count | corpus/07-cat3-fuel-energy-related.md 3 3 0 0 — covered |
+| `numbers-coverage.html` | 0 |   | build count | corpus/07-cat3-fuel-energy-related.md 3 3 0 0 — covered |
+| `numbers-coverage.html` | 1 |   | build count | corpus/10-cat11-use-of-sold-products.md 1 1 0 0 — covered |
+| `numbers-coverage.html` | 1 |   | build count | corpus/10-cat11-use-of-sold-products.md 1 1 0 0 — covered |
+| `numbers-coverage.html` | 0 |   | build count | corpus/10-cat11-use-of-sold-products.md 1 1 0 0 — covered |
+| `numbers-coverage.html` | 0 |   | build count | corpus/10-cat11-use-of-sold-products.md 1 1 0 0 — covered |
+| `numbers-coverage.html` | 1 |   | build count | corpus/12-network-energy-efficiency.md 2 1 1 0 unread source partial |
+| `numbers-coverage.html` | 1 |   | build count | corpus/12-network-energy-efficiency.md 2 1 1 0 unread source partial |
+| `numbers-coverage.html` | 0 |   | build count | corpus/12-network-energy-efficiency.md 2 1 1 0 unread source partial |
+| `numbers-coverage.html` | 1 |   | build count | corpus/13-renewables-self-generation.md 1 1 0 0 — covered |
+| `numbers-coverage.html` | 1 |   | build count | corpus/13-renewables-self-generation.md 1 1 0 0 — covered |
+| `numbers-coverage.html` | 0 |   | build count | corpus/13-renewables-self-generation.md 1 1 0 0 — covered |
+| `numbers-coverage.html` | 0 |   | build count | corpus/13-renewables-self-generation.md 1 1 0 0 — covered |
+| `numbers-coverage.html` | 9 |   | build count | corpus/20-calculation-recipes.md 9 9 0 0 — covered |
+| `numbers-coverage.html` | 9 |   | build count | corpus/20-calculation-recipes.md 9 9 0 0 — covered |
+| `numbers-coverage.html` | 0 |   | build count | corpus/20-calculation-recipes.md 9 9 0 0 — covered |
+| `numbers-coverage.html` | 0 |   | build count | corpus/20-calculation-recipes.md 9 9 0 0 — covered |
+| `numbers-coverage.html` | 3 |   | build count | corpus/24-data-centres-ai-demand.md 3 3 0 0 — covered |
+| `numbers-coverage.html` | 3 |   | build count | corpus/24-data-centres-ai-demand.md 3 3 0 0 — covered |
+| `numbers-coverage.html` | 0 |   | build count | corpus/24-data-centres-ai-demand.md 3 3 0 0 — covered |
+| `numbers-coverage.html` | 0 |   | build count | corpus/24-data-centres-ai-demand.md 3 3 0 0 — covered |
+| `numbers-coverage.html` | 0 |   | build count | corpus/reference/bibliography.md 2 0 2 0 unread source partial |
+| `numbers-coverage.html` | 0 |   | build count | corpus/reference/bibliography.md 2 0 2 0 unread source partial |
+| `numbers-coverage.html` | 62 |   | build count | corpus/reference/company-data-cards.md 62 61 1 0 unread source partial |
+| `numbers-coverage.html` | 61 |   | build count | corpus/reference/company-data-cards.md 62 61 1 0 unread source partial |
+| `numbers-coverage.html` | 1 |   | build count | corpus/reference/company-data-cards.md 62 61 1 0 unread source partial |
+| `numbers-coverage.html` | 0 |   | build count | corpus/reference/company-data-cards.md 62 61 1 0 unread source partial |
+| `numbers-coverage.html` | 23 |   | build count | corpus/reference/verification.md 23 22 1 0 unread source partial |
+| `numbers-coverage.html` | 22 |   | build count | corpus/reference/verification.md 23 22 1 0 unread source partial |
+| `numbers-coverage.html` | 1 |   | build count | corpus/reference/verification.md 23 22 1 0 unread source partial |
+| `numbers-coverage.html` | 0 |   | build count | corpus/reference/verification.md 23 22 1 0 unread source partial |
+| `numbers-coverage.html` | 19 |   | build count | These 19 documents carry no unit-bearing quantity and print no operator total for 2025, so no ledger can check them and they are not part of the coverage figure above. |
+| `numbers-coverage.html` | 3 |   | category ordinal | corpus/01-scopes-boundaries-consolidation.md Method (boundaries) No Definitions of Scopes 1 to 3 and consolidation approaches; no company figure. |
+| `numbers-dn09.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-dn09.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-dn09.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-dn09.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-e1-1.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-e1-1.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-e1-1.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-e1-1.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-en21.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-en21.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-en21.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-en21.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-es22.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-es22.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-es22.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-es22.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-in11.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-in11.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-in11.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-in11.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-scope3.html` | 23 |   | build summary | 23 rows: 23 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-scope3.html` | 23 |   | build summary | 23 rows: 23 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-scope3.html` | 0 |   | build summary | 23 rows: 23 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-scope3.html` | 0 |   | build summary | 23 rows: 23 match the source, 0 differ, 0 cannot be verified. |
+| `numbers-scope3.html` | 18 |   | build summary | 18 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative. |
+| `numbers.html` | 40 |   | build count | The evidence file is a workbook of 40 worksheets, so the locator is a worksheet and a cell rather than a page number. |
+| `substitutions.html` | 3 |   | build summary | 3 figures have a published value beside them: 2 in the workbook and 1 in a registered report. |
+| `substitutions.html` | 1 |   | build summary | 3 figures have a published value beside them: 2 in the workbook and 1 in a registered report. |
+| `verification.html` | 40 |   | quoted earlier claim | NGMN cooling Removed the statement that cooling can be up to 40% of RAN energy; the cited report contains no such share. |
+| `verification.html` | 8 |   | category ordinal | TIM 2023 covers categories 1, 2 and 11 on the pre-NetCo perimeter; 2024 is the 2025-report restatement to 13 categories; 2025 covers 13 categories and excludes 8 and 10. |
+| `verification.html` | 10 |   | category ordinal | TIM 2023 covers categories 1, 2 and 11 on the pre-NetCo perimeter; 2024 is the 2025-report restatement to 13 categories; 2025 covers 13 categories and excludes 8 and 10. |
 
 ## Orphans
 
-| Page | Number | Unit | Sentence | Where it seems to come from |
+| Page | Number | Unit | Full sentence | Source that should cover it |
 |---|---:|---|---|---|
-| `bibliography.html` | 87 |   | The 87 sources cited in the corpus. | no register row and no declared source in the sentence |
-| `bibliography.html` | 87 |   | This page renders the 87 entries in the bibliography register. | count in the page summary, computed by the build from the ledgers |
-| `bibliography.html` | 2.3 |   | The telecommunications chapter defines the functional unit in §2.3.1. | no register row and no declared source in the sentence |
-| `bibliography.html` | 159 |   | https://www.iso.org/standard/30134-2 Access: sold — the ISO catalogue records ISO/IEC 30134-2:2026, edition 2, at CHF 159 with a sample; the full text needs a purchase, and no copy is public. | no register row and no declared source in the sentence |
-| `bibliography.html` | 4.2 |   | The 4.2%/yr Scope 1+2 and 2.5%/yr Scope 3 minima are on p. | no register row and no declared source in the sentence |
-| `bibliography.html` | 2.5 |   | The 4.2%/yr Scope 1+2 and 2.5%/yr Scope 3 minima are on p. | no register row and no declared source in the sentence |
-| `bibliography.html` | 19 |   | 15-16, and the 19 sub-elements on p. | no register row and no declared source in the sentence |
-| `bibliography.html` | 537 |   | Directive (EU) 2022/2464 of 14 December 2022 amending Regulation (EU) No 537/2014, Directive 2004/109/EC, Directive 2006/43/EC and Directive 2013/34/EU, as regards corporate sustainability reporting (Corporate Sustainability Reporting Directive, CSRD). | no register row and no declared source in the sentence |
-| `bibliography.html` | 322, |   | Official Journal of the European Union, OJ L 322, 16.12.2022, p. | no register row and no declared source in the sentence |
-| `bibliography.html` | 3 |   | Article 3 applies to financial years beginning on or after 1 January 2027. | no register row and no declared source in the sentence |
-| `bibliography.html` | 81 |   | Scope 3 share, category coverage and method; the 81% statement is on p. | no register row and no declared source in the sentence |
-| `bibliography.html` | 125 |   | Annual Report 2024, including the Sustainability Report prepared under Italian Legislative Decree 125/24, approved 5 March 2025. | no register row and no declared source in the sentence |
-| `bibliography.html` | 24, |   | Annual Report 2024, including the Sustainability Report prepared under Italian Legislative Decree 125/24, approved 5 March 2025. | no register row and no declared source in the sentence |
-| `bibliography.html` | 125 |   | Annual Report 2025, including the Sustainability Reporting under Italian Legislative Decree 125/24, approved 11 March 2026. | no register row and no declared source in the sentence |
-| `bibliography.html` | 24, |   | Annual Report 2025, including the Sustainability Reporting under Italian Legislative Decree 125/24, approved 11 March 2026. | no register row and no declared source in the sentence |
-| `bibliography.html` | 13 |   | Restates 2024 to 13 categories and reports 2025 on the same category set, excluding categories 8 and 10. | no register row and no declared source in the sentence |
-| `bibliography.html` | 83 |   | 6: net zero by 2050, −83% Scope 1+2 by 2030, −15% Scope 3 by 2030 and −55% by 2040, all against a 2024 base. | no register row and no declared source in the sentence |
-| `bibliography.html` | 15 |   | 6: net zero by 2050, −83% Scope 1+2 by 2030, −15% Scope 3 by 2030 and −55% by 2040, all against a 2024 base. | no register row and no declared source in the sentence |
-| `bibliography.html` | 55 |   | 6: net zero by 2050, −83% Scope 1+2 by 2030, −15% Scope 3 by 2030 and −55% by 2040, all against a 2024 base. | no register row and no declared source in the sentence |
-| `bibliography.html` | 16 |   | 1 of 16; Scope 3 category schedule, p. | no register row and no declared source in the sentence |
-| `bibliography.html` | 16 |   | 3 of 16. | no register row and no declared source in the sentence |
-| `bibliography.html` | 53 |   | Enterprise-wide targets: net-zero operational emissions by 2035, a 53% Scope 1+2 reduction by 2030 and a 40% Scope 3 reduction by 2035, all against a 2019 baseline; 2025 progress is reported on the same page. | no register row and no declared source in the sentence |
-| `bibliography.html` | 40 |   | Enterprise-wide targets: net-zero operational emissions by 2035, a 53% Scope 1+2 reduction by 2030 and a 40% Scope 3 reduction by 2035, all against a 2019 baseline; 2025 progress is reported on the same page. | no register row and no declared source in the sentence |
-| `bibliography.html` | 5 |   | 3 of 5; recast and renewable-procurement notes on the same page. | no register row and no declared source in the sentence |
-| `bibliography.html` | 55 |   | 41: near-term target to reduce absolute Scope 1, 2 and 3 emissions by 55% by 2030 and net-zero by 2040, from a 2020 base year. | no register row and no declared source in the sentence |
-| `bibliography.html` | 116 |   | Analysis of climate disclosure from 116 operators representing 85% of mobile connections. | no register row and no declared source in the sentence |
-| `bibliography.html` | 85 |   | Analysis of climate disclosure from 116 operators representing 85% of mobile connections. | no register row and no declared source in the sentence |
-| `bibliography.html` | 87 |   | The 87% RAN share and 0.13 kWh/GB figure are on p. | no register row and no declared source in the sentence |
-| `bibliography.html` | 12 |   | Recommendation L.1450: Methodologies for the assessment of the environmental impact of the information and communication technology sector, ITU-T L.1450 (12/2025), approved December 2025. | no register row and no declared source in the sentence |
-| `bibliography.html` | 1, |   | Part I is the sector footprint method and Part II the methodology for a sector greenhouse gas budget on a 2 °C or lower trajectory (Clause 1, p. | no register row and no declared source in the sentence |
-| `bibliography.html` | 57 |   | 57 to Recommendation L.1420: Scope 3 guidance for telecommunication operators, approved June 2023. | no register row and no declared source in the sentence |
-| `bibliography.html` | 64 |   | 64 to Recommendation L.1420: Carbon emission accounting and allocation methods for shared infrastructure base station sites, June 2026. | no register row and no declared source in the sentence |
-| `bibliography.html` | 2.2 |   | The leased-site allocation passage is in §2.2, p. | no register row and no declared source in the sentence |
-| `bibliography.html` | 25 |   | "Reducing the carbon footprint of ICT products through material efficiency strategies: A life cycle analysis of smartphones", Journal of Industrial Ecology, 25(2), 2021, pp. | quoted earlier claim, not a current value row |
-| `bibliography.html` | 35 |   | Évaluation de l'impact environnemental du numérique en France, 2025 update of the 2022 study, 35 pp. | no register row and no declared source in the sentence |
-| `bibliography.html` | 74 |   | The 74/19/6/1 lifecycle profile is on p. | no register row and no declared source in the sentence |
-| `bibliography.html` | 19 |   | The 74/19/6/1 lifecycle profile is on p. | no register row and no declared source in the sentence |
-| `bibliography.html` | 6 |   | The 74/19/6/1 lifecycle profile is on p. | no register row and no declared source in the sentence |
-| `bibliography.html` | 1 |   | The 74/19/6/1 lifecycle profile is on p. | no register row and no declared source in the sentence |
-| `bibliography.html` | 372, |   | 372, OECD Publishing, Paris, 28 February 2025. | no register row and no declared source in the sentence |
-| `cite.html` | 23 |   | In Scope 3 emissions in the telecommunications sector: a reference corpus (Version 0.6), document S3-TEL-23. | count in the page summary, computed by the build from the ledgers |
-| `cite.html` | 23, |   | “What the disclosure must contain.” In ESRS E1-1: the climate transition plan disclosure, document S3-TEL-23, section esrs-e1-1-the-climate-transition-plan-disclosure/what-the-disclosure-must-contain, corpus v0.6. | count in the page summary, computed by the build from the ledgers |
-| `cite.html` | 1 |   | “What the disclosure must contain.” In ESRS E1-1: the climate transition plan disclosure, document S3-TEL-23, section esrs-e1-1-the-climate-transition-plan-disclosure/what-the-disclosure-must-contain, corpus v0.6. | count in the page summary, computed by the build from the ledgers |
-| `corpus.html` | 28 |   | The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text. | count in the page summary, computed by the build from the ledgers |
-| `corpus.html` | 339 |   | The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text. | count in the page summary, computed by the build from the ledgers |
-| `corpus.html` | 87 |   | The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text. | count in the page summary, computed by the build from the ledgers |
-| `corpus.html` | 87 |   | The corpus contains 28 indexed documents, 339 retrieval chunks and 87 sources; all 87 are cited in the text. | count in the page summary, computed by the build from the ledgers |
-| `corpus.html` | 15 |   | The 15 Scope 3 categories Minimum boundaries and telecom relevance, category by category. | no register row and no declared source in the sentence |
-| `corpus.html` | 1 |   | 1–15 | no register row and no declared source in the sentence |
-| `corpus.html` | 15 |   | 1–15 | no register row and no declared source in the sentence |
-| `corpus.html` | 1 |   | 1–7, 11 | no register row and no declared source in the sentence |
-| `corpus.html` | 7, |   | 1–7, 11 | no register row and no declared source in the sentence |
-| `corpus.html` | 1 |   | 1 | no register row and no declared source in the sentence |
-| `corpus.html` | 3 |   | 3 | no register row and no declared source in the sentence |
-| `corpus.html` | 4 |   | 4–8 | no register row and no declared source in the sentence |
-| `corpus.html` | 8 |   | 4–8 | no register row and no declared source in the sentence |
-| `corpus.html` | 9, |   | 9, 10, 12–14 | no register row and no declared source in the sentence |
-| `corpus.html` | 10, |   | 9, 10, 12–14 | no register row and no declared source in the sentence |
-| `corpus.html` | 12 |   | 9, 10, 12–14 | no register row and no declared source in the sentence |
-| `corpus.html` | 14 |   | 9, 10, 12–14 | no register row and no declared source in the sentence |
-| `corpus.html` | 15 |   | 15 | no register row and no declared source in the sentence |
-| `corpus.html` | 3, |   | 2, 3, 11 | no register row and no declared source in the sentence |
-| `corpus.html` | 1 |   | 1–3 | no register row and no declared source in the sentence |
-| `corpus.html` | 3 |   | 1–3 | no register row and no declared source in the sentence |
-| `corpus.html` | 1, |   | 1, 2, 5, 12 | no register row and no declared source in the sentence |
-| `corpus.html` | 5, |   | 1, 2, 5, 12 | no register row and no declared source in the sentence |
-| `corpus.html` | 12 |   | 1, 2, 5, 12 | no register row and no declared source in the sentence |
-| `corpus.html` | 1 |   | 1–2 | no register row and no declared source in the sentence |
-| `corpus.html` | 1 |   | 1–8, 11, 12, 15 | no register row and no declared source in the sentence |
-| `corpus.html` | 8, |   | 1–8, 11, 12, 15 | no register row and no declared source in the sentence |
-| `corpus.html` | 12, |   | 1–8, 11, 12, 15 | no register row and no declared source in the sentence |
-| `corpus.html` | 15 |   | 1–8, 11, 12, 15 | no register row and no declared source in the sentence |
-| `corpus.html` | 1 |   | 1–3, 11, 15 | no register row and no declared source in the sentence |
-| `corpus.html` | 3, |   | 1–3, 11, 15 | no register row and no declared source in the sentence |
-| `corpus.html` | 15 |   | 1–3, 11, 15 | no register row and no declared source in the sentence |
-| `corpus.html` | 1 |   | 1–3, 11, 15 | no register row and no declared source in the sentence |
-| `corpus.html` | 3, |   | 1–3, 11, 15 | no register row and no declared source in the sentence |
-| `corpus.html` | 15 |   | 1–3, 11, 15 | no register row and no declared source in the sentence |
-| `corpus.html` | 1 |   | 1–3, 11 | no register row and no declared source in the sentence |
-| `corpus.html` | 3, |   | 1–3, 11 | no register row and no declared source in the sentence |
-| `corpus.html` | 87 |   | Bibliography The 87 bibliography entries, all cited in the corpus, with identifiers and links. | count in the page summary, computed by the build from the ledgers |
-| `corpus.html` | 339 |   | The v0.6 snapshot refreshes those fields with 339 chunks and 33 corrections. | no register row and no declared source in the sentence |
-| `corpus.html` | 33 |   | The v0.6 snapshot refreshes those fields with 339 chunks and 33 corrections. | no register row and no declared source in the sentence |
-| `corpus.html` | 33 |   | The cards become 33 rows, one per company and year, with Scope 3, share, Scope 2 basis and normalised values. | count in the page summary, computed by the build from the ledgers |
-| `corpus.html` | 12 |   | tables.schema.json is a JSON Schema (draft 2020-12), and python3 tools/check_tables.py validates every field against it and checks that the CSV carries the same rows and values. | count in the page summary, computed by the build from the ledgers |
-| `data.html` | 339 |   | corpus.jsonl 339 retrieval chunks. | count declared by the build output (chunks in dist/) |
-| `data.html` | 28 |   | manifest.json The 28 indexed documents, their editorial order, summary, questions, categories, chunk counts, word counts and file checksums; the bibliography is listed as an auxiliary, non-indexed document. | count in the page summary, computed by the build from the ledgers |
-| `data.html` | 87 |   | bibliography.json The 87 citation keys with reference text, publication year, bibliography section and URL. | no register row and no declared source in the sentence |
-| `data.html` | 33 |   | corrections.json The 33 corrections recorded in the verification register, with the original text, the correction, the version and the source locator. | no register row and no declared source in the sentence |
-| `data.html` | 149 |   | tables.csv 149 quantitative rows across 12 tables, one row per value or company-year observation. | count in the page summary, computed by the build from the ledgers |
-| `data.html` | 12 |   | tables.csv 149 quantitative rows across 12 tables, one row per value or company-year observation. | count in the page summary, computed by the build from the ledgers |
-| `data.html` | 22 |   | The old identifiers are release-scoped: S3-TEL-22 in v0.4 was data centres and is CSRD in v0.5, while S3-TEL-23 in v0.4 was CSRD and is E1-1 in v0.5. | no register row and no declared source in the sentence |
-| `data.html` | 23 |   | The old identifiers are release-scoped: S3-TEL-22 in v0.4 was data centres and is CSRD in v0.5, while S3-TEL-23 in v0.4 was CSRD and is E1-1 in v0.5. | no register row and no declared source in the sentence |
-| `data.html` | 339 |   | Version 0.6 keeps that sequence and refreshes the exports with 339 chunks and 33 corrections. | count inside the version history |
-| `data.html` | 33 |   | Version 0.6 keeps that sequence and refreshes the exports with 339 chunks and 33 corrections. | count inside the version history |
-| `data.html` | 22 |   | S3-TEL-22 S3-TEL-24 corpus/22-data-centres-ai-demand.md corpus/24-data-centres-ai-demand.md | no register row and no declared source in the sentence |
-| `data.html` | 24 |   | S3-TEL-22 S3-TEL-24 corpus/22-data-centres-ai-demand.md corpus/24-data-centres-ai-demand.md | no register row and no declared source in the sentence |
-| `data.html` | 22 |   | S3-TEL-22 S3-TEL-24 corpus/22-data-centres-ai-demand.md corpus/24-data-centres-ai-demand.md | no register row and no declared source in the sentence |
-| `data.html` | 24 |   | S3-TEL-22 S3-TEL-24 corpus/22-data-centres-ai-demand.md corpus/24-data-centres-ai-demand.md | no register row and no declared source in the sentence |
-| `data.html` | 23 |   | S3-TEL-23 S3-TEL-22 corpus/23-csrd-esrs-2026.md corpus/22-csrd-esrs-2026.md | no register row and no declared source in the sentence |
-| `data.html` | 22 |   | S3-TEL-23 S3-TEL-22 corpus/23-csrd-esrs-2026.md corpus/22-csrd-esrs-2026.md | no register row and no declared source in the sentence |
-| `data.html` | 23 |   | S3-TEL-23 S3-TEL-22 corpus/23-csrd-esrs-2026.md corpus/22-csrd-esrs-2026.md | no register row and no declared source in the sentence |
-| `data.html` | 22 |   | S3-TEL-23 S3-TEL-22 corpus/23-csrd-esrs-2026.md corpus/22-csrd-esrs-2026.md | no register row and no declared source in the sentence |
-| `data.html` | 23 |   | doc_id The whole document, for example S3-TEL-23. | count in the page summary, computed by the build from the ledgers |
-| `data.html` | 1 |   | section_id A heading path, slugged to ASCII, for example esrs-e1-1-the-climate-transition-plan-disclosure/what-the-disclosure-must-contain. | no register row and no declared source in the sentence |
-| `data.html` | 23 |   | chunk_id A positional identifier such as S3-TEL-23#02. | no register row and no declared source in the sentence |
-| `estimates.html` | 45 | kgCO2e | 45 kgCO2e per router; EUR 0.18 per euro of services; 100,000 routers; EUR 20 million services Category 1 worked example | no register row and no declared source in the sentence |
-| `estimates.html` | 0.18 |   | 45 kgCO2e per router; EUR 0.18 per euro of services; 100,000 routers; EUR 20 million services Category 1 worked example | no register row and no declared source in the sentence |
-| `estimates.html` | 100,000 |   | 45 kgCO2e per router; EUR 0.18 per euro of services; 100,000 routers; EUR 20 million services Category 1 worked example | no register row and no declared source in the sentence |
-| `estimates.html` | 20 | million | 45 kgCO2e per router; EUR 0.18 per euro of services; 100,000 routers; EUR 20 million services Category 1 worked example | no register row and no declared source in the sentence |
-| `estimates.html` | 12 | tCO2e | 12 tCO2e per macro site; 1.5 tCO2e per km of fibre; 0.28 tCO2e per m³ of concrete; 500 sites; 2,000 km; 8,000 m³ Category 2 worked example | no register row and no declared source in the sentence |
-| `estimates.html` | 1.5 | tCO2e | 12 tCO2e per macro site; 1.5 tCO2e per km of fibre; 0.28 tCO2e per m³ of concrete; 500 sites; 2,000 km; 8,000 m³ Category 2 worked example | no register row and no declared source in the sentence |
-| `estimates.html` | 0.28 | tCO2e | 12 tCO2e per macro site; 1.5 tCO2e per km of fibre; 0.28 tCO2e per m³ of concrete; 500 sites; 2,000 km; 8,000 m³ Category 2 worked example | no register row and no declared source in the sentence |
-| `estimates.html` | 500 |   | 12 tCO2e per macro site; 1.5 tCO2e per km of fibre; 0.28 tCO2e per m³ of concrete; 500 sites; 2,000 km; 8,000 m³ Category 2 worked example | no register row and no declared source in the sentence |
-| `estimates.html` | 2,000 | km | 12 tCO2e per macro site; 1.5 tCO2e per km of fibre; 0.28 tCO2e per m³ of concrete; 500 sites; 2,000 km; 8,000 m³ Category 2 worked example | no register row and no declared source in the sentence |
-| `estimates.html` | 8,000 |   | 12 tCO2e per macro site; 1.5 tCO2e per km of fibre; 0.28 tCO2e per m³ of concrete; 500 sites; 2,000 km; 8,000 m³ Category 2 worked example | no register row and no declared source in the sentence |
-| `estimates.html` | 0.548 | kgCO2e | 0.548 kgCO2e/litre WTT diesel and the other WTT values in the table Category 3 example | no register row and no declared source in the sentence |
-| `estimates.html` | 8 |   | 8 W set-top box; 24 hours/day; 5-year life; 0.25 kgCO2e/kWh; 100,000 units Category 11 worked example | no register row and no declared source in the sentence |
-| `estimates.html` | 24 |   | 8 W set-top box; 24 hours/day; 5-year life; 0.25 kgCO2e/kWh; 100,000 units Category 11 worked example | no register row and no declared source in the sentence |
-| `estimates.html` | 5 |   | 8 W set-top box; 24 hours/day; 5-year life; 0.25 kgCO2e/kWh; 100,000 units Category 11 worked example | no register row and no declared source in the sentence |
-| `estimates.html` | 0.25 | kgCO2e | 8 W set-top box; 24 hours/day; 5-year life; 0.25 kgCO2e/kWh; 100,000 units Category 11 worked example | no register row and no declared source in the sentence |
-| `estimates.html` | 100,000 |   | 8 W set-top box; 24 hours/day; 5-year life; 0.25 kgCO2e/kWh; 100,000 units Category 11 worked example | no register row and no declared source in the sentence |
-| `estimates.html` | 2,000 | PB | 2,000 PB; 260 GWh Network intensity example | no register row and no declared source in the sentence |
-| `estimates.html` | 260 | GWh | 2,000 PB; 260 GWh Network intensity example | no register row and no declared source in the sentence |
-| `estimates.html` | 10,000 | MWh | 10,000 MWh; 0.40 kgCO2e/kWh grid; 6,000 MWh PPA; 0.55 kgCO2e/kWh residual mix Scope 2 market-based example | no register row and no declared source in the sentence |
-| `estimates.html` | 0.40 | kgCO2e | 10,000 MWh; 0.40 kgCO2e/kWh grid; 6,000 MWh PPA; 0.55 kgCO2e/kWh residual mix Scope 2 market-based example | no register row and no declared source in the sentence |
-| `estimates.html` | 6,000 | MWh | 10,000 MWh; 0.40 kgCO2e/kWh grid; 6,000 MWh PPA; 0.55 kgCO2e/kWh residual mix Scope 2 market-based example | no register row and no declared source in the sentence |
-| `estimates.html` | 0.55 | kgCO2e | 10,000 MWh; 0.40 kgCO2e/kWh grid; 6,000 MWh PPA; 0.55 kgCO2e/kWh residual mix Scope 2 market-based example | no register row and no declared source in the sentence |
-| `estimates.html` | 0.17 | kgCO2e | 0.17 kgCO2e/km average car; 0.15 tCO2e/t waste; 0.5 tCO2e/t e-waste; 1.5% refrigerant leakage Calculation recipes | no register row and no declared source in the sentence |
-| `estimates.html` | 0.15 | tCO2e | 0.17 kgCO2e/km average car; 0.15 tCO2e/t waste; 0.5 tCO2e/t e-waste; 1.5% refrigerant leakage Calculation recipes | no register row and no declared source in the sentence |
-| `estimates.html` | 1.5 |   | 0.17 kgCO2e/km average car; 0.15 tCO2e/t waste; 0.5 tCO2e/t e-waste; 1.5% refrigerant leakage Calculation recipes | no register row and no declared source in the sentence |
-| `estimates.html` | 40 |   | SBTi Scope 3 trigger 40% of total emissions SBTi V1.3.1, C4 | no register row and no declared source in the sentence |
-| `estimates.html` | 67 |   | SBTi near-term Scope 3 coverage, V1 67% SBTi V1.3.1, C17 | no register row and no declared source in the sentence |
-| `estimates.html` | 90 |   | SBTi long-term Scope 3 coverage, V1 90% SBTi V1.3.1, C20 | no register row and no declared source in the sentence |
-| `estimates.html` | 4.2 |   | SBTi minimum annual reduction, V1 4.2% Scope 1+2; 2.5% Scope 3 SBTi V1.3.1, p. | no register row and no declared source in the sentence |
-| `estimates.html` | 2.5 |   | SBTi minimum annual reduction, V1 4.2% Scope 1+2; 2.5% Scope 3 SBTi V1.3.1, p. | no register row and no declared source in the sentence |
-| `estimates.html` | 5 |   | SBTi V2 materiality threshold 5% of Categories 1–14 SBTi V2, §3.4 | no register row and no declared source in the sentence |
-| `estimates.html` | 1 |   | SBTi V2 materiality threshold 5% of Categories 1–14 SBTi V2, §3.4 | no register row and no declared source in the sentence |
-| `estimates.html` | 14 |   | SBTi V2 materiality threshold 5% of Categories 1–14 SBTi V2, §3.4 | no register row and no declared source in the sentence |
-| `estimates.html` | 3.4 |   | SBTi V2 materiality threshold 5% of Categories 1–14 SBTi V2, §3.4 | no register row and no declared source in the sentence |
-| `estimates.html` | 8 |   | Scope 2 quality criteria 8 Scope 2 Guidance, §7.5 | no register row and no declared source in the sentence |
-| `estimates.html` | 7.5 |   | Scope 2 quality criteria 8 Scope 2 Guidance, §7.5 | no register row and no declared source in the sentence |
-| `estimates.html` | 90 |   | Paris-aligned global reduction at least 90% by 2050 SBTi V1.3.1, p. | no register row and no declared source in the sentence |
-| `estimates.html` | 500 | kW | European Union (EU) data-centre reporting threshold installed IT power demand of at least 500 kW Delegated Regulation (EU) 2024/1364, Art. | no register row and no declared source in the sentence |
-| `estimates.html` | 12 |   | Power usage effectiveness (PUE) definition total data-centre energy divided by IT equipment energy over 12 months ISO/IEC 30134-2:2026, §3.1.2 | no register row and no declared source in the sentence |
-| `estimates.html` | 3.1 |   | Power usage effectiveness (PUE) definition total data-centre energy divided by IT equipment energy over 12 months ISO/IEC 30134-2:2026, §3.1.2 | no register row and no declared source in the sentence |
-| `estimates.html` | 450 | million | CSRD scope more than EUR 450 million net turnover and more than 1,000 average employees; both exceeded Directive (EU) 2026/470, Art. | no register row and no declared source in the sentence |
-| `estimates.html` | 1,000 |   | CSRD scope more than EUR 450 million net turnover and more than 1,000 average employees; both exceeded Directive (EU) 2026/470, Art. | no register row and no declared source in the sentence |
-| `estimates.html` | 23 |   | 23; ESRS E1-8, para. | no register row and no declared source in the sentence |
-| `estimates.html` | 29 |   | 29 | no register row and no declared source in the sentence |
-| `estimates.html` | 87 |   | GSMA Intelligence 87% RAN share and 0.13 kWh/GB The full report was not downloaded; the figures come from a public excerpt of p. | no register row and no declared source in the sentence |
-| `estimates.html` | 10 |   | The smartphone figures remain cited to the open-access article; Document 10 also cites the JRC baseline and Table 30. | count in the page summary, computed by the build from the ledgers |
-| `estimates.html` | 1.4 |   | UNCTAD 1.4% and 4% The chapter PDF is image-heavy in places. | no register row and no declared source in the sentence |
-| `estimates.html` | 4 |   | UNCTAD 1.4% and 4% The chapter PDF is image-heavy in places. | no register row and no declared source in the sentence |
-| `glossary.html` | 5 |   | 5] | no register row and no declared source in the sentence |
-| `glossary.html` | 5 |   | 5] | no register row and no declared source in the sentence |
-| `glossary.html` | 80 |   | The RAN typically accounts for about 80% of network energy use. | no register row and no declared source in the sentence |
-| `glossary.html` | 15 |   | All other indirect emissions that occur in the value chain of the reporting company, divided into 15 categories. | no register row and no declared source in the sentence |
-| `index.html` | 139 |   | Version 0.3 added the data centre and AI demand document, the TIM company card and a 139-row table export. | count in the page summary, computed by the build from the ledgers |
-| `index.html` | 162 |   | Version 0.4 added the CSRD/ESRS (2026) document, the E1-6/E1-8 crosswalk, the value-chain cap, assurance and phase-in guidance, five company data cards for AT&T, Verizon, T-Mobile US, Cellnex and Equinix, a 162-row table export, and a client-side search with a coverage matrix. | count in the page summary, computed by the build from the ledgers |
-| `index.html` | 28 |   | The corpus contains 28 indexed documents and 339 retrieval chunks; all 87 bibliography entries are cited in the text. | count in the page summary, computed by the build from the ledgers |
-| `index.html` | 339 |   | The corpus contains 28 indexed documents and 339 retrieval chunks; all 87 bibliography entries are cited in the text. | count in the page summary, computed by the build from the ledgers |
-| `index.html` | 87 |   | The corpus contains 28 indexed documents and 339 retrieval chunks; all 87 bibliography entries are cited in the text. | count in the page summary, computed by the build from the ledgers |
-| `method.html` | 138 |   | The sources verification register is documented at docs/sources/verification.md, which contains a table of 138 source cards with verdicts, hash status, and verification reasons. | no register row and no declared source in the sentence |
-| `method.html` | 7.5 |   | a section, for example §7.5 or ch. | no register row and no declared source in the sentence |
-| `method.html` | 6 |   | 6; | no register row and no declared source in the sentence |
-| `method.html` | 7.2 |   | a table, box or criterion, for example Table 5.4, Box 7.2 or C17; | no register row and no declared source in the sentence |
-| `method.html` | 23 |   | Version 0.1 assembled the 23-document corpus. | count in the page summary, computed by the build from the ledgers |
-| `method.html` | 139 |   | Version 0.3 added the data centre and AI demand document, the TIM company card and a 139-row table export. | count in the page summary, computed by the build from the ledgers |
-| `method.html` | 162 |   | Version 0.4 added the CSRD/ESRS (2026) document, the E1-6/E1-8 crosswalk, the value-chain cap, assurance and phase-in guidance, five company data cards for AT&T, Verizon, T-Mobile US, Cellnex and Equinix, a 162-row table export, and client-side search with a coverage matrix. | count in the page summary, computed by the build from the ledgers |
-| `numbers-bib.html` | 0 |   | 2 rows: 0 match the source, 0 differ, 2 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-bib.html` | 0 |   | 2 rows: 0 match the source, 0 differ, 2 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-bib.html` | 22 |   | Not verifiable — 0.13 kWh: file not downloaded, access reserved: the report (card gsmai-going-green-4e-2025, 22 pages, March 2025) is locked behind a free GSMA Intelligence account. | no register row and no declared source in the sentence |
-| `numbers-bib.html` | 63350 |   | To settle this row the report owner must sign in with a free GSMA Intelligence account at that address, download the PDF and lodge it with its hash; until then the 0.13 kWh per GB annotation kept in the corpus is not settled by any page in the repository Second pass 2026-12-10, three routes tried and all closed: (1) the official publisher PDF is private asset 63350 '040325 Going Green' on the official catalogue page; the asset addresses answer HTTP 403 (https://www.gsmaintelligence.com/api/v1/media-assets/63350/download, application/json, 75 bytes; https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf, application/xml, 243 bytes) and the guessed download path https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download answers HTTP 404; (2) the dated archived copy https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition (HTTP 200, text/html, 163,055 bytes) is the catalogue page only and says 'Please sign in or register for a free public account to access this report' - no PDF snapshot exists; (3) the official catalogue page (HTTP 200, text/html, 188,728 bytes on 2026-12-10) is the same locked page. | count in the page summary, computed by the build from the ledgers |
-| `numbers-bib.html` | 040325 |   | To settle this row the report owner must sign in with a free GSMA Intelligence account at that address, download the PDF and lodge it with its hash; until then the 0.13 kWh per GB annotation kept in the corpus is not settled by any page in the repository Second pass 2026-12-10, three routes tried and all closed: (1) the official publisher PDF is private asset 63350 '040325 Going Green' on the official catalogue page; the asset addresses answer HTTP 403 (https://www.gsmaintelligence.com/api/v1/media-assets/63350/download, application/json, 75 bytes; https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf, application/xml, 243 bytes) and the guessed download path https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download answers HTTP 404; (2) the dated archived copy https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition (HTTP 200, text/html, 163,055 bytes) is the catalogue page only and says 'Please sign in or register for a free public account to access this report' - no PDF snapshot exists; (3) the official catalogue page (HTTP 200, text/html, 188,728 bytes on 2026-12-10) is the same locked page. | count in the page summary, computed by the build from the ledgers |
-| `numbers-bib.html` | 75 |   | To settle this row the report owner must sign in with a free GSMA Intelligence account at that address, download the PDF and lodge it with its hash; until then the 0.13 kWh per GB annotation kept in the corpus is not settled by any page in the repository Second pass 2026-12-10, three routes tried and all closed: (1) the official publisher PDF is private asset 63350 '040325 Going Green' on the official catalogue page; the asset addresses answer HTTP 403 (https://www.gsmaintelligence.com/api/v1/media-assets/63350/download, application/json, 75 bytes; https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf, application/xml, 243 bytes) and the guessed download path https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download answers HTTP 404; (2) the dated archived copy https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition (HTTP 200, text/html, 163,055 bytes) is the catalogue page only and says 'Please sign in or register for a free public account to access this report' - no PDF snapshot exists; (3) the official catalogue page (HTTP 200, text/html, 188,728 bytes on 2026-12-10) is the same locked page. | count in the page summary, computed by the build from the ledgers |
-| `numbers-bib.html` | 243 |   | To settle this row the report owner must sign in with a free GSMA Intelligence account at that address, download the PDF and lodge it with its hash; until then the 0.13 kWh per GB annotation kept in the corpus is not settled by any page in the repository Second pass 2026-12-10, three routes tried and all closed: (1) the official publisher PDF is private asset 63350 '040325 Going Green' on the official catalogue page; the asset addresses answer HTTP 403 (https://www.gsmaintelligence.com/api/v1/media-assets/63350/download, application/json, 75 bytes; https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf, application/xml, 243 bytes) and the guessed download path https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download answers HTTP 404; (2) the dated archived copy https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition (HTTP 200, text/html, 163,055 bytes) is the catalogue page only and says 'Please sign in or register for a free public account to access this report' - no PDF snapshot exists; (3) the official catalogue page (HTTP 200, text/html, 188,728 bytes on 2026-12-10) is the same locked page. | count in the page summary, computed by the build from the ledgers |
-| `numbers-bib.html` | 163,055 |   | To settle this row the report owner must sign in with a free GSMA Intelligence account at that address, download the PDF and lodge it with its hash; until then the 0.13 kWh per GB annotation kept in the corpus is not settled by any page in the repository Second pass 2026-12-10, three routes tried and all closed: (1) the official publisher PDF is private asset 63350 '040325 Going Green' on the official catalogue page; the asset addresses answer HTTP 403 (https://www.gsmaintelligence.com/api/v1/media-assets/63350/download, application/json, 75 bytes; https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf, application/xml, 243 bytes) and the guessed download path https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download answers HTTP 404; (2) the dated archived copy https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition (HTTP 200, text/html, 163,055 bytes) is the catalogue page only and says 'Please sign in or register for a free public account to access this report' - no PDF snapshot exists; (3) the official catalogue page (HTTP 200, text/html, 188,728 bytes on 2026-12-10) is the same locked page. | count in the page summary, computed by the build from the ledgers |
-| `numbers-bib.html` | 188,728 |   | To settle this row the report owner must sign in with a free GSMA Intelligence account at that address, download the PDF and lodge it with its hash; until then the 0.13 kWh per GB annotation kept in the corpus is not settled by any page in the repository Second pass 2026-12-10, three routes tried and all closed: (1) the official publisher PDF is private asset 63350 '040325 Going Green' on the official catalogue page; the asset addresses answer HTTP 403 (https://www.gsmaintelligence.com/api/v1/media-assets/63350/download, application/json, 75 bytes; https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf, application/xml, 243 bytes) and the guessed download path https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download answers HTTP 404; (2) the dated archived copy https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition (HTTP 200, text/html, 163,055 bytes) is the catalogue page only and says 'Please sign in or register for a free public account to access this report' - no PDF snapshot exists; (3) the official catalogue page (HTTP 200, text/html, 188,728 bytes on 2026-12-10) is the same locked page. | count in the page summary, computed by the build from the ledgers |
-| `numbers-bib.html` | 70 |   | Second pass 2026-12-10: the official 2025 Sustainability Report (card equinix-report-2025) was read in full (70 pages) and prints no rounding or nearest-100 statement (its Scope 1, market-based Scope 2 and Scope 3 values on printed p. | no register row and no declared source in the sentence |
-| `numbers-bib.html` | 17,677,510 |   | 14 are given to the tonne: 30,161, 234,018 and 1,623,917 tCO2e); the dated archived copy of the same official PDF (Wayback 2026-04-28, https://web.archive.org/web/20260428115744id_/https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/urn:aaid:aem:116e6fc1-6217-4132-8fcf-1dc7096396df/Equinix-Inc_2025_Sustainability-Report.pdf) is the identical file (17,677,510 bytes, SHA-256 65220ceaf02f0bbd5b4a443495d4dc9ac6eaff8b96d123ddae0af230a8934dca); the official document centre (https://www.equinix.com/about/sustainability/document-center, HTTP 200 on 2026-12-10) is the catalogue and prints no precision. | count in the page summary, computed by the build from the ledgers |
-| `numbers-cat1.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-cat1.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-cat1.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-cat1.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-cat1.html` | 37 |   | The 37% Category 1 share is a percentage, not a unit-bearing quantity, so it has no row; the scanner counts only figures with a unit. | count in the page summary, computed by the build from the ledgers |
-| `numbers-cat1.html` | 05 |   | The ledger is corpus/05-cat1-purchased-goods-services.md. | no register row and no declared source in the sentence |
-| `numbers-cat11.html` | 1 |   | 1 rows: 1 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-cat11.html` | 1 |   | 1 rows: 1 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-cat11.html` | 0 |   | 1 rows: 1 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-cat11.html` | 0 |   | 1 rows: 1 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-cat11.html` | 10 |   | The ledger is corpus/10-cat11-use-of-sold-products.md. | no register row and no declared source in the sentence |
-| `numbers-cat2.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-cat2.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-cat2.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-cat2.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-cat2.html` | 06 |   | The ledger is corpus/06-cat2-capital-goods.md. | no register row and no declared source in the sentence |
-| `numbers-cat3.html` | 3 |   | 3 rows: 3 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-cat3.html` | 3 |   | 3 rows: 3 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-cat3.html` | 0 |   | 3 rows: 3 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-cat3.html` | 0 |   | 3 rows: 3 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-cat3.html` | 3 |   | 3 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative. | count in the page summary, computed by the build from the ledgers |
-| `numbers-cat3.html` | 07 |   | The ledger is corpus/07-cat3-fuel-energy-related.md. | no register row and no declared source in the sentence |
-| `numbers-company-cards.html` | 68 |   | 68 rows: 67 match the source, 0 differ, 1 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-company-cards.html` | 67 |   | 68 rows: 67 match the source, 0 differ, 1 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-company-cards.html` | 0 |   | 68 rows: 67 match the source, 0 differ, 1 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-company-cards.html` | 1 |   | 68 rows: 67 match the source, 0 differ, 1 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-company-cards.html` | 64 |   | The scanner finds 64 unit-bearing quantities in the reference document; the ledger has 68 rows, including figures the scanner cannot see: the Vodafone headline in MtCO2e, the Equinix values written without a unit in the table, and the Verizon rows that make the Scope 1+2 total rebuildable. | count in the page summary, computed by the build from the ledgers |
-| `numbers-company-cards.html` | 68 |   | The scanner finds 64 unit-bearing quantities in the reference document; the ledger has 68 rows, including figures the scanner cannot see: the Vodafone headline in MtCO2e, the Equinix values written without a unit in the table, and the Verizon rows that make the Scope 1+2 total rebuildable. | count in the page summary, computed by the build from the ledgers |
-| `numbers-company-cards.html` | 70 |   | Second pass 2026-12-10: the official 2025 Sustainability Report (card equinix-report-2025) was read in full (70 pages) and prints no rounding or nearest-100 statement (its Scope 1, market-based Scope 2 and Scope 3 values on printed p. | no register row and no declared source in the sentence |
-| `numbers-company-cards.html` | 17,677,510 |   | 14 are given to the tonne: 30,161, 234,018 and 1,623,917 tCO2e); the dated archived copy of the same official PDF (Wayback 2026-04-28, https://web.archive.org/web/20260428115744id_/https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/urn:aaid:aem:116e6fc1-6217-4132-8fcf-1dc7096396df/Equinix-Inc_2025_Sustainability-Report.pdf) is the identical file (17,677,510 bytes, SHA-256 65220ceaf02f0bbd5b4a443495d4dc9ac6eaff8b96d123ddae0af230a8934dca); the official document centre (https://www.equinix.com/about/sustainability/document-center, HTTP 200 on 2026-12-10) is the catalogue and prints no precision. | count in the page summary, computed by the build from the ledgers |
-| `numbers-coverage.html` | 6 |   | 6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. | count in the page summary, computed by the build from the ledgers |
-| `numbers-coverage.html` | 10 |   | 6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. | count in the page summary, computed by the build from the ledgers |
-| `numbers-coverage.html` | 4 |   | 6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. | count in the page summary, computed by the build from the ledgers |
-| `numbers-coverage.html` | 0 |   | 6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. | count in the page summary, computed by the build from the ledgers |
-| `numbers-coverage.html` | 19 |   | 6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. | count in the page summary, computed by the build from the ledgers |
-| `numbers-coverage.html` | 117 |   | Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else. | count in the page summary, computed by the build from the ledgers |
-| `numbers-coverage.html` | 112 |   | Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else. | count in the page summary, computed by the build from the ledgers |
-| `numbers-coverage.html` | 5 |   | Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else. | count in the page summary, computed by the build from the ledgers |
-| `numbers-coverage.html` | 0 |   | Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else. | count in the page summary, computed by the build from the ledgers |
-| `numbers-coverage.html` | 10 |   | These 10 documents carry unit-bearing quantities, so a ledger can check them. | count in the page summary, computed by the build from the ledgers |
-| `numbers-coverage.html` | 6 |   | 6 are covered and 4 are partial. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 4 |   | 6 are covered and 4 are partial. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 04 |   | corpus/04-emission-factors.md 11 11 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 0 |   | corpus/04-emission-factors.md 11 11 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 0 |   | corpus/04-emission-factors.md 11 11 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 07 |   | corpus/07-cat3-fuel-energy-related.md 3 3 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 3 |   | corpus/07-cat3-fuel-energy-related.md 3 3 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 3 |   | corpus/07-cat3-fuel-energy-related.md 3 3 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 0 |   | corpus/07-cat3-fuel-energy-related.md 3 3 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 0 |   | corpus/07-cat3-fuel-energy-related.md 3 3 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 10 |   | corpus/10-cat11-use-of-sold-products.md 1 1 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 1 |   | corpus/10-cat11-use-of-sold-products.md 1 1 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 1 |   | corpus/10-cat11-use-of-sold-products.md 1 1 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 0 |   | corpus/10-cat11-use-of-sold-products.md 1 1 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 0 |   | corpus/10-cat11-use-of-sold-products.md 1 1 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 12 |   | corpus/12-network-energy-efficiency.md 2 1 1 0 unread source partial | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 1 |   | corpus/12-network-energy-efficiency.md 2 1 1 0 unread source partial | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 1 |   | corpus/12-network-energy-efficiency.md 2 1 1 0 unread source partial | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 0 |   | corpus/12-network-energy-efficiency.md 2 1 1 0 unread source partial | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 13 |   | corpus/13-renewables-self-generation.md 1 1 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 1 |   | corpus/13-renewables-self-generation.md 1 1 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 1 |   | corpus/13-renewables-self-generation.md 1 1 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 0 |   | corpus/13-renewables-self-generation.md 1 1 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 0 |   | corpus/13-renewables-self-generation.md 1 1 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 20 |   | corpus/20-calculation-recipes.md 9 9 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 9 |   | corpus/20-calculation-recipes.md 9 9 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 9 |   | corpus/20-calculation-recipes.md 9 9 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 0 |   | corpus/20-calculation-recipes.md 9 9 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 0 |   | corpus/20-calculation-recipes.md 9 9 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 24 |   | corpus/24-data-centres-ai-demand.md 3 3 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 3 |   | corpus/24-data-centres-ai-demand.md 3 3 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 3 |   | corpus/24-data-centres-ai-demand.md 3 3 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 0 |   | corpus/24-data-centres-ai-demand.md 3 3 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 0 |   | corpus/24-data-centres-ai-demand.md 3 3 0 0 — covered | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 0 |   | corpus/reference/bibliography.md 2 0 2 0 unread source partial | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 0 |   | corpus/reference/bibliography.md 2 0 2 0 unread source partial | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 62 |   | corpus/reference/company-data-cards.md 62 61 1 0 unread source partial | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 61 |   | corpus/reference/company-data-cards.md 62 61 1 0 unread source partial | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 1 |   | corpus/reference/company-data-cards.md 62 61 1 0 unread source partial | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 0 |   | corpus/reference/company-data-cards.md 62 61 1 0 unread source partial | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 23 |   | corpus/reference/verification.md 23 22 1 0 unread source partial | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 22 |   | corpus/reference/verification.md 23 22 1 0 unread source partial | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 1 |   | corpus/reference/verification.md 23 22 1 0 unread source partial | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 0 |   | corpus/reference/verification.md 23 22 1 0 unread source partial | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 19 |   | These 19 documents carry no unit-bearing quantity and print no operator total for 2025, so no ledger can check them and they are not part of the coverage figure above. | count in the page summary, computed by the build from the ledgers |
-| `numbers-coverage.html` | 00 |   | corpus/00-telecom-value-chain.md Sector context No Industry and national shares only, including 29.5 MtCO2e for France; no company's 2025 emissions total. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 29.5 | MtCO2e | corpus/00-telecom-value-chain.md Sector context No Industry and national shares only, including 29.5 MtCO2e for France; no company's 2025 emissions total. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 01 |   | corpus/01-scopes-boundaries-consolidation.md Method (boundaries) No Definitions of Scopes 1 to 3 and consolidation approaches; no company figure. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 1 |   | corpus/01-scopes-boundaries-consolidation.md Method (boundaries) No Definitions of Scopes 1 to 3 and consolidation approaches; no company figure. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 3 |   | corpus/01-scopes-boundaries-consolidation.md Method (boundaries) No Definitions of Scopes 1 to 3 and consolidation approaches; no company figure. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 15 |   | corpus/02-scope3-categories.md Method (categories) No The 15 categories and their telecom relevance; no company figure. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 03 |   | corpus/03-data-quality-uncertainty.md Method (data quality) No Data-quality indicators and screening thresholds; no company total. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 05 |   | corpus/05-cat1-purchased-goods-services.md Method (Category 1) No Category share only (about 37% of Scope 3 in the GSMA 2026 analysis); no operator total. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 37 |   | corpus/05-cat1-purchased-goods-services.md Method (Category 1) No Category share only (about 37% of Scope 3 in the GSMA 2026 analysis); no operator total. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 06 |   | corpus/06-cat2-capital-goods.md Method (Category 2) No Category share only (about 15% of operator Scope 3 in the GSMA 2026 analysis); no operator total. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 15 |   | corpus/06-cat2-capital-goods.md Method (Category 2) No Category share only (about 15% of operator Scope 3 in the GSMA 2026 analysis); no operator total. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 08 |   | corpus/08-other-upstream.md Method (Categories 4 to 8) No Definitions and boundary rules for transport, waste, travel, commuting and leased assets; no company figure. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 4 |   | corpus/08-other-upstream.md Method (Categories 4 to 8) No Definitions and boundary rules for transport, waste, travel, commuting and leased assets; no company figure. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 8 |   | corpus/08-other-upstream.md Method (Categories 4 to 8) No Definitions and boundary rules for transport, waste, travel, commuting and leased assets; no company figure. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 09 |   | corpus/09-downstream-non-use.md Method (Categories 9, 10, 12 to 14) No Definitions and boundary rules for downstream categories other than use; no company figure. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 9, |   | corpus/09-downstream-non-use.md Method (Categories 9, 10, 12 to 14) No Definitions and boundary rules for downstream categories other than use; no company figure. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 10, |   | corpus/09-downstream-non-use.md Method (Categories 9, 10, 12 to 14) No Definitions and boundary rules for downstream categories other than use; no company figure. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 12 |   | corpus/09-downstream-non-use.md Method (Categories 9, 10, 12 to 14) No Definitions and boundary rules for downstream categories other than use; no company figure. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 14 |   | corpus/09-downstream-non-use.md Method (Categories 9, 10, 12 to 14) No Definitions and boundary rules for downstream categories other than use; no company figure. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 10 |   | corpus/11-cat15-investments.md Method (Category 15) No Category share only (around 10% of Scope 3 where it applied, GSMA 2026); no operator total. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 14 |   | corpus/14-circular-economy.md Method and practice (circular economy) No One attributed 2025 count in devices, not emissions (Deutsche Telekom refurbished devices), and global avoided-emission ranges that are not operator-specific; no operator total. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 15 |   | corpus/15-supplier-engagement.md Method (supplier engagement) No Category 1 and 2 shares only (about 37% and 15%, GSMA 2026); no operator total. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 37 |   | corpus/15-supplier-engagement.md Method (supplier engagement) No Category 1 and 2 shares only (about 37% and 15%, GSMA 2026); no operator total. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 15 |   | corpus/15-supplier-engagement.md Method (supplier engagement) No Category 1 and 2 shares only (about 37% and 15%, GSMA 2026); no operator total. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 16 |   | corpus/16-target-setting-sbti.md Method and rule set (SBTi) No Target-setting rules and thresholds; no company's emissions total. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 17 |   | corpus/17-transition-plan-frameworks.md Method (plan frameworks) No Disclosure frameworks (TPT, IFRS S2, GHG Protocol, ISO 14064-1); no company figure. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 18 |   | corpus/18-transition-plan-components.md Method (plan components) No Levers, capital expenditure and governance; quantities are stated in words, with no operator total. | count in the page summary, computed by the build from the ledgers |
-| `numbers-coverage.html` | 19 |   | corpus/19-measurement-workflow.md Method (workflow) No The annual measurement cycle and its controls; no company total. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 21 |   | corpus/21-enablement-avoided-emissions.md Method (avoided emissions, outside the inventory) No Outside Scopes 1, 2 and 3 by definition, because avoided emissions are not deducted from them; no operator total. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 1, |   | corpus/21-enablement-avoided-emissions.md Method (avoided emissions, outside the inventory) No Outside Scopes 1, 2 and 3 by definition, because avoided emissions are not deducted from them; no operator total. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 3 |   | corpus/21-enablement-avoided-emissions.md Method (avoided emissions, outside the inventory) No Outside Scopes 1, 2 and 3 by definition, because avoided emissions are not deducted from them; no operator total. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 22 |   | corpus/22-csrd-esrs-2026.md Regulation (CSRD/ESRS 2026) No Disclosure rules and thresholds; no company emissions total. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 23 |   | corpus/23-esrs-e1-1-transition-plan.md Regulation (ESRS E1-1) No Transition-plan disclosure requirements; no company figure. | no register row and no declared source in the sentence |
-| `numbers-coverage.html` | 1 |   | corpus/23-esrs-e1-1-transition-plan.md Regulation (ESRS E1-1) No Transition-plan disclosure requirements; no company figure. | no register row and no declared source in the sentence |
-| `numbers-data-centres.html` | 3 |   | 3 rows: 3 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-data-centres.html` | 3 |   | 3 rows: 3 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-data-centres.html` | 0 |   | 3 rows: 3 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-data-centres.html` | 0 |   | 3 rows: 3 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-data-centres.html` | 24 |   | The ledger is corpus/24-data-centres-ai-demand.md. | no register row and no declared source in the sentence |
-| `numbers-dn09.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-dn09.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-dn09.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-dn09.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-dn09.html` | 09 |   | The ledger is corpus/09-downstream-non-use.md. | no register row and no declared source in the sentence |
-| `numbers-e1-1.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-e1-1.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-e1-1.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-e1-1.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-e1-1.html` | 23 |   | The ledger is corpus/23-esrs-e1-1-transition-plan.md. | no register row and no declared source in the sentence |
-| `numbers-e1-1.html` | 1 |   | The ledger is corpus/23-esrs-e1-1-transition-plan.md. | no register row and no declared source in the sentence |
-| `numbers-en21.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-en21.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-en21.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-en21.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-en21.html` | 0.17 | kgCO2e | The car factor is written as 0.17 kgCO2e per kilometre with no fuel named, so the row records the figure and not a fuel basis. | count in the page summary, computed by the build from the ledgers |
-| `numbers-en21.html` | 21 |   | The ledger is corpus/21-enablement-avoided-emissions.md. | no register row and no declared source in the sentence |
-| `numbers-es22.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-es22.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-es22.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-es22.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-es22.html` | 22 |   | The ledger is corpus/22-csrd-esrs-2026.md. | no register row and no declared source in the sentence |
-| `numbers-in11.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-in11.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-in11.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-in11.html` | 0 |   | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-in11.html` | 30 |   | The 30% stake is carried in the formula, not in a row of its own. | count in the page summary, computed by the build from the ledgers |
-| `numbers-net12.html` | 1 |   | 2 rows: 1 match the source, 0 differ, 1 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-net12.html` | 0 |   | 2 rows: 1 match the source, 0 differ, 1 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-net12.html` | 1 |   | 2 rows: 1 match the source, 0 differ, 1 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-net12.html` | 22 |   | Not verifiable — 0.13 kWh: file not downloaded, access reserved: the report (card gsmai-going-green-4e-2025, 22 pages, March 2025) is locked behind a free GSMA Intelligence account. | no register row and no declared source in the sentence |
-| `numbers-net12.html` | 87 |   | 130 MWh per PB) was searched in every readable PDF already held (87 PDFs over 10,000 bytes under .verify/), including the two other GSMA documents held (Mobile Net Zero 2025, card gsma-mnz-2025, SHA-256 4dc1fa012ed6169c029f1bd8056f1324a970f5a01c1c90a1024c9cb820bd766b, PDF p. | count in the page summary, computed by the build from the ledgers |
-| `numbers-net12.html` | 10,000 |   | 130 MWh per PB) was searched in every readable PDF already held (87 PDFs over 10,000 bytes under .verify/), including the two other GSMA documents held (Mobile Net Zero 2025, card gsma-mnz-2025, SHA-256 4dc1fa012ed6169c029f1bd8056f1324a970f5a01c1c90a1024c9cb820bd766b, PDF p. | count in the page summary, computed by the build from the ledgers |
-| `numbers-net12.html` | 25 |   | 28: average 100 MWh/PB for the GSMA Intelligence Energy Efficiency Benchmark 2024, ranges 25-170 and 26-490 MWh/PB; PDF p. | no register row and no declared source in the sentence |
-| `numbers-net12.html` | 170 |   | 28: average 100 MWh/PB for the GSMA Intelligence Energy Efficiency Benchmark 2024, ranges 25-170 and 26-490 MWh/PB; PDF p. | no register row and no declared source in the sentence |
-| `numbers-net12.html` | 26 |   | 28: average 100 MWh/PB for the GSMA Intelligence Energy Efficiency Benchmark 2024, ranges 25-170 and 26-490 MWh/PB; PDF p. | no register row and no declared source in the sentence |
-| `numbers-net12.html` | 490 | MWh | 28: average 100 MWh/PB for the GSMA Intelligence Energy Efficiency Benchmark 2024, ranges 25-170 and 26-490 MWh/PB; PDF p. | no register row and no declared source in the sentence |
-| `numbers-net12.html` | 25 |   | 29, Table 1: 25-500 MWh/PB; Mobile Net Zero 2026, card gsma-mnz-2026, PDF p. | no register row and no declared source in the sentence |
-| `numbers-net12.html` | 80 | MWh | 27: average 80 MWh/PB, ranges 23-297 and 25-450 MWh/PB). | no register row and no declared source in the sentence |
-| `numbers-net12.html` | 23 |   | 27: average 80 MWh/PB, ranges 23-297 and 25-450 MWh/PB). | no register row and no declared source in the sentence |
-| `numbers-net12.html` | 297 |   | 27: average 80 MWh/PB, ranges 23-297 and 25-450 MWh/PB). | no register row and no declared source in the sentence |
-| `numbers-net12.html` | 25 |   | 27: average 80 MWh/PB, ranges 23-297 and 25-450 MWh/PB). | no register row and no declared source in the sentence |
-| `numbers-net12.html` | 450 | MWh | 27: average 80 MWh/PB, ranges 23-297 and 25-450 MWh/PB). | no register row and no declared source in the sentence |
-| `numbers-net12.html` | 80 | MWh | No held document prints 0.13 kWh per GB or 130 MWh/PB for this quantity, and the nearest printed averages (100 and 80 MWh/PB, i.e. | count in the page summary, computed by the build from the ledgers |
-| `numbers-net12.html` | 0.10 |   | 0.10 and 0.08 kWh per GB) are different values for different benchmark years, so the row stays not verifiable for the file reason above, now with the search recorded. | count in the page summary, computed by the build from the ledgers |
-| `numbers-net12.html` | 0.08 | kWh | 0.10 and 0.08 kWh per GB) are different values for different benchmark years, so the row stays not verifiable for the file reason above, now with the search recorded. | count in the page summary, computed by the build from the ledgers |
-| `numbers-net12.html` | 63350 |   | Second pass 2026-12-10, three routes tried and all closed: (1) the official publisher PDF is private asset 63350 '040325 Going Green' on the official catalogue page; the asset addresses answer HTTP 403 (https://www.gsmaintelligence.com/api/v1/media-assets/63350/download, application/json, 75 bytes; https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf, application/xml, 243 bytes) and the guessed download path https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download answers HTTP 404; (2) the dated archived copy https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition (HTTP 200, text/html, 163,055 bytes) is the catalogue page only and says 'Please sign in or register for a free public account to access this report' - no PDF snapshot exists; (3) the official catalogue page (HTTP 200, text/html, 188,728 bytes on 2026-12-10) is the same locked page. | no register row and no declared source in the sentence |
-| `numbers-net12.html` | 040325 |   | Second pass 2026-12-10, three routes tried and all closed: (1) the official publisher PDF is private asset 63350 '040325 Going Green' on the official catalogue page; the asset addresses answer HTTP 403 (https://www.gsmaintelligence.com/api/v1/media-assets/63350/download, application/json, 75 bytes; https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf, application/xml, 243 bytes) and the guessed download path https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download answers HTTP 404; (2) the dated archived copy https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition (HTTP 200, text/html, 163,055 bytes) is the catalogue page only and says 'Please sign in or register for a free public account to access this report' - no PDF snapshot exists; (3) the official catalogue page (HTTP 200, text/html, 188,728 bytes on 2026-12-10) is the same locked page. | no register row and no declared source in the sentence |
-| `numbers-net12.html` | 75 |   | Second pass 2026-12-10, three routes tried and all closed: (1) the official publisher PDF is private asset 63350 '040325 Going Green' on the official catalogue page; the asset addresses answer HTTP 403 (https://www.gsmaintelligence.com/api/v1/media-assets/63350/download, application/json, 75 bytes; https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf, application/xml, 243 bytes) and the guessed download path https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download answers HTTP 404; (2) the dated archived copy https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition (HTTP 200, text/html, 163,055 bytes) is the catalogue page only and says 'Please sign in or register for a free public account to access this report' - no PDF snapshot exists; (3) the official catalogue page (HTTP 200, text/html, 188,728 bytes on 2026-12-10) is the same locked page. | no register row and no declared source in the sentence |
-| `numbers-net12.html` | 243 |   | Second pass 2026-12-10, three routes tried and all closed: (1) the official publisher PDF is private asset 63350 '040325 Going Green' on the official catalogue page; the asset addresses answer HTTP 403 (https://www.gsmaintelligence.com/api/v1/media-assets/63350/download, application/json, 75 bytes; https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf, application/xml, 243 bytes) and the guessed download path https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download answers HTTP 404; (2) the dated archived copy https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition (HTTP 200, text/html, 163,055 bytes) is the catalogue page only and says 'Please sign in or register for a free public account to access this report' - no PDF snapshot exists; (3) the official catalogue page (HTTP 200, text/html, 188,728 bytes on 2026-12-10) is the same locked page. | no register row and no declared source in the sentence |
-| `numbers-net12.html` | 163,055 |   | Second pass 2026-12-10, three routes tried and all closed: (1) the official publisher PDF is private asset 63350 '040325 Going Green' on the official catalogue page; the asset addresses answer HTTP 403 (https://www.gsmaintelligence.com/api/v1/media-assets/63350/download, application/json, 75 bytes; https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf, application/xml, 243 bytes) and the guessed download path https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download answers HTTP 404; (2) the dated archived copy https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition (HTTP 200, text/html, 163,055 bytes) is the catalogue page only and says 'Please sign in or register for a free public account to access this report' - no PDF snapshot exists; (3) the official catalogue page (HTTP 200, text/html, 188,728 bytes on 2026-12-10) is the same locked page. | no register row and no declared source in the sentence |
-| `numbers-net12.html` | 188,728 |   | Second pass 2026-12-10, three routes tried and all closed: (1) the official publisher PDF is private asset 63350 '040325 Going Green' on the official catalogue page; the asset addresses answer HTTP 403 (https://www.gsmaintelligence.com/api/v1/media-assets/63350/download, application/json, 75 bytes; https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf, application/xml, 243 bytes) and the guessed download path https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download answers HTTP 404; (2) the dated archived copy https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition (HTTP 200, text/html, 163,055 bytes) is the catalogue page only and says 'Please sign in or register for a free public account to access this report' - no PDF snapshot exists; (3) the official catalogue page (HTTP 200, text/html, 188,728 bytes on 2026-12-10) is the same locked page. | no register row and no declared source in the sentence |
-| `numbers-net12.html` | 12 |   | The ledger is corpus/12-network-energy-efficiency.md. | no register row and no declared source in the sentence |
-| `numbers-recipes.html` | 1 |   | Recipes 1-3 use DESNZ 2026 factors; Recipe 11 uses the tower companies' published totals and site counts. | no register row and no declared source in the sentence |
-| `numbers-recipes.html` | 3 |   | Recipes 1-3 use DESNZ 2026 factors; Recipe 11 uses the tower companies' published totals and site counts. | no register row and no declared source in the sentence |
-| `numbers-recipes.html` | 17 |   | 17 rows: 17 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-recipes.html` | 17 |   | 17 rows: 17 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-recipes.html` | 0 |   | 17 rows: 17 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-recipes.html` | 0 |   | 17 rows: 17 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-recipes.html` | 5 |   | 5 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative. | count in the page summary, computed by the build from the ledgers |
-| `numbers-recipes.html` | 1 |   | Recipes 1-3 use the UK 2026 DESNZ factors, which are read from the workbook cells. | no register row and no declared source in the sentence |
-| `numbers-recipes.html` | 3 |   | Recipes 1-3 use the UK 2026 DESNZ factors, which are read from the workbook cells. | no register row and no declared source in the sentence |
-| `numbers-recipes.html` | 4 |   | Recipes 4-14 use invented factors, and the chapter says so; those rows cannot rest on a source and do not pretend to. | count in the page summary, computed by the build from the ledgers |
-| `numbers-recipes.html` | 14 |   | Recipes 4-14 use invented factors, and the chapter says so; those rows cannot rest on a source and do not pretend to. | count in the page summary, computed by the build from the ledgers |
-| `numbers-recipes.html` | 20 |   | The ledger is corpus/20-calculation-recipes.md. | no register row and no declared source in the sentence |
-| `numbers-renewables.html` | 1 |   | 1 rows: 1 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-renewables.html` | 1 |   | 1 rows: 1 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-renewables.html` | 0 |   | 1 rows: 1 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-renewables.html` | 0 |   | 1 rows: 1 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-renewables.html` | 1 | MWh | The 1 MWh in the instruments table is a definition of a certificate, not a measurement. | no register row and no declared source in the sentence |
-| `numbers-renewables.html` | 13 |   | The ledger is corpus/13-renewables-self-generation.md. | no register row and no declared source in the sentence |
-| `numbers-scope3.html` | 23 |   | 23 rows: 23 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-scope3.html` | 23 |   | 23 rows: 23 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-scope3.html` | 0 |   | 23 rows: 23 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-scope3.html` | 0 |   | 23 rows: 23 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-scope3.html` | 18 |   | 18 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative. | count in the page summary, computed by the build from the ledgers |
-| `numbers-verification.html` | 24 |   | 24 rows: 22 match the source, 1 differ, 1 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-verification.html` | 22 |   | 24 rows: 22 match the source, 1 differ, 1 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-verification.html` | 1 |   | 24 rows: 22 match the source, 1 differ, 1 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-verification.html` | 1 |   | 24 rows: 22 match the source, 1 differ, 1 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers-verification.html` | 10 |   | 10 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or an input the chapter marks illustrative. | count in the page summary, computed by the build from the ledgers |
-| `numbers-verification.html` | 5 |   | 10 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or an input the chapter marks illustrative. | count in the page summary, computed by the build from the ledgers |
-| `numbers-verification.html` | 22 |   | Not verifiable — 0.13 kWh: file not downloaded, access reserved: the report (card gsmai-going-green-4e-2025, 22 pages, March 2025) is locked behind a free GSMA Intelligence account. | no register row and no declared source in the sentence |
-| `numbers-verification.html` | 63350 |   | To settle this row the report owner must sign in with a free GSMA Intelligence account at that address, download the PDF and lodge it with its hash; until then the 0.13 kWh per GB kept in the corpus is not settled by any page in the repository Second pass 2026-12-10, three routes tried and all closed: (1) the official publisher PDF is private asset 63350 '040325 Going Green' on the official catalogue page; the asset addresses answer HTTP 403 (https://www.gsmaintelligence.com/api/v1/media-assets/63350/download, application/json, 75 bytes; https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf, application/xml, 243 bytes) and the guessed download path https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download answers HTTP 404; (2) the dated archived copy https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition (HTTP 200, text/html, 163,055 bytes) is the catalogue page only and says 'Please sign in or register for a free public account to access this report' - no PDF snapshot exists; (3) the official catalogue page (HTTP 200, text/html, 188,728 bytes on 2026-12-10) is the same locked page. | count in the page summary, computed by the build from the ledgers |
-| `numbers-verification.html` | 040325 |   | To settle this row the report owner must sign in with a free GSMA Intelligence account at that address, download the PDF and lodge it with its hash; until then the 0.13 kWh per GB kept in the corpus is not settled by any page in the repository Second pass 2026-12-10, three routes tried and all closed: (1) the official publisher PDF is private asset 63350 '040325 Going Green' on the official catalogue page; the asset addresses answer HTTP 403 (https://www.gsmaintelligence.com/api/v1/media-assets/63350/download, application/json, 75 bytes; https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf, application/xml, 243 bytes) and the guessed download path https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download answers HTTP 404; (2) the dated archived copy https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition (HTTP 200, text/html, 163,055 bytes) is the catalogue page only and says 'Please sign in or register for a free public account to access this report' - no PDF snapshot exists; (3) the official catalogue page (HTTP 200, text/html, 188,728 bytes on 2026-12-10) is the same locked page. | count in the page summary, computed by the build from the ledgers |
-| `numbers-verification.html` | 75 |   | To settle this row the report owner must sign in with a free GSMA Intelligence account at that address, download the PDF and lodge it with its hash; until then the 0.13 kWh per GB kept in the corpus is not settled by any page in the repository Second pass 2026-12-10, three routes tried and all closed: (1) the official publisher PDF is private asset 63350 '040325 Going Green' on the official catalogue page; the asset addresses answer HTTP 403 (https://www.gsmaintelligence.com/api/v1/media-assets/63350/download, application/json, 75 bytes; https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf, application/xml, 243 bytes) and the guessed download path https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download answers HTTP 404; (2) the dated archived copy https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition (HTTP 200, text/html, 163,055 bytes) is the catalogue page only and says 'Please sign in or register for a free public account to access this report' - no PDF snapshot exists; (3) the official catalogue page (HTTP 200, text/html, 188,728 bytes on 2026-12-10) is the same locked page. | count in the page summary, computed by the build from the ledgers |
-| `numbers-verification.html` | 243 |   | To settle this row the report owner must sign in with a free GSMA Intelligence account at that address, download the PDF and lodge it with its hash; until then the 0.13 kWh per GB kept in the corpus is not settled by any page in the repository Second pass 2026-12-10, three routes tried and all closed: (1) the official publisher PDF is private asset 63350 '040325 Going Green' on the official catalogue page; the asset addresses answer HTTP 403 (https://www.gsmaintelligence.com/api/v1/media-assets/63350/download, application/json, 75 bytes; https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf, application/xml, 243 bytes) and the guessed download path https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download answers HTTP 404; (2) the dated archived copy https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition (HTTP 200, text/html, 163,055 bytes) is the catalogue page only and says 'Please sign in or register for a free public account to access this report' - no PDF snapshot exists; (3) the official catalogue page (HTTP 200, text/html, 188,728 bytes on 2026-12-10) is the same locked page. | count in the page summary, computed by the build from the ledgers |
-| `numbers-verification.html` | 163,055 |   | To settle this row the report owner must sign in with a free GSMA Intelligence account at that address, download the PDF and lodge it with its hash; until then the 0.13 kWh per GB kept in the corpus is not settled by any page in the repository Second pass 2026-12-10, three routes tried and all closed: (1) the official publisher PDF is private asset 63350 '040325 Going Green' on the official catalogue page; the asset addresses answer HTTP 403 (https://www.gsmaintelligence.com/api/v1/media-assets/63350/download, application/json, 75 bytes; https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf, application/xml, 243 bytes) and the guessed download path https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download answers HTTP 404; (2) the dated archived copy https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition (HTTP 200, text/html, 163,055 bytes) is the catalogue page only and says 'Please sign in or register for a free public account to access this report' - no PDF snapshot exists; (3) the official catalogue page (HTTP 200, text/html, 188,728 bytes on 2026-12-10) is the same locked page. | count in the page summary, computed by the build from the ledgers |
-| `numbers-verification.html` | 188,728 |   | To settle this row the report owner must sign in with a free GSMA Intelligence account at that address, download the PDF and lodge it with its hash; until then the 0.13 kWh per GB kept in the corpus is not settled by any page in the repository Second pass 2026-12-10, three routes tried and all closed: (1) the official publisher PDF is private asset 63350 '040325 Going Green' on the official catalogue page; the asset addresses answer HTTP 403 (https://www.gsmaintelligence.com/api/v1/media-assets/63350/download, application/json, 75 bytes; https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf, application/xml, 243 bytes) and the guessed download path https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download answers HTTP 404; (2) the dated archived copy https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition (HTTP 200, text/html, 163,055 bytes) is the catalogue page only and says 'Please sign in or register for a free public account to access this report' - no PDF snapshot exists; (3) the official catalogue page (HTTP 200, text/html, 188,728 bytes on 2026-12-10) is the same locked page. | count in the page summary, computed by the build from the ledgers |
-| `numbers.html` | 04, |   | This page says something else: for each number in S3-TEL-04, Emission factors: sources, matching and common errors, the value the source states, the worksheet or page where it sits, the unit, and the card that holds the file. | no register row and no declared source in the sentence |
-| `numbers.html` | 0 |   | 11 rows: 11 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers.html` | 0 |   | 11 rows: 11 match the source, 0 differ, 0 cannot be verified. | count in the page summary, computed by the build from the ledgers |
-| `numbers.html` | 8 |   | 8 rows name a worksheet cell, 1 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or an input the chapter marks illustrative. | count in the page summary, computed by the build from the ledgers |
-| `numbers.html` | 1 |   | 8 rows name a worksheet cell, 1 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or an input the chapter marks illustrative. | count in the page summary, computed by the build from the ledgers |
-| `numbers.html` | 40 |   | The evidence file is a workbook of 40 worksheets, so the locator is a worksheet and a cell rather than a page number. | no register row and no declared source in the sentence |
-| `numbers.html` | 04 |   | The ledger is corpus/04-emission-factors.md. | no register row and no declared source in the sentence |
-| `sources.html` | 35 |   | Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request, 138 of 138 cards reached a verdict). | no register row and no declared source in the sentence |
-| `sources.html` | 15 |   | Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request, 138 of 138 cards reached a verdict). | no register row and no declared source in the sentence |
-| `sources.html` | 138 |   | Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request, 138 of 138 cards reached a verdict). | no register row and no declared source in the sentence |
-| `sources.html` | 138 |   | Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request, 138 of 138 cards reached a verdict). | no register row and no declared source in the sentence |
-| `sources.html` | 18 |   | 18 cards did not answer ok; each row below names the verdict of that run and the reason. | count in the page summary, computed by the build from the ledgers |
-| `sources.html` | 190,570 |   | freitag-ict-climate-critique-2021 www.ebi.ac.uk unreachable (no-answer) 2026-12-10 Slow address: the Europe PMC XML (190,570 bytes) answers, but often past the 15-second wait; at 30 seconds the hash matches. | no register row and no declared source in the sentence |
-| `sources.html` | 15 |   | freitag-ict-climate-critique-2021 www.ebi.ac.uk unreachable (no-answer) 2026-12-10 Slow address: the Europe PMC XML (190,570 bytes) answers, but often past the 15-second wait; at 30 seconds the hash matches. | no register row and no declared source in the sentence |
-| `sources.html` | 30 |   | freitag-ict-climate-critique-2021 www.ebi.ac.uk unreachable (no-answer) 2026-12-10 Slow address: the Europe PMC XML (190,570 bytes) answers, but often past the 15-second wait; at 30 seconds the hash matches. | no register row and no declared source in the sentence |
-| `sources.html` | 66,223 |   | att-crkpi-2025 sustainability.att.com mismatch (bytes-differ) 2026-12-10 The page is live but its bytes have changed (66,223 fetched against 66,214 declared), so the hash differs; the address is correct. | count in the page summary, computed by the build from the ledgers |
-| `sources.html` | 66,214 |   | att-crkpi-2025 sustainability.att.com mismatch (bytes-differ) 2026-12-10 The page is live but its bytes have changed (66,223 fetched against 66,214 declared), so the hash differs; the address is correct. | count in the page summary, computed by the build from the ledgers |
-| `substitutions.html` | 3 |   | 3 figures have a published value beside them: 2 in the workbook and 1 in a registered report. | no register row and no declared source in the sentence |
-| `substitutions.html` | 1 |   | 3 figures have a published value beside them: 2 in the workbook and 1 in a registered report. | no register row and no declared source in the sentence |
-| `substitutions.html` | 03 |   | S3-TEL-REF-03 Corrected value in the verification register 0.16591 kgCO2e per vehicle-kilometre 0.17265 kgCO2e per vehicle-kilometre Workbook desnz-2026 desnz-2026.xlsx › Passenger vehicles › D54 row 54, Average car, Diesel column 1.04× higher 0.16591 → 0.17265 kgCO2e per vehicle-kilometre published value in place sourced value in place | count in the page summary, computed by the build from the ledgers |
-| `substitutions.html` | 1.04 |   | S3-TEL-REF-03 Corrected value in the verification register 0.16591 kgCO2e per vehicle-kilometre 0.17265 kgCO2e per vehicle-kilometre Workbook desnz-2026 desnz-2026.xlsx › Passenger vehicles › D54 row 54, Average car, Diesel column 1.04× higher 0.16591 → 0.17265 kgCO2e per vehicle-kilometre published value in place sourced value in place | count in the page summary, computed by the build from the ledgers |
-| `substitutions.html` | 04 |   | S3-TEL-04 Unit restatement in the emission-factors chapter 0.13 kgCO2e per kWh 0.13096 kgCO2e per kWh Workbook desnz-2026 desnz-2026.xlsx › UK electricity › E25 row 25, Electricity generated 1.01× higher 0.13 → 0.13096 kgCO2e per kWh published value in place sourced value in place | count in the page summary, computed by the build from the ledgers |
-| `substitutions.html` | 1.01 |   | S3-TEL-04 Unit restatement in the emission-factors chapter 0.13 kgCO2e per kWh 0.13096 kgCO2e per kWh Workbook desnz-2026 desnz-2026.xlsx › UK electricity › E25 row 25, Electricity generated 1.01× higher 0.13 → 0.13096 kgCO2e per kWh published value in place sourced value in place | count in the page summary, computed by the build from the ledgers |
-| `substitutions.html` | 20 |   | S3-TEL-20 Recipe 11, leased tower energy 11 MWh per site 11.0 MWh per site company-wide operational energy per communications site, 2025 column Register american-tower-energy-ghg-data-supplement-2025 american-tower-energy-ghg-data-supplement-2025 › p. | no register row and no declared source in the sentence |
-| `substitutions.html` | 10.9 |   | 4 › line 6 Company-wide 10.9 10.6 11.0 1× same 11 → 11.0 MWh per site published value in place sourced value in place | no register row and no declared source in the sentence |
-| `substitutions.html` | 10.6 |   | 4 › line 6 Company-wide 10.9 10.6 11.0 1× same 11 → 11.0 MWh per site published value in place sourced value in place | no register row and no declared source in the sentence |
-| `substitutions.html` | 1 |   | 4 › line 6 Company-wide 10.9 10.6 11.0 1× same 11 → 11.0 MWh per site published value in place sourced value in place | no register row and no declared source in the sentence |
-| `substitutions.html` | 20 |   | S3-TEL-20 1,421,442 MWh no published value A published total energy: the register holds the company's report, and no second published value for the same total is recorded. | no register row and no declared source in the sentence |
-| `substitutions.html` | 03 |   | S3-TEL-REF-03 0.14396 kgCO2e per kWh no published value No cell states a consumed-electricity factor; it is the sum of the generated factor and the losses factor. | no register row and no declared source in the sentence |
-| `verification.html` | 90 |   | GSMA materiality The earlier “2024 report, five categories, over 90%” claim was replaced with the 2026 finding: six categories account for about 92% of Scope 3; about 60% of operators disclose at least ten categories. | quoted earlier claim, not a current value row |
-| `verification.html` | 92 |   | GSMA materiality The earlier “2024 report, five categories, over 90%” claim was replaced with the 2026 finding: six categories account for about 92% of Scope 3; about 60% of operators disclose at least ten categories. | quoted earlier claim, not a current value row |
-| `verification.html` | 60 |   | GSMA materiality The earlier “2024 report, five categories, over 90%” claim was replaced with the 2026 finding: six categories account for about 92% of Scope 3; about 60% of operators disclose at least ten categories. | quoted earlier claim, not a current value row |
-| `verification.html` | 27 |   | GSMA operational share 27% operational / 73% Scope 3 retained and located at p. | no register row and no declared source in the sentence |
-| `verification.html` | 73 |   | GSMA operational share 27% operational / 73% Scope 3 retained and located at p. | no register row and no declared source in the sentence |
-| `verification.html` | 1, |   | ITU Sup57 priorities Four priority categories corrected to six: 1, 2, 3, 8, 11 and 13. | no register row and no declared source in the sentence |
-| `verification.html` | 3, |   | ITU Sup57 priorities Four priority categories corrected to six: 1, 2, 3, 8, 11 and 13. | no register row and no declared source in the sentence |
-| `verification.html` | 8, |   | ITU Sup57 priorities Four priority categories corrected to six: 1, 2, 3, 8, 11 and 13. | no register row and no declared source in the sentence |
-| `verification.html` | 13 |   | ITU Sup57 priorities Four priority categories corrected to six: 1, 2, 3, 8, 11 and 13. | no register row and no declared source in the sentence |
-| `verification.html` | 57, |   | 57, §6, p. | no register row and no declared source in the sentence |
-| `verification.html` | 6, |   | 57, §6, p. | no register row and no declared source in the sentence |
-| `verification.html` | 2.5 |   | SBTi Scope 3 ambition Added the V1 Scope 3 near-term minimum: well-below 2°C, 2.5% linear reduction per year; long-term 1.5°C and at least 90% by 2050. | no register row and no declared source in the sentence |
-| `verification.html` | 1.5 |   | SBTi Scope 3 ambition Added the V1 Scope 3 near-term minimum: well-below 2°C, 2.5% linear reduction per year; long-term 1.5°C and at least 90% by 2050. | no register row and no declared source in the sentence |
-| `verification.html` | 90 |   | SBTi Scope 3 ambition Added the V1 Scope 3 near-term minimum: well-below 2°C, 2.5% linear reduction per year; long-term 1.5°C and at least 90% by 2050. | no register row and no declared source in the sentence |
-| `verification.html` | 7.5 |   | Scope 2 criteria Six “most important” criteria replaced with the complete set of eight in §7.5. | quoted earlier claim, not a current value row |
-| `verification.html` | 7.5 |   | GHG Protocol Scope 2 Guidance, §7.5, pp. | no register row and no declared source in the sentence |
-| `verification.html` | 40 |   | NGMN cooling Removed the statement that cooling can be up to 40% of RAN energy; the cited report contains no such share. | no register row and no declared source in the sentence |
-| `verification.html` | 80 |   | Connect Europe European 80% Scope 3 figure reattributed to Connect Europe, p. | no register row and no declared source in the sentence |
-| `verification.html` | 81 |   | E-waste policy 81 countries / 67 EPR / 25% collection reattributed from ITU-T L.1037 to the ITU-D policy report. | no register row and no declared source in the sentence |
-| `verification.html` | 67 |   | E-waste policy 81 countries / 67 EPR / 25% collection reattributed from ITU-T L.1037 to the ITU-D policy report. | no register row and no declared source in the sentence |
-| `verification.html` | 25 |   | E-waste policy 81 countries / 67 EPR / 25% collection reattributed from ITU-T L.1037 to the ITU-D policy report. | no register row and no declared source in the sentence |
-| `verification.html` | 3.1 |   | 2021, §3.1.1 and Figure 2; Document 10 also cites JRC-2020, §5.4.1.1 and Table 30 | count in the page summary, computed by the build from the ledgers |
-| `verification.html` | 10 |   | 2021, §3.1.1 and Figure 2; Document 10 also cites JRC-2020, §5.4.1.1 and Table 30 | count in the page summary, computed by the build from the ledgers |
-| `verification.html` | 5.4 |   | 2021, §3.1.1 and Figure 2; Document 10 also cites JRC-2020, §5.4.1.1 and Table 30 | count in the page summary, computed by the build from the ledgers |
-| `verification.html` | 13 |   | Absence of a plan Paragraph 13 requires the fact and whether, and if so when, a plan is expected. | no register row and no declared source in the sentence |
-| `verification.html` | 13 |   | 13 | no register row and no declared source in the sentence |
-| `verification.html` | 12 |   | Fossil-fuel capex Paragraph 12(b) covers CapEx invested in the period in coal, oil and gas economic activities, if any; NACE codes in footnote 23 define the scope. | no register row and no declared source in the sentence |
-| `verification.html` | 12 |   | 12(b), fn. | no register row and no declared source in the sentence |
-| `verification.html` | 23 |   | 23 | no register row and no declared source in the sentence |
-| `verification.html` | 12 |   | 12(a), 13 | no register row and no declared source in the sentence |
-| `verification.html` | 13 |   | 12(a), 13 | no register row and no declared source in the sentence |
-| `verification.html` | 14 |   | IFRS S2 transition plan Paragraph 14(a)(iv) covers any plan the entity has, including assumptions and dependencies; it does not require a statement of absence or mention targets and actions in that subparagraph. | no register row and no declared source in the sentence |
-| `verification.html` | 14 |   | 14(a)(ii)-(v), p. | no register row and no declared source in the sentence |
-| `verification.html` | 50 |   | T-Mobile US target boundary The 50% reduction is qualified: the company figure excludes Category 11 indirect use-phase emissions. | no register row and no declared source in the sentence |
-| `verification.html` | 116 |   | Operators and coverage, GSMA 2026 116 operators; 85% of mobile connections Executive summary, p. | no register row and no declared source in the sentence |
-| `verification.html` | 85 |   | Operators and coverage, GSMA 2026 116 operators; 85% of mobile connections Executive summary, p. | no register row and no declared source in the sentence |
-| `verification.html` | 115 | MtCO2e | Operational emissions, 2024 115 MtCO2e; 0.2% of global GHG emissions Executive summary, p. | no register row and no declared source in the sentence |
-| `verification.html` | 0.2 |   | Operational emissions, 2024 115 MtCO2e; 0.2% of global GHG emissions Executive summary, p. | no register row and no declared source in the sentence |
-| `verification.html` | 310 | MtCO2e | Scope 3 total and share 310 MtCO2e; 73% of the industry footprint “Emissions from mobile operators”, p. | quoted earlier claim, not a current value row |
-| `verification.html` | 73 |   | Scope 3 total and share 310 MtCO2e; 73% of the industry footprint “Emissions from mobile operators”, p. | quoted earlier claim, not a current value row |
-| `verification.html` | 37 |   | Category 1 and 2 shares about 37% and about 15% of Scope 3 “Emissions from supply chains and customers”, p. | quoted earlier claim, not a current value row |
-| `verification.html` | 15 |   | Category 1 and 2 shares about 37% and about 15% of Scope 3 “Emissions from supply chains and customers”, p. | quoted earlier claim, not a current value row |
-| `verification.html` | 70 |   | Concentration four categories >70%; six categories about 92% p. | no register row and no declared source in the sentence |
-| `verification.html` | 92 |   | Concentration four categories >70%; six categories about 92% p. | no register row and no declared source in the sentence |
-| `verification.html` | 1 |   | Electricity use, 2024 about 300 TWh; about 1% of global electricity “Emissions from mobile operators”, p. | quoted earlier claim, not a current value row |
-| `verification.html` | 37 |   | Renewable share, 2023 37% (54 TWh); 16 MtCO2e avoided (32%) GSMA 2025, Executive summary | no register row and no declared source in the sentence |
-| `verification.html` | 16 | MtCO2e | Renewable share, 2023 37% (54 TWh); 16 MtCO2e avoided (32%) GSMA 2025, Executive summary | no register row and no declared source in the sentence |
-| `verification.html` | 32 |   | Renewable share, 2023 37% (54 TWh); 16 MtCO2e avoided (32%) GSMA 2025, Executive summary | no register row and no declared source in the sentence |
-| `verification.html` | 7.3 |   | Data quality indicators five dimensions GHG Protocol Scope 3 Standard, §7.3 | no register row and no declared source in the sentence |
-| `verification.html` | 7.4 |   | Scope 2 methods location-based and market-based, both reported Scope 2 Guidance, §7.4 | no register row and no declared source in the sentence |
-| `verification.html` | 7.5 |   | Scope 2 quality criteria eight Scope 2 Guidance, §7.5, pp. | no register row and no declared source in the sentence |
-| `verification.html` | 40 |   | SBTi V1 trigger and coverage 40%; 67% near-term; 90% long-term SBTi V1.3.1, C4, C17, C20 | no register row and no declared source in the sentence |
-| `verification.html` | 67 |   | SBTi V1 trigger and coverage 40%; 67% near-term; 90% long-term SBTi V1.3.1, C4, C17, C20 | no register row and no declared source in the sentence |
-| `verification.html` | 90 |   | SBTi V1 trigger and coverage 40%; 67% near-term; 90% long-term SBTi V1.3.1, C4, C17, C20 | no register row and no declared source in the sentence |
-| `verification.html` | 4.2 |   | SBTi V1 ambition 4.2%/yr Scope 1+2; 2.5%/yr Scope 3 SBTi V1.3.1, p. | no register row and no declared source in the sentence |
-| `verification.html` | 2.5 |   | SBTi V1 ambition 4.2%/yr Scope 1+2; 2.5%/yr Scope 3 SBTi V1.3.1, p. | no register row and no declared source in the sentence |
-| `verification.html` | 5 |   | SBTi V2 boundary every category ≥5% of Categories 1–14 SBTi V2 Main Changes, §3.4, p. | no register row and no declared source in the sentence |
-| `verification.html` | 1 |   | SBTi V2 boundary every category ≥5% of Categories 1–14 SBTi V2 Main Changes, §3.4, p. | no register row and no declared source in the sentence |
-| `verification.html` | 14 |   | SBTi V2 boundary every category ≥5% of Categories 1–14 SBTi V2 Main Changes, §3.4, p. | no register row and no declared source in the sentence |
-| `verification.html` | 3.4 |   | SBTi V2 boundary every category ≥5% of Categories 1–14 SBTi V2 Main Changes, §3.4, p. | no register row and no declared source in the sentence |
-| `verification.html` | 2.5 |   | SBTi V2 assurance limited assurance for Category A SBTi V2 Main Changes, §2.5, p. | no register row and no declared source in the sentence |
-| `verification.html` | 57, |   | 57, §6, p. | no register row and no declared source in the sentence |
-| `verification.html` | 6, |   | 57, §6, p. | no register row and no declared source in the sentence |
-| `verification.html` | 80 |   | ITU L.1024 lifetime extension 80–160 MtCO2e globally ITU-T L.1024, §9, Tables 29–30 | no register row and no declared source in the sentence |
-| `verification.html` | 160 | MtCO2e | ITU L.1024 lifetime extension 80–160 MtCO2e globally ITU-T L.1024, §9, Tables 29–30 | no register row and no declared source in the sentence |
-| `verification.html` | 9, |   | ITU L.1024 lifetime extension 80–160 MtCO2e globally ITU-T L.1024, §9, Tables 29–30 | no register row and no declared source in the sentence |
-| `verification.html` | 81 |   | E-waste legislation 81 countries; 67 with EPR; up to 25% collection ITU, Policy Practices for E-Waste Management, p. | no register row and no declared source in the sentence |
-| `verification.html` | 67 |   | E-waste legislation 81 countries; 67 with EPR; up to 25% collection ITU, Policy Practices for E-Waste Management, p. | no register row and no declared source in the sentence |
-| `verification.html` | 25 |   | E-waste legislation 81 countries; 67 with EPR; up to 25% collection ITU, Policy Practices for E-Waste Management, p. | no register row and no declared source in the sentence |
-| `verification.html` | 19 |   | TPT framework three guiding principles; five elements; 19 sub-elements TPT Disclosure Framework, pp. | no register row and no declared source in the sentence |
-| `verification.html` | 1 |   | PCAF data quality five-point scale, 1 highest PCAF Part A, Table 5.1-2, p. | no register row and no declared source in the sentence |
-| `verification.html` | 76 |   | Smartphone footprint 77.2 kgCO2e; 76% materials and manufacturing; 11% use Cordella et al. | no register row and no declared source in the sentence |
-| `verification.html` | 3.1 |   | 2021, §3.1.1, Figure 2 | no register row and no declared source in the sentence |
-| `verification.html` | 4 |   | ICT shares, 2020 about 4% of electricity; about 1.4% of GHG emissions UNCTAD Digital Economy Report 2024, ch. | no register row and no declared source in the sentence |
-| `verification.html` | 1.4 |   | ICT shares, 2020 about 4% of electricity; about 1.4% of GHG emissions UNCTAD Digital Economy Report 2024, ch. | no register row and no declared source in the sentence |
-| `verification.html` | 1.5 |   | Data-centre electricity, 2024 415 TWh; about 1.5% of global electricity IEA Energy and AI, Ch. | no register row and no declared source in the sentence |
-| `verification.html` | 3 |   | Data-centre electricity, 2030 945 TWh in the Base Case; just under 3% of global electricity IEA Energy and AI, Ch. | no register row and no declared source in the sentence |
-| `verification.html` | 17 |   | Data-centre electricity, 2025 485 TWh; up 17% year on year IEA Key Questions on Energy and AI, Executive summary | no register row and no declared source in the sentence |
-| `verification.html` | 50 |   | AI-focused data-centre electricity, 2025 up 50% year on year IEA Key Questions on Energy and AI, p. | no register row and no declared source in the sentence |
-| `verification.html` | 180 |   | Data-centre electricity emissions, 2024 180 MtCO2; about 0.5% of fuel-combustion CO2 IEA Energy and AI, §5.8.1, Figure 5.28, p. | no register row and no declared source in the sentence |
-| `verification.html` | 5.8 |   | Data-centre electricity emissions, 2024 180 MtCO2; about 0.5% of fuel-combustion CO2 IEA Energy and AI, §5.8.1, Figure 5.28, p. | no register row and no declared source in the sentence |
-| `verification.html` | 500 | kW | EU data-centre reporting threshold 500 kW installed IT power demand Delegated Regulation (EU) 2024/1364, Art. | no register row and no declared source in the sentence |
-| `verification.html` | 12 |   | PUE definition total data-centre energy divided by IT energy over 12 months ISO/IEC 30134-2:2026, §3.1.2 | no register row and no declared source in the sentence |
-| `verification.html` | 3.1 |   | PUE definition total data-centre energy divided by IT energy over 12 months ISO/IEC 30134-2:2026, §3.1.2 | no register row and no declared source in the sentence |
-| `verification.html` | 450 | million | CSRD scope threshold more than EUR 450 million net turnover and more than 1,000 average employees; both exceeded Directive (EU) 2026/470, Art. | no register row and no declared source in the sentence |
-| `verification.html` | 1,000 |   | CSRD scope threshold more than EUR 450 million net turnover and more than 1,000 average employees; both exceeded Directive (EU) 2026/470, Art. | no register row and no declared source in the sentence |
-| `verification.html` | 7 |   | 19a(1); recital 7 | no register row and no declared source in the sentence |
-| `verification.html` | 31 |   | CSRD scope start financial years beginning on or after 1 January 2027 Directive (EU) 2026/470, recital 31 and Art. | no register row and no declared source in the sentence |
-| `verification.html` | 23 |   | 23 | no register row and no declared source in the sentence |
-| `verification.html` | 29 |   | 29 | no register row and no declared source in the sentence |
-| `verification.html` | 1,000 |   | Value-chain cap protected undertaking at or below 1,000 employees; only Annex II of Regulation (EU) 2026/1560 Directive (EU) 2026/470, Art. | no register row and no declared source in the sentence |
-| `verification.html` | 1, |   | 19a(3); ESRS 1, para. | no register row and no declared source in the sentence |
-| `verification.html` | 123 |   | 123 | no register row and no declared source in the sentence |
-| `verification.html` | 4 |   | Limited assurance the only statutory level; reasonable assurance removed; standards due 1 July 2027 Directive (EU) 2026/470, recitals 4–5 and Art. | no register row and no declared source in the sentence |
-| `verification.html` | 5 |   | Limited assurance the only statutory level; reasonable assurance removed; standards due 1 July 2027 Directive (EU) 2026/470, recitals 4–5 and Art. | no register row and no declared source in the sentence |
-| `verification.html` | 10,360,124 |   | Deutsche Telekom 2023 10,360,124 97.6% Consolidated Group, including T-Mobile US; 12 of 15 categories GHG Protocol; market-based Scope 2; supplier and statistical data DT-AR-2024, p. | no register row and no declared source in the sentence |
-| `verification.html` | 97.6 |   | Deutsche Telekom 2023 10,360,124 97.6% Consolidated Group, including T-Mobile US; 12 of 15 categories GHG Protocol; market-based Scope 2; supplier and statistical data DT-AR-2024, p. | no register row and no declared source in the sentence |
-| `verification.html` | 12 |   | Deutsche Telekom 2023 10,360,124 97.6% Consolidated Group, including T-Mobile US; 12 of 15 categories GHG Protocol; market-based Scope 2; supplier and statistical data DT-AR-2024, p. | no register row and no declared source in the sentence |
-| `verification.html` | 15 |   | Deutsche Telekom 2023 10,360,124 97.6% Consolidated Group, including T-Mobile US; 12 of 15 categories GHG Protocol; market-based Scope 2; supplier and statistical data DT-AR-2024, p. | no register row and no declared source in the sentence |
-| `verification.html` | 97.5 |   | Deutsche Telekom 2024 9,733,536 97.5% Consolidated Group, including T-Mobile US; 12 of 15 categories GHG Protocol; market-based Scope 2; supplier and statistical data DT-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 12 |   | Deutsche Telekom 2024 9,733,536 97.5% Consolidated Group, including T-Mobile US; 12 of 15 categories GHG Protocol; market-based Scope 2; supplier and statistical data DT-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 15 |   | Deutsche Telekom 2024 9,733,536 97.5% Consolidated Group, including T-Mobile US; 12 of 15 categories GHG Protocol; market-based Scope 2; supplier and statistical data DT-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 8,507,234 |   | Deutsche Telekom 2025 8,507,234 97.3% Consolidated Group, including T-Mobile US; 12 of 15 categories GHG Protocol; market-based Scope 2; supplier and statistical data DT-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 97.3 |   | Deutsche Telekom 2025 8,507,234 97.3% Consolidated Group, including T-Mobile US; 12 of 15 categories GHG Protocol; market-based Scope 2; supplier and statistical data DT-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 12 |   | Deutsche Telekom 2025 8,507,234 97.3% Consolidated Group, including T-Mobile US; 12 of 15 categories GHG Protocol; market-based Scope 2; supplier and statistical data DT-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 15 |   | Deutsche Telekom 2025 8,507,234 97.3% Consolidated Group, including T-Mobile US; 12 of 15 categories GHG Protocol; market-based Scope 2; supplier and statistical data DT-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 8,210,000 |   | Vodafone FY23 8,210,000 89.9% Continuing operations; Spain and Italy excluded; FY ends 31 March GHG Protocol; market-based Scope 2; spend-based and product-specific hybrid VODAFONE-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 89.9 |   | Vodafone FY23 8,210,000 89.9% Continuing operations; Spain and Italy excluded; FY ends 31 March GHG Protocol; market-based Scope 2; spend-based and product-specific hybrid VODAFONE-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 31 |   | Vodafone FY23 8,210,000 89.9% Continuing operations; Spain and Italy excluded; FY ends 31 March GHG Protocol; market-based Scope 2; spend-based and product-specific hybrid VODAFONE-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 7,170,000 |   | Vodafone FY24 7,170,000 91.2% Continuing operations; Spain and Italy excluded; FY ends 31 March GHG Protocol; market-based Scope 2; spend-based and product-specific hybrid VODAFONE-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 91.2 |   | Vodafone FY24 7,170,000 91.2% Continuing operations; Spain and Italy excluded; FY ends 31 March GHG Protocol; market-based Scope 2; spend-based and product-specific hybrid VODAFONE-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 31 |   | Vodafone FY24 7,170,000 91.2% Continuing operations; Spain and Italy excluded; FY ends 31 March GHG Protocol; market-based Scope 2; spend-based and product-specific hybrid VODAFONE-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 6,610,000 |   | Vodafone FY25 6,610,000 96.1% Continuing operations; Spain and Italy excluded; FY ends 31 March GHG Protocol; market-based Scope 2; spend-based and product-specific hybrid VODAFONE-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 96.1 |   | Vodafone FY25 6,610,000 96.1% Continuing operations; Spain and Italy excluded; FY ends 31 March GHG Protocol; market-based Scope 2; spend-based and product-specific hybrid VODAFONE-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 31 |   | Vodafone FY25 6,610,000 96.1% Continuing operations; Spain and Italy excluded; FY ends 31 March GHG Protocol; market-based Scope 2; spend-based and product-specific hybrid VODAFONE-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 1,970,583 |   | Telefónica 2023 1,970,583 85.4% Operational control; 5 categories GHG Protocol and ITU/GSMA guidance; market-based Scope 2; supplier and spend-based hybrid TELEFONICA-AR-2023, p. | no register row and no declared source in the sentence |
-| `verification.html` | 85.4 |   | Telefónica 2023 1,970,583 85.4% Operational control; 5 categories GHG Protocol and ITU/GSMA guidance; market-based Scope 2; supplier and spend-based hybrid TELEFONICA-AR-2023, p. | no register row and no declared source in the sentence |
-| `verification.html` | 5 |   | Telefónica 2023 1,970,583 85.4% Operational control; 5 categories GHG Protocol and ITU/GSMA guidance; market-based Scope 2; supplier and spend-based hybrid TELEFONICA-AR-2023, p. | no register row and no declared source in the sentence |
-| `verification.html` | 2,775,774 |   | Telefónica 2024 2,775,774 94.9% Operational control; restated; wider category set GHG Protocol and ITU/GSMA guidance; market-based Scope 2; supplier and spend-based hybrid TELEFONICA-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 94.9 |   | Telefónica 2024 2,775,774 94.9% Operational control; restated; wider category set GHG Protocol and ITU/GSMA guidance; market-based Scope 2; supplier and spend-based hybrid TELEFONICA-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 2,800,109 |   | Telefónica 2025 2,800,109 95.6% Financial control; 9 categories GHG Protocol and ITU/GSMA guidance; market-based Scope 2; supplier and spend-based hybrid TELEFONICA-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 95.6 |   | Telefónica 2025 2,800,109 95.6% Financial control; 9 categories GHG Protocol and ITU/GSMA guidance; market-based Scope 2; supplier and spend-based hybrid TELEFONICA-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 9 |   | Telefónica 2025 2,800,109 95.6% Financial control; 9 categories GHG Protocol and ITU/GSMA guidance; market-based Scope 2; supplier and spend-based hybrid TELEFONICA-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 4,742,048 |   | Orange 2023 4,742,048 82.9% Financial control; 10 categories; Orange Energia deconsolidated GHG Protocol and ITU L.1420; market-based Scope 2 ORANGE-URD-2025, pp. | no register row and no declared source in the sentence |
-| `verification.html` | 82.9 |   | Orange 2023 4,742,048 82.9% Financial control; 10 categories; Orange Energia deconsolidated GHG Protocol and ITU L.1420; market-based Scope 2 ORANGE-URD-2025, pp. | no register row and no declared source in the sentence |
-| `verification.html` | 10 |   | Orange 2023 4,742,048 82.9% Financial control; 10 categories; Orange Energia deconsolidated GHG Protocol and ITU L.1420; market-based Scope 2 ORANGE-URD-2025, pp. | no register row and no declared source in the sentence |
-| `verification.html` | 4,330,724 |   | Orange 2024 4,330,724 80.8% Financial control; 10 categories; Orange Energia deconsolidated GHG Protocol and ITU L.1420; market-based Scope 2 ORANGE-URD-2025, pp. | no register row and no declared source in the sentence |
-| `verification.html` | 80.8 |   | Orange 2024 4,330,724 80.8% Financial control; 10 categories; Orange Energia deconsolidated GHG Protocol and ITU L.1420; market-based Scope 2 ORANGE-URD-2025, pp. | no register row and no declared source in the sentence |
-| `verification.html` | 10 |   | Orange 2024 4,330,724 80.8% Financial control; 10 categories; Orange Energia deconsolidated GHG Protocol and ITU L.1420; market-based Scope 2 ORANGE-URD-2025, pp. | no register row and no declared source in the sentence |
-| `verification.html` | 4,054,932 |   | Orange 2025 4,054,932 82.6% Financial control; 10 categories; Orange Energia deconsolidated GHG Protocol and ITU L.1420; market-based Scope 2 ORANGE-URD-2025, pp. | no register row and no declared source in the sentence |
-| `verification.html` | 82.6 |   | Orange 2025 4,054,932 82.6% Financial control; 10 categories; Orange Energia deconsolidated GHG Protocol and ITU L.1420; market-based Scope 2 ORANGE-URD-2025, pp. | no register row and no declared source in the sentence |
-| `verification.html` | 10 |   | Orange 2025 4,054,932 82.6% Financial control; 10 categories; Orange Energia deconsolidated GHG Protocol and ITU L.1420; market-based Scope 2 ORANGE-URD-2025, pp. | no register row and no declared source in the sentence |
-| `verification.html` | 3,360,519 |   | BT Group FY23 3,360,519 83.1% Wholly owned and joint operations; 11 categories; FY ends 31 March GHG Protocol; location-based Scope 2; spend-based estimates with supplier data BT-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 83.1 |   | BT Group FY23 3,360,519 83.1% Wholly owned and joint operations; 11 categories; FY ends 31 March GHG Protocol; location-based Scope 2; spend-based estimates with supplier data BT-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 31 |   | BT Group FY23 3,360,519 83.1% Wholly owned and joint operations; 11 categories; FY ends 31 March GHG Protocol; location-based Scope 2; spend-based estimates with supplier data BT-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 3,132,656 |   | BT Group FY24 3,132,656 82.2% Wholly owned and joint operations; 11 categories; FY ends 31 March GHG Protocol; location-based Scope 2; spend-based estimates with supplier data BT-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 82.2 |   | BT Group FY24 3,132,656 82.2% Wholly owned and joint operations; 11 categories; FY ends 31 March GHG Protocol; location-based Scope 2; spend-based estimates with supplier data BT-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 31 |   | BT Group FY24 3,132,656 82.2% Wholly owned and joint operations; 11 categories; FY ends 31 March GHG Protocol; location-based Scope 2; spend-based estimates with supplier data BT-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 2,853,536 |   | BT Group FY25 2,853,536 81.5% Wholly owned and joint operations; 11 categories; FY ends 31 March GHG Protocol; location-based Scope 2; spend-based estimates with supplier data BT-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 81.5 |   | BT Group FY25 2,853,536 81.5% Wholly owned and joint operations; 11 categories; FY ends 31 March GHG Protocol; location-based Scope 2; spend-based estimates with supplier data BT-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 31 |   | BT Group FY25 2,853,536 81.5% Wholly owned and joint operations; 11 categories; FY ends 31 March GHG Protocol; location-based Scope 2; spend-based estimates with supplier data BT-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 1,928,756 |   | TIM 2023 1,928,756 85.1% TIM Group; pre-NetCo; 3 categories (1, 2, 11) GRI and GHG Protocol; spend-based Categories 1-2; market-based Scope 2 TIM-SR-2023, p. | no register row and no declared source in the sentence |
-| `verification.html` | 85.1 |   | TIM 2023 1,928,756 85.1% TIM Group; pre-NetCo; 3 categories (1, 2, 11) GRI and GHG Protocol; spend-based Categories 1-2; market-based Scope 2 TIM-SR-2023, p. | no register row and no declared source in the sentence |
-| `verification.html` | 3 |   | TIM 2023 1,928,756 85.1% TIM Group; pre-NetCo; 3 categories (1, 2, 11) GRI and GHG Protocol; spend-based Categories 1-2; market-based Scope 2 TIM-SR-2023, p. | no register row and no declared source in the sentence |
-| `verification.html` | 1, |   | TIM 2023 1,928,756 85.1% TIM Group; pre-NetCo; 3 categories (1, 2, 11) GRI and GHG Protocol; spend-based Categories 1-2; market-based Scope 2 TIM-SR-2023, p. | no register row and no declared source in the sentence |
-| `verification.html` | 1 |   | TIM 2023 1,928,756 85.1% TIM Group; pre-NetCo; 3 categories (1, 2, 11) GRI and GHG Protocol; spend-based Categories 1-2; market-based Scope 2 TIM-SR-2023, p. | no register row and no declared source in the sentence |
-| `verification.html` | 2,170,925 |   | TIM 2024 2,170,925 93.4% TIM Group; post-NetCo; 13 categories; 2024 restated CSRD/ESRS (2023 set) and GHG Protocol; spend-based Categories 1-2; market-based Scope 2 TIM-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 93.4 |   | TIM 2024 2,170,925 93.4% TIM Group; post-NetCo; 13 categories; 2024 restated CSRD/ESRS (2023 set) and GHG Protocol; spend-based Categories 1-2; market-based Scope 2 TIM-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 13 |   | TIM 2024 2,170,925 93.4% TIM Group; post-NetCo; 13 categories; 2024 restated CSRD/ESRS (2023 set) and GHG Protocol; spend-based Categories 1-2; market-based Scope 2 TIM-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 1 |   | TIM 2024 2,170,925 93.4% TIM Group; post-NetCo; 13 categories; 2024 restated CSRD/ESRS (2023 set) and GHG Protocol; spend-based Categories 1-2; market-based Scope 2 TIM-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 2,202,376 |   | TIM 2025 2,202,376 98.6% TIM Group; 13 categories; excludes 8 and 10 CSRD/ESRS (2023 set) and GHG Protocol; spend-based Categories 1-2; market-based Scope 2 TIM-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 98.6 |   | TIM 2025 2,202,376 98.6% TIM Group; 13 categories; excludes 8 and 10 CSRD/ESRS (2023 set) and GHG Protocol; spend-based Categories 1-2; market-based Scope 2 TIM-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 13 |   | TIM 2025 2,202,376 98.6% TIM Group; 13 categories; excludes 8 and 10 CSRD/ESRS (2023 set) and GHG Protocol; spend-based Categories 1-2; market-based Scope 2 TIM-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 8 |   | TIM 2025 2,202,376 98.6% TIM Group; 13 categories; excludes 8 and 10 CSRD/ESRS (2023 set) and GHG Protocol; spend-based Categories 1-2; market-based Scope 2 TIM-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 10 |   | TIM 2025 2,202,376 98.6% TIM Group; 13 categories; excludes 8 and 10 CSRD/ESRS (2023 set) and GHG Protocol; spend-based Categories 1-2; market-based Scope 2 TIM-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 1 |   | TIM 2025 2,202,376 98.6% TIM Group; 13 categories; excludes 8 and 10 CSRD/ESRS (2023 set) and GHG Protocol; spend-based Categories 1-2; market-based Scope 2 TIM-AR-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 11,004,731 |   | AT&T 2023 11,004,731 72.2% AT&T Inc.; operational control; 10 reported Scope 3 lines covering 11 categories GHG Protocol; market-based Scope 2; supplier, spend-based and activity data ATT-2025, KPI table | no register row and no declared source in the sentence |
-| `verification.html` | 72.2 |   | AT&T 2023 11,004,731 72.2% AT&T Inc.; operational control; 10 reported Scope 3 lines covering 11 categories GHG Protocol; market-based Scope 2; supplier, spend-based and activity data ATT-2025, KPI table | no register row and no declared source in the sentence |
-| `verification.html` | 10 |   | AT&T 2023 11,004,731 72.2% AT&T Inc.; operational control; 10 reported Scope 3 lines covering 11 categories GHG Protocol; market-based Scope 2; supplier, spend-based and activity data ATT-2025, KPI table | no register row and no declared source in the sentence |
-| `verification.html` | 8,540,371 |   | AT&T 2024 8,540,371 67.3% AT&T Inc.; operational control; 10 reported Scope 3 lines covering 11 categories GHG Protocol; market-based Scope 2; supplier, spend-based and activity data ATT-2025, KPI table | no register row and no declared source in the sentence |
-| `verification.html` | 67.3 |   | AT&T 2024 8,540,371 67.3% AT&T Inc.; operational control; 10 reported Scope 3 lines covering 11 categories GHG Protocol; market-based Scope 2; supplier, spend-based and activity data ATT-2025, KPI table | no register row and no declared source in the sentence |
-| `verification.html` | 10 |   | AT&T 2024 8,540,371 67.3% AT&T Inc.; operational control; 10 reported Scope 3 lines covering 11 categories GHG Protocol; market-based Scope 2; supplier, spend-based and activity data ATT-2025, KPI table | no register row and no declared source in the sentence |
-| `verification.html` | 7,831,937 |   | AT&T 2025 7,831,937 67.1% AT&T Inc.; operational control; 10 reported Scope 3 lines covering 11 categories GHG Protocol; market-based Scope 2; supplier, spend-based and activity data ATT-2025, KPI table | no register row and no declared source in the sentence |
-| `verification.html` | 67.1 |   | AT&T 2025 7,831,937 67.1% AT&T Inc.; operational control; 10 reported Scope 3 lines covering 11 categories GHG Protocol; market-based Scope 2; supplier, spend-based and activity data ATT-2025, KPI table | no register row and no declared source in the sentence |
-| `verification.html` | 10 |   | AT&T 2025 7,831,937 67.1% AT&T Inc.; operational control; 10 reported Scope 3 lines covering 11 categories GHG Protocol; market-based Scope 2; supplier, spend-based and activity data ATT-2025, KPI table | no register row and no declared source in the sentence |
-| `verification.html` | 15,124,184 |   | Verizon 2023 15,124,184 86.0% Verizon Communications Inc.; consolidated; Frontier excluded; 10 categories; Cat. | no register row and no declared source in the sentence |
-| `verification.html` | 86.0 |   | Verizon 2023 15,124,184 86.0% Verizon Communications Inc.; consolidated; Frontier excluded; 10 categories; Cat. | no register row and no declared source in the sentence |
-| `verification.html` | 10 |   | Verizon 2023 15,124,184 86.0% Verizon Communications Inc.; consolidated; Frontier excluded; 10 categories; Cat. | no register row and no declared source in the sentence |
-| `verification.html` | 15 |   | 15 not calculated GHG Protocol; market-based Scope 2; spend-based and supplier-specific VERIZON-2024, p. | no register row and no declared source in the sentence |
-| `verification.html` | 13,743,238 |   | Verizon 2024 13,743,238 88.9% Verizon Communications Inc.; consolidated; Frontier excluded; 10 categories; Cat. | no register row and no declared source in the sentence |
-| `verification.html` | 88.9 |   | Verizon 2024 13,743,238 88.9% Verizon Communications Inc.; consolidated; Frontier excluded; 10 categories; Cat. | no register row and no declared source in the sentence |
-| `verification.html` | 10 |   | Verizon 2024 13,743,238 88.9% Verizon Communications Inc.; consolidated; Frontier excluded; 10 categories; Cat. | no register row and no declared source in the sentence |
-| `verification.html` | 15 |   | 15 not calculated GHG Protocol; market-based Scope 2; spend-based and supplier-specific VERIZON-2024, p. | no register row and no declared source in the sentence |
-| `verification.html` | 91.2 |   | Verizon 2025 11,999,234 91.2% Verizon Communications Inc.; consolidated; Frontier excluded; 10 categories; Cat. | no register row and no declared source in the sentence |
-| `verification.html` | 10 |   | Verizon 2025 11,999,234 91.2% Verizon Communications Inc.; consolidated; Frontier excluded; 10 categories; Cat. | no register row and no declared source in the sentence |
-| `verification.html` | 15 |   | 15 not calculated GHG Protocol; market-based Scope 2; spend-based and supplier-specific VERIZON-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 5,747,794 |   | T-Mobile US 2023 5,747,794 95.2% T-Mobile US; consolidated; all years recast for 2025 acquisitions; 11 categories GHG Protocol; market-based Scope 2; category 11 split direct/indirect TMOBILE-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 95.2 |   | T-Mobile US 2023 5,747,794 95.2% T-Mobile US; consolidated; all years recast for 2025 acquisitions; 11 categories GHG Protocol; market-based Scope 2; category 11 split direct/indirect TMOBILE-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 5,073,675 |   | T-Mobile US 2024 5,073,675 95.3% T-Mobile US; consolidated; all years recast for 2025 acquisitions; 11 categories GHG Protocol; market-based Scope 2; category 11 split direct/indirect TMOBILE-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 95.3 |   | T-Mobile US 2024 5,073,675 95.3% T-Mobile US; consolidated; all years recast for 2025 acquisitions; 11 categories GHG Protocol; market-based Scope 2; category 11 split direct/indirect TMOBILE-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 4,991,221 |   | T-Mobile US 2025 4,991,221 98.1% T-Mobile US; consolidated; all years recast for 2025 acquisitions; 11 categories GHG Protocol; market-based Scope 2; 2025 renewable procurement extended to subsidiaries TMOBILE-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 98.1 |   | T-Mobile US 2025 4,991,221 98.1% T-Mobile US; consolidated; all years recast for 2025 acquisitions; 11 categories GHG Protocol; market-based Scope 2; 2025 renewable procurement extended to subsidiaries TMOBILE-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 414,709 |   | Cellnex 2023 414,709 90.8% Cellnex Group; tower infrastructure; 8 categories; 2023 not restated ISO 14064-1; market-based Scope 2; limited assurance CELLNEX-2024, p. | no register row and no declared source in the sentence |
-| `verification.html` | 90.8 |   | Cellnex 2023 414,709 90.8% Cellnex Group; tower infrastructure; 8 categories; 2023 not restated ISO 14064-1; market-based Scope 2; limited assurance CELLNEX-2024, p. | no register row and no declared source in the sentence |
-| `verification.html` | 8 |   | Cellnex 2023 414,709 90.8% Cellnex Group; tower infrastructure; 8 categories; 2023 not restated ISO 14064-1; market-based Scope 2; limited assurance CELLNEX-2024, p. | no register row and no declared source in the sentence |
-| `verification.html` | 97.5 |   | Cellnex 2024 803,745 97.5% Cellnex Group; excludes Austria, Ireland and MBA Datacenters; 8 categories; 2024 restated ISO 14064-1; market-based Scope 2; limited assurance CELLNEX-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 8 |   | Cellnex 2024 803,745 97.5% Cellnex Group; excludes Austria, Ireland and MBA Datacenters; 8 categories; 2024 restated ISO 14064-1; market-based Scope 2; limited assurance CELLNEX-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 603,073 |   | Cellnex 2025 603,073 99.2% Cellnex Group; excludes Austria, Ireland and MBA Datacenters; 8 categories ISO 14064-1; market-based Scope 2; limited assurance CELLNEX-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 99.2 |   | Cellnex 2025 603,073 99.2% Cellnex Group; excludes Austria, Ireland and MBA Datacenters; 8 categories ISO 14064-1; market-based Scope 2; limited assurance CELLNEX-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 8 |   | Cellnex 2025 603,073 99.2% Cellnex Group; excludes Austria, Ireland and MBA Datacenters; 8 categories ISO 14064-1; market-based Scope 2; limited assurance CELLNEX-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 1,234,100 |   | Equinix 2023 1,234,100 81.8% Equinix; global data centres; values rounded to nearest 100 tCO2e GHG Protocol; market-based Scope 2; ISO 14064-3 assurance EQUINIX-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 81.8 |   | Equinix 2023 1,234,100 81.8% Equinix; global data centres; values rounded to nearest 100 tCO2e GHG Protocol; market-based Scope 2; ISO 14064-3 assurance EQUINIX-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 84.1 |   | Equinix 2024 1,441,900 84.1% Equinix; global data centres; values rounded to nearest 100 tCO2e GHG Protocol; market-based Scope 2; ISO 14064-3 assurance EQUINIX-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 1,623,900 |   | Equinix 2025 1,623,900 86.0% Equinix; global data centres; values rounded to nearest 100 tCO2e GHG Protocol; market-based Scope 2; ISO 14064-3 assurance EQUINIX-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 86.0 |   | Equinix 2025 1,623,900 86.0% Equinix; global data centres; values rounded to nearest 100 tCO2e GHG Protocol; market-based Scope 2; ISO 14064-3 assurance EQUINIX-2025, p. | no register row and no declared source in the sentence |
-| `verification.html` | 31 |   | FY = fiscal year ending 31 March. | no register row and no declared source in the sentence |
-| `verification.html` | 13 |   | TIM 2023 covers categories 1, 2 and 11 on the pre-NetCo perimeter; 2024 is the 2025-report restatement to 13 categories; 2025 covers 13 categories and excludes 8 and 10. | no register row and no declared source in the sentence |
-| `verification.html` | 13 |   | TIM 2023 covers categories 1, 2 and 11 on the pre-NetCo perimeter; 2024 is the 2025-report restatement to 13 categories; 2025 covers 13 categories and excludes 8 and 10. | no register row and no declared source in the sentence |
-| `verification.html` | 8 |   | TIM 2023 covers categories 1, 2 and 11 on the pre-NetCo perimeter; 2024 is the 2025-report restatement to 13 categories; 2025 covers 13 categories and excludes 8 and 10. | no register row and no declared source in the sentence |
-| `verification.html` | 10 |   | TIM 2023 covers categories 1, 2 and 11 on the pre-NetCo perimeter; 2024 is the 2025-report restatement to 13 categories; 2025 covers 13 categories and excludes 8 and 10. | no register row and no declared source in the sentence |
-| `verification.html` | 87 |   | The GSMA Intelligence benchmark behind the 87% RAN share and 0.13 kWh/GB. | no register row and no declared source in the sentence |
+| `glossary.html` | 80 |   | The RAN typically accounts for about 80% of network energy use. | nearest register row `c11-10` is 3.6% away; not the same value |
+| `numbers-cat1.html` | 37 |   | The 37% Category 1 share is a percentage, not a unit-bearing quantity, so it has no row; the scanner counts only figures with a unit. | no register row and no citation in the block |
+| `numbers-coverage.html` | 29.5 | MtCO2e | corpus/00-telecom-value-chain.md Sector context No Industry and national shares only, including 29.5 MtCO2e for France; no company's 2025 emissions total. | no register row and no citation in the block |
+| `numbers-en21.html` | 0.17 | kgCO2e | The car factor is written as 0.17 kgCO2e per kilometre with no fuel named, so the row records the figure and not a fuel basis. | no register row and no citation in the block |
+| `numbers-in11.html` | 30 |   | The 30% stake is carried in the formula, not in a row of its own. | no register row and no citation in the block |
+| `numbers-renewables.html` | 1 | MWh | The 1 MWh in the instruments table is a definition of a certificate, not a measurement. | no register row and no citation in the block |
 
 ## Per page
 
-| Page | Register | Text | Orphans |
-|---|---:|---:|---:|
-| `about.html` | 1 | 11 | 0 |
-| `bibliography.html` | 9 | 0 | 40 |
-| `cite.html` | 0 | 0 | 3 |
-| `corpus.html` | 13 | 15 | 42 |
-| `data.html` | 1 | 0 | 21 |
-| `estimates.html` | 20 | 78 | 48 |
-| `findings.html` | 12 | 79 | 0 |
-| `glossary.html` | 2 | 0 | 4 |
-| `index.html` | 4 | 26 | 5 |
-| `method.html` | 0 | 0 | 7 |
-| `numbers-bib.html` | 19 | 9 | 11 |
-| `numbers-cat1.html` | 0 | 0 | 6 |
-| `numbers-cat11.html` | 4 | 7 | 5 |
-| `numbers-cat2.html` | 0 | 0 | 5 |
-| `numbers-cat3.html` | 6 | 0 | 6 |
-| `numbers-company-cards.html` | 173 | 112 | 8 |
-| `numbers-coverage.html` | 8 | 0 | 89 |
-| `numbers-data-centres.html` | 10 | 1 | 5 |
-| `numbers-dn09.html` | 0 | 0 | 5 |
-| `numbers-e1-1.html` | 0 | 0 | 6 |
-| `numbers-en21.html` | 0 | 0 | 6 |
-| `numbers-es22.html` | 0 | 0 | 5 |
-| `numbers-in11.html` | 1 | 0 | 5 |
-| `numbers-net12.html` | 21 | 22 | 26 |
-| `numbers-recipes.html` | 52 | 33 | 12 |
-| `numbers-renewables.html` | 3 | 0 | 6 |
-| `numbers-scope3.html` | 85 | 53 | 5 |
-| `numbers-verification.html` | 76 | 28 | 13 |
-| `numbers.html` | 41 | 24 | 7 |
-| `sources.html` | 1 | 23 | 10 |
-| `substitutions.html` | 18 | 0 | 12 |
-| `verification.html` | 58 | 1 | 201 |
+| Page | Register | Text | Shapes | Orphans |
+|---|---:|---:|---:|---:|
+| `about.html` | 1 | 11 | 0 | 0 |
+| `bibliography.html` | 9 | 35 | 2 | 0 |
+| `corpus.html` | 13 | 16 | 38 | 0 |
+| `data.html` | 0 | 2 | 6 | 0 |
+| `estimates.html` | 20 | 93 | 25 | 0 |
+| `findings.html` | 11 | 64 | 0 | 0 |
+| `glossary.html` | 3 | 11 | 0 | 1 |
+| `index.html` | 4 | 27 | 3 | 0 |
+| `method.html` | 0 | 5 | 1 | 0 |
+| `numbers-bib.html` | 19 | 16 | 2 | 0 |
+| `numbers-cat1.html` | 0 | 4 | 0 | 1 |
+| `numbers-cat11.html` | 4 | 7 | 4 | 0 |
+| `numbers-cat2.html` | 0 | 0 | 4 | 0 |
+| `numbers-cat3.html` | 6 | 5 | 0 | 0 |
+| `numbers-company-cards.html` | 169 | 102 | 0 | 0 |
+| `numbers-coverage.html` | 5 | 5 | 49 | 1 |
+| `numbers-data-centres.html` | 10 | 5 | 0 | 0 |
+| `numbers-dn09.html` | 0 | 0 | 4 | 0 |
+| `numbers-e1-1.html` | 0 | 0 | 4 | 0 |
+| `numbers-en21.html` | 0 | 0 | 4 | 1 |
+| `numbers-es22.html` | 0 | 0 | 4 | 0 |
+| `numbers-in11.html` | 0 | 0 | 4 | 1 |
+| `numbers-net12.html` | 21 | 45 | 0 | 0 |
+| `numbers-recipes.html` | 52 | 38 | 0 | 0 |
+| `numbers-renewables.html` | 3 | 4 | 0 | 1 |
+| `numbers-scope3.html` | 83 | 49 | 5 | 0 |
+| `numbers-verification.html` | 76 | 39 | 0 | 0 |
+| `numbers.html` | 41 | 28 | 1 | 0 |
+| `sources.html` | 1 | 33 | 0 | 0 |
+| `substitutions.html` | 18 | 5 | 2 | 0 |
+| `verification.html` | 44 | 134 | 3 | 0 |
