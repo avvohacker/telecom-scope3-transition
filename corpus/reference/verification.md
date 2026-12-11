@@ -201,6 +201,10 @@ The table above records the v0.2 verification pass. The table below records the 
 | Diesel (average biofuel blend) | 2.58354 kgCO2e/litre | DESNZ-2026, "Fuels" worksheet | V |
 | Petrol (average biofuel blend) | 2.075 kgCO2e/litre | DESNZ-2026, "Fuels" worksheet | V |
 | Average diesel car | 0.17265 kgCO2e/km | DESNZ-2026, "Passenger vehicles" worksheet | V |
+| UK landfill, commercial and industrial waste | 520.58 kgCO2e per tonne (the workbook cell holds five decimals) | DESNZ-2026, "Waste disposal" worksheet, row 52 (cell I52) | V |
+| UK landfill, mixed waste electrical and electronic equipment | 9.00687 kgCO2e per tonne | DESNZ-2026, "Waste disposal" worksheet, row 59 (cell I59) | V |
+| UK articulated lorry, over 33 tonnes | 0.07835 kgCO2e per tonne-kilometre | DESNZ-2026, "Freighting goods" worksheet, row 57 (cell D57) | V |
+| UK long-haul air travel, average passenger, with radiative forcing | 0.15282 kgCO2e per passenger-kilometre | DESNZ-2026, "Business travel- air" worksheet, row 27 (cell E27) | V |
 | PCAF attribution factor | outstanding amount / company value; EVIC for listed companies | PCAF, Part A, "Attribution of emissions", p. 41 | R |
 | PCAF data quality score | five-point scale, 1 highest and 5 lowest | PCAF, Part A, Table 5.1-2, p. 46 | R |
 

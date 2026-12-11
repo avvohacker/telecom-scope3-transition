@@ -35,7 +35,7 @@
 
     <section>
       <h2>Result for this chapter</h2>
-      <p>Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 24 rows: 22 match the source, 1 differ, 1 cannot be verified. 10 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
+      <p>Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 28 rows: 26 match the source, 1 differ, 1 cannot be verified. 14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
       <p class="small">The register&#x27;s own locators use printed pages and sections; this ledger uses the page of the file and the line of its text, and each row says which. The Cordella smartphone figures and the GSMA Intelligence benchmark have no file in this workspace, and the BT absolute values come from a Carbon Reduction Plan the publisher no longer serves: those three rows are declared, not read. A factor that sits in a workbook cell is located by worksheet and cell instead of a line.</p>
     </section>
 
@@ -261,6 +261,42 @@
           <td><a href="sources.html">desnz-2026</a></td>
           <td>matches</td>
           <td>The chapter prints the same cell twice: &#x27;per vehicle-kilometre&#x27; in the corrections table and &#x27;/km&#x27; in the factor table. Each spelling has its own row so the scanner sees both.</td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="vr-48">
+          <td class="value-cell"><code>520.58</code></td>
+          <td>kgCO2e per tonne</td>
+          <td><code>520.58</code></td>
+          <td>DESNZ 2026 conversion factors, worksheet &#x27;Waste disposal&#x27;, cell I52<br><span class="small">UK landfill, commercial and industrial waste, 2026</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>The register prints the factor to two decimals and says that the workbook cell holds five: I52 holds 520.58023 (cell format 0.00000), and 520.58023 rounded half-up to 2 places is 520.58.</td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="vr-49">
+          <td class="value-cell"><code>9.00687</code></td>
+          <td>kgCO2e per tonne</td>
+          <td><code>9.00687</code></td>
+          <td>DESNZ 2026 conversion factors, worksheet &#x27;Waste disposal&#x27;, cell I59<br><span class="small">UK landfill, mixed waste electrical and electronic equipment, 2026</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="vr-50">
+          <td class="value-cell"><code>0.07835</code></td>
+          <td>kgCO2e per tonne-kilometre</td>
+          <td><code>0.07835</code></td>
+          <td>DESNZ 2026 conversion factors, worksheet &#x27;Freighting goods&#x27;, cell D57<br><span class="small">UK articulated lorry over 33 tonnes, 2026</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="vr-51">
+          <td class="value-cell"><code>0.15282</code></td>
+          <td>kgCO2e per passenger-kilometre</td>
+          <td><code>0.15282</code></td>
+          <td>DESNZ 2026 conversion factors, worksheet &#x27;Business travel- air&#x27;, cell E27<br><span class="small">UK long-haul air travel, average passenger, with radiative forcing, 2026</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
         </tr>
         <tr data-verdict="differs" data-ledger-row="vr-09">
           <td class="value-cell"><code>0.16591</code></td>

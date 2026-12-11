@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "corpus_version": "0.6",
-  "generated_at": "2026-12-11T09:02:37+00:00",
+  "generated_at": "2026-12-11T09:55:23+00:00",
   "canonical_url": "https://avvohacker.github.io/telecom-scope3-transition/",
   "license": "All rights reserved.",
   "document_count": 28,
@@ -965,11 +965,11 @@
         "ITU-SUP57",
         "PCAF"
       ],
-      "last_reviewed": "2026-12-05",
+      "last_reviewed": "2026-12-11",
       "chunks": 20,
-      "words": 1158,
-      "tokens_est": 1540,
-      "sha256": "86bd07f5011dc649e2478e195b17a3e5ac31b3f32c2677edebe9c28070d79b2c"
+      "words": 1281,
+      "tokens_est": 1703,
+      "sha256": "7d8b3672ef07202e6b7530906c74b1351eb5a3a77f578dd6689706677e7235a3"
     },
     {
       "id": "S3-TEL-21",
@@ -1212,9 +1212,9 @@
       "key_sources": [],
       "last_reviewed": "2026-12-05",
       "chunks": 22,
-      "words": 5599,
-      "tokens_est": 7448,
-      "sha256": "69e8edb8d651b91e44f332168a87a85a2544437b870717f6efa6f6a1a694be9b"
+      "words": 5707,
+      "tokens_est": 7591,
+      "sha256": "90059fa94003664f0ae67ee035b279c9a2e8bc3c174d6c47d04e63035e39f622"
     },
     {
       "id": "S3-TEL-REF-04",

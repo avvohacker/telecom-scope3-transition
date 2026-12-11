@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the verification summary for every row on the number pages.
 
-The summary covers all 155 rows in the 18 number ledgers.  A row can be
+The summary covers all 163 rows in the 18 number ledgers.  A row can be
 read from the source text, read through OCR, checked by a declared
 arithmetic formula, or held only in the archive without extracted text.
 Rows without text are marked not-verifiable with the reason.
@@ -152,7 +152,7 @@ def _ledger_items() -> list[dict]:
 
 
 def collect_rows(text_dir: Path = TEXT_DIR) -> list[dict]:
-    """Return one result for each of the 155 ledger rows."""
+    """Return one result for each of the 163 ledger rows."""
     register = set(ledger_tool.ok_cards())
     value_cards = ledger_tool.value_cards()
     ocr_cards = ledger_tool.ocr_card_ids()
@@ -340,8 +340,8 @@ def render_summary(results: list[dict]) -> str:
         "## Counts check",
         "",
         "The summary covers every row in the 18 number ledgers: 75 published",
-        "rows from the 17 card ledgers, 52 rows on the six value cards, and 28",
-        "rows without extracted text. The 52 value-card rows include the 23",
+        "rows from the 17 card ledgers, 60 rows on the six value cards, and 28",
+        "rows without extracted text. The 60 value-card rows include the 23",
         "entries in `docs/values.json`; the rest are read from the source text",
         "or workbook. The 28 rows without extracted text are `not-verifiable`:",
         "24 are archive only and 4 are arithmetic on those unread rows. Their",

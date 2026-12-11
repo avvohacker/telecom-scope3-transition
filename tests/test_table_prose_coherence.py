@@ -57,13 +57,13 @@ class TestTableProseCoherence(unittest.TestCase):
     def test_taxonomy_splits_table_only_and_unit_unknown(self):
         # Fifth pass: the 234 mixed two things. 135 live only in card
         # tables with no prose counterpart (nothing to compare, not a
-        # defect); 10 have no unit word next to the printed value
+        # defect); 6 have no unit word next to the printed value
         # (unit unknown, a true scan limit, each with its full line);
         # 89 stay truly not comparable. The five counts sum to 389.
         result = tp.run_comparison()
         table_only, unit_unknown, true_nc = tp.taxonomy_counts(result)
         self.assertEqual(len(table_only), 135)
-        self.assertEqual(len(unit_unknown), 10)
+        self.assertEqual(len(unit_unknown), 6)
         self.assertEqual(len(true_nc), 89)
         total = (result["counts"]["coincides"] + result["counts"]["diverging"]
                  + len(true_nc) + len(table_only) + len(unit_unknown))
@@ -81,7 +81,7 @@ class TestTableProseCoherence(unittest.TestCase):
         committed = (ROOT / "docs/reports/table-prose-coherence.md")\
             .read_text(encoding="utf-8")
         self.assertIn("Table only, no prose counterpart | 135 |", committed)
-        self.assertIn("Unit unknown | 10 |", committed)
+        self.assertIn("Unit unknown | 6 |", committed)
         self.assertIn("Not comparable (true) | 89 |", committed)
         self.assertIn("Total | 389 |", committed)
         self.assertIn("## Unit unknown quantities", committed)
@@ -109,7 +109,7 @@ class TestTableProseCoherence(unittest.TestCase):
                          + counts["not_comparable"], 389)
         committed = (ROOT / "docs/reports/table-prose-coherence.md")\
             .read_text(encoding="utf-8")
-        self.assertIn("## Owner decisions needed", committed)
+        self.assertIn("## Factor gaps closed", committed)
         for marker in ("520.58", "9.00687", "0.07835", "0.15282",
                        "DESNZ 2026"):
             self.assertIn(marker, committed)
@@ -118,10 +118,10 @@ class TestTableProseCoherence(unittest.TestCase):
         # Seventh pass: a fenced formula that multiplies by a named
         # factor is judged; descriptive formulas are not. Every DESNZ
         # workbook factor kind the ledger registers must print its
-        # (value, unit) in the corpus, except the four declared gaps
-        # (owner decisions, listed at the top of the report) and the
-        # unregistered factors (supplier footprints, EEIO values),
-        # which have no fixed value to print.
+        # (value, unit) in the corpus. The owner decided on 2026-12-11
+        # that the last four, printed in Recipes 7, 8 and 9, are no
+        # longer gaps; the unregistered factors (supplier footprints,
+        # EEIO values) have no fixed value to print.
         lines = tp.formula_factor_lines()
         self.assertGreaterEqual(len(lines), 30)
         for relative, number, text in lines:
@@ -130,24 +130,26 @@ class TestTableProseCoherence(unittest.TestCase):
                     for w in ("factor", "footprint", "eeio")),
                 "%s:%d names no factor: %s" % (relative, number, text))
         printed, gaps = tp.factor_value_gaps()
-        gap_labels = {g["label"] for g in gaps}
-        self.assertEqual(gap_labels, {
-            "520.58 kgco2e per tonne",
-            "9.00687 kgco2e per tonne",
-            "0.07835 kgco2e per tonne-kilometre",
-            "0.15282 kgco2e per passenger-kilometre",
-        })
-        for gap in gaps:
-            self.assertIn(gap["label"], tp.FACTOR_FORMULA_PLACES)
+        self.assertEqual(gaps, [],
+                         "a published DESNZ factor the recipes multiply by "
+                         "must print its value in the corpus: %r"
+                         % [g["label"] for g in gaps])
+        labels = {p["label"] for p in printed}
         for label in ("0.13096 kgco2e per kwh", "0.03682 kgco2e per kwh",
                       "2.58354 kgco2e per litre",
-                      "0.17265 kgco2e per vehicle-kilometre"):
-            self.assertIn(label, {p["label"] for p in printed})
+                      "0.17265 kgco2e per vehicle-kilometre",
+                      "0.07835 kgco2e per tonne-kilometre",
+                      "520.58 kgco2e per tonne",
+                      "9.00687 kgco2e per tonne",
+                      "0.15282 kgco2e per passenger-kilometre"):
+            self.assertIn(label, labels)
         committed = (ROOT / "docs/reports/table-prose-coherence.md")\
             .read_text(encoding="utf-8")
         self.assertIn("## Factor gaps", committed)
-        for label in gap_labels:
-            self.assertIn(label.split()[0], committed)
+        for label in labels:
+            if label.split()[0] in ("0.13096", "0.03682", "2.58354", "0.17265",
+                                    "0.07835", "520.58", "9.00687", "0.15282"):
+                self.assertIn(label.split()[0], committed)
 
     def test_same_sentence_guard_refuses_noun_measures(self):
         # Rule S guard: "113,801 sites" must not take the sentence's MWh.

@@ -91,7 +91,7 @@ UNIT = r"kgCO2e|tCO2e|kWh|MWh|GWh|TWh|litres?|vehicle-kilometres?|tonne-kilometr
 # denominator must read as the same quantity, or the same figure counts twice,
 # once as a row the ledger has and once as a quantity it has not reached.
 PER = (r"kilowatt-hours?|communications sites?|kWh|MWh|GWh|TWh|tonne-kilometres?|tonne-km|t-km|tonnes?|t|litres?|litre|L|"
-       r"vehicle-kilometres?|passenger-km|euros?|EUR|km")
+       r"vehicle-kilometres?|passenger-kilometres?|passenger-km|euros?|EUR|km")
 TOKEN_RE = re.compile(
     r"(?P<num>\d[\d,]*(?:\.\d+)?)\s*(?P<unit>" + UNIT + r")"
     r"(?:\s*(?:per|/)\s*(?P<per>" + PER + r"))?(?![A-Za-z])"

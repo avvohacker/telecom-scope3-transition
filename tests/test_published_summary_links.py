@@ -155,16 +155,16 @@ class PublishedSummaryLinksTest(unittest.TestCase):
         cls.anchors = summary_anchors()
         cls.published = published_anchors()
 
-    def test_summary_has_one_anchor_for_each_of_the_155_rows(self):
-        self.assertEqual(len(self.anchors), 155, "the summary must have 155 row anchors")
-        self.assertEqual(len(set(self.anchors)), 155, "summary anchors must be unique")
+    def test_summary_has_one_anchor_for_each_of_the_163_rows(self):
+        self.assertEqual(len(self.anchors), 163, "the summary must have 163 row anchors")
+        self.assertEqual(len(set(self.anchors)), 163, "summary anchors must be unique")
         self.assertEqual(len(self.published), 75, "75 rows are published")
         self.assertEqual(len(set(self.published)), 75, "published anchors must be unique")
 
     def test_every_row_has_a_verdict_or_a_not_verifiable_reason(self):
         text = SUMMARY.read_text(encoding="utf-8")
         rows = [line for line in text.splitlines() if line.startswith("| <a id=\"row-")]
-        self.assertEqual(len(rows), 155, "every row needs a summary line")
+        self.assertEqual(len(rows), 163, "every row needs a summary line")
         for line in rows:
             self.assertTrue(
                 "| ok |" in line or "| mismatch |" in line or "| not-verifiable |" in line,

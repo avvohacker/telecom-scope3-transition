@@ -35,7 +35,7 @@
 
     <section>
       <h2>Result for this chapter</h2>
-      <p>Checked on 2026-12-09 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in <code>docs/numbers/calculation-recipes.evidence.json</code> for the tower company figures. 17 rows: 17 match the source, 0 differ, 0 cannot be verified. 5 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
+      <p>Checked on 2026-12-09 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in <code>docs/numbers/calculation-recipes.evidence.json</code> for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.</p>
       <p class="small">Recipes 1-3 use the UK 2026 DESNZ factors, which are read from the workbook cells. The tower company figures are read from the page text, quoted in the evidence file with the table header so a reader can see which column carries the figure. Recipes 4-14 use invented factors, and the chapter says so; those rows cannot rest on a source and do not pretend to.</p>
     </section>
 
@@ -207,6 +207,42 @@
           <td><a href="sources.html">ihs-towers-sustainability-report-2025</a></td>
           <td>matches</td>
           <td>3,833,903 MWh over 37,590 towers gives 101.9926310188880021282255919, printed as 102.0. Rounding declared in field round: 1.<br><span class="small">Chain: cr-66 (3,833,903 MWh) / cr-67 (37,590 towers) = 101.992631...; declared 102.0; equal only after rounding to 1 decimal (field round: 1). Arithmetic verified 2026-12-09: the row stays as a derived row naming its two mother rows.</span></td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-90">
+          <td class="value-cell"><code>0.07835</code></td>
+          <td>kgCO2e per tonne-kilometre</td>
+          <td><code>0.07835</code></td>
+          <td>worksheet &#x27;Freighting goods&#x27;, row 57 (cell D57)<br><span class="small">Articulated lorry over 33 tonnes, 2026, the factor Recipe 7 multiplies by</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-91">
+          <td class="value-cell"><code>520.58</code></td>
+          <td>kgCO2e per tonne</td>
+          <td><code>520.58</code></td>
+          <td>worksheet &#x27;Waste disposal&#x27;, row 52 (cell I52)<br><span class="small">Commercial and industrial waste sent to landfill, 2026, the first factor Recipe 8 prints</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td>The workbook cell Waste disposal!I52 holds 520.58023 (cell format 0.00000). The recipe prints it at two decimals, as the chapter says; the declared rounding is 5 -&gt; 2, and 520.58023 rounded half-up to 2 places is 520.58.</td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-92">
+          <td class="value-cell"><code>9.00687</code></td>
+          <td>kgCO2e per tonne</td>
+          <td><code>9.00687</code></td>
+          <td>worksheet &#x27;Waste disposal&#x27;, row 59 (cell I59)<br><span class="small">Mixed waste electrical and electronic equipment sent to landfill, 2026, the second factor Recipe 8 prints</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
+        </tr>
+        <tr data-verdict="matches" data-ledger-row="cr-93">
+          <td class="value-cell"><code>0.15282</code></td>
+          <td>kgCO2e per passenger-kilometre</td>
+          <td><code>0.15282</code></td>
+          <td>worksheet &#x27;Business travel- air&#x27;, row 27 (cell E27)<br><span class="small">Long-haul average air passenger, with radiative forcing, 2026, the factor Recipe 9 multiplies by</span></td>
+          <td><a href="sources.html">desnz-2026</a></td>
+          <td>matches</td>
+          <td></td>
         </tr>
           </tbody>
         </table>

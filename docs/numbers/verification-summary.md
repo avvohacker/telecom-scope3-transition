@@ -4,21 +4,21 @@ All rows on the 18 number pages. Each row has one status; there are no
 silent rows. `not-verifiable` means that the archived source has no
 extracted text, so the printed value cannot be checked.
 
-- **Rows:** 155
-- **With a verdict:** 127 (124 ok, 3 mismatch)
+- **Rows:** 163
+- **With a verdict:** 135 (132 ok, 3 mismatch)
 - **Not verifiable:** 28
 - **Without a verdict:** 0
-- **Published rows:** 75 of 155
+- **Published rows:** 75 of 163
 
 ## Evidence
 
 | Evidence | Rows |
 |---|---:|
-| value read | 108 |
+| value read | 116 |
 | ocr | 7 |
 | arithmetic declared | 16 |
 | archive only | 24 |
-| **Total** | **155** |
+| **Total** | **163** |
 
 `value read` means the value appears in extracted source text.
 `ocr` means the value was read through OCR. `arithmetic declared`
@@ -62,6 +62,10 @@ not a failed check and is not a verified value.
 | <a id="row-cr-69" data-published="false"></a> cr-69 | 3426268 | ihs-towers-sustainability-report-2025 | 31 | archive only | not-verifiable | no | No extracted text for card ihs-towers-sustainability-report-2025; the archived source could not be read. |
 | <a id="row-cr-82" data-published="true"></a> cr-82 | 12.5 | cellnex-2025 | arithmetic on cr-63 and cr-64 | arithmetic declared | ok | yes |  |
 | <a id="row-cr-83" data-published="false"></a> cr-83 | 102.0 | ihs-towers-sustainability-report-2025 | arithmetic on cr-66 and cr-67 | arithmetic declared | not-verifiable | no | No extracted text for card ihs-towers-sustainability-report-2025; the archived source could not be read. |
+| <a id="row-cr-90" data-published="false"></a> cr-90 | 0.07835 | desnz-2026 | worksheet 'Freighting goods', row 57 (cell D57) | value read | ok | no |  |
+| <a id="row-cr-91" data-published="false"></a> cr-91 | 520.58 | desnz-2026 | worksheet 'Waste disposal', row 52 (cell I52) | value read | ok | no |  |
+| <a id="row-cr-92" data-published="false"></a> cr-92 | 9.00687 | desnz-2026 | worksheet 'Waste disposal', row 59 (cell I59) | value read | ok | no |  |
+| <a id="row-cr-93" data-published="false"></a> cr-93 | 0.15282 | desnz-2026 | worksheet 'Business travel- air', row 27 (cell E27) | value read | ok | no |  |
 | <a id="row-dc-01" data-published="true"></a> dc-01 | 415 | iea-energy-ai | 63 | value read | ok | yes |  |
 | <a id="row-dc-02" data-published="true"></a> dc-02 | 945 | iea-energy-ai | 63 | value read | ok | yes |  |
 | <a id="row-dc-03" data-published="false"></a> dc-03 | 485 | iea-key-ai-2026 | 10 | archive only | not-verifiable | no | No extracted text for card iea-key-ai-2026; the archived source could not be read. |
@@ -159,6 +163,10 @@ not a failed check and is not a verified value.
 | <a id="row-vr-22" data-published="false"></a> vr-22 | 77.2 | cordella-2021 | 8 | archive only | not-verifiable | no | No extracted text for card cordella-2021; the archived source could not be read. |
 | <a id="row-vr-23" data-published="false"></a> vr-23 | 0.13 | gsmai-going-green-4e-2025 | cited: gsmai-going-green-4e-2025; the file was not read (official page requires a free account); second pass 2026-12-10: official asset HTTP 403, archived catalogue copy has no PDF, catalogue locked; see reason | archive only | not-verifiable | no | No extracted text for card gsmai-going-green-4e-2025; the archived source could not be read. |
 | <a id="row-vr-47" data-published="false"></a> vr-47 | 0.17265 | desnz-2026 | DESNZ 2026 conversion factors, worksheet 'Passenger vehicles', cell D54 | value read | ok | no |  |
+| <a id="row-vr-48" data-published="false"></a> vr-48 | 520.58 | desnz-2026 | DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I52 | value read | ok | no |  |
+| <a id="row-vr-49" data-published="false"></a> vr-49 | 9.00687 | desnz-2026 | DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I59 | value read | ok | no |  |
+| <a id="row-vr-50" data-published="false"></a> vr-50 | 0.07835 | desnz-2026 | DESNZ 2026 conversion factors, worksheet 'Freighting goods', cell D57 | value read | ok | no |  |
+| <a id="row-vr-51" data-published="false"></a> vr-51 | 0.15282 | desnz-2026 | DESNZ 2026 conversion factors, worksheet 'Business travel- air', cell E27 | value read | ok | no |  |
 | <a id="row-vr-09" data-published="false"></a> vr-09 | 0.16591 | desnz-2026 | web | value read | mismatch | no |  |
 | <a id="row-c11-10" data-published="false"></a> c11-10 | 77.2 | cordella-2021 | 8 | archive only | not-verifiable | no | No extracted text for card cordella-2021; the archived source could not be read. |
 | <a id="row-c12-01" data-published="true"></a> c12-01 | 300 | gsma-mnz-2026 | 5 | value read | ok | yes |  |
@@ -192,8 +200,8 @@ not a failed check and is not a verified value.
 ## Counts check
 
 The summary covers every row in the 18 number ledgers: 75 published
-rows from the 17 card ledgers, 52 rows on the six value cards, and 28
-rows without extracted text. The 52 value-card rows include the 23
+rows from the 17 card ledgers, 60 rows on the six value cards, and 28
+rows without extracted text. The 60 value-card rows include the 23
 entries in `docs/values.json`; the rest are read from the source text
 or workbook. The 28 rows without extracted text are `not-verifiable`:
 24 are archive only and 4 are arithmetic on those unread rows. Their

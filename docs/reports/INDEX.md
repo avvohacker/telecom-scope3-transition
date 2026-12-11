@@ -14,13 +14,14 @@ changes no value says so.
    `.github/workflows/pages.yml`. Known limit: GitHub keeps one run running and
    one waiting per group, so a third push in a row replaces the waiting one.
    Discussion: [ci-cancellation.md](ci-cancellation.md).
-2. **Four DESNZ emission factors have no value printed in the corpus.**
+2. **Four DESNZ emission factors — decided 2026-12-11: print them.**
    `520.58 kgCO2e per tonne` (s3-11), `9.00687 kgCO2e per tonne`
    (s3-06/07/08), `0.07835 kgCO2e per tonne-kilometre` (s3-19),
-   `0.15282 kgCO2e per passenger-kilometre` (s3-23). A reader cannot
-   redo those calculations from the corpus alone. Discussion:
-   [table-prose-coherence.md](table-prose-coherence.md), section
-   “Factor gaps”.
+   `0.15282 kgCO2e per passenger-kilometre` (s3-23). Recipes 7, 8 and 9
+   now state each factor with its unit and its worksheet row, and each
+   value has a ledger row and a register row, so a reader can redo the
+   arithmetic. Discussion: [table-prose-coherence.md](table-prose-coherence.md),
+   section “Factor gaps closed”.
 3. **Equinix precision `100 tCO2e` is not printed by any official
    Equinix document.** Rows `bib-02` and `eq-18` publish it as a
    rounding precision and stay `mismatch`; no value was changed. The
@@ -125,7 +126,7 @@ changes no value says so.
 | [source-retry.md](source-retry.md) | 2026-12-11 | Are the 9 `unreachable` and 3 `no-file` sources still unreachable today, and does any of them support a published number? | 12 retried: 0 valid PDFs from the registered URL (10 HTTP 403, 2 HTML), 3 archive copies 200 `%PDF` with matching SHA-256; 2 cited with a number, 1 published value (**77.2 kgCO2e**), 0 unverifiable today; 3 `no-file` are links to pages, not empty files | Live HTTP GET on 2026-12-11, 02:12-02:25 UTC; archive fallback; [retry-2026-12-11.json](../sources/retry-2026-12-11.json) |
 | [row-anchors.md](row-anchors.md) | 2026-12-11 | Do the `row-<id>` links on the published pages reach a row anchor on the served site, and does the row exist in the register? | 34 live pages, 143 ids, 0 `row-` ids; 75 row links, 0 internal; 0 resolve on the site, 75 resolve on GitHub; 75 publication gaps, 0 register errors; full list in [row-anchors.json](row-anchors.json) | Live site over HTTPS; GitHub-rendered `docs/numbers/verification-summary.md`; `docs/numbers/*.json` |
 | [orphan-rules-audit.md](orphan-rules-audit.md) | 2026-12-11 | Did the `header-unit` and `exact-token` rules move the right quantities, for the reason they declare? | 10 sampled rows: 9 right, 1 wrong (`20 MtCO2e` is a range bound); 2 of 9 `exact-token` rows are range bounds; 7 of 34 `header-unit` rows sampled | `docs/reports/table-prose-coherence.md`; source PDFs and the AT&T KPI page named in the ledger rows |
-| [site-numbers.md](site-numbers.md) | 2026-12-11 | Does every number on a published page exist in the value register, or is it declared text, a build shape or an orphan? | 614 in the register / 784 declared text / 165 excluded by shape / 6 orphans / 3803 structural tokens excluded; 34 pages read; 624 orphans in `beeb0ac` before the rules; full lists in [site-numbers.json](site-numbers.json) | `tools/check_site_numbers.py` over `docs/*.html`, `docs/values.json` and the ledgers |
+| [site-numbers.md](site-numbers.md) | 2026-12-11 | Does every number on a published page exist in the value register, or is it declared text, a build shape or an orphan? | 639 in the register / 793 declared text / 165 excluded by shape / 6 orphans / 3827 structural tokens excluded; 34 pages read; 624 orphans in `beeb0ac` before the rules; full lists in [site-numbers.json](site-numbers.json) | `tools/check_site_numbers.py` over `docs/*.html`, `docs/values.json` and the ledgers |
 | [ci-cancellation.md](ci-cancellation.md) | 2026-12-10 | Why do runs of `main` rarely finish, and which job is interrupted? | Last 30 runs on `main`: 24 `success`, 5 `cancelled`, 1 running; all 5 cancellations hit only `verify-sources`; the deploy of `1ffb24f` was cancelled after 11 seconds | `.github/workflows/pages.yml`; GitHub Actions run history |
 | [published-gap.md](published-gap.md) | 2026-12-10 | Which commit does the published site serve, and how far behind `main` is it? | At 22:48Z: deployed `1ffb24f`, 2 commits behind `main`, `ci-cancellation.md` answering 404; at 22:49Z: gap 0 against `9b274d0`, all 174 files under `docs/` byte-identical | Live site responses; `docs/` at each commit |
 | [table-prose-coherence.md](table-prose-coherence.md) | 2026-12-10 | Do table values and prose values of the same quantity agree? | 155 coincide / 0 diverge / 89 truly not comparable / 135 table only / 10 unit unknown = 389 compared; of the 20 table-only quantities with no ledger row: 4 anchored by register row, 14 in declared source text, 2 searched and not found; 4 named DESNZ factors print no value | `tools/check_table_prose.py` over `corpus/` and `docs/numbers/*.json` |

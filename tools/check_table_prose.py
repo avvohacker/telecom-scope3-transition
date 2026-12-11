@@ -1795,21 +1795,19 @@ def render_report(result):
     result["printed_factors"] = printed_factors
     result["factor_gaps"] = factor_gaps
     lines.append("## Factor gaps: formulas that multiply by a factor "
-                 "with no value printed")
+                 "and whether the corpus prints its value")
     lines.append("")
     lines.append("Seventh pass (%s). Every fenced formula line that "
                  "multiplies by a named factor was checked: the corpus "
                  "must print the factor's value, with its unit, somewhere "
                  "in the corpus. %d published DESNZ workbook factor kinds "
-                 "have their value printed; %d do not. The ones without a "
-                 "value are owner decisions: a reader cannot redo the "
-                 "calculation from the corpus alone. Descriptive "
+                 "have their value printed; %d do not. The owner decided on "
+                 "2026-12-11 that the four that had no value be printed; "
+                 "they are named at the end of this section. Descriptive "
                  "formulas (ratios of two activity values, products of "
                  "measured quantities) are not judged."
                  % (SEVENTH_COMMIT, len(printed_factors), len(factor_gaps)))
     lines.append("")
-    lines.append("| Value | Ledger row(s) | Unit | Source document and cell or page | Recipe or chapter that multiplies by it |")
-    lines.append("|---|---|---|---|---|")
     gap_sources = {
         "520.58 kgco2e per tonne": ("DESNZ 2026 workbook, 'Waste disposal'!I52 "
                                    "(cell holds 520.58023; the ledger "
@@ -1818,13 +1816,16 @@ def render_report(result):
         "0.07835 kgco2e per tonne-kilometre": "DESNZ 2026 workbook, 'Freighting goods'!D57, Articulated (>33t)",
         "0.15282 kgco2e per passenger-kilometre": "DESNZ 2026 workbook, 'Business travel- air'!E27, Long-haul, Average passenger, with radiative forcing",
     }
-    for gap in sorted(factor_gaps, key=lambda g: g["label"]):
-        source = gap_sources.get(gap["label"], gap.get("source", ""))
-        recipe = FACTOR_FORMULA_PLACES.get(gap["label"], "-")
-        lines.append("| %s | %s | %s | %s | %s |"
-                     % (gap["label"], ", ".join(gap.get("rows", [])),
-                        gap.get("unit", ""), source, recipe))
-    lines.append("")
+    if factor_gaps:
+        lines.append("| Value | Ledger row(s) | Unit | Source document and cell or page | Recipe or chapter that multiplies by it |")
+        lines.append("|---|---|---|---|---|")
+        for gap in sorted(factor_gaps, key=lambda g: g["label"]):
+            source = gap_sources.get(gap["label"], gap.get("source", ""))
+            recipe = FACTOR_FORMULA_PLACES.get(gap["label"], "-")
+            lines.append("| %s | %s | %s | %s | %s |"
+                         % (gap["label"], ", ".join(gap.get("rows", [])),
+                            gap.get("unit", ""), source, recipe))
+        lines.append("")
     lines.append("Factors of the same DESNZ set whose value IS printed "
                  "in the corpus: " + "; ".join(
                      "%s (%s)" % (p["label"], p["place"])
@@ -1836,32 +1837,24 @@ def render_report(result):
                  "source to obtain the value, so there is no number to "
                  "print. They are not gaps in this list.")
     lines.append("")
-    lines.append("## Owner decisions needed")
+    lines.append("## Factor gaps closed")
     lines.append("")
-    lines.append("Four DESNZ factor values live only in the ledger JSON "
-                 "(`docs/numbers/scope3-totals.json` and "
-                 "`docs/values.json`) and in no corpus text. Each one is "
-                 "a published factor of the DESNZ 2026 workbook (source "
-                 "key `DESNZ-2026`), read cell by cell; the corpus "
-                 "recipes that use the factor kinds (Category 5 waste, "
-                 "Category 4 freight, Category 6 business travel by air) "
-                 "name the source and state the formula, but print none "
-                 "of these values, while the neighbouring factors of the "
-                 "same set (grid, diesel, WTT) are printed in the recipes. "
-                 "On that evidence each value below is a value the corpus "
-                 "should print, next to its recipe, and not an internal "
-                 "calculation constant: the recipes already tell the "
-                 "reader to multiply by a factor they never give. The "
-                 "owner decides whether to print them; until then they "
-                 "stay `unit unknown` in this report, with no unit "
-                 "inferred from the workbook around them.")
-    lines.append("")
-    lines.append("| Value | Ledger row(s) | Unit in the ledger | Workbook cell (DESNZ 2026) | Recipe that needs it |")
-    lines.append("|---|---|---|---|---|")
-    lines.append("| 520.58 kgCO2e per tonne | s3-11, s3-12 | kgCO2e per tonne | 'Waste disposal'!I52, Commercial and industrial waste, Landfill (cell holds 520.58023; the ledger declares the rounding to 2 decimals) | Category 5 waste (Recipe 8) |")
-    lines.append("| 9.00687 kgCO2e per tonne | s3-06, s3-07, s3-08 | kgCO2e per tonne | 'Waste disposal'!I59, WEEE - mixed, Landfill | Category 5 waste (Recipe 8) |")
-    lines.append("| 0.07835 kgCO2e per tonne-kilometre | s3-19 | kgCO2e per tonne-kilometre | 'Freighting goods'!D57, Articulated (>33t) | Category 4 freight (Recipe 7) |")
-    lines.append("| 0.15282 kgCO2e per passenger-kilometre | s3-23 | kgCO2e per passenger-kilometre | 'Business travel- air'!E27, Long-haul, Average passenger, with radiative forcing | Category 6 business travel by air (Recipe 9) |")
+    lines.append("The owner decided on 2026-12-11 that the four DESNZ 2026 "
+                 "factors the recipes multiply by are printed in the corpus, "
+                 "not left in the ledger alone. Recipe 7 states the factor "
+                 "for an articulated lorry over 33 tonnes (0.07835 kgCO2e "
+                 "per tonne-kilometre, \"Freighting goods\"!D57). Recipe 8 "
+                 "states both landfill factors: 520.58 kgCO2e per tonne for "
+                 "commercial and industrial waste (\"Waste disposal\"!I52, "
+                 "the cell at two decimals) and 9.00687 kgCO2e per tonne for "
+                 "mixed waste electrical and electronic equipment (\"Waste "
+                 "disposal\"!I59). Recipe 9 states the long-haul average "
+                 "passenger factor with radiative forcing (0.15282 kgCO2e "
+                 "per passenger-kilometre, \"Business travel- air\"!E27). "
+                 "Each value names its worksheet row, has a row in the "
+                 "calculation-recipes ledger and has a row in the "
+                 "verification register, so a reader can redo each "
+                 "calculation from the corpus alone.")
     lines.append("")
     lines.append("## Result")
     lines.append("")

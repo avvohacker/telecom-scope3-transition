@@ -2,10 +2,10 @@
  "schema": 2,
  "counts": {
   "pages": 34,
-  "numbers": 1569,
-  "excluded": 3803,
-  "register": 614,
-  "text": 784,
+  "numbers": 1603,
+  "excluded": 3827,
+  "register": 639,
+  "text": 793,
   "shapes": 165,
   "orphans": 6
  },
@@ -2795,6 +2795,110 @@
    "key": "cr-83"
   },
   {
+   "page": "numbers-recipes.html",
+   "number": "0.07835",
+   "unit": "kgCO2e",
+   "sentence": "0.07835 kgCO2e per tonne-kilometre 0.07835 worksheet 'Freighting goods', row 57 (cell D57) Articulated lorry over 33 tonnes, 2026, the factor Recipe 7 multiplies by desnz-2026 matches",
+   "block": "0.07835 kgCO2e per tonne-kilometre 0.07835 worksheet 'Freighting goods', row 57 (cell D57) Articulated lorry over 33 tonnes, 2026, the factor Recipe 7 multiplies by desnz-2026 matches",
+   "key": "desnz-2026-cr-40-d57"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "0.07835",
+   "unit": "",
+   "sentence": "0.07835 kgCO2e per tonne-kilometre 0.07835 worksheet 'Freighting goods', row 57 (cell D57) Articulated lorry over 33 tonnes, 2026, the factor Recipe 7 multiplies by desnz-2026 matches",
+   "block": "0.07835 kgCO2e per tonne-kilometre 0.07835 worksheet 'Freighting goods', row 57 (cell D57) Articulated lorry over 33 tonnes, 2026, the factor Recipe 7 multiplies by desnz-2026 matches",
+   "key": "desnz-2026-cr-40-d57"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "520.58",
+   "unit": "kgCO2e",
+   "sentence": "520.58 kgCO2e per tonne 520.58 worksheet 'Waste disposal', row 52 (cell I52) Commercial and industrial waste sent to landfill, 2026, the first factor Recipe 8 prints desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023 (cell format 0.00000).",
+   "block": "520.58 kgCO2e per tonne 520.58 worksheet 'Waste disposal', row 52 (cell I52) Commercial and industrial waste sent to landfill, 2026, the first factor Recipe 8 prints desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023 (cell format 0.00000). The recipe prints it at two decimals, as the chapter says; the declared rounding is 5 -> 2, and 520.58023 rounded half-up to 2 places is 52",
+   "key": "desnz-2026-cr-42-i52"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "520.58",
+   "unit": "",
+   "sentence": "520.58 kgCO2e per tonne 520.58 worksheet 'Waste disposal', row 52 (cell I52) Commercial and industrial waste sent to landfill, 2026, the first factor Recipe 8 prints desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023 (cell format 0.00000).",
+   "block": "520.58 kgCO2e per tonne 520.58 worksheet 'Waste disposal', row 52 (cell I52) Commercial and industrial waste sent to landfill, 2026, the first factor Recipe 8 prints desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023 (cell format 0.00000). The recipe prints it at two decimals, as the chapter says; the declared rounding is 5 -> 2, and 520.58023 rounded half-up to 2 places is 52",
+   "key": "desnz-2026-cr-42-i52"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "520.58023",
+   "unit": "",
+   "sentence": "520.58 kgCO2e per tonne 520.58 worksheet 'Waste disposal', row 52 (cell I52) Commercial and industrial waste sent to landfill, 2026, the first factor Recipe 8 prints desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023 (cell format 0.00000).",
+   "block": "520.58 kgCO2e per tonne 520.58 worksheet 'Waste disposal', row 52 (cell I52) Commercial and industrial waste sent to landfill, 2026, the first factor Recipe 8 prints desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023 (cell format 0.00000). The recipe prints it at two decimals, as the chapter says; the declared rounding is 5 -> 2, and 520.58023 rounded half-up to 2 places is 52",
+   "key": "cr-91"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "2,",
+   "unit": "",
+   "sentence": "The recipe prints it at two decimals, as the chapter says; the declared rounding is 5 -> 2, and 520.58023 rounded half-up to 2 places is 520.58.",
+   "block": "520.58 kgCO2e per tonne 520.58 worksheet 'Waste disposal', row 52 (cell I52) Commercial and industrial waste sent to landfill, 2026, the first factor Recipe 8 prints desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023 (cell format 0.00000). The recipe prints it at two decimals, as the chapter says; the declared rounding is 5 -> 2, and 520.58023 rounded half-up to 2 places is 52",
+   "key": "cr-59"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "520.58023",
+   "unit": "",
+   "sentence": "The recipe prints it at two decimals, as the chapter says; the declared rounding is 5 -> 2, and 520.58023 rounded half-up to 2 places is 520.58.",
+   "block": "520.58 kgCO2e per tonne 520.58 worksheet 'Waste disposal', row 52 (cell I52) Commercial and industrial waste sent to landfill, 2026, the first factor Recipe 8 prints desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023 (cell format 0.00000). The recipe prints it at two decimals, as the chapter says; the declared rounding is 5 -> 2, and 520.58023 rounded half-up to 2 places is 52",
+   "key": "cr-91"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "2",
+   "unit": "",
+   "sentence": "The recipe prints it at two decimals, as the chapter says; the declared rounding is 5 -> 2, and 520.58023 rounded half-up to 2 places is 520.58.",
+   "block": "520.58 kgCO2e per tonne 520.58 worksheet 'Waste disposal', row 52 (cell I52) Commercial and industrial waste sent to landfill, 2026, the first factor Recipe 8 prints desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023 (cell format 0.00000). The recipe prints it at two decimals, as the chapter says; the declared rounding is 5 -> 2, and 520.58023 rounded half-up to 2 places is 52",
+   "key": "cr-59"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "520.58",
+   "unit": "",
+   "sentence": "The recipe prints it at two decimals, as the chapter says; the declared rounding is 5 -> 2, and 520.58023 rounded half-up to 2 places is 520.58.",
+   "block": "520.58 kgCO2e per tonne 520.58 worksheet 'Waste disposal', row 52 (cell I52) Commercial and industrial waste sent to landfill, 2026, the first factor Recipe 8 prints desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023 (cell format 0.00000). The recipe prints it at two decimals, as the chapter says; the declared rounding is 5 -> 2, and 520.58023 rounded half-up to 2 places is 52",
+   "key": "desnz-2026-cr-42-i52"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "9.00687",
+   "unit": "kgCO2e",
+   "sentence": "9.00687 kgCO2e per tonne 9.00687 worksheet 'Waste disposal', row 59 (cell I59) Mixed waste electrical and electronic equipment sent to landfill, 2026, the second factor Recipe 8 prints desnz-2026 matches",
+   "block": "9.00687 kgCO2e per tonne 9.00687 worksheet 'Waste disposal', row 59 (cell I59) Mixed waste electrical and electronic equipment sent to landfill, 2026, the second factor Recipe 8 prints desnz-2026 matches",
+   "key": "desnz-2026-cr-78-i59"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "9.00687",
+   "unit": "",
+   "sentence": "9.00687 kgCO2e per tonne 9.00687 worksheet 'Waste disposal', row 59 (cell I59) Mixed waste electrical and electronic equipment sent to landfill, 2026, the second factor Recipe 8 prints desnz-2026 matches",
+   "block": "9.00687 kgCO2e per tonne 9.00687 worksheet 'Waste disposal', row 59 (cell I59) Mixed waste electrical and electronic equipment sent to landfill, 2026, the second factor Recipe 8 prints desnz-2026 matches",
+   "key": "desnz-2026-cr-78-i59"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "0.15282",
+   "unit": "kgCO2e",
+   "sentence": "0.15282 kgCO2e per passenger-kilometre 0.15282 worksheet 'Business travel- air', row 27 (cell E27) Long-haul average air passenger, with radiative forcing, 2026, the factor Recipe 9 multiplies by desnz-2026 matches",
+   "block": "0.15282 kgCO2e per passenger-kilometre 0.15282 worksheet 'Business travel- air', row 27 (cell E27) Long-haul average air passenger, with radiative forcing, 2026, the factor Recipe 9 multiplies by desnz-2026 matches",
+   "key": "desnz-2026-cr-45-e27"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "0.15282",
+   "unit": "",
+   "sentence": "0.15282 kgCO2e per passenger-kilometre 0.15282 worksheet 'Business travel- air', row 27 (cell E27) Long-haul average air passenger, with radiative forcing, 2026, the factor Recipe 9 multiplies by desnz-2026 matches",
+   "block": "0.15282 kgCO2e per passenger-kilometre 0.15282 worksheet 'Business travel- air', row 27 (cell E27) Long-haul average air passenger, with radiative forcing, 2026, the factor Recipe 9 multiplies by desnz-2026 matches",
+   "key": "desnz-2026-cr-45-e27"
+  },
+  {
    "page": "numbers-renewables.html",
    "number": "54",
    "unit": "TWh",
@@ -3096,7 +3200,7 @@
    "unit": "",
    "sentence": "520.58 kgCO2e per tonne 520.58 Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill) “Waste disposal!I52 520.58023” desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023000000003, shown in the evidence as 520.58023 with 5 decimal places (cell format 0.00000).",
    "block": "520.58 kgCO2e per tonne 520.58 Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill) “Waste disposal!I52 520.58023” desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023000000003, shown in the evidence as 520.58023 with 5 decimal places (cell format 0.00000). This row and docs/values.json declare the rounding source_decimals 5 -> declared_decimal",
-   "key": "s3-11"
+   "key": "cr-91"
   },
   {
    "page": "numbers-scope3.html",
@@ -3104,7 +3208,7 @@
    "unit": "",
    "sentence": "520.58 kgCO2e per tonne 520.58 Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill) “Waste disposal!I52 520.58023” desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023000000003, shown in the evidence as 520.58023 with 5 decimal places (cell format 0.00000).",
    "block": "520.58 kgCO2e per tonne 520.58 Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill) “Waste disposal!I52 520.58023” desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023000000003, shown in the evidence as 520.58023 with 5 decimal places (cell format 0.00000). This row and docs/values.json declare the rounding source_decimals 5 -> declared_decimal",
-   "key": "s3-11"
+   "key": "cr-91"
   },
   {
    "page": "numbers-scope3.html",
@@ -3120,7 +3224,7 @@
    "unit": "",
    "sentence": "This row and docs/values.json declare the rounding source_decimals 5 -> declared_decimals 2: 520.58023 rounded half-up to 2 places is exactly 520.58, so verify_values.py reports ok by the declared rounding.",
    "block": "520.58 kgCO2e per tonne 520.58 Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill) “Waste disposal!I52 520.58023” desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023000000003, shown in the evidence as 520.58023 with 5 decimal places (cell format 0.00000). This row and docs/values.json declare the rounding source_decimals 5 -> declared_decimal",
-   "key": "s3-11"
+   "key": "cr-91"
   },
   {
    "page": "numbers-scope3.html",
@@ -3168,7 +3272,7 @@
    "unit": "",
    "sentence": "520.58 kgCO2e per tonne 520.58 Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill) “Waste disposal!I52 520.58023” desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023000000003, shown in the evidence as 520.58023 with 5 decimal places (cell format 0.00000).",
    "block": "520.58 kgCO2e per tonne 520.58 Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill) “Waste disposal!I52 520.58023” desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023000000003, shown in the evidence as 520.58023 with 5 decimal places (cell format 0.00000). This row and docs/values.json declare the rounding source_decimals 5 -> declared_decimal",
-   "key": "s3-11"
+   "key": "cr-91"
   },
   {
    "page": "numbers-scope3.html",
@@ -3176,7 +3280,7 @@
    "unit": "",
    "sentence": "520.58 kgCO2e per tonne 520.58 Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill) “Waste disposal!I52 520.58023” desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023000000003, shown in the evidence as 520.58023 with 5 decimal places (cell format 0.00000).",
    "block": "520.58 kgCO2e per tonne 520.58 Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill) “Waste disposal!I52 520.58023” desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023000000003, shown in the evidence as 520.58023 with 5 decimal places (cell format 0.00000). This row and docs/values.json declare the rounding source_decimals 5 -> declared_decimal",
-   "key": "s3-11"
+   "key": "cr-91"
   },
   {
    "page": "numbers-scope3.html",
@@ -3192,7 +3296,7 @@
    "unit": "",
    "sentence": "This row and docs/values.json declare the rounding source_decimals 5 -> declared_decimals 2: 520.58023 rounded half-up to 2 places is exactly 520.58, so verify_values.py reports ok by the declared rounding.",
    "block": "520.58 kgCO2e per tonne 520.58 Workbook 'Waste disposal', row 52, Commercial and industrial waste, column I (Landfill) “Waste disposal!I52 520.58023” desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023000000003, shown in the evidence as 520.58023 with 5 decimal places (cell format 0.00000). This row and docs/values.json declare the rounding source_decimals 5 -> declared_decimal",
-   "key": "s3-11"
+   "key": "cr-91"
   },
   {
    "page": "numbers-scope3.html",
@@ -4001,6 +4105,102 @@
    "sentence": "0.17265 kgCO2e per km 0.17265 DESNZ 2026 conversion factors, worksheet 'Passenger vehicles', cell D54 Average diesel car, second spelling of the rate desnz-2026 matches The chapter prints the same cell twice: 'per vehicle-kilometre' in the corrections table and '/km' in the factor table.",
    "block": "0.17265 kgCO2e per km 0.17265 DESNZ 2026 conversion factors, worksheet 'Passenger vehicles', cell D54 Average diesel car, second spelling of the rate desnz-2026 matches The chapter prints the same cell twice: 'per vehicle-kilometre' in the corrections table and '/km' in the factor table. Each spelling has its own row so the scanner sees both.",
    "key": "desnz-2026-cr-52-d54"
+  },
+  {
+   "page": "numbers-verification.html",
+   "number": "520.58",
+   "unit": "kgCO2e",
+   "sentence": "520.58 kgCO2e per tonne 520.58 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I52 UK landfill, commercial and industrial waste, 2026 desnz-2026 matches The register prints the factor to two decimals and says that the workbook cell holds five: I52 holds 520.58023 (cell format 0.00000), and 520.58023 rounded half-up to 2 places is 520.58.",
+   "block": "520.58 kgCO2e per tonne 520.58 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I52 UK landfill, commercial and industrial waste, 2026 desnz-2026 matches The register prints the factor to two decimals and says that the workbook cell holds five: I52 holds 520.58023 (cell format 0.00000), and 520.58023 rounded half-up to 2 places is 520.58.",
+   "key": "desnz-2026-cr-42-i52"
+  },
+  {
+   "page": "numbers-verification.html",
+   "number": "520.58",
+   "unit": "",
+   "sentence": "520.58 kgCO2e per tonne 520.58 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I52 UK landfill, commercial and industrial waste, 2026 desnz-2026 matches The register prints the factor to two decimals and says that the workbook cell holds five: I52 holds 520.58023 (cell format 0.00000), and 520.58023 rounded half-up to 2 places is 520.58.",
+   "block": "520.58 kgCO2e per tonne 520.58 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I52 UK landfill, commercial and industrial waste, 2026 desnz-2026 matches The register prints the factor to two decimals and says that the workbook cell holds five: I52 holds 520.58023 (cell format 0.00000), and 520.58023 rounded half-up to 2 places is 520.58.",
+   "key": "desnz-2026-cr-42-i52"
+  },
+  {
+   "page": "numbers-verification.html",
+   "number": "520.58023",
+   "unit": "",
+   "sentence": "520.58 kgCO2e per tonne 520.58 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I52 UK landfill, commercial and industrial waste, 2026 desnz-2026 matches The register prints the factor to two decimals and says that the workbook cell holds five: I52 holds 520.58023 (cell format 0.00000), and 520.58023 rounded half-up to 2 places is 520.58.",
+   "block": "520.58 kgCO2e per tonne 520.58 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I52 UK landfill, commercial and industrial waste, 2026 desnz-2026 matches The register prints the factor to two decimals and says that the workbook cell holds five: I52 holds 520.58023 (cell format 0.00000), and 520.58023 rounded half-up to 2 places is 520.58.",
+   "key": "cr-91"
+  },
+  {
+   "page": "numbers-verification.html",
+   "number": "520.58023",
+   "unit": "",
+   "sentence": "520.58 kgCO2e per tonne 520.58 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I52 UK landfill, commercial and industrial waste, 2026 desnz-2026 matches The register prints the factor to two decimals and says that the workbook cell holds five: I52 holds 520.58023 (cell format 0.00000), and 520.58023 rounded half-up to 2 places is 520.58.",
+   "block": "520.58 kgCO2e per tonne 520.58 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I52 UK landfill, commercial and industrial waste, 2026 desnz-2026 matches The register prints the factor to two decimals and says that the workbook cell holds five: I52 holds 520.58023 (cell format 0.00000), and 520.58023 rounded half-up to 2 places is 520.58.",
+   "key": "cr-91"
+  },
+  {
+   "page": "numbers-verification.html",
+   "number": "2",
+   "unit": "",
+   "sentence": "520.58 kgCO2e per tonne 520.58 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I52 UK landfill, commercial and industrial waste, 2026 desnz-2026 matches The register prints the factor to two decimals and says that the workbook cell holds five: I52 holds 520.58023 (cell format 0.00000), and 520.58023 rounded half-up to 2 places is 520.58.",
+   "block": "520.58 kgCO2e per tonne 520.58 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I52 UK landfill, commercial and industrial waste, 2026 desnz-2026 matches The register prints the factor to two decimals and says that the workbook cell holds five: I52 holds 520.58023 (cell format 0.00000), and 520.58023 rounded half-up to 2 places is 520.58.",
+   "key": "cr-59"
+  },
+  {
+   "page": "numbers-verification.html",
+   "number": "520.58",
+   "unit": "",
+   "sentence": "520.58 kgCO2e per tonne 520.58 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I52 UK landfill, commercial and industrial waste, 2026 desnz-2026 matches The register prints the factor to two decimals and says that the workbook cell holds five: I52 holds 520.58023 (cell format 0.00000), and 520.58023 rounded half-up to 2 places is 520.58.",
+   "block": "520.58 kgCO2e per tonne 520.58 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I52 UK landfill, commercial and industrial waste, 2026 desnz-2026 matches The register prints the factor to two decimals and says that the workbook cell holds five: I52 holds 520.58023 (cell format 0.00000), and 520.58023 rounded half-up to 2 places is 520.58.",
+   "key": "desnz-2026-cr-42-i52"
+  },
+  {
+   "page": "numbers-verification.html",
+   "number": "9.00687",
+   "unit": "kgCO2e",
+   "sentence": "9.00687 kgCO2e per tonne 9.00687 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I59 UK landfill, mixed waste electrical and electronic equipment, 2026 desnz-2026 matches",
+   "block": "9.00687 kgCO2e per tonne 9.00687 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I59 UK landfill, mixed waste electrical and electronic equipment, 2026 desnz-2026 matches",
+   "key": "desnz-2026-cr-78-i59"
+  },
+  {
+   "page": "numbers-verification.html",
+   "number": "9.00687",
+   "unit": "",
+   "sentence": "9.00687 kgCO2e per tonne 9.00687 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I59 UK landfill, mixed waste electrical and electronic equipment, 2026 desnz-2026 matches",
+   "block": "9.00687 kgCO2e per tonne 9.00687 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I59 UK landfill, mixed waste electrical and electronic equipment, 2026 desnz-2026 matches",
+   "key": "desnz-2026-cr-78-i59"
+  },
+  {
+   "page": "numbers-verification.html",
+   "number": "0.07835",
+   "unit": "kgCO2e",
+   "sentence": "0.07835 kgCO2e per tonne-kilometre 0.07835 DESNZ 2026 conversion factors, worksheet 'Freighting goods', cell D57 UK articulated lorry over 33 tonnes, 2026 desnz-2026 matches",
+   "block": "0.07835 kgCO2e per tonne-kilometre 0.07835 DESNZ 2026 conversion factors, worksheet 'Freighting goods', cell D57 UK articulated lorry over 33 tonnes, 2026 desnz-2026 matches",
+   "key": "desnz-2026-cr-40-d57"
+  },
+  {
+   "page": "numbers-verification.html",
+   "number": "0.07835",
+   "unit": "",
+   "sentence": "0.07835 kgCO2e per tonne-kilometre 0.07835 DESNZ 2026 conversion factors, worksheet 'Freighting goods', cell D57 UK articulated lorry over 33 tonnes, 2026 desnz-2026 matches",
+   "block": "0.07835 kgCO2e per tonne-kilometre 0.07835 DESNZ 2026 conversion factors, worksheet 'Freighting goods', cell D57 UK articulated lorry over 33 tonnes, 2026 desnz-2026 matches",
+   "key": "desnz-2026-cr-40-d57"
+  },
+  {
+   "page": "numbers-verification.html",
+   "number": "0.15282",
+   "unit": "kgCO2e",
+   "sentence": "0.15282 kgCO2e per passenger-kilometre 0.15282 DESNZ 2026 conversion factors, worksheet 'Business travel- air', cell E27 UK long-haul air travel, average passenger, with radiative forcing, 2026 desnz-2026 matches",
+   "block": "0.15282 kgCO2e per passenger-kilometre 0.15282 DESNZ 2026 conversion factors, worksheet 'Business travel- air', cell E27 UK long-haul air travel, average passenger, with radiative forcing, 2026 desnz-2026 matches",
+   "key": "desnz-2026-cr-45-e27"
+  },
+  {
+   "page": "numbers-verification.html",
+   "number": "0.15282",
+   "unit": "",
+   "sentence": "0.15282 kgCO2e per passenger-kilometre 0.15282 DESNZ 2026 conversion factors, worksheet 'Business travel- air', cell E27 UK long-haul air travel, average passenger, with radiative forcing, 2026 desnz-2026 matches",
+   "block": "0.15282 kgCO2e per passenger-kilometre 0.15282 DESNZ 2026 conversion factors, worksheet 'Business travel- air', cell E27 UK long-haul air travel, average passenger, with radiative forcing, 2026 desnz-2026 matches",
+   "key": "desnz-2026-cr-45-e27"
   },
   {
    "page": "numbers-verification.html",
@@ -8558,42 +8758,42 @@
   },
   {
    "page": "numbers-recipes.html",
-   "number": "17",
+   "number": "21",
    "unit": "",
-   "sentence": "17 rows: 17 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 17 rows: 17 match the source, 0 differ, 0 cannot be verified. 5 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
+   "sentence": "21 rows: 21 match the source, 0 differ, 0 cannot be verified.",
+   "block": "Checked on 2026-12-09 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
    "reason": "a publisher name in the block"
   },
   {
    "page": "numbers-recipes.html",
-   "number": "17",
+   "number": "21",
    "unit": "",
-   "sentence": "17 rows: 17 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 17 rows: 17 match the source, 0 differ, 0 cannot be verified. 5 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
-   "reason": "a publisher name in the block"
-  },
-  {
-   "page": "numbers-recipes.html",
-   "number": "0",
-   "unit": "",
-   "sentence": "17 rows: 17 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 17 rows: 17 match the source, 0 differ, 0 cannot be verified. 5 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
+   "sentence": "21 rows: 21 match the source, 0 differ, 0 cannot be verified.",
+   "block": "Checked on 2026-12-09 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
    "reason": "a publisher name in the block"
   },
   {
    "page": "numbers-recipes.html",
    "number": "0",
    "unit": "",
-   "sentence": "17 rows: 17 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 17 rows: 17 match the source, 0 differ, 0 cannot be verified. 5 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
+   "sentence": "21 rows: 21 match the source, 0 differ, 0 cannot be verified.",
+   "block": "Checked on 2026-12-09 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
    "reason": "a publisher name in the block"
   },
   {
    "page": "numbers-recipes.html",
-   "number": "5",
+   "number": "0",
    "unit": "",
-   "sentence": "5 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.",
-   "block": "Checked on 2026-12-09 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 17 rows: 17 match the source, 0 differ, 0 cannot be verified. 5 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
+   "sentence": "21 rows: 21 match the source, 0 differ, 0 cannot be verified.",
+   "block": "Checked on 2026-12-09 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
+   "reason": "a publisher name in the block"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "9",
+   "unit": "",
+   "sentence": "9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.",
+   "block": "Checked on 2026-12-09 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
    "reason": "a publisher name in the block"
   },
   {
@@ -8858,6 +9058,62 @@
    "unit": "",
    "sentence": "Chain: cr-66 (3,833,903 MWh) / cr-67 (37,590 towers) = 101.992631...; declared 102.0; equal only after rounding to 1 decimal (field round: 1).",
    "block": "102.0 MWh {cr-66} / {cr-67} arithmetic on cr-66 and cr-67 ihs-towers-sustainability-report-2025 matches 3,833,903 MWh over 37,590 towers gives 101.9926310188880021282255919, printed as 102.0. Rounding declared in field round: 1. Chain: cr-66 (3,833,903 MWh) / cr-67 (37,590 towers) = 101.992631...; declared 102.0; equal only after rounding to 1 decimal (field round: 1). Arithmetic verified 2026-12-",
+   "reason": "a link to the sources or bibliography page"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "33",
+   "unit": "",
+   "sentence": "0.07835 kgCO2e per tonne-kilometre 0.07835 worksheet 'Freighting goods', row 57 (cell D57) Articulated lorry over 33 tonnes, 2026, the factor Recipe 7 multiplies by desnz-2026 matches",
+   "block": "0.07835 kgCO2e per tonne-kilometre 0.07835 worksheet 'Freighting goods', row 57 (cell D57) Articulated lorry over 33 tonnes, 2026, the factor Recipe 7 multiplies by desnz-2026 matches",
+   "reason": "a link to the sources or bibliography page"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "7",
+   "unit": "",
+   "sentence": "0.07835 kgCO2e per tonne-kilometre 0.07835 worksheet 'Freighting goods', row 57 (cell D57) Articulated lorry over 33 tonnes, 2026, the factor Recipe 7 multiplies by desnz-2026 matches",
+   "block": "0.07835 kgCO2e per tonne-kilometre 0.07835 worksheet 'Freighting goods', row 57 (cell D57) Articulated lorry over 33 tonnes, 2026, the factor Recipe 7 multiplies by desnz-2026 matches",
+   "reason": "a link to the sources or bibliography page"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "8",
+   "unit": "",
+   "sentence": "520.58 kgCO2e per tonne 520.58 worksheet 'Waste disposal', row 52 (cell I52) Commercial and industrial waste sent to landfill, 2026, the first factor Recipe 8 prints desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023 (cell format 0.00000).",
+   "block": "520.58 kgCO2e per tonne 520.58 worksheet 'Waste disposal', row 52 (cell I52) Commercial and industrial waste sent to landfill, 2026, the first factor Recipe 8 prints desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023 (cell format 0.00000). The recipe prints it at two decimals, as the chapter says; the declared rounding is 5 -> 2, and 520.58023 rounded half-up to 2 places is 52",
+   "reason": "a link to the sources or bibliography page"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "0.00000",
+   "unit": "",
+   "sentence": "520.58 kgCO2e per tonne 520.58 worksheet 'Waste disposal', row 52 (cell I52) Commercial and industrial waste sent to landfill, 2026, the first factor Recipe 8 prints desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023 (cell format 0.00000).",
+   "block": "520.58 kgCO2e per tonne 520.58 worksheet 'Waste disposal', row 52 (cell I52) Commercial and industrial waste sent to landfill, 2026, the first factor Recipe 8 prints desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023 (cell format 0.00000). The recipe prints it at two decimals, as the chapter says; the declared rounding is 5 -> 2, and 520.58023 rounded half-up to 2 places is 52",
+   "reason": "a link to the sources or bibliography page"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "5",
+   "unit": "",
+   "sentence": "The recipe prints it at two decimals, as the chapter says; the declared rounding is 5 -> 2, and 520.58023 rounded half-up to 2 places is 520.58.",
+   "block": "520.58 kgCO2e per tonne 520.58 worksheet 'Waste disposal', row 52 (cell I52) Commercial and industrial waste sent to landfill, 2026, the first factor Recipe 8 prints desnz-2026 matches The workbook cell Waste disposal!I52 holds 520.58023 (cell format 0.00000). The recipe prints it at two decimals, as the chapter says; the declared rounding is 5 -> 2, and 520.58023 rounded half-up to 2 places is 52",
+   "reason": "a link to the sources or bibliography page"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "8",
+   "unit": "",
+   "sentence": "9.00687 kgCO2e per tonne 9.00687 worksheet 'Waste disposal', row 59 (cell I59) Mixed waste electrical and electronic equipment sent to landfill, 2026, the second factor Recipe 8 prints desnz-2026 matches",
+   "block": "9.00687 kgCO2e per tonne 9.00687 worksheet 'Waste disposal', row 59 (cell I59) Mixed waste electrical and electronic equipment sent to landfill, 2026, the second factor Recipe 8 prints desnz-2026 matches",
+   "reason": "a link to the sources or bibliography page"
+  },
+  {
+   "page": "numbers-recipes.html",
+   "number": "9",
+   "unit": "",
+   "sentence": "0.15282 kgCO2e per passenger-kilometre 0.15282 worksheet 'Business travel- air', row 27 (cell E27) Long-haul average air passenger, with radiative forcing, 2026, the factor Recipe 9 multiplies by desnz-2026 matches",
+   "block": "0.15282 kgCO2e per passenger-kilometre 0.15282 worksheet 'Business travel- air', row 27 (cell E27) Long-haul average air passenger, with radiative forcing, 2026, the factor Recipe 9 multiplies by desnz-2026 matches",
    "reason": "a link to the sources or bibliography page"
   },
   {
@@ -9286,50 +9542,50 @@
   },
   {
    "page": "numbers-verification.html",
-   "number": "24",
+   "number": "28",
    "unit": "",
-   "sentence": "24 rows: 22 match the source, 1 differ, 1 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 24 rows: 22 match the source, 1 differ, 1 cannot be verified. 10 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
+   "sentence": "28 rows: 26 match the source, 1 differ, 1 cannot be verified.",
+   "block": "Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 28 rows: 26 match the source, 1 differ, 1 cannot be verified. 14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
    "reason": "a publisher name in the block"
   },
   {
    "page": "numbers-verification.html",
-   "number": "22",
+   "number": "26",
    "unit": "",
-   "sentence": "24 rows: 22 match the source, 1 differ, 1 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 24 rows: 22 match the source, 1 differ, 1 cannot be verified. 10 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
-   "reason": "a publisher name in the block"
-  },
-  {
-   "page": "numbers-verification.html",
-   "number": "1",
-   "unit": "",
-   "sentence": "24 rows: 22 match the source, 1 differ, 1 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 24 rows: 22 match the source, 1 differ, 1 cannot be verified. 10 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
+   "sentence": "28 rows: 26 match the source, 1 differ, 1 cannot be verified.",
+   "block": "Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 28 rows: 26 match the source, 1 differ, 1 cannot be verified. 14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
    "reason": "a publisher name in the block"
   },
   {
    "page": "numbers-verification.html",
    "number": "1",
    "unit": "",
-   "sentence": "24 rows: 22 match the source, 1 differ, 1 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 24 rows: 22 match the source, 1 differ, 1 cannot be verified. 10 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
+   "sentence": "28 rows: 26 match the source, 1 differ, 1 cannot be verified.",
+   "block": "Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 28 rows: 26 match the source, 1 differ, 1 cannot be verified. 14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
    "reason": "a publisher name in the block"
   },
   {
    "page": "numbers-verification.html",
-   "number": "10",
+   "number": "1",
    "unit": "",
-   "sentence": "10 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.",
-   "block": "Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 24 rows: 22 match the source, 1 differ, 1 cannot be verified. 10 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
+   "sentence": "28 rows: 26 match the source, 1 differ, 1 cannot be verified.",
+   "block": "Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 28 rows: 26 match the source, 1 differ, 1 cannot be verified. 14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
+   "reason": "a publisher name in the block"
+  },
+  {
+   "page": "numbers-verification.html",
+   "number": "14",
+   "unit": "",
+   "sentence": "14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.",
+   "block": "Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 28 rows: 26 match the source, 1 differ, 1 cannot be verified. 14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
    "reason": "a publisher name in the block"
   },
   {
    "page": "numbers-verification.html",
    "number": "5",
    "unit": "",
-   "sentence": "10 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.",
-   "block": "Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 24 rows: 22 match the source, 1 differ, 1 cannot be verified. 10 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
+   "sentence": "14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.",
+   "block": "Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 28 rows: 26 match the source, 1 differ, 1 cannot be verified. 14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
    "reason": "a publisher name in the block"
   },
   {
@@ -9546,6 +9802,22 @@
    "unit": "",
    "sentence": "To settle this row the report owner must sign in with a free GSMA Intelligence account at that address, download the PDF and lodge it with its hash; until then the 0.13 kWh per GB kept in the corpus is not settled by any page in the repository Second pass 2026-12-10, three routes tried and all closed: (1) the official publisher PDF is private asset 63350 '040325 Going Green' on the official catalogue page; the asset addresses answer HTTP 403 (https://www.gsmaintelligence.com/api/v1/media-assets/63350/download, application/json, 75 bytes; https://media-assets-prod.gsmaintelligence.com/private/040325%20Going%20Green.pdf, application/xml, 243 bytes) and the guessed download path https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition/download answers HTTP 404; (2) the dated archived copy https://web.archive.org/web/20250323043559id_/https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition (HTTP 200, text/html, 163,055 bytes) is the catalogue page only and says 'Please sign in or register for a free public account to access this report' - no PDF snapshot exists; (3) the official catalogue page (HTTP 200, text/html, 188,728 bytes on 2026-12-10) is the same locked page.",
    "block": "0.13 kWh not stated cited: gsmai-going-green-4e-2025; the file was not read (official page requires a free account); second pass 2026-12-10: official asset HTTP 403, archived catalogue copy has no PDF, catalogue locked; see reason GSMA Intelligence benchmark, 0.13 kWh per GB gsmai-going-green-4e-2025 not verifiable file not downloaded, access reserved: the report (card gsmai-going-green-4e-2025, 2",
+   "reason": "a link to the sources or bibliography page"
+  },
+  {
+   "page": "numbers-verification.html",
+   "number": "0.00000",
+   "unit": "",
+   "sentence": "520.58 kgCO2e per tonne 520.58 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I52 UK landfill, commercial and industrial waste, 2026 desnz-2026 matches The register prints the factor to two decimals and says that the workbook cell holds five: I52 holds 520.58023 (cell format 0.00000), and 520.58023 rounded half-up to 2 places is 520.58.",
+   "block": "520.58 kgCO2e per tonne 520.58 DESNZ 2026 conversion factors, worksheet 'Waste disposal', cell I52 UK landfill, commercial and industrial waste, 2026 desnz-2026 matches The register prints the factor to two decimals and says that the workbook cell holds five: I52 holds 520.58023 (cell format 0.00000), and 520.58023 rounded half-up to 2 places is 520.58.",
+   "reason": "a link to the sources or bibliography page"
+  },
+  {
+   "page": "numbers-verification.html",
+   "number": "33",
+   "unit": "",
+   "sentence": "0.07835 kgCO2e per tonne-kilometre 0.07835 DESNZ 2026 conversion factors, worksheet 'Freighting goods', cell D57 UK articulated lorry over 33 tonnes, 2026 desnz-2026 matches",
+   "block": "0.07835 kgCO2e per tonne-kilometre 0.07835 DESNZ 2026 conversion factors, worksheet 'Freighting goods', cell D57 UK articulated lorry over 33 tonnes, 2026 desnz-2026 matches",
    "reason": "a link to the sources or bibliography page"
   },
   {
@@ -11883,7 +12155,7 @@
    "number": "6",
    "unit": "",
    "sentence": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all.",
-   "block": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
+   "block": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds 125 unit-bearing quantities, 120 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
    "shape": "build summary"
   },
   {
@@ -11891,7 +12163,7 @@
    "number": "10",
    "unit": "",
    "sentence": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all.",
-   "block": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
+   "block": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds 125 unit-bearing quantities, 120 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
    "shape": "build summary"
   },
   {
@@ -11899,7 +12171,7 @@
    "number": "4",
    "unit": "",
    "sentence": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all.",
-   "block": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
+   "block": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds 125 unit-bearing quantities, 120 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
    "shape": "build summary"
   },
   {
@@ -11907,7 +12179,7 @@
    "number": "0",
    "unit": "",
    "sentence": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all.",
-   "block": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
+   "block": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds 125 unit-bearing quantities, 120 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
    "shape": "build summary"
   },
   {
@@ -11915,39 +12187,39 @@
    "number": "19",
    "unit": "",
    "sentence": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all.",
-   "block": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
+   "block": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds 125 unit-bearing quantities, 120 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
    "shape": "build summary"
   },
   {
    "page": "numbers-coverage.html",
-   "number": "117",
+   "number": "125",
    "unit": "",
-   "sentence": "Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
-   "block": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
+   "sentence": "Across the corpus the scanner finds 125 unit-bearing quantities, 120 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
+   "block": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds 125 unit-bearing quantities, 120 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
    "shape": "build summary"
   },
   {
    "page": "numbers-coverage.html",
-   "number": "112",
+   "number": "120",
    "unit": "",
-   "sentence": "Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
-   "block": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
+   "sentence": "Across the corpus the scanner finds 125 unit-bearing quantities, 120 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
+   "block": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds 125 unit-bearing quantities, 120 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
    "shape": "build summary"
   },
   {
    "page": "numbers-coverage.html",
    "number": "5",
    "unit": "",
-   "sentence": "Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
-   "block": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
+   "sentence": "Across the corpus the scanner finds 125 unit-bearing quantities, 120 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
+   "block": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds 125 unit-bearing quantities, 120 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
    "shape": "build summary"
   },
   {
    "page": "numbers-coverage.html",
    "number": "0",
    "unit": "",
-   "sentence": "Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
-   "block": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
+   "sentence": "Across the corpus the scanner finds 125 unit-bearing quantities, 120 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
+   "block": "6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. Across the corpus the scanner finds 125 unit-bearing quantities, 120 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else.",
    "shape": "build summary"
   },
   {
@@ -12112,34 +12384,34 @@
   },
   {
    "page": "numbers-coverage.html",
-   "number": "9",
+   "number": "13",
    "unit": "",
-   "sentence": "corpus/20-calculation-recipes.md 9 9 0 0 — covered",
-   "block": "corpus/20-calculation-recipes.md 9 9 0 0 — covered",
+   "sentence": "corpus/20-calculation-recipes.md 13 13 0 0 — covered",
+   "block": "corpus/20-calculation-recipes.md 13 13 0 0 — covered",
    "shape": "build count"
   },
   {
    "page": "numbers-coverage.html",
-   "number": "9",
+   "number": "13",
    "unit": "",
-   "sentence": "corpus/20-calculation-recipes.md 9 9 0 0 — covered",
-   "block": "corpus/20-calculation-recipes.md 9 9 0 0 — covered",
-   "shape": "build count"
-  },
-  {
-   "page": "numbers-coverage.html",
-   "number": "0",
-   "unit": "",
-   "sentence": "corpus/20-calculation-recipes.md 9 9 0 0 — covered",
-   "block": "corpus/20-calculation-recipes.md 9 9 0 0 — covered",
+   "sentence": "corpus/20-calculation-recipes.md 13 13 0 0 — covered",
+   "block": "corpus/20-calculation-recipes.md 13 13 0 0 — covered",
    "shape": "build count"
   },
   {
    "page": "numbers-coverage.html",
    "number": "0",
    "unit": "",
-   "sentence": "corpus/20-calculation-recipes.md 9 9 0 0 — covered",
-   "block": "corpus/20-calculation-recipes.md 9 9 0 0 — covered",
+   "sentence": "corpus/20-calculation-recipes.md 13 13 0 0 — covered",
+   "block": "corpus/20-calculation-recipes.md 13 13 0 0 — covered",
+   "shape": "build count"
+  },
+  {
+   "page": "numbers-coverage.html",
+   "number": "0",
+   "unit": "",
+   "sentence": "corpus/20-calculation-recipes.md 13 13 0 0 — covered",
+   "block": "corpus/20-calculation-recipes.md 13 13 0 0 — covered",
    "shape": "build count"
   },
   {
@@ -12224,34 +12496,34 @@
   },
   {
    "page": "numbers-coverage.html",
-   "number": "23",
+   "number": "27",
    "unit": "",
-   "sentence": "corpus/reference/verification.md 23 22 1 0 unread source partial",
-   "block": "corpus/reference/verification.md 23 22 1 0 unread source partial",
+   "sentence": "corpus/reference/verification.md 27 26 1 0 unread source partial",
+   "block": "corpus/reference/verification.md 27 26 1 0 unread source partial",
    "shape": "build count"
   },
   {
    "page": "numbers-coverage.html",
-   "number": "22",
+   "number": "26",
    "unit": "",
-   "sentence": "corpus/reference/verification.md 23 22 1 0 unread source partial",
-   "block": "corpus/reference/verification.md 23 22 1 0 unread source partial",
+   "sentence": "corpus/reference/verification.md 27 26 1 0 unread source partial",
+   "block": "corpus/reference/verification.md 27 26 1 0 unread source partial",
    "shape": "build count"
   },
   {
    "page": "numbers-coverage.html",
    "number": "1",
    "unit": "",
-   "sentence": "corpus/reference/verification.md 23 22 1 0 unread source partial",
-   "block": "corpus/reference/verification.md 23 22 1 0 unread source partial",
+   "sentence": "corpus/reference/verification.md 27 26 1 0 unread source partial",
+   "block": "corpus/reference/verification.md 27 26 1 0 unread source partial",
    "shape": "build count"
   },
   {
    "page": "numbers-coverage.html",
    "number": "0",
    "unit": "",
-   "sentence": "corpus/reference/verification.md 23 22 1 0 unread source partial",
-   "block": "corpus/reference/verification.md 23 22 1 0 unread source partial",
+   "sentence": "corpus/reference/verification.md 27 26 1 0 unread source partial",
+   "block": "corpus/reference/verification.md 27 26 1 0 unread source partial",
    "shape": "build count"
   },
   {

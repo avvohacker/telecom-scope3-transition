@@ -37,15 +37,15 @@ EXPECTED = {
     # docs/numbers/scope3-totals.json, is read by the values page, not by
     # the register, so it is not part of this count.
     "ledger_register_entries": 17,
-    "ledger_rows_total": 132,
-    "ledger_rows_matches": 126,
+    "ledger_rows_total": 140,
+    "ledger_rows_matches": 134,
     "ledger_rows_differs": 1,
     "ledger_rows_not_verifiable": 5,
     # Quantities and documents with figures, read from the coverage rows
     # (check_numbers.coverage_table over corpus/) and the same values as
     # printed on docs/numbers-coverage.html.
-    "quantities_total": 117,
-    "quantities_verified": 112,
+    "quantities_total": 125,
+    "quantities_verified": 120,
     "quantities_no_source": 5,
     "documents_with_figures": 10,
     "documents_covered": 6,

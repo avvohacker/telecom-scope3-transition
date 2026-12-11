@@ -13,12 +13,12 @@ Structural numbers are excluded from every list: years, page and section locator
 
 | List | Numbers |
 |---|---:|
-| in the register | 614 |
-| declared text | 784 |
+| in the register | 639 |
+| declared text | 793 |
 | excluded by shape | 165 |
 | orphans | 6 |
-| structural, excluded | 3803 |
-| number tokens read | 1569 |
+| structural, excluded | 3827 |
+| number tokens read | 1603 |
 
 Pages read: 34.
 
@@ -33,7 +33,7 @@ The previous report (`beeb0ac`) listed 624 orphans. The same 624 occurrences now
 | now structure, because a new identifier or locator rule masks it | 158 |
 | still an orphan | 6 |
 
-The register list also fell from 638 to 614: 19 identifier tokens such as a corpus path, `S3-TEL-23` or `11 categories` used to equal a register value by accident and are now masked as structure.
+The register list also fell from 638 to 639: 19 identifier tokens such as a corpus path, `S3-TEL-23` or `11 categories` used to equal a register value by accident and are now masked as structure.
 
 The four lists are in `site-numbers.json`: `register`, `text`, `shapes` and `orphans`, one entry per number with its page and sentence. The shape and orphan lists are printed here in full.
 
@@ -144,10 +144,10 @@ Every rule lives in `tools/check_site_numbers.py` (`shape_of`, `BUILD_SUMMARY`, 
 | `numbers-coverage.html` | 4 |   | build summary | 6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. |
 | `numbers-coverage.html` | 0 |   | build summary | 6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. |
 | `numbers-coverage.html` | 19 |   | build summary | 6 covered out of 10 with figures (4 partial, 0 with no ledger), and 19 documents of method or context with no unit-bearing quantity at all. |
-| `numbers-coverage.html` | 117 |   | build summary | Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else. |
-| `numbers-coverage.html` | 112 |   | build summary | Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else. |
-| `numbers-coverage.html` | 5 |   | build summary | Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else. |
-| `numbers-coverage.html` | 0 |   | build summary | Across the corpus the scanner finds 117 unit-bearing quantities, 112 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else. |
+| `numbers-coverage.html` | 125 |   | build summary | Across the corpus the scanner finds 125 unit-bearing quantities, 120 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else. |
+| `numbers-coverage.html` | 120 |   | build summary | Across the corpus the scanner finds 125 unit-bearing quantities, 120 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else. |
+| `numbers-coverage.html` | 5 |   | build summary | Across the corpus the scanner finds 125 unit-bearing quantities, 120 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else. |
+| `numbers-coverage.html` | 0 |   | build summary | Across the corpus the scanner finds 125 unit-bearing quantities, 120 of them checked, 5 with no source that settles them, and 0 that stand on an example of our own and on nothing else. |
 | `numbers-coverage.html` | 10 |   | build summary | These 10 documents carry unit-bearing quantities, so a ledger can check them. |
 | `numbers-coverage.html` | 6 |   | build summary | 6 are covered and 4 are partial. |
 | `numbers-coverage.html` | 4 |   | build summary | 6 are covered and 4 are partial. |
@@ -168,10 +168,10 @@ Every rule lives in `tools/check_site_numbers.py` (`shape_of`, `BUILD_SUMMARY`, 
 | `numbers-coverage.html` | 1 |   | build count | corpus/13-renewables-self-generation.md 1 1 0 0 — covered |
 | `numbers-coverage.html` | 0 |   | build count | corpus/13-renewables-self-generation.md 1 1 0 0 — covered |
 | `numbers-coverage.html` | 0 |   | build count | corpus/13-renewables-self-generation.md 1 1 0 0 — covered |
-| `numbers-coverage.html` | 9 |   | build count | corpus/20-calculation-recipes.md 9 9 0 0 — covered |
-| `numbers-coverage.html` | 9 |   | build count | corpus/20-calculation-recipes.md 9 9 0 0 — covered |
-| `numbers-coverage.html` | 0 |   | build count | corpus/20-calculation-recipes.md 9 9 0 0 — covered |
-| `numbers-coverage.html` | 0 |   | build count | corpus/20-calculation-recipes.md 9 9 0 0 — covered |
+| `numbers-coverage.html` | 13 |   | build count | corpus/20-calculation-recipes.md 13 13 0 0 — covered |
+| `numbers-coverage.html` | 13 |   | build count | corpus/20-calculation-recipes.md 13 13 0 0 — covered |
+| `numbers-coverage.html` | 0 |   | build count | corpus/20-calculation-recipes.md 13 13 0 0 — covered |
+| `numbers-coverage.html` | 0 |   | build count | corpus/20-calculation-recipes.md 13 13 0 0 — covered |
 | `numbers-coverage.html` | 3 |   | build count | corpus/24-data-centres-ai-demand.md 3 3 0 0 — covered |
 | `numbers-coverage.html` | 3 |   | build count | corpus/24-data-centres-ai-demand.md 3 3 0 0 — covered |
 | `numbers-coverage.html` | 0 |   | build count | corpus/24-data-centres-ai-demand.md 3 3 0 0 — covered |
@@ -182,10 +182,10 @@ Every rule lives in `tools/check_site_numbers.py` (`shape_of`, `BUILD_SUMMARY`, 
 | `numbers-coverage.html` | 61 |   | build count | corpus/reference/company-data-cards.md 62 61 1 0 unread source partial |
 | `numbers-coverage.html` | 1 |   | build count | corpus/reference/company-data-cards.md 62 61 1 0 unread source partial |
 | `numbers-coverage.html` | 0 |   | build count | corpus/reference/company-data-cards.md 62 61 1 0 unread source partial |
-| `numbers-coverage.html` | 23 |   | build count | corpus/reference/verification.md 23 22 1 0 unread source partial |
-| `numbers-coverage.html` | 22 |   | build count | corpus/reference/verification.md 23 22 1 0 unread source partial |
-| `numbers-coverage.html` | 1 |   | build count | corpus/reference/verification.md 23 22 1 0 unread source partial |
-| `numbers-coverage.html` | 0 |   | build count | corpus/reference/verification.md 23 22 1 0 unread source partial |
+| `numbers-coverage.html` | 27 |   | build count | corpus/reference/verification.md 27 26 1 0 unread source partial |
+| `numbers-coverage.html` | 26 |   | build count | corpus/reference/verification.md 27 26 1 0 unread source partial |
+| `numbers-coverage.html` | 1 |   | build count | corpus/reference/verification.md 27 26 1 0 unread source partial |
+| `numbers-coverage.html` | 0 |   | build count | corpus/reference/verification.md 27 26 1 0 unread source partial |
 | `numbers-coverage.html` | 19 |   | build count | These 19 documents carry no unit-bearing quantity and print no operator total for 2025, so no ledger can check them and they are not part of the coverage figure above. |
 | `numbers-coverage.html` | 3 |   | category ordinal | corpus/01-scopes-boundaries-consolidation.md Method (boundaries) No Definitions of Scopes 1 to 3 and consolidation approaches; no company figure. |
 | `numbers-dn09.html` | 0 |   | build summary | 0 rows: 0 match the source, 0 differ, 0 cannot be verified. |
@@ -258,10 +258,10 @@ Every rule lives in `tools/check_site_numbers.py` (`shape_of`, `BUILD_SUMMARY`, 
 | `numbers-es22.html` | 0 | 0 | 4 | 0 |
 | `numbers-in11.html` | 0 | 0 | 4 | 1 |
 | `numbers-net12.html` | 21 | 45 | 0 | 0 |
-| `numbers-recipes.html` | 52 | 38 | 0 | 0 |
+| `numbers-recipes.html` | 65 | 45 | 0 | 0 |
 | `numbers-renewables.html` | 3 | 4 | 0 | 1 |
 | `numbers-scope3.html` | 83 | 49 | 5 | 0 |
-| `numbers-verification.html` | 76 | 39 | 0 | 0 |
+| `numbers-verification.html` | 88 | 41 | 0 | 0 |
 | `numbers.html` | 41 | 28 | 1 | 0 |
 | `sources.html` | 1 | 33 | 0 | 0 |
 | `substitutions.html` | 18 | 5 | 2 | 0 |

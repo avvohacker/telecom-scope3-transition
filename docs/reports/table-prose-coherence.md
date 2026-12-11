@@ -2,51 +2,37 @@
 
 Date: 2026-12-10. Tool: `tools/check_table_prose.py`. No value was changed by this check.
 
-## Factor gaps: formulas that multiply by a factor with no value printed
+## Factor gaps: formulas that multiply by a factor and whether the corpus prints its value
 
-Seventh pass (30e6db1). Every fenced formula line that multiplies by a named factor was checked: the corpus must print the factor's value, with its unit, somewhere in the corpus. 10 published DESNZ workbook factor kinds have their value printed; 4 do not. The ones without a value are owner decisions: a reader cannot redo the calculation from the corpus alone. Descriptive formulas (ratios of two activity values, products of measured quantities) are not judged.
+Seventh pass (30e6db1). Every fenced formula line that multiplies by a named factor was checked: the corpus must print the factor's value, with its unit, somewhere in the corpus. 14 published DESNZ workbook factor kinds have their value printed; 0 do not. The owner decided on 2026-12-11 that the four that had no value be printed; they are named at the end of this section. Descriptive formulas (ratios of two activity values, products of measured quantities) are not judged.
 
-| Value | Ledger row(s) | Unit | Source document and cell or page | Recipe or chapter that multiplies by it |
-|---|---|---|---|---|
-| 0.07835 kgco2e per tonne-kilometre | s3-19 | kgco2e per tonne-kilometre | DESNZ 2026 workbook, 'Freighting goods'!D57, Articulated (>33t) | Recipe 7 (`corpus/20-calculation-recipes.md:98`), Category 4 (`corpus/08-other-upstream.md:30`), Category 9 (`corpus/09-downstream-non-use.md:28`) |
-| 0.15282 kgco2e per passenger-kilometre | s3-23 | kgco2e per passenger-kilometre | DESNZ 2026 workbook, 'Business travel- air'!E27, Long-haul, Average passenger, with radiative forcing | Recipe 9 (`corpus/20-calculation-recipes.md:114`), Category 6 air (`corpus/08-other-upstream.md:64`) |
-| 520.58 kgco2e per tonne | s3-11 | kgco2e per tonne | DESNZ 2026 workbook, 'Waste disposal'!I52 (cell holds 520.58023; the ledger declares the rounding to 2 decimals) | Recipe 8 (`corpus/20-calculation-recipes.md:105`), Category 5 treatment (`corpus/08-other-upstream.md:48`), Category 12 (`corpus/09-downstream-non-use.md:51`) |
-| 9.00687 kgco2e per tonne | s3-06 | kgco2e per tonne | DESNZ 2026 workbook, 'Waste disposal'!I59, WEEE - mixed, Landfill | Recipe 8 (`corpus/20-calculation-recipes.md:105`), Category 5 treatment (`corpus/08-other-upstream.md:48`), Category 12 (`corpus/09-downstream-non-use.md:51`) |
-
-Factors of the same DESNZ set whose value IS printed in the corpus: 0.13096 kgco2e per kwh (corpus/04-emission-factors.md); 0.01299 kgco2e per kwh (corpus/04-emission-factors.md); 0.18231 kgco2e per kwh (corpus/04-emission-factors.md); 2.58354 kgco2e per litre (corpus/04-emission-factors.md); 0.17265 kgco2e per vehicle-kilometre (corpus/04-emission-factors.md); 0.03682 kgco2e per kwh (corpus/04-emission-factors.md); 0.61101 kgco2e per litre (corpus/04-emission-factors.md); 0.13 kgco2e per kwh (corpus/04-emission-factors.md); 2.075 kgco2e per litre (corpus/reference/verification.md); 0.17265 kgco2e per kilometre (corpus/reference/verification.md).
+Factors of the same DESNZ set whose value IS printed in the corpus: 0.13096 kgco2e per kwh (corpus/04-emission-factors.md); 0.01299 kgco2e per kwh (corpus/04-emission-factors.md); 0.18231 kgco2e per kwh (corpus/04-emission-factors.md); 2.58354 kgco2e per litre (corpus/04-emission-factors.md); 0.17265 kgco2e per vehicle-kilometre (corpus/04-emission-factors.md); 0.03682 kgco2e per kwh (corpus/04-emission-factors.md); 0.61101 kgco2e per litre (corpus/04-emission-factors.md); 0.13 kgco2e per kwh (corpus/04-emission-factors.md); 0.07835 kgco2e per tonne-kilometre (corpus/20-calculation-recipes.md); 520.58 kgco2e per tonne (corpus/20-calculation-recipes.md); 9.00687 kgco2e per tonne (corpus/20-calculation-recipes.md); 0.15282 kgco2e per passenger-kilometre (corpus/20-calculation-recipes.md); 2.075 kgco2e per litre (corpus/reference/verification.md); 0.17265 kgco2e per kilometre (corpus/reference/verification.md).
 
 Named factors with no ledger row and no fixed value anywhere (a supplier footprint, a sector EEIO value, a mode factor): the corpus states the method and the source to obtain the value, so there is no number to print. They are not gaps in this list.
 
-## Owner decisions needed
+## Factor gaps closed
 
-Four DESNZ factor values live only in the ledger JSON (`docs/numbers/scope3-totals.json` and `docs/values.json`) and in no corpus text. Each one is a published factor of the DESNZ 2026 workbook (source key `DESNZ-2026`), read cell by cell; the corpus recipes that use the factor kinds (Category 5 waste, Category 4 freight, Category 6 business travel by air) name the source and state the formula, but print none of these values, while the neighbouring factors of the same set (grid, diesel, WTT) are printed in the recipes. On that evidence each value below is a value the corpus should print, next to its recipe, and not an internal calculation constant: the recipes already tell the reader to multiply by a factor they never give. The owner decides whether to print them; until then they stay `unit unknown` in this report, with no unit inferred from the workbook around them.
-
-| Value | Ledger row(s) | Unit in the ledger | Workbook cell (DESNZ 2026) | Recipe that needs it |
-|---|---|---|---|---|
-| 520.58 kgCO2e per tonne | s3-11, s3-12 | kgCO2e per tonne | 'Waste disposal'!I52, Commercial and industrial waste, Landfill (cell holds 520.58023; the ledger declares the rounding to 2 decimals) | Category 5 waste (Recipe 8) |
-| 9.00687 kgCO2e per tonne | s3-06, s3-07, s3-08 | kgCO2e per tonne | 'Waste disposal'!I59, WEEE - mixed, Landfill | Category 5 waste (Recipe 8) |
-| 0.07835 kgCO2e per tonne-kilometre | s3-19 | kgCO2e per tonne-kilometre | 'Freighting goods'!D57, Articulated (>33t) | Category 4 freight (Recipe 7) |
-| 0.15282 kgCO2e per passenger-kilometre | s3-23 | kgCO2e per passenger-kilometre | 'Business travel- air'!E27, Long-haul, Average passenger, with radiative forcing | Category 6 business travel by air (Recipe 9) |
+The owner decided on 2026-12-11 that the four DESNZ 2026 factors the recipes multiply by are printed in the corpus, not left in the ledger alone. Recipe 7 states the factor for an articulated lorry over 33 tonnes (0.07835 kgCO2e per tonne-kilometre, "Freighting goods"!D57). Recipe 8 states both landfill factors: 520.58 kgCO2e per tonne for commercial and industrial waste ("Waste disposal"!I52, the cell at two decimals) and 9.00687 kgCO2e per tonne for mixed waste electrical and electronic equipment ("Waste disposal"!I59). Recipe 9 states the long-haul average passenger factor with radiative forcing (0.15282 kgCO2e per passenger-kilometre, "Business travel- air"!E27). Each value names its worksheet row, has a row in the calculation-recipes ledger and has a row in the verification register, so a reader can redo each calculation from the corpus alone.
 
 ## Result
 
 | Result | Quantities |
 |---|---:|
-| Coincides (table and prose, same value) | 155 |
+| Coincides (table and prose, same value) | 159 |
 | Diverges (table and prose, different values) | 0 |
-| Not comparable (reason given) | 234 |
+| Not comparable (reason given) | 230 |
 
 Sixth pass (3eb495a): the shared-clause rule (Rule C) joins a bare value to the single unit expression of its clause run. Four of the six quantities that the fifth pass found beside their unit are now joined to a prose occurrence (2.0, 1.9, 0.5 and 53.1 MWh per site, all at `corpus/20-calculation-recipes.md:138`); they stay not comparable because no table occurrence exists to compare them against. Two stay unjoined (113,801 sites and 37,590 towers): their noun is the measure of the count, and an energy unit stands in the same sentence, so the rule refuses to borrow it. No quantity moved to coincides or diverges.
 
-Taxonomy since the fifth pass (88e8a4f): the not-comparable count mixes two different things. 135 quantities occur only in a card table and have no prose counterpart to compare against (table only, no prose counterpart): the prose never repeats them, so there is nothing to check for coherence, and they are not a defect. 10 quantities have no unit word next to the printed value (unit unknown): that is a true limit of this scan, and each one is listed below with the full line that carries the value. The true not-comparable remainder is 89. Coincides + diverging + true not comparable + table only + unit unknown = 389, the compared total.
+Taxonomy since the fifth pass (88e8a4f): the not-comparable count mixes two different things. 135 quantities occur only in a card table and have no prose counterpart to compare against (table only, no prose counterpart): the prose never repeats them, so there is nothing to check for coherence, and they are not a defect. 6 quantities have no unit word next to the printed value (unit unknown): that is a true limit of this scan, and each one is listed below with the full line that carries the value. The true not-comparable remainder is 89. Coincides + diverging + true not comparable + table only + unit unknown = 389, the compared total.
 
 | Taxonomy | Quantities |
 |---|---:|
-| Coincides | 155 |
+| Coincides | 159 |
 | Diverges | 0 |
 | Not comparable (true) | 89 |
 | Table only, no prose counterpart | 135 |
-| Unit unknown | 10 |
+| Unit unknown | 6 |
 | Total | 389 |
 
 A quantity with a row in `docs/numbers/verification-summary.md` uses that row as its reference; the row id and its summary status are named in every list. Coincidence between the corpus occurrences does not change the summary verdict: several coinciding quantities below are `not-verifiable` against their source.
@@ -61,22 +47,22 @@ Two older discrepancies are not new findings and are not revised here. The old a
 
 | | First pass | This pass |
 |---|---:|---:|
-| Coincides | 115 | 155 |
+| Coincides | 115 | 159 |
 | Diverges | 0 | 0 |
-| Not comparable | 274 | 234 |
+| Not comparable | 274 | 230 |
 
 43 quantities moved from not comparable to coincides by a declared mechanical rule; none moved to diverges. Every moved quantity is listed here with its rule, its summary row where one anchors it, and both places. Quantities that needed a non-mechanical transformation did not move.
 
 | Quantity | Rule | Summary row(s) | Table place(s) | Prose place(s) |
 |---|---|---|---|---|
 | 1.162 mtco2e | exact-token | (none) | corpus/reference/company-data-cards.md:47 | corpus/reference/company-data-cards.md:242 |
-| 115 mtco2e | exact-token | (none) | corpus/reference/verification.md:104; corpus/reference/verification.md:244 | corpus/reference/company-data-cards.md:302; corpus/reference/company-data-cards.md:32 |
-| 16 mtco2e | exact-token | (none) | corpus/reference/verification.md:128; corpus/reference/verification.md:247 | corpus/13-renewables-self-generation.md:80 |
-| 160 mtco2e | exact-token | (none) | corpus/reference/verification.md:176; corpus/reference/verification.md:253 | corpus/14-circular-economy.md:66 |
-| 20 mtco2e | exact-token | (none) | corpus/reference/verification.md:177; corpus/reference/verification.md:253 | corpus/14-circular-economy.md:66 |
-| 29.5 mtco2e | exact-token | (none) | corpus/reference/verification.md:183; corpus/reference/verification.md:249 | corpus/00-telecom-value-chain.md:68 |
+| 115 mtco2e | exact-token | (none) | corpus/reference/verification.md:104; corpus/reference/verification.md:248 | corpus/reference/company-data-cards.md:302; corpus/reference/company-data-cards.md:32 |
+| 16 mtco2e | exact-token | (none) | corpus/reference/verification.md:128; corpus/reference/verification.md:251 | corpus/13-renewables-self-generation.md:80 |
+| 160 mtco2e | exact-token | (none) | corpus/reference/verification.md:176; corpus/reference/verification.md:257 | corpus/14-circular-economy.md:66 |
+| 20 mtco2e | exact-token | (none) | corpus/reference/verification.md:177; corpus/reference/verification.md:257 | corpus/14-circular-economy.md:66 |
+| 29.5 mtco2e | exact-token | (none) | corpus/reference/verification.md:183; corpus/reference/verification.md:253 | corpus/00-telecom-value-chain.md:68 |
 | 3.835 mtco2e | exact-token | (none) | corpus/reference/company-data-cards.md:46 | corpus/reference/company-data-cards.md:222 |
-| 310 mtco2e | exact-token | (none) | corpus/reference/verification.md:106; corpus/reference/verification.md:244 | corpus/reference/company-data-cards.md:302; corpus/reference/company-data-cards.md:32 |
+| 310 mtco2e | exact-token | (none) | corpus/reference/verification.md:106; corpus/reference/verification.md:248 | corpus/reference/company-data-cards.md:302; corpus/reference/company-data-cards.md:32 |
 | 7.832 mtco2e | exact-token | (none) | corpus/reference/company-data-cards.md:46; corpus/reference/company-data-cards.md:64 | corpus/reference/company-data-cards.md:224 |
 | 1025455 tco2e | header-unit | ora-03 | corpus/reference/company-data-cards.md:158 | corpus/reference/company-data-cards.md:164 |
 | 1036537 tco2e | header-unit | tef-01 | corpus/reference/company-data-cards.md:138 | corpus/reference/company-data-cards.md:146 |
@@ -117,9 +103,9 @@ Two older discrepancies are not new findings and are not revised here. The old a
 
 | | Second pass | This pass |
 |---|---:|---:|
-| Coincides | 155 | 155 |
+| Coincides | 155 | 159 |
 | Diverges | 0 | 0 |
-| Not comparable | 234 | 234 |
+| Not comparable | 234 | 230 |
 
 An anchor is a ledger row that states the same quantity with its document and page. Rule A anchors a mass quantity printed in MtCO2e or ktCO2e when exactly one ledger row for the same company, in the same chapter, converts to the printed value rounded at the printed precision. Anchoring does not move a quantity between categories; it records which quantities had no anchor and what was done with each.
 
@@ -203,10 +189,10 @@ Counted by cause, largest first. A quantity stays here when no declared mechanic
 | occurs only in tables (company card; no prose restatement) | 135 |
 | token quantity occurs only in prose (no table occurrence) | 32 |
 | table only, and no ledger row anchors it | 20 |
-| unit unknown | 10 |
 | same quantity, different stated perimeter, vintage or derivation | 9 |
 | verification restatement with no prose occurrence in its chapter | 9 |
 | prose only, and no ledger row anchors it | 8 |
+| unit unknown | 6 |
 | unit joined by the shared-clause rule, prose only | 4 |
 | research cell and ledger row name different perimeters | 2 |
 | unit found next to the value, token scan still unjoined | 2 |
@@ -223,8 +209,10 @@ None. Every labelled quantity that appears in both a table and prose agrees at i
 | Quantity | Summary row(s) | Table place(s) | Prose place(s) |
 |---|---|---|---|
 | 0.01299 kgco2e per kwh | c3-02, cr-13, ef-02, vr-03 | corpus/reference/verification.md:199 | corpus/04-emission-factors.md:54; corpus/07-cat3-fuel-energy-related.md:55 |
-| 0.13 kwh | bib-01, c12-05, vr-23 | corpus/reference/verification.md:246; corpus/reference/verification.md:288 | corpus/12-network-energy-efficiency.md:35; corpus/reference/bibliography.md:462 |
+| 0.07835 kgco2e per tonne-kilometre | cr-90, s3-19, vr-50 | corpus/reference/verification.md:206 | corpus/20-calculation-recipes.md:101 |
+| 0.13 kwh | bib-01, c12-05, vr-23 | corpus/reference/verification.md:250; corpus/reference/verification.md:292 | corpus/12-network-energy-efficiency.md:35; corpus/reference/bibliography.md:462 |
 | 0.13096 kgco2e per kwh | cr-09, ef-01, s3-09, s3-10, s3-13, s3-14, s3-15, s3-16, s3-17, s3-18, vr-01 | corpus/reference/verification.md:197 | corpus/04-emission-factors.md:54; corpus/20-calculation-recipes.md:42 |
+| 0.15282 kgco2e per passenger-kilometre | cr-93, s3-23, vr-51 | corpus/reference/verification.md:207 | corpus/20-calculation-recipes.md:119 |
 | 0.17265 kgco2e per vehicle-kilometre | ef-06, s3-20, s3-21, s3-22, vr-07, vr-08 | corpus/reference/verification.md:52 | corpus/04-emission-factors.md:54 |
 | 0.18231 kgco2e per kwh | ef-04, vr-04 | corpus/reference/verification.md:200 | corpus/04-emission-factors.md:54 |
 | 1025455 tco2e | ora-03 | corpus/reference/company-data-cards.md:158 | corpus/reference/company-data-cards.md:164 |
@@ -242,7 +230,7 @@ None. Every labelled quantity that appears in both a table and prose agrees at i
 | 273263 tco2e | eq-08, vr-19 | corpus/reference/company-data-cards.md:287; corpus/reference/verification.md:87 | corpus/reference/company-data-cards.md:294 |
 | 273970 tco2e | eq-07, vr-18 | corpus/reference/company-data-cards.md:286; corpus/reference/verification.md:87 | corpus/reference/company-data-cards.md:294 |
 | 288926 tco2e | cx-08 | corpus/reference/company-data-cards.md:268 | corpus/reference/company-data-cards.md:272; corpus/reference/company-data-cards.md:274 |
-| 300 twh | c12-01, vr-13 | corpus/reference/verification.md:113; corpus/reference/verification.md:246 | corpus/12-network-energy-efficiency.md:21 |
+| 300 twh | c12-01, vr-13 | corpus/reference/verification.md:113; corpus/reference/verification.md:250 | corpus/12-network-energy-efficiency.md:21 |
 | 302249 tco2e | tim-04 | corpus/reference/company-data-cards.md:196 | corpus/reference/company-data-cards.md:202 |
 | 31853 tco2e | tim-05 | corpus/reference/company-data-cards.md:196 | corpus/reference/company-data-cards.md:206 |
 | 331703 tco2e | cx-05 | corpus/reference/company-data-cards.md:267 | corpus/reference/company-data-cards.md:274 |
@@ -254,20 +242,22 @@ None. Every labelled quantity that appears in both a table and prose agrees at i
 | 3736800 tco2e | dt-05 | corpus/reference/company-data-cards.md:104 | corpus/reference/company-data-cards.md:110 |
 | 3979565 tco2e | dt-03 | corpus/reference/company-data-cards.md:102 | corpus/reference/company-data-cards.md:110 |
 | 4002218 tco2e | dt-04 | corpus/reference/company-data-cards.md:103 | corpus/reference/company-data-cards.md:110 |
-| 415 twh | dc-01, vr-15 | corpus/reference/verification.md:213 | corpus/24-data-centres-ai-demand.md:33 |
+| 415 twh | dc-01, vr-15 | corpus/reference/verification.md:217 | corpus/24-data-centres-ai-demand.md:33 |
 | 4479117 tco2e | att-02 | corpus/reference/company-data-cards.md:213 | corpus/reference/company-data-cards.md:220 |
 | 4553005 tco2e | att-03 | corpus/reference/company-data-cards.md:214 | corpus/reference/company-data-cards.md:220 |
 | 456936 tco2e | cx-01 | corpus/reference/company-data-cards.md:266 | corpus/reference/company-data-cards.md:280 |
 | 4816513 tco2e | att-01 | corpus/reference/company-data-cards.md:212 | corpus/reference/company-data-cards.md:220 |
-| 485 twh | dc-03, vr-17 | corpus/reference/verification.md:215 | corpus/24-data-centres-ai-demand.md:33 |
-| 54 twh | rn-01, vr-14 | corpus/reference/verification.md:127; corpus/reference/verification.md:247 | corpus/13-renewables-self-generation.md:80 |
+| 485 twh | dc-03, vr-17 | corpus/reference/verification.md:219 | corpus/24-data-centres-ai-demand.md:33 |
+| 520.58 kgco2e per tonne | cr-91, s3-11, s3-12, vr-48 | corpus/reference/verification.md:204 | corpus/20-calculation-recipes.md:109 |
+| 54 twh | rn-01, vr-14 | corpus/reference/verification.md:127; corpus/reference/verification.md:251 | corpus/13-renewables-self-generation.md:80 |
 | 6037157 tco2e | tmus-02 | corpus/reference/company-data-cards.md:248 | corpus/reference/company-data-cards.md:256 |
 | 705207 tco2e | tef-03 | corpus/reference/company-data-cards.md:140 | corpus/reference/company-data-cards.md:146 |
 | 721983 tco2e | tef-02 | corpus/reference/company-data-cards.md:139 | corpus/reference/company-data-cards.md:146 |
-| 77.2 kgco2e | c11-10, vr-22 | corpus/reference/verification.md:188; corpus/reference/verification.md:252; corpus/reference/verification.md:59 | corpus/10-cat11-use-of-sold-products.md:76 |
+| 77.2 kgco2e | c11-10, vr-22 | corpus/reference/verification.md:188; corpus/reference/verification.md:256; corpus/reference/verification.md:59 | corpus/10-cat11-use-of-sold-products.md:76 |
 | 803745 tco2e | cx-06 | corpus/reference/company-data-cards.md:267 | corpus/reference/company-data-cards.md:274; corpus/reference/company-data-cards.md:276 |
 | 824286 tco2e | cx-07 | corpus/reference/company-data-cards.md:267 | corpus/reference/company-data-cards.md:280 |
-| 945 twh | dc-02, vr-16 | corpus/reference/verification.md:214 | corpus/24-data-centres-ai-demand.md:33 |
+| 9.00687 kgco2e per tonne | cr-92, s3-06, s3-07, s3-08, vr-49 | corpus/reference/verification.md:205 | corpus/20-calculation-recipes.md:109 |
+| 945 twh | dc-02, vr-16 | corpus/reference/verification.md:218 | corpus/24-data-centres-ai-demand.md:33 |
 | 9733536 tco2e | dt-02 | corpus/reference/company-data-cards.md:103 | corpus/reference/company-data-cards.md:110 |
 | UK grid electricity, generated (DESNZ 2026) | ef-01, cr-09, vr-01 | - | - |
 | UK grid electricity, generated, rounded to two decimals | ef-09 | - | - |
@@ -369,13 +359,13 @@ None. Every labelled quantity that appears in both a table and prose agrees at i
 | Tele2 Scope 3 total 240 827 (s3-03) | s3-03 | docs/research/operators-scope3-2025.md:10 | - |
 | Chunghwa Scope 3 total 1 706 690 (s3-05) | s3-05 | docs/research/operators-scope3-2025.md:11 | - |
 | 1.162 mtco2e | - | corpus/reference/company-data-cards.md:47 | corpus/reference/company-data-cards.md:242 |
-| 115 mtco2e | - | corpus/reference/verification.md:104; corpus/reference/verification.md:244 | corpus/reference/company-data-cards.md:302; corpus/reference/company-data-cards.md:32 |
-| 16 mtco2e | - | corpus/reference/verification.md:128; corpus/reference/verification.md:247 | corpus/13-renewables-self-generation.md:80 |
-| 160 mtco2e | - | corpus/reference/verification.md:176; corpus/reference/verification.md:253 | corpus/14-circular-economy.md:66 |
-| 20 mtco2e | - | corpus/reference/verification.md:177; corpus/reference/verification.md:253 | corpus/14-circular-economy.md:66 |
-| 29.5 mtco2e | - | corpus/reference/verification.md:183; corpus/reference/verification.md:249 | corpus/00-telecom-value-chain.md:68 |
+| 115 mtco2e | - | corpus/reference/verification.md:104; corpus/reference/verification.md:248 | corpus/reference/company-data-cards.md:302; corpus/reference/company-data-cards.md:32 |
+| 16 mtco2e | - | corpus/reference/verification.md:128; corpus/reference/verification.md:251 | corpus/13-renewables-self-generation.md:80 |
+| 160 mtco2e | - | corpus/reference/verification.md:176; corpus/reference/verification.md:257 | corpus/14-circular-economy.md:66 |
+| 20 mtco2e | - | corpus/reference/verification.md:177; corpus/reference/verification.md:257 | corpus/14-circular-economy.md:66 |
+| 29.5 mtco2e | - | corpus/reference/verification.md:183; corpus/reference/verification.md:253 | corpus/00-telecom-value-chain.md:68 |
 | 3.835 mtco2e | - | corpus/reference/company-data-cards.md:46 | corpus/reference/company-data-cards.md:222 |
-| 310 mtco2e | - | corpus/reference/verification.md:106; corpus/reference/verification.md:244 | corpus/reference/company-data-cards.md:302; corpus/reference/company-data-cards.md:32 |
+| 310 mtco2e | - | corpus/reference/verification.md:106; corpus/reference/verification.md:248 | corpus/reference/company-data-cards.md:302; corpus/reference/company-data-cards.md:32 |
 | 7.832 mtco2e | - | corpus/reference/company-data-cards.md:46; corpus/reference/company-data-cards.md:64 | corpus/reference/company-data-cards.md:224 |
 
 ## Unit unknown quantities
@@ -384,38 +374,34 @@ Each quantity below was searched in the surrounding corpus text for its unit wor
 
 | Quantity | Ledger row(s) | Lines checked | Full line carrying the value |
 |---|---|---|---|
-| 0.07835 kgco2e per tonne-kilometre | s3-19 | no corpus line prints this value | ledger row(s) s3-19 (value in the ledger JSON, no corpus line) |
-| 0.15282 kgco2e per passenger-kilometre | s3-23 | no corpus line prints this value | ledger row(s) s3-23 (value in the ledger JSON, no corpus line) |
 | 1097573 tco2e | s3-01 | docs/research/operators-scope3-2025.md:7 | \| **Telenor** \| 2025 \| 1 097 573 [telenor-2025, p. 94] [telenor-2025, p. 95] \| 10 \| Spend‑based (categories 1–2), average‑data (category 3), supplier‑specific where available \| Categories 5, 9–14 deemed immaterial; category 8 not reported; boundary excludes financial activities \| |
 | 13161463 tco2e | vz-07 | corpus/reference/company-data-cards.md:232 | \| 2025 \| 11,999,234 \| 1,162,229 \| 3,335,994 \| 13,161,463 (D) \| 91.17% \| [VERIZON-2025, p. 1] \| |
 | 1706690.1409 tco2e | s3-05 | docs/research/operators-scope3-2025.md:11 | \| **Chunghwa** \| 2025 \| 1 787 620 (Tracenable; not printed in the source document; checked [chunghwa-2025, p. 30] [chunghwa-2025, p. 32]) / 1 706 690 (GHG portal) [chunghwa-2025, p. 30] [chunghwa-2025, p. 32] \| 13 \| Mix: supplier‑specific (cat 1–2), average‑data/EEIO (cat 3–5), reported data (cat 6–9) \| Categories 10–15 partially reported; upstream leased assets (cat 8) included; boundary covers consolidated group and subsidiaries \| |
 | 240827 tco2e | s3-03 | docs/research/operators-scope3-2025.md:10 | \| **Tele2** \| 2025 \| 240 827 [tele2-2025, p. 74] \| 9 \| Spend‑based (cat 1), supplier‑specific (cat 2), average‑data (cat 3–7) \| Remaining categories 8–15 assessed as not material and not reported (`not reported`); boundary aligned with GHG Protocol but materiality threshold applied \| |
-| 520.58 kgco2e per tonne | s3-11, s3-12 | no corpus line prints this value | ledger row(s) s3-11, s3-12 (value in the ledger JSON, no corpus line) |
 | 5392175 tco2e | s3-04 | no corpus line prints this value | ledger row(s) s3-04 (value in the ledger JSON, no corpus line) |
 | 579277 tco2e | s3-02 | docs/research/operators-scope3-2025.md:8 | \| **Telia** \| 2025 \| 579 277 [telia-ar-2025, p. 86] \| 12 \| Mix: supplier‑specific (cat 1–2), average‑data (cat 3–5), estimated (cat 6–7) \| Cat 8 not reported per annual report; divestment of TV & Media ops affects boundary; some categories restano vuote (`not reported`) \| |
-| 9.00687 kgco2e per tonne | s3-06, s3-07, s3-08 | no corpus line prints this value | ledger row(s) s3-06, s3-07, s3-08 (value in the ledger JSON, no corpus line) |
 
 ## Not comparable quantities
 
 | Quantity | Reason | Places |
 |---|---|---|
-| 0.03682 kgco2e per kwh [c3-01, cr-12, ef-07, vr-10] | occurs only in prose; no table occurrence to compare | corpus/04-emission-factors.md:56 (prose); corpus/07-cat3-fuel-energy-related.md:55 (prose); corpus/reference/verification.md:207 (prose) |
-| 0.5 mwh per site [cr-61] | unit found by the shared-clause rule (corpus/20-calculation-recipes.md:138); prose occurrence only, no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
-| 0.61101 kgco2e per litre [c3-03, cr-11, ef-08, vr-11] | occurs only in prose; no table occurrence to compare | corpus/04-emission-factors.md:56 (prose); corpus/07-cat3-fuel-energy-related.md:55 (prose); corpus/20-calculation-recipes.md:54 (prose); corpus/reference/verification.md:207 (prose) |
-| 1.9 mwh per site [cr-60] | unit found by the shared-clause rule (corpus/20-calculation-recipes.md:138); prose occurrence only, no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
+| 0.03682 kgco2e per kwh [c3-01, cr-12, ef-07, vr-10] | occurs only in prose; no table occurrence to compare | corpus/04-emission-factors.md:56 (prose); corpus/07-cat3-fuel-energy-related.md:55 (prose); corpus/reference/verification.md:211 (prose) |
+| 0.5 mwh per site [cr-61] | unit found by the shared-clause rule (corpus/20-calculation-recipes.md:141); prose occurrence only, no table occurrence to compare | corpus/20-calculation-recipes.md:141 (prose) |
+| 0.61101 kgco2e per litre [c3-03, cr-11, ef-08, vr-11] | occurs only in prose; no table occurrence to compare | corpus/04-emission-factors.md:56 (prose); corpus/07-cat3-fuel-energy-related.md:55 (prose); corpus/20-calculation-recipes.md:54 (prose); corpus/reference/verification.md:211 (prose) |
+| 1.9 mwh per site [cr-60] | unit found by the shared-clause rule (corpus/20-calculation-recipes.md:141); prose occurrence only, no table occurrence to compare | corpus/20-calculation-recipes.md:141 (prose) |
 | 100 tco2e [bib-02, eq-18] | the 100 tCO2e figure is a rounding precision, not a measured quantity; the summary already records eq-18/bib-02 as mismatch | corpus/reference/bibliography.md:420 (prose); corpus/reference/company-data-cards.md:28 (prose); corpus/reference/company-data-cards.md:290 (prose); corpus/reference/company-data-cards.md:294 (prose); corpus/reference/company-data-cards.md:347 (prose) |
 | 10141734 tco2e [dt-01] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:110 (prose) |
-| 102 mwh [cr-83] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
-| 11 mwh per site [cr-58] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
-| 113801 sites [cr-64] | unit found in the surrounding text (corpus/20-calculation-recipes.md:138) but still unjoined: the value is joined to no table cell and no clause gives it a plain unit (scanner limit) | - |
-| 12.5 mwh [cr-82] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
-| 1421442 mwh [cr-63] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
+| 102 mwh [cr-83] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:141 (prose) |
+| 11 mwh per site [cr-58] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:141 (prose) |
+| 113801 sites [cr-64] | unit found in the surrounding text (corpus/20-calculation-recipes.md:141) but still unjoined: the value is joined to no table cell and no clause gives it a plain unit (scanner limit) | - |
+| 12.5 mwh [cr-82] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:141 (prose) |
+| 1421442 mwh [cr-63] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:141 (prose) |
 | 1623917 tco2e [eq-15] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:294 (prose) |
 | 17830 tco2e [tef-06] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:150 (prose) |
 | 18189022 tco2e [vz-04] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:238 (prose) |
 | 1862225 tco2e [bt-02] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:184 (prose); corpus/reference/company-data-cards.md:329 (prose) |
 | 1888096 tco2e [eq-16] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:294 (prose) |
-| 2 mwh per site [cr-59] | unit found by the shared-clause rule (corpus/20-calculation-recipes.md:138); prose occurrence only, no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
+| 2 mwh per site [cr-59] | unit found by the shared-clause rule (corpus/20-calculation-recipes.md:141); prose occurrence only, no table occurrence to compare | corpus/20-calculation-recipes.md:141 (prose) |
 | 2005643 tco2e [tef-05] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:150 (prose) |
 | 2025399.85 tco2e [tim-01] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:202 (prose) |
 | 207907 tco2e [bt-05] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:184 (prose) |
@@ -429,12 +415,12 @@ Each quantity below was searched in the surrounding corpus text for its unit wor
 | 297577.28 tco2e [cx-04] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:274 (prose); corpus/reference/company-data-cards.md:276 (prose) |
 | 30161 tco2e [eq-13] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:294 (prose) |
 | 3345937 tco2e [bt-09] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:186 (prose) |
-| 3426268 mwh [cr-69] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
+| 3426268 mwh [cr-69] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:141 (prose) |
 | 35060 tco2e [tef-04] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:150 (prose) |
-| 37590 towers [cr-67] | unit found in the surrounding text (corpus/20-calculation-recipes.md:138) but still unjoined: the value is joined to no table cell and no clause gives it a plain unit (scanner limit) | - |
-| 3833903 mwh [cr-66] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
+| 37590 towers [cr-67] | unit found in the surrounding text (corpus/20-calculation-recipes.md:141) but still unjoined: the value is joined to no table cell and no clause gives it a plain unit (scanner limit) | - |
+| 3833903 mwh [cr-66] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:141 (prose) |
 | 414708.87 tco2e [cx-03] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:274 (prose) |
-| 53.1 mwh per site [cr-62] | unit found by the shared-clause rule (corpus/20-calculation-recipes.md:138); prose occurrence only, no table occurrence to compare | corpus/20-calculation-recipes.md:138 (prose) |
+| 53.1 mwh per site [cr-62] | unit found by the shared-clause rule (corpus/20-calculation-recipes.md:141); prose occurrence only, no table occurrence to compare | corpus/20-calculation-recipes.md:141 (prose) |
 | 59111 tco2e [bt-01] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:182 (prose) |
 | 654765 tco2e [bt-08] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:186 (prose) |
 | 7831938 tco2e [att-04] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:224 (prose) |
