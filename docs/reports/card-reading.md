@@ -1,8 +1,8 @@
 # Card reading, 2026-12-11
 
 Date: 2026-12-11. Question: decision 11 left 55 cards whose figures nobody had
-read. Thirty of them are read here, in the order [card-figure-inventory.md]
-(card-figure-inventory.md) lists them: three batches of ten. Each figure row gives
+read. Forty of them are read here, in the order [card-figure-inventory.md]
+(card-figure-inventory.md) lists them: four batches of ten. Each figure row gives
 the value as the document prints it, the page it prints on (printed page and PDF
 page), the page or place the card names, and whether the card's value matches. No
 card, ledger row or site page changed.
@@ -11,28 +11,33 @@ card, ledger row or site page changed.
 
 | Figures | Count |
 |---|---:|
-| Cards read | 30 |
-| Figures registered in total | 132 |
-| Card value matches the page | 68 |
+| Cards read | 40 |
+| Figures registered in total | 159 |
+| Card value matches the page | 85 |
 | Card value differs from the page | 1 |
-| No card value to compare (the card names no figure) | 59 |
+| No card value to compare (the card names no figure) | 68 |
 | Image-only table (page opened, no text) | 1 |
-| Card and page differ in something other than the figure | 3 |
-| Page placings that differ from what the card says | 3 (6 figure rows) |
-| Documents that could not be opened | 0 |
+| Card and page differ in something other than the figure | 4 |
+| Page placings that differ from what the card says | 4 (9 figure rows) |
+| Documents that could not be opened | 1 |
 
 **Can the figures the cards name be checked against the text layer?**
 
 | State | Cards |
 |---|---:|
-| `readable` | 10 |
-| `no figure named` | 19 |
+| `readable` | 13 |
+| `no figure named` | 25 |
 | `image-only` | 1 |
+| `not opened` | 1 |
 
-Twenty-nine of the thirty cards rest on a read page; `ghgp-corp-2004` rests
-partly, because its counted tables are images. No card rests on nothing.
+Thirty-six of the forty cards rest on a read page. Three rest partly: `ghgp-corp-2004`,
+because its counted tables are images; `malmodin-lunden-ict-em-2018` and
+`ghgp-s3-p1-2026`, because their cards name tables or values and no page. One rests
+on nothing: `esrs-2023-2772`, whose document could not be opened. That fourth state,
+`not opened`, is not one of the three the report used for the first thirty cards; it
+is forced by that document, and nothing else uses it.
 
-## The thirty cards
+## The forty cards
 
 Batch 1: `telefonica-ar-2024`, `sba-sustainability-report-2025`, `adem-arcep`,
 `itu-l1470-2020`, `vantage-towers-sustainability-report-fy25`, `att-2025`,
@@ -50,11 +55,29 @@ Batch 3, cards twenty-one to thirty: `unctad-der-2024`,
 `tpt-disclosure-framework-2023`, `american-tower-sustainability-report-2025`,
 `gsmai-true-north-2024`, `itu-l1390`.
 
+Batch 4, cards thirty-one to forty: `itu-sup64`, `sbti-cnzs-2026`,
+`orange-climate-transition-plan-2025`, `sbti-cnzs-v2-2026`,
+`malmodin-lunden-ict-em-2018`, `connect-europe-2026`, `sbti-ict-2020`,
+`esrs-2023-2772`, `ghgp-s3-p1-2026`, `itu-e-2025`. Fifteen cards remain.
+
 ## Method
 
-Each card names one file and its SHA-256. The thirteen downloads made for this report
-(2026-12-11) all answered HTTP 200 (the request succeeded) and matched the checksum
-the card declares. The files of batch 3:
+Each card names one file and its SHA-256. The thirteen downloads made for the first
+three batches (2026-12-11) all answered HTTP 200 (the request succeeded) and matched
+the checksum the card declares. The files of batch 4:
+
+| Card | HTTP | Bytes | SHA-256 against the card |
+|---|---:|---:|---|
+| `itu-sup64` | 200 | 1,168,410 | matches `431e6ca1…524c8` |
+| `sbti-cnzs-v2-2026` | 200 | 2,492,489 | matches `3f61766a…0a1d` |
+| `connect-europe-2026` | 200 | 619,747 | matches `7c7f95ae…0c855` |
+| `sbti-ict-2020` | 200 | 2,808,840 | matches `ac4b76e9…10a44` |
+| `ghgp-s3-p1-2026` | 200 | 1,386,169 | matches `d3360067…146b9` |
+| `esrs-2023-2772` | 200, 400, 202 | 662,651 | does **not** match: see Documents not opened |
+
+`sbti-cnzs-2026`, `orange-climate-transition-plan-2025`, `malmodin-lunden-ict-em-2018`
+and `itu-e-2025` needed no fetch in batch 4: each held file matched its card's hash
+before it was read, so no fetch was repeated. The files of batch 3:
 
 | Card | HTTP | Bytes | SHA-256 against the card |
 |---|---:|---:|---|
@@ -212,10 +235,37 @@ page, table or chapter the card names for it, or `-` when it names none. `State`
 | `itu-l1390` | Table III.1, lens antenna: -94.33 dBm average RSRP, 11.75 average SINR, 99.25% LTE coverage ratio | p. 17 / 23 | - | - | `no card value` | same table |
 | `itu-l1390` | clause 8 'Energy saving technologies for 5G RAN' heads the page printed 6 | p. 6 / 12 | p. 6 | - | `no card value` | the placing the card names for clause 8 is the page that prints it |
 | `itu-l1390` | clause 9 'AI-based energy saving for 5G RAN' heads the page printed 8 | p. 8 / 14 | p. 9 | - | `no card value` | the card says clause 9 runs 'from p. 9'; the heading prints on printed p. 8 |
+| `itu-sup64` | Table 8-3, operational boundaries in a passive shared base station site (operational control): electricity for supporting equipment is MOP Scope 2 and POP Scope 2; purchased goods and services is Scope 3 Category 1 for both | 11 / 17 | - | - | `no card value` | the card names no table and no page; Table 8-3 prints on printed p. 11 |
+| `sbti-cnzs-2026` | cross-sector near-term ambition: linear reduction of 4.2% per year for scope 1 and scope 2, 2.5% per year for scope 3 | 18 / 18 | - | - | `no card value` | the card names the rates and no value; they print on p. 18 and again in Annex B, p. 57 |
+| `orange-climate-transition-plan-2025` | -90% across scopes 1, 2 and 3 by 2040 against 2020 | 6 / 6 | p. 6 | 90% reduction across scopes 1, 2 and 3 by 2040 against 2020 | `match` |  |
+| `orange-climate-transition-plan-2025` | the residual 10% of emissions sequestered by 2040 | 6 / 6 | p. 6 | sequestration of the residual 10% | `match` |  |
+| `orange-climate-transition-plan-2025` | -30% for scopes 1 and 2 by 2025 against 2015 | 6 / 6 | p. 6 | -30% by 2025 on a 2015 base | `match` |  |
+| `orange-climate-transition-plan-2025` | -14% for scope 3 by 2025 against 2018 | 6 / 6 | p. 6 | -14% by 2025 on a 2018 base | `match` |  |
+| `orange-climate-transition-plan-2025` | -45% across all three scopes by 2030 against 2020 | 6 / 6 | - | - | `no card value` | the card does not name the 2030 interim target of -45% |
+| `orange-climate-transition-plan-2025` | 6.5 Mt GHG in 2020 | 14 / 14 | p. 15 | 6.5 Mt in 2020 | `match` | the card places the declared values on p. 15; the page that prints them is p. 14 |
+| `orange-climate-transition-plan-2025` | around 5.4 Mt GHG in 2024, almost 18% below 2020 | 14 / 14 | p. 15 | about 5.4 Mt in 2024, a reduction of almost 18% | `match` | the card places the declared values on p. 15; the page that prints them is p. 14 |
+| `orange-climate-transition-plan-2025` | around 33% reduction between 2020 and 2030 from the identified levers | 14 / 14 | p. 15 | about 33% by 2030 against 2020 | `match` | the card places the declared values on p. 15; the page that prints them is p. 14 |
+| `sbti-cnzs-v2-2026` | A.4: transition companies to net-zero scope 1 emissions by 2050 or sooner | 7 / 13 | - | - | `no card value` | the card names no page; section A.4 prints on printed p. 7 |
+| `malmodin-lunden-ict-em-2018` | Table 6, ICT sector: 730 Mt CO2e, 1.4% of global emissions | 28 / 28 | Table 6 | 730 MtCO2e, 1.4% of global greenhouse gas emissions | `match` |  |
+| `malmodin-lunden-ict-em-2018` | Table 6, ICT sector: 805 TWh, 3.6% of global electricity | 28 / 28 | Table 6 | 805 TWh, 3.6% of global electricity | `match` |  |
+| `malmodin-lunden-ict-em-2018` | Table 6, user devices: 395 Mt CO2e and 340 TWh | 28 / 28 | Table 6 | user devices 395 Mt and 340 TWh | `match` |  |
+| `malmodin-lunden-ict-em-2018` | Table 6, ICT networks: 180 Mt CO2e and 220 TWh | 28 / 28 | Table 6 | networks 180 Mt and 220 TWh | `match` |  |
+| `malmodin-lunden-ict-em-2018` | Table 6, data centres and enterprise networks: 160 Mt CO2e and 245 TWh | 28 / 28 | Table 6 | data centres and enterprise networks 160 Mt and 245 TWh | `match` |  |
+| `malmodin-lunden-ict-em-2018` | Table 6, E&M sector: 640 Mt CO2e, 1.2% of global emissions | 28 / 28 | Table 6 | E&M adds 640 Mt (1.2%) | `match` |  |
+| `malmodin-lunden-ict-em-2018` | Table 6, E&M sector: 585 TWh, 2.8% of global electricity | 28 / 28 | Table 6 | E&M adds 585 TWh | `match` |  |
+| `malmodin-lunden-ict-em-2018` | Table 7, ICT total carbon footprint: 620 Mt in 2007, 720 Mt in 2010, 730 Mt in 2015 | 28 / 28 | Table 7 | 620 Mt for 2007, 720 Mt for 2010 and 730 Mt for 2015 | `match` |  |
+| `malmodin-lunden-ict-em-2018` | Table 7, carbon footprint per ICT subscription: 134 in 2007, 107 in 2010, 81 in 2015 kgCO2e | 28 / 28 | Table 7 | intensity falling from 134 to 81 kgCO2e per subscription | `match` |  |
+| `connect-europe-2026` | up to EUR 148 billion for the Gigabit and 5G decade targets, if fixed and mobile networks are deployed independently | 5 / 6 | - | - | `no card value` | the card names no figure and no page |
+| `connect-europe-2026` | a further EUR 26-79 billion for full coverage of transport paths | 5 / 6 | - | - | `no card value` |  |
+| `connect-europe-2026` | total public and private investment needs of over EUR 200 billion for connectivity alone | 5 / 6 | - | - | `no card value` |  |
+| `sbti-ict-2020` | C.2 fixed networks trajectory: 0.764 in 2023 and 0.359 in 2030 on a 2018 base | 20 / 20 | - | - | `no card value` | the card names the separate mobile, fixed and data-centre trajectories and no value |
+| `esrs-2023-2772` | ESRS E1-6 paragraph 44, and the start of disclosure requirement E1-6 | 80 / 80 | p. 80 | E1-6 paragraph 44 sits on PDF page 80 and E1-6 starts on page 72 | `note` | not checked: the document could not be opened on 2026-12-11 (see Documents not opened) |
+| `ghgp-s3-p1-2026` | at least 95% of total required scope 3 emissions reported, with a 5% exclusion threshold (Revision B1) | 7 / 7 | - | a 95% minimum coverage threshold, with de minimis exclusions inside the 5% cap | `match` | the card states the rule and names no page |
+| `itu-e-2025` | Table 14, Zambia e-waste management costs: USD 504,480 in 2026, USD 1,160,065 in 2029 | 64 / 64 | - | - | `no card value` | the card names no figure and no page |
 
 ## Page placings that differ
 
-3 placings differ from what the card says. Each is counted once,
+4 placings differ from what the card says. Each is counted once,
 however many figures it carries. All are registered and none is corrected.
 
 | Card | Card says | Page prints | Figures carried |
@@ -223,12 +273,15 @@ however many figures it carries. All are registered and none is corrected.
 | `att-2025` | website KPI table | p. 13 | 4 |
 | `telefonica-climate-action-plan-2026` | p. 11 | p. 10 | 1 |
 | `itu-l1390` | p. 9 | p. 8 | 1 |
+| `orange-climate-transition-plan-2025` | p. 15 | p. 14 | 3 |
 
 The first entry is the AT&T card: it sends the 2023-2025 values to the Corporate
 Responsibility KPIs table on the publisher's website, while the PDF prints the 2025
 bars in the chart on p. 13. The second is Telefonica's location-based 575,478 tCO2e,
 printed on p. 10 and placed on p. 11. The third is ITU L.1390 clause 9, which the
-card dates from p. 9 and which heads the page printed 8.
+card dates from p. 9 and which heads the page printed 8. The fourth is Orange: the
+card places the declared 2020-2024 values on p. 15, and p. 14 prints them, under
+2.3 The 2030 carbon emissions trajectory.
 
 ## Cards
 
@@ -268,6 +321,16 @@ the text layer, and whether the card now rests on a read page.
 | `gsmai-true-north-2024` | 3 | 0 | 0 | 3 | 0 | `no figure named` | yes, 3 figures read; the card names no figure |
 | `itu-l1390` | 4 | 0 | 0 | 4 | 0 | `readable` | yes, 4 rows read; 1 placing differs |
 
+| `itu-sup64` | 1 | 0 | 0 | 1 | 0 | `no figure named` | yes, Table 8-3 read; the card names no value |
+| `sbti-cnzs-2026` | 1 | 0 | 0 | 1 | 0 | `no figure named` | yes, p. 18 read; the card names no value |
+| `orange-climate-transition-plan-2025` | 8 | 7 | 0 | 1 | 0 | `readable` | yes, 8 figures read; 1 placing differs |
+| `sbti-cnzs-v2-2026` | 1 | 0 | 0 | 1 | 0 | `no figure named` | yes, p. 7 read; the card names no page |
+| `malmodin-lunden-ict-em-2018` | 9 | 9 | 0 | 0 | 0 | `readable` | yes, 9 figures read; the card names the tables and no page |
+| `connect-europe-2026` | 3 | 0 | 0 | 3 | 0 | `no figure named` | yes, p. 5 read; the card names no figure |
+| `sbti-ict-2020` | 1 | 0 | 0 | 1 | 0 | `no figure named` | yes, p. 20 read; the card names no value |
+| `esrs-2023-2772` | 1 | 0 | 0 | 0 | 0 | `not opened` | no, the document could not be opened |
+| `ghgp-s3-p1-2026` | 1 | 1 | 0 | 0 | 0 | `readable` | yes, 1 figure read; the card names no page |
+| `itu-e-2025` | 1 | 0 | 0 | 1 | 0 | `no figure named` | yes, p. 64 read; the card names no figure |
 ## The one difference
 
 `sba-sustainability-report-2025` says the portfolio electricity of 54.5 thousand MWh
@@ -286,11 +349,21 @@ the page's own rounding note. All three are rows with `note`.
 
 `ghgp-corp-2004`, p. 30 (PDF 30): the worked example is a picture, so no figure is
 confirmed from it. No optical character recognition (a machine reading of the picture)
-was run. No other page in the thirty cards needed that treatment.
+was run. No other page in the forty cards needed that treatment.
 
 ## Documents not opened
 
-None. Every download answered HTTP 200 and matched the SHA-256 the card declares.
+One: `esrs-2023-2772`. The card declares 6,104,209 bytes and SHA-256
+`6ec2d176…b37d6`, served by the Publications Office under CELEX 32023R2772. On
+2026-12-11 that address answered HTTP 200 with a 662,651-byte HTML page
+(SHA-256 `0e68ab4b…1e0610`), not a PDF; the same endpoint with an
+`Accept: application/pdf` header answered HTTP 400, its `32023R2772.ENG.pdf`
+variant answered HTTP 404, and the EUR-Lex PDF endpoint
+(`legal-content/EN/TXT/PDF/?uri=CELEX:32023R2772`, the card's `url` field)
+answered HTTP 202 with an empty body on four attempts. No held copy was found: no
+file of that size or hash exists in `.verify`. The card is unchanged and its pages
+(p. 80 for E1-6 paragraph 44, p. 72 for the start of E1-6) are not confirmed.
+The figure rows of the first thirty cards are unaffected.
 
 ## Not read
 
@@ -298,11 +371,13 @@ None. Every download answered HTTP 200 and matched the SHA-256 the card declares
   machine reading of the image.
 - The Corporate Responsibility KPIs page on the AT&T website, which the `att-2025`
   card names beside the PDF.
-- The remaining 25 cards of the 55.
+- The ESRS E1-6 pages of `esrs-2023-2772` (p. 72 and p. 80), until the publisher
+  serves the file its card declares.
+- The remaining fifteen cards of the 55.
 
 ## Decision
 
 The owner decides: whether to keep the SBA card's 1.2 MWh per tower or to cite the
-published 0.8 beside it; whether the three note rows and the three placings need a card
+published 0.8 beside it; whether the four note rows and the four placings need a card
 change; whether the `ghgp-corp-2004` image table should be read by machine, and by
-which tool; and whether the next batch is the 25 cards that remain.
+which tool; and whether the next batch is the fifteen cards that remain.

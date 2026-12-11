@@ -1319,6 +1319,276 @@
    "card_says": "-",
    "state": "no card value",
    "note": "the card says clause 9 runs 'from p. 9'; the heading prints on printed p. 8"
+  },
+  {
+   "card": "itu-sup64",
+   "figure": "Table 8-3, operational boundaries in a passive shared base station site (operational control): electricity for supporting equipment is MOP Scope 2 and POP Scope 2; purchased goods and services is Scope 3 Category 1 for both",
+   "page_printed": "11",
+   "page_pdf": "17",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the card names no table and no page; Table 8-3 prints on printed p. 11"
+  },
+  {
+   "card": "sbti-cnzs-2026",
+   "figure": "cross-sector near-term ambition: linear reduction of 4.2% per year for scope 1 and scope 2, 2.5% per year for scope 3",
+   "page_printed": "18",
+   "page_pdf": "18",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the card names the rates and no value; they print on p. 18 and again in Annex B, p. 57"
+  },
+  {
+   "card": "orange-climate-transition-plan-2025",
+   "figure": "-90% across scopes 1, 2 and 3 by 2040 against 2020",
+   "page_printed": "6",
+   "page_pdf": "6",
+   "card_page": "p. 6",
+   "card_says": "90% reduction across scopes 1, 2 and 3 by 2040 against 2020",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "orange-climate-transition-plan-2025",
+   "figure": "the residual 10% of emissions sequestered by 2040",
+   "page_printed": "6",
+   "page_pdf": "6",
+   "card_page": "p. 6",
+   "card_says": "sequestration of the residual 10%",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "orange-climate-transition-plan-2025",
+   "figure": "-30% for scopes 1 and 2 by 2025 against 2015",
+   "page_printed": "6",
+   "page_pdf": "6",
+   "card_page": "p. 6",
+   "card_says": "-30% by 2025 on a 2015 base",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "orange-climate-transition-plan-2025",
+   "figure": "-14% for scope 3 by 2025 against 2018",
+   "page_printed": "6",
+   "page_pdf": "6",
+   "card_page": "p. 6",
+   "card_says": "-14% by 2025 on a 2018 base",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "orange-climate-transition-plan-2025",
+   "figure": "-45% across all three scopes by 2030 against 2020",
+   "page_printed": "6",
+   "page_pdf": "6",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the card does not name the 2030 interim target of -45%"
+  },
+  {
+   "card": "orange-climate-transition-plan-2025",
+   "figure": "6.5 Mt GHG in 2020",
+   "page_printed": "14",
+   "page_pdf": "14",
+   "card_page": "p. 15",
+   "card_says": "6.5 Mt in 2020",
+   "state": "match",
+   "note": "the card places the declared values on p. 15; the page that prints them is p. 14"
+  },
+  {
+   "card": "orange-climate-transition-plan-2025",
+   "figure": "around 5.4 Mt GHG in 2024, almost 18% below 2020",
+   "page_printed": "14",
+   "page_pdf": "14",
+   "card_page": "p. 15",
+   "card_says": "about 5.4 Mt in 2024, a reduction of almost 18%",
+   "state": "match",
+   "note": "the card places the declared values on p. 15; the page that prints them is p. 14"
+  },
+  {
+   "card": "orange-climate-transition-plan-2025",
+   "figure": "around 33% reduction between 2020 and 2030 from the identified levers",
+   "page_printed": "14",
+   "page_pdf": "14",
+   "card_page": "p. 15",
+   "card_says": "about 33% by 2030 against 2020",
+   "state": "match",
+   "note": "the card places the declared values on p. 15; the page that prints them is p. 14"
+  },
+  {
+   "card": "sbti-cnzs-v2-2026",
+   "figure": "A.4: transition companies to net-zero scope 1 emissions by 2050 or sooner",
+   "page_printed": "7",
+   "page_pdf": "13",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the card names no page; section A.4 prints on printed p. 7"
+  },
+  {
+   "card": "malmodin-lunden-ict-em-2018",
+   "figure": "Table 6, ICT sector: 730 Mt CO2e, 1.4% of global emissions",
+   "page_printed": "28",
+   "page_pdf": "28",
+   "card_page": "Table 6",
+   "card_says": "730 MtCO2e, 1.4% of global greenhouse gas emissions",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "malmodin-lunden-ict-em-2018",
+   "figure": "Table 6, ICT sector: 805 TWh, 3.6% of global electricity",
+   "page_printed": "28",
+   "page_pdf": "28",
+   "card_page": "Table 6",
+   "card_says": "805 TWh, 3.6% of global electricity",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "malmodin-lunden-ict-em-2018",
+   "figure": "Table 6, user devices: 395 Mt CO2e and 340 TWh",
+   "page_printed": "28",
+   "page_pdf": "28",
+   "card_page": "Table 6",
+   "card_says": "user devices 395 Mt and 340 TWh",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "malmodin-lunden-ict-em-2018",
+   "figure": "Table 6, ICT networks: 180 Mt CO2e and 220 TWh",
+   "page_printed": "28",
+   "page_pdf": "28",
+   "card_page": "Table 6",
+   "card_says": "networks 180 Mt and 220 TWh",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "malmodin-lunden-ict-em-2018",
+   "figure": "Table 6, data centres and enterprise networks: 160 Mt CO2e and 245 TWh",
+   "page_printed": "28",
+   "page_pdf": "28",
+   "card_page": "Table 6",
+   "card_says": "data centres and enterprise networks 160 Mt and 245 TWh",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "malmodin-lunden-ict-em-2018",
+   "figure": "Table 6, E&M sector: 640 Mt CO2e, 1.2% of global emissions",
+   "page_printed": "28",
+   "page_pdf": "28",
+   "card_page": "Table 6",
+   "card_says": "E&M adds 640 Mt (1.2%)",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "malmodin-lunden-ict-em-2018",
+   "figure": "Table 6, E&M sector: 585 TWh, 2.8% of global electricity",
+   "page_printed": "28",
+   "page_pdf": "28",
+   "card_page": "Table 6",
+   "card_says": "E&M adds 585 TWh",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "malmodin-lunden-ict-em-2018",
+   "figure": "Table 7, ICT total carbon footprint: 620 Mt in 2007, 720 Mt in 2010, 730 Mt in 2015",
+   "page_printed": "28",
+   "page_pdf": "28",
+   "card_page": "Table 7",
+   "card_says": "620 Mt for 2007, 720 Mt for 2010 and 730 Mt for 2015",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "malmodin-lunden-ict-em-2018",
+   "figure": "Table 7, carbon footprint per ICT subscription: 134 in 2007, 107 in 2010, 81 in 2015 kgCO2e",
+   "page_printed": "28",
+   "page_pdf": "28",
+   "card_page": "Table 7",
+   "card_says": "intensity falling from 134 to 81 kgCO2e per subscription",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "connect-europe-2026",
+   "figure": "up to EUR 148 billion for the Gigabit and 5G decade targets, if fixed and mobile networks are deployed independently",
+   "page_printed": "5",
+   "page_pdf": "6",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the card names no figure and no page"
+  },
+  {
+   "card": "connect-europe-2026",
+   "figure": "a further EUR 26-79 billion for full coverage of transport paths",
+   "page_printed": "5",
+   "page_pdf": "6",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": ""
+  },
+  {
+   "card": "connect-europe-2026",
+   "figure": "total public and private investment needs of over EUR 200 billion for connectivity alone",
+   "page_printed": "5",
+   "page_pdf": "6",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": ""
+  },
+  {
+   "card": "sbti-ict-2020",
+   "figure": "C.2 fixed networks trajectory: 0.764 in 2023 and 0.359 in 2030 on a 2018 base",
+   "page_printed": "20",
+   "page_pdf": "20",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the card names the separate mobile, fixed and data-centre trajectories and no value"
+  },
+  {
+   "card": "esrs-2023-2772",
+   "figure": "ESRS E1-6 paragraph 44, and the start of disclosure requirement E1-6",
+   "page_printed": "80",
+   "page_pdf": "80",
+   "card_page": "p. 80",
+   "card_says": "E1-6 paragraph 44 sits on PDF page 80 and E1-6 starts on page 72",
+   "state": "note",
+   "note": "not checked: the document could not be opened on 2026-12-11 (see Documents not opened)"
+  },
+  {
+   "card": "ghgp-s3-p1-2026",
+   "figure": "at least 95% of total required scope 3 emissions reported, with a 5% exclusion threshold (Revision B1)",
+   "page_printed": "7",
+   "page_pdf": "7",
+   "card_page": "-",
+   "card_says": "a 95% minimum coverage threshold, with de minimis exclusions inside the 5% cap",
+   "state": "match",
+   "note": "the card states the rule and names no page"
+  },
+  {
+   "card": "itu-e-2025",
+   "figure": "Table 14, Zambia e-waste management costs: USD 504,480 in 2026, USD 1,160,065 in 2029",
+   "page_printed": "64",
+   "page_pdf": "64",
+   "card_page": "-",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the card names no figure and no page"
   }
  ],
  "cards": {
@@ -1330,7 +1600,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "no figure named",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "sba-sustainability-report-2025": {
    "figures_read": 19,
@@ -1340,7 +1611,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "readable",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "adem-arcep": {
    "figures_read": 3,
@@ -1350,7 +1622,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "no figure named",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "itu-l1470-2020": {
    "figures_read": 3,
@@ -1360,7 +1633,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "no figure named",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "vantage-towers-sustainability-report-fy25": {
    "figures_read": 17,
@@ -1370,7 +1644,8 @@
    "image_only": 0,
    "note": 1,
    "checkable": "readable",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "att-2025": {
    "figures_read": 5,
@@ -1380,7 +1655,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "readable",
-   "placings": 4
+   "placings": 4,
+   "rests": "page"
   },
   "ghgp-corp-2004": {
    "figures_read": 1,
@@ -1390,7 +1666,8 @@
    "image_only": 1,
    "note": 0,
    "checkable": "image-only",
-   "placings": 0
+   "placings": 0,
+   "rests": "partly"
   },
   "ghgp-scope3-standard-2011": {
    "figures_read": 2,
@@ -1400,7 +1677,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "no figure named",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "itu-l1480": {
    "figures_read": 2,
@@ -1410,7 +1688,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "no figure named",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "ghgp-product-standard-2011": {
    "figures_read": 2,
@@ -1420,7 +1699,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "no figure named",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "ghgp-scope2-guidance-2015": {
    "figures_read": 2,
@@ -1430,7 +1710,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "no figure named",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "gsma-mnz-2024": {
    "figures_read": 6,
@@ -1440,7 +1721,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "no figure named",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "pcaf-2025": {
    "figures_read": 2,
@@ -1450,7 +1732,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "no figure named",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "itu-l1450": {
    "figures_read": 4,
@@ -1460,7 +1743,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "no figure named",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "itu-l1450-2025": {
    "figures_read": 1,
@@ -1470,7 +1754,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "no figure named",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "telefonica-climate-action-plan-2026": {
    "figures_read": 8,
@@ -1480,7 +1765,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "readable",
-   "placings": 1
+   "placings": 1,
+   "rests": "page"
   },
   "itu-l1410": {
    "figures_read": 3,
@@ -1490,7 +1776,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "no figure named",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "gsma-esg-metrics-2024": {
    "figures_read": 1,
@@ -1500,7 +1787,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "no figure named",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "ghgp-ict-sector-guidance-2017": {
    "figures_read": 2,
@@ -1510,7 +1798,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "no figure named",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "lunden-european-telecom-operators-2022": {
    "figures_read": 8,
@@ -1520,7 +1809,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "readable",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "unctad-der-2024": {
    "figures_read": 3,
@@ -1530,7 +1820,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "no figure named",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "ghgp-scope3-calculation-guidance-2013": {
    "figures_read": 2,
@@ -1540,7 +1831,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "no figure named",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "cellnex-climate-transition-plan-2026": {
    "figures_read": 5,
@@ -1550,7 +1842,8 @@
    "image_only": 0,
    "note": 2,
    "checkable": "readable",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "ghgp-faq": {
    "figures_read": 0,
@@ -1560,7 +1853,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "no figure named",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "tim-brasil-cdp-climate-response-2026": {
    "figures_read": 3,
@@ -1570,7 +1864,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "readable",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "dt-cr-2025": {
    "figures_read": 2,
@@ -1580,7 +1875,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "readable",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "tpt-disclosure-framework-2023": {
    "figures_read": 1,
@@ -1590,7 +1886,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "no figure named",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "american-tower-sustainability-report-2025": {
    "figures_read": 11,
@@ -1600,7 +1897,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "readable",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "gsmai-true-north-2024": {
    "figures_read": 3,
@@ -1610,7 +1908,8 @@
    "image_only": 0,
    "note": 0,
    "checkable": "no figure named",
-   "placings": 0
+   "placings": 0,
+   "rests": "page"
   },
   "itu-l1390": {
    "figures_read": 4,
@@ -1620,21 +1919,147 @@
    "image_only": 0,
    "note": 0,
    "checkable": "readable",
-   "placings": 1
+   "placings": 1,
+   "rests": "page"
+  },
+  "itu-sup64": {
+   "figures_read": 1,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 1,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, Table 8-3 read; the card names no value"
+  },
+  "sbti-cnzs-2026": {
+   "figures_read": 1,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 1,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, p. 18 read; the card names no value"
+  },
+  "orange-climate-transition-plan-2025": {
+   "figures_read": 8,
+   "match": 7,
+   "differ": 0,
+   "no_card_value": 1,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "readable",
+   "placings": 1,
+   "rests": "page",
+   "rests_note": "yes, 8 figures read; 1 placing differs"
+  },
+  "sbti-cnzs-v2-2026": {
+   "figures_read": 1,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 1,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, p. 7 read; the card names no page"
+  },
+  "malmodin-lunden-ict-em-2018": {
+   "figures_read": 9,
+   "match": 9,
+   "differ": 0,
+   "no_card_value": 0,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "readable",
+   "placings": 0,
+   "rests": "partly",
+   "rests_note": "yes, 9 figures read; the card names the tables and no page"
+  },
+  "connect-europe-2026": {
+   "figures_read": 3,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 3,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, p. 5 read; the card names no figure"
+  },
+  "sbti-ict-2020": {
+   "figures_read": 1,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 1,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, p. 20 read; the card names no value"
+  },
+  "esrs-2023-2772": {
+   "figures_read": 1,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 0,
+   "image_only": 0,
+   "note": 1,
+   "checkable": "not opened",
+   "placings": 0,
+   "rests": "nothing",
+   "rests_note": "no, the document could not be opened"
+  },
+  "ghgp-s3-p1-2026": {
+   "figures_read": 1,
+   "match": 1,
+   "differ": 0,
+   "no_card_value": 0,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "readable",
+   "placings": 0,
+   "rests": "partly",
+   "rests_note": "yes, 1 figure read; the card names no page"
+  },
+  "itu-e-2025": {
+   "figures_read": 1,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 1,
+   "image_only": 0,
+   "note": 0,
+   "checkable": "no figure named",
+   "placings": 0,
+   "rests": "page",
+   "rests_note": "yes, p. 64 read; the card names no figure"
   }
  },
  "totals": {
-  "cards": 30,
-  "figures": 132,
-  "match": 68,
+  "cards": 40,
+  "figures": 159,
+  "match": 85,
   "differ": 1,
-  "no_card_value": 59,
+  "no_card_value": 68,
   "image_only": 1,
-  "note": 3,
-  "placings": 6,
-  "readable": 10,
-  "no_figure_named": 19,
-  "image_only_cards": 1
+  "note": 4,
+  "placings": 4,
+  "readable": 13,
+  "no_figure_named": 25,
+  "image_only_cards": 1,
+  "not_opened": 1,
+  "rests_page": 36,
+  "rests_partly": 3,
+  "rests_nothing": 1,
+  "placing_rows": 9
  },
  "batch": {
   "1": [
@@ -1660,6 +2085,18 @@
    "gsma-esg-metrics-2024",
    "ghgp-ict-sector-guidance-2017",
    "lunden-european-telecom-operators-2022"
+  ],
+  "4": [
+   "itu-sup64",
+   "sbti-cnzs-2026",
+   "orange-climate-transition-plan-2025",
+   "sbti-cnzs-v2-2026",
+   "malmodin-lunden-ict-em-2018",
+   "connect-europe-2026",
+   "sbti-ict-2020",
+   "esrs-2023-2772",
+   "ghgp-s3-p1-2026",
+   "itu-e-2025"
   ]
  },
  "order": [
@@ -1692,7 +2129,17 @@
   "tpt-disclosure-framework-2023",
   "american-tower-sustainability-report-2025",
   "gsmai-true-north-2024",
-  "itu-l1390"
+  "itu-l1390",
+  "itu-sup64",
+  "sbti-cnzs-2026",
+  "orange-climate-transition-plan-2025",
+  "sbti-cnzs-v2-2026",
+  "malmodin-lunden-ict-em-2018",
+  "connect-europe-2026",
+  "sbti-ict-2020",
+  "esrs-2023-2772",
+  "ghgp-s3-p1-2026",
+  "itu-e-2025"
  ],
  "placeings": [
   {
@@ -1736,6 +2183,27 @@
    "page_prints": "8",
    "pdf": "14",
    "figure": "clause 9 'AI-based energy saving for 5G RAN' heads the page printed 8"
+  },
+  {
+   "card": "orange-climate-transition-plan-2025",
+   "card_says": "p. 15",
+   "page_prints": "14",
+   "pdf": "14",
+   "figure": "6.5 Mt GHG in 2020"
+  },
+  {
+   "card": "orange-climate-transition-plan-2025",
+   "card_says": "p. 15",
+   "page_prints": "14",
+   "pdf": "14",
+   "figure": "around 5.4 Mt GHG in 2024, almost 18% below 2020"
+  },
+  {
+   "card": "orange-climate-transition-plan-2025",
+   "card_says": "p. 15",
+   "page_prints": "14",
+   "pdf": "14",
+   "figure": "around 33% reduction between 2020 and 2030 from the identified levers"
   }
  ]
 }
