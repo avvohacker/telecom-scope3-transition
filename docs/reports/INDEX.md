@@ -57,7 +57,15 @@ changes no value says so.
    formula, not in a row of its own"; `numbers-renewables.html` 1 MWh,
    "The 1 MWh in the instruments table is a definition of a certificate,
    not a measurement." The nearest register row is more than 25% away in
-   every case, or absent. Discussion: [site-numbers.md](site-numbers.md).
+   every case, or absent. Ruled 2026-12-11: two are structural and need no
+   source — a formula value (30% in `numbers-in11.html`) and a definition
+   (1 MWh in `numbers-renewables.html`) — and the census now counts them as
+   declared structural. Two of the four claims about the world now name their
+   document and page in the site's normal form and are registered for their
+   page (37%, GSMA-MNZ-2026, printed p. 33; 29.5 MtCO2e, ADEME-ARCEP, p. 4).
+   One sentence left the site for want of a source (the RAN 80% claim in
+   `glossary.html`); the 0.17 figure was already gone, and the note that
+   remains makes no claim about the world. Discussion: [site-numbers.md](site-numbers.md).
 6. **The `exact-token` rule counts two range bounds as quantities.** The
    audit in [orphan-rules-audit.md](orphan-rules-audit.md) re-read 10 of the
    43 rows moved by `header-unit` and `exact-token`. Nine are right; one is

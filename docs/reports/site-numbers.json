@@ -4,8 +4,9 @@
   "pages": 35,
   "numbers": 1747,
   "excluded": 4367,
-  "register": 759,
-  "text": 821,
+  "register": 761,
+  "text": 819,
+  "declared_structural": 0,
   "shapes": 167,
   "orphans": 0
  },
@@ -657,6 +658,15 @@
    "sentence": "Three routes tried (official PDF, archived copy, catalogue); none prints nearest 100 tCO2e, so the row stays not verifiable.",
    "block": "Not verifiable — 100 tCO2e: page 3 was read: it says only that due to rounding some totals and breakouts may differ, and prints no figure for the rounding precision, so the nearest 100 tCO2e recorded in the corpus is not settled by this page. Second pass 2026-12-10: the official 2025 Sustainability Report (card equinix-report-2025) was read in full (70 pages) and prints no rounding or nearest-100 ",
    "key": "bib-02"
+  },
+  {
+   "page": "numbers-cat1.html",
+   "number": "37",
+   "unit": "",
+   "sentence": "The 37% Category 1 share is a percentage, not a unit-bearing quantity, so it has no row; the scanner counts only figures with a unit.",
+   "block": "The 37% Category 1 share is a percentage, not a unit-bearing quantity, so it has no row; the scanner counts only figures with a unit. The chapter takes the share from [GSMA-MNZ-2026, p. 33]. Every invented input is labelled I in the chapter, and every result is derived from the rows named in its formula.",
+   "key": "gsma-mnz-2026-cat1-share",
+   "reason": "registered on this page with GSMA-MNZ-2026, p. 33 (PDF p. 35)"
   },
   {
    "page": "numbers-cat11.html",
@@ -2129,6 +2139,15 @@
    "sentence": "corpus/reference/bibliography.md 2 0 2 0 unread source partial",
    "block": "corpus/reference/bibliography.md 2 0 2 0 unread source partial",
    "key": "cr-59"
+  },
+  {
+   "page": "numbers-coverage.html",
+   "number": "29.5",
+   "unit": "MtCO2e",
+   "sentence": "corpus/00-telecom-value-chain.md Sector context No Industry and national shares only, including 29.5 MtCO2e for France [ADEME-ARCEP, p.",
+   "block": "corpus/00-telecom-value-chain.md Sector context No Industry and national shares only, including 29.5 MtCO2e for France [ADEME-ARCEP, p. 4]; no company's 2025 emissions total.",
+   "key": "ademe-arcep-2025-france-digital",
+   "reason": "registered on this page with ADEME-ARCEP, p. 4 (PDF p. 4)"
   },
   {
    "page": "numbers-data-centres.html",
@@ -8365,14 +8384,6 @@
    "reason": "a publisher name in the block"
   },
   {
-   "page": "numbers-cat1.html",
-   "number": "37",
-   "unit": "",
-   "sentence": "The 37% Category 1 share is a percentage, not a unit-bearing quantity, so it has no row; the scanner counts only figures with a unit.",
-   "block": "The 37% Category 1 share is a percentage, not a unit-bearing quantity, so it has no row; the scanner counts only figures with a unit. The chapter takes the share from [GSMA-MNZ-2026, p. 33]. Every invented input is labelled I in the chapter, and every result is derived from the rows named in its formula.",
-   "reason": "a page, section or table locator in the block"
-  },
-  {
    "page": "numbers-cat11.html",
    "number": "4.5",
    "unit": "",
@@ -9283,14 +9294,6 @@
    "sentence": "14 are given to the tonne: 30,161, 234,018 and 1,623,917 tCO2e); the dated archived copy of the same official PDF (Wayback 2026-04-28, https://web.archive.org/web/20260428115744id_/https://delivery-p112322-e1154416.adobeaemcloud.com/adobe/assets/deliver/urn:aaid:aem:116e6fc1-6217-4132-8fcf-1dc7096396df/Equinix-Inc_2025_Sustainability-Report.pdf) is the identical file (17,677,510 bytes, SHA-256 65220ceaf02f0bbd5b4a443495d4dc9ac6eaff8b96d123ddae0af230a8934dca); the official document centre (https://www.equinix.com/about/sustainability/document-center, HTTP 200 on 2026-12-10) is the catalogue and prints no precision.",
    "block": "Not verifiable — 100 tCO2e: page 3 was read: it says only that due to rounding some totals and breakouts may differ, and prints no figure for the rounding precision, so the nearest 100 tCO2e recorded in the corpus is not settled by this page. Second pass 2026-12-10: the official 2025 Sustainability Report (card equinix-report-2025) was read in full (70 pages) and prints no rounding or nearest-100 ",
    "reason": "a source-card or workbook key in the block"
-  },
-  {
-   "page": "numbers-coverage.html",
-   "number": "29.5",
-   "unit": "MtCO2e",
-   "sentence": "corpus/00-telecom-value-chain.md Sector context No Industry and national shares only, including 29.5 MtCO2e for France [ADEME-ARCEP, p.",
-   "block": "corpus/00-telecom-value-chain.md Sector context No Industry and national shares only, including 29.5 MtCO2e for France [ADEME-ARCEP, p. 4]; no company's 2025 emissions total.",
-   "reason": "a page, section or table locator in the block"
   },
   {
    "page": "numbers-coverage.html",
@@ -12653,6 +12656,7 @@
    "reason": "a page, section or table locator in the block"
   }
  ],
+ "declared_structural": [],
  "shapes": [
   {
    "page": "bibliography.html",

@@ -78,9 +78,10 @@ class SiteNumbersTest(unittest.TestCase):
     def test_lists_partition_the_numbers(self):
         counts = self.result["counts"]
         self.assertEqual(
-            counts["register"] + counts["text"] + counts["shapes"] + counts["orphans"],
+            counts["register"] + counts["text"] + counts["declared_structural"]
+            + counts["shapes"] + counts["orphans"],
             counts["numbers"],
-            "the four lists must hold every number token read",
+            "the five lists must hold every number token read",
         )
         self.assertEqual(counts["orphans"], len(self.result["orphans"]))
         self.assertEqual(counts["shapes"], len(self.result["shapes"]))
@@ -102,6 +103,40 @@ class SiteNumbersTest(unittest.TestCase):
                         + repr(sorted(names - set(tool.RULE_ORDER))))
         self.assertTrue(set(tool.RULE_ORDER) <= set(tool.SHAPE_RULES),
                         "a rule in RULE_ORDER has no description for the report")
+
+
+class DeclaredStructuralTest(unittest.TestCase):
+    """A declared formula value or definition is counted, never orphaned."""
+
+    def test_a_declared_number_is_recognised(self):
+        entry = tool.declared_structural_of("numbers-renewables.html", "1", "MWh")
+        self.assertIsNotNone(entry, "the certificate definition must be declared")
+        self.assertEqual(entry["kind"], "definition")
+        entry = tool.declared_structural_of("numbers-in11.html", "30", "%")
+        self.assertIsNotNone(entry, "the formula stake must be declared")
+        self.assertEqual(entry["kind"], "formula value")
+
+    def test_a_registered_prose_number_is_scoped_to_its_page(self):
+        entry = tool.registered_prose_of("numbers-cat1.html", "37", "%")
+        self.assertIsNotNone(entry, "the Category 1 share must be registered")
+        self.assertEqual(entry["source"], "GSMA-MNZ-2026")
+        self.assertIsNone(tool.registered_prose_of("findings.html", "37", "%"),
+                          "the same 37% on another page must not be covered")
+        self.assertIsNotNone(
+            tool.registered_prose_of("numbers-coverage.html", "29.5", "MtCO2e"))
+
+    def test_a_number_on_another_page_is_not_declared(self):
+        self.assertIsNone(tool.declared_structural_of("numbers-en21.html", "30", "%"))
+
+    def test_a_different_number_or_unit_is_not_declared(self):
+        self.assertIsNone(tool.declared_structural_of("numbers-in11.html", "31", "%"))
+        self.assertIsNone(tool.declared_structural_of("numbers-renewables.html", "1", "kWh"))
+
+    def test_every_declaration_names_its_page_and_kind(self):
+        for entry in tool.DECLARED_STRUCTURAL:
+            self.assertTrue(entry["page"].endswith(".html"), entry)
+            self.assertIn(entry["kind"], ("formula value", "definition"), entry)
+            self.assertTrue(entry["note"], entry)
 
 
 class ShapeRuleTest(unittest.TestCase):

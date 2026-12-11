@@ -627,6 +627,100 @@ EXAMPLE_KEY = re.compile(r"Invented to show arithmetic", re.I)
 # orphans. The 624 occurrences split as shown; the script checks the total.
 RECONCILIATION = {"shapes": 165, "text": 295, "structure": 158, "orphans": 6}
 
+# Two numbers the owner ruled structural on 2026-12-11: one is a value the
+# formula of an example carries, the other is a definition. Neither is a
+# measurement, so neither needs a source, and the census counts each as
+# declared instead of asking for one. The rule matches the page and the
+# number, so a page that prints the digits again is recognised as declared.
+DECLARED_STRUCTURAL = (
+    {
+        "page": "numbers-in11.html",
+        "number": "30",
+        "unit": "%",
+        "kind": "formula value",
+        "note": "The joint-venture stake is carried in the formula of the worked "
+                "example, not in a row of its own, so it needs no source.",
+    },
+    {
+        "page": "numbers-renewables.html",
+        "number": "1",
+        "unit": "MWh",
+        "kind": "definition",
+        "note": "The instruments table defines a certificate as one megawatt-hour; "
+                "a definition needs no source.",
+    },
+)
+
+
+REMOVED_FOR_WANT_OF_A_SOURCE = (
+    {
+        "page": "glossary.html",
+        "sentence": "The RAN accounts for most of a mobile network's energy use.",
+        "searched": "The Ericsson card sources/ericsson/ericsson-ran.md and the two "
+                    "addresses it records; the Wayback index (CDX query); a web search; "
+                    "and the held text extracts in .verify/text.",
+        "answered": "The card's PDF answered HTTP 403 and the article page answered "
+                    "HTTP 403 on 2026-12-11; the Wayback index returned no snapshot; no "
+                    "held document prints a RAN share of network energy. The sentence "
+                    "was removed from corpus/reference/glossary.md, its citation stays "
+                    "with the definition, and the page was rebuilt.",
+    },
+)
+
+
+# Two prose numbers the owner kept on 2026-12-11. Each names its document and
+# its page on the page itself, so each is registered for that page only. A
+# global register row would not do: the register matches by value and unit, and
+# a share as common as 37% would then mark twelve other occurrences as covered
+# where they say something else (a renewable-electricity share, a category sum).
+REGISTERED_PROSE = (
+    {
+        "page": "numbers-cat1.html",
+        "number": "37",
+        "unit": "%",
+        "key": "gsma-mnz-2026-cat1-share",
+        "source": "GSMA-MNZ-2026",
+        "printed_page": "33",
+        "pdf_page": "35",
+        "note": "Category 1 share of operators' Scope 3 emissions, Mobile Net Zero "
+                "2026, printed p. 33 (PDF p. 35): \"with Category 1 accounting "
+                "for 37% and Category 2 for 15%.\"",
+    },
+    {
+        "page": "numbers-coverage.html",
+        "number": "29.5",
+        "unit": "MtCO2e",
+        "key": "ademe-arcep-2025-france-digital",
+        "source": "ADEME-ARCEP",
+        "printed_page": "4",
+        "pdf_page": "4",
+        "note": "Carbon footprint of digital technology in France in 2022, 2025 "
+                "update, p. 4: \"or 29.5 Mt CO2eq\".",
+    },
+)
+
+
+def registered_prose_of(page, number, unit):
+    """Return the page-scoped register entry for this number, or None."""
+    for entry in REGISTERED_PROSE:
+        if entry["page"] != page or entry["number"] != number:
+            continue
+        # The scanner leaves the unit empty after `%`, because no word boundary
+        # follows it, so a declared `%` matches both `%` and no unit.
+        if entry["unit"].lower() == (unit or "").lower() or (entry["unit"] == "%" and not unit):
+            return entry
+    return None
+
+
+def declared_structural_of(page, number, unit):
+    """Return the declaration that covers this number, or None."""
+    for entry in DECLARED_STRUCTURAL:
+        if entry["page"] != page or entry["number"] != number:
+            continue
+        if entry["unit"].lower() == (unit or "").lower():
+            return entry
+    return None
+
 
 def census():
     entries = load_register()
@@ -635,6 +729,7 @@ def census():
     text_numbers = []
     shapes = []
     orphans = []
+    declared = []
     excluded = 0
     counted = 0
 
@@ -677,6 +772,21 @@ def census():
                     occurrence["key"] = hit["key"]
                     register.append(occurrence)
                     continue
+                prose = registered_prose_of(name, match.group(1), unit)
+                if prose is not None:
+                    occurrence["key"] = prose["key"]
+                    occurrence["reason"] = ("registered on this page with %s, p. %s "
+                                            "(PDF p. %s)" % (prose["source"],
+                                                             prose["printed_page"],
+                                                             prose["pdf_page"]))
+                    register.append(occurrence)
+                    continue
+                structural = declared_structural_of(name, match.group(1), unit)
+                if structural is not None:
+                    occurrence["kind"] = structural["kind"]
+                    occurrence["note"] = structural["note"]
+                    declared.append(occurrence)
+                    continue
                 if cited:
                     occurrence["reason"] = cited
                     text_numbers.append(occurrence)
@@ -699,11 +809,13 @@ def census():
             "excluded": excluded,
             "register": len(register),
             "text": len(text_numbers),
+            "declared_structural": len(declared),
             "shapes": len(shapes),
             "orphans": len(orphans),
         },
         "register": register,
         "text": text_numbers,
+        "declared_structural": declared,
         "shapes": shapes,
         "orphans": orphans,
     }
@@ -724,7 +836,7 @@ def write_report(result, before=None):
         "Date: 2026-12-11. One tool: "
         "`python3 tools/check_site_numbers.py`. It reads every published "
         "page under `docs/`, extracts each number in the body and in the "
-        "tables, and asks four questions in order.",
+        "tables, and asks five questions in order.",
         "",
         "1. **Register.** Does the number equal a registered value, with the "
         "same precision or inside the rounding the card declares?",
@@ -735,7 +847,10 @@ def write_report(result, before=None):
         "3. **Shape.** Does a declared rule show that the build wrote the "
         "number, or that it repeats a quoted or illustrative number, rather "
         "than a value? The rules are listed below.",
-        "4. **Orphan.** None of the above. This is the set that needs a "
+        "4. **Declared structural.** Does the owner's declaration say the "
+        "number is a formula value or a definition, so that it needs no "
+        "source? The declarations are listed below.",
+        "5. **Orphan.** None of the above. This is the set that needs a "
         "decision. No value is changed.",
         "",
         "Structural numbers are excluded from every list: years, page and "
@@ -749,6 +864,7 @@ def write_report(result, before=None):
         "|---|---:|",
         "| in the register | " + str(counts["register"]) + " |",
         "| declared text | " + str(counts["text"]) + " |",
+        "| declared structural | " + str(counts.get("declared_structural", 0)) + " |",
         "| excluded by shape | " + str(counts.get("shapes", 0)) + " |",
         "| orphans | " + str(counts["orphans"]) + " |",
         "| structural, excluded | " + str(counts["excluded"]) + " |",
@@ -818,6 +934,74 @@ def write_report(result, before=None):
             )
     else:
         lines.append("None.")
+    lines += [
+        "",
+        "## Registered prose",
+        "",
+        "Two prose numbers carry a document and a page in the site's normal "
+        "form, so each is registered for its own page. The entry is page-scoped "
+        "on purpose: the register matches by value and unit, and a global row for "
+        "a share as common as 37% would mark twelve unrelated occurrences as "
+        "covered.",
+        "",
+        "| Page | Number | Unit | Document and page | What the page prints |",
+        "|---|---:|---|---|---|",
+    ]
+    for entry in REGISTERED_PROSE:
+        lines.append(
+            "| `" + entry["page"] + "` | " + entry["number"] + " | " + entry["unit"]
+            + " | " + entry["source"] + ", printed p. " + entry["printed_page"]
+            + " (PDF p. " + entry["pdf_page"] + ") | "
+            + entry["note"].replace("|", "\\|") + " |"
+        )
+    lines += [
+        "",
+        "## Declared structural",
+        "",
+        "Two numbers need no source because of what they are, not because of "
+        "what they say. The owner ruled on 2026-12-11 that a number that is a "
+        "definition or a structural part of a formula needs no source. Each is "
+        "marked on its page with the note the site uses for such remarks, and "
+        "each is declared here, so a census no longer asks for a source and "
+        "counts it as declared:",
+        "",
+        "| Page | Number | Unit | Kind | Declaration |",
+        "|---|---:|---|---|---|",
+    ]
+    for entry in DECLARED_STRUCTURAL:
+        lines.append(
+            "| `" + entry["page"] + "` | " + entry["number"] + " | "
+            + entry["unit"] + " | " + entry["kind"] + " | " + entry["note"] + " |"
+        )
+    if result.get("declared_structural"):
+        lines += ["", "Numbers the rule counted this run:", "",
+                  "| Page | Number | Unit | Kind | Sentence |", "|---|---:|---|---|---|"]
+        for item in result["declared_structural"]:
+            lines.append(
+                "| `" + item["page"] + "` | " + item["number"] + " | "
+                + item["unit"] + " | " + item["kind"] + " | "
+                + item["sentence"].replace("|", "\\|") + " |")
+    else:
+        lines += ["", "Neither page prints the digits today: each writes the value in "
+                  "words, so the rule matches no number token in this run and the "
+                  "count is 0."]
+    lines += [
+        "",
+        "## Removed for want of a source",
+        "",
+        "A number that says something about the world needs a source, or it "
+        "leaves the site. The owner ruled on 2026-12-11 that the sentence goes, "
+        "not only the number. One sentence was removed:",
+        "",
+        "| Page | Sentence removed | What was searched | What answered |",
+        "|---|---|---|---|",
+    ]
+    for entry in REMOVED_FOR_WANT_OF_A_SOURCE:
+        lines.append(
+            "| `" + entry["page"] + "` | " + entry["sentence"].replace("|", "\\|")
+            + " | " + entry["searched"].replace("|", "\\|") + " | "
+            + entry["answered"].replace("|", "\\|") + " |"
+        )
     lines += [
         "",
         "## Orphans",

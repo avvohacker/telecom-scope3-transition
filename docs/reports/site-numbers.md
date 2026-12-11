@@ -1,11 +1,12 @@
 # Site numbers — register, text, build shape or orphan
 
-Date: 2026-12-11. One tool: `python3 tools/check_site_numbers.py`. It reads every published page under `docs/`, extracts each number in the body and in the tables, and asks four questions in order.
+Date: 2026-12-11. One tool: `python3 tools/check_site_numbers.py`. It reads every published page under `docs/`, extracts each number in the body and in the tables, and asks five questions in order.
 
 1. **Register.** Does the number equal a registered value, with the same precision or inside the rounding the card declares?
 2. **Text.** Is the number inside a block that the page attributes to a source (a `Sources:` line, a link to the sources or bibliography page, a page or section locator, a source-card key, a bibliography entry key or a named publisher)?
 3. **Shape.** Does a declared rule show that the build wrote the number, or that it repeats a quoted or illustrative number, rather than a value? The rules are listed below.
-4. **Orphan.** None of the above. This is the set that needs a decision. No value is changed.
+4. **Declared structural.** Does the owner's declaration say the number is a formula value or a definition, so that it needs no source? The declarations are listed below.
+5. **Orphan.** None of the above. This is the set that needs a decision. No value is changed.
 
 Structural numbers are excluded from every list: years, page and section locators, legal and standard references, corpus and document identifiers, versions, hashes, HTTP status codes and list or category ordinals.
 
@@ -13,8 +14,9 @@ Structural numbers are excluded from every list: years, page and section locator
 
 | List | Numbers |
 |---|---:|
-| in the register | 759 |
-| declared text | 821 |
+| in the register | 761 |
+| declared text | 819 |
+| declared structural | 0 |
 | excluded by shape | 167 |
 | orphans | 0 |
 | structural, excluded | 4367 |
@@ -33,7 +35,7 @@ The previous report (`beeb0ac`) listed 624 orphans. The same 624 occurrences now
 | now structure, because a new identifier or locator rule masks it | 158 |
 | still an orphan | 6 |
 
-The register list also fell from 638 to 759: 19 identifier tokens such as a corpus path, `S3-TEL-23` or `11 categories` used to equal a register value by accident and are now masked as structure.
+The register list also fell from 638 to 761: 19 identifier tokens such as a corpus path, `S3-TEL-23` or `11 categories` used to equal a register value by accident and are now masked as structure.
 
 The four lists are in `site-numbers.json`: `register`, `text`, `shapes` and `orphans`, one entry per number with its page and sentence. The shape and orphan lists are printed here in full.
 
@@ -222,6 +224,34 @@ Every rule lives in `tools/check_site_numbers.py` (`shape_of`, `BUILD_SUMMARY`, 
 | `verification.html` | 8 |   | category ordinal | TIM 2023 covers categories 1, 2 and 11 on the pre-NetCo perimeter; 2024 is the 2025-report restatement to 13 categories; 2025 covers 13 categories and excludes 8 and 10. |
 | `verification.html` | 10 |   | category ordinal | TIM 2023 covers categories 1, 2 and 11 on the pre-NetCo perimeter; 2024 is the 2025-report restatement to 13 categories; 2025 covers 13 categories and excludes 8 and 10. |
 
+## Registered prose
+
+Two prose numbers carry a document and a page in the site's normal form, so each is registered for its own page. The entry is page-scoped on purpose: the register matches by value and unit, and a global row for a share as common as 37% would mark twelve unrelated occurrences as covered.
+
+| Page | Number | Unit | Document and page | What the page prints |
+|---|---:|---|---|---|
+| `numbers-cat1.html` | 37 | % | GSMA-MNZ-2026, printed p. 33 (PDF p. 35) | Category 1 share of operators' Scope 3 emissions, Mobile Net Zero 2026, printed p. 33 (PDF p. 35): "with Category 1 accounting for 37% and Category 2 for 15%." |
+| `numbers-coverage.html` | 29.5 | MtCO2e | ADEME-ARCEP, printed p. 4 (PDF p. 4) | Carbon footprint of digital technology in France in 2022, 2025 update, p. 4: "or 29.5 Mt CO2eq". |
+
+## Declared structural
+
+Two numbers need no source because of what they are, not because of what they say. The owner ruled on 2026-12-11 that a number that is a definition or a structural part of a formula needs no source. Each is marked on its page with the note the site uses for such remarks, and each is declared here, so a census no longer asks for a source and counts it as declared:
+
+| Page | Number | Unit | Kind | Declaration |
+|---|---:|---|---|---|
+| `numbers-in11.html` | 30 | % | formula value | The joint-venture stake is carried in the formula of the worked example, not in a row of its own, so it needs no source. |
+| `numbers-renewables.html` | 1 | MWh | definition | The instruments table defines a certificate as one megawatt-hour; a definition needs no source. |
+
+Neither page prints the digits today: each writes the value in words, so the rule matches no number token in this run and the count is 0.
+
+## Removed for want of a source
+
+A number that says something about the world needs a source, or it leaves the site. The owner ruled on 2026-12-11 that the sentence goes, not only the number. One sentence was removed:
+
+| Page | Sentence removed | What was searched | What answered |
+|---|---|---|---|
+| `glossary.html` | The RAN accounts for most of a mobile network's energy use. | The Ericsson card sources/ericsson/ericsson-ran.md and the two addresses it records; the Wayback index (CDX query); a web search; and the held text extracts in .verify/text. | The card's PDF answered HTTP 403 and the article page answered HTTP 403 on 2026-12-11; the Wayback index returned no snapshot; no held document prints a RAN share of network energy. The sentence was removed from corpus/reference/glossary.md, its citation stays with the definition, and the page was rebuilt. |
+
 ## Orphans
 
 None.
@@ -240,12 +270,12 @@ None.
 | `index.html` | 4 | 27 | 3 | 0 |
 | `method.html` | 0 | 5 | 1 | 0 |
 | `numbers-bib.html` | 19 | 16 | 2 | 0 |
-| `numbers-cat1.html` | 0 | 5 | 0 | 0 |
+| `numbers-cat1.html` | 1 | 4 | 0 | 0 |
 | `numbers-cat11.html` | 4 | 7 | 4 | 0 |
 | `numbers-cat2.html` | 0 | 0 | 4 | 0 |
 | `numbers-cat3.html` | 6 | 5 | 0 | 0 |
 | `numbers-company-cards.html` | 169 | 102 | 0 | 0 |
-| `numbers-coverage.html` | 5 | 6 | 49 | 0 |
+| `numbers-coverage.html` | 6 | 5 | 49 | 0 |
 | `numbers-data-centres.html` | 10 | 5 | 0 | 0 |
 | `numbers-dn09.html` | 0 | 0 | 4 | 0 |
 | `numbers-e1-1.html` | 0 | 0 | 4 | 0 |
