@@ -1,0 +1,635 @@
+{
+ "rows": [
+  {
+   "card": "telefonica-ar-2024",
+   "figure": "Scope 1: 122,874 tCO2e (2024)",
+   "page_printed": "206",
+   "page_pdf": "433",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "Table 3, GHG emissions breakdown"
+  },
+  {
+   "card": "telefonica-ar-2024",
+   "figure": "Scope 2 (location-based method): 939,452 tCO2e",
+   "page_printed": "206",
+   "page_pdf": "433",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "Table 3"
+  },
+  {
+   "card": "telefonica-ar-2024",
+   "figure": "Scope 2 (market-based method): 152,327 tCO2e",
+   "page_printed": "206",
+   "page_pdf": "433",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "Table 3"
+  },
+  {
+   "card": "telefonica-ar-2024",
+   "figure": "Scope 1+2 (market-based method): 275,201 tCO2e",
+   "page_printed": "206",
+   "page_pdf": "433",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "Table 3"
+  },
+  {
+   "card": "telefonica-ar-2024",
+   "figure": "Scope 3, significant categories: 1,962,411 tCO2e",
+   "page_printed": "206",
+   "page_pdf": "433",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "Table 3"
+  },
+  {
+   "card": "telefonica-ar-2024",
+   "figure": "Total GHG emissions (Scope 1+2+3; market-based): 2,237,611 tCO2e",
+   "page_printed": "206",
+   "page_pdf": "433",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "Table 3"
+  },
+  {
+   "card": "telefonica-ar-2024",
+   "figure": "Total energy consumption: 6,059,374 MWh (2024)",
+   "page_printed": "206",
+   "page_pdf": "433",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "Table 2, energy consumption evolution"
+  },
+  {
+   "card": "sba-sustainability-report-2025",
+   "figure": "we owned 46,328 towers (as of December 31, 2025)",
+   "page_printed": "5",
+   "page_pdf": "5",
+   "card_says": "46,328 towers",
+   "state": "match",
+   "note": "also printed on p. 130 as IF-RE-000.A"
+  },
+  {
+   "card": "sba-sustainability-report-2025",
+   "figure": "17,394 wireless towers in the United States and its territories",
+   "page_printed": "6",
+   "page_pdf": "6",
+   "card_says": "17,394",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "sba-sustainability-report-2025",
+   "figure": "28,934 towers in [nine countries, South Africa and Tanzania]",
+   "page_printed": "6",
+   "page_pdf": "6",
+   "card_says": "28,934",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "sba-sustainability-report-2025",
+   "figure": "each of our towers had an average of 1.8 tenants",
+   "page_printed": "5",
+   "page_pdf": "5",
+   "card_says": "1.8 tenants per tower",
+   "state": "match",
+   "note": "also p. 130"
+  },
+  {
+   "card": "sba-sustainability-report-2025",
+   "figure": "Scope 1 9.3 (thousands of mtCO2e, 2025)",
+   "page_printed": "112",
+   "page_pdf": "114",
+   "card_says": "9.3",
+   "state": "match",
+   "note": "Table 6, Emissions"
+  },
+  {
+   "card": "sba-sustainability-report-2025",
+   "figure": "Scope 2 (location-based) 22.6",
+   "page_printed": "112",
+   "page_pdf": "114",
+   "card_says": "22.6 location-based",
+   "state": "match",
+   "note": "Table 6"
+  },
+  {
+   "card": "sba-sustainability-report-2025",
+   "figure": "Scope 2 (market-based) 14.6",
+   "page_printed": "112",
+   "page_pdf": "114",
+   "card_says": "14.6 market-based",
+   "state": "match",
+   "note": "Table 6; the statement on p. 117 prints 14,643 t"
+  },
+  {
+   "card": "sba-sustainability-report-2025",
+   "figure": "Total scope 1 and scope 2 (market-based) 23.9",
+   "page_printed": "112",
+   "page_pdf": "114",
+   "card_says": "23.9",
+   "state": "match",
+   "note": "Table 6"
+  },
+  {
+   "card": "sba-sustainability-report-2025",
+   "figure": "Category 1: Purchased goods and services 45.3",
+   "page_printed": "112",
+   "page_pdf": "114",
+   "card_says": "45.3",
+   "state": "match",
+   "note": "Table 6"
+  },
+  {
+   "card": "sba-sustainability-report-2025",
+   "figure": "Category 13: Downstream leased assets 127.5",
+   "page_printed": "112",
+   "page_pdf": "114",
+   "card_says": "127.5",
+   "state": "match",
+   "note": "Table 6"
+  },
+  {
+   "card": "sba-sustainability-report-2025",
+   "figure": "Total scope 3 216.4",
+   "page_printed": "112",
+   "page_pdf": "114",
+   "card_says": "216.4",
+   "state": "match",
+   "note": "Table 6"
+  },
+  {
+   "card": "sba-sustainability-report-2025",
+   "figure": "GHG intensity per tower 0.5 (mtCO2e)",
+   "page_printed": "112",
+   "page_pdf": "114",
+   "card_says": "0.5 tCO2e per tower",
+   "state": "match",
+   "note": "Table 6"
+  },
+  {
+   "card": "sba-sustainability-report-2025",
+   "figure": "Total electricity consumption 54.5 (thousands of MWh)",
+   "page_printed": "113",
+   "page_pdf": "115",
+   "card_says": "54.5 thousand MWh",
+   "state": "match",
+   "note": "Table 7, Energy"
+  },
+  {
+   "card": "sba-sustainability-report-2025",
+   "figure": "Electricity from renewable sources 22.3",
+   "page_printed": "113",
+   "page_pdf": "115",
+   "card_says": "22.3",
+   "state": "match",
+   "note": "Table 7"
+  },
+  {
+   "card": "sba-sustainability-report-2025",
+   "figure": "Electricity from non-renewable sources 32.1",
+   "page_printed": "113",
+   "page_pdf": "115",
+   "card_says": "32.1",
+   "state": "match",
+   "note": "Table 7"
+  },
+  {
+   "card": "sba-sustainability-report-2025",
+   "figure": "Total fuel consumption 35.5",
+   "page_printed": "113",
+   "page_pdf": "115",
+   "card_says": "35.5",
+   "state": "match",
+   "note": "Table 7"
+  },
+  {
+   "card": "sba-sustainability-report-2025",
+   "figure": "savings per U.S. tower are approximately 1.5-2.0 MWh annually, equivalent to nearly 1 metric tonne of CO2e",
+   "page_printed": "89",
+   "page_pdf": "91",
+   "card_says": "1.5 to 2.0 MWh per U.S. tower per year",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "sba-sustainability-report-2025",
+   "figure": "More than 5,200 of our U.S. towers have LED lighting systems",
+   "page_printed": "89",
+   "page_pdf": "91",
+   "card_says": "more than 5,200 towers converted",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "sba-sustainability-report-2025",
+   "figure": "Electricity intensity per tower (MWh/towers) 0.8",
+   "page_printed": "113",
+   "page_pdf": "115",
+   "card_says": "1.2 MWh per tower, by the card's own arithmetic",
+   "state": "differ",
+   "note": "The card says its 1.2 is arithmetic on 54.5 GWh over 46,328 towers and not a figure SBA publishes; the report prints its own intensity, 0.8 MWh per tower. The two differ by the data-centre and office load the 54.5 contains. Left unchanged for the owner."
+  },
+  {
+   "card": "adem-arcep",
+   "figure": "Téléphones 116 578 847 (2020)",
+   "page_printed": "51",
+   "page_pdf": "51",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "Tableau récapitulatif, nombre d'unités"
+  },
+  {
+   "card": "adem-arcep",
+   "figure": "Smartphones 69 600 000 (2020)",
+   "page_printed": "51",
+   "page_pdf": "51",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "same table"
+  },
+  {
+   "card": "adem-arcep",
+   "figure": "Objets connectés IoT 244 520 241 (2020)",
+   "page_printed": "51",
+   "page_pdf": "51",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "same table; 776 083 961 for 2030 and 3 552 333 067 for 2050"
+  },
+  {
+   "card": "itu-l1470-2020",
+   "figure": "Emission factors including supply chain and grid losses, 2025: 0.351 kg CO2e/kWh (perspective A)",
+   "page_printed": "6",
+   "page_pdf": "14",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "Table 1, electricity emission factors"
+  },
+  {
+   "card": "itu-l1470-2020",
+   "figure": "Emission factors used for the SBT initiative, 2025: 0.281 kg CO2e/kWh (perspective B)",
+   "page_printed": "6",
+   "page_pdf": "14",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "Table 1; the card names the two perspectives and no value"
+  },
+  {
+   "card": "itu-l1470-2020",
+   "figure": "Mobile network electricity consumption 90 TWh, 48 Mt CO2e in both perspectives (2015)",
+   "page_printed": "7",
+   "page_pdf": "15",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "Table 2, ICT sector baseline for 2015"
+  },
+  {
+   "card": "vantage-towers-sustainability-report-fy25",
+   "figure": "Towers 48 167 (count)",
+   "page_printed": "10",
+   "page_pdf": "10",
+   "card_says": "48,167 towers",
+   "state": "match",
+   "note": "Our Global Footprint"
+  },
+  {
+   "card": "vantage-towers-sustainability-report-fy25",
+   "figure": "16 979 GBT sites",
+   "page_printed": "8",
+   "page_pdf": "8",
+   "card_says": "16,979 ground-based towers",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "vantage-towers-sustainability-report-fy25",
+   "figure": "29 424 RTT sites",
+   "page_printed": "8",
+   "page_pdf": "8",
+   "card_says": "29,424 rooftop towers",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "vantage-towers-sustainability-report-fy25",
+   "figure": "1 764 DAS and Small Cell sites",
+   "page_printed": "8",
+   "page_pdf": "8",
+   "card_says": "1,764 DAS and small-cell sites",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "vantage-towers-sustainability-report-fy25",
+   "figure": "Total Energy consumption 164 315 MWh",
+   "page_printed": "46",
+   "page_pdf": "46",
+   "card_says": "164,315 MWh",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "vantage-towers-sustainability-report-fy25",
+   "figure": "Renewable energy consumption 159 686 MWh",
+   "page_printed": "46",
+   "page_pdf": "46",
+   "card_says": "159,686 MWh",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "vantage-towers-sustainability-report-fy25",
+   "figure": "Non-renewable energy consumption 4 629 MWh",
+   "page_printed": "46",
+   "page_pdf": "46",
+   "card_says": "4,629 MWh",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "vantage-towers-sustainability-report-fy25",
+   "figure": "Total energy production 3 427 MWh",
+   "page_printed": "46",
+   "page_pdf": "46",
+   "card_says": "3,427 MWh",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "vantage-towers-sustainability-report-fy25",
+   "figure": "Scope 1 3 273 tCO2e",
+   "page_printed": "46",
+   "page_pdf": "46",
+   "card_says": "3,273",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "vantage-towers-sustainability-report-fy25",
+   "figure": "Scope 2 (Market-based) 165 tCO2e",
+   "page_printed": "46",
+   "page_pdf": "46",
+   "card_says": "165",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "vantage-towers-sustainability-report-fy25",
+   "figure": "Scope 3 338 575 tCO2e",
+   "page_printed": "46",
+   "page_pdf": "46",
+   "card_says": "338,575",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "vantage-towers-sustainability-report-fy25",
+   "figure": "Category 1 Goods & Services 26 383",
+   "page_printed": "46",
+   "page_pdf": "46",
+   "card_says": "26,383",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "vantage-towers-sustainability-report-fy25",
+   "figure": "Category 2 Capital Goods 141 161",
+   "page_printed": "46",
+   "page_pdf": "46",
+   "card_says": "141,161",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "vantage-towers-sustainability-report-fy25",
+   "figure": "Category 13 Downstream leased assets 120 022",
+   "page_printed": "46",
+   "page_pdf": "46",
+   "card_says": "120,022",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "vantage-towers-sustainability-report-fy25",
+   "figure": "Category 15 Investments 35 543",
+   "page_printed": "46",
+   "page_pdf": "46",
+   "card_says": "35,543",
+   "state": "match",
+   "note": ""
+  },
+  {
+   "card": "vantage-towers-sustainability-report-fy25",
+   "figure": "Total 342 014 tCO2e",
+   "page_printed": "46",
+   "page_pdf": "46",
+   "card_says": "342,014",
+   "state": "match",
+   "note": "p. 10 prints a footprint total of 342 016 and states that rounding makes the page total 2 units higher than the calculated value"
+  },
+  {
+   "card": "vantage-towers-sustainability-report-fy25",
+   "figure": "GHG Footprint (2) 342 016 tCO2e",
+   "page_printed": "10",
+   "page_pdf": "10",
+   "card_says": "342,014",
+   "state": "note",
+   "note": "The page itself explains the difference as rounding; not a card error."
+  },
+  {
+   "card": "att-2025",
+   "figure": "Scope 1 0.53M (million MT CO2e, 2025 bar)",
+   "page_printed": "13",
+   "page_pdf": "13",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "AT&T GHG inventory chart, labels read from the page"
+  },
+  {
+   "card": "att-2025",
+   "figure": "Scope 2 (market-based) 3.31M",
+   "page_printed": "13",
+   "page_pdf": "13",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "same chart"
+  },
+  {
+   "card": "att-2025",
+   "figure": "Scope 3 7.83M",
+   "page_printed": "13",
+   "page_pdf": "13",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "same chart; 0.53 + 3.31 + 7.83 = 11.67"
+  },
+  {
+   "card": "att-2025",
+   "figure": "Total reported emissions 11.67M (2025)",
+   "page_printed": "13",
+   "page_pdf": "13",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "same chart"
+  },
+  {
+   "card": "att-2025",
+   "figure": "459,700 MT CO2e and 4,386,172 MT CO2e",
+   "page_printed": "13",
+   "page_pdf": "13",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the two callout figures on the page"
+  },
+  {
+   "card": "ghgp-corp-2004",
+   "figure": "Table 1, Table 2, Figure 4 and the other counted tables are images: the text layer of the page holds no value",
+   "page_printed": "30",
+   "page_pdf": "30",
+   "card_says": "-",
+   "state": "not readable",
+   "note": "The page was opened and its text extracted; the table is a picture, so no figure is confirmed from it."
+  },
+  {
+   "card": "ghgp-scope3-standard-2011",
+   "figure": "Figure 5.4: coal mining 5 t CO2e; generator 100 t CO2e for 100 MWh; T&D losses 10 t CO2e; end user 90 t CO2e",
+   "page_printed": "42",
+   "page_pdf": "44",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "the standard says all numbers are illustrative only; emission factor 1 t CO2e/MWh"
+  },
+  {
+   "card": "ghgp-scope3-standard-2011",
+   "figure": "Emission factor of the electricity sold by Company B: 1 t CO2e/MWh",
+   "page_printed": "42",
+   "page_pdf": "44",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "same figure"
+  },
+  {
+   "card": "itu-l1480",
+   "figure": "avoided carbon emissions of 31.0 T over this lifetime (offshore wind turbine)",
+   "page_printed": "115",
+   "page_pdf": "125",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "Table VII.6, quantification of effect 2.a.1.a)"
+  },
+  {
+   "card": "itu-l1480",
+   "figure": "Emission factor 0.826 kgCO2e/km (light commercial vehicle, diesel, 7% biodiesel)",
+   "page_printed": "115",
+   "page_pdf": "125",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "consequence 2.a.1.b, maintenance travel"
+  },
+  {
+   "card": "ghgp-product-standard-2011",
+   "figure": "Coconuts 327,812 ha in 1988, 174,000 ha in 2008, difference -153,812 ha",
+   "page_printed": "124",
+   "page_pdf": "126",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "Table B.2, worked example on land-use change"
+  },
+  {
+   "card": "ghgp-product-standard-2011",
+   "figure": "% growth that can be covered by crop to crop conversion 27.4",
+   "page_printed": "124",
+   "page_pdf": "126",
+   "card_says": "-",
+   "state": "no card value",
+   "note": "Table B.2"
+  }
+ ],
+ "cards": {
+  "telefonica-ar-2024": {
+   "figures_read": 7,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 7,
+   "not_readable": 0,
+   "note": 0
+  },
+  "sba-sustainability-report-2025": {
+   "figures_read": 19,
+   "match": 18,
+   "differ": 1,
+   "no_card_value": 0,
+   "not_readable": 0,
+   "note": 0
+  },
+  "adem-arcep": {
+   "figures_read": 3,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 3,
+   "not_readable": 0,
+   "note": 0
+  },
+  "itu-l1470-2020": {
+   "figures_read": 3,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 3,
+   "not_readable": 0,
+   "note": 0
+  },
+  "vantage-towers-sustainability-report-fy25": {
+   "figures_read": 17,
+   "match": 16,
+   "differ": 0,
+   "no_card_value": 0,
+   "not_readable": 0,
+   "note": 1
+  },
+  "att-2025": {
+   "figures_read": 5,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 5,
+   "not_readable": 0,
+   "note": 0
+  },
+  "ghgp-corp-2004": {
+   "figures_read": 1,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 0,
+   "not_readable": 1,
+   "note": 0
+  },
+  "ghgp-scope3-standard-2011": {
+   "figures_read": 2,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 2,
+   "not_readable": 0,
+   "note": 0
+  },
+  "itu-l1480": {
+   "figures_read": 2,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 2,
+   "not_readable": 0,
+   "note": 0
+  },
+  "ghgp-product-standard-2011": {
+   "figures_read": 2,
+   "match": 0,
+   "differ": 0,
+   "no_card_value": 2,
+   "not_readable": 0,
+   "note": 0
+  }
+ }
+}

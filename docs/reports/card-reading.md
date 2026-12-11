@@ -1,0 +1,184 @@
+# Card reading, batch 1, 2026-12-11
+
+Date: 2026-12-11. Question: decision 11 left 55 cards whose figures nobody had
+read. Ten of them are read here, in the order [card-figure-inventory.md]
+(card-figure-inventory.md) lists them, with the figure as the document prints it,
+the page, and whether the card's value matches. No card, ledger or page changed.
+
+## Result
+
+| Figures | Count |
+|---|---:|
+| Figures read on a page | 61 |
+| Card value matches the page | 34 |
+| Card value differs from the page | 1 |
+| No card value to compare (the card names no figure) | 24 |
+| Page opened, figure is an image (not readable as text) | 1 |
+| Documents that could not be opened | 0 |
+
+Ten cards: **9 rest on a page read this turn** and 1 **partly**. Seven of the nine
+name no figure, so there was nothing to match; `vantage-towers-sustainability-report-fy25`
+names 16 values and all 16 match; `sba-sustainability-report-2025` names 19, and 18
+match while 1 differs (registered below, card left unchanged). `ghgp-corp-2004` is
+partly read: its counted tables are images.
+
+## The ten cards
+
+In the order of the inventory's table, after the 3 cards it classes `unreadable`
+and `text-only`:
+
+1. `telefonica-ar-2024`
+2. `sba-sustainability-report-2025`
+3. `adem-arcep`
+4. `itu-l1470-2020`
+5. `vantage-towers-sustainability-report-fy25`
+6. `att-2025`
+7. `ghgp-corp-2004`
+8. `ghgp-scope3-standard-2011`
+9. `itu-l1480`
+10. `ghgp-product-standard-2011`
+
+## Method
+
+Each card names one file and its SHA-256. Five files were held under `.verify/`.
+Four were not held any more (`.verify` records them as re-fetched to `/tmp`, which
+no longer holds them), so they were fetched again on 2026-12-11 with a browser user
+agent and the publisher's own page as referrer:
+
+| Card | HTTP | Bytes | SHA-256 against the card |
+|---|---:|---:|---|
+| `telefonica-ar-2024` | 200 | 41,273,417 | matches `b6c56d0a…3ba02d` |
+| `adem-arcep` | 200 | 4,023,320 | matches `b8e8030e…629b4` |
+| `itu-l1480` | 200 | 6,110,757 | matches `92e65a41…df83f` |
+| `ghgp-product-standard-2011` | 200 | 3,427,182 | matches `fdc21b79…d3c0c` |
+
+`vantage-towers-sustainability-report-fy25`, `sba-sustainability-report-2025`,
+`att-2025`, `ghgp-corp-2004` and `ghgp-scope3-standard-2011` were read from the held
+file the inventory names, and `itu-l1470-2020` from `.verify/sources/itu-l1470.pdf`.
+Every read is the text layer of the named page, extracted page by page with PyPDF
+(the Python PDF library); where a figure sits in a chart, its label is vector text
+on the page and is read the same way. A figure that exists only as a picture is
+reported `not readable`, never guessed.
+
+Both page numbers are given: the printed page where the page shows one, and the
+PDF page, which differs when the report's front matter is unnumbered.
+
+## Figures
+
+One row per figure. `Card says` is the value the card states for that figure, or
+`-` when the card states none. `State`: `match`, `differ`, `no card value`,
+`not readable`, `note`.
+
+| Card | Figure as the document prints it | Page (printed / PDF) | Card says | State | Note |
+|---|---|---|---|---|---|
+| `telefonica-ar-2024` | Scope 1: 122,874 tCO2e (2024) | p. 206 / 433 | - | `no card value` | Table 3, GHG emissions breakdown |
+| `telefonica-ar-2024` | Scope 2 (location-based method): 939,452 tCO2e | p. 206 / 433 | - | `no card value` | Table 3 |
+| `telefonica-ar-2024` | Scope 2 (market-based method): 152,327 tCO2e | p. 206 / 433 | - | `no card value` | Table 3 |
+| `telefonica-ar-2024` | Scope 1+2 (market-based method): 275,201 tCO2e | p. 206 / 433 | - | `no card value` | Table 3 |
+| `telefonica-ar-2024` | Scope 3, significant categories: 1,962,411 tCO2e | p. 206 / 433 | - | `no card value` | Table 3 |
+| `telefonica-ar-2024` | Total GHG emissions (Scope 1+2+3; market-based): 2,237,611 tCO2e | p. 206 / 433 | - | `no card value` | Table 3 |
+| `telefonica-ar-2024` | Total energy consumption: 6,059,374 MWh (2024) | p. 206 / 433 | - | `no card value` | Table 2, energy consumption evolution |
+| `sba-sustainability-report-2025` | we owned 46,328 towers (as of December 31, 2025) | p. 5 / 5 | 46,328 towers | `match` | also printed on p. 130 as IF-RE-000.A |
+| `sba-sustainability-report-2025` | 17,394 wireless towers in the United States and its territories | p. 6 / 6 | 17,394 | `match` |  |
+| `sba-sustainability-report-2025` | 28,934 towers in [nine countries, South Africa and Tanzania] | p. 6 / 6 | 28,934 | `match` |  |
+| `sba-sustainability-report-2025` | each of our towers had an average of 1.8 tenants | p. 5 / 5 | 1.8 tenants per tower | `match` | also p. 130 |
+| `sba-sustainability-report-2025` | Scope 1 9.3 (thousands of mtCO2e, 2025) | p. 112 / 114 | 9.3 | `match` | Table 6, Emissions |
+| `sba-sustainability-report-2025` | Scope 2 (location-based) 22.6 | p. 112 / 114 | 22.6 location-based | `match` | Table 6 |
+| `sba-sustainability-report-2025` | Scope 2 (market-based) 14.6 | p. 112 / 114 | 14.6 market-based | `match` | Table 6; the statement on p. 117 prints 14,643 t |
+| `sba-sustainability-report-2025` | Total scope 1 and scope 2 (market-based) 23.9 | p. 112 / 114 | 23.9 | `match` | Table 6 |
+| `sba-sustainability-report-2025` | Category 1: Purchased goods and services 45.3 | p. 112 / 114 | 45.3 | `match` | Table 6 |
+| `sba-sustainability-report-2025` | Category 13: Downstream leased assets 127.5 | p. 112 / 114 | 127.5 | `match` | Table 6 |
+| `sba-sustainability-report-2025` | Total scope 3 216.4 | p. 112 / 114 | 216.4 | `match` | Table 6 |
+| `sba-sustainability-report-2025` | GHG intensity per tower 0.5 (mtCO2e) | p. 112 / 114 | 0.5 tCO2e per tower | `match` | Table 6 |
+| `sba-sustainability-report-2025` | Total electricity consumption 54.5 (thousands of MWh) | p. 113 / 115 | 54.5 thousand MWh | `match` | Table 7, Energy |
+| `sba-sustainability-report-2025` | Electricity from renewable sources 22.3 | p. 113 / 115 | 22.3 | `match` | Table 7 |
+| `sba-sustainability-report-2025` | Electricity from non-renewable sources 32.1 | p. 113 / 115 | 32.1 | `match` | Table 7 |
+| `sba-sustainability-report-2025` | Total fuel consumption 35.5 | p. 113 / 115 | 35.5 | `match` | Table 7 |
+| `sba-sustainability-report-2025` | savings per U.S. tower are approximately 1.5-2.0 MWh annually, equivalent to nearly 1 metric tonne of CO2e | p. 89 / 91 | 1.5 to 2.0 MWh per U.S. tower per year | `match` |  |
+| `sba-sustainability-report-2025` | More than 5,200 of our U.S. towers have LED lighting systems | p. 89 / 91 | more than 5,200 towers converted | `match` |  |
+| `sba-sustainability-report-2025` | Electricity intensity per tower (MWh/towers) 0.8 | p. 113 / 115 | 1.2 MWh per tower, by the card's own arithmetic | `differ` | The card says its 1.2 is arithmetic on 54.5 GWh over 46,328 towers and not a figure SBA publishes; the report prints its own intensity, 0.8 MWh per tower. The two differ by the data-centre and office load the 54.5 contains. Left unchanged for the owner. |
+| `adem-arcep` | Téléphones 116 578 847 (2020) | p. 51 / 51 | - | `no card value` | Tableau récapitulatif, nombre d'unités |
+| `adem-arcep` | Smartphones 69 600 000 (2020) | p. 51 / 51 | - | `no card value` | same table |
+| `adem-arcep` | Objets connectés IoT 244 520 241 (2020) | p. 51 / 51 | - | `no card value` | same table; 776 083 961 for 2030 and 3 552 333 067 for 2050 |
+| `itu-l1470-2020` | Emission factors including supply chain and grid losses, 2025: 0.351 kg CO2e/kWh (perspective A) | p. 6 / 14 | - | `no card value` | Table 1, electricity emission factors |
+| `itu-l1470-2020` | Emission factors used for the SBT initiative, 2025: 0.281 kg CO2e/kWh (perspective B) | p. 6 / 14 | - | `no card value` | Table 1; the card names the two perspectives and no value |
+| `itu-l1470-2020` | Mobile network electricity consumption 90 TWh, 48 Mt CO2e in both perspectives (2015) | p. 7 / 15 | - | `no card value` | Table 2, ICT sector baseline for 2015 |
+| `vantage-towers-sustainability-report-fy25` | Towers 48 167 (count) | p. 10 / 10 | 48,167 towers | `match` | Our Global Footprint |
+| `vantage-towers-sustainability-report-fy25` | 16 979 GBT sites | p. 8 / 8 | 16,979 ground-based towers | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | 29 424 RTT sites | p. 8 / 8 | 29,424 rooftop towers | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | 1 764 DAS and Small Cell sites | p. 8 / 8 | 1,764 DAS and small-cell sites | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Total Energy consumption 164 315 MWh | p. 46 / 46 | 164,315 MWh | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Renewable energy consumption 159 686 MWh | p. 46 / 46 | 159,686 MWh | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Non-renewable energy consumption 4 629 MWh | p. 46 / 46 | 4,629 MWh | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Total energy production 3 427 MWh | p. 46 / 46 | 3,427 MWh | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Scope 1 3 273 tCO2e | p. 46 / 46 | 3,273 | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Scope 2 (Market-based) 165 tCO2e | p. 46 / 46 | 165 | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Scope 3 338 575 tCO2e | p. 46 / 46 | 338,575 | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Category 1 Goods & Services 26 383 | p. 46 / 46 | 26,383 | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Category 2 Capital Goods 141 161 | p. 46 / 46 | 141,161 | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Category 13 Downstream leased assets 120 022 | p. 46 / 46 | 120,022 | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Category 15 Investments 35 543 | p. 46 / 46 | 35,543 | `match` |  |
+| `vantage-towers-sustainability-report-fy25` | Total 342 014 tCO2e | p. 46 / 46 | 342,014 | `match` | p. 10 prints a footprint total of 342 016 and states that rounding makes the page total 2 units higher than the calculated value |
+| `vantage-towers-sustainability-report-fy25` | GHG Footprint (2) 342 016 tCO2e | p. 10 / 10 | 342,014 | `note` | The page itself explains the difference as rounding; not a card error. |
+| `att-2025` | Scope 1 0.53M (million MT CO2e, 2025 bar) | p. 13 / 13 | - | `no card value` | AT&T GHG inventory chart, labels read from the page |
+| `att-2025` | Scope 2 (market-based) 3.31M | p. 13 / 13 | - | `no card value` | same chart |
+| `att-2025` | Scope 3 7.83M | p. 13 / 13 | - | `no card value` | same chart; 0.53 + 3.31 + 7.83 = 11.67 |
+| `att-2025` | Total reported emissions 11.67M (2025) | p. 13 / 13 | - | `no card value` | same chart |
+| `att-2025` | 459,700 MT CO2e and 4,386,172 MT CO2e | p. 13 / 13 | - | `no card value` | the two callout figures on the page |
+| `ghgp-corp-2004` | Table 1, Table 2, Figure 4 and the other counted tables are images: the text layer of the page holds no value | p. 30 / 30 | - | `not readable` | The page was opened and its text extracted; the table is a picture, so no figure is confirmed from it. |
+| `ghgp-scope3-standard-2011` | Figure 5.4: coal mining 5 t CO2e; generator 100 t CO2e for 100 MWh; T&D losses 10 t CO2e; end user 90 t CO2e | p. 42 / 44 | - | `no card value` | the standard says all numbers are illustrative only; emission factor 1 t CO2e/MWh |
+| `ghgp-scope3-standard-2011` | Emission factor of the electricity sold by Company B: 1 t CO2e/MWh | p. 42 / 44 | - | `no card value` | same figure |
+| `itu-l1480` | avoided carbon emissions of 31.0 T over this lifetime (offshore wind turbine) | p. 115 / 125 | - | `no card value` | Table VII.6, quantification of effect 2.a.1.a) |
+| `itu-l1480` | Emission factor 0.826 kgCO2e/km (light commercial vehicle, diesel, 7% biodiesel) | p. 115 / 125 | - | `no card value` | consequence 2.a.1.b, maintenance travel |
+| `ghgp-product-standard-2011` | Coconuts 327,812 ha in 1988, 174,000 ha in 2008, difference -153,812 ha | p. 124 / 126 | - | `no card value` | Table B.2, worked example on land-use change |
+| `ghgp-product-standard-2011` | % growth that can be covered by crop to crop conversion 27.4 | p. 124 / 126 | - | `no card value` | Table B.2 |
+
+## Cards
+
+One row per card: what was read, and whether the card now rests on a read page.
+
+| Card | Class | Figures read | Match | Differ | No card value | Not readable | Rests on a read page |
+|---|---|---:|---:|---:|---:|---:|---|
+| `telefonica-ar-2024` | `has-figures` | 7 | 0 | 0 | 7 | 0 | yes, 7 figures read; the card names no value |
+| `sba-sustainability-report-2025` | `has-figures` | 19 | 18 | 1 | 0 | 0 | yes, 18 of 19 named values matched; 1 differs |
+| `adem-arcep` | `has-figures` | 3 | 0 | 0 | 3 | 0 | yes, 3 figures read; the card names no value |
+| `itu-l1470-2020` | `has-figures` | 3 | 0 | 0 | 3 | 0 | yes, 3 figures read; the card names no value |
+| `vantage-towers-sustainability-report-fy25` | `has-figures` | 17 | 16 | 0 | 0 | 0 | yes, 16 figures matched |
+| `att-2025` | `has-figures` | 5 | 0 | 0 | 5 | 0 | yes, 5 figures read; the card names no value |
+| `ghgp-corp-2004` | `has-figures` | 1 | 0 | 0 | 0 | 1 | partly: the page was opened, its table is an image |
+| `ghgp-scope3-standard-2011` | `has-figures` | 2 | 0 | 0 | 2 | 0 | yes, 2 figures read; the card names no value |
+| `itu-l1480` | `has-figures` | 2 | 0 | 0 | 2 | 0 | yes, 2 figures read; the card names no value |
+| `ghgp-product-standard-2011` | `has-figures` | 2 | 0 | 0 | 2 | 0 | yes, 2 figures read; the card names no value |
+
+## The one difference
+
+`sba-sustainability-report-2025` says the portfolio electricity of 54.5 thousand MWh
+over 46,328 towers is about **1.2 MWh per tower**, and says in the same sentence that
+the quotient is the card's arithmetic and not a value SBA publishes. The report prints
+its own electricity intensity per tower on p. 113 (PDF 115): **0.8 MWh/tower**, because
+the 54.5 thousand MWh also covers data centres (13.2) and offices and warehouses (4.8).
+Both statements are true of the figures they use; the two intensities answer different
+questions. The card is left unchanged, and the owner decides whether the card should
+name 0.8 as the published intensity.
+
+## Documents not opened
+
+None. The four files fetched again answered HTTP 200 and matched the SHA-256 the card
+declares, so every figure above comes from a page of the declared file.
+
+## Not read
+
+- `ghgp-corp-2004`: the counted tables (Table 1, Table 2, Figure 4 and the rest) are
+  images. The text layer of the page holds no value, so no figure is confirmed from
+  them here.
+- The `att-2025` card says the 2023-2025 values sit in the Corporate Responsibility KPIs
+  table. That table is a page on the publisher's website, not in the PDF; the PDF prints
+  the 2025 bars in the chart on p. 13, which is what is registered. The website table
+  was not opened.
+- The remaining 45 cards of the 55 were not read in this batch.
+
+## Decision
+
+The owner decides: whether to keep the SBA card's 1.2 MWh per tower or to cite the
+published 0.8 beside it; whether the `ghgp-corp-2004` tables need an image read (OCR)
+before that card counts as read; and whether the next batch is the 45 cards that remain.
