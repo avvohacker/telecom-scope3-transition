@@ -8,6 +8,7 @@ rows stay `mismatch` and no value is changed.
 |---|---|---|---|---|---|
 | `bib-02` | `docs/numbers/bib.json` | `nearest 100 tCO2e` (value `100`) | no figure; only "Due to rounding, some of the totals and breakouts may differ." | Equinix 2025 Sustainability Data Summary, p. 3 | Page opened on 2026-12-11; that sentence is the only rounding statement, so the source is ambiguous and no value was changed. |
 | `eq-18` | `docs/numbers/company-data-cards.json` | `100 tCO2e` | same page, same sentence, no figure | Equinix 2025 Sustainability Data Summary, p. 3 | Same reading on 2026-12-11; both values and the page are recorded as an owner decision in `docs/reports/INDEX.md`. |
+| `sba-sustainability-report-2025` (no ledger row) | `sources/sba/sba-sustainability-report-2025.md` | `1.2 MWh per tower`, the card's arithmetic on 54.5 thousand MWh over 46,328 towers | "Electricity intensity per tower (MWh/towers) 1.0 0.9 0.8" | SBA 2025 Sustainability Report, Table 7, printed p. 113 (PDF p. 115) | Page opened on 2026-12-11. The owner ruled the source wins: the card now names the printed `0.8 MWh/tower`, and `1.2` is kept as history. Our 1.2 was wrong because 54.5 thousand MWh also covers data centres and offices. |
 
 The 2023-2025 cells on p. 3 are multiples of 100 (27,600;
 2,536,000; 2,478,700), so a precision of `100` is compatible with

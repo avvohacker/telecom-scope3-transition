@@ -15,8 +15,8 @@ Placings corrected).
 |---|---:|
 | Cards read | 55 |
 | Figures registered in total | 185 |
-| Card value matches the page | 105 |
-| Card value differs from the page | 1 |
+| Card value matches the page | 106 |
+| Card value differs from the page | 0 |
 | No card value to compare (the card names no figure) | 75 |
 | Image-only table (page opened, no text) | 1 |
 | Card and page differ in something other than the figure | 3 |
@@ -154,7 +154,7 @@ page, table or chapter the card names for it, or `-` when it names none. `State`
 | `sba-sustainability-report-2025` | Total fuel consumption 35.5 | p. 113 / 115 | - | 35.5 | `match` | Table 7 |
 | `sba-sustainability-report-2025` | savings per U.S. tower are approximately 1.5-2.0 MWh annually, equivalent to nearly 1 metric tonne of CO2e | p. 89 / 91 | - | 1.5 to 2.0 MWh per U.S. tower per year | `match` |  |
 | `sba-sustainability-report-2025` | More than 5,200 of our U.S. towers have LED lighting systems | p. 89 / 91 | - | more than 5,200 towers converted | `match` |  |
-| `sba-sustainability-report-2025` | Electricity intensity per tower (MWh/towers) 0.8 | p. 113 / 115 | - | 1.2 MWh per tower, by the card's own arithmetic | `differ` | The card says its 1.2 is arithmetic on 54.5 GWh over 46,328 towers and not a figure SBA publishes; the report prints its own intensity, 0.8 MWh per tower. The two differ by the data-centre and office load the 54.5 contains. Left unchanged for the owner. |
+| `sba-sustainability-report-2025` | Electricity intensity per tower (MWh/towers) 0.8 | p. 113 / 115 | - | 0.8 MWh/tower, the printed intensity | `match` | The card published 1.2 MWh per tower, its own arithmetic on 54.5 thousand MWh over 46,328 towers, until the owner's ruling of 2026-12-11; Table 7 prints 0.8, and the card now names it. An earlier note left the difference to the owner. |
 | `adem-arcep` | Téléphones 116 578 847 (2020) | p. 51 / 51 | - | - | `no card value` | Tableau récapitulatif, nombre d'unités |
 | `adem-arcep` | Smartphones 69 600 000 (2020) | p. 51 / 51 | - | - | `no card value` | same table |
 | `adem-arcep` | Objets connectés IoT 244 520 241 (2020) | p. 51 / 51 | - | - | `no card value` | same table; 776 083 961 for 2030 and 3 552 333 067 for 2050 |
@@ -430,14 +430,18 @@ the text layer, and whether the card now rests on a read page.
 | `oecd-networks` | 1 | 0 | 0 | 1 | 0 | `no figure named` | yes, p. 4 read; the card names no figure |
 | `sbti-cnzs-criteria-2026` | 1 | 1 | 0 | 0 | 0 | `readable` | yes, 1 figure read; the card's page holds |
 | `sbti-near-term-criteria-2026` | 1 | 1 | 0 | 0 | 0 | `readable` | yes, 1 figure read; the card's page holds |
-## The one difference
+## The one difference, settled
 
-`sba-sustainability-report-2025` says the portfolio electricity of 54.5 thousand MWh
-over 46,328 towers is about **1.2 MWh per tower**, and says in the same sentence that
-the quotient is the card's arithmetic and not a value SBA publishes. The report prints
-its own electricity intensity per tower on p. 113 (PDF 115): **0.8 MWh/tower**, because
-the 54.5 thousand MWh also covers data centres (13.2) and offices and warehouses (4.8).
-The card is unchanged; the owner decides whether it should name 0.8 beside its 1.2.
+`sba-sustainability-report-2025`, printed p. 113 (PDF p. 115), Table 7, prints
+"Electricity intensity per tower (MWh/towers) 1.0 0.9 0.8". The card published
+**1.2 MWh per tower**, its own arithmetic on 54.5 thousand MWh over 46,328 towers;
+the printed figure is **0.8**. The owner ruled on 2026-12-11 that the source wins,
+so the card now names the printed 0.8 and the 1.2 is kept only as history.
+
+Our 1.2 was wrong for this quantity: the 54.5 thousand MWh also covers data centres
+(13.2) and offices and warehouses (4.8), and the printed intensity divides the
+towers' electricity alone (38.5 thousand MWh) by the tower count. The row is now
+`match`, and no figure in the fifty-five cards differs from the page.
 
 Three further differences are not in the figure but in what surrounds it: Cellnex's
 site total is the sum of the ten printed country counts, its 400 GWh PPA is dated
@@ -466,7 +470,8 @@ and both pages the card names were read. The card is unchanged.
 
 ## Decision
 
-The owner decides: whether to keep the SBA card's 1.2 MWh per tower or to cite the
-published 0.8 beside it; whether the three note rows and the three remaining
+The owner decides: whether the three note rows and the three remaining
 placings need a card change; whether the `ghgp-corp-2004` image table should be read
 by machine, and by which tool; and whether the card-reading round is now complete.
+The SBA figure is settled: the owner ruled on 2026-12-11 that the source wins, and
+the card now names the printed 0.8.
