@@ -80,6 +80,86 @@
       "page": "p. 3, p. 10, p. 11, p. 20",
       "checked_on": "2026-12-12",
       "reason": "Page 3 lists the chapters, including Telecommunications Network Services, Desktop Managed Services and Cloud and Data Center Services; the TNS chapter's aim is on p. 10; Appendix A on transport substitution is on p. 11; allocation is section 1.8.4 on p. 20."
+    },
+    {
+      "key": "ghgp-scope2-guidance-2015",
+      "state": "checked",
+      "verdict": "contradicted",
+      "page": "p. 11, p. 60",
+      "checked_on": "2026-12-12",
+      "reason": "The eight Scope 2 Quality Criteria are printed in Table 7.1 on p. 60, but the guidance contains no case study: p. 11 tells readers to consult a separate \"supplemental compilation of case studies\", so the card's \"eleven short case studies\" is not in this file."
+    },
+    {
+      "key": "ghgp-scope3-standard-2011",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 64, p. 87, p. 88",
+      "checked_on": "2026-12-12",
+      "reason": "The fifteen scope 3 categories are named on p. 64; chapter 8, \"Allocating emissions\", opens on p. 87, and the quoted sentence \"When using primary data to calculate scope 3 emissions, companies should avoid or minimize allocation if possible\" prints on p. 88, one page after the page the card gives."
+    },
+    {
+      "key": "ifrs-s2",
+      "state": "checked",
+      "verdict": "contradicted",
+      "page": "p. 3, pp. 31-33, p. 44",
+      "checked_on": "2026-12-12",
+      "reason": "The standard is issued by the ISSB (p. 3), requires Scope 1, 2 and 3 disclosure (pp. 31-33) and applies from 1 January 2024 (p. 44), but the words \"double materiality\", \"materiality\" and \"ESRS\" never appear in it, so the card's double-materiality and ESRS-alignment claims are not in the document. The card body also leaves the SHA-256 blank and prints the SHA-256 of the empty string."
+    },
+    {
+      "key": "itu-e-2025",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 1, p. 3",
+      "checked_on": "2026-12-12",
+      "reason": "The cover reads \"Policy practices for e-waste management, Second edition - 2025\" (p. 1) and p. 3 describes the toolkit for policy-makers; the file is 46 pages, as the card says."
+    },
+    {
+      "key": "itu-l1024",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 26",
+      "checked_on": "2026-12-12",
+      "reason": "Tables 29 and 30 are on p. 26 with \"80 to 160 Mt CO2e\", \"around 10-20 Mt CO2e\" and \"0.12 to 0.25 t of CO2e\" per hour, as the card states."
+    },
+    {
+      "key": "itu-l1037",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "pp. 4-7, p. 17",
+      "checked_on": "2026-12-12",
+      "reason": "Clause 6 is on printed p. 4, clause 7 on p. 5 and clause 8, \"Handling: Collection, transportation, storage, dismantling, valorization and final disposal\", on printed p. 7 (PDF p. 13); Appendix I starts on printed p. 17."
+    },
+    {
+      "key": "itu-l1420-2012",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 1, pp. 5-7",
+      "checked_on": "2026-12-12",
+      "reason": "The quoted sentence opens clause 1 Scope on printed p. 1, and the boundary list of ICT goods, networks, services, support equipment and buildings is set out on pp. 5-7."
+    },
+    {
+      "key": "itu-l1470-2020",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 1, pp. 13-17",
+      "checked_on": "2026-12-12",
+      "reason": "The quoted scope sentence is on printed p. 1, and the two electricity perspectives A and B are sections 10.2 and 10.3 on pp. 13-17."
+    },
+    {
+      "key": "ngmn-esr",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 14, p. 15",
+      "checked_on": "2026-12-12",
+      "reason": "The leased-asset example is on p. 14 and the leased-site allocation passage on p. 15, inside section 2.2, as the card says."
+    },
+    {
+      "key": "pcaf-2025",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 41, p. 46",
+      "checked_on": "2026-12-12",
+      "reason": "The sentence \"This ratio is called the attribution factor\" and Table 5.1-1 are on p. 41; Table 5.1-2, the five-point data quality score, is on p. 46."
     }
   ]
 }

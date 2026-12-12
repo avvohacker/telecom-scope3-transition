@@ -221,6 +221,11 @@ def render(queue, record, today=None):
         elif entry and entry.get("verdict"):
             row["state"] = "checked"
             row["note"] = "%s, %s" % (entry["verdict"], entry.get("page", "no page"))
+        elif not row["held"]:
+            # A file we do not hold is a fact about the holdings, not a
+            # person's decision: the row is blocked by the data itself.
+            row["state"] = "blocked"
+            row["note"] = "no tracked file under `.verify/` has the card's SHA-256"
         else:
             row["state"] = "open"
             row["note"] = ""
@@ -242,7 +247,9 @@ def render(queue, record, today=None):
         "the repository comes first, then the card with more ledger rows.\n",
         "- `checked` means a person read the held file and recorded the page; `blocked` "
         "means the file is not in the repository or cannot be read; `open` means nobody "
-        "has looked yet.\n\n",
+        "has looked yet.\n",
+        "- A row whose file is not in the repository is `blocked` by the data, not by a "
+        "person: the queue cannot read what it does not hold.\n\n",
         "## Queue (" + str(len(queue)) + ")\n\n",
         "| # | Card | Group | File held | Ledger rows | State | Note |\n",
         "|---:|---|---|---|---:|---|---|\n",

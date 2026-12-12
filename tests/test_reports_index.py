@@ -7,6 +7,12 @@ committed files with git and reads the index text. It accepts a file
 list and index text as inputs, so the negative case (a report missing
 from the index) is proven on synthetic data, not by breaking the
 committed index.
+
+The same rule is checked against the files git does *not* track yet. A
+new report is invisible to ``git ls-files`` until someone stages it, so a
+run that only lists tracked files passes exactly while the mistake is
+still possible, and the build then fails on the commit. The untracked
+check closes that window: it sees the file before the commit does.
 """
 
 from __future__ import annotations
@@ -50,6 +56,25 @@ def committed_report_paths():
     )
 
 
+def untracked_report_paths():
+    """List files under docs/reports/ that git does not track.
+
+    These are the files a commit can add without the index ever naming
+    them: ``git ls-files`` skips them until they are staged, so the
+    tracked-file check above cannot see them. ``--others`` lists the
+    untracked files and ``--exclude-standard`` respects .gitignore, so a
+    deliberately ignored scratch file is not reported.
+    """
+    out = subprocess.run(
+        ["git", "ls-files", "--others", "--exclude-standard", "docs/reports/"],
+        cwd=ROOT, capture_output=True, text=True, check=True,
+    ).stdout
+    prefix = "docs/reports/"
+    return sorted(
+        line[len(prefix):] for line in out.splitlines() if line.startswith(prefix)
+    )
+
+
 class ReportsIndexTest(unittest.TestCase):
     def test_every_committed_report_is_listed(self):
         self.assertTrue(INDEX.is_file(), f"missing index: {INDEX}")
@@ -76,6 +101,30 @@ class ReportsIndexTest(unittest.TestCase):
         index_text = "# Reports index\n\n| [a.md](a.md) | 2026-12-10 |\n"
         missing = find_missing(["a.md", "new-report.md", "INDEX.md"], index_text)
         self.assertEqual(missing, ["docs/reports/new-report.md"])
+
+    def test_no_untracked_report_is_missing_from_the_index(self):
+        # The trap: a new report is untracked until it is staged, so the
+        # tracked-file check above passes while the commit would fail.
+        # This test looks at the untracked files too, so the local run
+        # fails in the same case the build does.
+        missing = find_missing(
+            untracked_report_paths(), INDEX.read_text(encoding="utf-8")
+        )
+        self.assertEqual(
+            missing, [],
+            "untracked files under docs/reports/ that INDEX.md does not link "
+            "(link them, or remove them before the commit): " + ", ".join(missing),
+        )
+
+    def test_untracked_report_is_detected(self):
+        # Positive proof on synthetic input: an untracked report that the
+        # index does not link is reported by the same function.
+        index_text = ("# Reports index\n\n| [a.md](a.md) | 2026-12-10 |\n"
+                      "| [a.json](a.json) | 2026-12-10 |\n")
+        self.assertEqual(
+            find_missing(["a.md", "a.json", "new.json"], index_text),
+            ["docs/reports/new.json"],
+        )
 
 
 if __name__ == "__main__":

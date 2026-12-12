@@ -7,6 +7,7 @@
 - A card is in the queue when it holds a file, the corpus cites it, and the register records no page-level check (`value` or `ocr`) for it.
 - Order: a card whose figures appear on a published numbers page first, then a card cited in a chapter, then the rest. Inside a group, a card whose file is in the repository comes first, then the card with more ledger rows.
 - `checked` means a person read the held file and recorded the page; `blocked` means the file is not in the repository or cannot be read; `open` means nobody has looked yet.
+- A row whose file is not in the repository is `blocked` by the data, not by a person: the queue cannot read what it does not hold.
 
 ## Queue (68)
 
@@ -22,72 +23,72 @@
 | 8 | `ghgp-corp-2004` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 10, p. 19, p. 20 |
 | 9 | `ghgp-faq` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 1 |
 | 10 | `ghgp-ict-sector-guidance-2017` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 3, p. 10, p. 11, p. 20 |
-| 11 | `ghgp-scope2-guidance-2015` | cited in a chapter | yes | 0 | `open` |  |
-| 12 | `ghgp-scope3-standard-2011` | cited in a chapter | yes | 0 | `open` |  |
-| 13 | `ifrs-s2` | cited in a chapter | yes | 0 | `open` |  |
-| 14 | `itu-e-2025` | cited in a chapter | yes | 0 | `open` |  |
-| 15 | `itu-l1024` | cited in a chapter | yes | 0 | `open` |  |
-| 16 | `itu-l1037` | cited in a chapter | yes | 0 | `open` |  |
-| 17 | `itu-l1420-2012` | cited in a chapter | yes | 0 | `open` |  |
-| 18 | `itu-l1470-2020` | cited in a chapter | yes | 0 | `open` |  |
-| 19 | `ngmn-esr` | cited in a chapter | yes | 0 | `open` |  |
-| 20 | `pcaf-2025` | cited in a chapter | yes | 0 | `open` |  |
+| 11 | `ghgp-scope2-guidance-2015` | cited in a chapter | yes | 0 | `checked` | contradicted, p. 11, p. 60 |
+| 12 | `ghgp-scope3-standard-2011` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 64, p. 87, p. 88 |
+| 13 | `ifrs-s2` | cited in a chapter | yes | 0 | `checked` | contradicted, p. 3, pp. 31-33, p. 44 |
+| 14 | `itu-e-2025` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 1, p. 3 |
+| 15 | `itu-l1024` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 26 |
+| 16 | `itu-l1037` | cited in a chapter | yes | 0 | `checked` | confirmed, pp. 4-7, p. 17 |
+| 17 | `itu-l1420-2012` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 1, pp. 5-7 |
+| 18 | `itu-l1470-2020` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 1, pp. 13-17 |
+| 19 | `ngmn-esr` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 14, p. 15 |
+| 20 | `pcaf-2025` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 41, p. 46 |
 | 21 | `sbti-cnzs-2026` | cited in a chapter | yes | 0 | `open` |  |
 | 22 | `tpt-disclosure-framework-2023` | cited in a chapter | yes | 0 | `open` |  |
 | 23 | `world-bank-greentel` | cited in a chapter | yes | 0 | `open` |  |
-| 24 | `cordella-2021` | cited in a chapter | no | 2 | `open` |  |
-| 25 | `iea-key-ai-2026` | cited in a chapter | no | 2 | `open` |  |
-| 26 | `adem-arcep` | cited in a chapter | no | 0 | `open` |  |
-| 27 | `bieser-2024` | cited in a chapter | no | 0 | `open` |  |
-| 28 | `connect-europe-2026` | cited in a chapter | no | 0 | `open` |  |
-| 29 | `csrd-2022-2464` | cited in a chapter | no | 0 | `open` |  |
-| 30 | `dt-cr-2025` | cited in a chapter | no | 0 | `open` |  |
-| 31 | `ecorating-methodology` | cited in a chapter | no | 0 | `open` |  |
-| 32 | `ericsson-ran` | cited in a chapter | no | 0 | `open` |  |
-| 33 | `esrs-2023-2772` | cited in a chapter | no | 0 | `open` |  |
-| 34 | `esrs-vc-2026-1560` | cited in a chapter | no | 0 | `open` |  |
-| 35 | `ghgp-cs-p1-2025` | cited in a chapter | no | 0 | `open` |  |
-| 36 | `ghgp-iso-2026` | cited in a chapter | no | 0 | `open` |  |
-| 37 | `ghgp-product-standard-2011` | cited in a chapter | no | 0 | `open` |  |
-| 38 | `ghgp-s3-p1-2026` | cited in a chapter | no | 0 | `open` |  |
-| 39 | `ghgp-scope3-calculation-guidance-2013` | cited in a chapter | no | 0 | `open` |  |
-| 40 | `gsma-circ` | cited in a chapter | no | 0 | `open` |  |
-| 41 | `gsma-mnz-2024` | cited in a chapter | no | 0 | `open` |  |
-| 42 | `itu-l1390` | cited in a chapter | no | 0 | `open` |  |
-| 43 | `itu-l1410` | cited in a chapter | no | 0 | `open` |  |
-| 44 | `itu-l1450` | cited in a chapter | no | 0 | `open` |  |
-| 45 | `itu-l1480` | cited in a chapter | no | 0 | `open` |  |
-| 46 | `itu-sup57-2023` | cited in a chapter | no | 0 | `open` |  |
-| 47 | `itu-sup64` | cited in a chapter | no | 0 | `open` |  |
-| 48 | `jrc-2020` | cited in a chapter | no | 0 | `open` |  |
-| 49 | `oecd-networks` | cited in a chapter | no | 0 | `open` |  |
-| 50 | `sbti-cnz-v2-clar-2026` | cited in a chapter | no | 0 | `open` |  |
-| 51 | `sbti-cnzs-v2-2026` | cited in a chapter | no | 0 | `open` |  |
-| 52 | `sbti-ict-2020` | cited in a chapter | no | 0 | `open` |  |
-| 53 | `unctad-der-2024` | cited in a chapter | no | 0 | `open` |  |
+| 24 | `cordella-2021` | cited in a chapter | no | 2 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 25 | `iea-key-ai-2026` | cited in a chapter | no | 2 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 26 | `adem-arcep` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 27 | `bieser-2024` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 28 | `connect-europe-2026` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 29 | `csrd-2022-2464` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 30 | `dt-cr-2025` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 31 | `ecorating-methodology` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 32 | `ericsson-ran` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 33 | `esrs-2023-2772` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 34 | `esrs-vc-2026-1560` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 35 | `ghgp-cs-p1-2025` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 36 | `ghgp-iso-2026` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 37 | `ghgp-product-standard-2011` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 38 | `ghgp-s3-p1-2026` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 39 | `ghgp-scope3-calculation-guidance-2013` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 40 | `gsma-circ` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 41 | `gsma-mnz-2024` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 42 | `itu-l1390` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 43 | `itu-l1410` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 44 | `itu-l1450` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 45 | `itu-l1480` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 46 | `itu-sup57-2023` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 47 | `itu-sup64` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 48 | `jrc-2020` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 49 | `oecd-networks` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 50 | `sbti-cnz-v2-clar-2026` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 51 | `sbti-cnzs-v2-2026` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 52 | `sbti-ict-2020` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 53 | `unctad-der-2024` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 54 | `bt-ar-2026` | cited elsewhere | yes | 3 | `open` |  |
 | 55 | `bt-ar-2025` | cited elsewhere | yes | 1 | `open` |  |
 | 56 | `att-2025` | cited elsewhere | yes | 0 | `open` |  |
 | 57 | `bt-crp-2025` | cited elsewhere | yes | 0 | `open` |  |
 | 58 | `cellnex-integrated-annual-report-2024` | cited elsewhere | yes | 0 | `open` |  |
 | 59 | `tim-climate-transition-plan-2026` | cited elsewhere | yes | 0 | `open` |  |
-| 60 | `att-crkpi-2025` | cited elsewhere | no | 3 | `open` |  |
-| 61 | `telefonica-aenor-2025` | cited elsewhere | no | 2 | `open` |  |
-| 62 | `tmobile-2025` | cited elsewhere | no | 2 | `open` |  |
-| 63 | `bt-esg-2025` | cited elsewhere | no | 0 | `open` |  |
-| 64 | `bt-method-2025` | cited elsewhere | no | 0 | `open` |  |
-| 65 | `bt-scope3-2025` | cited elsewhere | no | 0 | `open` |  |
-| 66 | `tmobile-crr-2025` | cited elsewhere | no | 0 | `open` |  |
-| 67 | `vodafone-ar-2025` | cited elsewhere | no | 0 | `open` |  |
-| 68 | `vodafone-esg-2025` | cited elsewhere | no | 0 | `open` |  |
+| 60 | `att-crkpi-2025` | cited elsewhere | no | 3 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 61 | `telefonica-aenor-2025` | cited elsewhere | no | 2 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 62 | `tmobile-2025` | cited elsewhere | no | 2 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 63 | `bt-esg-2025` | cited elsewhere | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 64 | `bt-method-2025` | cited elsewhere | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 65 | `bt-scope3-2025` | cited elsewhere | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 66 | `tmobile-crr-2025` | cited elsewhere | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 67 | `vodafone-ar-2025` | cited elsewhere | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 68 | `vodafone-esg-2025` | cited elsewhere | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 
 ## Count
 
 | State | Cards |
 |---|---:|
-| `open` | 58 |
-| `checked` | 10 |
-| `blocked` | 0 |
+| `open` | 9 |
+| `checked` | 20 |
+| `blocked` | 39 |
 | **Total** | **68** |
 
 ## Checks recorded
@@ -102,3 +103,55 @@
 - **`ghgp-corp-2004`** — confirmed, p. 10, p. 19, p. 20. The principles, including relevance and completeness, are on p. 10; p. 19 says companies choose between the operational control and the financial control criteria, and p. 20 defines both.
 - **`ghgp-faq`** — confirmed, p. 1. Page 1 opens the June 2022 Scope 3 FAQ with its question list on scope 3 accounting, goals, categories and methods.
 - **`ghgp-ict-sector-guidance-2017`** — confirmed, p. 3, p. 10, p. 11, p. 20. Page 3 lists the chapters, including Telecommunications Network Services, Desktop Managed Services and Cloud and Data Center Services; the TNS chapter's aim is on p. 10; Appendix A on transport substitution is on p. 11; allocation is section 1.8.4 on p. 20.
+- **`ghgp-scope2-guidance-2015`** — contradicted, p. 11, p. 60. The eight Scope 2 Quality Criteria are printed in Table 7.1 on p. 60, but the guidance contains no case study: p. 11 tells readers to consult a separate "supplemental compilation of case studies", so the card's "eleven short case studies" is not in this file.
+- **`ghgp-scope3-standard-2011`** — confirmed, p. 64, p. 87, p. 88. The fifteen scope 3 categories are named on p. 64; chapter 8, "Allocating emissions", opens on p. 87, and the quoted sentence "When using primary data to calculate scope 3 emissions, companies should avoid or minimize allocation if possible" prints on p. 88, one page after the page the card gives.
+- **`ifrs-s2`** — contradicted, p. 3, pp. 31-33, p. 44. The standard is issued by the ISSB (p. 3), requires Scope 1, 2 and 3 disclosure (pp. 31-33) and applies from 1 January 2024 (p. 44), but the words "double materiality", "materiality" and "ESRS" never appear in it, so the card's double-materiality and ESRS-alignment claims are not in the document. The card body also leaves the SHA-256 blank and prints the SHA-256 of the empty string.
+- **`itu-e-2025`** — confirmed, p. 1, p. 3. The cover reads "Policy practices for e-waste management, Second edition - 2025" (p. 1) and p. 3 describes the toolkit for policy-makers; the file is 46 pages, as the card says.
+- **`itu-l1024`** — confirmed, p. 26. Tables 29 and 30 are on p. 26 with "80 to 160 Mt CO2e", "around 10-20 Mt CO2e" and "0.12 to 0.25 t of CO2e" per hour, as the card states.
+- **`itu-l1037`** — confirmed, pp. 4-7, p. 17. Clause 6 is on printed p. 4, clause 7 on p. 5 and clause 8, "Handling: Collection, transportation, storage, dismantling, valorization and final disposal", on printed p. 7 (PDF p. 13); Appendix I starts on printed p. 17.
+- **`itu-l1420-2012`** — confirmed, p. 1, pp. 5-7. The quoted sentence opens clause 1 Scope on printed p. 1, and the boundary list of ICT goods, networks, services, support equipment and buildings is set out on pp. 5-7.
+- **`itu-l1470-2020`** — confirmed, p. 1, pp. 13-17. The quoted scope sentence is on printed p. 1, and the two electricity perspectives A and B are sections 10.2 and 10.3 on pp. 13-17.
+- **`ngmn-esr`** — confirmed, p. 14, p. 15. The leased-asset example is on p. 14 and the leased-site allocation passage on p. 15, inside section 2.2, as the card says.
+- **`pcaf-2025`** — confirmed, p. 41, p. 46. The sentence "This ratio is called the attribution factor" and Table 5.1-1 are on p. 41; Table 5.1-2, the five-point data quality score, is on p. 46.
+
+## Blocked
+
+- **`cordella-2021`** — no tracked file under `.verify/` has the card's SHA-256
+- **`iea-key-ai-2026`** — no tracked file under `.verify/` has the card's SHA-256
+- **`adem-arcep`** — no tracked file under `.verify/` has the card's SHA-256
+- **`bieser-2024`** — no tracked file under `.verify/` has the card's SHA-256
+- **`connect-europe-2026`** — no tracked file under `.verify/` has the card's SHA-256
+- **`csrd-2022-2464`** — no tracked file under `.verify/` has the card's SHA-256
+- **`dt-cr-2025`** — no tracked file under `.verify/` has the card's SHA-256
+- **`ecorating-methodology`** — no tracked file under `.verify/` has the card's SHA-256
+- **`ericsson-ran`** — no tracked file under `.verify/` has the card's SHA-256
+- **`esrs-2023-2772`** — no tracked file under `.verify/` has the card's SHA-256
+- **`esrs-vc-2026-1560`** — no tracked file under `.verify/` has the card's SHA-256
+- **`ghgp-cs-p1-2025`** — no tracked file under `.verify/` has the card's SHA-256
+- **`ghgp-iso-2026`** — no tracked file under `.verify/` has the card's SHA-256
+- **`ghgp-product-standard-2011`** — no tracked file under `.verify/` has the card's SHA-256
+- **`ghgp-s3-p1-2026`** — no tracked file under `.verify/` has the card's SHA-256
+- **`ghgp-scope3-calculation-guidance-2013`** — no tracked file under `.verify/` has the card's SHA-256
+- **`gsma-circ`** — no tracked file under `.verify/` has the card's SHA-256
+- **`gsma-mnz-2024`** — no tracked file under `.verify/` has the card's SHA-256
+- **`itu-l1390`** — no tracked file under `.verify/` has the card's SHA-256
+- **`itu-l1410`** — no tracked file under `.verify/` has the card's SHA-256
+- **`itu-l1450`** — no tracked file under `.verify/` has the card's SHA-256
+- **`itu-l1480`** — no tracked file under `.verify/` has the card's SHA-256
+- **`itu-sup57-2023`** — no tracked file under `.verify/` has the card's SHA-256
+- **`itu-sup64`** — no tracked file under `.verify/` has the card's SHA-256
+- **`jrc-2020`** — no tracked file under `.verify/` has the card's SHA-256
+- **`oecd-networks`** — no tracked file under `.verify/` has the card's SHA-256
+- **`sbti-cnz-v2-clar-2026`** — no tracked file under `.verify/` has the card's SHA-256
+- **`sbti-cnzs-v2-2026`** — no tracked file under `.verify/` has the card's SHA-256
+- **`sbti-ict-2020`** — no tracked file under `.verify/` has the card's SHA-256
+- **`unctad-der-2024`** — no tracked file under `.verify/` has the card's SHA-256
+- **`att-crkpi-2025`** — no tracked file under `.verify/` has the card's SHA-256
+- **`telefonica-aenor-2025`** — no tracked file under `.verify/` has the card's SHA-256
+- **`tmobile-2025`** — no tracked file under `.verify/` has the card's SHA-256
+- **`bt-esg-2025`** — no tracked file under `.verify/` has the card's SHA-256
+- **`bt-method-2025`** — no tracked file under `.verify/` has the card's SHA-256
+- **`bt-scope3-2025`** — no tracked file under `.verify/` has the card's SHA-256
+- **`tmobile-crr-2025`** — no tracked file under `.verify/` has the card's SHA-256
+- **`vodafone-ar-2025`** — no tracked file under `.verify/` has the card's SHA-256
+- **`vodafone-esg-2025`** — no tracked file under `.verify/` has the card's SHA-256
