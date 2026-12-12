@@ -13,7 +13,7 @@ The repository contains **136 source cards** under `sources/`, organized in subd
 - **Total source cards:** 136
 - **Keys cited in `coverage.md`:** 87 (subset of the 136)
 - **Uncited cards:** 49 (sources present but not referenced in the coverage table)
-  - **Retirement candidates:** 10 of the 49 appear in `docs/sources/card-classification.json`, a list of 21 cards (one entry, `cycle-index`, is not a card)
+  - **Retirement candidates:** 10 of the 49 appeared in `docs/sources/card-classification.json`, a hand-kept list of 21 cards (one entry, `cycle-index`, is not a card) that was removed on 2026-12-12; the register now computes the list from the corpus
   - **Other uncited cards:** 39
 
 ## Two-Column Verification Register

@@ -253,29 +253,49 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Note: a duplicate key appears as one row in the table; the full paths are listed here.*
 
-*Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-09). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 64 of the 94 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
+*Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Retirement candidates (21 source cards without active verification; decision of removal reserved to the owner):
+## Cards the corpus never names (35, computed on 2026-12-12)
 
-- **adem/adem-arcep.md**
-- **americantower/american-tower-energy-ghg-data-supplement-2025.md**
-- **americantower/american-tower-sustainability-report-2025.md**
-- **att/att-2025.md**
-- **att/att-ghg-2025.md**
-- **belkhir/belkhir-elmeligi-ict-footprint-2018.md**
-- **bieser/bieser-2024.md**
-- **cisco/cisco-8011-lca-2023.md**
-- **cisco/cisco-8201-sys-lca-2024.md**
-- **cisco/cisco-c8300-1n1s-6t-lca-2024.md**
-- **cisco/cisco-c9300-48p-lca-2024.md**
-- **cisco/cisco-c9500-48y4c-lca-2024.md**
-- **cisco/cisco-ir1101-k9-lca-2024.md**
-- **cisco/cisco-mds-9148v-pcf-2025.md**
-- **cisco/cisco-n9324c-se1u-lca-2025.md**
-- **ckh/ckh-ghg.md**
-- **connect/connect-europe-2026.md**
-- **cordella-2021.md**
-- **eu/csrd-2022-2464.md**
-- **eu/csrd-2026-470.md**
-- **oecd/oecd-networks.md**
+A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
+
+Removal is the owner's decision; this tool only computes the list.
+
+- **belkhir/belkhir-elmeligi-ict-footprint-2018.md** — no file
+- **bt/bt-climate-transition-plan-2025.md** — file held
+- **cellnex/cellnex-climate-transition-plan-2026.md** — file held
+- **cisco/cisco-8011-lca-2023.md** — file held
+- **cisco/cisco-8201-sys-lca-2024.md** — file held
+- **cisco/cisco-c8300-1n1s-6t-lca-2024.md** — file held
+- **cisco/cisco-c9300-48p-lca-2024.md** — file held
+- **cisco/cisco-c9500-48y4c-lca-2024.md** — file held
+- **cisco/cisco-ir1101-k9-lca-2024.md** — file held
+- **cisco/cisco-mds-9148v-pcf-2025.md** — file held
+- **cisco/cisco-n9324c-se1u-lca-2025.md** — file held
+- **ericsson/ericsson-no-public-product-pcf.md** — no file
+- **freitag/freitag-ict-climate-critique-2021.md** — file held
+- **gsma/gsma-esg-metrics-2024.md** — file held
+- **gsma/gsmai-5g-energy-2020.md** — no file
+- **gsma/gsmai-true-north-2024.md** — file held
+- **eu/ifrs-transition-guidance.md** — file held
+- **itu/itu-l1450-2025.md** — file held
+- **lovehagen/lovehagen-user-devices-embodied-2023.md** — no file
+- **lunden/lunden-european-telecom-operators-2022.md** — file held
+- **malmodin/malmodin-ict-sector-2020-outcome.md** — no file
+- **malmodin/malmodin-lunden-ict-em-2018.md** — file held
+- **mytton/mytton-network-energy-power-model-2024.md** — file held
+- **nokia/nokia-epd-no-public-declaration.md** — no file
+- **orange/orange-cdp-climate-response-2026.md** — no file
+- **orange/orange-climate-transition-plan-2025.md** — file held
+- **radonjic/radonjic-tompa-telecom-scope3-2018.md** — no file
+- **sba/sba-sustainability-report-2025.md** — file held
+- **sbti/sbti-cnzs-criteria-2026.md** — file held
+- **sbti/sbti-near-term-criteria-2026.md** — file held
+- **telefonica/telefonica-ar-2024.md** — file held
+- **telefonica/telefonica-climate-action-plan-2026.md** — file held
+- **tim/tim-brasil-cdp-climate-response-2026.md** — file held
+- **vantage/vantage-towers-sustainability-report-fy25.md** — file held
+- **vodafone/vodafone-climate-transition-plan-2025-2027.md** — file held
+
+*Recorded judgement: none. `docs/sources/retirement-decisions.json` was read against these verdicts on 2026-12-12 and holds no entry. The file is kept by the repository owner; an entry there is a judgement, not a computation.*
 

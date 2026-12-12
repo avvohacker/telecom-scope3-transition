@@ -8,6 +8,11 @@ with two distinct columns:
   - verdict: from the verification state file (ok, mismatch, unreachable,
     wrong-endpoint, blocked-by-cdn, no-url, never-verified)
 
+The retirement list at the end is derived from the corpus on every run: a card
+is listed when nothing in the corpus rests on it (see RETIREMENT_RULE). The
+only hand-kept input is docs/sources/retirement-decisions.json, which records
+the owner's judgement and is dated.
+
 Usage:
     python3 tools/build_verification.py      # regenerate verification.md
     python3 tools/build_verification.py --check  # regenerate in memory and
@@ -29,10 +34,26 @@ STATE_FILE = os.path.join(DOCS_SOURCES_DIR, "verification-state.json")
 REGISTER_FILE = os.path.join(DOCS_SOURCES_DIR, "verification.md")
 REPORT_FILE = os.path.join(PROJECT_ROOT, "docs", "reports", "verify-sources.md")
 VALUE_COVERAGE_FILE = os.path.join(PROJECT_ROOT, "docs", "reports", "ledger-values-coverage.json")
+CORPUS_DIR = os.path.join(PROJECT_ROOT, "corpus")
+BIBLIOGRAPHY_FILE = os.path.join(CORPUS_DIR, "reference", "bibliography.md")
+NUMBERS_DIR = os.path.join(PROJECT_ROOT, "docs", "numbers")
+DECISIONS_FILE = os.path.join(DOCS_SOURCES_DIR, "retirement-decisions.json")
+
+# The one place the retirement rule is written. The register quotes it word for
+# word, so a reader can check the page against this sentence.
+RETIREMENT_RULE = (
+    "A card is a retirement candidate when nothing in the corpus rests on it: "
+    "no `key_sources` list names its key, no citation quotes it, the bibliography "
+    "has no entry for it, and no numbers ledger row uses it as its card."
+)
 
 # A front-matter field is `name: value` on one line. The value may be quoted.
 FIELD_RE = re.compile(r"^([A-Za-z_][A-Za-z0-9_]*)\s*:\s*(.*?)\s*$", re.MULTILINE)
 FRONT_MATTER_RE = re.compile(r"^---\n(.*?)\n---", re.DOTALL)
+# A citation names its key as `[KEY, ...]` or `[KEY]`.
+CITATION_RE = re.compile(r"\[([A-Z0-9][A-Z0-9-]*[A-Z0-9])(?=[,\]])")
+KEY_SOURCES_RE = re.compile(r"^key_sources:\s*\[(.*?)\]", re.MULTILINE)
+BIB_ENTRY_RE = re.compile(r"^### ([A-Za-z0-9-]+)\s*$", re.MULTILINE)
 
 
 def parse_card_front_matter(filepath):
@@ -138,20 +159,99 @@ def card_key_from_file(filepath):
     return fields.get("id", os.path.splitext(os.path.basename(filepath))[0])
 
 
-def load_classification():
-    """Load the card-classification.json file.
+def corpus_named_keys(corpus_dir=CORPUS_DIR, bibliography_file=BIBLIOGRAPHY_FILE):
+    """Return every citation key the corpus names.
 
-    Returns dict with retirement_candidates list, or None if file doesn't exist.
+    The three places a key can be named: a `key_sources` list in a chapter or a
+    reference page, a citation `[KEY, ...]` or `[KEY]` in the text, and a
+    `### KEY` entry in the bibliography. Nothing is typed; the files decide.
     """
-    cls_path = os.path.join(PROJECT_ROOT, "docs", "sources", "card-classification.json")
-    if not os.path.exists(cls_path):
+    named = set()
+    for root, dirs, files in os.walk(corpus_dir):
+        dirs.sort()
+        for name in sorted(files):
+            if not name.endswith(".md"):
+                continue
+            try:
+                with open(os.path.join(root, name), "r", encoding="utf-8", errors="replace") as handle:
+                    text = handle.read()
+            except OSError:
+                continue
+            body = text
+            front = FRONT_MATTER_RE.search(text)
+            if front:
+                listed = KEY_SOURCES_RE.search(front.group(1))
+                if listed:
+                    named.update(part.strip().strip('"').upper()
+                                 for part in listed.group(1).split(",") if part.strip())
+                body = text[front.end():]
+            named.update(key.upper() for key in CITATION_RE.findall(body))
+    try:
+        with open(bibliography_file, "r", encoding="utf-8", errors="replace") as handle:
+            named.update(key.upper() for key in BIB_ENTRY_RE.findall(handle.read()))
+    except OSError:
+        pass
+    return named
+
+
+def ledger_card_keys(numbers_dir=NUMBERS_DIR):
+    """Return the card keys that numbers ledger rows use as their card."""
+    cards = set()
+    for root, dirs, files in os.walk(numbers_dir):
+        dirs.sort()
+        for name in sorted(files):
+            if not name.endswith(".json"):
+                continue
+            try:
+                with open(os.path.join(root, name), "r", encoding="utf-8") as handle:
+                    data = json.load(handle)
+            except (OSError, ValueError):
+                continue
+            rows = data.get("rows", []) if isinstance(data, dict) else []
+            for row in rows:
+                if isinstance(row, dict) and row.get("card"):
+                    cards.add(row["card"])
+    return cards
+
+
+def load_retirement_decisions(path=DECISIONS_FILE):
+    """Read the owner's recorded decisions on the retirement list, or None.
+
+    The file is a judgement, not a computation. It records `recorded_on` (the
+    day the decisions were read against the verdicts), `kept_by` (who keeps
+    them) and `entries`, one per card that a judgement keeps off the list.
+    """
+    if not os.path.exists(path):
         return None
     try:
-        with open(cls_path, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        return data
-    except Exception:
+        with open(path, "r", encoding="utf-8") as handle:
+            data = json.load(handle)
+    except (OSError, ValueError):
         return None
+    return data if isinstance(data, dict) else None
+
+
+def retirement_candidates(results, named_keys, ledger_cards):
+    """Return the card rows that nothing in the corpus rests on."""
+    candidates = []
+    for result in results:
+        keys = set(result.get("corpus_keys") or []) | {result["key"].upper()}
+        if keys & named_keys:
+            continue
+        if result["key"] in ledger_cards:
+            continue
+        candidates.append(result)
+    return candidates
+
+
+def parse_corpus_keys(value):
+    """Read the keys of a `corpus_keys: [A, B]` front-matter field."""
+    if not value:
+        return []
+    inner = value.strip()
+    if inner.startswith("[") and inner.endswith("]"):
+        inner = inner[1:-1]
+    return [part.strip().strip('"').upper() for part in inner.split(",") if part.strip()]
 
 
 def gather_card_data():
@@ -182,6 +282,8 @@ def gather_card_data():
                     "has_sha256": fields.get("sha256") is not None,
                     "has_bytes": fields.get("bytes") is not None,
                     "has_pages": fields.get("pages") is not None,
+                    "corpus_keys": parse_corpus_keys(fields.get("corpus_keys")),
+                    "status": fields.get("status"),
                 }
             cards[key]["files"].append(relative)
 
@@ -260,6 +362,8 @@ def gather_verdicts(cards, state_data, report_verdicts=None):
             "verdict": verdict,
             "evidence": evidence,
             "is_never_verified": is_never,
+            "corpus_keys": card["corpus_keys"],
+            "status": card["status"],
             "file": card["file"],
             "files": card["files"],
             "is_duplicate": card["is_duplicate"],
@@ -277,42 +381,57 @@ def count_verdicts(results):
     return counts
 
 
-def retirement_section(cards, classification):
-    """Generate the Retirement candidates section from classification JSON.
+def retirement_section(results, decisions, named_keys=None, ledger_cards=None):
+    """Generate the retirement section from the corpus, never from a typed list.
 
     Args:
-        cards: list of card dicts from gather_card_data()
-        classification: dict loaded from card-classification.json
+        results: card rows from gather_verdicts()
+        decisions: dict from load_retirement_decisions(), or None
+        named_keys: keys the corpus names, computed when omitted
+        ledger_cards: card keys a numbers ledger row uses, computed when omitted
 
     Returns:
-        Markdown section string for ## Retirement candidates
+        Markdown section string for ## Cards the corpus never names
     """
-    retirement_cands = classification.get("retirement_candidates", [])
-    # Find cards whose key is in retirement_candidates
-    cand_set = set(retirement_cands)
-    retirement_files = []
-    for card in cards:
-        if card["key"] in cand_set:
-            retirement_files.append(card["file"])
+    if named_keys is None:
+        named_keys = corpus_named_keys()
+    if ledger_cards is None:
+        ledger_cards = ledger_card_keys()
+    candidates = retirement_candidates(results, named_keys, ledger_cards)
 
-    # Deduplicate while preserving order
-    seen = set()
-    unique_files = []
-    for f in retirement_files:
-        if f not in seen:
-            seen.add(f)
-            unique_files.append(f)
+    entries = (decisions or {}).get("entries") or []
+    kept = {entry.get("key"): entry for entry in entries if isinstance(entry, dict)}
+    shown = [card for card in candidates if card["key"] not in kept]
 
-    # Build the section markdown
+    today = datetime.date.today().isoformat()
     lines = [
-        "## Retirement candidates (" + str(len(unique_files))
-        + " source cards without active verification; ",
-        "decision of removal reserved to the owner):\n\n"
+        "## Cards the corpus never names (" + str(len(shown))
+        + ", computed on " + today + ")\n\n",
+        RETIREMENT_RULE + "\n\n",
+        "Removal is the owner's decision; this tool only computes the list.\n\n",
     ]
+    for card in shown:
+        held = "no file" if card.get("status") == "metadata-only" else "file held"
+        lines.append("- **" + card["file"] + "** — " + held + "\n")
 
-    # List cards in order
-    for f in unique_files:
-        lines.append("- **" + f + "**\n")
+    recorded_on = (decisions or {}).get("recorded_on", "an unrecorded date")
+    kept_by = (decisions or {}).get("kept_by", "the repository owner")
+    if kept:
+        lines.append("\n### Recorded judgement (" + str(len(kept)) + ")\n\n")
+        lines.append(
+            "These entries are a judgement, not a computation: "
+            + kept_by + " recorded them on " + str(recorded_on)
+            + " in `docs/sources/retirement-decisions.json`, and they keep the "
+            "cards below off the list above.\n\n")
+        for key, entry in kept.items():
+            path = next((card["file"] for card in results if card["key"] == key), key)
+            lines.append("- **" + str(path) + "** — " + str(entry.get("reason", "no reason recorded")) + "\n")
+    else:
+        lines.append(
+            "\n*Recorded judgement: none. `docs/sources/retirement-decisions.json` "
+            "was read against these verdicts on " + str(recorded_on) + " and holds no "
+            "entry. The file is kept by " + kept_by + "; an entry there is a "
+            "judgement, not a computation.*\n")
     lines.append("\n")
 
     return "".join(lines)
@@ -372,8 +491,8 @@ def generate_verification_md(check_mode=False):
     state_data = load_verification_state()
     report_verdicts, report_date = load_report_verdicts()
 
-    # Load classification
-    classification = load_classification()
+    # Load the recorded decisions; the candidate list itself is derived below
+    decisions = load_retirement_decisions()
 
     # Gather card data from front matter
     cards = gather_card_data()
@@ -503,18 +622,20 @@ def generate_verification_md(check_mode=False):
 
     md += ("\n*Verdicts from the report `docs/reports/verify-sources.md`"
            + (" of " + report_date if report_date else "")
-           + ", where the key appears; otherwise from `verification-state.json` (2026-12-09). "
+           + ", where the key appears; otherwise from `verification-state.json` ("
+           + str((state_data or {}).get("generated", "an earlier run")) + "). "
            + "The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, "
            + "`value` is the reading of the number near the anchor (`tools/verify_values.py`), "
-           + "`ocr` is an OCR reading, `archive only` marks 64 of the 94 `ok` cards that hold an intact file "
+           + "`ocr` is an OCR reading, `archive only` marks "
+           + str(evidence_counts.get("archive only", 0)) + " of the "
+           + str(verdict_counts.get("ok", 0)) + " `ok` cards that hold an intact file "
            + "but feed no published number, `page` is a web page that answered, "
            + "`none` is no evidence at all.*\n")
 
-    # Append Retirement candidates section
-    if classification:
-        ret_md = retirement_section(cards, classification)
-        if ret_md:
-            md += "\n" + ret_md
+    # Append the derived retirement section
+    ret_md = retirement_section(results, decisions)
+    if ret_md:
+        md += "\n" + ret_md
 
     # Check mode: compare with on-disk file
     if check_mode:

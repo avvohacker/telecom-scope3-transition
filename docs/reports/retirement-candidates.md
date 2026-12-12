@@ -1,20 +1,24 @@
 # Retirement candidates: the facts behind the 21 cards
 
-Date: 2026-12-12. Question: for each of the 21 source cards the register lists
-as retirement candidates, what does the repository say about its use, its file
-and its last check, and what end state follows?
+The page now computes the list: 35 cards, by the rule that nothing in the corpus rests on them — no `key_sources` entry, no citation, no bibliography entry and no numbers ledger row. The only judgement left is removal, which belongs to the owner; a card a decision keeps off the list is written in `docs/sources/retirement-decisions.json` with the date it was made and who keeps it, and that file holds no entry today.
+
+Date: 2026-12-12. Question: for each of the 21 source cards the register listed
+as retirement candidates on 2026-12-12, what does the repository say about its
+use, its file and its last check, and what end state follows? The body below is
+the record of that hand-kept list; the page now prints what the data says.
 
 The register line this report answers is in
-[`docs/sources/verification.md`](../sources/verification.md), section
-"Retirement candidates". The list itself is the 22 entries of
-[`docs/sources/card-classification.json`](../sources/card-classification.json)
-minus `cycle-index`, which is not a card.
+[`docs/sources/verification.md`](../sources/verification.md). The 21 came from
+`docs/sources/card-classification.json`, a hand-kept file of 2026-12-08 that was
+removed on 2026-12-12, when `tools/build_verification.py` began to compute the
+list from the corpus.
 
-## What the list is, and what it is not
+## What the list was, and what replaced it
 
-The list is a hand-kept file, written on 2026-12-08. No tool writes it:
-`tools/build_verification.py` reads it at line 146 and prints it as it stands.
-So the number 21 is not recomputed on each build.
+The list was a hand-kept file, written on 2026-12-08. No tool wrote it:
+`tools/build_verification.py` read it and printed it as it stood, so the number
+21 was not recomputed on a build. On 2026-12-12 the tool began to derive the
+list from the corpus and the page prints 35 cards.
 
 The register's own table has 139 cards, and 18 of these 21 now carry a verdict
 from the 2026-12-12 run: 8 `ok` and 10 `ok-external`. Three carry `unreachable`
@@ -26,8 +30,8 @@ for 6, `hash+bytes` for 10, `value` for 2 and `none` for 3. A card whose
 evidence is `page` or `ocr` is not on the list. The file does not state its
 criterion, so this paragraph is a reading of the data, not a quotation.
 
-Consequence: "without active verification" in the register heading overstates
-the case for 18 of the 21. The file is intact and its hash matches. What is
+Consequence: the old heading, "without active verification", overstated the
+case for 18 of the 21. The file is intact and its hash matches. What was
 missing is a read of a number, not the file.
 
 ## How each column was read
