@@ -12,7 +12,7 @@ verification_method: direct-fetch
 source_type: web-page
 accept: "text/html, charset=utf-8"
 status: downloaded
-link_status: "2026-12-10 fetched directly from the official URL: HTTP 200, 66214 bytes. The archived copy at https://web.archive.org/web/20261105011145/https://sustainability.att.com/progress/corporate-responsibility-kpis (2026-11-05) prints the same GHG table. Diagnosis of the mismatch (2026-12-10): the live page is HTML (first bytes <!DOCTYP), not an error page and not a PDF; two same-day fetches differ only in a rotating header token while the GHG table is identical, so the bytes changed between fetches and the recorded hash was re-captured. Old values replaced 2026-12-10: 66214 bytes, SHA-256 7f821cd33c1dcd88d485824ea94020b1b08f7e21306a77175935c397cbc2707b."
+link_status: "2026-12-10 fetched directly from the official URL: HTTP 200, 66214 bytes. The archived copy at https://web.archive.org/web/20261105011145/https://sustainability.att.com/progress/corporate-responsibility-kpis (2026-11-05) prints the same GHG table. Diagnosis of the mismatch (2026-12-10): the live page is HTML (first bytes <!DOCTYP), not an error page and not a PDF; two same-day fetches differ only in a rotating header token while the GHG table is identical, so the bytes change between fetches. The recorded hash is not replaced: 66,214 bytes, SHA-256 7f821cd33c1dcd88d485824ea94020b1b08f7e21306a77175935c397cbc2707b, measured on 2026-12-10. 2026-12-12 two fetches three seconds apart both returned 66,187 bytes, with SHA-256 afda9bf44ebf5c256ef5ec9c44a28fc42204cf1c7350a52ecc892cecfffaa1c4 and 7893570e9a4b06c4a846db453f357456ecd52d02086743bb05c3a9bfc2339610: the bytes rotate inside one Akamai bot-detection script block, and the KPI table does not change. The hash is not re-captured and the row stays `mismatch`."
 sha256: 7f821cd33c1dcd88d485824ea94020b1b08f7e21306a77175935c397cbc2707b
 bytes: 66214
 pages:
@@ -41,6 +41,16 @@ corpus_keys: [ATT-2025]
 - Scope 1, Scope 2 market-based and Scope 3 rows for the same years, and the Scope 3 category table for 2025.
 
 **Rights.** The page carries `© AT&T Inc., 2026. All rights reserved`. This card records metadata and the link; it does not reproduce the table.
+
+## Retrieval, 2026-12-12
+
+**Why the bytes rotate.** The page is served behind Akamai and carries an inline bot-detection script that writes a session identifier and a set of connection values on every request: `ak.rid`, `ak.t` (a request timestamp), `ak.ak` (a token), `ak.gh` (the edge address) and `ak.cport` (the client port). Those values change per request, so the bytes and the hash of the page change per request even when nothing in the table changes. The KPI table is not inside that block and does not change.
+
+**What we first recorded.** 66,214 bytes, SHA-256 `7f821cd33c1dcd88d485824ea94020b1b08f7e21306a77175935c397cbc2707b`, on 2026-12-10. That value is still the card's `sha256`, and it is not replaced: it identifies the copy read on 2026-12-10, not a stable object.
+
+**Today's observation.** Two fetches on 2026-12-12, three seconds apart, each 66,187 bytes with `Content-Type: text/html; charset=utf-8`: SHA-256 `afda9bf44ebf5c256ef5ec9c44a28fc42204cf1c7350a52ecc892cecfffaa1c4` and `7893570e9a4b06c4a846db453f357456ecd52d02086743bb05c3a9bfc2339610`. A byte comparison of the two copies puts every difference inside the Akamai script block. The source register therefore keeps `mismatch` for this row: the page moves, so no single hash can match it on two fetches.
+
+**No further chasing.** By the owner's ruling of 2026-12-12 the hash is not re-captured to make the row look clean. The Wayback snapshot of 2026-11-05 remains the dated copy that fixes the table reading.
 
 ## Retrieval, 2026-12-10
 

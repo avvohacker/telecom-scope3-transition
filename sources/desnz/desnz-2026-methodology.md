@@ -46,6 +46,8 @@ Two fetches of the methodology report, 89 seconds apart on 2026-12-12 (11:14:06 
 
 **Why the automated check read `mismatch` on 2026-12-12.** The card's `file_url` was the publication page, not the report. That page carries two PDF attachments: the methodology report recorded here, 1,761,487 bytes with SHA-256 `e15e575e…`, and the major-changes report, 270,986 bytes with SHA-256 `2561b841ee8004a4a6d2de34e6599bda8b4bf92c379f6dc376acbfd2ffafcd4d`. The fetcher collects the PDF addresses into a Python `set` and takes the first one it can download, and the order of a `set` of text changes from process to process. In the run of 2026-12-12 it picked the major-changes report, so it compared 270,986 bytes against a hash of 1,761,487 bytes and reported `bytes-differ`. Neither report changed; the target of the check was not fixed. The card therefore now gives `file_url` as the methodology PDF itself, so the check reads one document. The publication page stays as `url`.
 
+**The choice is now made by rule.** `choose_pdf` in `tools/verify_sources.py` replaces the old first-of-a-`set` selector. It ranks the page's links and states the rule in the report: first the link whose file name adds no word that the card title lacks, then the link that answers `application/pdf`, then the first in sorted order. On this page that rule takes the methodology report, and the unit tests in `tests/test_verify_sources_choice.py` pin it, including the same choice whatever order the page gives the links. With `file_url` naming the file, the check no longer reads the page.
+
 ## Links
 
 - Publication page: <https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026>

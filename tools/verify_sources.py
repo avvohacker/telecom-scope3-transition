@@ -60,6 +60,7 @@ import sys
 import time
 import urllib.request
 from urllib.error import HTTPError, URLError
+from urllib.parse import urlparse
 
 # --- Paths ---
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -246,34 +247,96 @@ def download_to_cache(url, cache_dir, timeout=REQUEST_TIMEOUT):
         return None
 
 
-def find_pdf_in_html(html_data, base_url, timeout=REQUEST_TIMEOUT):
-    """Find first .pdf URL in HTML content."""
+def pdf_candidates(html_data):
+    """Return the .pdf addresses a page links, in sorted order.
+
+    The selector this replaces took the first address out of a `set`, and the
+    order of a `set` of text changes from one process to the next, so the same
+    card could be read from a different file on the same page on two runs. A
+    sorted list is the same on every run.
+    """
     try:
         text = html_data.decode("utf-8", errors="replace")
     except Exception:
-        return None
+        return []
+    return sorted(set(re.findall(r'https?://[^"\']+\.pdf', text, re.IGNORECASE)))
 
-    pdf_urls = set(re.findall(r'https?://[^"\']+\.pdf', text, re.IGNORECASE))
 
-    for pdf_url in pdf_urls:
-        try:
-            result = download_to_cache(pdf_url, CACHE_DIR, timeout=timeout)
-            if result:
-                filepath, content_type = result
-                if content_type and "application/pdf" in content_type.lower():
-                    try:
-                        os.remove(filepath)
-                    except Exception:
-                        pass
-                    return pdf_url
-                try:
-                    if filepath:
-                        os.remove(filepath)
-                except Exception:
-                    pass
-        except Exception:
+def file_name_words(url):
+    """Return the words of a link's file name, without extension or query."""
+    name = os.path.basename(urlparse(url).path).rsplit(".", 1)[0]
+    return {word for word in re.split(r"[^a-z0-9]+", name.lower()) if word}
+
+
+def extra_words(candidate, wanted_name):
+    """How many words in a link's file name the wanted name does not have."""
+    wanted = {word for word in re.split(r"[^a-z0-9]+", (wanted_name or "").lower()) if word}
+    return len(file_name_words(candidate) - wanted)
+
+
+def rank_pdf_candidates(candidates, wanted_name):
+    """Return the links in choice order: fewest extra words first, then sorted.
+
+    Pure, and free of any `set` order: the same list in gives the same list
+    out on every run, which is the property the old selector lacked.
+    """
+    return sorted(candidates, key=lambda url: (extra_words(url, wanted_name), url))
+
+
+def choose_pdf(html_data, wanted_name, timeout=REQUEST_TIMEOUT):
+    """Choose one PDF from a page by three stated rules, and say what it saw.
+
+    Returns (url, candidates, note). The choice is the same on every run:
+
+    1. Prefer the link whose file name does not name another document. The
+       measure is the number of words in the file name that the wanted name,
+       which is the card title, does not have. A page for a "methodology
+       paper" that also links a "major-changes report" gives the second link
+       two words the title lacks, so the first link is preferred. This is the
+       "does not name another document" rule in a form a script can count.
+    2. Among the links with the fewest extra words, prefer the one that
+       answers `application/pdf`. A link that serves HTML, XML or a
+       spreadsheet is not the document.
+    3. If more than one link still remains, take the first in sorted order.
+
+    `candidates` is every address the page offered, already sorted, and `note`
+    states the list and the address taken, so the report can show both.
+    """
+    candidates = pdf_candidates(html_data)
+    if not candidates:
+        return None, [], "no PDF link on the page"
+
+    ranked = rank_pdf_candidates(candidates, wanted_name)
+    fewest = extra_words(ranked[0], wanted_name)
+    shortlist = [url for url in ranked if extra_words(url, wanted_name) == fewest]
+
+    chosen = None
+    for url in shortlist:  # ranked order, so the fallback below is deterministic
+        result = download_to_cache(url, CACHE_DIR, timeout=timeout)
+        if not result:
             continue
-    return None
+        filepath, content_type = result
+        try:
+            if filepath and os.path.exists(filepath):
+                os.remove(filepath)
+        except Exception:
+            pass
+        if content_type and "application/pdf" in content_type.lower():
+            chosen = url
+            break
+    if chosen is None:
+        chosen = shortlist[0]
+
+    note = (
+        "page offered %d PDFs: %s; took %s (fewest file-name words absent from the "
+        "card title, then application/pdf, then sorted order)"
+        % (
+            len(candidates),
+            ", ".join(os.path.basename(urlparse(url).path) for url in candidates),
+            os.path.basename(urlparse(chosen).path),
+        )
+    )
+    return chosen, candidates, note
 
 
 def find_card_file(key_name):
@@ -478,6 +541,8 @@ def verify_key(key_name, use_observations=True, timeout=REQUEST_TIMEOUT):
 
     # Determine if landing page (not ending in .pdf)
     is_landing = not file_url.lower().endswith(".pdf")
+    page_choice = None
+    page_pdfs: list[str] = []
 
     # If landing page, download and look for PDF links
     if is_landing:
@@ -521,14 +586,16 @@ def verify_key(key_name, use_observations=True, timeout=REQUEST_TIMEOUT):
                 "computed_sha": computed_sha, "computed_bytes": computed_bytes,
                 "computed_pages": None,
                 "verdict": verdict, "pages_missing": declared_pages is None,
+                "page_choice": page_choice, "page_pdfs": page_pdfs,
             }
 
         if "application/pdf" not in landing_ct.lower() and landing_ct:
             # Try to find PDF in HTML
-            found = find_pdf_in_html(landing_data, file_url, timeout=timeout)
+            found, page_pdfs, selection = choose_pdf(landing_data, title, timeout=timeout)
             if found:
                 file_url = found
                 is_landing = False
+                page_choice = selection
             else:
                 return {"key": key_name, "title": title, "url": file_url,
                         "declared_sha": declared_sha, "declared_bytes": declared_bytes,
@@ -575,7 +642,8 @@ def verify_key(key_name, use_observations=True, timeout=REQUEST_TIMEOUT):
         "declared_pages": declared_pages,
         "computed_sha": computed_sha, "computed_bytes": computed_bytes,
         "computed_pages": computed_pages,
-        "verdict": verdict, "pages_missing": pages_missing
+        "verdict": verdict, "pages_missing": pages_missing,
+        "page_choice": page_choice, "page_pdfs": page_pdfs,
     }
 
 
@@ -608,11 +676,16 @@ def run_report_rows(results, timeout=REQUEST_TIMEOUT):
             reason = "bytes-differ"
         elif verdict == "wrong-endpoint":
             reason = "no-pdf-link"
+        if reason is None and result.get("page_choice"):
+            # An `ok` row can still need a note: a page that offered several
+            # PDFs must say which one was taken, or the row cannot be checked.
+            reason = result["page_choice"]
         rows.append({
             "key": result["key"],
             "url": result.get("url"),
             "verdict": verdict,
             "reason": reason,
+            "page_pdfs": result.get("page_pdfs") or [],
         })
     return rows
 
