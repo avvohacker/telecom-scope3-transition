@@ -2,13 +2,19 @@
 
 Checked: 139 of 139 register cards; not checked: 0. Wait per request: 15 seconds.
 
+*The four blocks ran on 2026-12-12 and checked all 139 cards. The 19 cards
+below were then checked again on their own after 12:29Z, once with a scripted
+client and once with a browser session, and their rows here are from that
+second run: seven BT Group files were read in the browser session and matched
+their cards, so those rows now read `ok-external`.*
+
 | Key | Address | Verdict | Reason |
 |---|---|---|---|
 | cordella-2021 | https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jiec.13119 | unreachable | http-403 |
 | telekom-cdp-climate-response-2025 | https://www.cr-report.telekom.com/crwissen/sites/default/files/Deutsche%20Telekom%20AG-27-03-2026-CORPORATE-10-25.pdf | ok | ok |
 | dt-ar-2024 | https://report.telekom.com/annual-report-2024/_assets/downloads/entire-dtag-ar24.pdf | ok | ok |
 | telekom-climate-transition-plan-2025 | https://report.telekom.com/cr-report/2025/_assets/downloads/env-environment-dtag-cr25.pdf | ok | ok |
-| nokia-epd-no-public-declaration | https://www.nokia.com/about-us/sustainability/decarbonization-circular-transition/circularity-and-geodiversity | no-file | ok |
+| nokia-epd-no-public-declaration | https://www.nokia.com/about-us/sustainability/decarbonization-circular-transition/circularity-and-geodiversity | no-file | no-public-document |
 | adem-arcep | https://www.arcep.fr/uploads/tx_gspublication/etude-prospective-2030-2050_mars2023.pdf | ok | ok |
 | ifrs-s2 | https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards-issb/english/2023/issued/part-a/issb-2023-a-ifrs-s2-climate-related-disclosures.pdf/_jcr_content/renditions/original | ok | ok |
 | esrs-2023-2772 | https://publications.europa.eu/resource/celex/32023R2772 | ok | ok |
@@ -20,14 +26,14 @@ Checked: 139 of 139 register cards; not checked: 0. Wait per request: 15 seconds
 | vantage-towers-sustainability-report-fy25 | https://www.vantagetowers.com/sites/tower-co-v2/files/home/vantage-towers/homepage/VT-sustainability-report-fy25.pdf | ok | ok |
 | telenor-2025 | https://www.telenor.com/binaries/investors/reports-and-information/annual/annual-report-2025/Annual-Report-2025-English.pdf | ok | ok |
 | pcaf-2025 | https://carbonaccountingfinancials.com/files/standard-launch-2025/PCAF-PartA-2025-V3-15012026.pdf | ok | ok |
-| bt-crp-2025 | https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-approach/our-policies-and-reports/bt-group-responsible-business-esg-2025.pdf | unreachable | http-403 |
-| bt-method-2025 | https://www.bt.com/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-our-social-and-environmental-reporting-methodology.pdf | unreachable | http-403 |
-| bt-cdp-climate-response-2025 | https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-approach/our-policies-and-reports/bt-cdp-response-2025.pdf | unreachable | http-403 |
-| bt-esg-2025 | https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-bt-group-plc-esg-addendum.pdf | unreachable | http-403 |
-| bt-climate-transition-plan-2025 | https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-approach/our-policies-and-reports/bt-group-climate-transition-plan.pdf | unreachable | http-403 |
-| bt-ar-2026 | https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/annual-reports/2026/2026-bt-group-annual-report.pdf | unreachable | http-403 |
+| bt-crp-2025 | https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-approach/our-policies-and-reports/bt-group-responsible-business-esg-2025.pdf | ok-external | ok |
+| bt-method-2025 | https://www.bt.com/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-our-social-and-environmental-reporting-methodology.pdf | ok-external | ok |
+| bt-cdp-climate-response-2025 | https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-approach/our-policies-and-reports/bt-cdp-response-2025.pdf | ok-external | ok |
+| bt-esg-2025 | https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-bt-group-plc-esg-addendum.pdf | ok-external | ok |
+| bt-climate-transition-plan-2025 | https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-approach/our-policies-and-reports/bt-group-climate-transition-plan.pdf | ok-external | ok |
+| bt-ar-2026 | https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/annual-reports/2026/2026-bt-group-annual-report.pdf | ok-external | ok |
 | bt-ar-2025 | https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/annual-reports/2025/2025-bt-group-plc-annual-report.pdf | ok-external | ok |
-| bt-scope3-2025 | https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-bt-group-value-chain-scope3.pdf | unreachable | http-403 |
+| bt-scope3-2025 | https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-bt-group-value-chain-scope3.pdf | ok-external | ok |
 | iea-key-ai-2026 | https://www.iea.org/files/3179f7f8-01f6-4dd6-bffa-c9f7b73f1dc9/KeyQuestionsonEnergyandAI.pdf | ok-external | ok |
 | iea-energy-ai | https://iea.blob.core.windows.net/assets/de9dea13-b07d-42c5-a398-d1b3ae17d866/EnergyandAI.pdf | ok | ok |
 | iea-2025 | https://www.iea.org/data-and-statistics/data-product/emissions-factors-2025 | unreachable | http-403 |
@@ -92,7 +98,7 @@ Checked: 139 of 139 register cards; not checked: 0. Wait per request: 15 seconds
 | belkhir-elmeligi-ict-footprint-2018 | https://www.sciencedirect.com/science/article/pii/S095965261733233X | unreachable | http-403 |
 | orange-urd-2025 | https://assets.orange.com/medias/domain12751/media101746/523989-ffp7njes6v-75.pdf | ok | ok |
 | orange-climate-transition-plan-2025 | https://assets.orange.com/medias/domain12751/media101611/483387-gqohn4qd8t.pdf | ok | ok |
-| orange-cdp-climate-response-2026 | https://www.cdp.net/en/data/scores | no-file | ok |
+| orange-cdp-climate-response-2026 | https://www.cdp.net/en/data/scores | no-file | no-public-document |
 | american-tower-energy-ghg-data-supplement-2025 | https://storage.pardot.com/25692/17828217331gZWmsT2/atc_sustainability_2025_energy_and_greenhouse_gas_emissions_data_supple.pdf | ok | ok |
 | american-tower-sustainability-report-2025 | https://www.coresite.com/hubfs/-website-documents/reports/atc_2025_sustainability_executive_report.pdf | ok | ok |
 | kddi-2025 | https://www.kddi.com/extlib/files/english/corporate/ir/ir-library/sustainability-integrated-report/pdf/kddi_sir2025_e_yme7th.pdf | ok | ok |
@@ -101,7 +107,7 @@ Checked: 139 of 139 register cards; not checked: 0. Wait per request: 15 seconds
 | cellnex-2025 | https://informeanualintegrado.cellnex.com/files/2025/Informe%20Anual%20Integrado%202025_EN.pdf | ok | ok |
 | cellnex-2024 | https://informeanualintegrado.cellnex.com/files/2024/Informe_Anual_Integrado_2024_EN.pdf | ok | ok |
 | cellnex-integrated-annual-report-2025 | https://informeanualintegrado.cellnex.com/files/2025/Informe%20Anual%20Integrado%202025_EN.pdf | ok | ok |
-| iso-30134-2 | https://www.iso.org/standard/30134-2 | no-file | ok |
+| iso-30134-2 | https://www.iso.org/standard/30134-2 | no-file | no-public-document |
 | ecorating-methodology | https://www.ecoratingdevices.com/Eco-Rating-2024-Methodology-R05.pdf | ok | ok |
 | esrs-vc-2026-1560 | https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32026R1560 | ok-external | ok |
 | desnz-2026 | https://assets.publishing.service.gov.uk/media/6a29392bade52dc0882218a8/ghg-conversion-factors-2026-full-set.xlsx | ok | ok |
@@ -144,10 +150,36 @@ Checked: 139 of 139 register cards; not checked: 0. Wait per request: 15 seconds
 | tpt-disclosure-framework-2023 | https://www.ifrs.org/content/dam/ifrs/knowledge-hub/resources/tpt/disclosure-framework-oct-2023.pdf | ok | ok |
 | sba-sustainability-report-2025 | https://sbanetworkservices.com/files/doc_financials/2025/sr/sbac_2025_Sustainability_Report.pdf | ok | ok |
 
+## The 19 cards that did not answer `ok` on 2026-12-12
+
+Each row says why the card was red at the start of the day, whether it was tried again today and with what result, what would close it, and whether the corpus cites it in a claim that depends on it. Seven cards closed: a browser session read the BT Group files and each hash matched its card, so they are `ok-external`; their addresses did not change, and a scripted client is still refused. A closing hash is never invented and never replaced.
+
+| Card | Why it is red | Retried on 2026-12-12 | What would close it | Cited in a published claim |
+|---|---|---|---|---|
+| `bt-ar-2026` | unreachable (http-403) until today: bt.com answered a scripted client with a cookie challenge page and then 403 | yes, browser session 12:43:57Z: HTTP 200, application/pdf, 21,576,240 bytes, hash matches the card | nothing: the file is read and the row is ok-external. A scripted client is still refused, so only a browser session can repeat it | yes: corpus/reference/company-data-cards.md, the BT annual-report rows |
+| `bt-cdp-climate-response-2025` | unreachable (http-403) until today: same bt.com bot filter | yes, browser session 12:43:57Z: 2,279,862 bytes, hash matches | nothing: ok-external. Only a browser session can repeat it | no: the card declares no corpus key and no chapter cites it |
+| `bt-climate-transition-plan-2025` | unreachable (http-403) until today: same bt.com bot filter | yes, browser session 12:43:57Z: 3,211,777 bytes, hash matches | nothing: ok-external. Only a browser session can repeat it | no: the card declares no corpus key and no chapter cites it |
+| `bt-crp-2025` | unreachable (http-403) until today: same bt.com bot filter | yes, browser session 12:43:56Z: 136,719 bytes, hash matches | nothing: ok-external. Only a browser session can repeat it | yes: corpus/reference/company-data-cards.md, the BT corporate-responsibility rows |
+| `bt-esg-2025` | unreachable (http-403) until today: same bt.com bot filter | yes, browser session 12:43:57Z: 421,424 bytes, hash matches | nothing: ok-external. Only a browser session can repeat it | yes: corpus/reference/company-data-cards.md |
+| `bt-method-2025` | unreachable (http-403) until today: same bt.com bot filter | yes, browser session 12:43:57Z: 119,665 bytes, hash matches | nothing: ok-external. Only a browser session can repeat it | yes: corpus/reference/company-data-cards.md |
+| `bt-scope3-2025` | unreachable (http-403) until today: same bt.com bot filter | yes, browser session 12:43:57Z: 180,174 bytes, hash matches | nothing: ok-external. Only a browser session can repeat it | yes: corpus/reference/company-data-cards.md, the BT Scope 3 rows |
+| `cordella-2021` | unreachable (http-403): Cloudflare refuses /doi/pdfdirect and /doi/epdf | yes, script at 12:29:35Z (403) and a browser session that rendered the article page; the PDF stayed 403 | a copy Wiley serves without the challenge, or a subscription that also passes the bot filter: neither is in hand | yes: corpus/10-cat11-use-of-sold-products.md cites CORDELLA-2021 |
+| `bieser-2024` | unreachable (http-403): Cloudflare refuses both Wiley PDF addresses | yes, script at 12:29:35Z (403) and a browser session (page only, ePDF viewer 403) | as cordella-2021: the hash in the card comes from the archived copy of the publisher PDF | yes: corpus/21-enablement-avoided-emissions.md cites BIESER-2024 |
+| `mytton-network-energy-power-model-2024` | unreachable (http-403): Cloudflare refuses both Wiley PDF addresses | yes, script at 12:29:35Z (403) and a browser session (page only, ePDF viewer 403) | as cordella-2021: the hash in the card comes from the archived copy of the publisher PDF | no: the card declares no corpus key and no chapter cites it |
+| `radonjic-tompa-telecom-scope3-2018` | unreachable (http-403): Cloudflare refuses the article page and its /pdf path | yes, script at 12:29:35Z (403); a browser session rendered the article page | a subscription plus a client that passes the filter, or an author copy, which would be third-party and could not close the row | no: the card declares no corpus key and no chapter cites it |
+| `malmodin-ict-sector-2020-outcome` | unreachable (http-403): Cloudflare refuses the article page and its /pdf path | yes, script at 12:29:35Z (403); a browser session rendered the article page | the published article; the SSRN submitted version is third-party and stays named as such | no: the card declares no corpus key and no chapter cites it |
+| `belkhir-elmeligi-ict-footprint-2018` | unreachable (http-403): Cloudflare refuses the page and the signed pdfft address | yes, script at 12:29:35Z (403); a browser session rendered the page, the pdfft address answered 403 | a subscription plus a client that passes the filter; no official open copy is named | no: the card declares no corpus key and no chapter cites it |
+| `lovehagen-user-devices-embodied-2023` | unreachable (http-403): Cloudflare refuses the page and the pdfft address, although the card records the article as open access | yes, script at 12:29:35Z (403); a browser session rendered the page, the pdfft address answered 403 | the open-access PDF through a client the filter accepts; that is the publisher's gate, not a wrong address | no: the card declares no corpus key and no chapter cites it |
+| `iea-2025` | unreachable (http-403): Cloudflare refuses the product page; a login wall sits behind it | yes, script at 12:29:35Z (403); a browser session reached the sign-in page, and the product reads 'This product can no longer be purchased/renewed' | an IEA account with download rights, and a product the IEA still sells: not a corpus action | yes: corpus/04-emission-factors.md, 07-cat3-fuel-energy-related.md and 24-data-centres-ai-demand.md cite IEA |
+| `iso-30134-2` | no-file: the standard is sold, the record offers a sample only | yes, script at 12:29:35Z (403); a browser session read the catalogue record (ISO/IEC 30134-2:2026, edition 2, reference 85172) | a purchase of the standard, which the corpus does not make; the card would then hold a file and a hash | yes: corpus/24-data-centres-ai-demand.md cites ISO-IEC-30134-2 |
+| `ericsson-no-public-product-pcf` | unreachable (http-403): Cloudflare refuses the RAN page | yes, script at 12:29:35Z (403); a browser session rendered the page | nothing on this page: the card's claim is that no product carbon footprint is published, and a browser session can read it; a scripted fetcher cannot | no: the card declares no corpus key and no chapter cites it |
+| `nokia-epd-no-public-declaration` | no-file: the EPD is customer-only and no public file exists | yes, browser session at 12:29:36Z: HTTP 200, and the page still says the EPD goes to customers | Nokia publishing an EPD publicly; until then there is nothing to download | no: the card declares no corpus key and no chapter cites it |
+| `orange-cdp-climate-response-2026` | no-file: CDP publishes no response file for Orange | yes, browser session at 12:29:35Z: the scores page answers HTTP 200, /en/responses answers 404 | CDP publishing the response file, or Orange posting it; neither exists today | no: the card declares no corpus key and no chapter cites it |
+
 *No card in this run read a landing page that offered more than one PDF. The one
 card that did so before 2026-12-12, `desnz-2026-methodology`, now cites the
 methodology file directly. Its GOV.UK page offered
 `2026-GHG-conversion-factors-major-changes-report.pdf` and
 `2026-GHG-conversion-factors-methodology-report.pdf`; the selector in
 `tools/verify_sources.py` takes the methodology report, because its file name adds
-no word that the card title lacks, and the card records the choice.
+no word that the card title lacks, and the card records the choice.*

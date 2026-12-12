@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated": "2026-12-09",
-  "note": "A scripted client gets HTTP 403 from these publishers, or HTTP 202 from EUR-Lex; the files were read in a real browser session on 2026-12-09 and measured there. The card is ok-external when it declares the same SHA-256, byte count and page count. bt-ar-2025 is the exception: the fetcher downloaded it before the host started to answer 403, so its method is automated-fetch.",
+  "generated": "2026-12-12",
+  "note": "A scripted client gets HTTP 403 from these publishers, or HTTP 202 from EUR-Lex; the files were read in a real browser session and measured there. The card is ok-external when it declares the same SHA-256, byte count and page count. bt-ar-2025 is the exception: the fetcher downloaded it before the host started to answer 403, so its method is automated-fetch. Eight BT Group files were added on 2026-12-12 after a browser session read them and matched their cards; bt.com answers a scripted client with a cookie challenge page and then 403.",
   "observations": [
     {
       "key": "bt-ar-2025",
@@ -192,6 +192,83 @@
       "bytes": 7082955,
       "pages": 48,
       "card": "tmobile/tmobile-crr-2025.md"
+    },
+    {
+      "key": "bt-crp-2025",
+      "observed": "2026-12-12",
+      "observed_at": "2026-12-12T12:43:56Z",
+      "method": "browser-session",
+      "address": "https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-approach/our-policies-and-reports/bt-group-responsible-business-esg-2025.pdf",
+      "sha256": "e3d744e7aea0e8dd37368d13b24ec496e28d60b8bba16bac1ee344e23e50ae58",
+      "bytes": 136719,
+      "pages": 12,
+      "card": "bt/bt-crp-2025.md"
+    },
+    {
+      "key": "bt-method-2025",
+      "observed": "2026-12-12",
+      "observed_at": "2026-12-12T12:43:57Z",
+      "method": "browser-session",
+      "address": "https://www.bt.com/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-our-social-and-environmental-reporting-methodology.pdf",
+      "sha256": "1c8d4ad1f6eabfc08bd1066a8ae46d0cceb4e050edf1ae0c1f36678a67295bd4",
+      "bytes": 119665,
+      "pages": 3,
+      "card": "bt/bt-method-2025.md"
+    },
+    {
+      "key": "bt-cdp-climate-response-2025",
+      "observed": "2026-12-12",
+      "observed_at": "2026-12-12T12:43:57Z",
+      "method": "browser-session",
+      "address": "https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-approach/our-policies-and-reports/bt-cdp-response-2025.pdf",
+      "sha256": "cc17ab3c05a5764a3b62becbe6b2c0b2cc9118ef07063422431f793ff7cf0b0a",
+      "bytes": 2279862,
+      "pages": 601,
+      "card": "bt/bt-cdp-climate-response-2025.md"
+    },
+    {
+      "key": "bt-esg-2025",
+      "observed": "2026-12-12",
+      "observed_at": "2026-12-12T12:43:57Z",
+      "method": "browser-session",
+      "address": "https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-bt-group-plc-esg-addendum.pdf",
+      "sha256": "7e0f1bf756c8aba8769d5a2b2243e075f933a30eb1d79b3d350344288f0fec01",
+      "bytes": 421424,
+      "pages": 23,
+      "card": "bt/bt-esg-2025.md"
+    },
+    {
+      "key": "bt-climate-transition-plan-2025",
+      "observed": "2026-12-12",
+      "observed_at": "2026-12-12T12:43:57Z",
+      "method": "browser-session",
+      "address": "https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-approach/our-policies-and-reports/bt-group-climate-transition-plan.pdf",
+      "sha256": "bbdf1bd131e83a0064f9d2b67e42276e88018e428031c3670233e00569da76f3",
+      "bytes": 3211777,
+      "pages": 31,
+      "card": "bt/bt-climate-transition-plan-2025.md"
+    },
+    {
+      "key": "bt-ar-2026",
+      "observed": "2026-12-12",
+      "observed_at": "2026-12-12T12:43:57Z",
+      "method": "browser-session",
+      "address": "https://www.bt.com/content/dam/bt-plc/assets/documents/investors/financial-reporting-and-news/annual-reports/2026/2026-bt-group-annual-report.pdf",
+      "sha256": "42f0f92b9d245108422ef4946954871559823958b8449f4e0f18d92b0b9d565c",
+      "bytes": 21576240,
+      "pages": 222,
+      "card": "bt/bt-ar-2026.md"
+    },
+    {
+      "key": "bt-scope3-2025",
+      "observed": "2026-12-12",
+      "observed_at": "2026-12-12T12:43:57Z",
+      "method": "browser-session",
+      "address": "https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-report/report-archive/2025/2025-bt-group-value-chain-scope3.pdf",
+      "sha256": "f8921e9ac02632c5c80e637271eeb323430bfe6700b39b0b211c0f3f07ab79fc",
+      "bytes": 180174,
+      "pages": 7,
+      "card": "bt/bt-scope3-2025.md"
     }
   ]
 }

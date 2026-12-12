@@ -57,30 +57,37 @@ Legenda colonna 'evidence' (su cosa poggia il verdetto):
 | card state | metadata-only | 13 |
 | card state | no-url | 0 |
 | verdict     | ok | 96 |
-| verdict     | ok-external | 19 |
+| verdict     | ok-external | 26 |
 | verdict     | ok-page | 4 |
 | verdict     | mismatch | 1 |
-| verdict     | unreachable | 16 |
+| verdict     | unreachable | 9 |
 | verdict     | wrong-endpoint | 0 |
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
 | verdict     | never-verified | 0 |
-| evidence    | hash+bytes | 19 |
+| evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 20 |
+| evidence    | none | 13 |
 | **Total** | **139** |
 
-## Downloads recorded outside the automated fetcher (19)
+## Downloads recorded outside the automated fetcher (26)
 
 The publishers below answer a scripted client with HTTP 403 and serve the file to a real browser session. The file was downloaded that way, and the hash, byte count and page count were measured on it. The card is `ok-external` when it declares the same hash and byte count: the tools in this repository can check that match, but cannot repeat the download.
 
 | Chiave | Data | Metodo | Byte | Pagine | SHA-256 |
 |---|---|---|---:|---:|---|
 | bt-ar-2025 | 2026-12-09 | automated-fetch | 21588863 | 234 | `e1e998ed07023eb6e148ef9a39eb0e45365d7b84b8ccbdbc19066cef7bc4b1cc` |
+| bt-ar-2026 | 2026-12-12 | browser-session | 21576240 | 222 | `42f0f92b9d245108422ef4946954871559823958b8449f4e0f18d92b0b9d565c` |
+| bt-cdp-climate-response-2025 | 2026-12-12 | browser-session | 2279862 | 601 | `cc17ab3c05a5764a3b62becbe6b2c0b2cc9118ef07063422431f793ff7cf0b0a` |
+| bt-climate-transition-plan-2025 | 2026-12-12 | browser-session | 3211777 | 31 | `bbdf1bd131e83a0064f9d2b67e42276e88018e428031c3670233e00569da76f3` |
+| bt-crp-2025 | 2026-12-12 | browser-session | 136719 | 12 | `e3d744e7aea0e8dd37368d13b24ec496e28d60b8bba16bac1ee344e23e50ae58` |
+| bt-esg-2025 | 2026-12-12 | browser-session | 421424 | 23 | `7e0f1bf756c8aba8769d5a2b2243e075f933a30eb1d79b3d350344288f0fec01` |
+| bt-method-2025 | 2026-12-12 | browser-session | 119665 | 3 | `1c8d4ad1f6eabfc08bd1066a8ae46d0cceb4e050edf1ae0c1f36678a67295bd4` |
+| bt-scope3-2025 | 2026-12-12 | browser-session | 180174 | 7 | `f8921e9ac02632c5c80e637271eeb323430bfe6700b39b0b211c0f3f07ab79fc` |
 | cisco-8011-lca-2023 | 2026-12-09 | browser-session | 644178 | 41 | `658408cf5eb86c5215b145fef2df4036d26801bdc2c21274daf20adb49176d20` |
 | cisco-8201-sys-lca-2024 | 2026-12-09 | browser-session | 618280 | 38 | `447cbb80803f2b1a6661ef54a5f64ceb3dc36daf9b25f4841dd1899dc2db42cd` |
 | cisco-c8300-1n1s-6t-lca-2024 | 2026-12-09 | browser-session | 586124 | 37 | `4047e830b8e64e1101ff0001a117b24563b6ba054d29e77a9237817313ad2ada` |
@@ -113,13 +120,13 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | belkhir-elmeligi-ict-footprint-2018 | metadata-only | unreachable | none | belkhir/belkhir-elmeligi-ict-footprint-2018.md |
 | bieser-2024 | complete | unreachable | none | bieser/bieser-2024.md |
 | bt-ar-2025 | complete | ok-external | hash+bytes | bt/bt-ar-2025.md |
-| bt-ar-2026 | complete | unreachable | none | bt/bt-ar-2026.md |
-| bt-cdp-climate-response-2025 | complete | unreachable | none | bt/bt-cdp-climate-response-2025.md |
-| bt-climate-transition-plan-2025 | complete | unreachable | none | bt/bt-climate-transition-plan-2025.md |
-| bt-crp-2025 | complete | unreachable | none | bt/bt-crp-2025.md |
-| bt-esg-2025 | complete | unreachable | none | bt/bt-esg-2025.md |
-| bt-method-2025 | complete | unreachable | none | bt/bt-method-2025.md |
-| bt-scope3-2025 | complete | unreachable | none | bt/bt-scope3-2025.md |
+| bt-ar-2026 | complete | ok-external | hash+bytes | bt/bt-ar-2026.md |
+| bt-cdp-climate-response-2025 | complete | ok-external | hash+bytes | bt/bt-cdp-climate-response-2025.md |
+| bt-climate-transition-plan-2025 | complete | ok-external | hash+bytes | bt/bt-climate-transition-plan-2025.md |
+| bt-crp-2025 | complete | ok-external | hash+bytes | bt/bt-crp-2025.md |
+| bt-esg-2025 | complete | ok-external | hash+bytes | bt/bt-esg-2025.md |
+| bt-method-2025 | complete | ok-external | hash+bytes | bt/bt-method-2025.md |
+| bt-scope3-2025 | complete | ok-external | hash+bytes | bt/bt-scope3-2025.md |
 | cellnex-2024 | complete | ok | ocr | cellnex/cellnex-2024.md |
 | cellnex-2025 | complete | ok | value | cellnex/cellnex-2025.md |
 | cellnex-climate-transition-plan-2026 | complete | ok | archive only | cellnex/cellnex-climate-transition-plan-2026.md |

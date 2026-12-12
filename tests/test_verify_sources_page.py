@@ -27,13 +27,12 @@ class NamedUnreachableOnPageTest(unittest.TestCase):
         self.assertIn('id="sources-unreachable-table"', page)
         keys = re.findall(r"<code>([a-z0-9-]+)</code></td><td><a href=", page)
         unreachable_rows = [k for k in keys if k not in ("ok",)]
-        self.assertEqual(len(unreachable_rows), 17,
-                         f"expected 17 named rows, found {len(unreachable_rows)}: {unreachable_rows}")
+        self.assertEqual(len(unreachable_rows), 10,
+                         f"expected 10 named rows, found {len(unreachable_rows)}: {unreachable_rows}")
         for key in unreachable_rows:
             self.assertIn(f"<code>{key}</code>", page)
         # reasons are stated, not implied
         self.assertIn("http-403", page)
-        self.assertIn("no-answer", page)
         self.assertIn("bytes-differ", page)
         self.assertIn("Publisher block (HTTP 403)", page)
         # the run date is on the page, so a reader can date the table
@@ -42,7 +41,7 @@ class NamedUnreachableOnPageTest(unittest.TestCase):
     def test_no_card_is_named_without_a_reason(self):
         page = read("docs/sources.html")
         rows = re.findall(r"<tr><td><code>[a-z0-9-]+</code></td>.*?</tr>", page)
-        self.assertEqual(len(rows), 17)
+        self.assertEqual(len(rows), 10)
         for row in rows:
             self.assertIn("(", row, "each named row carries its reason in brackets")
 

@@ -676,6 +676,10 @@ def run_report_rows(results, timeout=REQUEST_TIMEOUT):
             reason = "bytes-differ"
         elif verdict == "wrong-endpoint":
             reason = "no-pdf-link"
+        elif verdict == "no-file":
+            # The card declares that no public document exists: the reason must
+            # say that, or the row reads as `ok` in a table of red rows.
+            reason = "no-public-document"
         if reason is None and result.get("page_choice"):
             # An `ok` row can still need a note: a page that offered several
             # PDFs must say which one was taken, or the row cannot be checked.

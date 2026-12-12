@@ -14,13 +14,13 @@ Structural numbers are excluded from every list: years, page and section locator
 
 | List | Numbers |
 |---|---:|
-| in the register | 762 |
-| declared text | 819 |
+| in the register | 763 |
+| declared text | 821 |
 | declared structural | 0 |
 | excluded by shape | 167 |
 | orphans | 0 |
-| structural, excluded | 4391 |
-| number tokens read | 1748 |
+| structural, excluded | 4337 |
+| number tokens read | 1751 |
 
 Pages read: 35.
 
@@ -35,7 +35,7 @@ The previous report (`beeb0ac`) listed 624 orphans. The same 624 occurrences now
 | now structure, because a new identifier or locator rule masks it | 158 |
 | still an orphan | 6 |
 
-The register list also fell from 638 to 762: 19 identifier tokens such as a corpus path, `S3-TEL-23` or `11 categories` used to equal a register value by accident and are now masked as structure.
+The register list also fell from 638 to 763: 19 identifier tokens such as a corpus path, `S3-TEL-23` or `11 categories` used to equal a register value by accident and are now masked as structure.
 
 The four lists are in `site-numbers.json`: `register`, `text`, `shapes` and `orphans`, one entry per number with its page and sentence. The shape and orphan lists are printed here in full.
 
@@ -289,6 +289,6 @@ None.
 | `numbers-verification.html` | 88 | 41 | 0 | 0 |
 | `numbers.html` | 41 | 28 | 1 | 0 |
 | `rows.html` | 120 | 26 | 2 | 0 |
-| `sources.html` | 1 | 30 | 0 | 0 |
+| `sources.html` | 2 | 32 | 0 | 0 |
 | `substitutions.html` | 18 | 5 | 2 | 0 |
 | `verification.html` | 44 | 134 | 3 | 0 |

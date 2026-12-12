@@ -9,7 +9,8 @@ url: https://www.bt.com/about/digital-impact-and-sustainability/our-approach/our
 file_url: https://www.bt.com/content/dam/bt-plc/assets/documents/digital-impact-and-sustainability/our-approach/our-policies-and-reports/bt-group-climate-transition-plan.pdf
 accessed: 2026-12-07
 status: downloaded
-link_status: "2026-12-10 publisher access check: the official address is unchanged and correct; BT answers a scripted client with HTTP 403 (bot challenge) while the file serves in a real browser, so the document is reachable only with a browser access. No address change: publisher access, not a wrong address."
+verification_method: browser-session
+link_status: "2026-12-10 publisher access check: the official address is unchanged and correct; BT answers a scripted client with HTTP 403 (bot challenge) while the file serves in a real browser, so the document is reachable only with a browser access. No address change: publisher access, not a wrong address. 2026-12-12 a browser session read this address: HTTP 200, application/pdf, 3,211,777 bytes, SHA-256 bbdf1bd131e83a0064f9d2b67e42276e88018e428031c3670233e00569da76f3, byte for byte the file this card declares, so no hash is replaced. At 2026-12-12T12:43:57Z a scripted client was answered 302 to a cookie challenge page titled 'Loading' and then 403, with the challenge cookies incap_ses_*, visid_incap_* and nlbi_* set by the publisher's bot filter. The address is right and the file is there; the publisher refuses the fetcher, so the register records `ok-external` and cannot repeat the download."
 sha256: bbdf1bd131e83a0064f9d2b67e42276e88018e428031c3670233e00569da76f3
 bytes: 3211777
 pages: 31

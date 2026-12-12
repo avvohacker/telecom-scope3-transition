@@ -128,10 +128,9 @@
       "declared_sha": "42f0f92b9d245108422ef4946954871559823958b8449f4e0f18d92b0b9d565c",
       "declared_bytes": 21576240,
       "declared_pages": 372,
-      "computed_sha": "42f0f92b9d245108422ef4946954871559823958b8449f4e0f18d92b0b9d565c",
       "computed_bytes": 21576240,
       "computed_pages": null,
-      "verdict": "ok",
+      "verdict": "ok-external",
       "pages_missing": false
     },
     {
@@ -141,10 +140,9 @@
       "declared_sha": "cc17ab3c05a5764a3b62becbe6b2c0b2cc9118ef07063422431f793ff7cf0b0a",
       "declared_bytes": 2279862,
       "declared_pages": 601,
-      "computed_sha": "cc17ab3c05a5764a3b62becbe6b2c0b2cc9118ef07063422431f793ff7cf0b0a",
       "computed_bytes": 2279862,
       "computed_pages": null,
-      "verdict": "ok",
+      "verdict": "ok-external",
       "pages_missing": false
     },
     {
@@ -154,10 +152,9 @@
       "declared_sha": "bbdf1bd131e83a0064f9d2b67e42276e88018e428031c3670233e00569da76f3",
       "declared_bytes": 3211777,
       "declared_pages": 31,
-      "computed_sha": "bbdf1bd131e83a0064f9d2b67e42276e88018e428031c3670233e00569da76f3",
       "computed_bytes": 3211777,
       "computed_pages": null,
-      "verdict": "ok",
+      "verdict": "ok-external",
       "pages_missing": false
     },
     {
@@ -167,10 +164,9 @@
       "declared_sha": "e3d744e7aea0e8dd37368d13b24ec496e28d60b8bba16bac1ee344e23e50ae58",
       "declared_bytes": 136719,
       "declared_pages": 12,
-      "computed_sha": "e3d744e7aea0e8dd37368d13b24ec496e28d60b8bba16bac1ee344e23e50ae58",
       "computed_bytes": 136719,
       "computed_pages": null,
-      "verdict": "ok",
+      "verdict": "ok-external",
       "pages_missing": false
     },
     {
@@ -180,10 +176,9 @@
       "declared_sha": "7e0f1bf756c8aba8769d5a2b2243e075f933a30eb1d79b3d350344288f0fec01",
       "declared_bytes": 421424,
       "declared_pages": 23,
-      "computed_sha": "7e0f1bf756c8aba8769d5a2b2243e075f933a30eb1d79b3d350344288f0fec01",
       "computed_bytes": 421424,
       "computed_pages": null,
-      "verdict": "ok",
+      "verdict": "ok-external",
       "pages_missing": false
     },
     {
@@ -193,10 +188,9 @@
       "declared_sha": "1c8d4ad1f6eabfc08bd1066a8ae46d0cceb4e050edf1ae0c1f36678a67295bd4",
       "declared_bytes": 119665,
       "declared_pages": 3,
-      "computed_sha": "1c8d4ad1f6eabfc08bd1066a8ae46d0cceb4e050edf1ae0c1f36678a67295bd4",
       "computed_bytes": 119665,
       "computed_pages": null,
-      "verdict": "ok",
+      "verdict": "ok-external",
       "pages_missing": false
     },
     {
@@ -206,10 +200,9 @@
       "declared_sha": "f8921e9ac02632c5c80e637271eeb323430bfe6700b39b0b211c0f3f07ab79fc",
       "declared_bytes": 180174,
       "declared_pages": 7,
-      "computed_sha": "f8921e9ac02632c5c80e637271eeb323430bfe6700b39b0b211c0f3f07ab79fc",
       "computed_bytes": 180174,
       "computed_pages": null,
-      "verdict": "ok",
+      "verdict": "ok-external",
       "pages_missing": false
     },
     {

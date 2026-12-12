@@ -9,7 +9,7 @@ url: https://www.cdp.net/en/data/scores
 accessed: 2026-12-07
 status: metadata-only
 file_status: no-public-document
-link_status: "2026-12-09 https://www.cdp.net/en/data/scores answers HTTP 200 and is CDP's public scores page, not an Orange disclosure; the older responses path https://www.cdp.net/en/responses answers HTTP 404 after CDP moved to a new site. CDP serves corporate responses through an account and Orange publishes none on its own site, so no Orange climate response is public. The register records no-file and no download is attempted."
+link_status: "2026-12-09 https://www.cdp.net/en/data/scores answers HTTP 200 and is CDP's public scores page, not an Orange disclosure; the older responses path https://www.cdp.net/en/responses answers HTTP 404 after CDP moved to a new site. CDP serves corporate responses through an account and Orange publishes none on its own site, so no Orange climate response is public. The register records no-file and no download is attempted. 2026-12-12T12:29:35Z https://www.cdp.net/en/data/scores answered HTTP 200 in a browser session ('Scores and A Lists - CDP'); no climate change response file for Orange is published there, and https://www.cdp.net/en/responses answered HTTP 404. Nothing to download."
 sha256: ""
 bytes: 0
 pages: 0
