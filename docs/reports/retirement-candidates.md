@@ -80,39 +80,167 @@ missing is a read of a number, not the file.
 The "company cards page" is `corpus/reference/company-data-cards.md`, a
 reference page and not one of the 25 chapters.
 
-## The ten cards to check first: the check and the file it needs
+## The ten checks, run on 2026-12-12
 
-Each check below is one read of a held file. None of them was run this turn.
+Each check below reads the held file and records what the document says on the
+page that says it. The eight Cisco PDFs and the AT&T PDF were taken from the
+repository at `HEAD` and their SHA-256 matched the card before reading; the
+American Tower PDF is not in the repository, so its check reads the page-by-page
+text extracted from the held file, which is. Nothing was changed in a card.
 
-1. `american-tower-energy-ghg-data-supplement-2025`. Read the 2025 Scope 1,
-   Scope 2 location and Scope 2 market totals on the 5-page supplement and
-   compare them with the figures chapter 20 attributes to the key. The file is
-   the held download of the card, 155,679 bytes.
-2. `att-ghg-2025`. Read the AT&T Scope 1, Scope 2 and Scope 3 category totals
-   in the Basis of Calculations and compare them with the company cards page.
-   The file is `ATT-GHG-Basis-of-Calculations-2025.pdf`, 254,358 bytes.
-3. `cisco-8011-lca-2023`. Read the cradle-to-gate global warming potential per
-   unit from the report's results table, and confirm it against the recorded
-   SHA-256 and page count. The file is
-   `cisco-iso-aligned-lca-report-comparative-8011-public.pdf`, 41 pages.
-4. `cisco-8201-sys-lca-2024`. The same read on
-   `cisco-iso-aligned-lca-report-8201-sys-public.pdf`, 38 pages.
-5. `cisco-c8300-1n1s-6t-lca-2024`. The same read on
-   `cisco-iso-aligned-lca-report-c8300-1n1s-6t-public.pdf`, 37 pages.
-6. `cisco-c9300-48p-lca-2024`. The same read on
-   `c9300-48p-switch-iso-aligned-lca-report-full-report.pdf`, 42 pages.
-7. `cisco-c9500-48y4c-lca-2024`. The same read on
-   `c9500-48y4c-iso-aligned-lca-report.pdf`, 38 pages.
-8. `cisco-ir1101-k9-lca-2024`. The same read on
-   `cisco-iso-aligned-lca-report-ir1101-k9-public.pdf`, 40 pages.
-9. `cisco-mds-9148v-pcf-2025`. Read the product carbon footprint total and its
-   declared scope from `paia-report-cisco-mds-9148v-switch.pdf`, 3 pages.
-10. `cisco-n9324c-se1u-lca-2025`. The same read on
-    `cisco-iso-aligned-lca-report-n9324c-se1u-public.pdf`, 42 pages.
+### `american-tower-energy-ghg-data-supplement-2025`
 
-For the eight Cisco cards the check settles only whether a usable number is in
-hand. No chapter, table or bibliography entry uses these cards today, so after
-the read the choice is to cite one or to retire the card.
+- **Checked:** the 2025 Scope 1, Scope 2 market-based and Scope 2 location-based
+totals, the Scope 3 total, the energy by source, the per-site energy intensity
+and the emission intensity per MWh.
+- **Page:** 1 (energy by source), 2 (emissions), 4 (per-site energy and regional
+totals), 5 (intensity per MWh).
+- **Found:** "Total scope 1 emissions ... 381,394"; "Total scope 2 emissions
+(market-based method) ... 135,880"; "(location-based method) ... 144,032";
+"Total scope 1 and 2 (market-based) ... 517,274"; "Total scope 3 emissions ...
+1,989,460"; "Total Energy ... 2,031,394"; "Africa and Asia-Pacific 55.6 52.1
+53.1"; "Company-wide 10.9 10.6 11.0"; "Average MTCO2e/MWh 0.36".
+- **Verdict:** `confirmed`.
+- **Reason:** every figure the card names is printed on the pages above, and the
+regional energy and Scope 1+2 pair (1,480,338 MWh and 366,292 MTCO2e) is on
+page 4.
+
+### `att-ghg-2025`
+
+- **Checked:** the consolidation boundary, the accounting standards, the
+recalculation policy, the 2025 Scope 3 categories, and the Scope 1, 2 and 3
+totals.
+- **Page:** 2 (boundary), 3 (standards), 7 (recalculation policy), 9 (totals by
+source and by category).
+- **Found:** page 2 says "AT&T utilizes the operational control approach to
+consolidate GHG emissions"; page 3 names the GHG Protocol Corporate Standard,
+the Scope 2 Guidance and the Scope 3 Standard; page 7 gives the 5% and 10%
+recalculation thresholds; page 9 prints ten Scope 3 rows covering categories 1,
+2, 3, 4 (with 9), 5, 6, 7, 11, 13 and 15, and the rows sum to Scope 1 526,205,
+Scope 2 market-based 3,308,746 and Scope 3 7,831,938 MTCO2e.
+- **Verdict:** `contradicted`.
+- **Reason:** the card says "financial-control boundary" where page 2 says
+operational control, and says "all 15 GHG Protocol categories accounted for"
+where page 9 prints ten rows covering eleven category numbers and leaves out 8,
+10, 12 and 14.
+
+### `cisco-8011-lca-2023`
+
+- **Checked:** the cradle-to-grave global warming potential per router for the
+new and the previous generation, the difference, and the use-stage share.
+- **Page:** 21 (results), 22 (phase chart), 38 (conclusions).
+- **Found:** "4,436 kg CO2e per previous generation router and 3,374 kg CO2e per
+8011-4G24Y4H-I router" (p. 21); "92%" use for the 8011 and "93%" for the
+previous generation, with "-24%" (p. 22); the same two totals on p. 38.
+- **Verdict:** `confirmed`.
+- **Reason:** both totals, the 24% difference and the 92% use share are printed
+on the pages named.
+
+### `cisco-8201-sys-lca-2024`
+
+- **Checked:** the cradle-to-grave global warming potential per router and the
+use and manufacturing shares.
+- **Page:** 20 (results), 21 (phase chart), 36 (conclusions).
+- **Found:** "the GHG emissions (excluding biogenic carbon) per 8201-SYS router
+were 8,939 kg CO2e" (p. 20); "3% 96%" (p. 21); "one 8201-SYS router creates
+8,939 kg CO2e" (p. 36).
+- **Verdict:** `confirmed`.
+- **Reason:** the 8,939 kg CO2e total and the 96% use share are printed on the
+pages named.
+
+### `cisco-c8300-1n1s-6t-lca-2024`
+
+- **Checked:** the cradle-to-grave global warming potential per router and the
+use and manufacturing shares.
+- **Page:** 20 (results), 21 (phase chart), 35 (conclusions).
+- **Found:** "the GHG emissions (excluding biogenic carbon) were 1,926 kg CO2e
+per C8300-1N1S-6T router" (p. 20); "10.8% 88.1%" (p. 21); "creates 1,926 kg
+CO2e" (p. 35).
+- **Verdict:** `confirmed`.
+- **Reason:** the 1,926 kg CO2e total, the 88.1% use share and the 10.8%
+manufacturing share are printed on the pages named.
+
+### `cisco-c9300-48p-lca-2024`
+
+- **Checked:** the cradle-to-grave global warming potential per switch and the
+use and manufacturing shares.
+- **Page:** 22 (results and phase chart).
+- **Found:** "the GHG emissions (excluding biogenic carbon) per C9300-48P switch
+were 2,720 kg CO2e" and "14% 85%" on the same page.
+- **Verdict:** `confirmed`.
+- **Reason:** the 2,720 kg CO2e total, the 85% use share and the 14%
+manufacturing share are printed on page 22.
+
+### `cisco-c9500-48y4c-lca-2024`
+
+- **Checked:** the cradle-to-grave global warming potential per switch and the
+use share.
+- **Page:** 21 (results), 22 (phase chart), 36 (conclusions).
+- **Found:** "the GHG emissions (excluding biogenic carbon) per C9500-48Y4C
+switch were 5,054 kg CO2e" (p. 21); "5% 94%" (p. 22); "one C9500-48Y4C switch
+creates 5,054 kg CO2e" (p. 36).
+- **Verdict:** `confirmed`.
+- **Reason:** the 5,054 kg CO2e total and the 94% use share are printed on the
+pages named.
+
+### `cisco-ir1101-k9-lca-2024`
+
+- **Checked:** the cradle-to-grave global warming potential per router and the
+use share.
+- **Page:** 21 (results), 22 (phase chart), 38 (conclusions).
+- **Found:** "the GHG emissions (excluding biogenic carbon) per IR1101-K9 router
+were 256 kg CO2e" (p. 21); "20% 79%" (p. 22); "one IR1101-K9 router creates 256
+kg CO2e" (p. 38).
+- **Verdict:** `confirmed`.
+- **Reason:** the 256 kg CO2e total and the 79% use share are printed on the
+pages named.
+
+### `cisco-mds-9148v-pcf-2025`
+
+- **Checked:** the product carbon footprint totals for the minimum and maximum
+configuration.
+- **Page:** none: the file could not be read.
+- **Found:** nothing. The file held under this name in the repository is a
+512-byte "Access Denied" page from the CDN, not the 154,108-byte report the card
+declares.
+- **Verdict:** `not checkable`.
+- **Reason:** the report is not in the repository, so the card's 2,877 ± 2,106
+and 3,641 ± 2,995 kg CO2e cannot be read against it.
+
+### `cisco-n9324c-se1u-lca-2025`
+
+- **Checked:** the cradle-to-grave global warming potential per switch and the
+use share.
+- **Page:** 22 (results), 23 (phase chart), 40 (conclusions).
+- **Found:** "the GHG emissions (excluding biogenic carbon) per N9324C-SE1U were
+16,638 kg CO2e" (p. 22); "4% 94%" (p. 23); "one N9324C-SE1U switch creates
+16,638 kg CO2e" (p. 40).
+- **Verdict:** `confirmed`.
+- **Reason:** the 16,638 kg CO2e total and the 94% use share are printed on the
+pages named.
+
+Count: 8 `confirmed`, 1 `contradicted`, 1 `not checkable`.
+
+## Contradicted, for the owner to decide
+
+- **`att-ghg-2025`.** The card says the boundary is "financial-control"; page 2
+of the document says "operational control". The card says "all 15 GHG Protocol
+categories accounted for"; page 9 prints ten rows covering eleven category
+numbers (1, 2, 3, 4 with 9, 5, 6, 7, 11, 13, 15) and leaves out 8, 10, 12 and
+14. The card is not edited.
+
+## What these checks change in the register
+
+Nothing. The register's `evidence` column takes `value` only from a numbers
+ledger row that `tools/verify_values.py` reads, and none of these ten cards
+feeds a published number, so no tool can record a read of them. Hand-editing
+`verification-state.json` or `ledger-values-coverage.json` would put a claim in
+a generated file, so the register is left alone.
+
+The computed candidate list cannot shrink from a read either: its rule is about
+citation, not verification. A card leaves the list when the corpus names it, and
+reading a card does not name it. The eight confirmed Cisco cards stay on the
+list until a chapter cites one or the owner retires it.
 
 ## Does a reader see the missing verification?
 
@@ -134,11 +262,11 @@ this turn: the status is already on the page a reader reaches. The chapter
 sentence itself carries no marker, and adding one would be a change of words,
 which is not in scope.
 
-## Count
+## End states of the 21
 
 | End state | Count | Cards |
 |---|---|---|
 | `retire` | 1 | `belkhir-elmeligi-ict-footprint-2018` |
 | `keep-as-unverified` | 10 | `adem-arcep`, `american-tower-sustainability-report-2025`, `att-2025`, `bieser-2024`, `ckh-ghg`, `connect-europe-2026`, `cordella-2021`, `csrd-2022-2464`, `csrd-2026-470`, `oecd-networks` |
-| `verify-first` | 10 | `american-tower-energy-ghg-data-supplement-2025`, `att-ghg-2025`, and the 8 `cisco-*` cards |
+| `verify-first`, run on 2026-12-12 | 10 | 8 `confirmed` (`american-tower-energy-ghg-data-supplement-2025` and 7 of the 8 `cisco-*` cards), 1 `contradicted` (`att-ghg-2025`), 1 `not checkable` (`cisco-mds-9148v-pcf-2025`) |
 | `unknown` | 0 | none: every row is settled by a key, a citation, the bibliography or the held file |
