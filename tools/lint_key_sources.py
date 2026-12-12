@@ -208,6 +208,21 @@ def lint_tree(root: str) -> tuple[list[Finding], int, int]:
     return findings, len(DOCUMENTS), total_listed
 
 
+def exit_code(findings: list[Finding], check: bool, fail_on_unused: bool) -> int:
+    """Return the exit status for a set of findings and the two flags.
+
+    Rule 1 and rule 2 findings fail only under ``--check``. Rule 3 findings fail
+    only under ``--fail-on-unused``, because a listed key the body never cites is
+    a decision for the owner of the document, not a build error of its own.
+    """
+
+    if any(finding.rule in (1, 2) for finding in findings):
+        return 1 if check else 0
+    if fail_on_unused and any(finding.rule == 3 for finding in findings):
+        return 1
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -233,10 +248,10 @@ def main(argv: list[str] | None = None) -> int:
               "(rule 1: %d, rule 2: %d); %d unused key(s) reported, not removed."
               % (len(hard), documents, len([f for f in hard if f.rule == 1]),
                  len([f for f in hard if f.rule == 2]), len(unused)))
-        return 1 if args.check else 0
+        return exit_code(findings, args.check, args.fail_on_unused)
     if unused and args.fail_on_unused:
         print("FAIL: %d unused key(s) and --fail-on-unused was given." % len(unused))
-        return 1
+        return exit_code(findings, args.check, args.fail_on_unused)
 
     print("OK: %d documents, %d listed keys; every listed key is registered and "
           "resolves to a card, every cited key is in its list, %d unused key(s) reported."

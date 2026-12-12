@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Guard the key-sources lint: its document list and its three rules.
 
-`tools/lint_key_sources.py` replaces a manual reading of fourteen documents:
-every document that carries a `key_sources` list must name only registered keys,
-must list every key its body cites, and should not list a key the body never
-uses. These tests are offline and fast: the rule checks run on a document built
-in a temporary directory, and the whole-corpus check reads files only.
+`tools/lint_key_sources.py` replaces a manual reading of every document that
+carries a `key_sources` list: each must name only registered keys, must list
+every key its body cites, and must not list a key the body never uses. These
+tests are offline and fast: the rule checks run on a document built in a
+temporary directory, the flag test runs on synthetic findings, and the
+whole-corpus check reads files only.
 """
 
 import os
@@ -123,13 +124,31 @@ class WholeCorpusTest(unittest.TestCase):
         self.assertEqual(documents, len(tool.DOCUMENTS))
         self.assertGreater(listed, 0)
 
-    def test_the_check_passes_and_unused_keys_alone_do_not_fail_it(self):
-        self.assertEqual(tool.main(["--check", "--root", str(ROOT)]), 0,
-                         "the check must pass on the committed corpus")
+    def test_the_committed_corpus_lists_no_key_its_body_never_cites(self):
+        findings, _documents, _listed = tool.lint_tree(str(ROOT))
+        unused = [str(f) for f in findings if f.rule == 3]
+        self.assertEqual(unused, [],
+                         "a document lists a key its body never cites; trim it or cite it")
+
+    def test_the_committed_corpus_passes_the_check_the_workflow_runs(self):
+        self.assertEqual(tool.main(["--check", "--fail-on-unused", "--root", str(ROOT)]), 0,
+                         "the check the workflow runs must pass on the committed corpus")
 
     def test_an_unused_key_fails_only_when_asked(self):
-        self.assertEqual(tool.main(["--check", "--fail-on-unused", "--root", str(ROOT)]), 1,
-                         "the corpus has unused keys, so --fail-on-unused must fail")
+        unused = [tool.Finding(3, "corpus/12-network-energy-efficiency.md", 8, "GHGP-FAQ",
+                               "the list names this key and the body never cites it")]
+        self.assertEqual(tool.exit_code(unused, check=True, fail_on_unused=True), 1,
+                         "an unused key must fail the build when --fail-on-unused is given")
+        self.assertEqual(tool.exit_code(unused, check=True, fail_on_unused=False), 0,
+                         "an unused key alone must not fail the plain check")
+
+    def test_a_cited_key_missing_from_the_list_still_fails_the_plain_check(self):
+        hard = [tool.Finding(2, "corpus/12-network-energy-efficiency.md", 12, "GHGP-FAQ",
+                             "the body cites this key and the key-sources list omits it")]
+        self.assertEqual(tool.exit_code(hard, check=True, fail_on_unused=False), 1,
+                         "rule 2 must fail under --check whether or not the unused flag is set")
+        self.assertEqual(tool.exit_code(hard, check=False, fail_on_unused=True), 0,
+                         "without --check the tool reports rule 2 and does not fail")
 
 
 if __name__ == "__main__":
