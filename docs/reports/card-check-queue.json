@@ -232,6 +232,86 @@
       "page": "pp. 5-6, 17",
       "checked_on": "2026-12-12",
       "reason": "The 2025 inventory table on printed p. 5 (PDF p. 8) is an image with no text layer, so the scope split of 30.5 and 2,193.0 and the country split of 1,629.9 and 593.6 cannot be read; the totals 2,302.8 and 2,223.5 are printed on printed p. 17, and the target note and the quotation on printed p. 6 match the card."
+    },
+    {
+      "key": "bt-cdp-climate-response-2025",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "pp. 142, 150, 155, 156, 158-174",
+      "checked_on": "2026-12-12",
+      "reason": "Operational control, described as the same approach as the financial accounts (p. 142); base year end 31 March 2017 (p. 150); gross Scope 1 146,600 tCO2e (p. 155); Scope 2 502,974 location-based and 343,340 market-based (p. 156); every one of the fifteen categories carries a value in C7.8 (pp. 158-174); AA1000AS assurance by LRQA (pp. 175 and 597)."
+    },
+    {
+      "key": "bt-climate-transition-plan-2025",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 22, p. 23",
+      "checked_on": "2026-12-12",
+      "reason": "The quoted 42% supply-chain target is on printed p. 22, and the table with the FY17 total 5,414,038 tCO2e, FY24 3,687,035 and the components 549,907 estate and network, 136,255 fleet, 2,424,820 supply chain and 576,053 customer use is on printed p. 23, two pages after the p. 21 the card gives."
+    },
+    {
+      "key": "cellnex-climate-transition-plan-2026",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "pp. 3, 10, 11, 12",
+      "checked_on": "2026-12-12",
+      "reason": "The 400 GWh a year PPA is printed on printed p. 3 (PDF p. 5) and on printed p. 12 (PDF p. 14); Scope 1 5,137 tCO2e and the near-zero market-based Scope 2 are on printed p. 10 (PDF p. 12); the country table with the intensity ratio in tCO2e/site is on printed p. 11 (PDF p. 13), and it carries no group site total, as the card says."
+    },
+    {
+      "key": "cisco-8011-lca-2023",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 21, p. 22, p. 38",
+      "checked_on": "2026-12-12",
+      "reason": "4,436 kg CO2e for the previous generation and 3,374 kg CO2e for the 8011-4G24Y4H-I (p. 21), a 24% difference and a 92% use share (p. 22), and the same totals on p. 38."
+    },
+    {
+      "key": "cisco-8201-sys-lca-2024",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 20, p. 21, p. 36",
+      "checked_on": "2026-12-12",
+      "reason": "8,939 kg CO2e per 8201-SYS router (p. 20), a 96% use share (p. 21), and the same total on p. 36."
+    },
+    {
+      "key": "cisco-c8300-1n1s-6t-lca-2024",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 20, p. 21, p. 35",
+      "checked_on": "2026-12-12",
+      "reason": "1,926 kg CO2e per C8300-1N1S-6T router with an 88.1% use share and a 10.8% manufacturing share (pp. 20-21), and the same total on p. 35."
+    },
+    {
+      "key": "cisco-c9300-48p-lca-2024",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 22",
+      "checked_on": "2026-12-12",
+      "reason": "2,720 kg CO2e per C9300-48P switch with a 14% manufacturing and an 85% use share, all on p. 22."
+    },
+    {
+      "key": "cisco-c9500-48y4c-lca-2024",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 21, p. 22, p. 36",
+      "checked_on": "2026-12-12",
+      "reason": "5,054 kg CO2e per C9500-48Y4C switch (p. 21), a 94% use share (p. 22), and the same total on p. 36."
+    },
+    {
+      "key": "cisco-ir1101-k9-lca-2024",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 21, p. 22, p. 38",
+      "checked_on": "2026-12-12",
+      "reason": "256 kg CO2e per IR1101-K9 router (p. 21), a 79% use share (p. 22), and the same total on p. 38."
+    },
+    {
+      "key": "cisco-mds-9148v-pcf-2025",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 1, p. 2",
+      "checked_on": "2026-12-12",
+      "reason": "2,877 +/- 2,106 kg CO2e for the modelled minimum configuration with 20.0% manufacturing and 71.2% use (p. 1), and 3,641 +/- 2,995 kg CO2e for the maximum configuration with 16.0% and 77.1% (p. 2)."
     }
   ]
 }

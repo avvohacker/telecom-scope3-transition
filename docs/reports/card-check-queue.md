@@ -4,92 +4,120 @@
 
 ## How the queue is built
 
-- A card is in the queue when it holds a file, the corpus cites it, and the register records no page-level check (`value` or `ocr`) for it.
+- A card is in the queue when it holds a file and the register records no page-level check (`value` or `ocr`) for it. Citation by the corpus is not a condition: a card on a document we hold is a card to read, cited or not, and the `Cited` column says which it is.
 - Order: a card whose figures appear on a published numbers page first, then a card cited in a chapter, then the rest. Inside a group, a card whose file is in the repository comes first, then the card with more ledger rows.
 - `checked` means a person read the held file and recorded the page; `blocked` means the file is not in the repository or cannot be read; `open` means nobody has looked yet.
 - A row whose file is not in the repository is `blocked` by the data, not by a person: the queue cannot read what it does not hold.
 
-## Queue (68)
+## Queue (96)
 
-| # | Card | Group | File held | Ledger rows | State | Note |
-|---:|---|---|---|---:|---|---|
-| 1 | `ihs-towers-sustainability-report-2025` | cited in a chapter | yes | 4 | `checked` | confirmed, p. 4, p. 31, p. 53 |
-| 2 | `american-tower-sustainability-report-2025` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 2, p. 3, p. 7, p. 8 |
-| 3 | `cellnex-integrated-annual-report-2025` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 13, p. 100, p. 101, p. 102 |
-| 4 | `ckh-ghg` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 1, p. 2 |
-| 5 | `csrd-2026-470` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 6, p. 8 |
-| 6 | `esrs-2026-1563` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 3, p. 55, p. 56 |
-| 7 | `eu-dc-2024` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 1, p. 5, p. 7 |
-| 8 | `ghgp-corp-2004` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 10, p. 19, p. 20 |
-| 9 | `ghgp-faq` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 1 |
-| 10 | `ghgp-ict-sector-guidance-2017` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 3, p. 10, p. 11, p. 20 |
-| 11 | `ghgp-scope2-guidance-2015` | cited in a chapter | yes | 0 | `checked` | contradicted, p. 11, p. 60 |
-| 12 | `ghgp-scope3-standard-2011` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 64, p. 87, p. 88 |
-| 13 | `ifrs-s2` | cited in a chapter | yes | 0 | `checked` | contradicted, p. 3, pp. 31-33, p. 44 |
-| 14 | `itu-e-2025` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 1, p. 3 |
-| 15 | `itu-l1024` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 26 |
-| 16 | `itu-l1037` | cited in a chapter | yes | 0 | `checked` | confirmed, pp. 4-7, p. 17 |
-| 17 | `itu-l1420-2012` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 1, pp. 5-7 |
-| 18 | `itu-l1470-2020` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 1, pp. 13-17 |
-| 19 | `ngmn-esr` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 14, p. 15 |
-| 20 | `pcaf-2025` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 41, p. 46 |
-| 21 | `sbti-cnzs-2026` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 3, p. 9, p. 18 |
-| 22 | `tpt-disclosure-framework-2023` | cited in a chapter | yes | 0 | `checked` | contradicted, p. 16, p. 21 |
-| 23 | `world-bank-greentel` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 13 |
-| 24 | `cordella-2021` | cited in a chapter | no | 2 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 25 | `iea-key-ai-2026` | cited in a chapter | no | 2 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 26 | `adem-arcep` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 27 | `bieser-2024` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 28 | `connect-europe-2026` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 29 | `csrd-2022-2464` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 30 | `dt-cr-2025` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 31 | `ecorating-methodology` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 32 | `ericsson-ran` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 33 | `esrs-2023-2772` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 34 | `esrs-vc-2026-1560` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 35 | `ghgp-cs-p1-2025` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 36 | `ghgp-iso-2026` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 37 | `ghgp-product-standard-2011` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 38 | `ghgp-s3-p1-2026` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 39 | `ghgp-scope3-calculation-guidance-2013` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 40 | `gsma-circ` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 41 | `gsma-mnz-2024` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 42 | `itu-l1390` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 43 | `itu-l1410` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 44 | `itu-l1450` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 45 | `itu-l1480` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 46 | `itu-sup57-2023` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 47 | `itu-sup64` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 48 | `jrc-2020` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 49 | `oecd-networks` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 50 | `sbti-cnz-v2-clar-2026` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 51 | `sbti-cnzs-v2-2026` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 52 | `sbti-ict-2020` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 53 | `unctad-der-2024` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 54 | `bt-ar-2026` | cited elsewhere | yes | 3 | `checked` | confirmed, p. 71 |
-| 55 | `bt-ar-2025` | cited elsewhere | yes | 1 | `checked` | confirmed, p. 71 |
-| 56 | `att-2025` | cited elsewhere | yes | 0 | `checked` | confirmed, p. 13 |
-| 57 | `bt-crp-2025` | cited elsewhere | yes | 0 | `checked` | contradicted, pp. 1-12 |
-| 58 | `cellnex-integrated-annual-report-2024` | cited elsewhere | yes | 0 | `checked` | confirmed, p. 186 |
-| 59 | `tim-climate-transition-plan-2026` | cited elsewhere | yes | 0 | `blocked` | The 2025 inventory table on printed p. 5 (PDF p. 8) is an image with no text layer, so the scope split of 30.5 and 2,193.0 and the country split of 1,629.9 and 593.6 cannot be read; the totals 2,302.8 and 2,223.5 are printed on printed p. 17, and the target note and the quotation on printed p. 6 match the card. |
-| 60 | `att-crkpi-2025` | cited elsewhere | no | 3 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 61 | `telefonica-aenor-2025` | cited elsewhere | no | 2 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 62 | `tmobile-2025` | cited elsewhere | no | 2 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 63 | `bt-esg-2025` | cited elsewhere | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 64 | `bt-method-2025` | cited elsewhere | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 65 | `bt-scope3-2025` | cited elsewhere | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 66 | `tmobile-crr-2025` | cited elsewhere | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 67 | `vodafone-ar-2025` | cited elsewhere | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 68 | `vodafone-esg-2025` | cited elsewhere | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| # | Card | Group | Cited | File held | Ledger rows | State | Note |
+|---:|---|---|---|---|---:|---|---|
+| 1 | `ihs-towers-sustainability-report-2025` | cited in a chapter | yes | yes | 4 | `checked` | confirmed, p. 4, p. 31, p. 53 |
+| 2 | `american-tower-sustainability-report-2025` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 2, p. 3, p. 7, p. 8 |
+| 3 | `cellnex-integrated-annual-report-2025` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 13, p. 100, p. 101, p. 102 |
+| 4 | `ckh-ghg` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 1, p. 2 |
+| 5 | `csrd-2026-470` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 6, p. 8 |
+| 6 | `esrs-2026-1563` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 3, p. 55, p. 56 |
+| 7 | `eu-dc-2024` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 1, p. 5, p. 7 |
+| 8 | `ghgp-corp-2004` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 10, p. 19, p. 20 |
+| 9 | `ghgp-faq` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 1 |
+| 10 | `ghgp-ict-sector-guidance-2017` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 3, p. 10, p. 11, p. 20 |
+| 11 | `ghgp-scope2-guidance-2015` | cited in a chapter | yes | yes | 0 | `checked` | contradicted, p. 11, p. 60 |
+| 12 | `ghgp-scope3-standard-2011` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 64, p. 87, p. 88 |
+| 13 | `ifrs-s2` | cited in a chapter | yes | yes | 0 | `checked` | contradicted, p. 3, pp. 31-33, p. 44 |
+| 14 | `itu-e-2025` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 1, p. 3 |
+| 15 | `itu-l1024` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 26 |
+| 16 | `itu-l1037` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, pp. 4-7, p. 17 |
+| 17 | `itu-l1420-2012` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 1, pp. 5-7 |
+| 18 | `itu-l1470-2020` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 1, pp. 13-17 |
+| 19 | `ngmn-esr` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 14, p. 15 |
+| 20 | `pcaf-2025` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 41, p. 46 |
+| 21 | `sbti-cnzs-2026` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 3, p. 9, p. 18 |
+| 22 | `tpt-disclosure-framework-2023` | cited in a chapter | yes | yes | 0 | `checked` | contradicted, p. 16, p. 21 |
+| 23 | `world-bank-greentel` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 13 |
+| 24 | `cordella-2021` | cited in a chapter | yes | no | 2 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 25 | `iea-key-ai-2026` | cited in a chapter | yes | no | 2 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 26 | `adem-arcep` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 27 | `bieser-2024` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 28 | `connect-europe-2026` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 29 | `csrd-2022-2464` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 30 | `dt-cr-2025` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 31 | `ecorating-methodology` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 32 | `ericsson-ran` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 33 | `esrs-2023-2772` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 34 | `esrs-vc-2026-1560` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 35 | `ghgp-cs-p1-2025` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 36 | `ghgp-iso-2026` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 37 | `ghgp-product-standard-2011` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 38 | `ghgp-s3-p1-2026` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 39 | `ghgp-scope3-calculation-guidance-2013` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 40 | `gsma-circ` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 41 | `gsma-mnz-2024` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 42 | `itu-l1390` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 43 | `itu-l1410` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 44 | `itu-l1450` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 45 | `itu-l1480` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 46 | `itu-sup57-2023` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 47 | `itu-sup64` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 48 | `jrc-2020` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 49 | `oecd-networks` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 50 | `sbti-cnz-v2-clar-2026` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 51 | `sbti-cnzs-v2-2026` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 52 | `sbti-ict-2020` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 53 | `unctad-der-2024` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 54 | `bt-cdp-climate-response-2025` | cited elsewhere | no | yes | 6 | `checked` | confirmed, pp. 142, 150, 155, 156, 158-174 |
+| 55 | `bt-ar-2026` | cited elsewhere | yes | yes | 3 | `checked` | confirmed, p. 71 |
+| 56 | `bt-ar-2025` | cited elsewhere | yes | yes | 1 | `checked` | confirmed, p. 71 |
+| 57 | `att-2025` | cited elsewhere | yes | yes | 0 | `checked` | confirmed, p. 13 |
+| 58 | `bt-climate-transition-plan-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 22, p. 23 |
+| 59 | `bt-crp-2025` | cited elsewhere | yes | yes | 0 | `checked` | contradicted, pp. 1-12 |
+| 60 | `cellnex-climate-transition-plan-2026` | cited elsewhere | no | yes | 0 | `checked` | confirmed, pp. 3, 10, 11, 12 |
+| 61 | `cellnex-integrated-annual-report-2024` | cited elsewhere | yes | yes | 0 | `checked` | confirmed, p. 186 |
+| 62 | `cisco-8011-lca-2023` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 38 |
+| 63 | `cisco-8201-sys-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 20, p. 21, p. 36 |
+| 64 | `cisco-c8300-1n1s-6t-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 20, p. 21, p. 35 |
+| 65 | `cisco-c9300-48p-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 22 |
+| 66 | `cisco-c9500-48y4c-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 36 |
+| 67 | `cisco-ir1101-k9-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 38 |
+| 68 | `cisco-mds-9148v-pcf-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 2 |
+| 69 | `cisco-n9324c-se1u-lca-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 70 | `freitag-ict-climate-critique-2021` | cited elsewhere | no | yes | 0 | `open` |  |
+| 71 | `ifrs-transition-guidance` | cited elsewhere | no | yes | 0 | `open` |  |
+| 72 | `lunden-european-telecom-operators-2022` | cited elsewhere | no | yes | 0 | `open` |  |
+| 73 | `malmodin-lunden-ict-em-2018` | cited elsewhere | no | yes | 0 | `open` |  |
+| 74 | `orange-climate-transition-plan-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 75 | `sba-sustainability-report-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 76 | `telefonica-climate-action-plan-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 77 | `tim-brasil-cdp-climate-response-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 78 | `tim-climate-transition-plan-2026` | cited elsewhere | yes | yes | 0 | `blocked` | The 2025 inventory table on printed p. 5 (PDF p. 8) is an image with no text layer, so the scope split of 30.5 and 2,193.0 and the country split of 1,629.9 and 593.6 cannot be read; the totals 2,302.8 and 2,223.5 are printed on printed p. 17, and the target note and the quotation on printed p. 6 match the card. |
+| 79 | `vantage-towers-sustainability-report-fy25` | cited elsewhere | no | yes | 0 | `open` |  |
+| 80 | `vodafone-climate-transition-plan-2025-2027` | cited elsewhere | no | yes | 0 | `open` |  |
+| 81 | `att-crkpi-2025` | cited elsewhere | yes | no | 3 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 82 | `telefonica-aenor-2025` | cited elsewhere | yes | no | 2 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 83 | `tmobile-2025` | cited elsewhere | yes | no | 2 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 84 | `bt-esg-2025` | cited elsewhere | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 85 | `bt-method-2025` | cited elsewhere | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 86 | `bt-scope3-2025` | cited elsewhere | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 87 | `gsma-esg-metrics-2024` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 88 | `gsmai-true-north-2024` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 89 | `itu-l1450-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 90 | `mytton-network-energy-power-model-2024` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 91 | `sbti-cnzs-criteria-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 92 | `sbti-near-term-criteria-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 93 | `telefonica-ar-2024` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 94 | `tmobile-crr-2025` | cited elsewhere | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 95 | `vodafone-ar-2025` | cited elsewhere | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 96 | `vodafone-esg-2025` | cited elsewhere | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 
 ## Count
 
 | State | Cards |
 |---|---:|
-| `open` | 0 |
-| `checked` | 28 |
-| `blocked` | 40 |
-| **Total** | **68** |
+| `open` | 11 |
+| `checked` | 38 |
+| `blocked` | 47 |
+| **Total** | **96** |
 
 ## Checks recorded
 
@@ -116,11 +144,21 @@
 - **`sbti-cnzs-2026`** — confirmed, p. 3, p. 9, p. 18. The copyright sentence is on p. 3; the standard was launched on 28 October 2021 (p. 9) and this edition is version 1.3.2 of November 2026 (pp. 1 and 3); p. 18 gives a linear reduction rate of 4.2% a year for Scope 1 and 2 and 2.5% a year for Scope 3.
 - **`tpt-disclosure-framework-2023`** — contradicted, p. 16, p. 21. Page 16 names the three guiding principles as ambition, action and accountability, and page 21 names the five elements as foundations, implementation strategy, engagement, metrics and targets, and governance; the card's principles (strategic alignment, governance, target setting) and elements (inner carbon budget, decarbonisation plan, transition plan, transition monitoring, annual reporting) are not the framework's. The 19 sub-elements are confirmed on p. 21.
 - **`world-bank-greentel`** — confirmed, p. 13. The refurbished-equipment and secondary-market passage is printed on p. 13 (PDF p. 17), where p. 17 states that "Use of refurbished equipment is an important strategy to bring down the sector's carbon footprint" and describes the secondary market for used equipment.
+- **`bt-cdp-climate-response-2025`** — confirmed, pp. 142, 150, 155, 156, 158-174. Operational control, described as the same approach as the financial accounts (p. 142); base year end 31 March 2017 (p. 150); gross Scope 1 146,600 tCO2e (p. 155); Scope 2 502,974 location-based and 343,340 market-based (p. 156); every one of the fifteen categories carries a value in C7.8 (pp. 158-174); AA1000AS assurance by LRQA (pp. 175 and 597).
 - **`bt-ar-2026`** — confirmed, p. 71. Printed p. 71 (PDF p. 65) carries the worldwide energy and GHG table: Total Scope 1 126,803 tCO2e, Total Scope 2 396,330 location-based and 365,427 market-based, Total Scope 3 2,504,064 and total emissions 3,027,197, with footnote c on the restatement of historical years.
 - **`bt-ar-2025`** — confirmed, p. 71. Printed p. 71 (PDF p. 73) carries the emissions table for the year ended 31 March 2025, with the Total Scope 1 line and the Scope 2 electricity lines, as the card says.
 - **`att-2025`** — confirmed, p. 13. Page 13 carries the Efficiency & Emissions section and the year-by-year chart from 2015 to 2025 with the Scope 2 market-based and Scope 3 values, and prints 459,700 MT CO2e and 4,386,172 MT CO2e beside the targets.
+- **`bt-climate-transition-plan-2025`** — confirmed, p. 22, p. 23. The quoted 42% supply-chain target is on printed p. 22, and the table with the FY17 total 5,414,038 tCO2e, FY24 3,687,035 and the components 549,907 estate and network, 136,255 fleet, 2,424,820 supply chain and 576,053 customer use is on printed p. 23, two pages after the p. 21 the card gives.
 - **`bt-crp-2025`** — contradicted, pp. 1-12. The 12-page file is a summary titled "A better BT for all of us" and carries no emissions table, no Scope 1 figure, no SASB index, no TCFD index and no gas breakdown; the data the card lists is in the separate ESG Addendum, which this file names as an external address.
+- **`cellnex-climate-transition-plan-2026`** — confirmed, pp. 3, 10, 11, 12. The 400 GWh a year PPA is printed on printed p. 3 (PDF p. 5) and on printed p. 12 (PDF p. 14); Scope 1 5,137 tCO2e and the near-zero market-based Scope 2 are on printed p. 10 (PDF p. 12); the country table with the intensity ratio in tCO2e/site is on printed p. 11 (PDF p. 13), and it carries no group site total, as the card says.
 - **`cellnex-integrated-annual-report-2024`** — confirmed, p. 186. Page 186 prints Scope 1 4,979.96, Scope 2 340,798.08 location-based and 16,529.34 market-based and Scope 3 297,577.28 tCO2e, the 2023 series 5,088.03, 346,206.87, 37,139.14 and 414,708.87, the 2020 base 6,028.14, 440,463.56 and 652,832.52, and Categories 3.1 40,194.43, 3.2 41,789.62 and 3.3 44,239.24.
+- **`cisco-8011-lca-2023`** — confirmed, p. 21, p. 22, p. 38. 4,436 kg CO2e for the previous generation and 3,374 kg CO2e for the 8011-4G24Y4H-I (p. 21), a 24% difference and a 92% use share (p. 22), and the same totals on p. 38.
+- **`cisco-8201-sys-lca-2024`** — confirmed, p. 20, p. 21, p. 36. 8,939 kg CO2e per 8201-SYS router (p. 20), a 96% use share (p. 21), and the same total on p. 36.
+- **`cisco-c8300-1n1s-6t-lca-2024`** — confirmed, p. 20, p. 21, p. 35. 1,926 kg CO2e per C8300-1N1S-6T router with an 88.1% use share and a 10.8% manufacturing share (pp. 20-21), and the same total on p. 35.
+- **`cisco-c9300-48p-lca-2024`** — confirmed, p. 22. 2,720 kg CO2e per C9300-48P switch with a 14% manufacturing and an 85% use share, all on p. 22.
+- **`cisco-c9500-48y4c-lca-2024`** — confirmed, p. 21, p. 22, p. 36. 5,054 kg CO2e per C9500-48Y4C switch (p. 21), a 94% use share (p. 22), and the same total on p. 36.
+- **`cisco-ir1101-k9-lca-2024`** — confirmed, p. 21, p. 22, p. 38. 256 kg CO2e per IR1101-K9 router (p. 21), a 79% use share (p. 22), and the same total on p. 38.
+- **`cisco-mds-9148v-pcf-2025`** — confirmed, p. 1, p. 2. 2,877 +/- 2,106 kg CO2e for the modelled minimum configuration with 20.0% manufacturing and 71.2% use (p. 1), and 3,641 +/- 2,995 kg CO2e for the maximum configuration with 16.0% and 77.1% (p. 2).
 
 ## Blocked
 
@@ -161,6 +199,13 @@
 - **`bt-esg-2025`** — no tracked file under `.verify/` has the card's SHA-256
 - **`bt-method-2025`** — no tracked file under `.verify/` has the card's SHA-256
 - **`bt-scope3-2025`** — no tracked file under `.verify/` has the card's SHA-256
+- **`gsma-esg-metrics-2024`** — no tracked file under `.verify/` has the card's SHA-256
+- **`gsmai-true-north-2024`** — no tracked file under `.verify/` has the card's SHA-256
+- **`itu-l1450-2025`** — no tracked file under `.verify/` has the card's SHA-256
+- **`mytton-network-energy-power-model-2024`** — no tracked file under `.verify/` has the card's SHA-256
+- **`sbti-cnzs-criteria-2026`** — no tracked file under `.verify/` has the card's SHA-256
+- **`sbti-near-term-criteria-2026`** — no tracked file under `.verify/` has the card's SHA-256
+- **`telefonica-ar-2024`** — no tracked file under `.verify/` has the card's SHA-256
 - **`tmobile-crr-2025`** — no tracked file under `.verify/` has the card's SHA-256
 - **`vodafone-ar-2025`** — no tracked file under `.verify/` has the card's SHA-256
 - **`vodafone-esg-2025`** — no tracked file under `.verify/` has the card's SHA-256

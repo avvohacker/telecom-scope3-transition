@@ -32,10 +32,10 @@ corpus_keys: [TPT]
 
 ## What it contains that the corpus needs
 
-- The three guiding principles (strategic alignment, governance, and target setting) and the five elements (inner carbon budget, decarbonisation plan, transition plan, transition monitoring, and annual reporting) of a corporate climate transition plan.
-- The 19 sub-elements under the five elements, providing detailed disclosure requirements for transition planning.
-- Sector-specific guidance that was published in April 2024, extending the framework to particular industry contexts.
-- The TPT's status as a completed initiative: the framework is now maintained under the IFRS Foundation's sustainability standards architecture, notably IFRS S2 Climate-related Disclosures.
+- The IFRS S2 definition of a climate-related transition plan that the framework builds on (p. 15).
+- The three guiding principles, ambition, action and accountability, set out from p. 16.
+- The five elements of a good practice transition plan, set out from p. 21: foundations, implementation strategy, engagement, metrics and targets, and governance.
+- The 19 sub-elements under the five elements (p. 21), each supported by a series of disclosure recommendations.
 
 ## Links
 

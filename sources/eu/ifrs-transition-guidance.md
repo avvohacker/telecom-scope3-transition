@@ -4,8 +4,8 @@ title: "IFRS Transition Guidance"
 publisher: "IFRS Foundation"
 domain: standards
 host: ifrs.org
-year: 2026
-version: "issued 2026"
+year: 2025
+version: "June 2025"
 url: https://www.ifrs.org/content/dam/ifrs/supporting-implementation/ifrs-s2/transition-plan-disclosure-s2.pdf
 file_url: https://www.ifrs.org/content/dam/ifrs/supporting-implementation/ifrs-s2/transition-plan-disclosure-s2.pdf
 sha256: c90027041817e2e9bbaa7510843c29649e5e454cfce891718512e03bc2a39e8c
@@ -21,7 +21,7 @@ corpus_keys: [IFRS-TRANSITION-GUIDANCE]
 
 **Publisher.** IFRS Foundation.
 
-**Year and version.** 2026. IFRS transition guidance for applying IFRS S2 Climate-related Disclosures.
+**Year and version.** June 2025. IFRS Foundation guidance document on disclosing information about an entity's climate-related transition, including information about transition plans, in accordance with IFRS S2.
 
 **Official URL.** <https://www.ifrs.org/content/dam/ifrs/supporting-implementation/ifrs-s2/transition-plan-disclosure-s2.pdf>
 
@@ -35,21 +35,18 @@ corpus_keys: [IFRS-TRANSITION-GUIDANCE]
 
 ## What it contains
 
-- Guidance for transitioning to IFRS S2 requirements
-- Disclosure requirements for an entity's climate-related transition and transition plans
-- Practical implementation guidance for entities adopting IFRS S2
-- Alignment with ESRS and other EU sustainability reporting frameworks
-- Transition timeline and phase-in provisions
-- Mapping between IFRS S2 and existing disclosure frameworks
-- Reporting relief and transitional arrangements
+- Implementation support for the ISSB Standards: the document explains how IFRS S1 and IFRS S2 apply to disclosures about an entity's climate-related transition, as part of the ISSB global baseline (p. 2).
+- Section 3, which applies the IFRS S2 requirements topic by topic: governance from p. 15, strategy from p. 20, and the overarching requirements from p. 55.
+- Section 4, a sector summary from p. 57, with worked examples such as the banking example on p. 52.
+- Appendix A, a glossary of the terms used (p. 58).
+- Appendix B, a mapping of the IFRS S2 paragraphs to the TPT core content elements (p. 61).
+- The statement that IFRS S2 does not require an entity to disclose a transition plan; it requires information about the entity's strategy, and an entity may include its formal plan or cross-refer to it (p. 10).
 
 ## Key provisions
 
-- **Transition Timeline**: guidance on phased implementation of IFRS S2 requirements
-- **Reporting Relief**: transitional arrangements for entities unable to provide full disclosures immediately
-- **Framework Mapping**: correspondence between IFRS S2 and ESRS E1 requirements
-- **Transition Planning Disclosure**: requirements for describing the entity's approach to respond to transition and physical risks and climate-related opportunities, including information about the entity's transition plan
-- **Physical Risk Disclosure**: guidance on disclosing physical risks related to climate change
+- **Transition planning disclosure**: the guidance explains how to disclose the entity's response to transition and physical risks and climate-related opportunities, including its transition plan if it has one (pp. 7-9).
+- **Relationship to the TPT**: section 2.4 sets out how the guidance relates to the TPT disclosure-specific material (p. 10), and Appendix B maps IFRS S2 to the TPT elements (p. 61).
+- **Governance, strategy and metrics**: the topic sections follow the IFRS S2 structure, and the examples in section 4 show the disclosures for particular sectors.
 
 ## Links
 

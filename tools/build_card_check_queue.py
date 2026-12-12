@@ -176,10 +176,9 @@ def build_queue(held=None, named=None, rows=None, printed=None):
         key = card["key"]
         if not (card["status"] == "downloaded" and card["has_sha256"] and card["has_bytes"]):
             continue
-        if not (set(card["corpus_keys"]) & named):
-            continue
         if verdicts[key]["evidence"] in ("value", "ocr"):
             continue
+        cited = bool(set(card["corpus_keys"]) & named)
         ids = per_card.get(key, [])
         published = [row_id for row_id in ids if row_id in printed]
         in_chapter = bool(set(card["corpus_keys"]) & chapters)
@@ -188,6 +187,7 @@ def build_queue(held=None, named=None, rows=None, printed=None):
             "key": key,
             "file": card["file"],
             "group": group,
+            "cited": cited,
             "held": key in held,
             "held_path": held.get(key),
             "ledger_rows": len(ids),
@@ -240,8 +240,10 @@ def render(queue, record, today=None):
         + " from the cards, the corpus, the numbers ledgers and the files in `.verify/`. "
         "Do not edit this page by hand: edit `docs/reports/card-check-queue.json` and run the tool.*\n\n",
         "## How the queue is built\n\n",
-        "- A card is in the queue when it holds a file, the corpus cites it, and the "
-        "register records no page-level check (`value` or `ocr`) for it.\n",
+        "- A card is in the queue when it holds a file and the register records no "
+        "page-level check (`value` or `ocr`) for it. Citation by the corpus is not a "
+        "condition: a card on a document we hold is a card to read, cited or not, and "
+        "the `Cited` column says which it is.\n",
         "- Order: a card whose figures appear on a published numbers page first, then a "
         "card cited in a chapter, then the rest. Inside a group, a card whose file is in "
         "the repository comes first, then the card with more ledger rows.\n",
@@ -251,14 +253,15 @@ def render(queue, record, today=None):
         "- A row whose file is not in the repository is `blocked` by the data, not by a "
         "person: the queue cannot read what it does not hold.\n\n",
         "## Queue (" + str(len(queue)) + ")\n\n",
-        "| # | Card | Group | File held | Ledger rows | State | Note |\n",
-        "|---:|---|---|---|---:|---|---|\n",
+        "| # | Card | Group | Cited | File held | Ledger rows | State | Note |\n",
+        "|---:|---|---|---|---|---:|---|---|\n",
     ]
     for row in queue:
         lines.append(
             "| " + str(row["order"])
             + " | `" + row["key"] + "`"
             + " | " + GROUP_NAMES[row["group"]]
+            + " | " + ("yes" if row["cited"] else "no")
             + " | " + ("yes" if row["held"] else "no")
             + " | " + str(row["ledger_rows"])
             + " | `" + row["state"] + "`"

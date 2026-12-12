@@ -32,10 +32,12 @@ corpus_keys: [BT-CRP-2025]
 
 **What it contains that the corpus needs**
 
-- Corporate responsibility and ESG performance data for BT Group fiscal year ended 31 March 2025, including environmental metrics, carbon emissions, and governance disclosures.
-- SASB index and TCFD index references enabling alignment with corpus entries.
-- Emission breakdown by gas (CO2, CH4, N2O, SF6) and by scope, enabling verification of the arithmetic shown in the corpus summary.
-- Reporting perimeter and boundary notes, defining the organisational scope and what is included in Scope 3 categories.
+- The 2025 responsible business summary, 12 pages, titled "A better BT for all of us", based on data for the year ended 31 March 2025 (p. 1).
+- Digital inclusion figures: 23.3 million people reached with digital skills help since FY15 (p. 3) and more than 900,000 customers on social tariffs (p. 4).
+- Headline environmental figures, p. 6: a 52% cut in operational carbon emissions since FY17, a 30% cut in scope 3 net emissions since FY17, 5,500 electric vehicles and a 97% recycling, reuse and recovery rate.
+- The net zero dates and the SBTi approval of the targets, p. 7: operations by the end of March 2031 and the full value chain by the end of March 2041.
+- Circularity figures, p. 8: 3.1 million devices collected, 140,000 trade-ins and 57,000 repairs.
+- Where the data lives, p. 12: the summary points to the Annual Report pages 28-34 and to the ESG Addendum for ESG performance, including SASB. This file holds narrative highlights, not the emissions inventory.
 
 **Links**
 
