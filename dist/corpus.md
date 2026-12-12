@@ -18,7 +18,7 @@ level: foundational
 scope3_categories: [1, 2, 3, 8, 11, 13, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor, device OEM, MVNO]
 methods: []
-key_sources: [GSMA-MNZ-2026, GSMA-MNZ-2025, ITU-SUP57, OECD-NETWORKS, CONNECT-EUROPE-2026, GHGP-FAQ, ADEME-ARCEP, GSMA-MNZ-2024]
+key_sources: [GSMA-MNZ-2026, ITU-SUP57, OECD-NETWORKS, CONNECT-EUROPE-2026, GHGP-FAQ, ADEME-ARCEP, GSMA-MNZ-2024]
 last_reviewed: 2026-12-03
 status: v0.6
 part: foundations
@@ -377,7 +377,7 @@ level: foundational
 scope3_categories: [1, 2, 3, 8, 11, 15]
 telecom_segments: [mobile network operator, fixed network operator, equipment vendor, device OEM]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GHGP-S3, GHGP-S3-P1-2026, GHGP-S3-GUIDE, GHGP-FAQ, ITU-SUP57, GHGP-CS-P1-2025]
+key_sources: [GHGP-S3, GHGP-S3-P1-2026, GHGP-S3-GUIDE, GHGP-CS-P1-2025]
 last_reviewed: 2026-12-05
 status: v0.6
 part: foundations
@@ -515,7 +515,7 @@ level: foundational
 scope3_categories: [1, 2, 3, 4, 5, 6, 7, 11]
 telecom_segments: [mobile network operator, fixed network operator, equipment vendor, device OEM]
 methods: [supplier-specific, average-data, spend-based]
-key_sources: [DESNZ-2026, IEA, GHGP-S2, GHGP-S3-GUIDE, GHGP-ICT]
+key_sources: [DESNZ-2026, IEA, GHGP-S2, GHGP-S3-GUIDE]
 last_reviewed: 2026-12-05
 status: v0.6
 part: foundations
@@ -638,7 +638,7 @@ level: applied
 scope3_categories: [1]
 telecom_segments: [mobile network operator, fixed network operator, MVNO, equipment vendor]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GHGP-S3, GHGP-S3-GUIDE, ITU-SUP57, GSMA-MNZ-2026, GHGP-ICT]
+key_sources: [GHGP-S3, GHGP-S3-GUIDE, GSMA-MNZ-2026, GHGP-ICT]
 last_reviewed: 2026-12-03
 status: v0.6
 part: categories
@@ -798,7 +798,7 @@ level: applied
 scope3_categories: [2]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GHGP-S3, ITU-SUP57, GSMA-MNZ-2026, WORLD-BANK-GREENTEL, ITU-SUP64]
+key_sources: [GHGP-S3, GSMA-MNZ-2026, WORLD-BANK-GREENTEL, ITU-SUP64]
 last_reviewed: 2026-12-05
 status: v0.6
 part: categories
@@ -1040,7 +1040,7 @@ level: applied
 scope3_categories: [4, 5, 6, 7, 8]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor]
 methods: [activity-based, average-data, spend-based]
-key_sources: [GHGP-S3, ITU-SUP57, ITU-SUP64, NGMN-ESR, DESNZ-2026]
+key_sources: [GHGP-S3, ITU-SUP64, NGMN-ESR]
 last_reviewed: 2026-12-03
 status: v0.6
 part: categories
@@ -1176,7 +1176,7 @@ level: applied
 scope3_categories: [9, 10, 12, 13, 14]
 telecom_segments: [mobile network operator, fixed network operator, tower company, device OEM]
 methods: [activity-based, average-data, spend-based]
-key_sources: [GHGP-S3, ITU-SUP57, ITU-SUP64, GSMA-CIRC, ITU-L1037, NGMN-ESR]
+key_sources: [GHGP-S3, ITU-SUP57, NGMN-ESR]
 last_reviewed: 2026-12-03
 status: v0.6
 part: categories
@@ -1294,7 +1294,7 @@ level: applied
 scope3_categories: [11]
 telecom_segments: [mobile network operator, fixed network operator, device OEM, equipment vendor]
 methods: [average use profile, supplier data, customer data]
-key_sources: [GHGP-S3, GHGP-ICT, ITU-SUP57, ECO-RATING, JRC-2020, GSMA-MNZ-2026, CORDELLA-2021, UNCTAD-DER-2024]
+key_sources: [GHGP-S3, GHGP-ICT, ITU-SUP57, ECO-RATING, JRC-2020, CORDELLA-2021, UNCTAD-DER-2024]
 last_reviewed: 2026-12-03
 status: v0.6
 part: categories
@@ -1406,7 +1406,7 @@ level: applied
 scope3_categories: [15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, investor]
 methods: [PCAF attribution, equity share, project finance]
-key_sources: [GHGP-S3, GHGP-S3-P1-2026, PCAF, GSMA-MNZ-2026, ITU-SUP57]
+key_sources: [GHGP-S3, GHGP-S3-P1-2026, PCAF, GSMA-MNZ-2026]
 last_reviewed: 2026-12-05
 status: v0.6
 part: categories
@@ -1511,7 +1511,7 @@ level: applied
 scope3_categories: [2, 3, 11]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: [metering, benchmarking, energy intensity metrics]
-key_sources: [GSMA-MNZ-2026, GSMAI-EE, ERICSSON-RAN, NGMN-ESR, ITU-L1390, GHGP-S2]
+key_sources: [GSMA-MNZ-2026, GSMAI-EE, ERICSSON-RAN, ITU-L1390, GHGP-S2]
 last_reviewed: 2026-12-03
 status: v0.6
 part: levers
@@ -1607,7 +1607,7 @@ level: applied
 scope3_categories: [1, 2, 3]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: [location-based, market-based, contractual instruments]
-key_sources: [GHGP-S2, GHGP-S3, GSMA-MNZ-2026, SBTI-CNZS-V2, ITU-SUP57, GSMA-MNZ-2025, SBTI-CNZ-V2-CLAR-2026]
+key_sources: [GHGP-S2, GSMA-MNZ-2026, SBTI-CNZS-V2, GSMA-MNZ-2025, SBTI-CNZ-V2-CLAR-2026]
 last_reviewed: 2026-12-03
 status: v0.6
 part: levers
@@ -1845,7 +1845,7 @@ level: applied
 scope3_categories: [1, 2]
 telecom_segments: [mobile network operator, fixed network operator, equipment vendor]
 methods: [supplier-specific, product carbon footprint, engagement targets]
-key_sources: [GHGP-S3, GHGP-S3-GUIDE, SBTI-CNZS, ITU-SUP57, GSMA-MNZ-2026, SBTI-CNZS-V2]
+key_sources: [SBTI-CNZS, GSMA-MNZ-2026, SBTI-CNZS-V2]
 last_reviewed: 2026-12-03
 status: v0.6
 part: levers
@@ -2126,7 +2126,7 @@ level: applied
 scope3_categories: [1, 2, 3, 11, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor]
 methods: []
-key_sources: [TPT, IFRS-S2, SBTI-CNZS, GHGP-ISO-2026, GSMA-MNZ-2026, ESRS-2026-1563]
+key_sources: [TPT, IFRS-S2, SBTI-CNZS, GHGP-ISO-2026, ESRS-2026-1563]
 last_reviewed: 2026-12-05
 status: v0.6
 part: targets-plans
@@ -2144,7 +2144,7 @@ A **target** is an endpoint. A **transition plan** is the route: actions, invest
 | Object | Question it answers | Main reference |
 |---|---|---|
 | Inventory | Where are we now? | GHG Protocol Corporate and Scope 3 Standards |
-| Target | Where are we going, and by when? | SBTi Corporate Net-Zero Standard |
+| Target | Where are we going, and by when? | SBTi Corporate Net-Zero Standard `[SBTI-CNZS, §1.2, p. 8]` |
 | Transition plan | How will we get there, who pays, who decides? | TPT Disclosure Framework, IFRS S2 |
 | Disclosure | What must we publish? | IFRS S2, jurisdictional rules |
 
@@ -2242,7 +2242,7 @@ level: applied
 scope3_categories: [1, 2, 3, 11, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: []
-key_sources: [TPT, IFRS-S2, SBTI-CNZS, GSMA-MNZ-2026, ITU-SUP57]
+key_sources: [GSMA-MNZ-2026, ITU-SUP57]
 last_reviewed: 2026-12-03
 status: v0.6
 part: targets-plans
@@ -2400,7 +2400,7 @@ level: applied
 scope3_categories: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GHGP-S3, GHGP-S2, GHGP-CS-P1-2025, GHGP-S3-P1-2026, GHGP-ISO-2026, ITU-L1410, ITU-L1420, ITU-SUP57, SBTI-CNZS, TPT]
+key_sources: [GHGP-S3, GHGP-CS-P1-2025, GHGP-S3-P1-2026, GHGP-ISO-2026, ITU-L1410, ITU-L1420, ITU-SUP57]
 last_reviewed: 2026-12-05
 status: v0.6
 part: practice
@@ -2476,6 +2476,8 @@ Use a RACI matrix (responsible, accountable, consulted, informed) for each categ
 ## Calculating
 
 ITU-T L.1420 provides an organizational ICT methodology that supplements ISO 14064-1 and the GHG Protocol; it covers Scope 1, Scope 2 and, where assessed, Scope 3, and specifies base-year, recalculation and reporting requirements. `[ITU-L1420, §8]`
+
+The ITU-T Scope 3 guidance for telecommunication operators sits under that recommendation: its introduction names L.1420 as the ICT-organisation methodology and supplies the practical value-chain guidance that L.1420 does not give. `[ITU-SUP57, Introduction, p. 5]`
 
 - Use one calculation model with category modules.
 - Keep factor and activity data separate so a factor update can be tested.
@@ -2786,7 +2788,7 @@ level: applied
 scope3_categories: []
 telecom_segments: [mobile network operator, fixed network operator, equipment vendor]
 methods: [counterfactual baseline, ITU-T L.1480, project accounting]
-key_sources: [ITU-L1480, GHGP-PRODUCT, GHGP-FAQ, BIESER-2024, GSMA-MNZ-2026]
+key_sources: [ITU-L1480, GHGP-PRODUCT, GHGP-FAQ, BIESER-2024]
 last_reviewed: 2026-12-03
 status: v0.6
 part: practice

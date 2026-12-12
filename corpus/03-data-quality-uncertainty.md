@@ -5,7 +5,7 @@ level: foundational
 scope3_categories: [1, 2, 3, 8, 11, 15]
 telecom_segments: [mobile network operator, fixed network operator, equipment vendor, device OEM]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GHGP-S3, GHGP-S3-P1-2026, GHGP-S3-GUIDE, GHGP-FAQ, ITU-SUP57, GHGP-CS-P1-2025]
+key_sources: [GHGP-S3, GHGP-S3-P1-2026, GHGP-S3-GUIDE, GHGP-CS-P1-2025]
 last_reviewed: 2026-12-05
 status: v0.6
 part: foundations

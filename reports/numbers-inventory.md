@@ -6,8 +6,8 @@ Corpus release: `0.6`. Schema version: `1`.
 
 ## Headline
 
-- **4617 values** in 30 files.
-- **2001 in tables**, **2579 in prose**, **37 in fenced code blocks**.
+- **4618 values** in 30 files.
+- **2001 in tables**, **2580 in prose**, **37 in fenced code blocks**.
 - 28 indexed corpus documents, the bibliography register (29 Markdown files under `corpus/`) and the export `dist/tables.csv`.
 - 309 values carry a note: an approximation, a range, a separator that can be read two ways or a derived marker.
 
@@ -40,7 +40,7 @@ Corpus release: `0.6`. Schema version: `1`.
 | energy | 29 | An amount of energy or power (kWh, MWh, GWh, TWh, kW, MW). |
 | data | 0 | A data volume (GB, TB, PB). |
 | factor | 14 | A factor used to convert one quantity into another, including emission factors and currency amounts. |
-| reference | 1625 | An ordinal or identifier: a category number, a scope number, a standard edition, a version. |
+| reference | 1626 | An ordinal or identifier: a category number, a scope number, a standard edition, a version. |
 | other | 0 | A value the rules could not place; read the printed text. |
 
 ## Per document
@@ -66,7 +66,7 @@ Corpus release: `0.6`. Schema version: `1`.
 | `corpus/16-target-setting-sbti.md` | 134 | 49 | 75 | 10 |
 | `corpus/17-transition-plan-frameworks.md` | 25 | 3 | 22 | 0 |
 | `corpus/18-transition-plan-components.md` | 35 | 31 | 4 | 0 |
-| `corpus/19-measurement-workflow.md` | 43 | 12 | 31 | 0 |
+| `corpus/19-measurement-workflow.md` | 44 | 12 | 32 | 0 |
 | `corpus/20-calculation-recipes.md` | 70 | 0 | 65 | 5 |
 | `corpus/21-enablement-avoided-emissions.md` | 8 | 0 | 8 | 0 |
 | `corpus/22-csrd-esrs-2026.md` | 182 | 35 | 147 | 0 |
@@ -77,7 +77,7 @@ Corpus release: `0.6`. Schema version: `1`.
 | `corpus/reference/glossary.md` | 26 | 0 | 26 | 0 |
 | `corpus/reference/verification.md` | 573 | 528 | 45 | 0 |
 | `dist/tables.csv` | 563 | 563 | 0 | 0 |
-| **Total** | **4617** | **2001** | **2579** | **37** |
+| **Total** | **4618** | **2001** | **2580** | **37** |
 
 ## Exported table values by source column
 

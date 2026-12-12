@@ -40,7 +40,6 @@
       "methods": [],
       "key_sources": [
         "GSMA-MNZ-2026",
-        "GSMA-MNZ-2025",
         "ITU-SUP57",
         "OECD-NETWORKS",
         "CONNECT-EUROPE-2026",
@@ -52,7 +51,7 @@
       "chunks": 8,
       "words": 1287,
       "tokens_est": 1712,
-      "sha256": "82f4fff38dfe6af2bf4b08ea68e71be42b067be7ab9a13c521d32562bf3e27cf"
+      "sha256": "c92b126a91d042fd944ac157fe95beb002f252efeb48fb16d7ff2805fd2d4e54"
     },
     {
       "id": "S3-TEL-01",
@@ -197,15 +196,13 @@
         "GHGP-S3",
         "GHGP-S3-P1-2026",
         "GHGP-S3-GUIDE",
-        "GHGP-FAQ",
-        "ITU-SUP57",
         "GHGP-CS-P1-2025"
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 10,
       "words": 1287,
       "tokens_est": 1711,
-      "sha256": "eeef0654c360ba2ebc952c9623b4f041a64c881bc7182fc36afccb43885cd350"
+      "sha256": "0637213060e05040045fada600d6aa92f5d2e62c7b139fc8581ec6ae70c6bbf0"
     },
     {
       "id": "S3-TEL-04",
@@ -247,14 +244,13 @@
         "DESNZ-2026",
         "IEA",
         "GHGP-S2",
-        "GHGP-S3-GUIDE",
-        "GHGP-ICT"
+        "GHGP-S3-GUIDE"
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 14,
       "words": 1151,
       "tokens_est": 1531,
-      "sha256": "79c3415b18ac9a31d5a39317ea5ced2626f2cfc3af6c442abf4b95c43691d183"
+      "sha256": "10cf96657ce113819823e954ce3577e32f44de97e949ff073ae53d91587ece79"
     },
     {
       "id": "S3-TEL-05",
@@ -289,7 +285,6 @@
       "key_sources": [
         "GHGP-S3",
         "GHGP-S3-GUIDE",
-        "ITU-SUP57",
         "GSMA-MNZ-2026",
         "GHGP-ICT"
       ],
@@ -297,7 +292,7 @@
       "chunks": 15,
       "words": 1146,
       "tokens_est": 1525,
-      "sha256": "b24c60617d6c941aebb44d162f7c132d9f817bad142e7bfcd62266cce415fc57"
+      "sha256": "e36ee918122d6b046c461c523e3fec42769998973dfd87e6174336b3b45486c1"
     },
     {
       "id": "S3-TEL-06",
@@ -330,7 +325,6 @@
       ],
       "key_sources": [
         "GHGP-S3",
-        "ITU-SUP57",
         "GSMA-MNZ-2026",
         "WORLD-BANK-GREENTEL",
         "ITU-SUP64"
@@ -339,7 +333,7 @@
       "chunks": 14,
       "words": 1009,
       "tokens_est": 1342,
-      "sha256": "2d3b289e6354e1541632a1967a94d7616780b32fb89db56a7d56de721fd4ad75"
+      "sha256": "245ad44f9e85167c7c5b0feab8347e2228d06d39130c017a70fd73e27fcaef37"
     },
     {
       "id": "S3-TEL-07",
@@ -416,16 +410,14 @@
       ],
       "key_sources": [
         "GHGP-S3",
-        "ITU-SUP57",
         "ITU-SUP64",
-        "NGMN-ESR",
-        "DESNZ-2026"
+        "NGMN-ESR"
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 9,
       "words": 969,
       "tokens_est": 1287,
-      "sha256": "b3f419fa5f839aa5e19883e42c6b9a0da35f1106c1e5177b8587bfe7eebe9756"
+      "sha256": "a06791a1885f40ec5ade764774e9b61924864abc9f40d82a8232080f6582e9e2"
     },
     {
       "id": "S3-TEL-09",
@@ -463,16 +455,13 @@
       "key_sources": [
         "GHGP-S3",
         "ITU-SUP57",
-        "ITU-SUP64",
-        "GSMA-CIRC",
-        "ITU-L1037",
         "NGMN-ESR"
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 8,
       "words": 886,
       "tokens_est": 1178,
-      "sha256": "94d8885fafd4521970f1b93270d14c1623d25f04e774c92e233b8fc3adeba69e"
+      "sha256": "a1eafcb5f55ca46df4d8ebcd4f4cf296ce60c5b451434927992b5973fb33b577"
     },
     {
       "id": "S3-TEL-10",
@@ -509,7 +498,6 @@
         "ITU-SUP57",
         "ECO-RATING",
         "JRC-2020",
-        "GSMA-MNZ-2026",
         "CORDELLA-2021",
         "UNCTAD-DER-2024"
       ],
@@ -517,7 +505,7 @@
       "chunks": 13,
       "words": 1036,
       "tokens_est": 1377,
-      "sha256": "c449867cc7199f2906e7fe5ced719404dafc670ffcc495b045578098f47c2a0b"
+      "sha256": "e1fd6d6cb89266a8d9491fa6ee53c289b7bc8e9cd8edef9b2fda17e2364d4289"
     },
     {
       "id": "S3-TEL-11",
@@ -552,14 +540,13 @@
         "GHGP-S3",
         "GHGP-S3-P1-2026",
         "PCAF",
-        "GSMA-MNZ-2026",
-        "ITU-SUP57"
+        "GSMA-MNZ-2026"
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 9,
       "words": 843,
       "tokens_est": 1122,
-      "sha256": "30352bf3d96b29744a03775ca04123ded43e6ead56e2d34156cdb1bb0231db91"
+      "sha256": "15b1ff11ca964a1601943469707384b0ffd09ed00828aa8dbaf0b81281b11783"
     },
     {
       "id": "S3-TEL-12",
@@ -595,7 +582,6 @@
         "GSMA-MNZ-2026",
         "GSMAI-EE",
         "ERICSSON-RAN",
-        "NGMN-ESR",
         "ITU-L1390",
         "GHGP-S2"
       ],
@@ -603,7 +589,7 @@
       "chunks": 9,
       "words": 880,
       "tokens_est": 1170,
-      "sha256": "b5139c3bea50b5dece32681fd262b34e7f01ae02ff6b39bc0410c37a8b599c36"
+      "sha256": "ce9fdd7a14e13c8862a3632100b4776f50f3a0578d23b92ce9f09c7737fd27cd"
     },
     {
       "id": "S3-TEL-13",
@@ -637,10 +623,8 @@
       ],
       "key_sources": [
         "GHGP-S2",
-        "GHGP-S3",
         "GSMA-MNZ-2026",
         "SBTI-CNZS-V2",
-        "ITU-SUP57",
         "GSMA-MNZ-2025",
         "SBTI-CNZ-V2-CLAR-2026"
       ],
@@ -648,7 +632,7 @@
       "chunks": 15,
       "words": 1272,
       "tokens_est": 1692,
-      "sha256": "a3f88a90721775e7edec17d07666e54e8b9ddffc8623c4a0f5ce05ead2749632"
+      "sha256": "2271febcdf0d67bad066a726922903984f46b8f1f8a2deaa937729fe81ec3dcf"
     },
     {
       "id": "S3-TEL-14",
@@ -727,10 +711,7 @@
         "engagement targets"
       ],
       "key_sources": [
-        "GHGP-S3",
-        "GHGP-S3-GUIDE",
         "SBTI-CNZS",
-        "ITU-SUP57",
         "GSMA-MNZ-2026",
         "SBTI-CNZS-V2"
       ],
@@ -738,7 +719,7 @@
       "chunks": 12,
       "words": 986,
       "tokens_est": 1310,
-      "sha256": "cd8c0a7b68fc9944a3570317cccb42229be9f9106bb57af79e1f993d8c83e700"
+      "sha256": "89ef9b037a6f7ca95d6228b53e69e96d99d0e7d05b742838246a84961455603c"
     },
     {
       "id": "S3-TEL-16",
@@ -821,14 +802,13 @@
         "IFRS-S2",
         "SBTI-CNZS",
         "GHGP-ISO-2026",
-        "GSMA-MNZ-2026",
         "ESRS-2026-1563"
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 9,
-      "words": 1013,
-      "tokens_est": 1348,
-      "sha256": "e84e09af9b436d5cd9b8932cd343d8aee0b78ed04ff8106022b1c3a07416cf46"
+      "words": 1017,
+      "tokens_est": 1353,
+      "sha256": "d8fd738dd493fbc52855469687e2e607ad5bbdc62296e3c7c51d53a4ed138ed4"
     },
     {
       "id": "S3-TEL-18",
@@ -859,9 +839,6 @@
       ],
       "methods": [],
       "key_sources": [
-        "TPT",
-        "IFRS-S2",
-        "SBTI-CNZS",
         "GSMA-MNZ-2026",
         "ITU-SUP57"
       ],
@@ -869,7 +846,7 @@
       "chunks": 12,
       "words": 1131,
       "tokens_est": 1503,
-      "sha256": "20e915e11f6b498e9e9c34a70ebb89724f9825ac09a330b4fb1197655380e66d"
+      "sha256": "635437728818b4bf8c9810f4282a8f2d0f52353c8b5d49c8e6420c1470d7b2ac"
     },
     {
       "id": "S3-TEL-19",
@@ -917,21 +894,18 @@
       ],
       "key_sources": [
         "GHGP-S3",
-        "GHGP-S2",
         "GHGP-CS-P1-2025",
         "GHGP-S3-P1-2026",
         "GHGP-ISO-2026",
         "ITU-L1410",
         "ITU-L1420",
-        "ITU-SUP57",
-        "SBTI-CNZS",
-        "TPT"
+        "ITU-SUP57"
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 14,
-      "words": 1539,
-      "tokens_est": 2046,
-      "sha256": "4ec9b34457ac0196e4ce5ce381ce0e81d9b4e5c1a6d4a5d06fef1562462d6956"
+      "words": 1574,
+      "tokens_est": 2093,
+      "sha256": "251c2bffd33aaedfbd56bd4d230c4a810067d0dbdfc2b05966d030cf424656ee"
     },
     {
       "id": "S3-TEL-20",
@@ -1019,14 +993,13 @@
         "ITU-L1480",
         "GHGP-PRODUCT",
         "GHGP-FAQ",
-        "BIESER-2024",
-        "GSMA-MNZ-2026"
+        "BIESER-2024"
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 11,
       "words": 895,
       "tokens_est": 1190,
-      "sha256": "c4a60d184eded67ff5246cc828373ed2b256bcc429d67e1ce563e13b6e3d1054"
+      "sha256": "5b7a557865e8dc293f17df4ff03e8541f529db4fa637e14d993214a7c28234fe"
     },
     {
       "id": "S3-TEL-22",

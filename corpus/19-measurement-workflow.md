@@ -5,7 +5,7 @@ level: applied
 scope3_categories: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GHGP-S3, GHGP-S2, GHGP-CS-P1-2025, GHGP-S3-P1-2026, GHGP-ISO-2026, ITU-L1410, ITU-L1420, ITU-SUP57, SBTI-CNZS, TPT]
+key_sources: [GHGP-S3, GHGP-CS-P1-2025, GHGP-S3-P1-2026, GHGP-ISO-2026, ITU-L1410, ITU-L1420, ITU-SUP57]
 last_reviewed: 2026-12-05
 status: v0.6
 part: practice
@@ -81,6 +81,8 @@ Use a RACI matrix (responsible, accountable, consulted, informed) for each categ
 ## Calculating
 
 ITU-T L.1420 provides an organizational ICT methodology that supplements ISO 14064-1 and the GHG Protocol; it covers Scope 1, Scope 2 and, where assessed, Scope 3, and specifies base-year, recalculation and reporting requirements. `[ITU-L1420, §8]`
+
+The ITU-T Scope 3 guidance for telecommunication operators sits under that recommendation: its introduction names L.1420 as the ICT-organisation methodology and supplies the practical value-chain guidance that L.1420 does not give. `[ITU-SUP57, Introduction, p. 5]`
 
 - Use one calculation model with category modules.
 - Keep factor and activity data separate so a factor update can be tested.

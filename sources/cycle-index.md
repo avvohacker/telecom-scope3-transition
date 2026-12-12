@@ -102,7 +102,7 @@ Definition, so the two numbers mean something: the corpus cites **87 bibliograph
 <!-- coverage-table:start -->| Measure | Backed | Not backed | Total |
 |---|---:|---:|---:|
 | Bibliography keys | **86** | **3** (1 with no card, 2 with a metadata-only card: `IEA`, `ISO-IEC-30134-2`) | 89 |
-| Citation references in `dist/corpus.jsonl` | **817** (97.8%) | 18 | 835 |<!-- coverage-table:end -->
+| Citation references in `dist/corpus.jsonl` | **821** (97.9%) | 18 | 839 |<!-- coverage-table:end -->
 
 The second row is the same count weighted by use: a key cited in dozens of passages (the ESRS delegated regulation) matters more to a reader than a key cited once, even though both are one key. Both figures are counts of citation keys, not of numbers: a paragraph that cites one backed key and one unbacked key counts once for each, and a number with no citation at all is not counted here at all.
 

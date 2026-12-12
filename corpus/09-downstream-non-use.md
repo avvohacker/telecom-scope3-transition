@@ -5,7 +5,7 @@ level: applied
 scope3_categories: [9, 10, 12, 13, 14]
 telecom_segments: [mobile network operator, fixed network operator, tower company, device OEM]
 methods: [activity-based, average-data, spend-based]
-key_sources: [GHGP-S3, ITU-SUP57, ITU-SUP64, GSMA-CIRC, ITU-L1037, NGMN-ESR]
+key_sources: [GHGP-S3, ITU-SUP57, NGMN-ESR]
 last_reviewed: 2026-12-03
 status: v0.6
 part: categories

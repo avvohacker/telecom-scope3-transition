@@ -1,8 +1,9 @@
 # Audit of the 29 key-sources entries that no chapter cites
 
-*Written on 2026-12-12. This is an audit only: no corpus text changed and no key was removed in this pass.*
+*Written on 2026-12-12. This is an audit only: no corpus text changed and no key was removed in this pass. The owner ruled on all 29 rows the same day, and the outcome is recorded under "What was applied" at the end of this report.*
 
-`tools/lint_key_sources.py` reports, under rule 3, a key that a document lists and never cites. It found 29 such entries in the 25 chapters that carry a key-sources list. The tool does not fail on them, because removing a key changes what a document says it rests on.
+`tools/lint_key_sources.py` reports, under rule 3, a key that a document lists and never cites. It found 29 such entries in the 25 chapters that carry a key-sources list. The tool did not fail on them at the time of this audit, because
+removing a key changes what a document says it rests on.
 
 ## How each row was found
 
@@ -67,6 +68,16 @@
 - **`keep-and-explain`** adds a sentence about provenance and changes no claim.
 - **`trim`** removes a list entry and no sentence of published text.
 - **`move`** has no rows: after the rule-2 fixes of 2026-12-12 every chapter that cites a key already lists it, so no key needs to change chapter.
+
+## What was applied on 2026-12-12
+
+The owner ruled on all 29 rows, and the rulings were applied in one commit:
+
+- **27 `trim` rows:** the entry left that chapter's list and nothing else changed. The 27 removals came from 16 chapters: 00, 03 (two), 04, 05, 06, 08 (two), 09 (three), 10, 11, 12, 13 (two), 15 (three), 17, 18 (three), 19 (three) and 21. `NGMN-ESR` left chapter 12 the same way, with the sentence it lost in `8c17409`.
+- **1 `cite` row:** chapter 17 now cites `SBTI-CNZS` in the object table, at the row that already names the SBTi Corporate Net-Zero Standard, with the locator `§1.2, p. 8`, the purpose section that says the standard supports corporates in setting net-zero targets for validation. No sentence was added and no claim widened.
+- **1 `keep-and-explain` row:** chapter 19 now carries one provenance sentence after the L.1420 paragraph: the ITU-T Scope 3 guidance for telecommunication operators sits under that recommendation, with the locator `Introduction, p. 5`.
+- The listed keys went from 167 to 140, and rule 3 now reports 0 unused keys in 25 documents.
+- The workflow runs the check with `--fail-on-unused`, so an unused key fails the build. The check was seen to fail on a key that no sentence cites, and then seen to pass once the key was removed.
 
 ## How to replay this
 

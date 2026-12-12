@@ -5,7 +5,7 @@ level: applied
 scope3_categories: [4, 5, 6, 7, 8]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor]
 methods: [activity-based, average-data, spend-based]
-key_sources: [GHGP-S3, ITU-SUP57, ITU-SUP64, NGMN-ESR, DESNZ-2026]
+key_sources: [GHGP-S3, ITU-SUP64, NGMN-ESR]
 last_reviewed: 2026-12-03
 status: v0.6
 part: categories

@@ -5,7 +5,7 @@ level: applied
 scope3_categories: [1, 2, 3, 11, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: []
-key_sources: [TPT, IFRS-S2, SBTI-CNZS, GSMA-MNZ-2026, ITU-SUP57]
+key_sources: [GSMA-MNZ-2026, ITU-SUP57]
 last_reviewed: 2026-12-03
 status: v0.6
 part: targets-plans

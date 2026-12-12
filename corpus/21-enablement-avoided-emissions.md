@@ -5,7 +5,7 @@ level: applied
 scope3_categories: []
 telecom_segments: [mobile network operator, fixed network operator, equipment vendor]
 methods: [counterfactual baseline, ITU-T L.1480, project accounting]
-key_sources: [ITU-L1480, GHGP-PRODUCT, GHGP-FAQ, BIESER-2024, GSMA-MNZ-2026]
+key_sources: [ITU-L1480, GHGP-PRODUCT, GHGP-FAQ, BIESER-2024]
 last_reviewed: 2026-12-03
 status: v0.6
 part: practice

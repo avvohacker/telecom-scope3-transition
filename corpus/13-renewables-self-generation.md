@@ -5,7 +5,7 @@ level: applied
 scope3_categories: [1, 2, 3]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: [location-based, market-based, contractual instruments]
-key_sources: [GHGP-S2, GHGP-S3, GSMA-MNZ-2026, SBTI-CNZS-V2, ITU-SUP57, GSMA-MNZ-2025, SBTI-CNZ-V2-CLAR-2026]
+key_sources: [GHGP-S2, GSMA-MNZ-2026, SBTI-CNZS-V2, GSMA-MNZ-2025, SBTI-CNZ-V2-CLAR-2026]
 last_reviewed: 2026-12-03
 status: v0.6
 part: levers

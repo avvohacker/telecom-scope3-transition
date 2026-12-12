@@ -5,7 +5,7 @@ level: applied
 scope3_categories: [1]
 telecom_segments: [mobile network operator, fixed network operator, MVNO, equipment vendor]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GHGP-S3, GHGP-S3-GUIDE, ITU-SUP57, GSMA-MNZ-2026, GHGP-ICT]
+key_sources: [GHGP-S3, GHGP-S3-GUIDE, GSMA-MNZ-2026, GHGP-ICT]
 last_reviewed: 2026-12-03
 status: v0.6
 part: categories

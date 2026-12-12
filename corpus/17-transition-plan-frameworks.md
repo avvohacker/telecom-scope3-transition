@@ -5,7 +5,7 @@ level: applied
 scope3_categories: [1, 2, 3, 11, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor]
 methods: []
-key_sources: [TPT, IFRS-S2, SBTI-CNZS, GHGP-ISO-2026, GSMA-MNZ-2026, ESRS-2026-1563]
+key_sources: [TPT, IFRS-S2, SBTI-CNZS, GHGP-ISO-2026, ESRS-2026-1563]
 last_reviewed: 2026-12-05
 status: v0.6
 part: targets-plans
@@ -23,7 +23,7 @@ A **target** is an endpoint. A **transition plan** is the route: actions, invest
 | Object | Question it answers | Main reference |
 |---|---|---|
 | Inventory | Where are we now? | GHG Protocol Corporate and Scope 3 Standards |
-| Target | Where are we going, and by when? | SBTi Corporate Net-Zero Standard |
+| Target | Where are we going, and by when? | SBTi Corporate Net-Zero Standard `[SBTI-CNZS, §1.2, p. 8]` |
 | Transition plan | How will we get there, who pays, who decides? | TPT Disclosure Framework, IFRS S2 |
 | Disclosure | What must we publish? | IFRS S2, jurisdictional rules |
 
