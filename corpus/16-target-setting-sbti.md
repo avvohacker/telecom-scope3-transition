@@ -56,20 +56,22 @@ For almost every telecom operator, Scope 3 is far above 40% of the total, so a S
 | Scope 3 target boundary | Fixed percentage coverage (67% near-term, 90% long-term) | Relevance-based: all categories representing at least 5% of Categories 1-14 emissions |
 | Near-term Scope 3 | Required when the 40% trigger is met | Required for Category A companies; optional for Category B |
 | Long-term Scope 3 | Required for net-zero claims | Optional for all companies |
-| Scope 2 basis | Location-based and market-based | Location-based only for target accounting; market instruments handled in the implementation hierarchy |
+| Scope 2 basis | Location-based and market-based | V2.0 as printed: location-based only for target accounting; market instruments handled in the implementation hierarchy. The SBTi now also permits a market-based basis, under interim approval during the public comment period that ends 15 January 2027 |
 | Base year | No earlier than 2015 | Most recent comprehensive data; earlier reference years allowed if equivalence is validated |
 | Assurance | Not required | Mandatory limited assurance for Category A companies, covering inventories and target-setting metrics |
 | Intensity methods | Allowed in some cases | Scope 3 economic and physical intensity methods removed |
 | Target cycle | 5-10 years, with a five-year review | All targets set on a five-year basis; mandatory five-year review retired in favour of continuous evaluation |
 | Net-zero target | Central to the standard | Optional |
 
-`[SBTI-CNZS-V2, pp. 9-10]`
+`[SBTI-CNZS-V2, pp. 9-10]` `[SBTI-CNZ-V2-CLAR-2026, "What is being proposed"]`
+
+The Scope 2 row carries two statements. V2.0 is unchanged: it prints the location-based inventory as the basis for target accounting. The SBTi's proposal of 10 December 2026 would allow market-based inventory as a basis for scope 2 target setting, and that proposal has interim approval under the SBTi's Standard Operating Procedure (clause 157) for use during the public comment period, which runs from 10 December 2026 to 15 January 2027. `[SBTI-CNZ-V2-CLAR-2026, "What happens next"]`
 
 The 5% relevance threshold matters: a telecom operator will normally cover Categories 1, 2, 3 and 11. Categories 1 and 2 alone are 52% of Scope 3, and the four together exceed 70%. `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]` `[SBTI-CNZS-V2, §3.4, p. 10]` Categories 8 and 15 may also cross the threshold, depending on the business model.
 
 V2 also permits optional exclusions in specified Scope 3 categories, including Categories 3, 7, 8, 9, 10 and 14, but an exclusion is not automatic and is not a substitute for the 5% test. The company must disclose which categories it excluded and justify each exclusion; a category that is material under the 5% test still has to be covered. `[SBTI-CNZS-V2, §3.4, p. 10]`
 
-Do not assume that V2.0 is easier because long-term Scope 3 targets are optional. The relevance test can pull in categories that a company previously excluded, and the location-based Scope 2 rule removes the certificate shortcut.
+Do not assume that V2.0 is easier because long-term Scope 3 targets are optional. The relevance test can pull in categories that a company previously excluded. V2.0 as printed bases Scope 2 targets on the location-based inventory, so the certificate shortcut is closed on that basis. `[SBTI-CNZS-V2, §3.3, p. 10]` The SBTi now permits market-based inventory as a basis for scope 2 target setting, under interim approval during the public comment period that ends on 15 January 2027, so the shortcut stays open until then. `[SBTI-CNZ-V2-CLAR-2026, "What happens next"]`
 
 ## Sector guidance for ICT
 
@@ -109,7 +111,7 @@ The boundary of each target must be explicit: which categories, which entities, 
 - Recalculate the base year for structural changes (acquisitions, divestments, outsourcing) that would materially alter the inventory.
 - Keep methodology changes separate from performance changes; restate prior years when a change is material.
 - Do not use offsets to meet a science-based target. Offsets may be used for residual emissions only after reductions, and must be disclosed separately.
-- Treat renewable energy instruments carefully under V2.0; location-based accounting governs the target.
+- Treat renewable energy instruments carefully under V2.0; the standard as printed bases target accounting on the location-based inventory `[SBTI-CNZS-V2, §3.3, p. 10]`, and the SBTi now permits market-based inventory as a basis for scope 2 target setting, under interim approval until the public comment period ends on 15 January 2027. `[SBTI-CNZ-V2-CLAR-2026, "What happens next"]`
 
 ## Pitfalls
 

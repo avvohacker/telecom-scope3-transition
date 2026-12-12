@@ -207,7 +207,7 @@ None. Every labelled quantity that appears in both a table and prose agrees at i
 |---|---|---|---|
 | 0.01299 kgco2e per kwh | c3-02, cr-13, ef-02, vr-03 | corpus/reference/verification.md:199 | corpus/04-emission-factors.md:54; corpus/07-cat3-fuel-energy-related.md:55 |
 | 0.07835 kgco2e per tonne-kilometre | cr-90, s3-19, vr-50 | corpus/reference/verification.md:206 | corpus/20-calculation-recipes.md:101 |
-| 0.13 kwh | bib-01, c12-05, vr-23 | corpus/reference/verification.md:250; corpus/reference/verification.md:292 | corpus/12-network-energy-efficiency.md:35; corpus/reference/bibliography.md:462 |
+| 0.13 kwh | bib-01, c12-05, vr-23 | corpus/reference/verification.md:250; corpus/reference/verification.md:292 | corpus/12-network-energy-efficiency.md:35; corpus/reference/bibliography.md:471 |
 | 0.13096 kgco2e per kwh | cr-09, ef-01, s3-09, s3-10, s3-13, s3-14, s3-15, s3-16, s3-17, s3-18, vr-01 | corpus/reference/verification.md:197 | corpus/04-emission-factors.md:54; corpus/20-calculation-recipes.md:42 |
 | 0.15282 kgco2e per passenger-kilometre | cr-93, s3-23, vr-51 | corpus/reference/verification.md:207 | corpus/20-calculation-recipes.md:119 |
 | 0.17265 kgco2e per vehicle-kilometre | ef-06, s3-20, s3-21, s3-22, vr-07, vr-08 | corpus/reference/verification.md:52 | corpus/04-emission-factors.md:54 |
@@ -383,7 +383,7 @@ Each quantity below was searched in the surrounding corpus text for its unit wor
 | 0.5 mwh per site [cr-61] | unit found by the shared-clause rule (corpus/20-calculation-recipes.md:141); prose occurrence only, no table occurrence to compare | corpus/20-calculation-recipes.md:141 (prose) |
 | 0.61101 kgco2e per litre [c3-03, cr-11, ef-08, vr-11] | occurs only in prose; no table occurrence to compare | corpus/04-emission-factors.md:56 (prose); corpus/07-cat3-fuel-energy-related.md:55 (prose); corpus/20-calculation-recipes.md:54 (prose); corpus/reference/verification.md:211 (prose) |
 | 1.9 mwh per site [cr-60] | unit found by the shared-clause rule (corpus/20-calculation-recipes.md:141); prose occurrence only, no table occurrence to compare | corpus/20-calculation-recipes.md:141 (prose) |
-| 100 tco2e [bib-02, eq-18] | the 100 tCO2e figure is a rounding precision, not a measured quantity; the summary already records eq-18/bib-02 as mismatch | corpus/reference/bibliography.md:420 (prose); corpus/reference/company-data-cards.md:28 (prose); corpus/reference/company-data-cards.md:290 (prose); corpus/reference/company-data-cards.md:294 (prose); corpus/reference/company-data-cards.md:347 (prose) |
+| 100 tco2e [bib-02, eq-18] | the 100 tCO2e figure is a rounding precision, not a measured quantity; the summary already records eq-18/bib-02 as mismatch | corpus/reference/bibliography.md:429 (prose); corpus/reference/company-data-cards.md:28 (prose); corpus/reference/company-data-cards.md:290 (prose); corpus/reference/company-data-cards.md:294 (prose); corpus/reference/company-data-cards.md:347 (prose) |
 | 10141734 tco2e [dt-01] | occurs only in prose; no table occurrence to compare | corpus/reference/company-data-cards.md:110 (prose) |
 | 102 mwh [cr-83] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:141 (prose) |
 | 11 mwh per site [cr-58] | occurs only in prose; no table occurrence to compare | corpus/20-calculation-recipes.md:141 (prose) |

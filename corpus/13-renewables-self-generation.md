@@ -81,9 +81,11 @@ In 2023, operators disclosing to CDP purchased 37% of their electricity from ren
 
 ## What changes under SBTi V2.0
 
-The SBTi Corporate Net-Zero Standard V2.0, in effect from 1 February 2027, bases Scope 2 targets only on the location-based inventory. Requirements for market instruments are addressed in the implementation hierarchy, not by treating certificates as an unlimited reduction. `[SBTI-CNZS-V2, §3.3, p. 10]`
+The SBTi Corporate Net-Zero Standard V2.0, in effect from 1 February 2027, bases Scope 2 targets on the location-based inventory. `[SBTI-CNZS-V2, §3.3, p. 10]` Requirements for market instruments are addressed in the implementation hierarchy, not by treating certificates as an unlimited reduction. `[SBTI-CNZS-V2, §3.3, p. 10]`
 
-Practical consequence: a company cannot meet a Scope 2 target under V2.0 by purchasing certificates alone. It must reduce physical electricity consumption and the carbon intensity of the electricity it actually consumes, or use instruments in the way the implementation hierarchy allows.
+The standard is unchanged, but the SBTi now allows the other basis in practice. On 10 December 2026 the SBTi proposed to allow market-based inventory as a basis for scope 2 target setting, and that proposal has interim approval under the SBTi's Standard Operating Procedure (clause 157), so the market-based basis is available for use during the public comment period, which ends on 15 January 2027. `[SBTI-CNZ-V2-CLAR-2026, "What happens next"]`
+
+Practical consequence: on the basis V2.0 prints, a company cannot meet a Scope 2 target by purchasing certificates alone. It must reduce physical electricity consumption and the carbon intensity of the electricity it actually consumes, or use instruments in the way the implementation hierarchy allows. While the interim approval holds, a company may also set the target on the market-based inventory, which takes the purchase of energy certificates into account. `[SBTI-CNZ-V2-CLAR-2026, "What happens next"]`
 
 ## Applying the two Scope 2 methods
 

@@ -92,7 +92,7 @@ The table above records the v0.2 verification pass. The table below records the 
 ### 2.2 Bibliographic corrections
 
 - `ITU-L1420` was dated 2021 in the bibliography. The current edition is ITU-T L.1420 (02/2012), approved on 6 February 2012; the entry and the citation in Document 19 now use that edition.
-- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 88 entries, all cited.
+- Seven entries that were listed but not cited in the body were integrated with a locator: `GHGP-ICT` (Document 05), `GSMA-MNZ-2024` (Document 00), `ITU-L1420` (Document 19), `ITU-L1037` (Document 14), `JRC-2020` (Document 10), `ADEME-ARCEP` (Document 00) and `OECD-NETWORKS` (Document 00). The bibliography now has 89 entries, all cited.
 
 ## 3. Verified figures
 
@@ -159,7 +159,7 @@ The table above records the v0.2 verification pass. The table below records the 
 | V2 approval and effect | Technical Council 8 May 2026; Board of Trustees 21 May 2026; effective 1 February 2027 | SBTI-CNZS-V2, version history p. 4; Main Changes Document, p. 4 | R |
 | V2 company categories | Category A and Category B | SBTI-CNZS-V2, p. 8 | R |
 | V2 Scope 3 boundary | every category at least 5% of Categories 1-14 | SBTI-CNZS-V2, §3.4, p. 10 | R |
-| V2 Scope 2 basis | location-based inventory only for target accounting | SBTI-CNZS-V2, §3.3, p. 10 | R |
+| V2 Scope 2 basis | V2.0 prints the location-based inventory only for target accounting; the SBTi now also permits a market-based basis, under interim approval during the public comment period | SBTI-CNZS-V2, §3.3, p. 10; SBTI-CNZ-V2-CLAR-2026, "What happens next" | R |
 | V2 long-term Scope 3 | optional for all companies | SBTI-CNZS-V2, §3.4, p. 10 | R |
 | V2 base year | most recent comprehensive data; earlier reference years if equivalence is validated | SBTI-CNZS-V2, §2.2, p. 9 | R |
 | V2 assurance | mandatory limited assurance for Category A, inventories and target-setting metrics | SBTI-CNZS-V2, §2.5, p. 9 | R |

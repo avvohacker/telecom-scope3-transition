@@ -2,9 +2,9 @@
  "schema": 2,
  "counts": {
   "pages": 35,
-  "numbers": 1747,
-  "excluded": 4367,
-  "register": 761,
+  "numbers": 1748,
+  "excluded": 4378,
+  "register": 762,
   "text": 819,
   "declared_structural": 0,
   "shapes": 167,
@@ -41,6 +41,14 @@
    "unit": "",
    "sentence": "The 4.2%/yr Scope 1+2 and 2.5%/yr Scope 3 minima are on p.",
    "block": "SBTI-CNZS — Science Based Targets initiative (SBTi). Corporate Net-Zero Standard, version 1.3.1/1.3.2, 2026. Remains available for target validation until 31 January 2028. The 4.2%/yr Scope 1+2 and 2.5%/yr Scope 3 minima are on p. 18. https://files.sciencebasedtargets.org/production/files/Net-Zero-Standard.pdf",
+   "key": "cr-59"
+  },
+  {
+   "page": "bibliography.html",
+   "number": "2",
+   "unit": "",
+   "sentence": "Proposes to allow market-based inventory as a basis for scope 2 target setting, taking into account practices such as the purchase of energy certificates; the proposal has interim approval under the SBTi's Standard Operating Procedure (clause 157) and is available for use during the public comment period, 10 December 2026 to 15 January 2027.",
+   "block": "SBTI-CNZ-V2-CLAR-2026 — SBTi. \"The SBTi proposes targeted clarifications to the Corporate Net-Zero Standard V2, opening public comment\", blog post, 10 December 2026. Proposes to allow market-based inventory as a basis for scope 2 target setting, taking into account practices such as the purchase of energy certificates; the proposal has interim approval under the SBTi's Standard Operating Procedure",
    "key": "cr-59"
   },
   {
@@ -12660,50 +12668,50 @@
  "shapes": [
   {
    "page": "bibliography.html",
-   "number": "88",
+   "number": "89",
    "unit": "",
-   "sentence": "The 88 sources cited in the corpus.",
-   "block": "The 88 sources cited in the corpus. Each entry has a stable key, a publication year and, where available, a link.",
+   "sentence": "The 89 sources cited in the corpus.",
+   "block": "The 89 sources cited in the corpus. Each entry has a stable key, a publication year and, where available, a link.",
    "shape": "build count"
   },
   {
    "page": "bibliography.html",
-   "number": "88",
+   "number": "89",
    "unit": "",
-   "sentence": "This page renders the 88 entries in the bibliography register.",
-   "block": "This page renders the 88 entries in the bibliography register. The Markdown file remains the canonical source. Every entry is cited in the corpus; the build fails if a key is not cited or if a citation has no locator.",
+   "sentence": "This page renders the 89 entries in the bibliography register.",
+   "block": "This page renders the 89 entries in the bibliography register. The Markdown file remains the canonical source. Every entry is cited in the corpus; the build fails if a key is not cited or if a citation has no locator.",
    "shape": "build count"
   },
   {
    "page": "corpus.html",
    "number": "28",
    "unit": "",
-   "sentence": "The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text.",
-   "block": "The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text. The build script validates the frontmatter, the citation keys, the presence of a locator on every citation, bibliography coverage and the published counts, then writes a retrieval corpus in JSON Lines for use with language models.",
+   "sentence": "The corpus contains 28 indexed documents, 339 retrieval chunks and 89 sources; all 89 are cited in the text.",
+   "block": "The corpus contains 28 indexed documents, 339 retrieval chunks and 89 sources; all 89 are cited in the text. The build script validates the frontmatter, the citation keys, the presence of a locator on every citation, bibliography coverage and the published counts, then writes a retrieval corpus in JSON Lines for use with language models.",
    "shape": "build summary"
   },
   {
    "page": "corpus.html",
    "number": "339",
    "unit": "",
-   "sentence": "The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text.",
-   "block": "The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text. The build script validates the frontmatter, the citation keys, the presence of a locator on every citation, bibliography coverage and the published counts, then writes a retrieval corpus in JSON Lines for use with language models.",
+   "sentence": "The corpus contains 28 indexed documents, 339 retrieval chunks and 89 sources; all 89 are cited in the text.",
+   "block": "The corpus contains 28 indexed documents, 339 retrieval chunks and 89 sources; all 89 are cited in the text. The build script validates the frontmatter, the citation keys, the presence of a locator on every citation, bibliography coverage and the published counts, then writes a retrieval corpus in JSON Lines for use with language models.",
    "shape": "build summary"
   },
   {
    "page": "corpus.html",
-   "number": "88",
+   "number": "89",
    "unit": "",
-   "sentence": "The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text.",
-   "block": "The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text. The build script validates the frontmatter, the citation keys, the presence of a locator on every citation, bibliography coverage and the published counts, then writes a retrieval corpus in JSON Lines for use with language models.",
+   "sentence": "The corpus contains 28 indexed documents, 339 retrieval chunks and 89 sources; all 89 are cited in the text.",
+   "block": "The corpus contains 28 indexed documents, 339 retrieval chunks and 89 sources; all 89 are cited in the text. The build script validates the frontmatter, the citation keys, the presence of a locator on every citation, bibliography coverage and the published counts, then writes a retrieval corpus in JSON Lines for use with language models.",
    "shape": "build summary"
   },
   {
    "page": "corpus.html",
-   "number": "88",
+   "number": "89",
    "unit": "",
-   "sentence": "The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text.",
-   "block": "The corpus contains 28 indexed documents, 339 retrieval chunks and 88 sources; all 88 are cited in the text. The build script validates the frontmatter, the citation keys, the presence of a locator on every citation, bibliography coverage and the published counts, then writes a retrieval corpus in JSON Lines for use with language models.",
+   "sentence": "The corpus contains 28 indexed documents, 339 retrieval chunks and 89 sources; all 89 are cited in the text.",
+   "block": "The corpus contains 28 indexed documents, 339 retrieval chunks and 89 sources; all 89 are cited in the text. The build script validates the frontmatter, the citation keys, the presence of a locator on every citation, bibliography coverage and the published counts, then writes a retrieval corpus in JSON Lines for use with language models.",
    "shape": "build summary"
   },
   {
@@ -12964,10 +12972,10 @@
   },
   {
    "page": "corpus.html",
-   "number": "88",
+   "number": "89",
    "unit": "",
-   "sentence": "Bibliography The 88 bibliography entries, all cited in the corpus, with identifiers and links.",
-   "block": "Bibliography The 88 bibliography entries, all cited in the corpus, with identifiers and links. —",
+   "sentence": "Bibliography The 89 bibliography entries, all cited in the corpus, with identifiers and links.",
+   "block": "Bibliography The 89 bibliography entries, all cited in the corpus, with identifiers and links. —",
    "shape": "build count"
   },
   {
@@ -13230,24 +13238,24 @@
    "page": "index.html",
    "number": "28",
    "unit": "",
-   "sentence": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 88 bibliography entries are cited in the text.",
-   "block": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 88 bibliography entries are cited in the text. The canonical text is in the corpus directory; this site is a reading guide.",
+   "sentence": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 89 bibliography entries are cited in the text.",
+   "block": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 89 bibliography entries are cited in the text. The canonical text is in the corpus directory; this site is a reading guide.",
    "shape": "build count"
   },
   {
    "page": "index.html",
    "number": "339",
    "unit": "",
-   "sentence": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 88 bibliography entries are cited in the text.",
-   "block": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 88 bibliography entries are cited in the text. The canonical text is in the corpus directory; this site is a reading guide.",
+   "sentence": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 89 bibliography entries are cited in the text.",
+   "block": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 89 bibliography entries are cited in the text. The canonical text is in the corpus directory; this site is a reading guide.",
    "shape": "build count"
   },
   {
    "page": "index.html",
-   "number": "88",
+   "number": "89",
    "unit": "",
-   "sentence": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 88 bibliography entries are cited in the text.",
-   "block": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 88 bibliography entries are cited in the text. The canonical text is in the corpus directory; this site is a reading guide.",
+   "sentence": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 89 bibliography entries are cited in the text.",
+   "block": "The corpus contains 28 indexed documents and 339 retrieval chunks; all 89 bibliography entries are cited in the text. The canonical text is in the corpus directory; this site is a reading guide.",
    "shape": "build count"
   },
   {

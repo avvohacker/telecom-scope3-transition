@@ -4,7 +4,7 @@
   "canonical_url": "https://avvohacker.github.io/telecom-scope3-transition/",
   "license": "All rights reserved.",
   "source": "corpus/reference/bibliography.md",
-  "entry_count": 88,
+  "entry_count": 89,
   "entries": {
     "GHGP-CORP": {
       "key": "GHGP-CORP",
@@ -110,6 +110,13 @@
       "year": 2026,
       "url": "https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-version-2.pdf",
       "citation": "SBTi. *Corporate Net-Zero Standard V2.0*, version history dated 11 June 2026 and in effect from 1 February 2027 (p. 4 of the PDF). The separate *Main Changes Document* records the approval by the Technical Council on 8 May 2026 and adoption by the Board of Trustees on 21 May 2026, sets the transition period from Q1 2027 to Q1 2028, and states the effective date as 31 January 2027; where the two files differ, this corpus follows the version history of the standard itself. Both links are given.\n<https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-version-2.pdf>\n<https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-V2-Main-Changes-Document.pdf>"
+    },
+    "SBTI-CNZ-V2-CLAR-2026": {
+      "key": "SBTI-CNZ-V2-CLAR-2026",
+      "section": "Target setting",
+      "year": 2026,
+      "url": "https://sciencebasedtargets.org/blog/the-sbti-proposes-targeted-clarifications-to-the-corporate-net-zero-standard-v2-opening-public-comment",
+      "citation": "SBTi. \"The SBTi proposes targeted clarifications to the Corporate Net-Zero Standard V2, opening public comment\", blog post, 10 December 2026. Proposes to allow market-based inventory as a basis for scope 2 target setting, taking into account practices such as the purchase of energy certificates; the proposal has interim approval under the SBTi's Standard Operating Procedure (clause 157) and is available for use during the public comment period, 10 December 2026 to 15 January 2027. Accessed 2026-12-12.\n<https://sciencebasedtargets.org/blog/the-sbti-proposes-targeted-clarifications-to-the-corporate-net-zero-standard-v2-opening-public-comment>\n\nAccess: no source card — the post is read from the publisher's own page on sciencebasedtargets.org, which serves the text without registration; no file is downloaded and no card in `sources/` declares this key, so the entry keeps the address and the date read."
     },
     "SBTI-ICT": {
       "key": "SBTI-ICT",
