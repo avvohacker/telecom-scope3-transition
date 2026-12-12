@@ -85,7 +85,7 @@ class RegisterSummaryTest(unittest.TestCase):
 
     def test_register_does_not_list_non_card_files(self):
         markdown, _ = build_verification.generate_verification_md(check_mode=False)
-        self.assertIn("## Tabella delle sorgenti verificate", markdown)
+        self.assertIn("## Table of verified sources", markdown)
         rows = [line for line in markdown.splitlines() if line.startswith("| ") and line.count("|") == 6]
         self.assertTrue(rows, "the register must list card rows")
         keys = {row.split("|")[1].strip() for row in rows}

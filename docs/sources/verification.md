@@ -1,54 +1,54 @@
 # Register of source card verification
 
-*Generato automaticamente da `tools/build_verification.py` il 2026-12-12*
+*Generated automatically by `tools/build_verification.py` on 2026-12-12*
 
-Legenda colonna 'card' (stato da front-matter):
+Column `card` legend (state from the front matter):
 
-  complete         — card completa: ha sha256, bytes e pagine
+  complete         — complete card: it has sha256, bytes and pages
 
-  incomplete       — card incompleta: manca almeno uno di sha256/bytes/pages
+  incomplete       — incomplete card: at least one of sha256/bytes/pages is missing
 
-  metadata-only    — stato: metadata-only
+  metadata-only    — state: metadata-only
 
-  no-url           — card manca campo URL
+  no-url           — the card has no URL field
 
-Legenda colonna 'verdict' (dalla stato verifica):
+Column `verdict` legend (from the verification state):
 
-  ok               — hash + byte size match re-download PDF; pages N/A non degrado
+  ok               — hash and byte size match a re-downloaded PDF; pages N/A is not a downgrade
 
   ok-external      — hash + byte size match a download recorded in external-observations.json (a browser session, or a fetch the host later answers with 403)
 
-  ok-page          — la scheda dichiara source_type: web-page: la fonte è la pagina, il tool la legge e ne registra i byte; nessun hash
+  ok-page          — the card declares source_type: web-page: the source is the page, the tool reads it and records its bytes; no hash
 
-  mismatch         — hash differisce da PDF scaricato
+  mismatch         — the hash differs from the downloaded PDF
 
-  unreachable      — Cloudflare 403 downloader automatizzato; retry con UA browser
+  unreachable      — Cloudflare answered 403 to the automated downloader; retry with a browser user agent
 
-  wrong-endpoint   — landing page HTML; PDF link non scaricabile direttamente
+  wrong-endpoint   — HTML landing page; the PDF link cannot be downloaded directly
 
-  no-file          — la scheda dichiara file_status: no-public-document: nessun file pubblico, nessun download tentato
+  no-file          — the card declares file_status: no-public-document: no public file, no download attempted
 
-  blocked-by-cdn   — Cloudflare CDN blocca accesso anche con User-Agent browser
+  blocked-by-cdn   — the Cloudflare CDN blocks access even with a browser user agent
 
-  no-url           — card senza URL: nessun download tentato
+  no-url           — card without a URL: no download attempted
 
-  never-verified   — card mai verificata (nessun verdetto dallo script, ma hash registrato)
+  never-verified   — card never verified (no verdict from the script, but a hash is recorded)
 
-Legenda colonna 'evidence' (su cosa poggia il verdetto):
+Column `evidence` legend (what the verdict rests on):
 
-  hash+bytes       — SHA-256 e byte dichiarati coincidono con un file scaricato (o con un download registrato per ok-external)
+  hash+bytes       — the declared SHA-256 and bytes match a downloaded file (or a download recorded for ok-external)
 
-  value            — il numero compare vicino all'ancora della scheda nel testo estratto (tools/verify_values.py)
+  value            — the number appears near the card's anchor in the extracted text (tools/verify_values.py)
 
-  ocr              — il numero è stato letto con OCR da una pagina immagine; può scambiare una cifra
+  ocr              — the number was read by OCR from an image page; it can confuse one digit
 
-  archive only     — il file è integro (hash + byte), ma la scheda non alimenta nessun numero pubblicato: non è un numero verificato
+  archive only     — the file is intact (hash and bytes), but the card feeds no published number: it is not a verified number
 
-  page             — la fonte è una pagina web che ha risposto; nessun valore letto
+  page             — the source is a web page that answered; no value was read
 
-  none             — nessuna prova di file o di valore
+  none             — no evidence of a file or of a value
 
-## Sintesi (2026-12-12)
+## Summary (2026-12-12)
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
@@ -107,9 +107,9 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | tmobile-2025 | 2026-12-09 | browser-session | 219398 | 5 | `9dc3380bcf904ad9973ef8bd586c212f906712a0a94126fc3e840ef52d6144a5` |
 | tmobile-crr-2025 | 2026-12-09 | browser-session | 7082955 | 48 | `0e4b2553171449078831c47c2f13a55f34843ea80200ba8a9f4da1904f194fb1` |
 
-## Tabella delle sorgenti verificate
+## Table of verified sources
 
-| Chiave | card | verdict | evidence | file |
+| Key | card | verdict | evidence | file |
 |--------|------|---------|----------|------|
 | adem-arcep | complete | ok | archive only | adem/adem-arcep.md |
 | american-tower-energy-ghg-data-supplement-2025 | complete | ok | value | americantower/american-tower-energy-ghg-data-supplement-2025.md |
@@ -251,9 +251,9 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | vodafone-esg-2025 | complete | ok | archive only | vodafone/vodafone-esg-2025.md |
 | world-bank-greentel | complete | ok | archive only | worldbank/world-bank-greentel.md |
 
-*Nota: una chiave duplicata appare una sola riga nella tabella; i percorsi completi sono elencati qui.*
+*Note: a duplicate key appears as one row in the table; the full paths are listed here.*
 
-*Verdetti dal report `docs/reports/verify-sources.md` del 2026-12-12, dove la chiave compare; altrimenti da `verification-state.json` (2026-12-09). La colonna `evidence` dice su cosa poggia ogni verdetto: `hash+bytes` è un confronto di file, `value` è la lettura del numero vicino all'ancora (`tools/verify_values.py`), `ocr` è una lettura OCR, `archive only` indica 64 schede su 94 `ok` che hanno il file integro ma non alimentano numeri pubblicati, `page` è una pagina web che ha risposto, `none` è nessuna prova.*
+*Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-09). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 64 of the 94 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
 ## Retirement candidates (21 source cards without active verification; decision of removal reserved to the owner):
 

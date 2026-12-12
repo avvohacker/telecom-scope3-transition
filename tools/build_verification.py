@@ -387,35 +387,35 @@ def generate_verification_md(check_mode=False):
 
     # Build legend - two separate legends for card state and verdict
     card_state_legend = [
-        "Legenda colonna 'card' (stato da front-matter):",
-        "  complete         — card completa: ha sha256, bytes e pagine",
-        "  incomplete       — card incompleta: manca almeno uno di sha256/bytes/pages",
-        "  metadata-only    — stato: metadata-only",
-        "  no-url           — card manca campo URL",
+        "Column `card` legend (state from the front matter):",
+        "  complete         — complete card: it has sha256, bytes and pages",
+        "  incomplete       — incomplete card: at least one of sha256/bytes/pages is missing",
+        "  metadata-only    — state: metadata-only",
+        "  no-url           — the card has no URL field",
     ]
 
     verdict_legend = [
-        "Legenda colonna 'verdict' (dalla stato verifica):",
-        "  ok               — hash + byte size match re-download PDF; pages N/A non degrado",
+        "Column `verdict` legend (from the verification state):",
+        "  ok               — hash and byte size match a re-downloaded PDF; pages N/A is not a downgrade",
         "  ok-external      — hash + byte size match a download recorded in external-observations.json (a browser session, or a fetch the host later answers with 403)",
-        "  ok-page          — la scheda dichiara source_type: web-page: la fonte è la pagina, il tool la legge e ne registra i byte; nessun hash",
-        "  mismatch         — hash differisce da PDF scaricato",
-        "  unreachable      — Cloudflare 403 downloader automatizzato; retry con UA browser",
-        "  wrong-endpoint   — landing page HTML; PDF link non scaricabile direttamente",
-        "  no-file          — la scheda dichiara file_status: no-public-document: nessun file pubblico, nessun download tentato",
-        "  blocked-by-cdn   — Cloudflare CDN blocca accesso anche con User-Agent browser",
-        "  no-url           — card senza URL: nessun download tentato",
-        "  never-verified   — card mai verificata (nessun verdetto dallo script, ma hash registrato)",
+        "  ok-page          — the card declares source_type: web-page: the source is the page, the tool reads it and records its bytes; no hash",
+        "  mismatch         — the hash differs from the downloaded PDF",
+        "  unreachable      — Cloudflare answered 403 to the automated downloader; retry with a browser user agent",
+        "  wrong-endpoint   — HTML landing page; the PDF link cannot be downloaded directly",
+        "  no-file          — the card declares file_status: no-public-document: no public file, no download attempted",
+        "  blocked-by-cdn   — the Cloudflare CDN blocks access even with a browser user agent",
+        "  no-url           — card without a URL: no download attempted",
+        "  never-verified   — card never verified (no verdict from the script, but a hash is recorded)",
     ]
 
     evidence_legend = [
-        "Legenda colonna 'evidence' (su cosa poggia il verdetto):",
-        "  hash+bytes       — SHA-256 e byte dichiarati coincidono con un file scaricato (o con un download registrato per ok-external)",
-        "  value            — il numero compare vicino all'ancora della scheda nel testo estratto (tools/verify_values.py)",
-        "  ocr              — il numero è stato letto con OCR da una pagina immagine; può scambiare una cifra",
-        "  archive only     — il file è integro (hash + byte), ma la scheda non alimenta nessun numero pubblicato: non è un numero verificato",
-        "  page             — la fonte è una pagina web che ha risposto; nessun valore letto",
-        "  none             — nessuna prova di file o di valore",
+        "Column `evidence` legend (what the verdict rests on):",
+        "  hash+bytes       — the declared SHA-256 and bytes match a downloaded file (or a download recorded for ok-external)",
+        "  value            — the number appears near the card's anchor in the extracted text (tools/verify_values.py)",
+        "  ocr              — the number was read by OCR from an image page; it can confuse one digit",
+        "  archive only     — the file is intact (hash and bytes), but the card feeds no published number: it is not a verified number",
+        "  page             — the source is a web page that answered; no value was read",
+        "  none             — no evidence of a file or of a value",
     ]
 
     # Build card state counts (for the legend/notes)
@@ -468,7 +468,7 @@ def generate_verification_md(check_mode=False):
     today = datetime.date.today().isoformat()
     md = (
         "# Register of source card verification\n\n"
-        "*Generato automaticamente da `tools/build_verification.py` il " + today + "*\n\n"
+        "*Generated automatically by `tools/build_verification.py` on " + today + "*\n\n"
     )
 
     # Card state legend
@@ -481,7 +481,7 @@ def generate_verification_md(check_mode=False):
     md += "\n\n".join(evidence_legend) + "\n\n"
 
     # Summary table
-    md += "## Sintesi (" + today + ")\n\n"
+    md += "## Summary (" + today + ")\n\n"
     md += summary
 
     # Recorded browser downloads, before the card table
@@ -490,25 +490,25 @@ def generate_verification_md(check_mode=False):
         md += "\n" + external
 
     # Card table
-    md += "\n## Tabella delle sorgenti verificate\n\n"
-    md += "| Chiave | card | verdict | evidence | file |\n"
+    md += "\n## Table of verified sources\n\n"
+    md += "| Key | card | verdict | evidence | file |\n"
     md += "|--------|------|---------|----------|------|\n"
     for row in rows:
         md += row + "\n"
 
     # Duplicate keys note
-    md += "\n*Nota: una chiave duplicata appare una sola riga nella tabella; i percorsi completi sono elencati qui.*\n"
+    md += "\n*Note: a duplicate key appears as one row in the table; the full paths are listed here.*\n"
     for key, files in duplicate_key_entries.items():
-        md += "- **" + key + "**: " + " e ".join(files) + "\n"
+        md += "- **" + key + "**: " + " and ".join(files) + "\n"
 
-    md += ("\n*Verdetti dal report `docs/reports/verify-sources.md`"
-           + (" del " + report_date if report_date else "")
-           + ", dove la chiave compare; altrimenti da `verification-state.json` (2026-12-09). "
-           + "La colonna `evidence` dice su cosa poggia ogni verdetto: `hash+bytes` è un confronto di file, "
-           + "`value` è la lettura del numero vicino all'ancora (`tools/verify_values.py`), "
-           + "`ocr` è una lettura OCR, `archive only` indica 64 schede su 94 `ok` che hanno il file integro "
-           + "ma non alimentano numeri pubblicati, `page` è una pagina web che ha risposto, "
-           + "`none` è nessuna prova.*\n")
+    md += ("\n*Verdicts from the report `docs/reports/verify-sources.md`"
+           + (" of " + report_date if report_date else "")
+           + ", where the key appears; otherwise from `verification-state.json` (2026-12-09). "
+           + "The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, "
+           + "`value` is the reading of the number near the anchor (`tools/verify_values.py`), "
+           + "`ocr` is an OCR reading, `archive only` marks 64 of the 94 `ok` cards that hold an intact file "
+           + "but feed no published number, `page` is a web page that answered, "
+           + "`none` is no evidence at all.*\n")
 
     # Append Retirement candidates section
     if classification:
@@ -548,7 +548,7 @@ def main():
 
     with open(REGISTER_FILE, "w", encoding="utf-8") as f:
         f.write(generated_md)
-    print(f"Rigenerato verification.md con {len(generated_md)} caratteri")
+    print(f"Regenerated verification.md with {len(generated_md)} characters")
 
 
 if __name__ == "__main__":

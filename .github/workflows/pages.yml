@@ -255,8 +255,15 @@ jobs:
   test-python:
     runs-on: ubuntu-latest
     steps:
+      # The date guard in tests/test_check_dates.py reads `git log` for each
+      # ledger, chapter and page it covers. A depth-1 checkout makes every
+      # path's last commit the checkout itself, so the guard would skip. This
+      # job, and only this job, needs the full history; the other jobs stay on
+      # the default single commit.
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -271,6 +278,15 @@ jobs:
 
       - name: Run the Python test suite
         run: python3 -m unittest discover -s tests -p 'test_*.py'
+
+      # The date guard skips itself in a shallow clone, so a green suite alone
+      # does not prove it ran. This step runs it alone and fails if the word
+      # "skipped" appears in its output, so a green job proves the guard ran.
+      - name: Prove the date guard ran
+        run: |
+          set -o pipefail
+          python3 -m unittest tests/test_check_dates.py -v 2>&1 | tee /tmp/date-guard.log
+          ! grep -q "skipped" /tmp/date-guard.log
 
       # The OCR import guard lives here, not in the unit tests: the
       # test suite must stay runnable without the OCR stack installed

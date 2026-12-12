@@ -78,6 +78,11 @@ Twenty-one chapters carry a review date older than their last text change. The d
 | 4 December 2026 | the footer of every site page, `Version 0.6` | the v0.6 release | 2026-12-12 | frozen: release date |
 | 2026-12-09 | `extracted_on` in five `docs/numbers/*.evidence.json` | the day the source text behind a row was extracted | not presented on any page | factual record, left |
 
+The register `docs/sources/verification.md` is generated in English since 2026-12-12: the
+strings of `tools/build_verification.py` were translated and the file was regenerated from
+them. Italian remains only where a document title is quoted in Italian, for example the TIM
+transition-plan title in the bibliography, and a quotation keeps the language of its source.
+
 There is no separate status page or health page on this site; the closest things are `docs/sources.html` (the register and its last automated check), `docs/verification.html` (the corrections list, which carries no check date at all), and the README status block that `tools/build_status.py` writes.
 
 ## 4. What was changed
