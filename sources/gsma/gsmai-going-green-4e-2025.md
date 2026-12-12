@@ -45,6 +45,8 @@ corpus_keys: []
 
 The public page describes the project as one that "aims to quantify network energy consumption, efficiency levels and fuel sources" from real-world operator data.
 
+GSMA Intelligence, project page, no page numbers, accessed 2026-12-07.
+
 ## Links
 
 - Report page: <https://www.gsmaintelligence.com/research/going-green-measuring-the-energy-efficiency-of-mobile-networks-fourth-edition>

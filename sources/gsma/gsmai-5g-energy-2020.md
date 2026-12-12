@@ -44,6 +44,8 @@ corpus_keys: []
 
 The public page describes the report as assessing "the imperative to reduce emissions in the 5G era" and examining how networks consume energy and how site, RAN and network-wide innovations can boost efficiency.
 
+GSMA Intelligence, report page, no page numbers, accessed 2026-12-07.
+
 ## Links
 
 - Report page: <https://www.gsmaintelligence.com/research/5g-energy-efficiencies-green-is-the-new-black>

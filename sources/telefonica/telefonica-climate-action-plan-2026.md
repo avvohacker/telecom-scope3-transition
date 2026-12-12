@@ -41,9 +41,9 @@ corpus_keys: []
 
 ## Quotation
 
-> "Telefónica's ambition is to achieve net zero emissions by 2040, including its value chain emissions."
+> "Telefónica's ambition is to achieve net zero emissions by 2040, including its value chain emissions:"
 
-Climate Action Plan, July 2026, "Our targets", p. 8.
+Climate Action Plan, July 2026, "Our targets", p. 7.
 
 ## Links
 

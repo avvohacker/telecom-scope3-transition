@@ -39,7 +39,7 @@ corpus_keys: []
 
 > "Embodied carbon consists of all greenhouse gas emissions that have occurred before the product is used. It includes emissions from the extraction of raw materials, transportation to suppliers' production, Ericsson manufacturing, and product transportation up to the customer."
 
-Ericsson, "Ericsson radios for capacity and energy efficiency", accessed 2026-12-07.
+Ericsson, "Ericsson radios for capacity and energy efficiency", web page, no page numbers, accessed 2026-12-07.
 
 ## Links
 

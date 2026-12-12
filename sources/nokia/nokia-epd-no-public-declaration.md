@@ -44,7 +44,7 @@ corpus_keys: []
 
 > "We provide an environmental product declaration (EPD) to our customers for most of our products."
 
-Nokia, "Circularity and geodiversity", accessed 2026-12-07.
+Nokia, "Circularity and geodiversity", web page, no page numbers, accessed 2026-12-07.
 
 ## Links
 

@@ -33,7 +33,12 @@ class CardCheckQueueTest(unittest.TestCase):
                 self.assertTrue(check.get("reason"), "a check needs one sentence of reason")
                 if check["state"] == "checked":
                     self.assertTrue(check.get("page"), "a checked card needs a page")
-                    self.assertIn(check.get("verdict"), ("confirmed", "contradicted"))
+                    self.assertIn(
+                        check.get("verdict"),
+                        ("confirmed", "contradicted", "corrected"),
+                        "a verdict is confirmed, contradicted, or corrected when the "
+                        "card was wrong and is now fixed",
+                    )
 
     def test_a_contradiction_is_recorded_and_not_edited(self):
         data = json.loads(RECORD.read_text(encoding="utf-8"))

@@ -44,6 +44,8 @@ corpus_keys: []
 
 The GSMA report page states that the framework "features ten industry-specific KPIs, covering a range of key material topics for the sector, from energy consumption and waste reduction to digital inclusion and data protection".
 
+GSMA ESG Metrics for Mobile report page, no page numbers, accessed 2026-12-07.
+
 ## Links
 
 - Report page, with the white paper, an overview and the case for operators: <https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/esg-metrics-for-mobile>

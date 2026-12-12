@@ -43,7 +43,7 @@ corpus_keys: []
 
 > "Our long-term SBTi-validated science-based target, is to achieve net zero emissions across our full value chain globally by 2040. This includes the absolute reduction of our Scope 1, 2 and 3 emissions by at least 90% by 2040."
 
-Climate Transition Plan 2025 to 2027, section "Our ambition".
+Climate Transition Plan 2025 to 2027, section "Our climate ambition and transition pathway", p. 5.
 
 ## Links
 

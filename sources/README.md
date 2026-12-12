@@ -51,11 +51,35 @@ No card reproduces a protected document. The body describes what the document co
 
 Third-party documents remain subject to their own rights. The repository's own licence does not extend to them, and a checksum is not a permission to redistribute a file.
 
+## Writing a card: three fields per sentence
+
+A description of a document's contents is written only with three things in front of you, and each of them goes into the card as a separate field:
+
+| Field | What it is |
+|---|---|
+| The sentence | The document's words, copied as printed, or this archive's summary of them. Never a sentence that sounds like the document. |
+| The page | The page number printed on the page, not the page of the PDF, unless the card says which. `p. ii` for front matter, `p. 12`, `pp. 7-9`. |
+| The file | The SHA-256 of the file the sentence was read in, which is the `sha256` in the front matter. |
+
+A sentence without all three is not written. This is not a style preference. Four cards in this archive described contents their files do not hold, and the cause in every case was a sentence written where no page was open: the card was drafted from another card or from memory, and the later download added a hash and never re-read the words.
+
+Every quotation carries a locator: the page it prints on, or the name of the part it sits in (`Section 4.2.1`, `Table 7`, `Introduction`), or the words "no page" when the source prints none, as a web page does. `tests/test_card_evidence.py` refuses a card whose quotation has no locator, and a card that says `downloaded` without a 64-character hash. It cannot tell whether the page is the right page; that is still a person's job, done with the page open.
+
+Worked example, from the Telefónica card corrected on 2026-12-12:
+
+| Field | Value |
+|---|---|
+| The sentence | "Telefónica's ambition is to achieve net zero emissions by 2040, including its value chain emissions:" |
+| The page | p. 7 |
+| The file | SHA-256 `2ccc3f5d8a7fa18e30d575d0aed32689d618ce6d176043f2ff8000894e9ee962`, 64 pages |
+
+The card said p. 8 until 2026-12-12, and closed the quotation with a full stop where the document prints a colon. Both are small; both are the kind of error that a reader cannot see without the file. The page and the file were read together, and the card now carries the page it was read at.
+
 ## Adding a source
 
 1. Confirm the document exists at a publisher URL, and record what the page says about title, year and edition.
 2. Download it if the publisher allows it without an account; compute the hash, the byte count and the page count.
-3. Write the card with the fields above, a body of five to ten lines on what the document contains that the corpus needs, and the links.
+3. Write the card with the fields above, a body of five to ten lines on what the document contains that the corpus needs, and the links. Every sentence in that body names its page, as the section above sets out.
 4. Run `python3 tools/build_sources.py` to rebuild `index.json`, its published copy at `docs/sources/index.json` and the site table, then `python3 tools/build_sources.py --check` to confirm the four agree. The validation job also runs `cmp sources/index.json docs/sources/index.json`, so the copy served with the site cannot differ from the register.
 
 Adding a source does not change the corpus. A document becomes a citation when the editorial decision is taken, and that decision changes the bibliography and the declared counts, so it is made deliberately and not as a side effect of an import.

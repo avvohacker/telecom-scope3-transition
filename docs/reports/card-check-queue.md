@@ -81,18 +81,18 @@
 | 66 | `cisco-c9500-48y4c-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 36 |
 | 67 | `cisco-ir1101-k9-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 38 |
 | 68 | `cisco-mds-9148v-pcf-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 2 |
-| 69 | `cisco-n9324c-se1u-lca-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 70 | `freitag-ict-climate-critique-2021` | cited elsewhere | no | yes | 0 | `open` |  |
-| 71 | `ifrs-transition-guidance` | cited elsewhere | no | yes | 0 | `open` |  |
-| 72 | `lunden-european-telecom-operators-2022` | cited elsewhere | no | yes | 0 | `open` |  |
-| 73 | `malmodin-lunden-ict-em-2018` | cited elsewhere | no | yes | 0 | `open` |  |
-| 74 | `orange-climate-transition-plan-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 75 | `sba-sustainability-report-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 76 | `telefonica-climate-action-plan-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 77 | `tim-brasil-cdp-climate-response-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 69 | `cisco-n9324c-se1u-lca-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 15 (PDF p. 22), p. 16 (PDF p. 23) |
+| 70 | `freitag-ict-climate-critique-2021` | cited elsewhere | no | yes | 0 | `checked` | confirmed, section "ICT's current carbon footprint" |
+| 71 | `ifrs-transition-guidance` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 2, p. 10, p. 15, p. 20, p. 55, p. 57, p. 58, p. 61 |
+| 72 | `lunden-european-telecom-operators-2022` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 18, p. 24 |
+| 73 | `malmodin-lunden-ict-em-2018` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 28 |
+| 74 | `orange-climate-transition-plan-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 6, p. 7, p. 14 |
+| 75 | `sba-sustainability-report-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 90, p. 91, p. 114, p. 115 |
+| 76 | `telefonica-climate-action-plan-2026` | cited elsewhere | no | yes | 0 | `checked` | corrected, p. 7, p. 10, p. 11 |
+| 77 | `tim-brasil-cdp-climate-response-2026` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 15, p. 151, p. 189 |
 | 78 | `tim-climate-transition-plan-2026` | cited elsewhere | yes | yes | 0 | `blocked` | The 2025 inventory table on printed p. 5 (PDF p. 8) is an image with no text layer, so the scope split of 30.5 and 2,193.0 and the country split of 1,629.9 and 593.6 cannot be read; the totals 2,302.8 and 2,223.5 are printed on printed p. 17, and the target note and the quotation on printed p. 6 match the card. |
-| 79 | `vantage-towers-sustainability-report-fy25` | cited elsewhere | no | yes | 0 | `open` |  |
-| 80 | `vodafone-climate-transition-plan-2025-2027` | cited elsewhere | no | yes | 0 | `open` |  |
+| 79 | `vantage-towers-sustainability-report-fy25` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 6, p. 8, p. 10, p. 46, p. 73 |
+| 80 | `vodafone-climate-transition-plan-2025-2027` | cited elsewhere | no | yes | 0 | `checked` | corrected, p. 5, p. 6, p. 9 |
 | 81 | `att-crkpi-2025` | cited elsewhere | yes | no | 3 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 82 | `telefonica-aenor-2025` | cited elsewhere | yes | no | 2 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 83 | `tmobile-2025` | cited elsewhere | yes | no | 2 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
@@ -114,8 +114,8 @@
 
 | State | Cards |
 |---|---:|
-| `open` | 11 |
-| `checked` | 38 |
+| `open` | 0 |
+| `checked` | 49 |
 | `blocked` | 47 |
 | **Total** | **96** |
 
@@ -159,6 +159,17 @@
 - **`cisco-c9500-48y4c-lca-2024`** — confirmed, p. 21, p. 22, p. 36. 5,054 kg CO2e per C9500-48Y4C switch (p. 21), a 94% use share (p. 22), and the same total on p. 36.
 - **`cisco-ir1101-k9-lca-2024`** — confirmed, p. 21, p. 22, p. 38. 256 kg CO2e per IR1101-K9 router (p. 21), a 79% use share (p. 22), and the same total on p. 38.
 - **`cisco-mds-9148v-pcf-2025`** — confirmed, p. 1, p. 2. 2,877 +/- 2,106 kg CO2e for the modelled minimum configuration with 20.0% manufacturing and 71.2% use (p. 1), and 3,641 +/- 2,995 kg CO2e for the maximum configuration with 16.0% and 77.1% (p. 2).
+- **`cisco-n9324c-se1u-lca-2025`** — confirmed, p. 15 (PDF p. 22), p. 16 (PDF p. 23). The 16,638 kg CO2e quotation prints on printed p. 15, so the card's page is right; the use share of 94% and the modelled 6,832.8 kWh a year are on printed pp. 16 and 11 (PDF pp. 23 and 18).
+- **`freitag-ict-climate-critique-2021`** — confirmed, section "ICT's current carbon footprint". The JATS XML holds the quotation, "vary between 0.8 and 2.3 GtCO2e", and the 1.8%-2.8% share. The file is XML with no page numbers, which the card states.
+- **`ifrs-transition-guidance`** — confirmed, p. 1, p. 2, p. 10, p. 15, p. 20, p. 55, p. 57, p. 58, p. 61. Re-read after today's correction: every claim in the rewritten card prints on the page it names.
+- **`lunden-european-telecom-operators-2022`** — confirmed, p. 18, p. 24. Table 12, p. 18, gives 14.5, 38.4 and 39.5 TWh with 3.36, 13.5 and 14 Mt, and the 6.6 kgCO2e per subscription quotation prints in the conclusions on p. 24.
+- **`malmodin-lunden-ict-em-2018`** — confirmed, p. 1, p. 28. The summary table on p. 28 gives 730 Mt and 1.4% with 805 TWh and 3.6%, the 395 Mt for user devices and the 620, 720 and 730 Mt trend; the quotation is in the abstract on p. 1.
+- **`orange-climate-transition-plan-2025`** — confirmed, p. 6, p. 7, p. 14. The 90% by 2040 target is on p. 6, the 15 GHG Protocol categories on p. 7, and 6.5 Mt falling to 5.4 Mt with about 18% and 33% on p. 14.
+- **`sba-sustainability-report-2025`** — confirmed, p. 90, p. 91, p. 114, p. 115. Table 7 on PDF p. 115 gives 54.5 thousand MWh of electricity, 22.3 renewable, 35.5 of fuel and the printed 0.8 MWh per tower; p. 114 gives Scope 1 9.3, Scope 2 22.6 and 14.6, Scope 3 216.4 and Category 13 at 127.5; the 17% fall in intensity is on p. 90 and the 1.5-2.0 MWh LED saving on p. 91. The 0.5 tCO2e per tower is 23.9 over 46,328, which the card does not call printed.
+- **`telefonica-climate-action-plan-2026`** — corrected, p. 7, p. 10, p. 11. The quotation printed on p. 7, not p. 8, and closes with a colon, not a full stop; both are corrected. The 2025 inventory, including 575,478 location-based, is on p. 10 and 11.
+- **`tim-brasil-cdp-climate-response-2026`** — confirmed, p. 15, p. 151, p. 189. Base year 2019 on p. 15, Scope 1 12,008.147 with EY's limited assurance on p. 151, and 11,876 location-based with 0 market-based on p. 189.
+- **`vantage-towers-sustainability-report-fy25`** — confirmed, p. 6, p. 8, p. 10, p. 46, p. 73. 48,167 towers and the 342,016 headline with its rounding note on p. 10, the site split on p. 8, and the full table on p. 46: 164,315 MWh, 159,686 renewable, 3,273 Scope 1, 165 Scope 2, 338,575 Scope 3, Category 2 at 141,161.
+- **`vodafone-climate-transition-plan-2025-2027`** — corrected, p. 5, p. 6, p. 9. The quotation prints on p. 5 and the card gave no page or the wrong section name, so the locator is corrected. The 1.70 and 5.05 base-year figures and the 2030 targets are on p. 9, the 20% scope 3 rise on p. 6.
 
 ## Blocked
 
