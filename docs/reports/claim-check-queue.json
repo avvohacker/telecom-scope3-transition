@@ -1,0 +1,152 @@
+{
+  "queue_size": 270,
+  "checks": [
+    {
+      "order": 1,
+      "file": "corpus/04-emission-factors.md",
+      "line": 54,
+      "sentence": "The UK 2026 set illustrates the level of detail available: grid electricity generated 0.13096 kgCO2e per kWh; transmission and distribution losses 0.01299 kgCO2e per kWh; the published consumed figure is their sum, 0.14396 kgCO2e per kWh (rounding aside); natural gas 0.18231 kgCO2e per kWh (gross calorific value); diesel (average biofuel blend) 2.58354 kgCO2e per litre; and an average diesel car 0.17265 kgCO2e per vehicle-kilometre. `[DESNZ-2026, \"UK electricity\", \"Transmission and distribution\", \"Fuels\" and \"Passenger vehicles\" worksheets]`",
+      "key": "DESNZ-2026",
+      "page": "",
+      "verdict": "supported",
+      "quote": "UK electricity E25: `Electricity generated | Electricity: UK | kWh | 2026 | 0.13096`; Transmission and distribution E22: `T&D- UK electricity | Electricity: UK | kWh | 2026 | 0.01299`; Fuels D30: `kWh (Gross CV) | 0.18231`; Fuels D72: `litres | 2.58354`; Passenger vehicles D54: `Average car | km | 0.17265`. Methodology paper p. 35: `2025** 0.12943 0.00067 0.00086 0.13096 0.01284 0.00007 0.00009 0.01299 0.14227 0.00074 0.00095 0.14396 15.5%`.",
+      "source_page": "worksheets `UK electricity` E25, `Transmission and distribution` E22, `Fuels` D30/D72, `Passenger vehicles` D54; methodology paper p. 35",
+      "read_from": ".verify/desnz-2026.xlsx",
+      "sha256": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205",
+      "reason": "The workbook prints the two components (0.13096 and 0.01299) and the other named factors; the methodology paper p. 35 prints the consumed total 0.14396 in the same row. The printed components sum to 0.14395, and the unrounded row components sum to 0.14396; the sentence's `(rounding aside)` states that.",
+      "also_read": [
+        {
+          "path": ".verify/sources/desnz-methodology.pdf",
+          "sha256": "e15e575e3d54c75a723e32b7aebcbd4e294abe39267d585d6daa231fc5cbd7d7",
+          "page": "p. 35"
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 141,
+      "sentence": "Cellnex reports **1,421,442 MWh** of total energy consumption over **113,801 sites**, which is **12.5 MWh per site** by the arithmetic of this document, not a figure the company states `[CELLNEX-2025, p. 101]`.",
+      "key": "CELLNEX-2025",
+      "page": "p. 101",
+      "verdict": "unsupported",
+      "quote": "p. 67: `With a portfolio of 113,801 sites (112,105 in 2024), Cellnex conducts its operations across Europe, with its headquarters based in Spain.` and `Total 2,511 113,801`; p. 100: `Total energy consumption 1,421,442 1,431,744 1,160,230`.",
+      "source_page": "printed pp. 67 and 100 (PDF pp. 67 and 100); the cited p. 101 prints the Scope 1, 2 and 3 table, not these values",
+      "read_from": ".verify/lotto8/cellnex-iar-2025.pdf",
+      "sha256": "cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d",
+      "reason": "The cited p. 101 does not print the energy total or the site count. The held report prints 1,421,442 MWh on p. 100 and 113,801 sites on p. 67. 1,421,442 / 113,801 = 12.49, so the 12.5 is arithmetic from the document, not a figure the company states."
+    },
+    {
+      "order": 3,
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 141,
+      "sentence": "What the tower companies published for 2025: American Tower reports an operational energy intensity of **11.0 MWh per communications site** company-wide, and by region 2.0 in Europe, 1.9 in the United States and Canada, 0.5 in Latin America and 53.1 in Africa and Asia-Pacific `[AMERICAN-TOWER-2025, p. 4]`.",
+      "key": "AMERICAN-TOWER-2025",
+      "page": "p. 4",
+      "verdict": "supported",
+      "quote": "`Company-wide 10.9 10.6 11.0`; `Europe 3.2 2.1 2.0`; `U.S. and Canada13 2.0 2.2 1.9`; `Latin America 0.6 0.6 0.5`; `Africa and Asia-Pacific 55.6 52.1 53.1`.",
+      "source_page": "p. 4, 2025 column",
+      "read_from": ".verify/lotto8/atc-2025-energy-ghg-data-supplement.pdf",
+      "sha256": "686ebc9ee091a613580e52d837e40dba5e9781a3d09f00fbc37eca6ad76bf922",
+      "reason": "The 2025 column of the table on p. 4 prints every value the sentence names: company-wide 11.0, Europe 2.0, U.S. and Canada 1.9, Latin America 0.5, Africa and Asia-Pacific 53.1."
+    },
+    {
+      "order": 4,
+      "file": "corpus/00-telecom-value-chain.md",
+      "line": 21,
+      "sentence": "The GSMA estimates that operational emissions (Scope 1 and Scope 2) were about 27% of the mobile industry's carbon footprint in 2024, while about 73% came from the value chain (Scope 3). `[GSMA-MNZ-2026, \"Emissions from mobile operators\", p. 14]`",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 14",
+      "verdict": "supported",
+      "quote": "`Operational emissions account for 27% of the industry’s carbon footprint (Figure 6).` `Value chain emissions (Scope 3) were an estimated 310 MtCO₂e or around three-quarters of the industry’s total emissions.`",
+      "source_page": "printed p. 14 (PDF p. 16)",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "The page prints 27% for operational emissions and `around three-quarters` for Scope 3. The sentence's `about 27%` and `about 73%` are the same figures."
+    },
+    {
+      "order": 5,
+      "file": "corpus/00-telecom-value-chain.md",
+      "line": 53,
+      "sentence": "It reflects different reduction levers at each stage. `[GHGP-FAQ, Q13, p. 20]`",
+      "key": "GHGP-FAQ",
+      "page": "p. 20",
+      "verdict": "supported",
+      "quote": "`Each of these four companies has different and often mutually exclusive opportunities to reduce emissions.`",
+      "source_page": "Q13, p. 20",
+      "read_from": ".verify/sources/ghgp-faq.pdf",
+      "sha256": "474031895097f7d374fc0e28c95c09455035b395fb84b6bb89219c2408d49cd0",
+      "reason": "Q13 follows the power generator, the appliance user, the appliance manufacturer and the retailer through the value chain, then says each has different and often mutually exclusive opportunities. That is the different reduction levers at each stage."
+    },
+    {
+      "order": 6,
+      "file": "corpus/00-telecom-value-chain.md",
+      "line": 57,
+      "sentence": "GSMA's 2026 analysis, covering 116 operators and 85% of mobile connections, found that four categories account for more than 70% of operator Scope 3 emissions. `[GSMA-MNZ-2026, Executive summary, p. 3]` `[GSMA-MNZ-2026, \"Emissions from supply chains and customers\", p. 33]`",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 33",
+      "verdict": "supported",
+      "quote": "p. 33: `More than 70% of operators’ Scope 3 emissions came from just four categories: 1) Purchased goods and services; 2) Capital goods; 3) Fuel- and energy-related activities; and 11) Use of sold products.` p. 3: `This report analyses climate disclosure data from 116 operators representing 85% of all mobile connections.`",
+      "source_page": "printed p. 33 (PDF p. 35) and printed p. 3 (PDF p. 5)",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "The two cited pages print the coverage (116 operators, 85%) and the four-category finding (more than 70%). The sentence repeats both without adding a number."
+    },
+    {
+      "order": 7,
+      "file": "corpus/00-telecom-value-chain.md",
+      "line": 66,
+      "sentence": "Six categories (1, 2, 3, 8, 11 and 15) account for about 92% of Scope 3, and around 60% of operators disclose at least ten categories. `[GSMA-MNZ-2026, \"Emissions from supply chains and customers\", p. 33]`",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 33",
+      "verdict": "unsupported",
+      "quote": "p. 14: `92% of Scope 3 emissions came from six categories: 1) Purchased goods and services; 2) Capital goods; 3) Fuel- and energy-related activities; 8) Upstream leased assets; 11) Use of sold products; and 15) Investments.` p. 33: `nearly 60% of operators disclosing 10 or more categories`.",
+      "source_page": "printed p. 33 (PDF p. 35); the 92% clause is on printed p. 14 (PDF p. 16)",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "The cited p. 33 prints the four-category `more than 70%` finding and the 60% disclosure figure, not 92%. The 92% sentence is on p. 14. The sentence joins two claims on two pages under one p. 33 citation."
+    },
+    {
+      "order": 8,
+      "file": "corpus/00-telecom-value-chain.md",
+      "line": 80,
+      "sentence": "A single operator should use its own activity data and its own boundary. `[GSMA-MNZ-2026, Executive summary, p. 3]` `[ITU-SUP57, §6]`",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 3",
+      "verdict": "unsupported",
+      "quote": "`This report analyses climate disclosure data from 116 operators representing 85% of all mobile connections.`",
+      "source_page": "printed p. 3 (PDF p. 5)",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "The cited page states the coverage of the GSMA analysis. It does not say a single operator should use its own activity data or its own boundary; a search of the report for `own activity`, `own boundary` and `single operator` finds no such statement. The ITU-SUP57 citation in the sentence is not held, so it could not be checked."
+    },
+    {
+      "order": 9,
+      "file": "corpus/00-telecom-value-chain.md",
+      "line": 80,
+      "sentence": "Disclosure coverage has widened: the 2024 edition analysed 70 operators representing about 55% of mobile connections, while the 2026 edition covers 116 operators and 85%. `[GSMA-MNZ-2024, \"Annex: Methodology\"]` `[GSMA-MNZ-2026, Executive summary, p. 3]`",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 3",
+      "verdict": "not checkable",
+      "quote": "",
+      "source_page": "printed p. 3 (PDF p. 5); the 2024 edition is not held",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "The 2024 edition that names 70 operators and about 55% is not held: the `gsma-mnz-2024` card has SHA-256 551f39b05e5743545e87796920aaf3ec25c0d3913d848776b7cec5032f7d55f4 but no file in the repository matches it. The held 2026 edition, p. 3, confirms `116 operators representing 85% of all mobile connections` but does not print the 2024 comparison."
+    },
+    {
+      "order": 10,
+      "file": "corpus/01-scopes-boundaries-consolidation.md",
+      "line": 27,
+      "sentence": "Scope 2 has its own guidance, including dual reporting of location-based and market-based results. `[GHGP-S2, §7.4]`",
+      "key": "GHGP-S2",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`7.4 Dual reporting` `Dual reporting allows companies to compare their individual purchasing decisions to the overall GHG-intensity of the grids on which they operate. In addition, reporting two separate scope 2 figures using two different methods provides several benefits.`",
+      "source_page": "§7.4, printed p. 62 (PDF p. 64)",
+      "read_from": ".verify/sources/ghgp-s2.pdf",
+      "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
+      "reason": "Section 7.4 is headed `Dual reporting` and says the guidance reports two separate scope 2 figures using two different methods; the two method totals are named as location-based and market-based in §7.4.2."
+    }
+  ]
+}
