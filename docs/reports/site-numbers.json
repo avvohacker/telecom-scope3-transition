@@ -520,7 +520,7 @@
    "number": "2",
    "unit": "",
    "sentence": "2 rows: 0 match the source, 0 differ, 2 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the citations that carry the two figures, both held by the cards named in their rows. 2 rows: 0 match the source, 0 differ, 2 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-10 against the citations that carry the two figures, both held by the cards named in their rows. 2 rows: 0 match the source, 0 differ, 2 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "key": "cr-59"
   },
   {
@@ -528,7 +528,7 @@
    "number": "2",
    "unit": "",
    "sentence": "2 rows: 0 match the source, 0 differ, 2 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the citations that carry the two figures, both held by the cards named in their rows. 2 rows: 0 match the source, 0 differ, 2 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-10 against the citations that carry the two figures, both held by the cards named in their rows. 2 rows: 0 match the source, 0 differ, 2 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "key": "cr-59"
   },
   {
@@ -2250,7 +2250,7 @@
    "number": "2",
    "unit": "",
    "sentence": "2 rows: 1 match the source, 0 differ, 1 cannot be verified.",
-   "block": "Checked on 2026-12-09 against page 5 of the GSMA Mobile Net Zero 2026 report, held by card gsma-mnz-2026. 2 rows: 1 match the source, 0 differ, 1 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-10 against page 5 of the GSMA Mobile Net Zero 2026 report, held by card gsma-mnz-2026. 2 rows: 1 match the source, 0 differ, 1 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "key": "cr-59"
   },
   {
@@ -4322,7 +4322,7 @@
    "number": "11",
    "unit": "",
    "sentence": "11 rows: 11 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the file held by card desnz-2026, desnz-2026-methodology, SHA-256 b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205. 11 rows: 11 match the source, 0 differ, 0 cannot be verified. 8 rows name a worksheet cell, 1 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or ",
+   "block": "Checked on 2026-12-10 against the file held by card desnz-2026, desnz-2026-methodology, SHA-256 b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205. 11 rows: 11 match the source, 0 differ, 0 cannot be verified. 8 rows name a worksheet cell, 1 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or ",
    "key": "cr-58"
   },
   {
@@ -4330,7 +4330,7 @@
    "number": "11",
    "unit": "",
    "sentence": "11 rows: 11 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the file held by card desnz-2026, desnz-2026-methodology, SHA-256 b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205. 11 rows: 11 match the source, 0 differ, 0 cannot be verified. 8 rows name a worksheet cell, 1 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or ",
+   "block": "Checked on 2026-12-10 against the file held by card desnz-2026, desnz-2026-methodology, SHA-256 b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205. 11 rows: 11 match the source, 0 differ, 0 cannot be verified. 8 rows name a worksheet cell, 1 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or ",
    "key": "cr-58"
   },
   {
@@ -8396,7 +8396,7 @@
    "number": "0",
    "unit": "",
    "sentence": "0 rows: 0 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the GSMA Mobile Net Zero 2026 report for the one share, and the arithmetic of the worked example for the rest. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-11 against the GSMA Mobile Net Zero 2026 report for the one share, and the arithmetic of the worked example for the rest. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "reason": "a publisher name in the block"
   },
   {
@@ -8404,7 +8404,7 @@
    "number": "0",
    "unit": "",
    "sentence": "0 rows: 0 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the GSMA Mobile Net Zero 2026 report for the one share, and the arithmetic of the worked example for the rest. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-11 against the GSMA Mobile Net Zero 2026 report for the one share, and the arithmetic of the worked example for the rest. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "reason": "a publisher name in the block"
   },
   {
@@ -8412,7 +8412,7 @@
    "number": "0",
    "unit": "",
    "sentence": "0 rows: 0 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the GSMA Mobile Net Zero 2026 report for the one share, and the arithmetic of the worked example for the rest. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-11 against the GSMA Mobile Net Zero 2026 report for the one share, and the arithmetic of the worked example for the rest. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "reason": "a publisher name in the block"
   },
   {
@@ -8420,7 +8420,7 @@
    "number": "0",
    "unit": "",
    "sentence": "0 rows: 0 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the GSMA Mobile Net Zero 2026 report for the one share, and the arithmetic of the worked example for the rest. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-11 against the GSMA Mobile Net Zero 2026 report for the one share, and the arithmetic of the worked example for the rest. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "reason": "a publisher name in the block"
   },
   {
@@ -8524,7 +8524,7 @@
    "number": "68",
    "unit": "",
    "sentence": "68 rows: 67 match the source, 0 differ, 1 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the files held by cards att-ghg-2025, verizon-2025, equinix-2025, equinix-report-2025, cellnex-2024 and cellnex-2025, whose SHA-256 the evidence file records. 68 rows: 67 match the source, 0 differ, 1 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash th",
+   "block": "Checked on 2026-12-11 against the files held by cards att-ghg-2025, verizon-2025, equinix-2025, equinix-report-2025, cellnex-2024 and cellnex-2025, whose SHA-256 the evidence file records. 68 rows: 67 match the source, 0 differ, 1 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash th",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -8532,7 +8532,7 @@
    "number": "67",
    "unit": "",
    "sentence": "68 rows: 67 match the source, 0 differ, 1 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the files held by cards att-ghg-2025, verizon-2025, equinix-2025, equinix-report-2025, cellnex-2024 and cellnex-2025, whose SHA-256 the evidence file records. 68 rows: 67 match the source, 0 differ, 1 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash th",
+   "block": "Checked on 2026-12-11 against the files held by cards att-ghg-2025, verizon-2025, equinix-2025, equinix-report-2025, cellnex-2024 and cellnex-2025, whose SHA-256 the evidence file records. 68 rows: 67 match the source, 0 differ, 1 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash th",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -8540,7 +8540,7 @@
    "number": "0",
    "unit": "",
    "sentence": "68 rows: 67 match the source, 0 differ, 1 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the files held by cards att-ghg-2025, verizon-2025, equinix-2025, equinix-report-2025, cellnex-2024 and cellnex-2025, whose SHA-256 the evidence file records. 68 rows: 67 match the source, 0 differ, 1 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash th",
+   "block": "Checked on 2026-12-11 against the files held by cards att-ghg-2025, verizon-2025, equinix-2025, equinix-report-2025, cellnex-2024 and cellnex-2025, whose SHA-256 the evidence file records. 68 rows: 67 match the source, 0 differ, 1 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash th",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -8548,7 +8548,7 @@
    "number": "1",
    "unit": "",
    "sentence": "68 rows: 67 match the source, 0 differ, 1 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the files held by cards att-ghg-2025, verizon-2025, equinix-2025, equinix-report-2025, cellnex-2024 and cellnex-2025, whose SHA-256 the evidence file records. 68 rows: 67 match the source, 0 differ, 1 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash th",
+   "block": "Checked on 2026-12-11 against the files held by cards att-ghg-2025, verizon-2025, equinix-2025, equinix-report-2025, cellnex-2024 and cellnex-2025, whose SHA-256 the evidence file records. 68 rows: 67 match the source, 0 differ, 1 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash th",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -9380,7 +9380,7 @@
    "number": "3",
    "unit": "",
    "sentence": "3 rows: 3 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the text layer of Energy and AI (IEA, 2025), page 63, held by card iea-energy-ai with SHA-256 3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4. 3 rows: 3 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the",
+   "block": "Checked on 2026-12-11 against the text layer of Energy and AI (IEA, 2025), page 63, held by card iea-energy-ai with SHA-256 3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4. 3 rows: 3 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the",
    "reason": "a page, section or table locator in the block"
   },
   {
@@ -9388,7 +9388,7 @@
    "number": "3",
    "unit": "",
    "sentence": "3 rows: 3 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the text layer of Energy and AI (IEA, 2025), page 63, held by card iea-energy-ai with SHA-256 3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4. 3 rows: 3 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the",
+   "block": "Checked on 2026-12-11 against the text layer of Energy and AI (IEA, 2025), page 63, held by card iea-energy-ai with SHA-256 3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4. 3 rows: 3 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the",
    "reason": "a page, section or table locator in the block"
   },
   {
@@ -9396,7 +9396,7 @@
    "number": "0",
    "unit": "",
    "sentence": "3 rows: 3 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the text layer of Energy and AI (IEA, 2025), page 63, held by card iea-energy-ai with SHA-256 3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4. 3 rows: 3 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the",
+   "block": "Checked on 2026-12-11 against the text layer of Energy and AI (IEA, 2025), page 63, held by card iea-energy-ai with SHA-256 3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4. 3 rows: 3 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the",
    "reason": "a page, section or table locator in the block"
   },
   {
@@ -9404,7 +9404,7 @@
    "number": "0",
    "unit": "",
    "sentence": "3 rows: 3 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the text layer of Energy and AI (IEA, 2025), page 63, held by card iea-energy-ai with SHA-256 3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4. 3 rows: 3 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the",
+   "block": "Checked on 2026-12-11 against the text layer of Energy and AI (IEA, 2025), page 63, held by card iea-energy-ai with SHA-256 3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4. 3 rows: 3 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the",
    "reason": "a page, section or table locator in the block"
   },
   {
@@ -9420,7 +9420,7 @@
    "number": "1",
    "unit": "",
    "sentence": "2 rows: 1 match the source, 0 differ, 1 cannot be verified.",
-   "block": "Checked on 2026-12-09 against page 5 of the GSMA Mobile Net Zero 2026 report, held by card gsma-mnz-2026. 2 rows: 1 match the source, 0 differ, 1 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-10 against page 5 of the GSMA Mobile Net Zero 2026 report, held by card gsma-mnz-2026. 2 rows: 1 match the source, 0 differ, 1 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -9428,7 +9428,7 @@
    "number": "0",
    "unit": "",
    "sentence": "2 rows: 1 match the source, 0 differ, 1 cannot be verified.",
-   "block": "Checked on 2026-12-09 against page 5 of the GSMA Mobile Net Zero 2026 report, held by card gsma-mnz-2026. 2 rows: 1 match the source, 0 differ, 1 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-10 against page 5 of the GSMA Mobile Net Zero 2026 report, held by card gsma-mnz-2026. 2 rows: 1 match the source, 0 differ, 1 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -9436,7 +9436,7 @@
    "number": "1",
    "unit": "",
    "sentence": "2 rows: 1 match the source, 0 differ, 1 cannot be verified.",
-   "block": "Checked on 2026-12-09 against page 5 of the GSMA Mobile Net Zero 2026 report, held by card gsma-mnz-2026. 2 rows: 1 match the source, 0 differ, 1 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-10 against page 5 of the GSMA Mobile Net Zero 2026 report, held by card gsma-mnz-2026. 2 rows: 1 match the source, 0 differ, 1 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -9780,7 +9780,7 @@
    "number": "21",
    "unit": "",
    "sentence": "21 rows: 21 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
+   "block": "Checked on 2026-12-11 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
    "reason": "a publisher name in the block"
   },
   {
@@ -9788,7 +9788,7 @@
    "number": "21",
    "unit": "",
    "sentence": "21 rows: 21 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
+   "block": "Checked on 2026-12-11 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
    "reason": "a publisher name in the block"
   },
   {
@@ -9796,7 +9796,7 @@
    "number": "0",
    "unit": "",
    "sentence": "21 rows: 21 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
+   "block": "Checked on 2026-12-11 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
    "reason": "a publisher name in the block"
   },
   {
@@ -9804,7 +9804,7 @@
    "number": "0",
    "unit": "",
    "sentence": "21 rows: 21 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
+   "block": "Checked on 2026-12-11 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
    "reason": "a publisher name in the block"
   },
   {
@@ -9812,7 +9812,7 @@
    "number": "9",
    "unit": "",
    "sentence": "9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.",
-   "block": "Checked on 2026-12-09 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
+   "block": "Checked on 2026-12-11 against the DESNZ workbook for the five source factors and the arithmetic that uses them, and against three report pages quoted in docs/numbers/calculation-recipes.evidence.json for the tower company figures. 21 rows: 21 match the source, 0 differ, 0 cannot be verified. 9 rows name a worksheet cell; the rest are arithmetic on the factors above them, or an input the chapter ma",
    "reason": "a publisher name in the block"
   },
   {
@@ -10140,7 +10140,7 @@
    "number": "1",
    "unit": "",
    "sentence": "1 rows: 1 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against page 33 of the GSMA Mobile Net Zero 2025 report, held by card gsma-mnz-2025 with SHA-256 4dc1fa012ed6169c029f1bd8056f1324a970f5a01c1c90a1024c9cb820bd766b. 1 rows: 1 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card",
+   "block": "Checked on 2026-12-11 against page 33 of the GSMA Mobile Net Zero 2025 report, held by card gsma-mnz-2025 with SHA-256 4dc1fa012ed6169c029f1bd8056f1324a970f5a01c1c90a1024c9cb820bd766b. 1 rows: 1 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -10148,7 +10148,7 @@
    "number": "1",
    "unit": "",
    "sentence": "1 rows: 1 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against page 33 of the GSMA Mobile Net Zero 2025 report, held by card gsma-mnz-2025 with SHA-256 4dc1fa012ed6169c029f1bd8056f1324a970f5a01c1c90a1024c9cb820bd766b. 1 rows: 1 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card",
+   "block": "Checked on 2026-12-11 against page 33 of the GSMA Mobile Net Zero 2025 report, held by card gsma-mnz-2025 with SHA-256 4dc1fa012ed6169c029f1bd8056f1324a970f5a01c1c90a1024c9cb820bd766b. 1 rows: 1 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -10156,7 +10156,7 @@
    "number": "0",
    "unit": "",
    "sentence": "1 rows: 1 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against page 33 of the GSMA Mobile Net Zero 2025 report, held by card gsma-mnz-2025 with SHA-256 4dc1fa012ed6169c029f1bd8056f1324a970f5a01c1c90a1024c9cb820bd766b. 1 rows: 1 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card",
+   "block": "Checked on 2026-12-11 against page 33 of the GSMA Mobile Net Zero 2025 report, held by card gsma-mnz-2025 with SHA-256 4dc1fa012ed6169c029f1bd8056f1324a970f5a01c1c90a1024c9cb820bd766b. 1 rows: 1 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -10164,7 +10164,7 @@
    "number": "0",
    "unit": "",
    "sentence": "1 rows: 1 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against page 33 of the GSMA Mobile Net Zero 2025 report, held by card gsma-mnz-2025 with SHA-256 4dc1fa012ed6169c029f1bd8056f1324a970f5a01c1c90a1024c9cb820bd766b. 1 rows: 1 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card",
+   "block": "Checked on 2026-12-11 against page 33 of the GSMA Mobile Net Zero 2025 report, held by card gsma-mnz-2025 with SHA-256 4dc1fa012ed6169c029f1bd8056f1324a970f5a01c1c90a1024c9cb820bd766b. 1 rows: 1 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -10564,7 +10564,7 @@
    "number": "28",
    "unit": "",
    "sentence": "28 rows: 26 match the source, 1 differ, 1 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 28 rows: 26 match the source, 1 differ, 1 cannot be verified. 14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
+   "block": "Checked on 2026-12-11 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 28 rows: 26 match the source, 1 differ, 1 cannot be verified. 14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
    "reason": "a publisher name in the block"
   },
   {
@@ -10572,7 +10572,7 @@
    "number": "26",
    "unit": "",
    "sentence": "28 rows: 26 match the source, 1 differ, 1 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 28 rows: 26 match the source, 1 differ, 1 cannot be verified. 14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
+   "block": "Checked on 2026-12-11 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 28 rows: 26 match the source, 1 differ, 1 cannot be verified. 14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
    "reason": "a publisher name in the block"
   },
   {
@@ -10580,7 +10580,7 @@
    "number": "1",
    "unit": "",
    "sentence": "28 rows: 26 match the source, 1 differ, 1 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 28 rows: 26 match the source, 1 differ, 1 cannot be verified. 14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
+   "block": "Checked on 2026-12-11 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 28 rows: 26 match the source, 1 differ, 1 cannot be verified. 14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
    "reason": "a publisher name in the block"
   },
   {
@@ -10588,7 +10588,7 @@
    "number": "1",
    "unit": "",
    "sentence": "28 rows: 26 match the source, 1 differ, 1 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 28 rows: 26 match the source, 1 differ, 1 cannot be verified. 14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
+   "block": "Checked on 2026-12-11 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 28 rows: 26 match the source, 1 differ, 1 cannot be verified. 14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
    "reason": "a publisher name in the block"
   },
   {
@@ -10596,7 +10596,7 @@
    "number": "14",
    "unit": "",
    "sentence": "14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.",
-   "block": "Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 28 rows: 26 match the source, 1 differ, 1 cannot be verified. 14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
+   "block": "Checked on 2026-12-11 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 28 rows: 26 match the source, 1 differ, 1 cannot be verified. 14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
    "reason": "a publisher name in the block"
   },
   {
@@ -10604,7 +10604,7 @@
    "number": "5",
    "unit": "",
    "sentence": "14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.",
-   "block": "Checked on 2026-12-09 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 28 rows: 26 match the source, 1 differ, 1 cannot be verified. 14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
+   "block": "Checked on 2026-12-11 against the DESNZ 2026 workbook, the GSMA Mobile Net Zero reports for 2025 and 2026, the IEA reports for 2025 and 2026 and the Equinix Data Summary, each held by the card named in its row. 28 rows: 26 match the source, 1 differ, 1 cannot be verified. 14 rows name a worksheet cell, 5 rows are read on a printed page (via: page, with the line that carries the value quoted); the ",
    "reason": "a publisher name in the block"
   },
   {
@@ -10892,7 +10892,7 @@
    "number": "0",
    "unit": "",
    "sentence": "11 rows: 11 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the file held by card desnz-2026, desnz-2026-methodology, SHA-256 b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205. 11 rows: 11 match the source, 0 differ, 0 cannot be verified. 8 rows name a worksheet cell, 1 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or ",
+   "block": "Checked on 2026-12-10 against the file held by card desnz-2026, desnz-2026-methodology, SHA-256 b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205. 11 rows: 11 match the source, 0 differ, 0 cannot be verified. 8 rows name a worksheet cell, 1 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or ",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -10900,7 +10900,7 @@
    "number": "0",
    "unit": "",
    "sentence": "11 rows: 11 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the file held by card desnz-2026, desnz-2026-methodology, SHA-256 b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205. 11 rows: 11 match the source, 0 differ, 0 cannot be verified. 8 rows name a worksheet cell, 1 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or ",
+   "block": "Checked on 2026-12-10 against the file held by card desnz-2026, desnz-2026-methodology, SHA-256 b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205. 11 rows: 11 match the source, 0 differ, 0 cannot be verified. 8 rows name a worksheet cell, 1 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or ",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -10908,7 +10908,7 @@
    "number": "8",
    "unit": "",
    "sentence": "8 rows name a worksheet cell, 1 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.",
-   "block": "Checked on 2026-12-09 against the file held by card desnz-2026, desnz-2026-methodology, SHA-256 b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205. 11 rows: 11 match the source, 0 differ, 0 cannot be verified. 8 rows name a worksheet cell, 1 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or ",
+   "block": "Checked on 2026-12-10 against the file held by card desnz-2026, desnz-2026-methodology, SHA-256 b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205. 11 rows: 11 match the source, 0 differ, 0 cannot be verified. 8 rows name a worksheet cell, 1 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or ",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -10916,7 +10916,7 @@
    "number": "1",
    "unit": "",
    "sentence": "8 rows name a worksheet cell, 1 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or an input the chapter marks illustrative.",
-   "block": "Checked on 2026-12-09 against the file held by card desnz-2026, desnz-2026-methodology, SHA-256 b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205. 11 rows: 11 match the source, 0 differ, 0 cannot be verified. 8 rows name a worksheet cell, 1 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or ",
+   "block": "Checked on 2026-12-10 against the file held by card desnz-2026, desnz-2026-methodology, SHA-256 b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205. 11 rows: 11 match the source, 0 differ, 0 cannot be verified. 8 rows name a worksheet cell, 1 rows are read on a printed page (via: page, with the line that carries the value quoted); the rest are arithmetic on the factors above them, or ",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -13295,7 +13295,7 @@
    "number": "0",
    "unit": "",
    "sentence": "2 rows: 0 match the source, 0 differ, 2 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the citations that carry the two figures, both held by the cards named in their rows. 2 rows: 0 match the source, 0 differ, 2 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-10 against the citations that carry the two figures, both held by the cards named in their rows. 2 rows: 0 match the source, 0 differ, 2 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "shape": "build summary"
   },
   {
@@ -13303,7 +13303,7 @@
    "number": "0",
    "unit": "",
    "sentence": "2 rows: 0 match the source, 0 differ, 2 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the citations that carry the two figures, both held by the cards named in their rows. 2 rows: 0 match the source, 0 differ, 2 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-10 against the citations that carry the two figures, both held by the cards named in their rows. 2 rows: 0 match the source, 0 differ, 2 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "shape": "build summary"
   },
   {
@@ -13311,7 +13311,7 @@
    "number": "1",
    "unit": "",
    "sentence": "1 rows: 1 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the arithmetic of the worked example, and against the Cordella article for the one smartphone figure, read in the archived publisher copy of 2021-07-17. 1 rows: 1 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card d",
+   "block": "Checked on 2026-12-11 against the arithmetic of the worked example, and against the Cordella article for the one smartphone figure, read in the archived publisher copy of 2021-07-17. 1 rows: 1 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card d",
    "shape": "build summary"
   },
   {
@@ -13319,7 +13319,7 @@
    "number": "1",
    "unit": "",
    "sentence": "1 rows: 1 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the arithmetic of the worked example, and against the Cordella article for the one smartphone figure, read in the archived publisher copy of 2021-07-17. 1 rows: 1 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card d",
+   "block": "Checked on 2026-12-11 against the arithmetic of the worked example, and against the Cordella article for the one smartphone figure, read in the archived publisher copy of 2021-07-17. 1 rows: 1 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card d",
    "shape": "build summary"
   },
   {
@@ -13327,7 +13327,7 @@
    "number": "0",
    "unit": "",
    "sentence": "1 rows: 1 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the arithmetic of the worked example, and against the Cordella article for the one smartphone figure, read in the archived publisher copy of 2021-07-17. 1 rows: 1 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card d",
+   "block": "Checked on 2026-12-11 against the arithmetic of the worked example, and against the Cordella article for the one smartphone figure, read in the archived publisher copy of 2021-07-17. 1 rows: 1 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card d",
    "shape": "build summary"
   },
   {
@@ -13335,7 +13335,7 @@
    "number": "0",
    "unit": "",
    "sentence": "1 rows: 1 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the arithmetic of the worked example, and against the Cordella article for the one smartphone figure, read in the archived publisher copy of 2021-07-17. 1 rows: 1 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card d",
+   "block": "Checked on 2026-12-11 against the arithmetic of the worked example, and against the Cordella article for the one smartphone figure, read in the archived publisher copy of 2021-07-17. 1 rows: 1 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card d",
    "shape": "build summary"
   },
   {
@@ -13831,7 +13831,7 @@
    "number": "0",
    "unit": "",
    "sentence": "0 rows: 0 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the arithmetic of the worked example, which the chapter labels illustrative. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-11 against the arithmetic of the worked example, which the chapter labels illustrative. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "shape": "build summary"
   },
   {
@@ -13839,7 +13839,7 @@
    "number": "0",
    "unit": "",
    "sentence": "0 rows: 0 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the arithmetic of the worked example, which the chapter labels illustrative. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-11 against the arithmetic of the worked example, which the chapter labels illustrative. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "shape": "build summary"
   },
   {
@@ -13847,7 +13847,7 @@
    "number": "0",
    "unit": "",
    "sentence": "0 rows: 0 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the arithmetic of the worked example, which the chapter labels illustrative. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-11 against the arithmetic of the worked example, which the chapter labels illustrative. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "shape": "build summary"
   },
   {
@@ -13855,7 +13855,7 @@
    "number": "0",
    "unit": "",
    "sentence": "0 rows: 0 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the arithmetic of the worked example, which the chapter labels illustrative. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-11 against the arithmetic of the worked example, which the chapter labels illustrative. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "shape": "build summary"
   },
   {
@@ -13895,7 +13895,7 @@
    "number": "0",
    "unit": "",
    "sentence": "0 rows: 0 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the arithmetic of the worked example, which the chapter labels illustrative. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-11 against the arithmetic of the worked example, which the chapter labels illustrative. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "shape": "build summary"
   },
   {
@@ -13903,7 +13903,7 @@
    "number": "0",
    "unit": "",
    "sentence": "0 rows: 0 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the arithmetic of the worked example, which the chapter labels illustrative. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-11 against the arithmetic of the worked example, which the chapter labels illustrative. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "shape": "build summary"
   },
   {
@@ -13911,7 +13911,7 @@
    "number": "0",
    "unit": "",
    "sentence": "0 rows: 0 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the arithmetic of the worked example, which the chapter labels illustrative. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-11 against the arithmetic of the worked example, which the chapter labels illustrative. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "shape": "build summary"
   },
   {
@@ -13919,7 +13919,7 @@
    "number": "0",
    "unit": "",
    "sentence": "0 rows: 0 match the source, 0 differ, 0 cannot be verified.",
-   "block": "Checked on 2026-12-09 against the arithmetic of the worked example, which the chapter labels illustrative. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
+   "block": "Checked on 2026-12-11 against the arithmetic of the worked example, which the chapter labels illustrative. 0 rows: 0 match the source, 0 differ, 0 cannot be verified. Every row quotes the printed line it rests on; the tool checks that line against the page text recorded for it, and the page text against the hash the card declares.",
    "shape": "build summary"
   },
   {
