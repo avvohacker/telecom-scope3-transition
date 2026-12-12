@@ -123,6 +123,10 @@ Scope 2 market-based 3,308,746 and Scope 3 7,831,938 MTCO2e.
 operational control, and says "all 15 GHG Protocol categories accounted for"
 where page 9 prints ten rows covering eleven category numbers and leaves out 8,
 10, 12 and 14.
+- **Correction, 2026-12-12:** the card claimed a financial-control boundary and
+all 15 categories; page 2 gives operational control and page 9 prints ten rows
+covering eleven categories, with 8, 10, 12 and 14 omitted; the card now states
+that.
 
 ### `cisco-8011-lca-2023`
 
@@ -221,13 +225,14 @@ pages named.
 
 Count: 8 `confirmed`, 1 `contradicted`, 1 `not checkable`.
 
-## Contradicted, for the owner to decide
+## Contradicted, and corrected
 
-- **`att-ghg-2025`.** The card says the boundary is "financial-control"; page 2
-of the document says "operational control". The card says "all 15 GHG Protocol
+- **`att-ghg-2025`.** The card said the boundary is "financial-control"; page 2
+of the document says "operational control". The card said "all 15 GHG Protocol
 categories accounted for"; page 9 prints ten rows covering eleven category
 numbers (1, 2, 3, 4 with 9, 5, 6, 7, 11, 13, 15) and leaves out 8, 10, 12 and
-14. The card is not edited.
+14. Both statements were corrected in the card on 2026-12-12, and no published
+text repeated either one.
 
 ## What these checks change in the register
 

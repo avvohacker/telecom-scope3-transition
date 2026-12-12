@@ -36,11 +36,11 @@ AT&T publishes two documents carrying GHG data for the 2023-2025 period: the 202
 
 ## What it contains that the corpus needs
 
-- Boundary and accounting standards on pp. 2-3: financial-control boundary, reporting year calendar year, GHG Protocol Corporate Standard and Scope 3 Standard.
+- Boundary and accounting standards on pp. 2-3: operational-control boundary, reporting year calendar year, GHG Protocol Corporate Standard and Scope 3 Standard.
 - Recalculation policy on p. 7: policy for restating prior years' data.
-- 2025 Scope 3 categories on p. 9: all 15 GHG Protocol categories accounted for, with category-level details.
+- 2025 Scope 3 categories on p. 9: ten rows covering eleven of the 15 GHG Protocol categories — 1, 2, 3, 4 (with 9), 5, 6, 7, 11, 13 and 15; categories 8, 10, 12 and 14 are not printed.
 - Recalculated 2023 and 2024 values with the new policy.
-- Perimeter: corporate-control boundary; reporting boundaries aligned with financial statements.
+- Perimeter: operational-control boundary; owned and leased assets in the real estate portfolio and the mobile fleet are inside the inventory.
 
 ## Links
 
