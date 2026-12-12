@@ -1,0 +1,85 @@
+{
+  "note": "One entry per card a person read against its held file. This file is a record, not a computation: tools/build_card_check_queue.py merges it with the derived queue and writes docs/reports/card-check-queue.md.",
+  "checks": [
+    {
+      "key": "ihs-towers-sustainability-report-2025",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 4, p. 31, p. 53",
+      "checked_on": "2026-12-12",
+      "reason": "37,590 towers (p. 4); total energy 3,833,903 MWh, diesel at towers 3,426,268, electricity at towers 315,741, Scope 1 873,270, Scope 2 101,554 location-based and 101,536 market-based, total 974,824 and intensity 0.7738 kgCO2e/kWh (p. 31 and the data table on p. 53); 8,735 sites with solar (p. 30)."
+    },
+    {
+      "key": "american-tower-sustainability-report-2025",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 2, p. 3, p. 7, p. 8",
+      "checked_on": "2026-12-12",
+      "reason": "About 150,000 sites, 42,000+ in the United States and Canada, 107,000+ in international markets, 20+ countries and 30 data-centre facilities (p. 3); the 30% intensity target and the 25% renewable target (pp. 2 and 7); a 15% intensity reduction since 2020, about 133 GWh of on-site clean energy, about 147 MW across nearly 19,000 sites and about 25,500 sites with batteries (p. 8)."
+    },
+    {
+      "key": "cellnex-integrated-annual-report-2025",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 13, p. 100, p. 101, p. 102",
+      "checked_on": "2026-12-12",
+      "reason": "113,801 sites with 112,105 in 2024 (p. 13); total energy 1,421,442 MWh with 1,408,946 renewable (p. 100); Scope 1 5,137, Scope 2 288,926 location-based and 28 market-based, Scope 3 603,073 and restated 2024 Scope 3 803,745 (p. 101); intensity by site 5 in 2025, 7 in 2024 and 21 in 2020, France 12 and Switzerland, Denmark and Sweden 1 (p. 102). The site count is printed on p. 13 and p. 67, not on p. 101 as the card says."
+    },
+    {
+      "key": "ckh-ghg",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 1, p. 2",
+      "checked_on": "2026-12-12",
+      "reason": "Page 1 states the operational control approach and the seven-market organisational boundary; page 2 sets out the TowerCo treatment for passive equipment owned by another company."
+    },
+    {
+      "key": "csrd-2026-470",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 6, p. 8",
+      "checked_on": "2026-12-12",
+      "reason": "Page 8 sets the changes for financial years starting on or after 1 January 2027; page 6 mentions the double materiality assessment in the sector guidance."
+    },
+    {
+      "key": "esrs-2026-1563",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 3, p. 55, p. 56",
+      "checked_on": "2026-12-12",
+      "reason": "Page 3 says the Regulation enters into force on 10 November 2026 and applies to financial years beginning on or after 1 January 2027; ESRS E1-6 is on p. 55 and ESRS E1-8 on p. 56."
+    },
+    {
+      "key": "eu-dc-2024",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 1, p. 5, p. 7",
+      "checked_on": "2026-12-12",
+      "reason": "The title on page 1 reads \"on the first phase of the establishment of a common Union rating scheme for data centres\"; Article 4 sets the sustainability indicators (p. 5) and the reporting duties follow on p. 7."
+    },
+    {
+      "key": "ghgp-corp-2004",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 10, p. 19, p. 20",
+      "checked_on": "2026-12-12",
+      "reason": "The principles, including relevance and completeness, are on p. 10; p. 19 says companies choose between the operational control and the financial control criteria, and p. 20 defines both."
+    },
+    {
+      "key": "ghgp-faq",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 1",
+      "checked_on": "2026-12-12",
+      "reason": "Page 1 opens the June 2022 Scope 3 FAQ with its question list on scope 3 accounting, goals, categories and methods."
+    },
+    {
+      "key": "ghgp-ict-sector-guidance-2017",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 3, p. 10, p. 11, p. 20",
+      "checked_on": "2026-12-12",
+      "reason": "Page 3 lists the chapters, including Telecommunications Network Services, Desktop Managed Services and Cloud and Data Center Services; the TNS chapter's aim is on p. 10; Appendix A on transport substitution is on p. 11; allocation is section 1.8.4 on p. 20."
+    }
+  ]
+}

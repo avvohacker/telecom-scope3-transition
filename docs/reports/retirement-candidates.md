@@ -203,13 +203,16 @@ pages named.
 
 - **Checked:** the product carbon footprint totals for the minimum and maximum
 configuration.
-- **Page:** none: the file could not be read.
-- **Found:** nothing. The file held under this name in the repository is a
-512-byte "Access Denied" page from the CDN, not the 154,108-byte report the card
-declares.
-- **Verdict:** `not checkable`.
-- **Reason:** the report is not in the repository, so the card's 2,877 ± 2,106
-and 3,641 ± 2,995 kg CO2e cannot be read against it.
+- **Page:** 1 (minimum configuration), 2 (maximum configuration).
+- **Found:** "Modeled Minimum Configuration Mean Product Lifecycle Emissions =
+2,877 +/- 2,106 kg CO2e" (p. 1), with 20.0% manufacturing and 71.2% use;
+"Modeled Maximum Configuration Mean Product Lifecycle Emissions = 3,641+/-
+2,995 kg CO2e" (p. 2), with 16.0% manufacturing and 77.1% use.
+- **Verdict:** `confirmed`.
+- **Reason:** the figures and the phase shares are printed on the pages named.
+The file is held in the repository as `.verify/l7/mds9148v.pdf` (154,108 bytes,
+SHA-256 equal to the card's), so the earlier reading that said the report was
+not held, and that looked only for a file named after the card, was wrong.
 
 ### `cisco-n9324c-se1u-lca-2025`
 
@@ -273,5 +276,5 @@ which is not in scope.
 |---|---|---|
 | `retire` | 1 | `belkhir-elmeligi-ict-footprint-2018` |
 | `keep-as-unverified` | 10 | `adem-arcep`, `american-tower-sustainability-report-2025`, `att-2025`, `bieser-2024`, `ckh-ghg`, `connect-europe-2026`, `cordella-2021`, `csrd-2022-2464`, `csrd-2026-470`, `oecd-networks` |
-| `verify-first`, run on 2026-12-12 | 10 | 8 `confirmed` (`american-tower-energy-ghg-data-supplement-2025` and 7 of the 8 `cisco-*` cards), 1 `contradicted` (`att-ghg-2025`), 1 `not checkable` (`cisco-mds-9148v-pcf-2025`) |
+| `verify-first`, run on 2026-12-12 | 10 | 9 `confirmed` (`american-tower-energy-ghg-data-supplement-2025` and all 8 `cisco-*` cards), 1 `contradicted` (`att-ghg-2025`), 0 `not checkable` |
 | `unknown` | 0 | none: every row is settled by a key, a citation, the bibliography or the held file |
