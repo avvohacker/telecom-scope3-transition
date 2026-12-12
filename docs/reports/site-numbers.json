@@ -2,10 +2,10 @@
  "schema": 2,
  "counts": {
   "pages": 35,
-  "numbers": 1751,
-  "excluded": 4385,
+  "numbers": 1748,
+  "excluded": 4391,
   "register": 762,
-  "text": 822,
+  "text": 819,
   "declared_structural": 0,
   "shapes": 167,
   "orphans": 0
@@ -11499,64 +11499,40 @@
    "page": "sources.html",
    "number": "35",
    "unit": "",
-   "sentence": "Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request), plus one card checked alone on 2026-12-12: 139 of 139 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request), plus one card checked alone on 2026-12-12: 139 of 139 cards reached a verdict. 18 cards did not answer ok; each row below names the verdict of that run and the reason. A publisher block is not a corpus error: the address is official, and the file, where the card declares one, was read and hashed in a browse",
-   "reason": "a page, section or table locator in the block"
-  },
-  {
-   "page": "sources.html",
-   "number": "15",
-   "unit": "",
-   "sentence": "Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request), plus one card checked alone on 2026-12-12: 139 of 139 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request), plus one card checked alone on 2026-12-12: 139 of 139 cards reached a verdict. 18 cards did not answer ok; each row below names the verdict of that run and the reason. A publisher block is not a corpus error: the address is official, and the file, where the card declares one, was read and hashed in a browse",
-   "reason": "a page, section or table locator in the block"
-  },
-  {
-   "page": "sources.html",
-   "number": "139",
-   "unit": "",
-   "sentence": "Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request), plus one card checked alone on 2026-12-12: 139 of 139 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request), plus one card checked alone on 2026-12-12: 139 of 139 cards reached a verdict. 18 cards did not answer ok; each row below names the verdict of that run and the reason. A publisher block is not a corpus error: the address is official, and the file, where the card declares one, was read and hashed in a browse",
-   "reason": "a page, section or table locator in the block"
-  },
-  {
-   "page": "sources.html",
-   "number": "139",
-   "unit": "",
-   "sentence": "Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request), plus one card checked alone on 2026-12-12: 139 of 139 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request), plus one card checked alone on 2026-12-12: 139 of 139 cards reached a verdict. 18 cards did not answer ok; each row below names the verdict of that run and the reason. A publisher block is not a corpus error: the address is official, and the file, where the card declares one, was read and hashed in a browse",
-   "reason": "a page, section or table locator in the block"
-  },
-  {
-   "page": "sources.html",
-   "number": "18",
-   "unit": "",
-   "sentence": "18 cards did not answer ok; each row below names the verdict of that run and the reason.",
-   "block": "Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request), plus one card checked alone on 2026-12-12: 139 of 139 cards reached a verdict. 18 cards did not answer ok; each row below names the verdict of that run and the reason. A publisher block is not a corpus error: the address is official, and the file, where the card declares one, was read and hashed in a browse",
-   "reason": "a page, section or table locator in the block"
-  },
-  {
-   "page": "sources.html",
-   "number": "190,570",
-   "unit": "",
-   "sentence": "freitag-ict-climate-critique-2021 www.ebi.ac.uk unreachable (no-answer) 2026-12-10 Slow address: the Europe PMC XML (190,570 bytes) answers, but often past the 15-second wait; at 30 seconds the hash matches.",
-   "block": "freitag-ict-climate-critique-2021 www.ebi.ac.uk unreachable (no-answer) 2026-12-10 Slow address: the Europe PMC XML (190,570 bytes) answers, but often past the 15-second wait; at 30 seconds the hash matches.",
+   "sentence": "Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request), plus three cards checked alone on 2026-12-12: 139 of 139 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request), plus three cards checked alone on 2026-12-12: 139 of 139 cards reached a verdict. 17 cards did not answer ok; each row below names the verdict of that run and the reason. One card that was on this list, freitag-ict-climate-critique-2021, answered ok on 2026-12-12 (the 2026-12-10 answer was no-answer: a slow",
    "reason": "a source-card or workbook key in the block"
   },
   {
    "page": "sources.html",
    "number": "15",
    "unit": "",
-   "sentence": "freitag-ict-climate-critique-2021 www.ebi.ac.uk unreachable (no-answer) 2026-12-10 Slow address: the Europe PMC XML (190,570 bytes) answers, but often past the 15-second wait; at 30 seconds the hash matches.",
-   "block": "freitag-ict-climate-critique-2021 www.ebi.ac.uk unreachable (no-answer) 2026-12-10 Slow address: the Europe PMC XML (190,570 bytes) answers, but often past the 15-second wait; at 30 seconds the hash matches.",
+   "sentence": "Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request), plus three cards checked alone on 2026-12-12: 139 of 139 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request), plus three cards checked alone on 2026-12-12: 139 of 139 cards reached a verdict. 17 cards did not answer ok; each row below names the verdict of that run and the reason. One card that was on this list, freitag-ict-climate-critique-2021, answered ok on 2026-12-12 (the 2026-12-10 answer was no-answer: a slow",
    "reason": "a source-card or workbook key in the block"
   },
   {
    "page": "sources.html",
-   "number": "30",
+   "number": "139",
    "unit": "",
-   "sentence": "freitag-ict-climate-critique-2021 www.ebi.ac.uk unreachable (no-answer) 2026-12-10 Slow address: the Europe PMC XML (190,570 bytes) answers, but often past the 15-second wait; at 30 seconds the hash matches.",
-   "block": "freitag-ict-climate-critique-2021 www.ebi.ac.uk unreachable (no-answer) 2026-12-10 Slow address: the Europe PMC XML (190,570 bytes) answers, but often past the 15-second wait; at 30 seconds the hash matches.",
+   "sentence": "Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request), plus three cards checked alone on 2026-12-12: 139 of 139 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request), plus three cards checked alone on 2026-12-12: 139 of 139 cards reached a verdict. 17 cards did not answer ok; each row below names the verdict of that run and the reason. One card that was on this list, freitag-ict-climate-critique-2021, answered ok on 2026-12-12 (the 2026-12-10 answer was no-answer: a slow",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "sources.html",
+   "number": "139",
+   "unit": "",
+   "sentence": "Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request), plus three cards checked alone on 2026-12-12: 139 of 139 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request), plus three cards checked alone on 2026-12-12: 139 of 139 cards reached a verdict. 17 cards did not answer ok; each row below names the verdict of that run and the reason. One card that was on this list, freitag-ict-climate-critique-2021, answered ok on 2026-12-12 (the 2026-12-10 answer was no-answer: a slow",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "sources.html",
+   "number": "17",
+   "unit": "",
+   "sentence": "17 cards did not answer ok; each row below names the verdict of that run and the reason.",
+   "block": "Last automated check: 2026-12-10 (four blocks of 35 cards, 15 seconds of wait per request), plus three cards checked alone on 2026-12-12: 139 of 139 cards reached a verdict. 17 cards did not answer ok; each row below names the verdict of that run and the reason. One card that was on this list, freitag-ict-climate-critique-2021, answered ok on 2026-12-12 (the 2026-12-10 answer was no-answer: a slow",
    "reason": "a source-card or workbook key in the block"
   },
   {

@@ -27,8 +27,8 @@ class NamedUnreachableOnPageTest(unittest.TestCase):
         self.assertIn('id="sources-unreachable-table"', page)
         keys = re.findall(r"<code>([a-z0-9-]+)</code></td><td><a href=", page)
         unreachable_rows = [k for k in keys if k not in ("ok",)]
-        self.assertEqual(len(unreachable_rows), 18,
-                         f"expected 18 named rows, found {len(unreachable_rows)}: {unreachable_rows}")
+        self.assertEqual(len(unreachable_rows), 17,
+                         f"expected 17 named rows, found {len(unreachable_rows)}: {unreachable_rows}")
         for key in unreachable_rows:
             self.assertIn(f"<code>{key}</code>", page)
         # reasons are stated, not implied
@@ -42,7 +42,7 @@ class NamedUnreachableOnPageTest(unittest.TestCase):
     def test_no_card_is_named_without_a_reason(self):
         page = read("docs/sources.html")
         rows = re.findall(r"<tr><td><code>[a-z0-9-]+</code></td>.*?</tr>", page)
-        self.assertEqual(len(rows), 18)
+        self.assertEqual(len(rows), 17)
         for row in rows:
             self.assertIn("(", row, "each named row carries its reason in brackets")
 

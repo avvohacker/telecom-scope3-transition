@@ -1,6 +1,6 @@
 # Source address check — 2026-12-12
 
-Checked: 139 of 139 register cards; not checked: 0. The rows date from the 2026-12-10 run, except `sbti-cnz-v2-clar-2026`, which was checked alone on 2026-12-12 with the same fetcher. Wait per request: 15 seconds.
+Checked: 139 of 139 register cards; not checked: 0. The rows date from the 2026-12-10 run, except `sbti-cnz-v2-clar-2026`, `desnz-2026-methodology` and `freitag-ict-climate-critique-2021`, which were re-checked alone on 2026-12-12 with the same fetcher. On 2026-12-12 `desnz-2026-methodology` first read `mismatch`: its `file_url` was the publication page, which links two PDF reports, and the fetcher took the major-changes report instead of the methodology report; the methodology report is unchanged (two fetches, 89 seconds apart, identical to the held copy) and the row is `ok` again. `freitag-ict-climate-critique-2021` read `unreachable` on 2026-12-10 and `ok` on 2026-12-12. Wait per request: 15 seconds.
 
 | Key | Address | Verdict | Reason |
 |---|---|---|---|
@@ -53,7 +53,7 @@ Checked: 139 of 139 register cards; not checked: 0. The rows date from the 2026-
 | esrs-2026-1563 | https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32026R1563 | ok-external | ok |
 | esrs-vc-2026-1560 | https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32026R1560 | ok-external | ok |
 | eu-dc-2024 | https://publications.europa.eu/resource/celex/32024R1364 | ok | ok |
-| freitag-ict-climate-critique-2021 | https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8441580/fullTextXML | unreachable | no-answer |
+| freitag-ict-climate-critique-2021 | https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8441580/fullTextXML | ok | ok |
 | ghgp-corp-2004 | https://ghgprotocol.org/sites/default/files/standards/ghg-protocol-revised.pdf | ok | ok |
 | ghgp-cs-p1-2025 | https://ghgprotocol.org/sites/default/files/2025-12/CS-Phase1-ProgressUpdate.pdf | ok | ok |
 | ghgp-faq | https://ghgprotocol.org/sites/default/files/2022-12/Scope%203%20Detailed%20FAQ.pdf | ok | ok |

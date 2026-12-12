@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-12",
-  "source": "verify_sources.py --output-state: the 2026-12-09 register snapshot, plus one card (sbti-cnz-v2-clar-2026) checked alone on 2026-12-12 with the same fetcher",
+  "source": "verify_sources.py --output-state: the 2026-12-09 register snapshot, plus sbti-cnz-v2-clar-2026, desnz-2026-methodology and freitag-ict-climate-critique-2021 checked alone on 2026-12-12",
   "cards": [
     {
       "key": "adem-arcep",
@@ -501,6 +501,20 @@
       "pages_missing": false
     },
     {
+      "key": "desnz-2026-methodology",
+      "title": "DESNZ Greenhouse Gas Reporting: Conversion Factors 2026, Methodology Paper",
+      "url": "https://assets.publishing.service.gov.uk/media/6a2940543b15d05a7ce3202e/2026-GHG-conversion-factors-methodology-report.pdf",
+      "declared_sha": "e15e575e3d54c75a723e32b7aebcbd4e294abe39267d585d6daa231fc5cbd7d7",
+      "declared_bytes": 1761487,
+      "declared_pages": 152,
+      "computed_sha": "e15e575e3d54c75a723e32b7aebcbd4e294abe39267d585d6daa231fc5cbd7d7",
+      "computed_bytes": 1761487,
+      "computed_pages": 152,
+      "verdict": "ok",
+      "pages_missing": false,
+      "date": "2026-12-12"
+    },
+    {
       "key": "dt-ar-2024",
       "title": "Deutsche Telekom Annual Report 2024: The 2024 financial year",
       "url": "https://report.telekom.com/annual-report-2024/_assets/downloads/entire-dtag-ar24.pdf",
@@ -675,7 +689,7 @@
       "computed_pages": null,
       "verdict": "ok",
       "pages_missing": true,
-      "date": "2026-12-09"
+      "date": "2026-12-12"
     },
     {
       "key": "ghgp-corp-2004",

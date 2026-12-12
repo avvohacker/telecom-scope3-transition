@@ -56,11 +56,11 @@ Legenda colonna 'evidence' (su cosa poggia il verdetto):
 | card state | incomplete | 3 |
 | card state | metadata-only | 13 |
 | card state | no-url | 0 |
-| verdict     | ok | 95 |
+| verdict     | ok | 96 |
 | verdict     | ok-external | 19 |
 | verdict     | ok-page | 4 |
 | verdict     | mismatch | 1 |
-| verdict     | unreachable | 17 |
+| verdict     | unreachable | 16 |
 | verdict     | wrong-endpoint | 0 |
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
@@ -69,9 +69,9 @@ Legenda colonna 'evidence' (su cosa poggia il verdetto):
 | evidence    | hash+bytes | 19 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
-| evidence    | archive only | 65 |
+| evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 21 |
+| evidence    | none | 20 |
 | **Total** | **139** |
 
 ## Downloads recorded outside the automated fetcher (19)
@@ -153,7 +153,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | esrs-2026-1563 | complete | ok-external | hash+bytes | eu/esrs-2026-1563.md |
 | esrs-vc-2026-1560 | complete | ok-external | hash+bytes | esrs/esrs-vc-2026-1560.md |
 | eu-dc-2024 | complete | ok | archive only | eu/eu-dc-2024.md |
-| freitag-ict-climate-critique-2021 | incomplete | unreachable | none | freitag/freitag-ict-climate-critique-2021.md |
+| freitag-ict-climate-critique-2021 | incomplete | ok | archive only | freitag/freitag-ict-climate-critique-2021.md |
 | ghgp-corp-2004 | complete | ok | archive only | ghgp/ghgp-corp-2004.md |
 | ghgp-cs-p1-2025 | complete | ok | archive only | ghgp/ghgp-cs-p1-2025.md |
 | ghgp-faq | complete | ok | archive only | ghgp/ghgp-faq.md |

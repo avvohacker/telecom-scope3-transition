@@ -15,12 +15,12 @@ Structural numbers are excluded from every list: years, page and section locator
 | List | Numbers |
 |---|---:|
 | in the register | 762 |
-| declared text | 822 |
+| declared text | 819 |
 | declared structural | 0 |
 | excluded by shape | 167 |
 | orphans | 0 |
-| structural, excluded | 4385 |
-| number tokens read | 1751 |
+| structural, excluded | 4391 |
+| number tokens read | 1748 |
 
 Pages read: 35.
 
@@ -289,6 +289,6 @@ None.
 | `numbers-verification.html` | 88 | 41 | 0 | 0 |
 | `numbers.html` | 41 | 28 | 1 | 0 |
 | `rows.html` | 120 | 26 | 2 | 0 |
-| `sources.html` | 1 | 33 | 0 | 0 |
+| `sources.html` | 1 | 30 | 0 | 0 |
 | `substitutions.html` | 18 | 5 | 2 | 0 |
 | `verification.html` | 44 | 134 | 3 | 0 |
