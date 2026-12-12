@@ -5,7 +5,7 @@ level: applied
 scope3_categories: [1, 2, 3, 11]
 telecom_segments: [mobile network operator, fixed network operator, data centre operator, equipment vendor]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GHGP-S3, GHGP-ICT, ITU-SUP57, IEA-ENERGY-AI, IEA-KEY-AI-2026, EU-DC-2024, ISO-IEC-30134-2, ESRS-2026-1563]
+key_sources: [GHGP-S3, GHGP-ICT, ITU-SUP57, IEA-ENERGY-AI, IEA-KEY-AI-2026, EU-DC-2024, ISO-IEC-30134-2, ESRS-2026-1563, GHGP-S2, GHGP-S3-GUIDE]
 last_reviewed: 2026-12-04
 status: v0.6
 part: deep-dives

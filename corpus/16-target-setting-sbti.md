@@ -5,7 +5,7 @@ level: applied
 scope3_categories: [1, 2, 3, 11, 15]
 telecom_segments: [mobile network operator, fixed network operator, equipment vendor, device OEM]
 methods: [absolute contraction approach, sector pathway, supplier engagement]
-key_sources: [SBTI-CNZS, SBTI-CNZS-V2, SBTI-ICT, ITU-L1470, GSMA-MNZ-2026]
+key_sources: [SBTI-CNZS, SBTI-CNZS-V2, SBTI-ICT, ITU-L1470, GSMA-MNZ-2026, SBTI-CNZ-V2-CLAR-2026]
 last_reviewed: 2026-12-03
 status: v0.6
 part: targets-plans

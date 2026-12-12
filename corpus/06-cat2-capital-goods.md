@@ -5,7 +5,7 @@ level: applied
 scope3_categories: [2]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GHGP-S3, ITU-SUP57, GSMA-MNZ-2026, WORLD-BANK-GREENTEL]
+key_sources: [GHGP-S3, ITU-SUP57, GSMA-MNZ-2026, WORLD-BANK-GREENTEL, ITU-SUP64]
 last_reviewed: 2026-12-05
 status: v0.6
 part: categories

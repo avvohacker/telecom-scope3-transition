@@ -5,7 +5,7 @@ level: foundational
 scope3_categories: [1, 2, 3, 8, 13, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: []
-key_sources: [GHGP-CORP, GHGP-S2, GHGP-S3, GHGP-CS-P1-2025, GHGP-ISO-2026, GHGP-S3-ISO-2026, ITU-L1450, ITU-SUP57, ITU-SUP64, NGMN-ESR, CKH-GHG]
+key_sources: [GHGP-CORP, GHGP-S2, GHGP-S3, GHGP-CS-P1-2025, GHGP-ISO-2026, GHGP-S3-ISO-2026, ITU-L1450, ITU-SUP57, ITU-SUP64, NGMN-ESR, CKH-GHG, SBTI-CNZS, GHGP-S3-P1-2026]
 last_reviewed: 2026-12-11
 status: v0.6
 part: foundations

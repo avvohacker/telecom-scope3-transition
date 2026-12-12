@@ -18,7 +18,7 @@ level: foundational
 scope3_categories: [1, 2, 3, 8, 11, 13, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor, device OEM, MVNO]
 methods: []
-key_sources: [GSMA-MNZ-2026, GSMA-MNZ-2025, ITU-SUP57, OECD-NETWORKS]
+key_sources: [GSMA-MNZ-2026, GSMA-MNZ-2025, ITU-SUP57, OECD-NETWORKS, CONNECT-EUROPE-2026, GHGP-FAQ, ADEME-ARCEP, GSMA-MNZ-2024]
 last_reviewed: 2026-12-03
 status: v0.6
 part: foundations
@@ -124,7 +124,7 @@ level: foundational
 scope3_categories: [1, 2, 3, 8, 13, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: []
-key_sources: [GHGP-CORP, GHGP-S2, GHGP-S3, GHGP-CS-P1-2025, GHGP-ISO-2026, GHGP-S3-ISO-2026, ITU-L1450, ITU-SUP57, ITU-SUP64, NGMN-ESR, CKH-GHG]
+key_sources: [GHGP-CORP, GHGP-S2, GHGP-S3, GHGP-CS-P1-2025, GHGP-ISO-2026, GHGP-S3-ISO-2026, ITU-L1450, ITU-SUP57, ITU-SUP64, NGMN-ESR, CKH-GHG, SBTI-CNZS, GHGP-S3-P1-2026]
 last_reviewed: 2026-12-11
 status: v0.6
 part: foundations
@@ -254,7 +254,7 @@ level: foundational
 scope3_categories: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
 telecom_segments: [mobile network operator, fixed network operator, equipment vendor, device OEM]
 methods: []
-key_sources: [GHGP-S3, GHGP-S3-P1-2026, GHGP-FAQ, ITU-SUP57, GSMA-MNZ-2026]
+key_sources: [GHGP-S3, GHGP-S3-P1-2026, GHGP-FAQ, ITU-SUP57, GSMA-MNZ-2026, GHGP-S2, PCAF]
 last_reviewed: 2026-12-05
 status: v0.6
 part: foundations
@@ -377,7 +377,7 @@ level: foundational
 scope3_categories: [1, 2, 3, 8, 11, 15]
 telecom_segments: [mobile network operator, fixed network operator, equipment vendor, device OEM]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GHGP-S3, GHGP-S3-P1-2026, GHGP-S3-GUIDE, GHGP-FAQ, ITU-SUP57]
+key_sources: [GHGP-S3, GHGP-S3-P1-2026, GHGP-S3-GUIDE, GHGP-FAQ, ITU-SUP57, GHGP-CS-P1-2025]
 last_reviewed: 2026-12-05
 status: v0.6
 part: foundations
@@ -798,7 +798,7 @@ level: applied
 scope3_categories: [2]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GHGP-S3, ITU-SUP57, GSMA-MNZ-2026, WORLD-BANK-GREENTEL]
+key_sources: [GHGP-S3, ITU-SUP57, GSMA-MNZ-2026, WORLD-BANK-GREENTEL, ITU-SUP64]
 last_reviewed: 2026-12-05
 status: v0.6
 part: categories
@@ -1176,7 +1176,7 @@ level: applied
 scope3_categories: [9, 10, 12, 13, 14]
 telecom_segments: [mobile network operator, fixed network operator, tower company, device OEM]
 methods: [activity-based, average-data, spend-based]
-key_sources: [GHGP-S3, ITU-SUP57, ITU-SUP64, GSMA-CIRC, ITU-L1037]
+key_sources: [GHGP-S3, ITU-SUP57, ITU-SUP64, GSMA-CIRC, ITU-L1037, NGMN-ESR]
 last_reviewed: 2026-12-03
 status: v0.6
 part: categories
@@ -1294,7 +1294,7 @@ level: applied
 scope3_categories: [11]
 telecom_segments: [mobile network operator, fixed network operator, device OEM, equipment vendor]
 methods: [average use profile, supplier data, customer data]
-key_sources: [GHGP-S3, GHGP-ICT, ITU-SUP57, ECO-RATING, JRC-2020, GSMA-MNZ-2026]
+key_sources: [GHGP-S3, GHGP-ICT, ITU-SUP57, ECO-RATING, JRC-2020, GSMA-MNZ-2026, CORDELLA-2021, UNCTAD-DER-2024]
 last_reviewed: 2026-12-03
 status: v0.6
 part: categories
@@ -1511,7 +1511,7 @@ level: applied
 scope3_categories: [2, 3, 11]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: [metering, benchmarking, energy intensity metrics]
-key_sources: [GSMA-MNZ-2026, GSMAI-EE, ERICSSON-RAN, NGMN-ESR, ITU-L1390]
+key_sources: [GSMA-MNZ-2026, GSMAI-EE, ERICSSON-RAN, NGMN-ESR, ITU-L1390, GHGP-S2]
 last_reviewed: 2026-12-03
 status: v0.6
 part: levers
@@ -1607,7 +1607,7 @@ level: applied
 scope3_categories: [1, 2, 3]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: [location-based, market-based, contractual instruments]
-key_sources: [GHGP-S2, GHGP-S3, GSMA-MNZ-2026, SBTI-CNZS-V2, ITU-SUP57]
+key_sources: [GHGP-S2, GHGP-S3, GSMA-MNZ-2026, SBTI-CNZS-V2, ITU-SUP57, GSMA-MNZ-2025, SBTI-CNZ-V2-CLAR-2026]
 last_reviewed: 2026-12-03
 status: v0.6
 part: levers
@@ -1722,7 +1722,7 @@ level: applied
 scope3_categories: [1, 2, 5, 12]
 telecom_segments: [mobile network operator, fixed network operator, device OEM, equipment vendor]
 methods: [activity-based, take-back metrics, lifetime extension]
-key_sources: [GSMA-CIRC, ITU-L1024, ITU-EWASTE-2025, WORLD-BANK-GREENTEL, ECO-RATING]
+key_sources: [GSMA-CIRC, ITU-L1024, ITU-EWASTE-2025, WORLD-BANK-GREENTEL, ECO-RATING, DT-CR-2025, ITU-L1037]
 last_reviewed: 2026-12-03
 status: v0.6
 part: levers
@@ -1845,7 +1845,7 @@ level: applied
 scope3_categories: [1, 2]
 telecom_segments: [mobile network operator, fixed network operator, equipment vendor]
 methods: [supplier-specific, product carbon footprint, engagement targets]
-key_sources: [GHGP-S3, GHGP-S3-GUIDE, SBTI-CNZS, ITU-SUP57, GSMA-MNZ-2026]
+key_sources: [GHGP-S3, GHGP-S3-GUIDE, SBTI-CNZS, ITU-SUP57, GSMA-MNZ-2026, SBTI-CNZS-V2]
 last_reviewed: 2026-12-03
 status: v0.6
 part: levers
@@ -1990,7 +1990,7 @@ level: applied
 scope3_categories: [1, 2, 3, 11, 15]
 telecom_segments: [mobile network operator, fixed network operator, equipment vendor, device OEM]
 methods: [absolute contraction approach, sector pathway, supplier engagement]
-key_sources: [SBTI-CNZS, SBTI-CNZS-V2, SBTI-ICT, ITU-L1470, GSMA-MNZ-2026]
+key_sources: [SBTI-CNZS, SBTI-CNZS-V2, SBTI-ICT, ITU-L1470, GSMA-MNZ-2026, SBTI-CNZ-V2-CLAR-2026]
 last_reviewed: 2026-12-03
 status: v0.6
 part: targets-plans
@@ -2586,7 +2586,7 @@ level: applied
 scope3_categories: [1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor]
 methods: [activity-based, supplier-specific, average-data, spend-based]
-key_sources: [GHGP-S3, GHGP-S2, DESNZ-2026, ITU-SUP57, PCAF]
+key_sources: [GHGP-S3, GHGP-S2, DESNZ-2026, ITU-SUP57, PCAF, AMERICAN-TOWER-2025, CELLNEX-2025, IHS-2025]
 last_reviewed: 2026-12-11
 status: v0.6
 part: practice
@@ -3231,7 +3231,7 @@ level: applied
 scope3_categories: [1, 2, 3, 11]
 telecom_segments: [mobile network operator, fixed network operator, data centre operator, equipment vendor]
 methods: [supplier-specific, average-data, spend-based, hybrid]
-key_sources: [GHGP-S3, GHGP-ICT, ITU-SUP57, IEA-ENERGY-AI, IEA-KEY-AI-2026, EU-DC-2024, ISO-IEC-30134-2, ESRS-2026-1563]
+key_sources: [GHGP-S3, GHGP-ICT, ITU-SUP57, IEA-ENERGY-AI, IEA-KEY-AI-2026, EU-DC-2024, ISO-IEC-30134-2, ESRS-2026-1563, GHGP-S2, GHGP-S3-GUIDE]
 last_reviewed: 2026-12-04
 status: v0.6
 part: deep-dives

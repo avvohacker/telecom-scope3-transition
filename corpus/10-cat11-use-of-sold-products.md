@@ -5,7 +5,7 @@ level: applied
 scope3_categories: [11]
 telecom_segments: [mobile network operator, fixed network operator, device OEM, equipment vendor]
 methods: [average use profile, supplier data, customer data]
-key_sources: [GHGP-S3, GHGP-ICT, ITU-SUP57, ECO-RATING, JRC-2020, GSMA-MNZ-2026]
+key_sources: [GHGP-S3, GHGP-ICT, ITU-SUP57, ECO-RATING, JRC-2020, GSMA-MNZ-2026, CORDELLA-2021, UNCTAD-DER-2024]
 last_reviewed: 2026-12-03
 status: v0.6
 part: categories

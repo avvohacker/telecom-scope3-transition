@@ -5,7 +5,7 @@ level: applied
 scope3_categories: [2, 3, 11]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: [metering, benchmarking, energy intensity metrics]
-key_sources: [GSMA-MNZ-2026, GSMAI-EE, ERICSSON-RAN, NGMN-ESR, ITU-L1390]
+key_sources: [GSMA-MNZ-2026, GSMAI-EE, ERICSSON-RAN, NGMN-ESR, ITU-L1390, GHGP-S2]
 last_reviewed: 2026-12-03
 status: v0.6
 part: levers

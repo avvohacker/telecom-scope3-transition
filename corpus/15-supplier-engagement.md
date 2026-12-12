@@ -5,7 +5,7 @@ level: applied
 scope3_categories: [1, 2]
 telecom_segments: [mobile network operator, fixed network operator, equipment vendor]
 methods: [supplier-specific, product carbon footprint, engagement targets]
-key_sources: [GHGP-S3, GHGP-S3-GUIDE, SBTI-CNZS, ITU-SUP57, GSMA-MNZ-2026]
+key_sources: [GHGP-S3, GHGP-S3-GUIDE, SBTI-CNZS, ITU-SUP57, GSMA-MNZ-2026, SBTI-CNZS-V2]
 last_reviewed: 2026-12-03
 status: v0.6
 part: levers

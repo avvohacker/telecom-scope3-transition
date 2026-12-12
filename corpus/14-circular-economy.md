@@ -5,7 +5,7 @@ level: applied
 scope3_categories: [1, 2, 5, 12]
 telecom_segments: [mobile network operator, fixed network operator, device OEM, equipment vendor]
 methods: [activity-based, take-back metrics, lifetime extension]
-key_sources: [GSMA-CIRC, ITU-L1024, ITU-EWASTE-2025, WORLD-BANK-GREENTEL, ECO-RATING]
+key_sources: [GSMA-CIRC, ITU-L1024, ITU-EWASTE-2025, WORLD-BANK-GREENTEL, ECO-RATING, DT-CR-2025, ITU-L1037]
 last_reviewed: 2026-12-03
 status: v0.6
 part: levers

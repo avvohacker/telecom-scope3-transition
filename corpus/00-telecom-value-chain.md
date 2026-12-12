@@ -5,7 +5,7 @@ level: foundational
 scope3_categories: [1, 2, 3, 8, 11, 13, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor, device OEM, MVNO]
 methods: []
-key_sources: [GSMA-MNZ-2026, GSMA-MNZ-2025, ITU-SUP57, OECD-NETWORKS]
+key_sources: [GSMA-MNZ-2026, GSMA-MNZ-2025, ITU-SUP57, OECD-NETWORKS, CONNECT-EUROPE-2026, GHGP-FAQ, ADEME-ARCEP, GSMA-MNZ-2024]
 last_reviewed: 2026-12-03
 status: v0.6
 part: foundations

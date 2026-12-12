@@ -5,7 +5,7 @@ level: applied
 scope3_categories: [1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 15]
 telecom_segments: [mobile network operator, fixed network operator, tower company, equipment vendor]
 methods: [activity-based, supplier-specific, average-data, spend-based]
-key_sources: [GHGP-S3, GHGP-S2, DESNZ-2026, ITU-SUP57, PCAF]
+key_sources: [GHGP-S3, GHGP-S2, DESNZ-2026, ITU-SUP57, PCAF, AMERICAN-TOWER-2025, CELLNEX-2025, IHS-2025]
 last_reviewed: 2026-12-11
 status: v0.6
 part: practice
