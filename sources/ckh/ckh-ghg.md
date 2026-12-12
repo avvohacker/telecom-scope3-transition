@@ -19,4 +19,4 @@ licence: "© CK Hutchison Group Telecom, 2025. All rights reserved."
 
 ---
 
-**Coverage:** This key is **covered** — it appears in both `citation_counts` (from `dist/corpus.jsonl`) and `key_cards` (from corpus_keys in `.md` front matter). PDF verified with `%PDF` header and SHA-256 computed.
+**Coverage:** This key is **covered** — it appears in both `citation_counts` (from `dist/corpus.jsonl`) and `key_cards` (from corpus_keys in `.md` front matter). PDF verified with `%PDF` header and SHA-256 `2d915722f859e1bf413315c0857db20c268ff52d8800b910b13973a055bd535f`.

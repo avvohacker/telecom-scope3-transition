@@ -33,9 +33,9 @@
 | 18 | `itu-l1470-2020` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 1, pp. 13-17 |
 | 19 | `ngmn-esr` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 14, p. 15 |
 | 20 | `pcaf-2025` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 41, p. 46 |
-| 21 | `sbti-cnzs-2026` | cited in a chapter | yes | 0 | `open` |  |
-| 22 | `tpt-disclosure-framework-2023` | cited in a chapter | yes | 0 | `open` |  |
-| 23 | `world-bank-greentel` | cited in a chapter | yes | 0 | `open` |  |
+| 21 | `sbti-cnzs-2026` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 3, p. 9, p. 18 |
+| 22 | `tpt-disclosure-framework-2023` | cited in a chapter | yes | 0 | `checked` | contradicted, p. 16, p. 21 |
+| 23 | `world-bank-greentel` | cited in a chapter | yes | 0 | `checked` | confirmed, p. 13 |
 | 24 | `cordella-2021` | cited in a chapter | no | 2 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 25 | `iea-key-ai-2026` | cited in a chapter | no | 2 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 26 | `adem-arcep` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
@@ -66,12 +66,12 @@
 | 51 | `sbti-cnzs-v2-2026` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 52 | `sbti-ict-2020` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 53 | `unctad-der-2024` | cited in a chapter | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 54 | `bt-ar-2026` | cited elsewhere | yes | 3 | `open` |  |
-| 55 | `bt-ar-2025` | cited elsewhere | yes | 1 | `open` |  |
-| 56 | `att-2025` | cited elsewhere | yes | 0 | `open` |  |
-| 57 | `bt-crp-2025` | cited elsewhere | yes | 0 | `open` |  |
-| 58 | `cellnex-integrated-annual-report-2024` | cited elsewhere | yes | 0 | `open` |  |
-| 59 | `tim-climate-transition-plan-2026` | cited elsewhere | yes | 0 | `open` |  |
+| 54 | `bt-ar-2026` | cited elsewhere | yes | 3 | `checked` | confirmed, p. 71 |
+| 55 | `bt-ar-2025` | cited elsewhere | yes | 1 | `checked` | confirmed, p. 71 |
+| 56 | `att-2025` | cited elsewhere | yes | 0 | `checked` | confirmed, p. 13 |
+| 57 | `bt-crp-2025` | cited elsewhere | yes | 0 | `checked` | contradicted, pp. 1-12 |
+| 58 | `cellnex-integrated-annual-report-2024` | cited elsewhere | yes | 0 | `checked` | confirmed, p. 186 |
+| 59 | `tim-climate-transition-plan-2026` | cited elsewhere | yes | 0 | `blocked` | The 2025 inventory table on printed p. 5 (PDF p. 8) is an image with no text layer, so the scope split of 30.5 and 2,193.0 and the country split of 1,629.9 and 593.6 cannot be read; the totals 2,302.8 and 2,223.5 are printed on printed p. 17, and the target note and the quotation on printed p. 6 match the card. |
 | 60 | `att-crkpi-2025` | cited elsewhere | no | 3 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 61 | `telefonica-aenor-2025` | cited elsewhere | no | 2 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 62 | `tmobile-2025` | cited elsewhere | no | 2 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
@@ -86,9 +86,9 @@
 
 | State | Cards |
 |---|---:|
-| `open` | 9 |
-| `checked` | 20 |
-| `blocked` | 39 |
+| `open` | 0 |
+| `checked` | 28 |
+| `blocked` | 40 |
 | **Total** | **68** |
 
 ## Checks recorded
@@ -113,6 +113,14 @@
 - **`itu-l1470-2020`** — confirmed, p. 1, pp. 13-17. The quoted scope sentence is on printed p. 1, and the two electricity perspectives A and B are sections 10.2 and 10.3 on pp. 13-17.
 - **`ngmn-esr`** — confirmed, p. 14, p. 15. The leased-asset example is on p. 14 and the leased-site allocation passage on p. 15, inside section 2.2, as the card says.
 - **`pcaf-2025`** — confirmed, p. 41, p. 46. The sentence "This ratio is called the attribution factor" and Table 5.1-1 are on p. 41; Table 5.1-2, the five-point data quality score, is on p. 46.
+- **`sbti-cnzs-2026`** — confirmed, p. 3, p. 9, p. 18. The copyright sentence is on p. 3; the standard was launched on 28 October 2021 (p. 9) and this edition is version 1.3.2 of November 2026 (pp. 1 and 3); p. 18 gives a linear reduction rate of 4.2% a year for Scope 1 and 2 and 2.5% a year for Scope 3.
+- **`tpt-disclosure-framework-2023`** — contradicted, p. 16, p. 21. Page 16 names the three guiding principles as ambition, action and accountability, and page 21 names the five elements as foundations, implementation strategy, engagement, metrics and targets, and governance; the card's principles (strategic alignment, governance, target setting) and elements (inner carbon budget, decarbonisation plan, transition plan, transition monitoring, annual reporting) are not the framework's. The 19 sub-elements are confirmed on p. 21.
+- **`world-bank-greentel`** — confirmed, p. 13. The refurbished-equipment and secondary-market passage is printed on p. 13 (PDF p. 17), where p. 17 states that "Use of refurbished equipment is an important strategy to bring down the sector's carbon footprint" and describes the secondary market for used equipment.
+- **`bt-ar-2026`** — confirmed, p. 71. Printed p. 71 (PDF p. 65) carries the worldwide energy and GHG table: Total Scope 1 126,803 tCO2e, Total Scope 2 396,330 location-based and 365,427 market-based, Total Scope 3 2,504,064 and total emissions 3,027,197, with footnote c on the restatement of historical years.
+- **`bt-ar-2025`** — confirmed, p. 71. Printed p. 71 (PDF p. 73) carries the emissions table for the year ended 31 March 2025, with the Total Scope 1 line and the Scope 2 electricity lines, as the card says.
+- **`att-2025`** — confirmed, p. 13. Page 13 carries the Efficiency & Emissions section and the year-by-year chart from 2015 to 2025 with the Scope 2 market-based and Scope 3 values, and prints 459,700 MT CO2e and 4,386,172 MT CO2e beside the targets.
+- **`bt-crp-2025`** — contradicted, pp. 1-12. The 12-page file is a summary titled "A better BT for all of us" and carries no emissions table, no Scope 1 figure, no SASB index, no TCFD index and no gas breakdown; the data the card lists is in the separate ESG Addendum, which this file names as an external address.
+- **`cellnex-integrated-annual-report-2024`** — confirmed, p. 186. Page 186 prints Scope 1 4,979.96, Scope 2 340,798.08 location-based and 16,529.34 market-based and Scope 3 297,577.28 tCO2e, the 2023 series 5,088.03, 346,206.87, 37,139.14 and 414,708.87, the 2020 base 6,028.14, 440,463.56 and 652,832.52, and Categories 3.1 40,194.43, 3.2 41,789.62 and 3.3 44,239.24.
 
 ## Blocked
 
@@ -146,6 +154,7 @@
 - **`sbti-cnzs-v2-2026`** — no tracked file under `.verify/` has the card's SHA-256
 - **`sbti-ict-2020`** — no tracked file under `.verify/` has the card's SHA-256
 - **`unctad-der-2024`** — no tracked file under `.verify/` has the card's SHA-256
+- **`tim-climate-transition-plan-2026`** — The 2025 inventory table on printed p. 5 (PDF p. 8) is an image with no text layer, so the scope split of 30.5 and 2,193.0 and the country split of 1,629.9 and 593.6 cannot be read; the totals 2,302.8 and 2,223.5 are printed on printed p. 17, and the target note and the quotation on printed p. 6 match the card.
 - **`att-crkpi-2025`** — no tracked file under `.verify/` has the card's SHA-256
 - **`telefonica-aenor-2025`** — no tracked file under `.verify/` has the card's SHA-256
 - **`tmobile-2025`** — no tracked file under `.verify/` has the card's SHA-256

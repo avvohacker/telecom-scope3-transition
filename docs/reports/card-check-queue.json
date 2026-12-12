@@ -160,6 +160,78 @@
       "page": "p. 41, p. 46",
       "checked_on": "2026-12-12",
       "reason": "The sentence \"This ratio is called the attribution factor\" and Table 5.1-1 are on p. 41; Table 5.1-2, the five-point data quality score, is on p. 46."
+    },
+    {
+      "key": "sbti-cnzs-2026",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 3, p. 9, p. 18",
+      "checked_on": "2026-12-12",
+      "reason": "The copyright sentence is on p. 3; the standard was launched on 28 October 2021 (p. 9) and this edition is version 1.3.2 of November 2026 (pp. 1 and 3); p. 18 gives a linear reduction rate of 4.2% a year for Scope 1 and 2 and 2.5% a year for Scope 3."
+    },
+    {
+      "key": "tpt-disclosure-framework-2023",
+      "state": "checked",
+      "verdict": "contradicted",
+      "page": "p. 16, p. 21",
+      "checked_on": "2026-12-12",
+      "reason": "Page 16 names the three guiding principles as ambition, action and accountability, and page 21 names the five elements as foundations, implementation strategy, engagement, metrics and targets, and governance; the card's principles (strategic alignment, governance, target setting) and elements (inner carbon budget, decarbonisation plan, transition plan, transition monitoring, annual reporting) are not the framework's. The 19 sub-elements are confirmed on p. 21."
+    },
+    {
+      "key": "world-bank-greentel",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 13",
+      "checked_on": "2026-12-12",
+      "reason": "The refurbished-equipment and secondary-market passage is printed on p. 13 (PDF p. 17), where p. 17 states that \"Use of refurbished equipment is an important strategy to bring down the sector's carbon footprint\" and describes the secondary market for used equipment."
+    },
+    {
+      "key": "bt-ar-2026",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 71",
+      "checked_on": "2026-12-12",
+      "reason": "Printed p. 71 (PDF p. 65) carries the worldwide energy and GHG table: Total Scope 1 126,803 tCO2e, Total Scope 2 396,330 location-based and 365,427 market-based, Total Scope 3 2,504,064 and total emissions 3,027,197, with footnote c on the restatement of historical years."
+    },
+    {
+      "key": "bt-ar-2025",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 71",
+      "checked_on": "2026-12-12",
+      "reason": "Printed p. 71 (PDF p. 73) carries the emissions table for the year ended 31 March 2025, with the Total Scope 1 line and the Scope 2 electricity lines, as the card says."
+    },
+    {
+      "key": "att-2025",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 13",
+      "checked_on": "2026-12-12",
+      "reason": "Page 13 carries the Efficiency & Emissions section and the year-by-year chart from 2015 to 2025 with the Scope 2 market-based and Scope 3 values, and prints 459,700 MT CO2e and 4,386,172 MT CO2e beside the targets."
+    },
+    {
+      "key": "bt-crp-2025",
+      "state": "checked",
+      "verdict": "contradicted",
+      "page": "pp. 1-12",
+      "checked_on": "2026-12-12",
+      "reason": "The 12-page file is a summary titled \"A better BT for all of us\" and carries no emissions table, no Scope 1 figure, no SASB index, no TCFD index and no gas breakdown; the data the card lists is in the separate ESG Addendum, which this file names as an external address."
+    },
+    {
+      "key": "cellnex-integrated-annual-report-2024",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 186",
+      "checked_on": "2026-12-12",
+      "reason": "Page 186 prints Scope 1 4,979.96, Scope 2 340,798.08 location-based and 16,529.34 market-based and Scope 3 297,577.28 tCO2e, the 2023 series 5,088.03, 346,206.87, 37,139.14 and 414,708.87, the 2020 base 6,028.14, 440,463.56 and 652,832.52, and Categories 3.1 40,194.43, 3.2 41,789.62 and 3.3 44,239.24."
+    },
+    {
+      "key": "tim-climate-transition-plan-2026",
+      "state": "blocked",
+      "verdict": "",
+      "page": "pp. 5-6, 17",
+      "checked_on": "2026-12-12",
+      "reason": "The 2025 inventory table on printed p. 5 (PDF p. 8) is an image with no text layer, so the scope split of 30.5 and 2,193.0 and the country split of 1,629.9 and 593.6 cannot be read; the totals 2,302.8 and 2,223.5 are printed on printed p. 17, and the target note and the quotation on printed p. 6 match the card."
     }
   ]
 }

@@ -37,7 +37,7 @@ corpus_keys: [GHGP-S2]
 - Eight Scope 2 Quality Criteria that all contractual instruments must meet in order to be a reliable data source for the scope 2 market-based method.
 - Requirements for accounting for emissions from energy contracts and instruments (such as renewable energy credits) in GHG inventories.
 - Recommendations for transparently disclosing information about energy purchases.
-- Eleven short case studies to illustrate the benefits of the new requirements.
+- A pointer to a separate compilation of case studies, which describes how organizations implemented the new requirements; the case studies are not in this file (p. 11).
 - Provides the methodological foundation for reporting scope 2 emissions in telecom operator inventories, which is essential for accurate Scope 3 category 3 (fuel-and energy-related activities) and Category 8 (downstream leased assets) calculations.
 
 ## Links
