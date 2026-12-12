@@ -28,10 +28,10 @@ class ClaimCheckQueueTest(unittest.TestCase):
     def test_the_page_exists(self):
         self.assertTrue(PAGE.is_file(), "docs/reports/claim-check-queue.md is missing")
 
-    def test_the_record_holds_the_first_ten_rows(self):
+    def test_the_record_holds_the_first_twenty_rows(self):
         data = json.loads(RECORD.read_text(encoding="utf-8"))
         self.assertEqual(data["queue_size"], 270)
-        self.assertEqual([check["order"] for check in data["checks"]], list(range(1, 11)))
+        self.assertEqual([check["order"] for check in data["checks"]], list(range(1, 21)))
 
     def test_every_check_keeps_the_three_fields(self):
         data = json.loads(RECORD.read_text(encoding="utf-8"))
@@ -49,8 +49,8 @@ class ClaimCheckQueueTest(unittest.TestCase):
     def test_the_summary_names_the_next_row(self):
         page = PAGE.read_text(encoding="utf-8")
         self.assertIn(
-            "**Queue:** 270 sentences; **checked:** 10; **verdicts:** "
-            "supported 6, overstated 0, unsupported 3, not checkable 1; **next row:** 11.",
+            "**Queue:** 270 sentences; **checked:** 20; **verdicts:** "
+            "supported 14, overstated 1, unsupported 4, not checkable 1; **next row:** 21.",
             page,
         )
 

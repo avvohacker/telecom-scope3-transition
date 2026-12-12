@@ -147,6 +147,160 @@
       "read_from": ".verify/sources/ghgp-s2.pdf",
       "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
       "reason": "Section 7.4 is headed `Dual reporting` and says the guidance reports two separate scope 2 figures using two different methods; the two method totals are named as location-based and market-based in §7.4.2."
+    },
+    {
+      "order": 11,
+      "file": "corpus/01-scopes-boundaries-consolidation.md",
+      "line": 27,
+      "sentence": "The scopes are defined in the GHG Protocol Corporate Standard and operationalised for the value chain in the Scope 3 Standard. `[GHGP-CORP, ch. 4]` `[GHGP-S3, ch. 1]`",
+      "key": "GHGP-CORP",
+      "page": "",
+      "verdict": "supported",
+      "quote": "GHGP-CORP p. 25: `three “scopes” (scope 1, scope 2, and scope 3) are defined for GHG accounting and reporting purposes.` GHGP-S3 p. 5: `The Corporate Standard classifies a company’s direct and indirect GHG emissions into three “scopes,”` and `builds on the Corporate Standard to promote additional completeness and consistency in the way companies account for and report on indirect emissions from value chain activities.`",
+      "source_page": "GHGP-CORP ch. 4, printed p. 25 (PDF p. 27); GHGP-S3 ch. 1, printed p. 5 (PDF p. 7)",
+      "read_from": ".verify/sources/ghgp-corp.pdf",
+      "sha256": "cfcda4dd20a0b0936b30e5e5c7c635c26efdfa770d29c1004f549bf082c0fe3c",
+      "reason": "The Corporate Standard defines the three scopes in chapter 4. The Scope 3 Standard says it builds on the Corporate Standard for value chain emissions and classifies the same three scopes.",
+      "also_read": [
+        {
+          "path": ".verify/sources/ghgp-s3.pdf",
+          "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
+          "page": "p. 5"
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "file": "corpus/01-scopes-boundaries-consolidation.md",
+      "line": 39,
+      "sentence": "A company that operates a network it does not own may report the electricity under Scope 1-2 under operational control; under equity share it may report only its ownership share. `[GHGP-CORP, ch. 3-4]`",
+      "key": "GHGP-CORP",
+      "page": "",
+      "verdict": "supported",
+      "quote": "p. 17: `Under the equity share approach, a company accounts for GHG emissions from operations according to its share of equity in the operation.` p. 18: `Under the operational control approach, a company accounts for 100% of emissions from operations over which it or one of its subsidiaries has operational control.`",
+      "source_page": "GHGP-CORP ch. 3, printed pp. 17-18 (PDF pp. 19-20)",
+      "read_from": ".verify/sources/ghgp-corp.pdf",
+      "sha256": "cfcda4dd20a0b0936b30e5e5c7c635c26efdfa770d29c1004f549bf082c0fe3c",
+      "reason": "Operational control includes 100% of the emissions from an operation the company controls, whether or not it owns the operation. Equity share includes only the company's share of equity."
+    },
+    {
+      "order": 13,
+      "file": "corpus/01-scopes-boundaries-consolidation.md",
+      "line": 41,
+      "sentence": "The Scope 3 Standard requires the consolidation approach to be disclosed together with the inventory. `[GHGP-S3, ch. 11]`",
+      "key": "GHGP-S3",
+      "page": "",
+      "verdict": "overstated",
+      "quote": "GHGP-S3 p. 119: `Companies shall publicly report the following information:` `A scope 1 and scope 2 emissions report in conformance with the GHG Protocol Corporate Standard`. GHGP-CORP p. 63: `An outline of the organizational boundaries chosen, including the chosen consolidation approach.`",
+      "source_page": "GHGP-S3 ch. 11, printed p. 119 (PDF p. 121); GHGP-CORP ch. 9, printed p. 63 (PDF p. 65)",
+      "read_from": ".verify/sources/ghgp-s3.pdf",
+      "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
+      "reason": "The cited chapter requires a scope 1 and scope 2 report in conformance with the Corporate Standard. It does not itself name the consolidation approach. The Corporate Standard chapter 9 requires the outline, including the chosen consolidation approach. The sentence turns an indirect requirement into a direct one.",
+      "also_read": [
+        {
+          "path": ".verify/sources/ghgp-corp.pdf",
+          "sha256": "cfcda4dd20a0b0936b30e5e5c7c635c26efdfa770d29c1004f549bf082c0fe3c",
+          "page": "p. 63"
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "file": "corpus/01-scopes-boundaries-consolidation.md",
+      "line": 55,
+      "sentence": "The GSMA, GeSI and ITU guidance is the reference used by operators such as CK Hutchison, which states that it includes fuel and electricity attributable to TowerCo-managed passive assets in Scope 1-2 where it has operational control, and its share of shared-site consumption by sub-metering or commercial agreement. `[CKH-GHG, p. 2]`",
+      "key": "CKH-GHG",
+      "page": "p. 2",
+      "verdict": "supported",
+      "quote": "`CKHGT applies the default position outlined in the Scope 3 Guidance for Telecommunications Operators, published by GSMA, GeSI and ITU-T (GSMA Scope 3 Guidance), whereby it includes all fuel consumption and electricity consumption associated with these assets and attributable to CKHGT, within its scope 1 and scope 2 emissions reporting.` `In cases where a tower is shared with other operators, CKHGT accounts for its share of consumption either through actual data (e.g. where CKHGT consumption is sub-metered) or a proportional share reflecting underlying commercial agreements.`",
+      "source_page": "p. 2",
+      "read_from": ".verify/sources/ckh.pdf",
+      "sha256": "2d915722f859e1bf413315c0857db20c268ff52d8800b910b13973a055bd535f",
+      "reason": "The page says CKHGT applies the GSMA, GeSI and ITU default position and includes attributable fuel and electricity in scope 1 and scope 2. It says shared-site consumption is split by sub-metering or a proportional share."
+    },
+    {
+      "order": 15,
+      "file": "corpus/01-scopes-boundaries-consolidation.md",
+      "line": 65,
+      "sentence": "Contracts should state who measures and reports the energy. `[ITU-SUP57, Category 8]` `[NGMN-ESR, §2.2, p. 15]`",
+      "key": "NGMN-ESR",
+      "page": "p. 15",
+      "verdict": "unsupported",
+      "quote": "`For more ease, the split can be mentioned on the legally binding contract between the lessor and the tenant.` `For more accurate reporting, it is desirable for lessors to make metering provisions so that all operators using a shared site can get an accurate view of their own equipment energy consumption.`",
+      "source_page": "p. 15",
+      "read_from": ".verify/sources/ngmn.pdf",
+      "sha256": "acccba65fc21e87b6d334400c80abfce227cb89a51c2285137fb8014fa026487",
+      "reason": "The page says the emissions split can be mentioned in the contract and that metering provisions are desirable. It does not say contracts should state who measures and reports the energy. The ITU-SUP57 citation is not held."
+    },
+    {
+      "order": 16,
+      "file": "corpus/01-scopes-boundaries-consolidation.md",
+      "line": 79,
+      "sentence": "Under the SBTi Corporate Net-Zero Standard the base year must not be earlier than 2015, and Scope 1 and 2 targets must share a base year; Scope 3 targets may use a different one if data justify it. `[SBTI-CNZS, C16, p. 21]`",
+      "key": "SBTI-CNZS",
+      "page": "p. 21",
+      "verdict": "supported",
+      "quote": "`3. The base year must be no earlier than 2015.` `6. Scope 1 and scope 2 targets must use the same base year.` `7. Scope 3 targets are recommended but not required to use the same base year as scope 1 and scope 2 targets. For example, if scope 3 data is exceptionally difficult to obtain or if the company has a historical scope 1 and 2 base year, it is permissible that scope 1 and 2 targets use a different base year from scope 3 targets.`",
+      "source_page": "p. 21",
+      "read_from": ".verify/sources/sbti-v1.pdf",
+      "sha256": "883b048989ff8e738d4b40f4595652c9e02a0bfff7df6fd5f6e9343e417533fd",
+      "reason": "The page prints all three rules: the 2015 floor, the shared base year for scope 1 and 2, and the permitted different base year for scope 3 when data are difficult or the company has a historical scope 1 and 2 base year."
+    },
+    {
+      "order": 17,
+      "file": "corpus/01-scopes-boundaries-consolidation.md",
+      "line": 95,
+      "sentence": "The current standard is qualitative: the completeness principle requires a company to account for all emissions in its inventory boundary and to disclose and justify exclusions. `[GHGP-CORP, ch. 1]`",
+      "key": "GHGP-CORP",
+      "page": "",
+      "verdict": "supported",
+      "quote": "p. 7: `COMPLETENESS Account for and report on all GHG emission sources and activities within the chosen inventory boundary. Disclose and justify any specific exclusions.` p. 8: `the practical implementation of such a threshold is not compatible with the completeness principle of the GHG Protocol Corporate Standard.`",
+      "source_page": "GHGP-CORP ch. 1, printed p. 7 (PDF p. 9); the threshold note on printed p. 8 (PDF p. 10)",
+      "read_from": ".verify/sources/ghgp-corp.pdf",
+      "sha256": "cfcda4dd20a0b0936b30e5e5c7c635c26efdfa770d29c1004f549bf082c0fe3c",
+      "reason": "The completeness principle is stated as an account-and-disclose rule, not a numeric threshold. The standard also says a threshold is not compatible with the principle, so the sentence's `qualitative` is accurate."
+    },
+    {
+      "order": 18,
+      "file": "corpus/02-scope3-categories.md",
+      "line": 21,
+      "sentence": "The categories are intended to be mutually exclusive for one reporting company, so the same emission is not counted twice within an inventory. `[GHGP-S3, §5.4, Table 5.4]`",
+      "key": "GHGP-S3",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`The categories are designed to be mutually exclusive, such that, for any one reporting company, there is no double counting of emissions between categories.`",
+      "source_page": "GHGP-S3 §5.4, printed p. 31 (PDF p. 33)",
+      "read_from": ".verify/sources/ghgp-s3.pdf",
+      "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
+      "reason": "The page says the categories are designed to be mutually exclusive for one reporting company, with no double counting of emissions between categories."
+    },
+    {
+      "order": 19,
+      "file": "corpus/02-scope3-categories.md",
+      "line": 23,
+      "sentence": "The boundary between categories follows the financial transaction: a purchased service is upstream, a sold product is downstream. `[GHGP-FAQ, Q2, p. 7]`",
+      "key": "GHGP-FAQ",
+      "page": "p. 7",
+      "verdict": "supported",
+      "quote": "`The scope 3 categories are organized into upstream and downstream emissions. The distinction is based on the financial transactions of the reporting company:` `Upstream emissions are indirect GHG emissions related to purchased or acquired goods and services.` `Downstream emissions are indirect GHG emissions related to sold goods and services.`",
+      "source_page": "Q2, p. 7",
+      "read_from": ".verify/sources/ghgp-faq.pdf",
+      "sha256": "474031895097f7d374fc0e28c95c09455035b395fb84b6bb89219c2408d49cd0",
+      "reason": "The page says the boundary is based on the financial transaction and names purchased or acquired goods and services as upstream and sold goods and services as downstream."
+    },
+    {
+      "order": 20,
+      "file": "corpus/02-scope3-categories.md",
+      "line": 58,
+      "sentence": "Criteria include size, influence, risk, stakeholder concern, outsourcing and sector guidance. `[GHGP-S3, Table 6.1]`",
+      "key": "GHGP-S3",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`Table 6.1 Criteria for identifying relevant scope 3 activities`: `Size`; `Influence`; `Risk`; `Stakeholders`; `Outsourcing`; `Sector guidance`; `Other`.",
+      "source_page": "GHGP-S3 Table 6.1, printed p. 61 (PDF p. 63)",
+      "read_from": ".verify/sources/ghgp-s3.pdf",
+      "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
+      "reason": "Table 6.1 lists Size, Influence, Risk, Stakeholders, Outsourcing, Sector guidance and Other. The sentence names all the substantive criteria except Other."
     }
   ]
 }
