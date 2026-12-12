@@ -12,8 +12,10 @@ changed:
 - ``docs/sources.html`` "Last automated check: <date>", which describes the
   register state in ``docs/sources/verification-state.json``.
 
-A date is stale when the file it describes has a later last commit: the page
-then dates data that changed after the date. The guard reads git history, so it
+A date is stale when the data it describes changed in a later commit: the page
+then dates data that changed after the date. For a ledger the comparison ignores
+commits that only rewrite the date line, so correcting a date cannot make the
+guard fail on itself. The guard reads git history, so it
 skips in a shallow clone (a workflow checkout at depth 1 makes every path's last
 commit the checkout itself, and the comparison would be noise). Set
 ``CHECK_DATES_LEDGER_DIR`` to a copy of ``docs/numbers`` to run the ledger scan
@@ -51,6 +53,24 @@ def last_commit_date(path):
     return git("log", "-1", "--format=%cs", "--", path).strip()
 
 
+def last_data_change(path):
+    """Return the date of the newest commit that changed the data of a ledger.
+
+    A commit that only rewrites ``"checked_on"`` moves the date, not the rows, so
+    it does not count. Without this, the guard would fail forever: the commit that
+    corrects the date would itself be the newest change to the file.
+    """
+
+    for line in git("log", "--format=%H %cs", "--", path).splitlines():
+        revision, date = line.split()
+        diff = git("show", "--format=", "--unified=0", revision, "--", path)
+        changed = [l for l in diff.splitlines()
+                   if (l.startswith("+") or l.startswith("-")) and not l.startswith(("+++", "---"))]
+        if any(not l[1:].lstrip().startswith('"checked_on"') for l in changed):
+            return date
+    return ""
+
+
 def is_stale(dated, file_date):
     """True when a date is earlier than the last commit of what it describes."""
 
@@ -79,7 +99,7 @@ def ledger_entries(directory=None):
 def stale_ledgers(directory=None):
     stale = []
     for name, checked in ledger_entries(directory):
-        recorded = last_commit_date("docs/numbers/" + name)
+        recorded = last_data_change("docs/numbers/" + name)
         if is_stale(checked, recorded):
             stale.append((name, checked, recorded))
     return stale

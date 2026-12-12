@@ -104,7 +104,7 @@ The twelve pages were then regenerated with `tools/check_numbers.py`, so the sen
 
 ## 5. The check that stops the drift
 
-`tests/test_check_dates.py` fails when a hand-typed date is older than the last commit of the file it describes. It covers the nineteen `checked_on` fields, the `dateModified` of `docs/corpus.html` and the "Last automated check" date of `docs/sources.html`. The chapter review dates are deliberately outside it, for the reason given in section 2: the guard would demand a review date that nobody recorded.
+`tests/test_check_dates.py` fails when a hand-typed date is older than the last commit that changed the data behind it, ignoring a commit that only rewrites the date line, so a corrected date cannot fail the guard on itself. It covers the nineteen `checked_on` fields, the `dateModified` of `docs/corpus.html` and the "Last automated check" date of `docs/sources.html`. The chapter review dates are deliberately outside it, for the reason given in section 2: the guard would demand a review date that nobody recorded.
 
 It reads git history, so it skips in a shallow clone: a workflow checkout at depth 1 makes every path's last commit the checkout itself. The pull request and push runs therefore skip it, and it guards the person who types the date, on a full clone.
 
