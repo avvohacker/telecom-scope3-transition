@@ -2101,7 +2101,7 @@ The boundary of each target must be explicit: which categories, which entities, 
 ## Pitfalls
 
 - **Setting a target on a partial inventory.** A 67% coverage target can hide the most carbon-intensive part of the value chain.
-- **Using market-based Scope 2 to claim progress while the physical grid intensity is unchanged.** V2.0 closes this gap.
+- **Using market-based Scope 2 to claim progress while the physical grid intensity is unchanged.** V2.0 as published bases Scope 2 targets on the location-based inventory, so the gap is closed on that basis. `[SBTI-CNZS-V2, §3.3, p. 10]` The gap is now conditional, not closed: on 10 December 2026 the SBTi proposed, with interim approval under clause 157 of its Standard Operating Procedure, to allow market-based inventory as a basis for scope 2 target setting during the public comment period, which ends on 15 January 2027. `[SBTI-CNZ-V2-CLAR-2026, "What happens next"]`
 - **Assuming a supplier engagement target replaces an absolute target.** It can complement, not replace, the requirement for covered categories.
 - **Choosing a base year with unusually high emissions.** Under V1.3.1, the base year must be representative and no earlier than 2015; V2.0 uses the most recent comprehensive data.
 - **Ignoring Category 11.** For device sellers and CPE-heavy operators, use-phase emissions can exceed Scope 1 and 2.

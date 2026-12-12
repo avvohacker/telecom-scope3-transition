@@ -6,8 +6,8 @@ Corpus release: `0.6`. Schema version: `1`.
 
 ## Headline
 
-- **4605 values** in 30 files.
-- **2001 in tables**, **2567 in prose**, **37 in fenced code blocks**.
+- **4617 values** in 30 files.
+- **2001 in tables**, **2579 in prose**, **37 in fenced code blocks**.
 - 28 indexed corpus documents, the bibliography register (29 Markdown files under `corpus/`) and the export `dist/tables.csv`.
 - 309 values carry a note: an approximation, a range, a separator that can be read two ways or a derived marker.
 
@@ -18,9 +18,9 @@ Corpus release: `0.6`. Schema version: `1`.
 | 1 | `corpus/reference/company-data-cards.md` | 1571 | 579 | 992 | 0 |
 | 2 | `corpus/reference/verification.md` | 573 | 528 | 45 | 0 |
 | 3 | `dist/tables.csv` | 563 | 563 | 0 | 0 |
-| 4 | `corpus/reference/bibliography.md` | 474 | 0 | 474 | 0 |
+| 4 | `corpus/reference/bibliography.md` | 479 | 0 | 479 | 0 |
 | 5 | `corpus/22-csrd-esrs-2026.md` | 182 | 35 | 147 | 0 |
-| 6 | `corpus/16-target-setting-sbti.md` | 127 | 49 | 68 | 10 |
+| 6 | `corpus/16-target-setting-sbti.md` | 134 | 49 | 75 | 10 |
 | 7 | `corpus/00-telecom-value-chain.md` | 113 | 29 | 84 | 0 |
 | 8 | `corpus/02-scope3-categories.md` | 104 | 36 | 58 | 10 |
 | 9 | `corpus/24-data-centres-ai-demand.md` | 88 | 0 | 88 | 0 |
@@ -33,14 +33,14 @@ Corpus release: `0.6`. Schema version: `1`.
 | emission | 537 | A mass of greenhouse gas, in a CO2e unit (tCO2e, ktCO2e, MtCO2e, kgCO2e). |
 | share | 236 | A proportion of a stated whole (a share of a total, in per cent). |
 | percentage | 442 | A percentage that is not a share of a stated whole: a rate, a change or a target. |
-| year | 1024 | A calendar year, a fiscal year, a date or a target year. |
-| count | 620 | A number of things: operators, sites, categories, countries, units of equipment. |
+| year | 1026 | A calendar year, a fiscal year, a date or a target year. |
+| count | 628 | A number of things: operators, sites, categories, countries, units of equipment. |
 | intensity | 64 | A quantity per unit: energy per data volume, emissions per connection or per kilometre. |
 | temperature | 16 | A temperature, in practice a climate threshold such as 1.5 C or 2 C. |
 | energy | 29 | An amount of energy or power (kWh, MWh, GWh, TWh, kW, MW). |
 | data | 0 | A data volume (GB, TB, PB). |
 | factor | 14 | A factor used to convert one quantity into another, including emission factors and currency amounts. |
-| reference | 1623 | An ordinal or identifier: a category number, a scope number, a standard edition, a version. |
+| reference | 1625 | An ordinal or identifier: a category number, a scope number, a standard edition, a version. |
 | other | 0 | A value the rules could not place; read the printed text. |
 
 ## Per document
@@ -63,7 +63,7 @@ Corpus release: `0.6`. Schema version: `1`.
 | `corpus/13-renewables-self-generation.md` | 45 | 4 | 41 | 0 |
 | `corpus/14-circular-economy.md` | 49 | 22 | 27 | 0 |
 | `corpus/15-supplier-engagement.md` | 39 | 10 | 29 | 0 |
-| `corpus/16-target-setting-sbti.md` | 127 | 49 | 68 | 10 |
+| `corpus/16-target-setting-sbti.md` | 134 | 49 | 75 | 10 |
 | `corpus/17-transition-plan-frameworks.md` | 25 | 3 | 22 | 0 |
 | `corpus/18-transition-plan-components.md` | 35 | 31 | 4 | 0 |
 | `corpus/19-measurement-workflow.md` | 43 | 12 | 31 | 0 |
@@ -72,12 +72,12 @@ Corpus release: `0.6`. Schema version: `1`.
 | `corpus/22-csrd-esrs-2026.md` | 182 | 35 | 147 | 0 |
 | `corpus/23-esrs-e1-1-transition-plan.md` | 37 | 2 | 35 | 0 |
 | `corpus/24-data-centres-ai-demand.md` | 88 | 0 | 88 | 0 |
-| `corpus/reference/bibliography.md` | 474 | 0 | 474 | 0 |
+| `corpus/reference/bibliography.md` | 479 | 0 | 479 | 0 |
 | `corpus/reference/company-data-cards.md` | 1571 | 579 | 992 | 0 |
 | `corpus/reference/glossary.md` | 26 | 0 | 26 | 0 |
 | `corpus/reference/verification.md` | 573 | 528 | 45 | 0 |
 | `dist/tables.csv` | 563 | 563 | 0 | 0 |
-| **Total** | **4605** | **2001** | **2567** | **37** |
+| **Total** | **4617** | **2001** | **2579** | **37** |
 
 ## Exported table values by source column
 

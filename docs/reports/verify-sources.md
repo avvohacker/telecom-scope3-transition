@@ -1,6 +1,6 @@
-# Source address check — 2026-12-10
+# Source address check — 2026-12-12
 
-Checked: 138 of 138 register cards; not checked: 0. Wait per request: 15 seconds.
+Checked: 139 of 139 register cards; not checked: 0. The rows date from the 2026-12-10 run, except `sbti-cnz-v2-clar-2026`, which was checked alone on 2026-12-12 with the same fetcher. Wait per request: 15 seconds.
 
 | Key | Address | Verdict | Reason |
 |---|---|---|---|
@@ -108,6 +108,7 @@ Checked: 138 of 138 register cards; not checked: 0. Wait per request: 15 seconds
 | pcaf-2025 | https://carbonaccountingfinancials.com/files/standard-launch-2025/PCAF-PartA-2025-V3-15012026.pdf | ok | ok |
 | radonjic-tompa-telecom-scope3-2018 | https://www.sciencedirect.com/science/article/pii/S136403211830666X | unreachable | http-403 |
 | sba-sustainability-report-2025 | https://sbanetworkservices.com/files/doc_financials/2025/sr/sbac_2025_Sustainability_Report.pdf | ok | ok |
+| sbti-cnz-v2-clar-2026 | https://sciencebasedtargets.org/blog/the-sbti-proposes-targeted-clarifications-to-the-corporate-net-zero-standard-v2-opening-public-comment | ok | ok |
 | sbti-cnzs-2026 | https://files.sciencebasedtargets.org/production/files/Net-Zero-Standard.pdf | ok | ok |
 | sbti-cnzs-criteria-2026 | https://files.sciencebasedtargets.org/production/files/Net-Zero-Standard-Criteria.pdf | ok | ok |
 | sbti-cnzs-v2-2026 | https://files.sciencebasedtargets.org/production/files/Corporate-Net-Zero-Standard-version-2.pdf | ok | ok |

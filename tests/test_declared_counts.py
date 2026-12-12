@@ -62,7 +62,7 @@ EXPECTED = {
     # Source register cards, read by verify_sources.collect_keys() over
     # sources/. The same 138 is declared in README.md, in
     # docs/sources.html and in docs/reports/verify-sources.md.
-    "source_cards": 138,
+    "source_cards": 139,
 }
 
 

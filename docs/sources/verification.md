@@ -1,6 +1,6 @@
 # Register of source card verification
 
-*Generato automaticamente da `tools/build_verification.py` il 2026-12-10*
+*Generato automaticamente da `tools/build_verification.py` il 2026-12-12*
 
 Legenda colonna 'card' (stato da front-matter):
 
@@ -48,15 +48,15 @@ Legenda colonna 'evidence' (su cosa poggia il verdetto):
 
   none             — nessuna prova di file o di valore
 
-## Sintesi (2026-12-10)
+## Sintesi (2026-12-12)
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
 | card state | complete | 123 |
-| card state | incomplete | 2 |
+| card state | incomplete | 3 |
 | card state | metadata-only | 13 |
 | card state | no-url | 0 |
-| verdict     | ok | 94 |
+| verdict     | ok | 95 |
 | verdict     | ok-external | 19 |
 | verdict     | ok-page | 4 |
 | verdict     | mismatch | 1 |
@@ -69,10 +69,10 @@ Legenda colonna 'evidence' (su cosa poggia il verdetto):
 | evidence    | hash+bytes | 19 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
-| evidence    | archive only | 64 |
+| evidence    | archive only | 65 |
 | evidence    | page | 4 |
 | evidence    | none | 21 |
-| **Total** | **138** |
+| **Total** | **139** |
 
 ## Downloads recorded outside the automated fetcher (19)
 
@@ -208,6 +208,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | pcaf-2025 | complete | ok | archive only | pcaf/pcaf-2025.md |
 | radonjic-tompa-telecom-scope3-2018 | metadata-only | unreachable | none | radonjic/radonjic-tompa-telecom-scope3-2018.md |
 | sba-sustainability-report-2025 | complete | ok | archive only | sba/sba-sustainability-report-2025.md |
+| sbti-cnz-v2-clar-2026 | incomplete | ok | archive only | sbti/sbti-cnz-v2-clar-2026.md |
 | sbti-cnzs-2026 | complete | ok | archive only | sbti/sbti-cnzs-2026.md |
 | sbti-cnzs-criteria-2026 | complete | ok | archive only | sbti/sbti-cnzs-criteria-2026.md |
 | sbti-cnzs-v2-2026 | complete | ok | archive only | sbti/sbti-cnzs-v2-2026.md |
@@ -245,7 +246,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Nota: una chiave duplicata appare una sola riga nella tabella; i percorsi completi sono elencati qui.*
 
-*Verdetti dal report `docs/reports/verify-sources.md` del 2026-12-10, dove la chiave compare; altrimenti da `verification-state.json` (2026-12-09). La colonna `evidence` dice su cosa poggia ogni verdetto: `hash+bytes` è un confronto di file, `value` è la lettura del numero vicino all'ancora (`tools/verify_values.py`), `ocr` è una lettura OCR, `archive only` indica 64 schede su 94 `ok` che hanno il file integro ma non alimentano numeri pubblicati, `page` è una pagina web che ha risposto, `none` è nessuna prova.*
+*Verdetti dal report `docs/reports/verify-sources.md` del 2026-12-12, dove la chiave compare; altrimenti da `verification-state.json` (2026-12-09). La colonna `evidence` dice su cosa poggia ogni verdetto: `hash+bytes` è un confronto di file, `value` è la lettura del numero vicino all'ancora (`tools/verify_values.py`), `ocr` è una lettura OCR, `archive only` indica 64 schede su 94 `ok` che hanno il file integro ma non alimentano numeri pubblicati, `page` è una pagina web che ha risposto, `none` è nessuna prova.*
 
 ## Retirement candidates (21 source cards without active verification; decision of removal reserved to the owner):
 

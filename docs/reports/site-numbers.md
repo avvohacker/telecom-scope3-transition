@@ -15,12 +15,12 @@ Structural numbers are excluded from every list: years, page and section locator
 | List | Numbers |
 |---|---:|
 | in the register | 762 |
-| declared text | 819 |
+| declared text | 822 |
 | declared structural | 0 |
 | excluded by shape | 167 |
 | orphans | 0 |
-| structural, excluded | 4378 |
-| number tokens read | 1748 |
+| structural, excluded | 4385 |
+| number tokens read | 1751 |
 
 Pages read: 35.
 
@@ -130,7 +130,7 @@ Every rule lives in `tools/check_site_numbers.py` (`shape_of`, `BUILD_SUMMARY`, 
 | `index.html` | 28 |   | build count | The corpus contains 28 indexed documents and 339 retrieval chunks; all 89 bibliography entries are cited in the text. |
 | `index.html` | 339 |   | build count | The corpus contains 28 indexed documents and 339 retrieval chunks; all 89 bibliography entries are cited in the text. |
 | `index.html` | 89 |   | build count | The corpus contains 28 indexed documents and 339 retrieval chunks; all 89 bibliography entries are cited in the text. |
-| `method.html` | 138 |   | build count | The sources verification register is documented at docs/sources/verification.md, which contains a table of 138 source cards with verdicts, hash status, and verification reasons. |
+| `method.html` | 139 |   | build count | The sources verification register is documented at docs/sources/verification.md, which contains a table of 139 source cards with verdicts, hash status, and verification reasons. |
 | `numbers-bib.html` | 0 |   | build summary | 2 rows: 0 match the source, 0 differ, 2 cannot be verified. |
 | `numbers-bib.html` | 0 |   | build summary | 2 rows: 0 match the source, 0 differ, 2 cannot be verified. |
 | `numbers-cat11.html` | 1 |   | build summary | 1 rows: 1 match the source, 0 differ, 0 cannot be verified. |
@@ -261,7 +261,7 @@ None.
 | Page | Register | Text | Shapes | Orphans |
 |---|---:|---:|---:|---:|
 | `about.html` | 1 | 11 | 0 | 0 |
-| `bibliography.html` | 11 | 36 | 2 | 0 |
+| `bibliography.html` | 11 | 39 | 2 | 0 |
 | `corpus.html` | 13 | 16 | 38 | 0 |
 | `data.html` | 0 | 2 | 6 | 0 |
 | `estimates.html` | 20 | 93 | 25 | 0 |
