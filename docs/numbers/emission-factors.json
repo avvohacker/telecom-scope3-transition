@@ -3,7 +3,7 @@
   "chapter": "corpus/04-emission-factors.md",
   "chapter_key": "S3-TEL-04",
   "chapter_title": "Emission factors: sources, matching and common errors",
-  "checked_on": "2026-12-09",
+  "checked_on": "2026-12-10",
   "source_file": ".verify/desnz-2026.xlsx",
   "source_file_sha256": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205",
   "rows": [
