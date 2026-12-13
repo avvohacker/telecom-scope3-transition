@@ -2,10 +2,10 @@
 
 Date: 2026-12-13.
 
-This file holds the twenty-one chapter sentences that the claim checks found
+This file holds the twenty-six chapter sentences that the claim checks found
 `unsupported` or `overstated` at the page they name. The owner approved the
 first three; they were applied in commit
-`386e22a0cfd1075756eee737d7877052c7e734fc`. The other eighteen are proposals and
+`386e22a0cfd1075756eee737d7877052c7e734fc`. The other twenty-three are proposals and
 await approval. Each section gives the sentence as it stands, the proposed
 sentence (or the applied sentence for the first three), the page that decides
 it, and the evidence. The state of every section is `applied` or `awaiting
@@ -34,6 +34,11 @@ approval`.
 | 72 | `corpus/13-renewables-self-generation.md:80` | `overstated` at p. 3 | `awaiting approval` |
 | 75 | `corpus/14-circular-economy.md:66` | `overstated` at p. 26 | `awaiting approval` |
 | 79 | `corpus/15-supplier-engagement.md:101` | `overstated` at C17-C20 | `awaiting approval` |
+| 81 | `corpus/16-target-setting-sbti.md:50` | `overstated` at p. 3 | `awaiting approval` |
+| 84 | `corpus/17-transition-plan-frameworks.md:32` | `unsupported` at p. 21 | `awaiting approval` |
+| 85 | `corpus/17-transition-plan-frameworks.md:54` | `overstated` at p. 11 | `awaiting approval` |
+| 86 | `corpus/17-transition-plan-frameworks.md:56` | `overstated` at p. 11 | `awaiting approval` |
+| 89 | `corpus/19-measurement-workflow.md:100` | `overstated` at §8 | `awaiting approval` |
 
 **Commit that applied the first three:** `386e22a0cfd1075756eee737d7877052c7e734fc`.
 
@@ -579,12 +584,12 @@ The embodied emissions of panels, inverters, structures and batteries belong in 
 **Proposed sentence — citation route:**
 
 ```text
-The embodied emissions of panels, inverters, structures and batteries belong in Category 2 if capitalised, or Category 1 if expensed. `[GHGP-S3, §5.2 and §5.3]`
+The embodied emissions of panels, inverters, structures and batteries belong in Category 2 if capitalised, or Category 1 if expensed. `[GHGP-S3, §5.5, Categories 1 and 2]`
 ```
 
 **Route taken:** citation. I rejected the wording route that drops the Category 1/2 classification: the split is correct, and the defect is the source.
 
-**Page that decides it:** GHGP-S3 §5.2 (Category 1) and §5.3 (Category 2), printed p. 39 (PDF p. 41) for the capital-goods test. The cited GHGP-S2 §7.4, printed p. 62 (PDF p. 64), covers dual reporting and has no Category 1 or 2 rule.
+**Page that decides it:** GHGP-S3 §5.5, Categories 1 and 2, printed pp. 37-39 (PDF pp. 39-41); Category 1 is p. 37 and Category 2 is p. 39. The cited GHGP-S2 §7.4, printed p. 62 (PDF p. 64), covers dual reporting and has no Category 1 or 2 rule.
 
 **Evidence:**
 
@@ -684,5 +689,151 @@ Under V1.3.2, the SBTi accepts supplier engagement targets as a route to cover S
 - The held file is V1.3.2, not V1.3.1.
 
 **Why the replacement:** C23 is the engagement criterion and the held file is V1.3.2; C17-C20 cover the target year and ambition.
+
+**State:** `awaiting approval`
+
+## 81. Scope 3 trigger: cite the industry share and the 40% rule
+
+**Chapter and line:** `corpus/16-target-setting-sbti.md:50`
+
+**Sentence as it stands:**
+
+```text
+For almost every telecom operator, Scope 3 is far above 40% of the total, so a Scope 3 target is mandatory. `[GSMA-MNZ-2026, Executive summary, p. 3]`
+```
+
+**Proposed sentence — wording and citation route:**
+
+```text
+Scope 3 is about three-quarters of the industry's carbon footprint, and the SBTi requires a near-term Scope 3 target when Scope 3 is 40% or more of a company's total emissions. `[GSMA-MNZ-2026, Executive summary, p. 3; SBTI-CNZS, C4, p. 33]`
+```
+
+**Route taken:** wording. I rejected the citation-only route that adds SBTi C4 but keeps `almost every telecom operator`: the GSMA page gives the industry average, not a statement about almost every operator.
+
+**Page that decides it:** GSMA-MNZ-2026 Executive summary, printed p. 3 (PDF p. 5), for the three-quarters share; SBTi Corporate Net-Zero Standard V1.3.2, C4, printed p. 33 (PDF p. 35), for the 40% trigger.
+
+**Evidence:**
+
+- GSMA p. 3: `Operational emissions (Scope 1 and 2) account for around a quarter of the industry’s overall carbon footprint, with the remaining three-quarters coming from its value chain (Scope 3).`
+- SBTi p. 33: `C4 – Scope 3: If a company’s relevant scope 3 emissions are 40% or more of total scope 1, 2, and 3 emissions, they shall be included in near-term science-based targets.`
+
+**Why the replacement:** The GSMA page gives the industry average of about three-quarters Scope 3. It does not say almost every operator. C4 gives the 40% trigger for a near-term Scope 3 target.
+
+**State:** `awaiting approval`
+
+## 84. IFRS takeover of TPT materials: cite the IFRS guidance
+
+**Chapter and line:** `corpus/17-transition-plan-frameworks.md:32`
+
+**Sentence as it stands:**
+
+```text
+The IFRS Foundation assumed responsibility for the TPT's disclosure-specific materials in 2024. `[TPT, p. 21]`
+```
+
+**Proposed sentence — citation route:**
+
+```text
+The IFRS Foundation assumed responsibility for the TPT's disclosure-specific materials in 2024. `[IFRS-S2, June 2025 guidance, p. 2]`
+```
+
+**Route taken:** citation. I rejected keeping `[TPT, p. 21]`: the TPT page describes the framework, not the takeover. The IFRS guidance p. 2 states it.
+
+**Page that decides it:** IFRS S2 June 2025 guidance, printed p. 2 (PDF p. 2), for the takeover; TPT p. 21 for the Disclosure Framework. The TPT page does not state the IFRS takeover.
+
+**Evidence:**
+
+- IFRS guidance p. 2: `This document builds on the disclosure-specific material authored by the Transition Plan Taskforce (TPT). The IFRS Foundation assumed responsibility for this material in 2024 to reduce fragmentation in disclosures and enhance the quality and comparability of information provided by entities applying the requirements in IFRS S2.`
+- TPT p. 21: `4. THE TPT DISCLOSURE FRAMEWORK` `Building on the definition and principles set out, the TPT has drawn on the transition plan components identified by GFANZ to set out the five key Elements of a good practice transition plan.`
+
+**Why the replacement:** The TPT page describes the framework; the IFRS takeover is in the IFRS guidance p. 2.
+
+**State:** `awaiting approval`
+
+## 85. IFRS S2 transition plan: correct the page and cite the TPT appendix
+
+**Chapter and line:** `corpus/17-transition-plan-frameworks.md:54`
+
+**Sentence as it stands:**
+
+```text
+The standard does not mandate that a company have a transition plan; it requires disclosure of any plan it has. `[IFRS-S2, para. 14(a)(iv), p. 11]`
+```
+
+**Proposed sentence — citation route:**
+
+```text
+The standard does not mandate that a company have a transition plan; it requires disclosure of any plan it has. `[IFRS-S2, para. 14(a)(iv), p. 9; TPT, p. 38]`
+```
+
+**Route taken:** citation. I rejected keeping p. 11: paragraph 14(a)(iv) is on printed p. 9. I added TPT p. 38 because it states the no-mandate point.
+
+**Page that decides it:** IFRS S2 para. 14(a)(iv), printed p. 9 (PDF p. 10); TPT p. 38 for the no-mandate statement. The cited p. 11 is not paragraph 14(a)(iv); the paragraph is on printed p. 9.
+
+**Evidence:**
+
+- IFRS S2 p. 9: `any climate-related transition plan the entity has, including information about key assumptions used in developing its transition plan, and dependencies on which the entity’s transition plan relies`
+- TPT p. 38: `IFRS S2 does not require an entity to have a transition plan. However, it requires disclosure of any transition plan the entity has developed.`
+
+**Why the replacement:** The paragraph is on printed p. 9, not p. 11. TPT p. 38 states the no-mandate point.
+
+**State:** `awaiting approval`
+
+## 86. IFRS guidance: correct the page to p. 2
+
+**Chapter and line:** `corpus/17-transition-plan-frameworks.md:56`
+
+**Sentence as it stands:**
+
+```text
+The guidance builds on the TPT disclosure materials and adapts them for global application. `[IFRS-S2, June 2025 guidance, p. 11]`
+```
+
+**Proposed sentence — citation route:**
+
+```text
+The guidance builds on the TPT disclosure materials and adapts them for global application. `[IFRS-S2, June 2025 guidance, p. 2]`
+```
+
+**Route taken:** citation. I rejected keeping p. 11: the statement is on p. 2, and p. 11 is section 2.5.1.
+
+**Page that decides it:** IFRS S2 June 2025 guidance, printed p. 2 (PDF p. 2).
+
+**Evidence:**
+
+- p. 2: `This document builds on the disclosure-specific material authored by the Transition Plan Taskforce (TPT). The IFRS Foundation assumed responsibility for this material in 2024 to reduce fragmentation in disclosures and enhance the quality and comparability of information provided by entities applying the requirements in IFRS S2.`
+- p. 2: `The document provides guidance to enable entities to provide high-quality information about their transition towards a lower-carbon and/or climate-resilient economy when applying IFRS S2.`
+
+**Why the replacement:** The guidance statement is on p. 2; p. 11 is section 2.5.1.
+
+**State:** `awaiting approval`
+
+## 89. L.1420 aggregation: cite §7.2 and keep the §8.8.5 warning
+
+**Chapter and line:** `corpus/19-measurement-workflow.md:100`
+
+**Sentence as it stands:**
+
+```text
+L.1420 aggregates LCA results at organisational level, so per-network results can be summed under the organisational boundary and period instead of being re-estimated at each site. `[ITU-L1420, §8]`
+```
+
+**Proposed sentence — wording route:**
+
+```text
+L.1420 aggregates LCA results at organisational level under §7.2, but §8.8.5 warns that aggregation at sector level cannot give an accurate estimate. `[ITU-L1420, §7.2, p. 5; §8.8.5, p. 16]`
+```
+
+**Route taken:** wording. I rejected the citation-only route to §7.2 because it would leave the unsupported `summed instead of re-estimated at each site` inference in place.
+
+**Page that decides it:** §7.2, printed p. 5 (PDF p. 11), for the aggregation clause; §8.8.5, printed p. 16 (PDF p. 22), for the warning.
+
+**Evidence:**
+
+- §7.2 p. 5: `When the selected product systems have been assessed as described above, the result needs to be aggregated to an organizational level.`
+- §8.8.5 p. 16: `If reported emissions including scope 3 are intended to be used for aggregation purposes to indicate the total input at a sector level, it must be understood that such an aggregation cannot give an accurate estimate.`
+- §8.1 p. 7 covers scope 1, 2 and 3 but does not state the aggregation rule.
+
+**Why the replacement:** The aggregation clause is §7.2, not §8; §8.8.5 warns that sector aggregation is not accurate. The `summed instead of re-estimated` inference is not on the page.
 
 **State:** `awaiting approval`

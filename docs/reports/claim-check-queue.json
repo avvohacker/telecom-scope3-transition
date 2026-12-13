@@ -1288,6 +1288,157 @@
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
       "reason": "Table 3.1 requires scope 3 emissions to be reported separately by category, not only as a total."
+    },
+    {
+      "order": 91,
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 42,
+      "sentence": "Grid factor 0.13096 kgCO2e/kWh. `[DESNZ-2026, \"UK electricity\"]`",
+      "key": "DESNZ-2026",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`UK electricity | row 25 | Electricity generated | Electricity: UK | kWh | Year: 2026 | kg CO2e: 0.13096 | cell E25`",
+      "source_page": "UK electricity worksheet, row 25, cell E25",
+      "read_from": ".verify/desnz-2026.xlsx",
+      "sha256": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205",
+      "reason": "The workbook's UK electricity row prints 0.13096 kgCO2e per kWh for 2026."
+    },
+    {
+      "order": 92,
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 45,
+      "sentence": "Report both methods where instruments exist. `[GHGP-S2, §7.4]`",
+      "key": "GHGP-S2",
+      "page": "",
+      "verdict": "overstated",
+      "covered_by": 31,
+      "quote": "`7.4 Dual reporting` `Dual reporting allows companies to compare their individual purchasing decisions to the overall GHG-intensity of the grids on which they operate. In addition, reporting two separate scope 2 figures using two different methods provides several benefits:` §1.5.1, p. 8: `Companies with any operations in markets providing product or supplier-specific data in the form of contractual instruments shall report scope 2 emissions in two ways and label each result according to the method: one based on the location-based method, and one based on the market-based method.`",
+      "source_page": "GHGP-S2 §7.4, printed p. 62 (PDF p. 64); the requirement is §1.5.1, printed p. 8 (PDF p. 10)",
+      "read_from": ".verify/sources/ghgp-s2.pdf",
+      "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
+      "reason": "Covered by section 31: this row repeats the dual-reporting requirement; the requirement is §1.5.1, p. 8."
+    },
+    {
+      "order": 93,
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 54,
+      "sentence": "Combustion 2.58354 kgCO2e/L for diesel (average biofuel blend), WTT 0.61101 kgCO2e/L. `[DESNZ-2026, \"Fuels\" and \"WTT- fuels\"]`",
+      "key": "DESNZ-2026",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`Fuels | row 72 | Diesel (average biofuel blend) | litres | kg CO2e: 2.58354 | cell D72` `WTT- fuels | row 71 | Diesel (average biofuel blend) | litres | kg CO2e: 0.61101 | cell D71`",
+      "source_page": "Fuels worksheet, row 72, cell D72; WTT- fuels worksheet, row 71, cell D71",
+      "read_from": ".verify/desnz-2026.xlsx",
+      "sha256": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205",
+      "reason": "The Fuels sheet prints 2.58354 kgCO2e per litre and the WTT- fuels sheet prints 0.61101 kgCO2e per litre for diesel (average biofuel blend)."
+    },
+    {
+      "order": 94,
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 93,
+      "sentence": "Capital goods are counted in the year of acquisition, not depreciated. `[GHGP-S3, §5.5, Category 2]`",
+      "key": "GHGP-S3",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`In financial accounting, capital goods (sometimes called “capital assets”) are typically depreciated or amortized over the life of the asset. For purposes of accounting for scope 3 emissions companies should not depreciate, discount, or amortize the emissions from the production of capital goods over time. Instead companies should account for the total cradle-to-gate emissions of purchased capital goods in the year of acquisition, the same way the company accounts for emissions from other purchased products in category 1.`",
+      "source_page": "§5.5, Category 2, Box 5.3, printed p. 39 (PDF p. 41)",
+      "read_from": ".verify/sources/ghgp-s3.pdf",
+      "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
+      "reason": "Category 2 says capital goods are not depreciated; their cradle-to-gate emissions are counted in the year of acquisition. The rule is in Box 5.3 on printed p. 39."
+    },
+    {
+      "order": 95,
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 101,
+      "sentence": "Freight factor 0.07835 kgCO2e per tonne-kilometre for an articulated lorry over 33 tonnes. `[DESNZ-2026, \"Freighting goods\", row 57]`",
+      "key": "DESNZ-2026",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`Freighting goods | row 57 | Articulated (>33t) | tonne.km | Diesel: Diesel | kg CO2e: 0.07835 | cell D57`",
+      "source_page": "Freighting goods worksheet, row 57, cell D57",
+      "read_from": ".verify/desnz-2026.xlsx",
+      "sha256": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205",
+      "reason": "The row prints 0.07835 kgCO2e per tonne-kilometre for an articulated lorry over 33 tonnes."
+    },
+    {
+      "order": 96,
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 109,
+      "sentence": "Landfill factors for the UK 2026 set: 520.58 kgCO2e per tonne for commercial and industrial waste (the workbook cell carries five decimals), and 9.00687 kgCO2e per tonne for mixed waste electrical and electronic equipment. `[DESNZ-2026, \"Waste disposal\", rows 52 and 59]`",
+      "key": "DESNZ-2026",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`Waste disposal | row 52 | Commercial and industrial waste | tonnes | Landfill: 520.58023 | cell I52` `Waste disposal | row 59 | WEEE - mixed | tonnes | Landfill: 9.00687 | cell I59`",
+      "source_page": "Waste disposal worksheet, rows 52 and 59, cells I52 and I59",
+      "read_from": ".verify/desnz-2026.xlsx",
+      "sha256": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205",
+      "reason": "The cells print 520.58023 (rounded to 520.58 in the sentence) and 9.00687 kgCO2e per tonne."
+    },
+    {
+      "order": 97,
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 119,
+      "sentence": "Air travel factor 0.15282 kgCO2e per passenger-kilometre for a long-haul average passenger, with radiative forcing. `[DESNZ-2026, \"Business travel- air\", row 27]`",
+      "key": "DESNZ-2026",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`Business travel- air | row 27 | Long-haul, to/from UK | Average passenger | passenger.km | With RF: With RF | kg CO2e: 0.15282 | cell E27`",
+      "source_page": "Business travel- air worksheet, row 27, cell E27",
+      "read_from": ".verify/desnz-2026.xlsx",
+      "sha256": "b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205",
+      "reason": "The row prints 0.15282 kgCO2e per passenger-kilometre for a long-haul average passenger with radiative forcing."
+    },
+    {
+      "order": 98,
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 141,
+      "sentence": "IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MWh per tower** by the same arithmetic, of which **3,426,268 MWh** is diesel burned at the towers `[IHS-2025, p. 31]`.",
+      "key": "IHS-2025",
+      "page": "p. 31",
+      "verdict": "overstated",
+      "quote": "p. 31: `In 2025, the Group’s total energy consumption was 3,833,903 MWh`; table `Diesel (tower) ... 3,426,268`. p. 4: `our tower count of 37,590`.",
+      "source_page": "p. 31 for the energy total and diesel; p. 4 for the 37,590 tower count",
+      "read_from": ".verify/lotto8/ihs-2025-sustainability-report.pdf",
+      "sha256": "82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75",
+      "reason": "The energy total and diesel are on p. 31, but the 37,590 tower count is on p. 4 (and p. 6), not p. 31. The arithmetic 3,833,903 / 37,590 = 101.99 is correct once both pages are used."
+    },
+    {
+      "order": 99,
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 145,
+      "sentence": "American Tower reports customer equipment energy in Scope 3 Category 13 and excludes it from the per-site energy; Cellnex divides the total energy used at a site by the energy its customers' equipment consumes, its Tower Energy Efficiency Index, so the energy it reports includes equipment it does not own `[CELLNEX-2025, p. 97]`; IHS Towers carries the diesel it generates for its tenants `[IHS-2025, p. 31]`.",
+      "key": "CELLNEX-2025",
+      "page": "p. 97",
+      "verdict": "overstated",
+      "quote": "Cellnex p. 97: `TEEI = total energy used at the site / energy consumed telecom equipment` `TEEI shows how much extra energy is needed to run the site compared to the energy actually used for connectivity.` IHS p. 31: `Diesel (tower) ... 3,426,268`. American Tower supplement p. 2, note 4: `Our scope 1 and 2 GHG emissions inventory includes American Tower’s global asset portfolio ... and excludes energy consumed by customer equipment at American Tower sites. This customer-related energy consumption is reported in our scope 3, category 13 downstream leased assets GHG emissions.`",
+      "source_page": "Cellnex p. 97; IHS p. 31; the American Tower statement is on the American Tower supplement p. 2 (note 4), not in the two cited pages",
+      "read_from": ".verify/lotto8/cellnex-iar-2025.pdf",
+      "sha256": "cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d",
+      "also_read": [
+        {
+          "path": ".verify/lotto8/ihs-2025-sustainability-report.pdf",
+          "sha256": "82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75"
+        },
+        {
+          "path": ".verify/ten3/att-2025.pdf",
+          "sha256": "12d7782269f6c69433f5cbb1a34ef1f2a0c8878a71a7e663b8ec9c32eaed5862"
+        }
+      ],
+      "reason": "The Cellnex page gives the TEEI formula but calls the denominator `energy consumed telecom equipment`, not customers' equipment; the IHS page gives `Diesel (tower)`, not diesel for tenants. The American Tower clause is supported on the American Tower supplement p. 2, but the sentence does not cite it. The sentence goes beyond the pages it names."
+    },
+    {
+      "order": 100,
+      "file": "corpus/20-calculation-recipes.md",
+      "line": 176,
+      "sentence": "For project finance, use outstanding project debt or equity divided by total project cost. `[PCAF, Part A, \"Attribution of emissions\", p. 41]`",
+      "key": "PCAF",
+      "page": "p. 41",
+      "verdict": "overstated",
+      "quote": "p. 41: `This principle defines that the attribution factor for all asset classes is calculated by determining the attribution factor of the outstanding amount of a financial institution over the total equity and debt of the company, project, property, etc.` p. 67: `the attribution factor, which is the ratio between the institution’s outstanding amount (numerator) and the total equity and debt of the financed project (denominator).`",
+      "source_page": "p. 41 for the general attribution factor; §5.3, p. 67 for project finance",
+      "read_from": ".verify/sources/pcaf.pdf",
+      "sha256": "7c2b6b9725df9723e2837a42faf96cb5af8d821a7936b401d6ca58fbcc394a2c",
+      "reason": "The page gives the attribution factor as outstanding amount divided by total equity and debt. It does not use total project cost. The project finance section §5.3, p. 67 repeats total equity and debt. The sentence's denominator is not the standard's."
     }
   ]
 }
