@@ -1,7 +1,7 @@
 """The claim-check queue page must equal what the tool derives from the data.
 
 The page is generated, so a hand edit or a stale run is a failure. The test
-runs the tool's own guard, then checks the one hundred and twenty recorded checks and
+runs the tool's own guard, then checks the one hundred and thirty recorded checks and
 the summary line the next turn depends on.
 """
 
@@ -28,10 +28,10 @@ class ClaimCheckQueueTest(unittest.TestCase):
     def test_the_page_exists(self):
         self.assertTrue(PAGE.is_file(), "docs/reports/claim-check-queue.md is missing")
 
-    def test_the_record_holds_the_first_one_hundred_and_twenty_rows(self):
+    def test_the_record_holds_the_first_one_hundred_and_thirty_rows(self):
         data = json.loads(RECORD.read_text(encoding="utf-8"))
         self.assertEqual(data["queue_size"], 270)
-        self.assertEqual([check["order"] for check in data["checks"]], list(range(1, 121)))
+        self.assertEqual([check["order"] for check in data["checks"]], list(range(1, 131)))
 
     def test_every_check_keeps_the_three_fields(self):
         data = json.loads(RECORD.read_text(encoding="utf-8"))
@@ -48,19 +48,19 @@ class ClaimCheckQueueTest(unittest.TestCase):
 
     def test_the_duplicates_are_covered_by_section_31(self):
         data = json.loads(RECORD.read_text(encoding="utf-8"))
-        for order in (67, 92):
+        for order in (67, 92, 121):
             with self.subTest(order=order):
                 check = next(item for item in data["checks"] if item["order"] == order)
                 self.assertEqual(check.get("covered_by"), 31)
         page = PAGE.read_text(encoding="utf-8")
-        self.assertEqual(page.count("covered by 31"), 2)
-        self.assertIn("covered 2", page)
+        self.assertEqual(page.count("covered by 31"), 3)
+        self.assertIn("covered 3", page)
 
     def test_the_summary_names_the_next_row(self):
         page = PAGE.read_text(encoding="utf-8")
         self.assertIn(
-            "**Queue:** 270 sentences; **checked:** 120; **verdicts:** "
-            "supported 89, overstated 21, unsupported 7, not checkable 1, covered 2; **next row:** 121.",
+            "**Queue:** 270 sentences; **checked:** 130; **verdicts:** "
+            "supported 93, overstated 26, unsupported 7, not checkable 1, covered 3; **next row:** 131.",
             page,
         )
 

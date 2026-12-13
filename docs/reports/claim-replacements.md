@@ -2,11 +2,11 @@
 
 Date: 2026-12-13.
 
-This file holds the thirty-three chapter sentences that the claim checks
+This file holds the thirty-eight chapter sentences that the claim checks
 selected for an owner decision: the `unsupported` and `overstated` rows, plus
 two `supported` rows whose sentence also cites a file that is not held. The
 owner approved the first three; they were applied in commit
-`386e22a0cfd1075756eee737d7877052c7e734fc`. The other thirty are proposals and
+`386e22a0cfd1075756eee737d7877052c7e734fc`. The other thirty-five are proposals and
 await approval. Each section gives the sentence as it stands, the proposed
 sentence (or the applied sentence for the first three), the page that decides
 it, and the evidence. The state of every section is `applied` or `awaiting
@@ -47,6 +47,11 @@ approval`.
 | 103 | `corpus/22-csrd-esrs-2026.md:23` | `supported` at p. 68/72 | `awaiting approval` |
 | 105 | `corpus/22-csrd-esrs-2026.md:36` | `overstated` at Art. 5(1) | `awaiting approval` |
 | 106 | `corpus/22-csrd-esrs-2026.md:36` | `overstated` at Art. 5(2) | `awaiting approval` |
+| 122 | `corpus/22-csrd-esrs-2026.md:81` | `overstated` at AR 24(e)-(f) | `awaiting approval` |
+| 123 | `corpus/22-csrd-esrs-2026.md:81` | `overstated` at AR 24(b)-(d) | `awaiting approval` |
+| 126 | `corpus/22-csrd-esrs-2026.md:89` | `overstated` at AR 24(c) | `awaiting approval` |
+| 127 | `corpus/22-csrd-esrs-2026.md:91` | `overstated` at AR 24(e)-(f) | `awaiting approval` |
+| 128 | `corpus/22-csrd-esrs-2026.md:93` | `overstated` at para. 123 | `awaiting approval` |
 
 **Commit that applied the first three:** `386e22a0cfd1075756eee737d7877052c7e734fc`.
 
@@ -1046,5 +1051,152 @@ The new scope applies to financial years beginning on or after 1 January 2027. `
 - Art. 5(1), p. 35: `Member States shall bring into force ... Articles 1, 2 and 3 by 19 March 2027.` `... Article 4 by 26 July 2028.`
 
 **Why the replacement:** The old sentence mixed the 1 January 2027 application date with a citation to Art. 5(2), which is transposition. Recital 31 gives the application date; Art. 5(1) gives 19 March 2027 and 26 July 2028.
+
+**State:** `awaiting approval`
+
+## 122. Scope 3 refresh: cite AR 24(e), not (e)-(f)
+
+**Chapter and line:** `corpus/22-csrd-esrs-2026.md:81`
+
+**Sentence as it stands:**
+
+```text
+Each significant category is updated annually; the full inventory is refreshed at least every three years, and earlier after a significant event such as an acquisition, a divestment or a major change in the business `[ESRS-2026-1563, ESRS E1-8, AR 24(e)-(f)]`.
+```
+
+**Proposed sentence — citation and wording:**
+
+```text
+Each significant category is updated annually; the full inventory is refreshed at least every three years, and earlier after a significant event or a significant change in circumstances, such as an acquisition, a divestment or a major change in the business `[ESRS-2026-1563, ESRS E1-8, AR 24(e)]`.
+```
+
+**Route taken:** citation and wording. AR 24(e) gives the annual update, the three-year full inventory and the significant-event trigger. AR 24(f) is the PCAF option; it sets no update rule.
+
+**Page that decides it:** AR 24(e), p. 74 (PDF p. 74).
+
+**Evidence:**
+
+- p. 74: `update scope 3 GHG emissions in each significant category every year on the basis of current activity data and update the full scope 3 GHG inventory at least every three years or on the occurrence of a significant event or a significant change in circumstances;`
+- p. 74: `consider the GHG Accounting and Reporting Standard for the Financial Industry from the Partnership for Carbon Accounting Financials (PCAF) ... if it is a financial institution; and`
+
+**Why the replacement:** AR 24(e) sets the refresh rule; AR 24(f) is the unrelated PCAF option.
+
+**State:** `awaiting approval`
+
+## 123. Scope 3 screening: add GDR-M for the method and data sources
+
+**Chapter and line:** `corpus/22-csrd-esrs-2026.md:81`
+
+**Sentence as it stands:**
+
+```text
+The undertaking identifies the significant categories, reports gross emissions for each one, and explains the screening and the data sources `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d)]` `[GHGP-S3, ch. 5]`.
+```
+
+**Proposed sentence — citation:**
+
+```text
+The undertaking identifies the significant categories, reports gross emissions for each one, and explains the screening and the data sources `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d)]` `[ESRS-2026-1563, ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`.
+```
+
+**Route taken:** citation. AR 24(b)-(d) set the screen, the criteria and the data priorities. GDR-M para. 49(a) requires the calculation methodology and the sources. GHGP ch. 5 identifies the categories and requires reporting by category.
+
+**Page that decides it:** AR 24(b)-(d), p. 74 (PDF p. 74); ESRS 2 GDR-M para. 49(a), p. 51 (PDF p. 51); GHGP-S3 ch. 5, p. 31 (PDF p. 33).
+
+**Evidence:**
+
+- p. 72: `scope 3 GHG emissions from each significant scope 3 category as a total and per category.`
+- p. 74: `screen its total scope 3 GHG emissions based on the 15 scope 3 categories ...` and `identify and disclose its significant scope 3 categories based on the magnitude of their estimated GHG emissions and other criteria ...`
+- p. 51: `the metric itself, its unit of measurement, the calculation methodology and the sources (e.g. input parameters) used for the calculation, and where relevant, the estimation methodology, including significant assumptions and limitations;`
+- GHGP-S3 p. 31: `Companies are required to report scope 3 emissions by scope 3 category.`
+
+**Why the replacement:** AR 24(b)-(d) set the screen and criteria; the explanation of methods and sources is GDR-M para. 49(a), not the cited paragraphs.
+
+**State:** `awaiting approval`
+
+## 126. Scope 3 criteria: AR 24(c) does not require the screening method
+
+**Chapter and line:** `corpus/22-csrd-esrs-2026.md:89`
+
+**Sentence as it stands:**
+
+```text
+The undertaking identifies the categories that are significant on the basis of magnitude and other relevant criteria, and it reports the screening method `[ESRS-2026-1563, ESRS E1-8, AR 24(c)]`.
+```
+
+**Proposed sentence — citation:**
+
+```text
+The undertaking identifies the categories that are significant on the basis of magnitude and other relevant criteria `[ESRS-2026-1563, ESRS E1-8, AR 24(c)]`, and it reports the screening method and data sources `[ESRS-2026-1563, ESRS 2 GDR-M, para. 49(a)]`.
+```
+
+**Route taken:** citation. AR 24(c) requires the identification and disclosure of the significant categories and the criteria. GDR-M para. 49(a) requires the calculation methodology and the sources.
+
+**Page that decides it:** AR 24(c), p. 74 (PDF p. 74); ESRS 2 GDR-M para. 49(a), p. 51 (PDF p. 51).
+
+**Evidence:**
+
+- p. 74: `identify and disclose its significant scope 3 categories based on the magnitude of their estimated GHG emissions and other criteria ...`
+- p. 51: `the metric itself, its unit of measurement, the calculation methodology and the sources (e.g. input parameters) used for the calculation, and where relevant, the estimation methodology, including significant assumptions and limitations;`
+
+**Why the replacement:** AR 24(c) requires the categories and criteria; the screening method and data sources are GDR-M para. 49(a), not AR 24(c).
+
+**State:** `awaiting approval`
+
+## 127. Scope 3 estimates: cite AR 24(e) and GDR-M, not (e)-(f)
+
+**Chapter and line:** `corpus/22-csrd-esrs-2026.md:91`
+
+**Sentence as it stands:**
+
+```text
+The data can be estimated, but the estimate must be current and documented `[ESRS-2026-1563, ESRS E1-8, AR 24(e)-(f)]`.
+```
+
+**Proposed sentence — citation and wording:**
+
+```text
+The data can be estimated, but the estimate must use current activity data, and its method and assumptions must be disclosed `[ESRS-2026-1563, ESRS E1-8, AR 24(e)]` `[ESRS-2026-1563, ESRS 2 GDR-M, para. 49(a)]`.
+```
+
+**Route taken:** citation and wording. AR 24(e) requires current activity data. GDR-M para. 49(a) requires the estimation method, assumptions and limitations. AR 24(f) is the PCAF option.
+
+**Page that decides it:** AR 24(e), p. 74 (PDF p. 74); ESRS 2 GDR-M para. 49(a), p. 51 (PDF p. 51).
+
+**Evidence:**
+
+- p. 74: `update scope 3 GHG emissions in each significant category every year on the basis of current activity data ...`
+- p. 51: `the calculation methodology and the sources (e.g. input parameters) used for the calculation, and where relevant, the estimation methodology, including significant assumptions and limitations;`
+- p. 74: `consider the GHG Accounting and Reporting Standard for the Financial Industry from the Partnership for Carbon Accounting Financials (PCAF) ... if it is a financial institution; and`
+
+**Why the replacement:** AR 24(e) supports current activity data; the documentation duty is GDR-M para. 49(a); AR 24(f) is PCAF.
+
+**State:** `awaiting approval`
+
+## 128. Value-chain transition: "requires", not "allows"
+
+**Chapter and line:** `corpus/22-csrd-esrs-2026.md:93`
+
+**Sentence as it stands:**
+
+```text
+The ESRS transition allows an undertaking, in its first three years of reporting, to explain the efforts made to obtain missing value-chain information, why it could not obtain it and how it plans to obtain it `[ESRS-2026-1563, ESRS 1, para. 123]`.
+```
+
+**Proposed sentence — wording:**
+
+```text
+The ESRS transition requires an undertaking, in its first three financial years of reporting, and when not all the necessary value-chain information is available, to explain the efforts made to obtain it, why it could not obtain it and how it plans to obtain it `[ESRS-2026-1563, ESRS 1, para. 123]`.
+```
+
+**Route taken:** wording. Para. 123 says `shall explain` in the first three financial years when value-chain information is missing; `allows` makes the duty optional.
+
+**Page that decides it:** ESRS 1 para. 123, p. 29 (PDF p. 29).
+
+**Evidence:**
+
+- p. 29: `For the first three financial years that the undertaking is subject to sustainability reporting requirements ... and in the event that not all the necessary information regarding its value chain is available, the undertaking shall explain the efforts made to obtain the necessary information about its value chain, the reasons why not all of the necessary information could be obtained, and its plans to obtain the necessary information in the future.`
+
+**Why the replacement:** Para. 123 imposes a duty, not an option.
 
 **State:** `awaiting approval`

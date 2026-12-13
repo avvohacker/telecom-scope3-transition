@@ -1726,6 +1726,161 @@
       "read_from": ".verify/lotto10/api-esrs.pdf",
       "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
       "reason": "AR 20(d) excludes removals, carbon credits and allowances from the calculation, so they are not netted against the gross figures."
+    },
+    {
+      "order": 121,
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 79,
+      "sentence": "Both are reported, and the undertaking explains the instruments and the basis `[ESRS-2026-1563, ESRS E1-8, AR 23]` `[GHGP-S2, §7.4-7.5]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "overstated",
+      "quote": "ESRS E1-8 30(a)(ii), p. 72: `scope 2 GHG emissions (location-based and market-based); and` AR 23(b), p. 74: `in accordance with ESRS 2 GDR-M, provide information about any contractual instruments that is necessary to inform users’ understanding of the undertaking’s scope 2 market based GHG emissions.` GHGP-S2 §1.5.1, p. 8: `Companies with any operations in markets providing product or supplier-specific data in the form of contractual instruments shall report scope 2 emissions in two ways and label each result according to the method: one based on the location-based method, and one based on the market-based method.` §7.4, p. 62: `Dual reporting allows companies to compare their individual purchasing decisions to the overall GHG-intensity of the grids on which they operate.`",
+      "source_page": "ESRS E1-8, para. 30(a)(ii), p. 72 (PDF p. 72); AR 23, p. 74 (PDF p. 74); GHGP-S2 §1.5.1, printed p. 8 (PDF p. 10); §7.4-7.5, printed pp. 62-63 (PDF pp. 64-65)",
+      "read_from": ".verify/lotto10/api-esrs.pdf",
+      "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
+      "reason": "Covered by section 31: the dual-reporting requirement is GHGP-S2 §1.5.1, p. 8, not §7.4; ESRS E1-8 30(a)(ii) also requires both, and AR 23 supports the instruments disclosure.",
+      "also_read": [
+        {
+          "path": ".verify/sources/ghgp-s2.pdf",
+          "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
+          "page": "§1.5.1, printed p. 8 (PDF p. 10); §7.4-7.5, printed pp. 62-63 (PDF pp. 64-65)"
+        }
+      ],
+      "covered_by": 31
+    },
+    {
+      "order": 122,
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 81,
+      "sentence": "Each significant category is updated annually; the full inventory is refreshed at least every three years, and earlier after a significant event such as an acquisition, a divestment or a major change in the business `[ESRS-2026-1563, ESRS E1-8, AR 24(e)-(f)]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "overstated",
+      "quote": "`update scope 3 GHG emissions in each significant category every year on the basis of current activity data and update the full scope 3 GHG inventory at least every three years or on the occurrence of a significant event or a significant change in circumstances;` `consider the GHG Accounting and Reporting Standard for the Financial Industry from the Partnership for Carbon Accounting Financials (PCAF) ... if it is a financial institution; and`",
+      "source_page": "ESRS E1-8, AR 24(e)-(f), p. 74 (PDF p. 74)",
+      "read_from": ".verify/lotto10/api-esrs.pdf",
+      "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
+      "reason": "AR 24(e) sets the annual and three-year rules; AR 24(f) is the PCAF option and sets no update rule."
+    },
+    {
+      "order": 123,
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 81,
+      "sentence": "The undertaking identifies the significant categories, reports gross emissions for each one, and explains the screening and the data sources `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d)]` `[GHGP-S3, ch. 5]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "overstated",
+      "quote": "`scope 3 GHG emissions from each significant scope 3 category as a total and per category.` `screen its total scope 3 GHG emissions based on the 15 scope 3 categories ... using relevant estimates.` `identify and disclose its significant scope 3 categories based on the magnitude of their estimated GHG emissions and other criteria ...` `the metric itself, its unit of measurement, the calculation methodology and the sources (e.g. input parameters) used for the calculation, and where relevant, the estimation methodology, including significant assumptions and limitations;` `Companies are required to report scope 3 emissions by scope 3 category.`",
+      "source_page": "ESRS E1-8, para. 30(a)(iii), p. 72 (PDF p. 72); AR 24(b)-(d), p. 74 (PDF p. 74); ESRS 2 GDR-M, para. 49(a), p. 51 (PDF p. 51); GHGP-S3 ch. 5, printed p. 31 (PDF p. 33)",
+      "read_from": ".verify/lotto10/api-esrs.pdf",
+      "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
+      "reason": "AR 24(b)-(d) set the screen and criteria; the explanation of methods and sources is GDR-M para. 49(a), not the cited paragraphs.",
+      "also_read": [
+        {
+          "path": ".verify/sources/ghgp-s3.pdf",
+          "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
+          "page": "ch. 5, printed p. 31 (PDF p. 33)"
+        }
+      ]
+    },
+    {
+      "order": 124,
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 83,
+      "sentence": "Cloud computing and data-centre services are a sub-category of Scope 3 Category 1 (purchased goods and services), not a separate category `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`if applicable, disclose GHG emissions from purchased cloud computing and data centre services as a subset of the overarching scope 3, category 1 ‘upstream purchased goods and services’.`",
+      "source_page": "ESRS E1-8, AR 24(g), p. 74 (PDF p. 74)",
+      "read_from": ".verify/lotto10/api-esrs.pdf",
+      "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
+      "reason": "AR 24(g) makes purchased cloud and data-centre emissions a subset of Category 1, not a separate category."
+    },
+    {
+      "order": 125,
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 85,
+      "sentence": "ESRS 1 permits a partial reporting scope in limited circumstances, but it expressly excludes the E1-8 gross emissions metrics `[ESRS-2026-1563, ESRS 1, para. 91]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`Except when reporting ESRS E1-8 metrics Gross scope 1, 2, 3 GHG emissions, if the undertaking can provide without incurring undue cost or effort reliable direct or estimated data only for an objectively defined part of its own operations or its upstream or downstream value chain, it shall disclose that it has identified material impacts, risks or opportunities but that the corresponding metric can currently only be reported on a partial reporting scope or for a subset of the value chain.`",
+      "source_page": "ESRS 1, para. 91, p. 23 (PDF p. 23)",
+      "read_from": ".verify/lotto10/api-esrs.pdf",
+      "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
+      "reason": "Para. 91 permits a partial scope for other metrics but expressly excepts the E1-8 gross emissions metrics."
+    },
+    {
+      "order": 126,
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 89,
+      "sentence": "The undertaking identifies the categories that are significant on the basis of magnitude and other relevant criteria, and it reports the screening method `[ESRS-2026-1563, ESRS E1-8, AR 24(c)]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "overstated",
+      "quote": "`identify and disclose its significant scope 3 categories based on the magnitude of their estimated GHG emissions and other criteria ...` `the metric itself, its unit of measurement, the calculation methodology and the sources (e.g. input parameters) used for the calculation, and where relevant, the estimation methodology, including significant assumptions and limitations;`",
+      "source_page": "ESRS E1-8, AR 24(c), p. 74 (PDF p. 74); ESRS 2 GDR-M, para. 49(a), p. 51 (PDF p. 51)",
+      "read_from": ".verify/lotto10/api-esrs.pdf",
+      "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
+      "reason": "AR 24(c) requires the categories and criteria; the screening method and data sources are GDR-M para. 49(a), not AR 24(c)."
+    },
+    {
+      "order": 127,
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 91,
+      "sentence": "The data can be estimated, but the estimate must be current and documented `[ESRS-2026-1563, ESRS E1-8, AR 24(e)-(f)]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "overstated",
+      "quote": "`update scope 3 GHG emissions in each significant category every year on the basis of current activity data and update the full scope 3 GHG inventory at least every three years or on the occurrence of a significant event or a significant change in circumstances;` `consider the GHG Accounting and Reporting Standard for the Financial Industry from the Partnership for Carbon Accounting Financials (PCAF) ... if it is a financial institution; and` `the calculation methodology and the sources (e.g. input parameters) used for the calculation, and where relevant, the estimation methodology, including significant assumptions and limitations;`",
+      "source_page": "ESRS E1-8, AR 24(e)-(f), p. 74 (PDF p. 74); ESRS 2 GDR-M, para. 49(a), p. 51 (PDF p. 51)",
+      "read_from": ".verify/lotto10/api-esrs.pdf",
+      "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
+      "reason": "AR 24(e) uses current activity data; AR 24(f) is PCAF; the documentation duty is GDR-M para. 49(a), not AR 24(e)-(f)."
+    },
+    {
+      "order": 128,
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 93,
+      "sentence": "The ESRS transition allows an undertaking, in its first three years of reporting, to explain the efforts made to obtain missing value-chain information, why it could not obtain it and how it plans to obtain it `[ESRS-2026-1563, ESRS 1, para. 123]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "overstated",
+      "quote": "`For the first three financial years that the undertaking is subject to sustainability reporting requirements ... and in the event that not all the necessary information regarding its value chain is available, the undertaking shall explain the efforts made to obtain the necessary information about its value chain, the reasons why not all of the necessary information could be obtained, and its plans to obtain the necessary information in the future.`",
+      "source_page": "ESRS 1, para. 123, p. 29 (PDF p. 29)",
+      "read_from": ".verify/lotto10/api-esrs.pdf",
+      "sha256": "cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5",
+      "reason": "Para. 123 says `shall explain` in the first three financial years when value-chain information is missing; `allows` makes the duty optional."
+    },
+    {
+      "order": 129,
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 99,
+      "sentence": "A **protected undertaking** is an undertaking in the reporter's value chain that does not exceed, on its balance sheet date, an average of 1,000 employees during the preceding financial year `[CSRD-2026-470, Art. 2(4)(b); Art. 19a(3)]`.",
+      "key": "CSRD-2026-470",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`“protected undertaking” means an undertaking which: (i) does not exceed, on its balance sheet date, an average number of 1 000 employees during the preceding financial year; and (ii) is in the value chain of a reporting undertaking;`",
+      "source_page": "CSRD Art. 2(4)(b), p. 16 (PDF p. 16); Art. 19a(3), p. 16 (PDF p. 16)",
+      "read_from": ".verify/lotto10/csrd-2026-470.pdf",
+      "sha256": "be724496b7f1d8775578689026636e2c4e4d643b67caafa62cacba3df31c575f",
+      "reason": "The definition gives both elements: the employee threshold at the balance-sheet date and membership of the reporting undertaking’s value chain."
+    },
+    {
+      "order": 130,
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 103,
+      "sentence": "**The supplier may decline above-cap requests.** A protected undertaking has the right to decline to provide information beyond the voluntary standard for the purpose of CSRD reporting `[CSRD-2026-470, Art. 2(4)(b); Art. 19a(3)]`.",
+      "key": "CSRD-2026-470",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`Protected undertakings shall have the right to decline to provide information exceeding the information specified in the voluntary standards in response to a request made for the purpose of sustainability reporting as required by this Directive.`",
+      "source_page": "CSRD Art. 2(4)(b), p. 16 (PDF p. 16); Art. 19a(3), p. 16 (PDF p. 16)",
+      "read_from": ".verify/lotto10/csrd-2026-470.pdf",
+      "sha256": "be724496b7f1d8775578689026636e2c4e4d643b67caafa62cacba3df31c575f",
+      "reason": "Art. 19a(3) gives the protected undertaking the right to decline information above the voluntary standard."
     }
   ]
 }
