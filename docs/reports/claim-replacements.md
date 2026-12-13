@@ -2,10 +2,10 @@
 
 Date: 2026-12-13.
 
-This file holds the twenty-six chapter sentences that the claim checks found
+This file holds the twenty-nine chapter sentences that the claim checks found
 `unsupported` or `overstated` at the page they name. The owner approved the
 first three; they were applied in commit
-`386e22a0cfd1075756eee737d7877052c7e734fc`. The other twenty-three are proposals and
+`386e22a0cfd1075756eee737d7877052c7e734fc`. The other twenty-six are proposals and
 await approval. Each section gives the sentence as it stands, the proposed
 sentence (or the applied sentence for the first three), the page that decides
 it, and the evidence. The state of every section is `applied` or `awaiting
@@ -39,6 +39,9 @@ approval`.
 | 85 | `corpus/17-transition-plan-frameworks.md:54` | `overstated` at p. 11 | `awaiting approval` |
 | 86 | `corpus/17-transition-plan-frameworks.md:56` | `overstated` at p. 11 | `awaiting approval` |
 | 89 | `corpus/19-measurement-workflow.md:100` | `overstated` at §8 | `awaiting approval` |
+| 98 | `corpus/20-calculation-recipes.md:141` | `overstated` at p. 31 | `awaiting approval` |
+| 99 | `corpus/20-calculation-recipes.md:145` | `overstated` at p. 97 | `awaiting approval` |
+| 100 | `corpus/20-calculation-recipes.md:176` | `overstated` at p. 41 | `awaiting approval` |
 
 **Commit that applied the first three:** `386e22a0cfd1075756eee737d7877052c7e734fc`.
 
@@ -835,5 +838,93 @@ L.1420 aggregates LCA results at organisational level under §7.2, but §8.8.5 w
 - §8.1 p. 7 covers scope 1, 2 and 3 but does not state the aggregation rule.
 
 **Why the replacement:** The aggregation clause is §7.2, not §8; §8.8.5 warns that sector aggregation is not accurate. The `summed instead of re-estimated` inference is not on the page.
+
+**State:** `awaiting approval`
+
+## 98. IHS energy per tower: add the page for the tower count
+
+**Chapter and line:** `corpus/20-calculation-recipes.md:141`
+
+**Sentence as it stands:**
+
+```text
+IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MWh per tower** by the same arithmetic, of which **3,426,268 MWh** is diesel burned at the towers `[IHS-2025, p. 31]`.
+```
+
+**Proposed sentence — citation route:**
+
+```text
+IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MWh per tower** by the same arithmetic, of which **3,426,268 MWh** is diesel burned at the towers `[IHS-2025, pp. 4, 31]`.
+```
+
+**Route taken:** citation. I rejected leaving p. 31: the energy total and diesel are there, but the tower count is on p. 4. The arithmetic is right once both pages are used.
+
+**Page that decides it:** IHS Towers 2025 Sustainability Report, PDF p. 31, for the energy total and diesel; PDF p. 4, for the tower count.
+
+**Evidence:**
+
+- p. 31: `In 2025, the Group’s total energy consumption was 3,833,903 MWh`; table `Diesel (tower) ... 3,426,268`.
+- p. 4: `As of December 31, 2025, our tower count of 37,590 positions us as one of the largest independent tower operators in the world by tower count.`
+
+**Why the replacement:** The energy total and diesel are on p. 31; the 37,590 tower count is on p. 4. 3,833,903 / 37,590 = 101.99, so 102.0 is correct.
+
+**State:** `awaiting approval`
+
+## 99. Tower-boundary comparison: rest the American Tower clause on the supplement
+
+**Chapter and line:** `corpus/20-calculation-recipes.md:145`
+
+**Sentence as it stands:**
+
+```text
+American Tower reports customer equipment energy in Scope 3 Category 13 and excludes it from the per-site energy; Cellnex divides the total energy used at a site by the energy its customers' equipment consumes, its Tower Energy Efficiency Index, so the energy it reports includes equipment it does not own `[CELLNEX-2025, p. 97]`; IHS Towers carries the diesel it generates for its tenants `[IHS-2025, p. 31]`.
+```
+
+**Proposed sentence — wording and citation route:**
+
+```text
+American Tower excludes energy consumed by customer equipment at its sites from its Scope 1 and 2 inventory and reports that energy in Scope 3, Category 13 (downstream leased assets). `[AMERICAN-TOWER-2025, supplement p. 2, note 4]`
+```
+
+**Route taken:** wording. I rejected adding the supplement to the existing sentence because it also says Cellnex divides by its customers' equipment energy and IHS carries tenant diesel. Cellnex p. 97 calls the denominator `energy consumed telecom equipment`, and IHS p. 31 prints `Diesel (tower)`, not tenant diesel. The corrected sentence should rest on the American Tower supplement, the only source that states the exclusion and the Category 13 treatment.
+
+**Page that decides it:** American Tower 2025 Energy and Greenhouse Gas Emissions Data supplement, p. 2, note 4. The queue's earlier extra PDF named AT&T's report; the held supplement text is `.verify/text/american-tower-energy-ghg-data-supplement-2025.txt`.
+
+**Evidence:**
+
+- Supplement p. 2, note 4: `Our scope 1 and 2 GHG emissions inventory includes American Tower’s global asset portfolio ... and excludes energy consumed by customer equipment at American Tower sites. This customer-related energy consumption is reported in our scope 3, category 13 downstream leased assets GHG emissions.`
+- Cellnex p. 97: `TEEI = total energy used at the site / energy consumed telecom equipment`; `TEEI shows how much extra energy is needed to run the site compared to the energy actually used for connectivity.`
+- IHS p. 31: `Diesel (tower) ... 3,426,268`.
+
+**Why the replacement:** The supplement is the only source that states the customer-equipment exclusion and its Category 13 treatment; the Cellnex and IHS pages do not support the sentence's customers' equipment and tenant diesel wording.
+
+**State:** `awaiting approval`
+
+## 100. PCAF project finance: use total equity and debt
+
+**Chapter and line:** `corpus/20-calculation-recipes.md:176`
+
+**Sentence as it stands:**
+
+```text
+For project finance, use outstanding project debt or equity divided by total project cost. `[PCAF, Part A, "Attribution of emissions", p. 41]`
+```
+
+**Proposed sentence — wording and citation route:**
+
+```text
+For project finance, use the institution's outstanding project debt or equity divided by the total equity and debt of the financed project. `[PCAF, Part A, "Attribution of emissions", p. 41; §5.3, p. 67]`
+```
+
+**Route taken:** wording. I rejected changing only the page: the page would still print total equity and debt, not total project cost. The general p. 41 and the project-finance §5.3 p. 67 use the same denominator.
+
+**Page that decides it:** PCAF Part A, "Attribution of emissions", p. 41, for the general attribution factor; §5.3, p. 67, for project finance.
+
+**Evidence:**
+
+- p. 41: `This principle defines that the attribution factor for all asset classes is calculated by determining the attribution factor of the outstanding amount of a financial institution over the total equity and debt of the company, project, property, etc.`
+- p. 67: `the attribution factor, which is the ratio between the institution’s outstanding amount (numerator) and the total equity and debt of the financed project (denominator).`
+
+**Why the replacement:** PCAF uses total equity and debt, not total project cost. The sentence's denominator is not the standard's.
 
 **State:** `awaiting approval`
