@@ -2,10 +2,10 @@
 
 Date: 2026-12-13.
 
-This file holds the fourteen chapter sentences that the claim checks found
+This file holds the fifteen chapter sentences that the claim checks found
 `unsupported` or `overstated` at the page they name. The owner approved the
 first three; they were applied in commit
-`386e22a0cfd1075756eee737d7877052c7e734fc`. The other eleven are proposals and
+`386e22a0cfd1075756eee737d7877052c7e734fc`. The other twelve are proposals and
 await approval. Each section gives the sentence as it stands, the proposed
 sentence (or the applied sentence for the first three), the page that decides
 it, and the evidence. The state of every section is `applied` or `awaiting
@@ -27,6 +27,7 @@ approval`.
 | 41 | `corpus/07-cat3-fuel-energy-related.md:26` | `overstated` at Table 5.5 | `awaiting approval` |
 | 44 | `corpus/07-cat3-fuel-energy-related.md:79` | `unsupported` at §7.5 | `awaiting approval` |
 | 49 | `corpus/09-downstream-non-use.md:112` | `overstated` at p. 15 | `awaiting approval` |
+| 58 | `corpus/10-cat11-use-of-sold-products.md:37` | `overstated` at ch. 2 | `awaiting approval` |
 
 **Commit that applied the first three:** `386e22a0cfd1075756eee737d7877052c7e734fc`.
 
@@ -464,5 +465,38 @@ Without it, the lease does not state the split. `[NGMN-ESR, §2.2, p. 15]`
 **Why the replacement:** The page says the split can be in the contract and the
 emissions are allocated to the operator's Category 8; it does not say they can
 disappear. The proposal narrows the consequence to what the page states.
+
+**State:** `awaiting approval`
+
+## 58. ICT method and sold equipment: narrow the claim
+
+**Chapter and line:** `corpus/10-cat11-use-of-sold-products.md:37`
+
+**Sentence as it stands:**
+
+```text
+The GHG Protocol ICT Sector Guidance treats a telecommunications network service as a product system with a functional unit and a defined boundary, which is the right frame when equipment is sold to another operator. `[GHGP-ICT, ch. 2, §2.3]`
+```
+
+**Proposed sentence — wording route:**
+
+```text
+The GHG Protocol ICT Sector Guidance treats a telecommunications network service as a product system with a functional unit and a defined boundary. `[GHGP-ICT, ch. 2, §2.3]`
+```
+
+**Citation route:** Keep the sentence and add a page that applies the method to sold equipment. No held page does. GHGP-ICT p. 2-45 assumes that equipment would be `reused/resold for other contracts`, and p. 3-12 gives `equipment sold on` as an example; both pages only allocate embodied emissions between the service period and the life outside it. Neither says the method is the right frame for a sale to another operator. This route has no page, so I do not propose a citation.
+
+**Page that decides it:** GHGP-ICT ch. 2, §2.3, printed pp. 2-5 and 2-7 (PDF pp. 43 and 45). The only pages that mention resale are printed pp. 2-45 and 3-12 (PDF pp. 83 and 105); they do not decide the claim.
+
+**Evidence:**
+
+- p. 2-5: `This chapter forms part of the ICT Sector Guidance, built on the Greenhouse Gas Protocol Product Life Cycle Accounting and Reporting Standard (Product Standard) and covers telecommunications network services (TNS).` `The chapter provides guidance on the following key items: Establishing the scope of TNS; Defining the functional unit; Boundary setting (including defining TNS life cycle stages and elements)`.
+- p. 2-7: `2.3 Establishing the scope of a TNS GHG inventory` `2.3.1 Defining the functional unit`.
+- p. 2-45: `it is expected (from company policy) that the equipment would be reused/resold for other contracts. To account for the appropriate amount of embodied emissions for the case study, an allocation factor of 3/7 was used for all equipment.`
+- p. 3-12: `Note: for equipment that is used for other purposes outside the lifetime of the DMS (e.g., equipment sold on, or reused at the end of the DMS life), then the embodied emissions of the equipment should be allocated between the DMS service period and the life outside the DMS.`
+
+**Why the replacement:** The page supports the TNS method: it is built on the Product Standard and covers scope, functional unit and boundary setting. It does not say the method is the right frame when equipment is sold to another operator. The wording route drops that evaluation.
+
+**Which route:** I would take the wording route, because the held pages support the TNS method for a service and no page applies it to equipment sold to another operator.
 
 **State:** `awaiting approval`
