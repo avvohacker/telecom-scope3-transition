@@ -2,19 +2,29 @@
 
 Date: 2026-12-13.
 
-This file holds the three chapter sentences that the claim checks found
-`unsupported` at the page they name. The owner approved all three. They were
-applied in commit `386e22a0cfd1075756eee737d7877052c7e734fc`. Each section gives
-the sentence before the replacement, the applied sentence, the page that
-decides it, and the evidence. The state of every section is `applied`.
+This file holds the ten chapter sentences that the claim checks found
+`unsupported` or `overstated` at the page they name. The owner approved the
+first three; they were applied in commit
+`386e22a0cfd1075756eee737d7877052c7e734fc`. The other seven are proposals and
+await approval. Each section gives the sentence as it stands, the proposed
+sentence (or the applied sentence for the first three), the page that decides
+it, and the evidence. The state of every section is `applied` or `awaiting
+approval`.
 
 | # | Chapter and line | Verdict | State |
 |---:|---|---|---|
 | 2 | `corpus/20-calculation-recipes.md:141` | `unsupported` at p. 101 | `applied` |
 | 7 | `corpus/00-telecom-value-chain.md:66` | `unsupported` at p. 33 | `applied` |
 | 8 | `corpus/00-telecom-value-chain.md:80` | `unsupported` at p. 3 | `applied` |
+| 13 | `corpus/01-scopes-boundaries-consolidation.md:41` | `overstated` at ch. 11 | `awaiting approval` |
+| 15 | `corpus/01-scopes-boundaries-consolidation.md:65` | `unsupported` at p. 15 | `awaiting approval` |
+| 22 | `corpus/02-scope3-categories.md:76` | `unsupported` at §5.4 | `awaiting approval` |
+| 24 | `corpus/02-scope3-categories.md:78` | `unsupported` at ch. 6 | `awaiting approval` |
+| 25 | `corpus/02-scope3-categories.md:80` | `unsupported` at p. 41 | `awaiting approval` |
+| 28 | `corpus/03-data-quality-uncertainty.md:31` | `overstated` at §7.3 | `awaiting approval` |
+| 30 | `corpus/04-emission-factors.md:56` | `overstated` at the WTT worksheets | `awaiting approval` |
 
-**Commit that applied them:** `386e22a0cfd1075756eee737d7877052c7e734fc`.
+**Commit that applied the first three:** `386e22a0cfd1075756eee737d7877052c7e734fc`.
 
 ## 2. Cellnex energy per site: change the page citation
 
@@ -111,3 +121,222 @@ analysis. The recommendation is the chapter's, not the GSMA's. The replacement
 states the aggregate explicitly and leaves the recommendation uncited.
 
 **State:** `applied`
+
+## 13. Consolidation approach: attribute the requirement to the Corporate Standard
+
+**Chapter and line:** `corpus/01-scopes-boundaries-consolidation.md:41`
+
+**Sentence as it stands:**
+
+```text
+The Scope 3 Standard requires the consolidation approach to be disclosed together with the inventory. `[GHGP-S3, ch. 11]`
+```
+
+**Proposed sentence:**
+
+```text
+The Corporate Standard requires the consolidation approach to be disclosed together with the inventory. `[GHGP-CORP, ch. 9]`
+```
+
+**Page that decides it:** GHG Protocol Corporate Standard, chapter 9, printed
+p. 63 (PDF p. 65). The cited Scope 3 Standard chapter 11, printed p. 119 (PDF
+p. 121), requires a Scope 1 and 2 report in conformance with the Corporate
+Standard; it does not itself name the consolidation approach.
+
+**Evidence:**
+
+- GHGP-CORP p. 63: `An outline of the organizational boundaries chosen, including the chosen consolidation approach.`
+- GHGP-S3 p. 119: `A scope 1 and scope 2 emissions report in conformance with the GHG Protocol Corporate Standard`.
+
+**Why the replacement:** The Scope 3 Standard requires the Scope 1 and 2
+report to conform to the Corporate Standard. Chapter 9 of the Corporate
+Standard is the text that names the consolidation approach. The proposal
+narrows the subject to the standard that states the requirement and moves the
+citation to the page that prints it.
+
+**State:** `awaiting approval`
+
+## 15. Contract clause: state the split, not who measures and reports
+
+**Chapter and line:** `corpus/01-scopes-boundaries-consolidation.md:65`
+
+**Sentence as it stands:**
+
+```text
+Contracts should state who measures and reports the energy. `[ITU-SUP57, Category 8]` `[NGMN-ESR, §2.2, p. 15]`
+```
+
+**Proposed sentence:**
+
+```text
+Contracts can state the split of energy consumption. `[NGMN-ESR, §2.2, p. 15]`
+```
+
+**Page that decides it:** NGMN-ESR, §2.2, p. 15.
+
+**Evidence:**
+
+- p. 15: `For more ease, the split can be mentioned on the legally binding contract between the lessor and the tenant.`
+- p. 15: `For more accurate reporting, it is desirable for lessors to make metering provisions so that all operators using a shared site can get an accurate view of their own equipment energy consumption.`
+- The `ITU-SUP57` file is not held, so its Category 8 text could not be checked.
+
+**Why the replacement:** The page says the split can be mentioned in the
+contract and that metering provisions are desirable. It does not say contracts
+should state who measures and reports the energy. The proposal narrows the
+clause to the split and drops the unheld citation.
+
+**State:** `awaiting approval`
+
+## 22. Supplier inventory: cite the scope definition
+
+**Chapter and line:** `corpus/02-scope3-categories.md:76`
+
+**Sentence as it stands:**
+
+```text
+The supplier reports its own operational emissions in its Scope 1-2. `[GHGP-S3, §5.4]`
+```
+
+**Proposed sentence:**
+
+```text
+The supplier reports its own operational emissions in its Scope 1-2. `[GHGP-S3, ch. 1]`
+```
+
+**Page that decides it:** GHGP-S3 chapter 1, printed p. 5 (PDF p. 7).
+
+**Evidence:**
+
+- p. 5: `The Corporate Standard classifies a company’s direct and indirect GHG emissions into three “scopes,” and requires that companies account for and report all scope 1 emissions (i.e., direct emissions from owned or controlled sources) and all scope 2 emissions (i.e., indirect emissions from the generation of purchased energy consumed by the reporting company).`
+
+**Why the replacement:** Section 5.4 defines the 15 categories and their
+mutual exclusivity; it does not describe the supplier's own inventory.
+Chapter 1 defines Scope 1 and Scope 2, and a supplier's operational emissions
+are its Scope 1 and 2. The proposal changes only the citation.
+
+**State:** `awaiting approval`
+
+## 24. Category 3: cite Appendix B, not the Scope 2 calculation chapter
+
+**Chapter and line:** `corpus/02-scope3-categories.md:78`
+
+**Sentence as it stands:**
+
+```text
+**Category 3 excludes the combustion emissions already in Scope 1 or 2.** It covers the upstream fuel chain and grid losses only. `[GHGP-S2, ch. 6]`
+```
+
+**Proposed sentence:**
+
+```text
+**Category 3 excludes the combustion emissions already in Scope 1 or 2.** It covers the upstream fuel chain and grid losses only. `[GHGP-S2, Appendix B, p. 96]`
+```
+
+**Page that decides it:** GHGP-S2 Appendix B, printed p. 96 (PDF p. 98).
+Chapter 6, printed p. 49 (PDF p. 51), is headed `CHAPTER 6 Calculating
+Emissions` and calculates Scope 2 emissions.
+
+**Evidence:**
+
+- Appendix B p. 96: `For an energy consumer, category 3 includes upstream emissions from fuel extraction and processing prior to its combustion (known as the cradle-to-gate emissions) as well as the energy consumed (e.g. “lost”) during transmission and distribution.`
+- Chapter 6 p. 49: `CHAPTER 6 Calculating Emissions`.
+
+**Why the replacement:** The sentence is correct, but chapter 6 does not
+discuss Category 3. The Category 3 text is in Appendix B. The proposal changes
+only the citation.
+
+**State:** `awaiting approval`
+
+## 25. Category 15: cite the category definition, not the attribution method
+
+**Chapter and line:** `corpus/02-scope3-categories.md:80`
+
+**Sentence as it stands:**
+
+```text
+**Category 15 follows the money.** Equity and debt in joint ventures and funds belong there, not in Category 1. `[PCAF, Part A, "Attribution of emissions", p. 41]`
+```
+
+**Proposed sentence:**
+
+```text
+**Category 15 follows the money.** Equity and debt in joint ventures and funds belong there, not in Category 1. `[GHGP-S3, §5.5, Category 15]`
+```
+
+**Page that decides it:** GHGP-S3 §5.5 Category 15, printed p. 51 (PDF p. 53).
+
+**Evidence:**
+
+- p. 51: `This category includes scope 3 emissions associated with the reporting company’s investments in the reporting year, not already included in scope 1 or scope 2.`
+- p. 51: `For purposes of GHG accounting, this standard divides financial investments into four types: Equity investments, Debt investments, Project finance, Managed investments and client services.`
+- p. 51: `Investments not included in the company’s scope 1 or scope 2 emissions are included in scope 3, in this category.`
+
+**Why the replacement:** PCAF p. 41 gives the attribution factor for financed
+emissions, not the category boundary. The Scope 3 Standard defines Category 15
+and lists equity and debt investments as types it covers; a joint venture or a
+fund is one of those investment types. The proposal changes only the citation.
+
+**State:** `awaiting approval`
+
+## 28. Box 7.2: correct the worst grade
+
+**Chapter and line:** `corpus/03-data-quality-uncertainty.md:31`
+
+**Sentence as it stands:**
+
+```text
+The standard provides an example scoring rubric in Box 7.2: data from the same technology, less than three years old, from the same area, covering all relevant sites and verified by measurement scores best; data from a different technology, older than ten years or from a different area scores worst. `[GHGP-S3, §7.3]`
+```
+
+**Proposed sentence:**
+
+```text
+The standard provides an example scoring rubric in Box 7.2: data from the same technology, less than three years old, from the same area, covering all relevant sites and verified by measurement scores best; data from a different technology or from a different area scores fair, and data older than ten years scores poor. `[GHGP-S3, §7.3]`
+```
+
+**Page that decides it:** GHGP-S3 §7.3, Box 7.2, printed p. 77 (PDF p. 79).
+
+**Evidence:**
+
+- `Very good`: `Data generated using the same technology`; `Data with less than 3 years of difference`; `Data from the same area`; `Data from all relevant sites over an adequate time period to even out normal fluctuations`; `Verified data based on measurements`.
+- `Fair`: `Data generated using a different technology`; `Data with less than 10 years of difference`; `Data from a different area`.
+- `Poor`: `Data where technology is unknown`; `Data with more than 10 years of difference or the age of the data are unknown`; `Data from an area that is unknown`.
+
+**Why the replacement:** The best half matches the `Very good` row. The worst
+half does not: a different technology and a different area are `Fair`, not the
+worst score. Only data older than ten years (or of unknown age) is `Poor`. The
+proposal corrects the grades; the citation stays.
+
+**State:** `awaiting approval`
+
+## 30. WTT factors: narrow the category to the scope the sheets print
+
+**Chapter and line:** `corpus/04-emission-factors.md:56`
+
+**Sentence as it stands:**
+
+```text
+These belong in Category 3, not in the Scope 1 or Scope 2 totals. `[DESNZ-2026, "WTT- UK electricity" and "WTT- fuels" worksheets]`
+```
+
+**Proposed sentence:**
+
+```text
+These belong in Scope 3, not in the Scope 1 or Scope 2 totals. `[DESNZ-2026, "WTT- UK electricity" and "WTT- fuels" worksheets]`
+```
+
+**Page that decides it:** DESNZ 2026 workbook, worksheets `WTT- UK
+electricity` and `WTT- fuels`, rows 4-7.
+
+**Evidence:**
+
+- `WTT- UK electricity` rows 4-7: `Scope: Scope 3`; `Well-to-tank (WTT) conversion factors for UK electricity should be used to report the Scope 3 emissions of extraction, refining and transportation of primary fuels before their use in the generation of electricity.`
+- `WTT- fuels` rows 4-7: `Scope: Scope 3`; `Well-to-tank (WTT) fuels conversion factors should be used to account for the upstream Scope 3 emissions associated with extraction, refining and transportation of the raw fuel sources to an organisation’s site (or asset), prior to combustion.`
+
+**Why the replacement:** The sheets label the factors `Scope: Scope 3` and
+describe them as upstream emissions before combustion. They do not print
+`Category 3`. The proposal narrows `Category 3` to the scope the sheets state.
+If the owner wants to keep `Category 3`, the sentence needs a second citation
+to GHGP-S2 Appendix B, p. 96, which prints the category number.
+
+**State:** `awaiting approval`
