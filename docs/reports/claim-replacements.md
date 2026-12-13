@@ -2,10 +2,11 @@
 
 Date: 2026-12-13.
 
-This file holds the twenty-nine chapter sentences that the claim checks found
-`unsupported` or `overstated` at the page they name. The owner approved the
-first three; they were applied in commit
-`386e22a0cfd1075756eee737d7877052c7e734fc`. The other twenty-six are proposals and
+This file holds the thirty-three chapter sentences that the claim checks
+selected for an owner decision: the `unsupported` and `overstated` rows, plus
+two `supported` rows whose sentence also cites a file that is not held. The
+owner approved the first three; they were applied in commit
+`386e22a0cfd1075756eee737d7877052c7e734fc`. The other thirty are proposals and
 await approval. Each section gives the sentence as it stands, the proposed
 sentence (or the applied sentence for the first three), the page that decides
 it, and the evidence. The state of every section is `applied` or `awaiting
@@ -42,6 +43,10 @@ approval`.
 | 98 | `corpus/20-calculation-recipes.md:141` | `overstated` at p. 31 | `awaiting approval` |
 | 99 | `corpus/20-calculation-recipes.md:145` | `overstated` at p. 97 | `awaiting approval` |
 | 100 | `corpus/20-calculation-recipes.md:176` | `overstated` at p. 41 | `awaiting approval` |
+| 101 | `corpus/21-enablement-avoided-emissions.md:33` | `supported` at pp. 19-20 | `awaiting approval` |
+| 103 | `corpus/22-csrd-esrs-2026.md:23` | `supported` at p. 68/72 | `awaiting approval` |
+| 105 | `corpus/22-csrd-esrs-2026.md:36` | `overstated` at Art. 5(1) | `awaiting approval` |
+| 106 | `corpus/22-csrd-esrs-2026.md:36` | `overstated` at Art. 5(2) | `awaiting approval` |
 
 **Commit that applied the first three:** `386e22a0cfd1075756eee737d7877052c7e734fc`.
 
@@ -926,5 +931,120 @@ For project finance, use the institution's outstanding project debt or equity di
 - p. 67: `the attribution factor, which is the ratio between the institution’s outstanding amount (numerator) and the total equity and debt of the financed project (denominator).`
 
 **Why the replacement:** PCAF uses total equity and debt, not total project cost. The sentence's denominator is not the standard's.
+
+**State:** `awaiting approval`
+
+## 101. Product Standard and FAQ: keep the sentence; GHGP-PRODUCT is not held
+
+**Chapter and line:** `corpus/21-enablement-avoided-emissions.md:33`
+
+**Sentence as it stands:**
+
+```text
+The GHG Protocol Product Standard is explicit that avoided emissions shall not be deducted from a product's inventory but may be reported separately, and the Scope 3 FAQ says the same for corporate inventories. `[GHGP-PRODUCT, §11.2-11.3.2]` `[GHGP-FAQ, Q12, pp. 19-20]`
+```
+
+**Proposed sentence — no change:**
+
+```text
+The GHG Protocol Product Standard is explicit that avoided emissions shall not be deducted from a product's inventory but may be reported separately, and the Scope 3 FAQ says the same for corporate inventories. `[GHGP-PRODUCT, §11.2-11.3.2]` `[GHGP-FAQ, Q12, pp. 19-20]`
+```
+
+**Route taken:** no change. The held Scope 3 FAQ Q12, pp. 19-20 states that avoided emissions must be reported separately and not deducted from the scope 3 inventory. The GHGP-PRODUCT key has no held file, so the verdict rests on the FAQ; the Product Standard clause is not checked here.
+
+**Page that decides it:** GHGP Scope 3 FAQ, Q12, p. 19 (PDF p. 19); the row names pp. 19-20. The GHGP-PRODUCT key has no held file.
+
+**Evidence:**
+
+- Q12, p. 19: `Any estimates of avoided emissions must be reported separately from a company’s scope 1, scope 2, and scope 3 emissions, rather than included or deducted from the scope 3 inventory.`
+
+**Why the note:** The held FAQ supports the corporate-inventory clause; the missing GHGP-PRODUCT file is named above and is not the basis of the verdict.
+
+**State:** `awaiting approval`
+
+## 103. 2026 ESRS headings: keep the sentence; ESRS-2023-2772 is not held
+
+**Chapter and line:** `corpus/22-csrd-esrs-2026.md:23`
+
+**Sentence as it stands:**
+
+```text
+In the 2026 ESRS, E1-6 is **Targets related to climate change**, and E1-8 is **Gross Scope 1, 2, 3 GHG emissions** `[ESRS-2023-2772, ESRS E1-6, para. 44]` `[ESRS-2026-1563, ESRS E1-6, para. 23]` `[ESRS-2026-1563, ESRS E1-8, para. 29]`.
+```
+
+**Proposed sentence — no change:**
+
+```text
+In the 2026 ESRS, E1-6 is **Targets related to climate change**, and E1-8 is **Gross Scope 1, 2, 3 GHG emissions** `[ESRS-2023-2772, ESRS E1-6, para. 44]` `[ESRS-2026-1563, ESRS E1-6, para. 23]` `[ESRS-2026-1563, ESRS E1-8, para. 29]`.
+```
+
+**Route taken:** no change. The held 2026 ESRS gives the headings at p. 68 and p. 72. The ESRS-2023-2772 key has no held file, so the verdict rests on the 2026 ESRS; the 2023 citation is not checked. The E1-8 heading prints `scope` in lower case; the sentence’s capital `Scope` is typographic.
+
+**Page that decides it:** ESRS E1-6, p. 68 (PDF p. 68); ESRS E1-8, p. 72 (PDF p. 72). The ESRS-2023-2772 key has no held file.
+
+**Evidence:**
+
+- p. 68: `Disclosure Requirement E1-6 – Targets related to climate change`
+- p. 72: `Disclosure Requirement E1-8 – Gross scope 1, 2, 3 GHG emissions`
+
+**Why the note:** The 2026 headings match; the missing ESRS-2023-2772 file is named above and is not the basis of the verdict.
+
+**State:** `awaiting approval`
+
+## 105. CSRD transposition: separate the two deadlines
+
+**Chapter and line:** `corpus/22-csrd-esrs-2026.md:36`
+
+**Sentence as it stands:**
+
+```text
+Member States must transpose the Directive by 19 March 2027, so the national text and any transitional option should be checked before a company concludes that it is in or out `[CSRD-2026-470, Art. 5(1)]`.
+```
+
+**Proposed sentence — wording and citation route:**
+
+```text
+Member States must bring into force the laws, regulations and administrative provisions necessary to comply with Articles 1 to 3 by 19 March 2027, and with Article 4 by 26 July 2028, so the national text and any transitional option should be checked before a company concludes that it is in or out. `[CSRD-2026-470, Art. 5(1), p. 35]`
+```
+
+**Route taken:** wording and citation. I rejected keeping the single 19 March 2027 date: it covers Articles 1 to 3; Article 4 has 26 July 2028.
+
+**Page that decides it:** Art. 5(1), p. 35 (PDF p. 35), for both transposition deadlines: 19 March 2027 for Articles 1 to 3, and 26 July 2028 for Article 4.
+
+**Evidence:**
+
+- p. 35: `Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with Articles 1, 2 and 3 by 19 March 2027.`
+- p. 35: `Member States shall bring into force the laws, regulations and administrative provisions necessary to comply with Article 4 by 26 July 2028.`
+
+**Why the replacement:** The old sentence applied 19 March 2027 to the whole Directive. Art. 5(1) gives 19 March 2027 for Articles 1 to 3 and 26 July 2028 for Article 4.
+
+**State:** `awaiting approval`
+
+## 106. CSRD application date: use recital 31, not Art. 5(2)
+
+**Chapter and line:** `corpus/22-csrd-esrs-2026.md:36`
+
+**Sentence as it stands:**
+
+```text
+The new scope applies to financial years beginning on or after 1 January 2027 `[CSRD-2026-470, recital 31; Art. 5(2)]`.
+```
+
+**Proposed sentence — wording and citation route:**
+
+```text
+The new scope applies to financial years beginning on or after 1 January 2027. `[CSRD-2026-470, recital 31, p. 8]` The transposition clause is Art. 5(1), p. 35: 19 March 2027 for Articles 1 to 3 and 26 July 2028 for Article 4.
+```
+
+**Route taken:** wording and citation. I rejected keeping `Art. 5(2)`: that clause is transposition. Recital 31 gives the application date; Art. 5(1) gives the two transposition dates.
+
+**Page that decides it:** Recital 31, p. 8 (PDF p. 8), for the 1 January 2027 application date; Art. 5(1), p. 35 (PDF p. 35), for 19 March 2027 (Articles 1 to 3) and 26 July 2028 (Article 4).
+
+**Evidence:**
+
+- Recital 31, p. 8: `For financial years starting on or after 1 January 2027, Article 5(2), first subparagraph, point (b), of Directive (EU) 2022/2464 ... should apply.` `... undertakings ... will fall outside the scope of this Directive as of financial years starting on or after 1 January 2027.`
+- Art. 5(1), p. 35: `Member States shall bring into force ... Articles 1, 2 and 3 by 19 March 2027.` `... Article 4 by 26 July 2028.`
+
+**Why the replacement:** The old sentence mixed the 1 January 2027 application date with a citation to Art. 5(2), which is transposition. Recital 31 gives the application date; Art. 5(1) gives 19 March 2027 and 26 July 2028.
 
 **State:** `awaiting approval`
