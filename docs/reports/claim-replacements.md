@@ -169,7 +169,7 @@ Contracts should state who measures and reports the energy. `[ITU-SUP57, Categor
 **Proposed sentence:**
 
 ```text
-Contracts can state the split of energy consumption. `[NGMN-ESR, §2.2, p. 15]`
+Contracts can state the split of emissions. `[NGMN-ESR, §2.2, p. 15]`
 ```
 
 **Page that decides it:** NGMN-ESR, §2.2, p. 15.
@@ -177,13 +177,14 @@ Contracts can state the split of energy consumption. `[NGMN-ESR, §2.2, p. 15]`
 **Evidence:**
 
 - p. 15: `For more ease, the split can be mentioned on the legally binding contract between the lessor and the tenant.`
+- p. 15: `In this case, such split emissions should not be counted in scopes 1 and 2 for the tower company, but in scope 3.8 “upstream leased assets” for the operator`.
 - p. 15: `For more accurate reporting, it is desirable for lessors to make metering provisions so that all operators using a shared site can get an accurate view of their own equipment energy consumption.`
 - The `ITU-SUP57` file is not held, so its Category 8 text could not be checked.
 
-**Why the replacement:** The page says the split can be mentioned in the
-contract and that metering provisions are desirable. It does not say contracts
-should state who measures and reports the energy. The proposal narrows the
-clause to the split and drops the unheld citation.
+**Why the replacement:** The page says the split of emissions can be
+mentioned in the contract and that metering provisions are desirable. It does
+not say contracts should state who measures and reports the energy. The
+proposal narrows the clause to the split and drops the unheld citation.
 
 **State:** `awaiting approval`
 
