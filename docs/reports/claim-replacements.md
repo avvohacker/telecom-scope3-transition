@@ -2,10 +2,10 @@
 
 Date: 2026-12-13.
 
-This file holds the seventeen chapter sentences that the claim checks found
+This file holds the twenty-one chapter sentences that the claim checks found
 `unsupported` or `overstated` at the page they name. The owner approved the
 first three; they were applied in commit
-`386e22a0cfd1075756eee737d7877052c7e734fc`. The other fourteen are proposals and
+`386e22a0cfd1075756eee737d7877052c7e734fc`. The other eighteen are proposals and
 await approval. Each section gives the sentence as it stands, the proposed
 sentence (or the applied sentence for the first three), the page that decides
 it, and the evidence. The state of every section is `applied` or `awaiting
@@ -30,6 +30,10 @@ approval`.
 | 58 | `corpus/10-cat11-use-of-sold-products.md:37` | `overstated` at ch. 2 | `awaiting approval` |
 | 65 | `corpus/12-network-energy-efficiency.md:23` | `overstated` at p. 3 | `awaiting approval` |
 | 70 | `corpus/13-renewables-self-generation.md:56` | `overstated` at criterion 8 | `awaiting approval` |
+| 71 | `corpus/13-renewables-self-generation.md:66` | `unsupported` at §7.4 | `awaiting approval` |
+| 72 | `corpus/13-renewables-self-generation.md:80` | `overstated` at p. 3 | `awaiting approval` |
+| 75 | `corpus/14-circular-economy.md:66` | `overstated` at p. 26 | `awaiting approval` |
+| 79 | `corpus/15-supplier-engagement.md:101` | `overstated` at C17-C20 | `awaiting approval` |
 
 **Commit that applied the first three:** `386e22a0cfd1075756eee737d7877052c7e734fc`.
 
@@ -559,5 +563,126 @@ If no residual mix is available, disclose that an adjusted emissions factor is n
 - p. 65: `Reporters may provide other information about the magnitude of this error, where it is available`.
 
 **Why the replacement:** The page requires disclosure of the missing adjusted factor, not the proxy used.
+
+**State:** `awaiting approval`
+
+## 71. Solar and battery embodied emissions: cite the Scope 3 Standard
+
+**Chapter and line:** `corpus/13-renewables-self-generation.md:66`
+
+**Sentence as it stands:**
+
+```text
+The embodied emissions of panels, inverters, structures and batteries belong in Category 2 if capitalised, or Category 1 if expensed. `[GHGP-S2, §7.4]`
+```
+
+**Proposed sentence — citation route:**
+
+```text
+The embodied emissions of panels, inverters, structures and batteries belong in Category 2 if capitalised, or Category 1 if expensed. `[GHGP-S3, §5.2 and §5.3]`
+```
+
+**Route taken:** citation. I rejected the wording route that drops the Category 1/2 classification: the split is correct, and the defect is the source.
+
+**Page that decides it:** GHGP-S3 §5.2 (Category 1) and §5.3 (Category 2), printed p. 39 (PDF p. 41) for the capital-goods test. The cited GHGP-S2 §7.4, printed p. 62 (PDF p. 64), covers dual reporting and has no Category 1 or 2 rule.
+
+**Evidence:**
+
+- GHGP-S2 p. 62: `7.4 Dual reporting` `Dual reporting allows companies to compare their individual purchasing decisions to the overall GHG-intensity of the grids on which they operate.`
+- GHGP-S3 p. 39: `In financial accounting, capital goods are treated as fixed assets or as plant, property, and equipment (PP&E).` `Companies should follow their own financial accounting procedures to determine whether to account for a purchased product as a capital good in this category or as a purchased good or service in category 1.`
+- GHGP-S3 p. 39: `Scope 3 emissions from capital goods are reported in category 2 (Capital goods), rather than category 1 (Purchased goods and services).`
+
+**Why the replacement:** §7.4 covers dual reporting; the Category 1/2 split is in the Scope 3 Standard.
+
+**State:** `awaiting approval`
+
+## 72. Location-based reality: cite the definition
+
+**Chapter and line:** `corpus/13-renewables-self-generation.md:80`
+
+**Sentence as it stands:**
+
+```text
+The share is rising, but most electricity is still grid electricity, so location-based emissions remain the physical reality. `[GSMA-MNZ-2026, Executive summary, p. 3]`
+```
+
+**Proposed sentence — citation route:**
+
+```text
+The share is rising, but most electricity is still grid electricity, so location-based emissions remain the physical reality. `[GSMA-MNZ-2026, Executive summary, p. 3; GHGP-S2, §1.5.1, p. 8]`
+```
+
+**Route taken:** citation. I rejected the wording route that drops `location-based emissions remain the physical reality`: the conclusion is correct, but the GSMA page does not state the definition.
+
+**Page that decides it:** GSMA-MNZ-2026 Executive summary, printed p. 3 (PDF p. 5), for the 24% share; GHGP-S2 §1.5.1, printed p. 8 (PDF p. 10), for the location-based definition.
+
+**Evidence:**
+
+- GSMA p. 3: `The share of operators’ electricity from renewables has more than doubled from 10% in 2019 to 24% in 2024.`
+- GHGP-S2 p. 8: `A location-based method reflects the average emissions intensity of grids on which energy consumption occurs (using mostly grid-average emission factor data).`
+
+**Why the replacement:** The GSMA page gives the 24% share; the location-based definition is in §1.5.1, p. 8.
+
+**State:** `awaiting approval`
+
+## 75. ITU lifetime estimate: correct the page to p. 20
+
+**Chapter and line:** `corpus/14-circular-economy.md:66`
+
+**Sentence as it stands:**
+
+```text
+ITU-T L.1024 estimates that extending the lifetime of desktops, laptops and Wi-Fi modems by five years could avoid 80–160 MtCO2e globally, and that reusing all Wi-Fi modems produced could avoid around 10–20 MtCO2e per year. `[ITU-L1024, Tables 29-30, p. 26]`
+```
+
+**Proposed sentence — citation route:**
+
+```text
+ITU-T L.1024 estimates that extending the lifetime of desktops, laptops and Wi-Fi modems by five years could avoid 80–160 MtCO2e globally, and that reusing all Wi-Fi modems produced could avoid around 10–20 MtCO2e per year. `[ITU-L1024, Tables 29-30, p. 20]`
+```
+
+**Route taken:** citation. I rejected keeping `p. 26` as a PDF page reference: the corpus cites printed pages.
+
+**Page that decides it:** ITU-T L.1024 printed p. 20 (PDF p. 26). The sentence cites p. 26, which is the PDF page.
+
+**Evidence:**
+
+- p. 20: `In summary, emissions of 80 to 160 Mt CO2e can be avoided by extending the lifetime of desktops, laptops and modems (Wi-Fi) by 5 years.`
+- p. 20: `As shown in Table 29, annually emissions of around 10-20 Mt CO2e can be avoided globally by reusing all modems (Wi-Fi) produced.`
+
+**Why the replacement:** The data is on printed p. 20; p. 26 is the PDF page.
+
+**State:** `awaiting approval`
+
+## 79. SBTi supplier engagement: cite C23 and V1.3.2
+
+**Chapter and line:** `corpus/15-supplier-engagement.md:101`
+
+**Sentence as it stands:**
+
+```text
+Under V1.3.1, the SBTi accepts supplier engagement targets as a route to cover Scope 3 emissions, provided the target meets the applicable coverage threshold and timeframe. `[SBTI-CNZS, C17-C20]`
+```
+
+**Proposed sentence — citation route:**
+
+```text
+Under V1.3.2, the SBTi accepts supplier engagement targets as a route to cover Scope 3 emissions, provided the target states the share of emissions or procurement spend covered and is met within five years. `[SBTI-CNZS, C23, p. 40]`
+```
+
+**Route taken:** citation. I rejected keeping V1.3.1 and C17-C20: the held file is V1.3.2, and C17-C20 cover the target year and ambition.
+
+**Page that decides it:** SBTi Corporate Net-Zero Standard V1.3.2, C23, printed p. 40 (PDF p. 40).
+
+**Evidence:**
+
+- p. 40: `*C23 – Supplier or customer engagement targets: Near-term targets to drive the adoption of science-based emission reduction targets by their corporate suppliers and/or customers shall meet the following requirements:`
+- p. 40: `Formulation: Companies shall provide information in the target language on what percentage of emissions from relevant upstream and/or downstream categories is covered by the engagement target or, if that information is not available, what percentage of annual procurement spend is covered by the target.`
+- p. 40: `Timeframe: Engagement targets shall be fulfilled within a maximum of 5 years from the date the company’s target is submitted to the SBTi for validation.`
+- p. 38: `*C17 – Target year(s): Absolute and intensity-based emission reduction near-term targets shall cover a minimum of 5 years and a maximum of 10 years from the date the target is submitted to the SBTi for validation.`
+- p. 39: `C19 – Level of ambition for scope 1 and 2 targets`; `C20 – Absolute targets`.
+- The held file is V1.3.2, not V1.3.1.
+
+**Why the replacement:** C23 is the engagement criterion and the held file is V1.3.2; C17-C20 cover the target year and ambition.
 
 **State:** `awaiting approval`
