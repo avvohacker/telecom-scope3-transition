@@ -76,7 +76,7 @@ GSMA's 2026 analysis, covering 116 operators and 85% of mobile connections, foun
 | 3. Fuel- and energy-related activities | material, varies with grid and fuel mix |
 | 11. Use of sold products | material, varies with device and CPE sales |
 
-Categories 8 (upstream leased assets) and 15 (investments) each accounted for around 10% of Scope 3 where they applied. Six categories (1, 2, 3, 8, 11 and 15) account for about 92% of Scope 3, and around 60% of operators disclose at least ten categories. `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]`
+Categories 8 (upstream leased assets) and 15 (investments) each accounted for around 10% of Scope 3 where they applied. Six categories (1, 2, 3, 8, 11 and 15) account for about 92% of Scope 3 `[GSMA-MNZ-2026, p. 14]`, and around 60% of operators disclose at least ten categories `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]`.
 
 The global and national splits are not interchangeable. An OECD paper reports that, in a global assessment, the production and use of end-user devices represent about 57% of the annual carbon footprint of the ICT sector, compared with 26% for networks and 16% for data centres; a 2022 French study put devices at 79%, data centres at 16% and networks at 5%. The 2025 ADEME–Arcep update, which includes French use hosted in data centres abroad, reports 29.5 MtCO2e, or 4.4% of France's carbon footprint, with 50% from devices, 46% from data centres and 4% from networks. The differences are boundary effects, not revisions of one estimate. `[OECD-NETWORKS, p. 17]` `[ADEME-ARCEP, p. 4]`
 
@@ -90,7 +90,7 @@ The profile shifts with the business model:
 
 ## Where the numbers come from
 
-Sector-level estimates combine operator disclosures to CDP (formerly the Carbon Disclosure Project), annual reports and GSMA modelling. They are useful for orientation, not for a company inventory. A single operator should use its own activity data and its own boundary. `[GSMA-MNZ-2026, Executive summary, p. 3]` `[ITU-SUP57, §6]` Disclosure coverage has widened: the 2024 edition analysed 70 operators representing about 55% of mobile connections, while the 2026 edition covers 116 operators and 85%. `[GSMA-MNZ-2024, "Annex: Methodology"]` `[GSMA-MNZ-2026, Executive summary, p. 3]`
+Sector-level estimates combine operator disclosures to CDP (formerly the Carbon Disclosure Project), annual reports and GSMA modelling. They are useful for orientation, not for a company inventory. The GSMA figures are an industry aggregate covering 116 operators and 85% of mobile connections `[GSMA-MNZ-2026, Executive summary, p. 3]`; a single operator should use its own activity data and its own boundary. Disclosure coverage has widened: the 2024 edition analysed 70 operators representing about 55% of mobile connections, while the 2026 edition covers 116 operators and 85%. `[GSMA-MNZ-2024, "Annex: Methodology"]` `[GSMA-MNZ-2026, Executive summary, p. 3]`
 
 ITU-T Supplement 57, the sector-specific Scope 3 guidance for telecom operators, prioritises six categories: 1 (purchased goods and services), 2 (capital goods), 3 (fuel- and energy-related activities), 8 (upstream leased assets), 11 (use of sold products) and 13 (downstream leased assets). It is intended to supplement, not replace, the GHG Protocol. `[ITU-SUP57, §6, p. 8]`
 
@@ -2721,7 +2721,7 @@ emissions = sites x energy per site (kWh) x factor
 
 Use the energy per site that the tower company discloses, reconciled to the sites in the contract.
 
-What the tower companies published for 2025: American Tower reports an operational energy intensity of **11.0 MWh per communications site** company-wide, and by region 2.0 in Europe, 1.9 in the United States and Canada, 0.5 in Latin America and 53.1 in Africa and Asia-Pacific `[AMERICAN-TOWER-2025, p. 4]`. Cellnex reports **1,421,442 MWh** of total energy consumption over **113,801 sites**, which is **12.5 MWh per site** by the arithmetic of this document, not a figure the company states `[CELLNEX-2025, p. 101]`. IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MWh per tower** by the same arithmetic, of which **3,426,268 MWh** is diesel burned at the towers `[IHS-2025, p. 31]`.
+What the tower companies published for 2025: American Tower reports an operational energy intensity of **11.0 MWh per communications site** company-wide, and by region 2.0 in Europe, 1.9 in the United States and Canada, 0.5 in Latin America and 53.1 in Africa and Asia-Pacific `[AMERICAN-TOWER-2025, p. 4]`. Cellnex reports **1,421,442 MWh** of total energy consumption over **113,801 sites**, which is **12.5 MWh per site** by the arithmetic of this document, not a figure the company states `[CELLNEX-2025, pp. 67, 100]`. IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MWh per tower** by the same arithmetic, of which **3,426,268 MWh** is diesel burned at the towers `[IHS-2025, p. 31]`.
 
 **Which of the two to use.** The disclosed per-site figure, when the tower company publishes one, as American Tower does; otherwise the division of its published total by its published site count, declared as arithmetic and not as a company figure.
 

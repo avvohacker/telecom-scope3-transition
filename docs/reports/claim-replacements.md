@@ -1,30 +1,32 @@
-# Claim replacements awaiting approval
+# Claim replacements
 
-Date: 2026-12-12.
+Date: 2026-12-13.
 
-This file holds the three chapter sentences that the first ten claim checks found
-`unsupported` at the page they name. No chapter sentence has been changed. Each
-section gives the sentence as it stands, the exact replacement proposed, the
-page that decides it, and the evidence. The state of every section is
-`awaiting approval`.
+This file holds the three chapter sentences that the claim checks found
+`unsupported` at the page they name. The owner approved all three. They were
+applied in commit `386e22a0cfd1075756eee737d7877052c7e734fc`. Each section gives
+the sentence before the replacement, the applied sentence, the page that
+decides it, and the evidence. The state of every section is `applied`.
 
 | # | Chapter and line | Verdict | State |
 |---:|---|---|---|
-| 2 | `corpus/20-calculation-recipes.md:141` | `unsupported` at p. 101 | `awaiting approval` |
-| 7 | `corpus/00-telecom-value-chain.md:66` | `unsupported` at p. 33 | `awaiting approval` |
-| 8 | `corpus/00-telecom-value-chain.md:80` | `unsupported` at p. 3 | `awaiting approval` |
+| 2 | `corpus/20-calculation-recipes.md:141` | `unsupported` at p. 101 | `applied` |
+| 7 | `corpus/00-telecom-value-chain.md:66` | `unsupported` at p. 33 | `applied` |
+| 8 | `corpus/00-telecom-value-chain.md:80` | `unsupported` at p. 3 | `applied` |
+
+**Commit that applied them:** `386e22a0cfd1075756eee737d7877052c7e734fc`.
 
 ## 2. Cellnex energy per site: change the page citation
 
 **Chapter and line:** `corpus/20-calculation-recipes.md:141`
 
-**Sentence as it stands:**
+**Sentence before the replacement:**
 
 ```text
 Cellnex reports **1,421,442 MWh** of total energy consumption over **113,801 sites**, which is **12.5 MWh per site** by the arithmetic of this document, not a figure the company states `[CELLNEX-2025, p. 101]`.
 ```
 
-**Proposed sentence:**
+**Applied sentence:**
 
 ```text
 Cellnex reports **1,421,442 MWh** of total energy consumption over **113,801 sites**, which is **12.5 MWh per site** by the arithmetic of this document, not a figure the company states `[CELLNEX-2025, pp. 67, 100]`.
@@ -44,19 +46,19 @@ count. The cited p. 101 prints the Scope 1, 2 and 3 table, not these values.
 The energy total is on p. 100 and the site count is on p. 67. The quotient is
 1,421,442 / 113,801 = 12.49, so 12.5 is arithmetic and not a company figure.
 
-**State:** `awaiting approval`
+**State:** `applied`
 
 ## 7. GSMA six categories and disclosure: split the citation
 
 **Chapter and line:** `corpus/00-telecom-value-chain.md:66`
 
-**Sentence as it stands:**
+**Sentence before the replacement:**
 
 ```text
 Six categories (1, 2, 3, 8, 11 and 15) account for about 92% of Scope 3, and around 60% of operators disclose at least ten categories. `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]`
 ```
 
-**Proposed sentence:**
+**Applied sentence:**
 
 ```text
 Six categories (1, 2, 3, 8, 11 and 15) account for about 92% of Scope 3 `[GSMA-MNZ-2026, p. 14]`, and around 60% of operators disclose at least ten categories `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]`.
@@ -76,19 +78,19 @@ p. 33 does not print 92%.
 The 92% clause belongs to p. 14; the 60% clause belongs to p. 33. One p. 33
 citation cannot cover both.
 
-**State:** `awaiting approval`
+**State:** `applied`
 
 ## 8. GSMA coverage and the single-operator recommendation
 
 **Chapter and line:** `corpus/00-telecom-value-chain.md:80`
 
-**Sentence as it stands:**
+**Sentence before the replacement:**
 
 ```text
 A single operator should use its own activity data and its own boundary. `[GSMA-MNZ-2026, Executive summary, p. 3]` `[ITU-SUP57, §6]`
 ```
 
-**Proposed sentence:**
+**Applied sentence:**
 
 ```text
 The GSMA figures are an industry aggregate covering 116 operators and 85% of mobile connections `[GSMA-MNZ-2026, Executive summary, p. 3]`; a single operator should use its own activity data and its own boundary.
@@ -108,4 +110,4 @@ The GSMA figures are an industry aggregate covering 116 operators and 85% of mob
 analysis. The recommendation is the chapter's, not the GSMA's. The replacement
 states the aggregate explicitly and leaves the recommendation uncited.
 
-**State:** `awaiting approval`
+**State:** `applied`
