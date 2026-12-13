@@ -2,10 +2,10 @@
 
 Date: 2026-12-13.
 
-This file holds the ten chapter sentences that the claim checks found
+This file holds the eleven chapter sentences that the claim checks found
 `unsupported` or `overstated` at the page they name. The owner approved the
 first three; they were applied in commit
-`386e22a0cfd1075756eee737d7877052c7e734fc`. The other seven are proposals and
+`386e22a0cfd1075756eee737d7877052c7e734fc`. The other eight are proposals and
 await approval. Each section gives the sentence as it stands, the proposed
 sentence (or the applied sentence for the first three), the page that decides
 it, and the evidence. The state of every section is `applied` or `awaiting
@@ -23,6 +23,7 @@ approval`.
 | 25 | `corpus/02-scope3-categories.md:80` | `unsupported` at p. 41 | `awaiting approval` |
 | 28 | `corpus/03-data-quality-uncertainty.md:31` | `overstated` at §7.3 | `awaiting approval` |
 | 30 | `corpus/04-emission-factors.md:56` | `overstated` at the WTT worksheets | `awaiting approval` |
+| 31 | `corpus/04-emission-factors.md:100` | `overstated` at §7.4 | `awaiting approval` |
 
 **Commit that applied the first three:** `386e22a0cfd1075756eee737d7877052c7e734fc`.
 
@@ -339,5 +340,34 @@ describe them as upstream emissions before combustion. They do not print
 `Category 3`. The proposal narrows `Category 3` to the scope the sheets state.
 If the owner wants to keep `Category 3`, the sentence needs a second citation
 to GHGP-S2 Appendix B, p. 96, which prints the category number.
+
+**State:** `awaiting approval`
+
+## 31. Dual reporting: cite the requirement, not the explanation
+
+**Chapter and line:** `corpus/04-emission-factors.md:100`
+
+**Sentence as it stands:**
+
+```text
+Report both where the market offers instruments. `[GHGP-S2, §7.4]`
+```
+
+**Proposed sentence:**
+
+```text
+Report both where the market offers instruments. `[GHGP-S2, §1.5.1, p. 8]`
+```
+
+**Page that decides it:** GHGP-S2 §1.5.1, printed p. 8 (PDF p. 10). The cited
+§7.4, printed p. 62 (PDF p. 64), explains dual reporting and its benefits.
+
+**Evidence:**
+
+- p. 8: `Companies with any operations in markets providing product or supplier-specific data in the form of contractual instruments shall report scope 2 emissions in two ways and label each result according to the method: one based on the location-based method, and one based on the market-based method.`
+- p. 62: `Dual reporting allows companies to compare their individual purchasing decisions to the overall GHG-intensity of the grids on which they operate.`
+
+**Why the replacement:** Section 7.4 explains dual reporting and its benefits;
+§1.5.1, p. 8 states the requirement and the market condition.
 
 **State:** `awaiting approval`

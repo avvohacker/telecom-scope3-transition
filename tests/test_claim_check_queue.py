@@ -1,7 +1,7 @@
 """The claim-check queue page must equal what the tool derives from the data.
 
 The page is generated, so a hand edit or a stale run is a failure. The test
-runs the tool's own guard, then checks the forty recorded checks and the
+runs the tool's own guard, then checks the fifty recorded checks and the
 summary line the next turn depends on.
 """
 
@@ -28,10 +28,10 @@ class ClaimCheckQueueTest(unittest.TestCase):
     def test_the_page_exists(self):
         self.assertTrue(PAGE.is_file(), "docs/reports/claim-check-queue.md is missing")
 
-    def test_the_record_holds_the_first_forty_rows(self):
+    def test_the_record_holds_the_first_fifty_rows(self):
         data = json.loads(RECORD.read_text(encoding="utf-8"))
         self.assertEqual(data["queue_size"], 270)
-        self.assertEqual([check["order"] for check in data["checks"]], list(range(1, 41)))
+        self.assertEqual([check["order"] for check in data["checks"]], list(range(1, 51)))
 
     def test_every_check_keeps_the_three_fields(self):
         data = json.loads(RECORD.read_text(encoding="utf-8"))
@@ -49,8 +49,8 @@ class ClaimCheckQueueTest(unittest.TestCase):
     def test_the_summary_names_the_next_row(self):
         page = PAGE.read_text(encoding="utf-8")
         self.assertIn(
-            "**Queue:** 270 sentences; **checked:** 40; **verdicts:** "
-            "supported 31, overstated 4, unsupported 4, not checkable 1; **next row:** 41.",
+            "**Queue:** 270 sentences; **checked:** 50; **verdicts:** "
+            "supported 38, overstated 6, unsupported 5, not checkable 1; **next row:** 51.",
             page,
         )
 
