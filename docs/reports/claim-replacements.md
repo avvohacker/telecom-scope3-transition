@@ -2,10 +2,10 @@
 
 Date: 2026-12-13.
 
-This file holds the fifteen chapter sentences that the claim checks found
+This file holds the seventeen chapter sentences that the claim checks found
 `unsupported` or `overstated` at the page they name. The owner approved the
 first three; they were applied in commit
-`386e22a0cfd1075756eee737d7877052c7e734fc`. The other twelve are proposals and
+`386e22a0cfd1075756eee737d7877052c7e734fc`. The other fourteen are proposals and
 await approval. Each section gives the sentence as it stands, the proposed
 sentence (or the applied sentence for the first three), the page that decides
 it, and the evidence. The state of every section is `applied` or `awaiting
@@ -28,6 +28,8 @@ approval`.
 | 44 | `corpus/07-cat3-fuel-energy-related.md:79` | `unsupported` at §7.5 | `awaiting approval` |
 | 49 | `corpus/09-downstream-non-use.md:112` | `overstated` at p. 15 | `awaiting approval` |
 | 58 | `corpus/10-cat11-use-of-sold-products.md:37` | `overstated` at ch. 2 | `awaiting approval` |
+| 65 | `corpus/12-network-energy-efficiency.md:23` | `overstated` at p. 3 | `awaiting approval` |
+| 70 | `corpus/13-renewables-self-generation.md:56` | `overstated` at criterion 8 | `awaiting approval` |
 
 **Commit that applied the first three:** `386e22a0cfd1075756eee737d7877052c7e734fc`.
 
@@ -498,5 +500,64 @@ The GHG Protocol ICT Sector Guidance treats a telecommunications network service
 **Why the replacement:** The page supports the TNS method: it is built on the Product Standard and covers scope, functional unit and boundary setting. It does not say the method is the right frame when equipment is sold to another operator. The wording route drops that evaluation.
 
 **Which route:** I would take the wording route, because the held pages support the TNS method for a service and no page applies it to equipment sold to another operator.
+
+**State:** `awaiting approval`
+
+## 65. Efficiency and renewables: narrow the main-driver claim
+
+**Chapter and line:** `corpus/12-network-energy-efficiency.md:23`
+
+**Sentence as it stands:**
+
+```text
+Efficiency is the main reason operational emissions have decoupled from traffic growth: between 2019 and 2024, mobile connections rose 10% and data traffic more than quadrupled, while operational emissions fell 13%. `[GSMA-MNZ-2026, Executive summary, p. 3]`
+```
+
+**Proposed sentence — wording route:**
+
+```text
+Operational emissions fell 13% between 2019 and 2024 even as mobile connections rose 10% and data traffic more than quadrupled. Energy efficiency and renewables both cut emissions, and renewable energy was the main driver of the reduction. `[GSMA-MNZ-2026, Executive summary, p. 3]`
+```
+
+**Citation route:** Keep the original causal claim and cite a page that separates the two effects. GSMA-MNZ-2025 p. 6 says renewable energy accounted for nearly half of the reductions between 2022 and 2023, so it separates the renewable share from the rest; it does not show efficiency as the main reason. The 2026 page names renewables as the main driver. No held page supports `efficiency is the main reason`, so this route cannot keep the original sentence.
+
+**Page that decides it:** GSMA-MNZ-2026 Executive summary, printed p. 3 (PDF p. 5). GSMA-MNZ-2025 Executive summary, printed p. 6 (PDF p. 6), is the page that separates the renewable share.
+
+**Evidence:**
+
+- GSMA 2026 p. 3: `Between 2019 and 2024, operators cut emissions by 13% even as mobile connections rose 10% and data traffic more than quadrupled.`
+- GSMA 2026 p. 3: `Energy efficiency and renewables are cutting energy costs and carbon emissions.` `Renewable energy continues to be the main driver of emission reductions.`
+- GSMA 2025 p. 6: `Renewable energy is already playing a major role in reducing mobile operators’ emissions, accounting for nearly half of the reductions between 2022 and 2023.`
+
+**Why the replacement:** The page gives the 13% cut but names renewable energy as the main driver, not efficiency.
+
+**Which route:** I would take the wording route, because no held page shows efficiency as the main reason; the 2025 page separates the renewable share and points the other way.
+
+**State:** `awaiting approval`
+
+## 70. Residual mix: disclose the missing factor, not a proxy
+
+**Chapter and line:** `corpus/13-renewables-self-generation.md:56`
+
+**Sentence as it stands:**
+
+```text
+If no residual mix is available, disclose the proxy used and the risk of double counting. `[GHGP-S2, §7.5, criterion 8]`
+```
+
+**Proposed sentence:**
+
+```text
+If no residual mix is available, disclose that an adjusted emissions factor is not available or has not been estimated, and that this may result in double counting. `[GHGP-S2, §7.5, criterion 8, p. 65]`
+```
+
+**Page that decides it:** GHGP-S2 §7.5, criterion 8, printed p. 65 (PDF p. 67).
+
+**Evidence:**
+
+- p. 65: `If a residual mix is not currently available, companies shall disclose that an adjusted emissions factor is not available or has not been estimated to account for voluntary purchases and this may result in double counting between electricity consumers.`
+- p. 65: `Reporters may provide other information about the magnitude of this error, where it is available`.
+
+**Why the replacement:** The page requires disclosure of the missing adjusted factor, not the proxy used.
 
 **State:** `awaiting approval`

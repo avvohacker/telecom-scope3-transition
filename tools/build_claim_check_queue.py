@@ -395,6 +395,14 @@ def validate_record(queue: list[dict], record: dict) -> list[str]:
                             % (expected, order))
         expected = order + 1
         seen.add(order)
+        covered_by = check.get("covered_by")
+        if covered_by is not None:
+            if (not isinstance(covered_by, int) or isinstance(covered_by, bool)
+                    or not 1 <= covered_by <= len(queue)):
+                problems.append("#%d: covered_by %r is outside the queue" % (order, covered_by))
+            elif covered_by == order or covered_by not in seen:
+                problems.append("#%d: covered_by %d is not an earlier checked row"
+                                % (order, covered_by))
         row = queue[order - 1]
         for field in ("file", "line", "sentence"):
             if check.get(field) != row[field]:
@@ -439,8 +447,11 @@ def render(queue: list[dict], record: dict, today: str | None = None) -> str:
     checks = {check.get("order"): check for check in record.get("checks", [])
               if isinstance(check, dict) and isinstance(check.get("order"), int)}
     counts = {verdict: 0 for verdict in VERDICTS}
+    covered = 0
     for check in checks.values():
-        if check.get("verdict") in counts:
+        if check.get("covered_by"):
+            covered += 1
+        elif check.get("verdict") in counts:
             counts[check["verdict"]] += 1
 
     lines = [
@@ -465,7 +476,9 @@ def render(queue: list[dict], record: dict, today: str | None = None) -> str:
         "- The page column is the page the sentence names, not the page the "
         "checker chose. A sentence that names no page leaves it empty; the "
         "check record gives the page, cell or worksheet it was read from, the "
-        "file and its SHA-256, and `also_read` when a second held file was read.\n\n",
+        "file and its SHA-256, and `also_read` when a second held file was read.\n",
+        "- A check with `covered_by` repeats an earlier section. It is shown as "
+        "`covered by N`, counted once under `covered`, and is not a new finding.\n\n",
         "## Queue (" + str(len(queue)) + ")\n\n",
         "| # | Group | Chapter | Line | Sentence | Key | Page | Published row |\n",
         "|---:|---|---|---:|---|---|---|---|\n",
@@ -488,11 +501,13 @@ def render(queue: list[dict], record: dict, today: str | None = None) -> str:
         )
 
     checked = len(checks)
+    verdict_text = ", ".join(verdict + " " + str(counts[verdict]) for verdict in VERDICTS)
+    if covered:
+        verdict_text += ", covered " + str(covered)
     summary = ["\n## Summary\n\n",
                "**Queue:** " + str(len(queue)) + " sentences; "
                "**checked:** " + str(checked) + "; "
-               "**verdicts:** " + ", ".join(verdict + " " + str(counts[verdict])
-                                              for verdict in VERDICTS) + "; "
+               "**verdicts:** " + verdict_text + "; "
                "**next row:** " + str(min(checked + 1, len(queue) + 1)) + ".\n"]
     lines.extend(summary)
 
@@ -502,7 +517,10 @@ def render(queue: list[dict], record: dict, today: str | None = None) -> str:
         lines.append("|---:|---|---|---|---|\n")
         for order in sorted(checks):
             check = checks[order]
-            quote = check.get("quote") or check.get("reason") or ""
+            label = ("covered by " + str(check["covered_by"])
+                     if check.get("covered_by")
+                     else "`" + str(check.get("verdict", "")) + "`")
+            quote = check.get("reason") if check.get("covered_by") else (check.get("quote") or check.get("reason") or "")
             quote = quote.replace("|", "\\|").replace("\n", " ")
             files = ["`" + str(check.get("read_from", "")) + "`",
                      "`" + str(check.get("sha256", "")) + "`"]
@@ -513,7 +531,7 @@ def render(queue: list[dict], record: dict, today: str | None = None) -> str:
                 files.append("`" + str(source.get("sha256", "")) + "`")
             lines.append(
                 "| " + str(order)
-                + " | `" + str(check.get("verdict", "")) + "`"
+                + " | " + label
                 + " | " + str(check.get("source_page") or check.get("page") or "")
                 + " | " + "; ".join(files)
                 + " | " + quote
