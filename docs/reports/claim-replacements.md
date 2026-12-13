@@ -2,10 +2,10 @@
 
 Date: 2026-12-13.
 
-This file holds the eleven chapter sentences that the claim checks found
+This file holds the fourteen chapter sentences that the claim checks found
 `unsupported` or `overstated` at the page they name. The owner approved the
 first three; they were applied in commit
-`386e22a0cfd1075756eee737d7877052c7e734fc`. The other eight are proposals and
+`386e22a0cfd1075756eee737d7877052c7e734fc`. The other eleven are proposals and
 await approval. Each section gives the sentence as it stands, the proposed
 sentence (or the applied sentence for the first three), the page that decides
 it, and the evidence. The state of every section is `applied` or `awaiting
@@ -24,6 +24,9 @@ approval`.
 | 28 | `corpus/03-data-quality-uncertainty.md:31` | `overstated` at §7.3 | `awaiting approval` |
 | 30 | `corpus/04-emission-factors.md:56` | `overstated` at the WTT worksheets | `awaiting approval` |
 | 31 | `corpus/04-emission-factors.md:100` | `overstated` at §7.4 | `awaiting approval` |
+| 41 | `corpus/07-cat3-fuel-energy-related.md:26` | `overstated` at Table 5.5 | `awaiting approval` |
+| 44 | `corpus/07-cat3-fuel-energy-related.md:79` | `unsupported` at §7.5 | `awaiting approval` |
+| 49 | `corpus/09-downstream-non-use.md:112` | `overstated` at p. 15 | `awaiting approval` |
 
 **Commit that applied the first three:** `386e22a0cfd1075756eee737d7877052c7e734fc`.
 
@@ -369,5 +372,97 @@ Report both where the market offers instruments. `[GHGP-S2, §1.5.1, p. 8]`
 
 **Why the replacement:** Section 7.4 explains dual reporting and its benefits;
 §1.5.1, p. 8 states the requirement and the market condition.
+
+**State:** `awaiting approval`
+
+## 41. Resold electricity: limit Category 3 to utility and energy-retailer resale
+
+**Chapter and line:** `corpus/07-cat3-fuel-energy-related.md:26`
+
+**Sentence as it stands:**
+
+```text
+Upstream emissions of electricity sold to tenants or customers, where the company resells electricity. `[GHGP-S3, §5.5, Category 3]` `[ITU-SUP57, Category 3]`
+```
+
+**Proposed sentence:**
+
+```text
+Upstream emissions of electricity sold to tenants or customers by a utility company or energy retailer. `[GHGP-S3, §5.5, Category 3, Table 5.5]` `[ITU-SUP57, Category 3]`
+```
+
+**Page that decides it:** GHGP-S3 §5.5 Category 3, Table 5.5, printed p. 41
+(PDF p. 43); ITU-SUP57 Category 3, p. 25.
+
+**Evidence:**
+
+- GHGP-S3 p. 41: `d. Generation of purchased electricity that is sold to end users`; `Applicable to utility companies and energy retailers`.
+- ITU-SUP57 p. 25: `generation of purchased electricity that is sold to end users ... reported by utility company or energy retailer only`.
+
+**Why the replacement:** Table 5.5 limits the resale activity to utility
+companies and energy retailers; the sentence says any company that resells to
+tenants or customers.
+
+**State:** `awaiting approval`
+
+## 44. Instrument boundary and losses: remove the unsupported citation
+
+**Chapter and line:** `corpus/07-cat3-fuel-energy-related.md:79`
+
+**Sentence as it stands:**
+
+```text
+Disclose how the boundary of the instrument interacts with losses. `[GHGP-S2, §7.5]`
+```
+
+**Proposed sentence:**
+
+```text
+Disclose how the boundary of the instrument interacts with losses.
+```
+
+**Page that decides it:** GHGP-S2 §7.5, printed pp. 63-65 (PDF pp. 65-67). No
+page in this section states the interaction between the instrument boundary and
+transmission and distribution losses.
+
+**Evidence:**
+
+- p. 64: `Criteria 5. Market boundaries. The market boundary criteria address the geographic boundary from which certificates can be purchased and claimed for a given operation’s scope 2 accounting and reporting.`
+- p. 65: `Criteria 6. Supplier or utility-specific emission factors. As part of the calculation, the utility or supplier should disclose whether and how certificates are used in the emission factor calculation`.
+- The section does not mention losses.
+
+**Why the replacement:** Section 7.5 discusses market boundaries and
+certificate disclosure, not the interaction between the instrument boundary and
+transmission and distribution losses; the sentence is the chapter's
+recommendation, so the citation is removed.
+
+**State:** `awaiting approval`
+
+## 49. Lessor and lessee: narrow the consequence to the lease
+
+**Chapter and line:** `corpus/09-downstream-non-use.md:112`
+
+**Sentence as it stands:**
+
+```text
+Without it, emissions can disappear between lessor and lessee. `[NGMN-ESR, §2.2, p. 15]`
+```
+
+**Proposed sentence:**
+
+```text
+Without it, the lease does not state the split. `[NGMN-ESR, §2.2, p. 15]`
+```
+
+**Page that decides it:** NGMN-ESR, §2.2, p. 15.
+
+**Evidence:**
+
+- p. 15: `For more ease, the split can be mentioned on the legally binding contract between the lessor and the tenant.`
+- p. 15: `In this case, such split emissions should not be counted in scopes 1 and 2 for the tower company, but in scope 3.8 “upstream leased assets” for the operator.`
+
+**Why the replacement:** The page says the split can be in the contract and the
+emissions are allocated to the operator's Category 8; it does not say they can
+disappear. The proposal narrows the consequence to what the page states.
 
 **State:** `awaiting approval`
