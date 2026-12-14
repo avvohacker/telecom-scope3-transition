@@ -2,11 +2,11 @@
 
 Date: 2026-12-13.
 
-This file holds the forty-six chapter sentences that the claim checks
+This file holds the fifty-one chapter sentences that the claim checks
 selected for an owner decision: the `unsupported` and `overstated` rows, plus
 two `supported` rows whose sentence also cites a file that is not held. The
 owner approved the first three; they were applied in commit
-`386e22a0cfd1075756eee737d7877052c7e734fc`. The other forty-three are proposals and
+`386e22a0cfd1075756eee737d7877052c7e734fc`. The other forty-eight are proposals and
 await approval. Each section gives the sentence as it stands, the proposed
 sentence (or the applied sentence for the first three), the page that decides
 it, and the evidence. The state of every section is `applied` or `awaiting
@@ -62,6 +62,145 @@ approval`.
 | 166 | `corpus/24-data-centres-ai-demand.md:55` | `unsupported` at Box 5.4 | `awaiting approval` |
 | 167 | `corpus/24-data-centres-ai-demand.md:57` | `overstated` at Category 1 | `awaiting approval` |
 | 170 | `corpus/24-data-centres-ai-demand.md:65` | `unsupported` at §7.3 | `awaiting approval` |
+| 171 | `corpus/24-data-centres-ai-demand.md:67` | `unsupported` at §2.3 | `awaiting approval` |
+| 173 | `corpus/24-data-centres-ai-demand.md:73` | `unsupported` at Annex II/§7.3 | `awaiting approval` |
+| 175 | `corpus/24-data-centres-ai-demand.md:77` | `unsupported` at §7.3 | `awaiting approval` |
+| 177 | `corpus/24-data-centres-ai-demand.md:83` | `overstated` at AR 24(g) | `awaiting approval` |
+| 180 | `corpus/24-data-centres-ai-demand.md:85` | `unsupported` at ch. 11/Annex IV | `awaiting approval` |
+
+## 171. Shared megawatt-hour: correct the citation
+
+**Chapter and line:** `corpus/24-data-centres-ai-demand.md:67`
+
+**Sentence as it stands:**
+
+```text
+Without that rule, the same megawatt-hour can appear in both parties' inventories or in neither. `[GHGP-ICT, ch. 2, §2.3]`
+```
+
+**Proposed sentence:**
+
+```text
+Without that rule, the same megawatt-hour can appear in both parties' inventories or in neither.
+```
+
+**Page that decides it:** GHGP-ICT ch. 2, §2.3, printed pp. 2-7 to 2-9 (PDF pp. 45-47). Section 2.3 defines the functional unit and the scope of a TNS inventory; it does not state that without an explicit allocation rule the same megawatt-hour can appear in both parties' inventories or in neither. Allocation of shared equipment is §2.7 and double counting is discussed in §2.4 (customer domain).
+
+**Evidence:**
+
+- §2.3, printed pp. 2-7 to 2-8 (PDF pp. 45-46): `2.3 Establishing the scope of a TNS GHG inventory` `2.3.1 Defining the functional unit` `In defining the TNS functional unit, it is important to first establish the scope of the particular service being assessed.`
+- §2.7, printed p. 2-15 (PDF p. 53): `A key step in the assessment of TNS is the allocation of emissions from each piece of ICT equipment to the TNS being studied.`
+- §2.4, printed p. 2-9 (PDF p. 47): `Note: It is necessary to clearly document whether end-user equipment is included within the scope of the assessment, particularly if this is being carried out alongside a desktop managed services study to avoid the possibility of double counting.`
+
+**Why the replacement:** The cited section does not support the double-counting claim. The allocation rule is in §2.7 and double counting is in §2.4. The proposal removes the citation; the sentence stays as a chapter recommendation.
+
+**State:** `awaiting approval`
+
+## 173. Cloud allocation: remove the unsupported citations
+
+**Chapter and line:** `corpus/24-data-centres-ai-demand.md:73`
+
+**Sentence as it stands:**
+
+```text
+For cloud services, add the provider's allocation method and the share of the service used. `[EU-DC-2024, Annex II]` `[GHGP-S3, §7.3]`
+```
+
+**Proposed sentence:**
+
+```text
+For cloud services, add the provider's allocation method and the share of the service used.
+```
+
+**Page that decides it:** EU-DC-2024 Annex II, printed pp. 8-14 (PDF pp. 10-16), lists data-centre KPIs (energy, water, ICT capacity, traffic) but does not address cloud-service allocation methods. GHGP-S3 §7.3, printed pp. 75-77 (PDF pp. 77-79), defines primary and secondary data and the data quality indicators but does not require a provider's allocation method or a share of service used.
+
+**Evidence:**
+
+- EU-DC-2024 Annex II: lists EDC, EIT, water, ICT capacity, traffic indicators; no cloud allocation method.
+- GHGP-S3 §7.3: defines primary data as data from specific activities in the value chain and secondary data as data that is not; does not address cloud-service allocation.
+
+**Why the replacement:** Neither cited source supports the sentence. The proposal removes both citations; the sentence stays as a chapter recommendation.
+
+**State:** `awaiting approval`
+
+## 175. AI metric assumptions: remove the unsupported citation
+
+**Chapter and line:** `corpus/24-data-centres-ai-demand.md:77`
+
+**Sentence as it stands:**
+
+```text
+A company can report such a metric internally, but should state those assumptions before comparing it across operators. `[GHGP-S3, §7.3]`
+```
+
+**Proposed sentence:**
+
+```text
+A company can report such a metric internally, but should state those assumptions before comparing it across operators.
+```
+
+**Page that decides it:** GHGP-S3 §7.3, printed pp. 75-77 (PDF pp. 77-79). Section 7.3 defines data quality indicators and primary/secondary data; it does not address AI workload metrics, training versus inference, or cross-operator comparison of such metrics.
+
+**Evidence:**
+
+- GHGP-S3 §7.3: defines five data quality indicators (technological, temporal, geographical, completeness, reliability) and primary/secondary data; no mention of AI metrics.
+
+**Why the replacement:** The cited section does not support the sentence. The proposal removes the citation; the sentence stays as a chapter recommendation.
+
+**State:** `awaiting approval`
+
+## 177. Cloud and data-centre services: restrict to the ESRS clause
+
+**Chapter and line:** `corpus/24-data-centres-ai-demand.md:83`
+
+**Sentence as it stands:**
+
+```text
+Cloud computing and data-centre services are a sub-category of Scope 3 Category 1, while electricity for owned data centres is Scope 2 and owned equipment is Category 2 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]`.
+```
+
+**Proposed sentence:**
+
+```text
+Cloud computing and data-centre services are a sub-category of Scope 3 Category 1. `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]`
+```
+
+**Page that decides it:** ESRS-2026-1563 ESRS E1-8, AR 24(g), printed p. 74 (PDF p. 76).
+
+**Evidence:**
+
+- AR 24(g): `(g) if applicable, disclose GHG emissions from purchased cloud computing and data centre services as a subset of the overarching scope 3, category 1 ‘upstream purchased goods and services’.`
+
+**Why the replacement:** AR 24(g) supports only the first clause. The other two clauses (electricity for owned data centres is Scope 2; owned equipment is Category 2) are true under the GHG Protocol but are not in the cited application requirement. The proposal restricts the sentence to the clause AR 24(g) states and drops the two uncited clauses.
+
+**State:** `awaiting approval`
+
+## 180. AI disclosure: remove the unsupported citations
+
+**Chapter and line:** `corpus/24-data-centres-ai-demand.md:85`
+
+**Sentence as it stands:**
+
+```text
+For AI, it also states the hardware mix, the assumed lifetime and whether training and inference are separated. `[GHGP-S3, ch. 11]` `[EU-DC-2024, Annex IV]`
+```
+
+**Proposed sentence:**
+
+```text
+For AI, it also states the hardware mix, the assumed lifetime and whether training and inference are separated.
+```
+
+**Page that decides it:** GHGP-S3 ch. 11, printed pp. 118-123 (PDF pp. 120-125), lists reporting requirements for scope 3 emissions but does not mention AI hardware mix, assumed lifetime or training versus inference. EU-DC-2024 Annex IV, printed pp. 16-17 (PDF pp. 18-19), lists publicly available data-centre indicators but does not mention AI.
+
+**Evidence:**
+
+- GHGP-S3 ch. 11: lists reporting requirements; no mention of AI.
+- EU-DC-2024 Annex IV: lists publicly available data-centre indicators; no mention of AI.
+
+**Why the replacement:** Neither cited source supports the sentence. The proposal removes both citations; the sentence stays as a chapter recommendation.
+
+**State:** `awaiting approval`
 
 **Commit that applied the first three:** `386e22a0cfd1075756eee737d7877052c7e734fc`.
 

@@ -2483,6 +2483,160 @@
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
       "reason": "§7.3 requires reporting the types and sources of data, the share calculated from supplier or value-chain-partner data, and the data quality. It does not require disclosure of an 'allocation key', a 'reporting period' or whether the provider's PCF 'covers the same boundary'. The cited locators do not support the sentence."
+    },
+    {
+      "order": 171,
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 67,
+      "sentence": "Without that rule, the same megawatt-hour can appear in both parties' inventories or in neither. `[GHGP-ICT, ch. 2, §2.3]`",
+      "key": "GHGP-ICT",
+      "page": "",
+      "verdict": "unsupported",
+      "quote": "§2.3, printed pp. 2-7 to 2-8 (PDF pp. 45-46): `2.3 Establishing the scope of a TNS GHG inventory` `2.3.1 Defining the functional unit` `In defining the TNS functional unit, it is important to first establish the scope of the particular service being assessed.`",
+      "source_page": "GHGP-ICT ch. 2, §2.3, printed pp. 2-7 to 2-9 (PDF pp. 45-47)",
+      "read_from": ".verify/sources/ghgp-ict.pdf",
+      "sha256": "cf972e5a5f8717f444a34f9aff275e99e38a72d3da27f07e6f7f06f9e8d3b246",
+      "reason": "Section 2.3 defines the functional unit and the scope of a TNS inventory; it does not state that without an explicit allocation rule the same megawatt-hour can appear in both parties' inventories or in neither. Allocation of shared equipment is §2.7 and double counting is discussed in §2.4 (customer domain), not §2.3."
+    },
+    {
+      "order": 172,
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 69,
+      "sentence": "The customer cannot count the provider's renewable certificates as its own market-based reduction unless the contractual chain and the quality criteria support it. `[GHGP-S2, §7.5]`",
+      "key": "GHGP-S2",
+      "page": "",
+      "verdict": "supported",
+      "quote": "§7.5, printed pp. 63-65 (PDF pp. 65-67): `scope 2 quality criteria. Companies shall ensure that any contractual instruments used in the market-based method total meet the Scope 2 Quality Criteria specified in Table 7.1.` Table 7.1: `1. Convey the direct GHG emission rate attribute associated with the unit of electricity produced.` `2. Be the only instruments that carry the GHG emission rate attribute claim associated with that quantity of electricity generation.` `3. Be tracked and redeemed, retired, or canceled by or on behalf of the reporting entity.` `4. Be issued and redeemed as close as possible to the period of energy consumption to which the instrument is applied.` `5. Be sourced from the same market in which the reporting entity’s electricity-consuming operations are located.` `form may be used to describe the chain of custody of purchased certificates or other contractual instruments.`",
+      "source_page": "GHGP-S2 §7.5, printed pp. 63-65 (PDF pp. 65-67)",
+      "read_from": ".verify/sources/ghgp-s2.pdf",
+      "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
+      "reason": "Section 7.5 sets the Scope 2 Quality Criteria for contractual instruments: they must convey the GHG emission rate claim, be the only instrument carrying it, be tracked and retired, be issued close to the consumption period, and be sourced from the same market. It also requires disclosure of the chain of custody. The sentence's 'contractual chain and the quality criteria' paraphrases those requirements."
+    },
+    {
+      "order": 173,
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 73,
+      "sentence": "For cloud services, add the provider's allocation method and the share of the service used. `[EU-DC-2024, Annex II]` `[GHGP-S3, §7.3]`",
+      "key": "EU-DC-2024",
+      "page": "",
+      "verdict": "unsupported",
+      "quote": "EU-DC-2024 Annex II, printed pp. 8-14 (PDF pp. 10-16): lists data-centre KPIs (energy, water, ICT capacity, traffic) but does not address cloud-service allocation methods. GHGP-S3 §7.3, printed pp. 75-77 (PDF pp. 77-79): defines primary and secondary data and the data quality indicators; does not require a provider's allocation method or a share of service used.",
+      "source_page": "EU-DC-2024 Annex II, printed pp. 8-14 (PDF pp. 10-16); GHGP-S3 §7.3, printed pp. 75-77 (PDF pp. 77-79)",
+      "read_from": ".verify/lotto10/cellar-32024R1364.pdf",
+      "sha256": "8d14e946f76d9c7c41116dd0228addba16053e7221cbf96d103863f349599f34",
+      "reason": "Annex II lists data-centre KPIs (energy, water, ICT capacity, traffic); it does not address cloud-service allocation methods. §7.3 defines primary and secondary data and the data quality indicators; it does not require a provider's allocation method or a share of service used. The sentence is a chapter recommendation, not a requirement of either cited source.",
+      "also_read": [
+        {
+          "path": ".verify/sources/ghgp-s3.pdf",
+          "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
+          "page": "§7.3, printed pp. 75-77 (PDF pp. 77-79)"
+        }
+      ]
+    },
+    {
+      "order": 174,
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 75,
+      "sentence": "Document the choice rather than treating \"supplier-specific\" as automatically better. `[GHGP-S3, §7.3]`",
+      "key": "GHGP-S3",
+      "page": "",
+      "verdict": "supported",
+      "quote": "§7.3, printed pp. 75-77 (PDF pp. 77-79): `The data quality indicators describe the representativeness of data (in terms of technology, time, and geography) and the quality of data measurements (i.e., completeness and reliability of data).` `A recent PCF from a different technology or geography may be less representative than an older, better-matched average.`",
+      "source_page": "GHGP-S3 §7.3, printed pp. 75-77 (PDF pp. 77-79)",
+      "read_from": ".verify/sources/ghgp-s3.pdf",
+      "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
+      "reason": "Section 7.3 defines five separate data quality indicators (technological, temporal, geographical, completeness, reliability) and states that a recent PCF from a different technology or geography may be less representative than an older, better-matched average. The sentence paraphrases that principle."
+    },
+    {
+      "order": 175,
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 77,
+      "sentence": "A company can report such a metric internally, but should state those assumptions before comparing it across operators. `[GHGP-S3, §7.3]`",
+      "key": "GHGP-S3",
+      "page": "",
+      "verdict": "unsupported",
+      "quote": "§7.3, printed pp. 75-77 (PDF pp. 77-79): defines data quality indicators and primary/secondary data; does not address AI workload metrics, training versus inference, or cross-operator comparison of such metrics.",
+      "source_page": "GHGP-S3 §7.3, printed pp. 75-77 (PDF pp. 77-79)",
+      "read_from": ".verify/sources/ghgp-s3.pdf",
+      "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
+      "reason": "Section 7.3 defines data quality indicators and primary/secondary data; it does not address AI workload metrics, training versus inference, or cross-operator comparison of such metrics. The sentence is a chapter recommendation."
+    },
+    {
+      "order": 176,
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 81,
+      "sentence": "The reported indicators cover energy, water, renewable energy, heat reuse and the sustainability indicators in the annexes; part of the data is published in the European database. `[EU-DC-2024, Art. 1]` `[EU-DC-2024, Annex IV]`",
+      "key": "EU-DC-2024",
+      "page": "",
+      "verdict": "supported",
+      "quote": "Art. 1, printed p. 3 (PDF p. 5): `This Regulation sets out the information and key performance indicators to be communicated to the European database by the operators of data centres with an installed information technology power demand of at least 500 kW`. Annex I and II (printed pp. 7-14, PDF pp. 9-16) list energy, water, renewable energy and heat-reuse indicators. Annex III (printed p. 15, PDF p. 17) lists the sustainability indicators (PUE, WUE, ERF, REF). Annex IV (printed pp. 16-17, PDF pp. 18-19): `The European database shall be publicly available on an aggregated level.`",
+      "source_page": "EU-DC-2024 Art. 1, printed p. 3 (PDF p. 5); Annex IV, printed pp. 16-17 (PDF pp. 18-19)",
+      "read_from": ".verify/lotto10/cellar-32024R1364.pdf",
+      "sha256": "8d14e946f76d9c7c41116dd0228addba16053e7221cbf96d103863f349599f34",
+      "reason": "Article 1 states the Regulation sets out the information and KPIs to be communicated to the European database. Annex I and II list energy, water, renewable energy and heat-reuse indicators; Annex III lists the sustainability indicators (PUE, WUE, ERF, REF); Annex IV lists the data publicly available at Member State and Union level. The sentence paraphrases those annexes."
+    },
+    {
+      "order": 177,
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 83,
+      "sentence": "Cloud computing and data-centre services are a sub-category of Scope 3 Category 1, while electricity for owned data centres is Scope 2 and owned equipment is Category 2 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "overstated",
+      "quote": "AR 24(g) for para. 29, printed p. 74 (PDF p. 76): `(g) if applicable, disclose GHG emissions from purchased cloud computing and data centre services as a subset of the overarching scope 3, category 1 ‘upstream purchased goods and services’.`",
+      "source_page": "ESRS-2026-1563 ESRS E1-8, AR 24(g), printed p. 74 (PDF p. 76)",
+      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
+      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
+      "reason": "AR 24(g) states that purchased cloud computing and data centre services are disclosed as a subset of scope 3 category 1 'upstream purchased goods and services'. It does not state that electricity for owned data centres is Scope 2 or that owned equipment is Category 2. Those clauses are true under the GHG Protocol but are not in the cited application requirement."
+    },
+    {
+      "order": 178,
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 83,
+      "sentence": "The operator still needs the Scope 3 category map, the boundary, the calculation methods and the data quality disclosure required by the GHG Protocol and the ESRS `[GHGP-S3, ch. 11]`.",
+      "key": "GHGP-S3",
+      "page": "",
+      "verdict": "supported",
+      "quote": "ch. 11, printed pp. 118-123 (PDF pp. 120-125): `Companies shall publicly report the following information:` `A scope 1 and scope 2 emissions report in conformance with the GHG Protocol Corporate Standard` `A scope 3 emissions report` `Total scope 3 emissions` `For each scope 3 category, the percentage of emissions calculated using data obtained from suppliers or other value chain partners`",
+      "source_page": "GHGP-S3 ch. 11, printed pp. 118-123 (PDF pp. 120-125)",
+      "read_from": ".verify/sources/ghgp-s3.pdf",
+      "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
+      "reason": "Chapter 11 lists the reporting requirements: a scope 1 and scope 2 report in conformance with the Corporate Standard, a scope 3 emissions report, total scope 3 emissions, and for each category the percentage calculated using supplier or value chain data. The sentence paraphrases those requirements."
+    },
+    {
+      "order": 179,
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 83,
+      "sentence": "Under the revised European Sustainability Reporting Standards (ESRS 2026), gross Scope 1, 2 and 3 emissions are disclosed under E1-8; E1-6 covers climate targets, not the inventory `[ESRS-2026-1563, ESRS E1-6, para. 23; ESRS E1-8, para. 29]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "supported",
+      "quote": "ESRS E1-6 para. 23, printed p. 68 (PDF p. 70): `The undertaking shall disclose its climate change targets in accordance with the provisions of ESRS 2 GDR-T.` ESRS E1-8 para. 29, printed p. 72 (PDF p. 74): `The objective of this DR is to enable an understanding of the undertaking’s direct and indirect impacts on climate change as a result of activities in its own operations and in its upstream and downstream value chain.` para. 30(a): `disclose absolute gross GHG emissions generated during the reporting period, expressed as metric tonnes of CO2eq classified as: i. scope 1 GHG emissions... ii. scope 2 GHG emissions... iii. scope 3 GHG emissions from each significant scope 3 category`",
+      "source_page": "ESRS-2026-1563 ESRS E1-6 para. 23, printed p. 68 (PDF p. 70); ESRS E1-8 para. 29, printed p. 72 (PDF p. 74)",
+      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
+      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
+      "reason": "E1-6 para. 23 requires disclosure of climate change targets. E1-8 para. 29 states the objective of understanding direct and indirect impacts; para. 30(a) requires disclosure of absolute gross GHG emissions classified as scope 1, scope 2 and scope 3. The sentence matches both paragraphs."
+    },
+    {
+      "order": 180,
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 85,
+      "sentence": "For AI, it also states the hardware mix, the assumed lifetime and whether training and inference are separated. `[GHGP-S3, ch. 11]` `[EU-DC-2024, Annex IV]`",
+      "key": "GHGP-S3",
+      "page": "",
+      "verdict": "unsupported",
+      "quote": "GHGP-S3 ch. 11, printed pp. 118-123 (PDF pp. 120-125): lists reporting requirements for scope 3 emissions; does not mention AI hardware mix, assumed lifetime or training versus inference. EU-DC-2024 Annex IV, printed pp. 16-17 (PDF pp. 18-19): lists publicly available data-centre indicators; does not mention AI.",
+      "source_page": "GHGP-S3 ch. 11, printed pp. 118-123 (PDF pp. 120-125); EU-DC-2024 Annex IV, printed pp. 16-17 (PDF pp. 18-19)",
+      "read_from": ".verify/sources/ghgp-s3.pdf",
+      "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
+      "reason": "Chapter 11 lists the reporting requirements for scope 3 emissions; it does not mention AI hardware mix, assumed lifetime or training versus inference. Annex IV lists the publicly available data-centre indicators; it does not mention AI. The sentence is a chapter recommendation.",
+      "also_read": [
+        {
+          "path": ".verify/lotto10/cellar-32024R1364.pdf",
+          "sha256": "8d14e946f76d9c7c41116dd0228addba16053e7221cbf96d103863f349599f34",
+          "page": "Annex IV, printed pp. 16-17 (PDF pp. 18-19)"
+        }
+      ]
     }
   ]
 }
