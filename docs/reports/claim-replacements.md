@@ -54,6 +54,8 @@ approval`.
 | 128 | `corpus/22-csrd-esrs-2026.md:93` | `overstated` at para. 123 | `awaiting approval` |
 | 136 | `corpus/22-csrd-esrs-2026.md:120` | `overstated` at AR 19 | `awaiting approval` |
 | 137 | `corpus/22-csrd-esrs-2026.md:121` | `overstated` at AR 23 | `awaiting approval` |
+| 155 | `corpus/23-esrs-e1-1-transition-plan.md:96` | `overstated` at para. 12(a) | `awaiting approval` |
+| 160 | `corpus/24-data-centres-ai-demand.md:27` | `unsupported` at Category 11 | `awaiting approval` |
 
 **Commit that applied the first three:** `386e22a0cfd1075756eee737d7877052c7e734fc`.
 
@@ -1253,5 +1255,58 @@ The reporting boundary follows financial control as defined in the GHG Protocol 
 - p. 73: `When preparing the information on gross scope 2 GHG emissions required under paragraph 30, the undertaking shall: (a) consider the GHG Protocol scope 2 Guidance (Version 2015), particularly the scope 2 quality criteria in Chapter 7.1 relating to contractual instruments... (b) in accordance with ESRS 2 GDR-M, provide information about any contractual instruments that is necessary to inform users' understanding of the undertaking's scope 2 market based GHG emissions.`
 
 **Why the replacement:** AR 23 supports "contractual instruments" only; "location-based factor", "residual mix" and "reconciliation between the two bases" do not appear in AR 23 or elsewhere in the held text. The proposal narrows the sentence to what AR 23 states.
+
+**State:** `awaiting approval`
+
+## 155. E1-1 levers: drop "milestones" from the para. 12(a) clause
+
+**Chapter and line:** `corpus/23-esrs-e1-1-transition-plan.md:96`
+
+**Sentence as it stands:**
+
+```text
+E1-1 supplies the levers, capital expenditure and milestones that are claimed to close the gap between the projected inventory and each target `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`; the presentation follows the TPT implementation-strategy logic of actions, investment and milestones `[TPT, pp. 15-16, 21]`.
+```
+
+**Proposed sentence:**
+
+```text
+E1-1 supplies the levers, key actions and investments that are claimed to close the gap between the projected inventory and each target `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`; the presentation follows the TPT implementation-strategy logic of actions, investment and milestones `[TPT, pp. 15-16, 21]`.
+```
+
+**Page that decides it:** ESRS E1-1, para. 12(a), p. 64 (PDF p. 64).
+
+**Evidence:**
+
+- p. 64: `a description of its key features. This includes GHG emission reduction targets, the decarbonisation levers, key actions, investments and funding needed to support the implementation of the plan, the approval of the plan by the administrative, management and supervisory bodies, and how the plan is embedded in and aligned with the undertaking's overall business strategy.`
+
+**Why the replacement:** para. 12(a) lists decarbonisation levers, key actions, investments and funding, but does not mention "milestones"; milestones appear in ESRS 2 GDR-T (target milestones) and in the TPT (targets and milestones, sub-element 1.1e). The proposal narrows the first clause to what para. 12(a) states; the TPT clause is unchanged.
+
+**State:** `awaiting approval`
+
+## 160. Data-centre service purchase: fix the cited category
+
+**Chapter and line:** `corpus/24-data-centres-ai-demand.md:27`
+
+**Sentence as it stands:**
+
+```text
+The customer's purchase of that service is Category 1. `[GHGP-S3, §5.5, Category 11]`
+```
+
+**Proposed sentence:**
+
+```text
+The customer's purchase of that service is Category 1. `[GHGP-S3, §5.5, Category 1]`
+```
+
+**Page that decides it:** GHGP-S3 §5.5 Category 11, printed p. 48 (PDF p. 50); GHGP-S3 §5.5 Category 1, printed p. 38 (PDF p. 40).
+
+**Evidence:**
+
+- Category 11, p. 48: `This category includes emissions from the use of goods and services sold by the reporting company in the reporting year. A reporting company's scope 3 emissions from use of sold products include the scope 1 and scope 2 emissions of end users.`
+- Category 1, p. 38: `This category includes all upstream (i.e., cradle-to-gate) emissions from the production of products purchased or acquired by the reporting company in the reporting year. Products include both goods (tangible products) and services (intangible products).`
+
+**Why the replacement:** Category 11 covers the use of goods and services sold by the reporting company (the provider's downstream view) and does not state that the customer's purchase of a service is Category 1. The customer-side rule is in Category 1 (purchased goods and services). The proposal corrects the cited locator from Category 11 to Category 1; the claim itself is unchanged.
 
 **State:** `awaiting approval`

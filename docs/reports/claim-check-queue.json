@@ -2182,6 +2182,160 @@
       "read_from": ".verify/lotto10/ifrs-test.bin",
       "sha256": "a9b07bef9e2d899615d3a093b1e86deff625567ce6274bc73117d1c2b67d15a4",
       "reason": "IFRS S2 para. 14(a)(iv) requires disclosure of any climate-related transition plan the entity has, including key assumptions and dependencies."
+    },
+    {
+      "order": 151,
+      "file": "corpus/23-esrs-e1-1-transition-plan.md",
+      "line": 58,
+      "sentence": "The adjacent strategy disclosures cover current and anticipated changes to the business model and how the entity plans to achieve its targets `[IFRS-S2, para. 14(a)(i), (v), p. 11]`.",
+      "key": "IFRS-S2",
+      "page": "p. 11",
+      "verdict": "supported",
+      "quote": "`(i) current and anticipated changes to the entity's business model, including its resource allocation, to address climate-related risks and opportunities` and `(v) how the entity plans to achieve any climate-related targets, including any greenhouse gas emissions targets, described in accordance with paragraphs 33-36.`",
+      "source_page": "IFRS S2 para. 14(a)(i), (v), printed pp. 8-9 (PDF pp. 9-10); the sentence cites p. 11",
+      "read_from": ".verify/lotto10/ifrs-test.bin",
+      "sha256": "a9b07bef9e2d899615d3a093b1e86deff625567ce6274bc73117d1c2b67d15a4",
+      "reason": "IFRS S2 para. 14(a)(i) requires disclosure of current and anticipated changes to the business model, and para. 14(a)(v) requires how the entity plans to achieve its climate-related targets. Both are adjacent strategy disclosures under para. 14(a)."
+    },
+    {
+      "order": 152,
+      "file": "corpus/23-esrs-e1-1-transition-plan.md",
+      "line": 73,
+      "sentence": "**E1-8** reports the gross Scope 1, Scope 2 and Scope 3 inventory for the reporting year, including the significant Scope 3 categories and the methodology `[ESRS-2026-1563, ESRS E1-8, paras. 29-31]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`disclose absolute gross GHG emissions generated during the reporting period, expressed as metric tonnes of CO2eq classified as ... scope 1 ... scope 2 (location-based and market-based); and ... scope 3 ... from each significant scope 3 category` and `disclose the approach it uses to measure its GHG emissions in accordance with ESRS 2 GDR-M`.",
+      "source_page": "ESRS E1-8, paras. 29-31, p. 72 (PDF p. 72)",
+      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
+      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
+      "reason": "Para 29 states the objective; para 30(a) requires absolute gross GHG emissions for scope 1, scope 2 (location-based and market-based) and scope 3 from each significant category; para 30(b) requires the measurement approach. The sentence's 'gross Scope 1, 2 and 3 inventory, significant Scope 3 categories and methodology' matches these requirements."
+    },
+    {
+      "order": 153,
+      "file": "corpus/23-esrs-e1-1-transition-plan.md",
+      "line": 74,
+      "sentence": "**E1-6** reports the climate targets, including absolute gross targets, the base year, the Scope 2 basis, the coverage and the method `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`The undertaking shall disclose its climate change targets in accordance with the provisions of ESRS 2 GDR-T.` `absolute GHG emission reduction targets for scopes 1, 2 and 3, either separately or combined` `if the scope (geography, GHGs covered, entities included) of the GHG emission reduction target diverges from the scope of the GHG inventory (reported under ESRS E1-8), the percentages for scopes 1, 2 and 3 covered by the target` `a statement on whether the GHG emission reduction targets are science-based` and AR 12 (gross targets; scope 2 method) and AR 14 (base year).",
+      "source_page": "ESRS E1-6, paras. 23-24, p. 68 (PDF p. 68); AR 12 and AR 14, p. 68 (PDF p. 68)",
+      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
+      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
+      "reason": "Para 23 requires climate change targets per ESRS 2 GDR-T (which covers base year); para 24(a) requires absolute GHG emission reduction targets; AR 12 (for para 24) requires gross targets and the scope 2 method; para 24(b) requires coverage; para 24(c) requires the framework and methodology. The sentence's list matches these."
+    },
+    {
+      "order": 154,
+      "file": "corpus/23-esrs-e1-1-transition-plan.md",
+      "line": 79,
+      "sentence": "E1-8 defaults to financial control under the GHG Protocol Corporate Standard; an undertaking may instead use the equity-share or operational-control approach as defined in that standard `[ESRS-2026-1563, ESRS E1-8, AR 19]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`Chapter 5 of ESRS 1 General Requirements defines the reporting boundary to be applied, corresponding to financial control as per the GHG Protocol Corporate Accounting and Reporting Standard (2004). Alternatively, the undertaking may use the equity share or operational control approach as defined in the GHG Protocol Corporate Accounting and Reporting Standard (2004).`",
+      "source_page": "ESRS E1-8, AR 19, p. 72 (PDF p. 72)",
+      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
+      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
+      "reason": "AR 19 (for para 30) states that the reporting boundary defaults to financial control per the GHG Protocol Corporate Standard and that the undertaking may alternatively use the equity share or operational control approach as defined in that standard."
+    },
+    {
+      "order": 155,
+      "file": "corpus/23-esrs-e1-1-transition-plan.md",
+      "line": 96,
+      "sentence": "E1-1 supplies the levers, capital expenditure and milestones that are claimed to close the gap between the projected inventory and each target `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`; the presentation follows the TPT implementation-strategy logic of actions, investment and milestones `[TPT, pp. 15-16, 21]`.",
+      "key": "ESRS-2026-1563",
+      "page": "pp. 15-16",
+      "verdict": "overstated",
+      "quote": "`a description of its key features. This includes GHG emission reduction targets, the decarbonisation levers, key actions, investments and funding needed to support the implementation of the plan, the approval of the plan by the administrative, management and supervisory bodies, and how the plan is embedded in and aligned with the undertaking's overall business strategy.`",
+      "source_page": "ESRS E1-1, para. 12(a), p. 64 (PDF p. 64); TPT, pp. 15-16, 21",
+      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
+      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
+      "reason": "Para 12(a) lists decarbonisation levers, key actions, investments and funding, but does not mention 'milestones'; milestones appear in ESRS 2 GDR-T (target milestones) and in the TPT (targets and milestones, sub-element 1.1e). The TPT clause is supported. The first clause overstates what para 12(a) supplies by including 'milestones'.",
+      "also_read": [
+        {
+          "path": ".verify/sources/tpt-framework.pdf",
+          "sha256": "8749b172c99037e1b192b1f3f508327f631126831b931a7df4dfd910342981da",
+          "page": "pp. 15-16, 21 (PDF pp. 15-16, 21)"
+        }
+      ]
+    },
+    {
+      "order": 156,
+      "file": "corpus/23-esrs-e1-1-transition-plan.md",
+      "line": 96,
+      "sentence": "E1-6 supplies each target, its boundary, its base year and its coverage `[ESRS-2026-1563, ESRS E1-6, paras. 23-24; AR 16]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`The undertaking shall disclose its climate change targets in accordance with the provisions of ESRS 2 GDR-T.` `absolute GHG emission reduction targets for scopes 1, 2 and 3, either separately or combined` `if the scope (geography, GHGs covered, entities included) of the GHG emission reduction target diverges from the scope of the GHG inventory (reported under ESRS E1-8), the percentages for scopes 1, 2 and 3 covered by the target` and `AR 16: The undertaking shall adopt a reporting boundary for targets consistent with the one adopted for E1-8.`",
+      "source_page": "ESRS E1-6, paras. 23-24, p. 68 (PDF p. 68); AR 16, p. 68 (PDF p. 68)",
+      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
+      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
+      "reason": "Para 23 requires targets per ESRS 2 GDR-T (which includes base year); para 24 requires absolute GHG emission reduction targets; para 24(b) requires coverage; AR 16 requires the target boundary to be consistent with E1-8. The sentence's 'each target, its boundary, its base year and its coverage' matches these."
+    },
+    {
+      "order": 157,
+      "file": "corpus/23-esrs-e1-1-transition-plan.md",
+      "line": 96,
+      "sentence": "E1-8 supplies the gross inventory lines `[ESRS-2026-1563, ESRS E1-8, paras. 29-31]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`disclose absolute gross GHG emissions generated during the reporting period, expressed as metric tonnes of CO2eq classified as ... scope 1 ... scope 2 (location-based and market-based); and ... scope 3 ... from each significant scope 3 category`.",
+      "source_page": "ESRS E1-8, paras. 29-31, p. 72 (PDF p. 72)",
+      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
+      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
+      "reason": "Paras. 29-31 require disclosure of absolute gross GHG emissions for scope 1, scope 2 and scope 3 from each significant category. The sentence's 'gross inventory lines' matches this requirement."
+    },
+    {
+      "order": 158,
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 23,
+      "sentence": "If the reporting company owns or controls the data centre, electricity is Scope 2 and fuel burned on site is Scope 1; upstream fuel production and grid losses are Category 3; servers, cooling equipment, power distribution and construction are Category 2 when they are capitalised. `[GHGP-S3, §5.4, Table 5.4]` `[GHGP-S3, §5.5, Category 2]` `[GHGP-S3, §5.5, Category 3]`",
+      "key": "GHGP-S3",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`Scope 1 includes emissions from the combustion of fuels by sources owned or controlled by the reporting company. Scope 2 includes the emissions from the combustion of fuels to generate electricity, steam, heating, and cooling purchased and consumed by the reporting company.` `This category includes emissions related to the production of fuels and energy purchased and consumed by the reporting company in the reporting year that are not included in scope 1 or scope 2.` `This category includes all upstream (i.e., cradle-to-gate) emissions from the production of capital goods purchased or acquired by the reporting company in the reporting year.` `Companies should follow their own financial accounting procedures to determine whether to account for a purchased product as a capital good`.",
+      "source_page": "GHGP-S3 §5.4, Table 5.4, printed p. 31 (PDF p. 33); §5.5 Category 2, printed p. 39 (PDF p. 41); §5.5 Category 3, printed p. 41 (PDF p. 43)",
+      "read_from": ".verify/sources/ghgp-s3.pdf",
+      "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
+      "reason": "Category 3 text states that Scope 1 covers combustion of fuels by sources owned or controlled and Scope 2 covers emissions from combustion of fuels to generate purchased electricity; Category 3 covers upstream fuel production and is excluded from Scope 1/2; Category 2 covers capital goods (equipment, machinery, buildings, facilities) and the standard says to follow financial accounting to determine capitalisation. The sentence applies these rules to a data centre."
+    },
+    {
+      "order": 159,
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 25,
+      "sentence": "The provider's operational emissions stay in the provider's Scope 1-2, and the customer must not add the provider's electricity again as its own Scope 2. `[GHGP-S3, §5.5, Category 1]` `[GHGP-ICT, ch. 2, §2.3]`",
+      "key": "GHGP-S3",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`Cradle-to-gate emissions include all emissions that occur in the life cycle of purchased products, up to the point of receipt by the reporting company (excluding emissions from sources that are owned or controlled by the reporting company).` `Emissions from the use of products purchased by the reporting company are accounted for in either scope 1 (e.g., for fuel use) or scope 2 (e.g., for electricity use), rather than scope 3.`",
+      "source_page": "GHGP-S3 §5.5 Category 1, printed p. 38 (PDF p. 40); GHGP-ICT ch. 2, §2.3, printed p. 2-7 (PDF p. 45)",
+      "read_from": ".verify/sources/ghgp-s3.pdf",
+      "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
+      "reason": "Category 1 cradle-to-gate excludes emissions from sources owned or controlled by the reporting company, so the provider's operational emissions remain in the provider's Scope 1-2; the use-phase emissions of purchased products are accounted for in the customer's Scope 1 or Scope 2 rather than Scope 3. GHGP-ICT §2.3 establishes the TNS boundary. The sentence applies these rules.",
+      "also_read": [
+        {
+          "path": ".verify/sources/ghgp-ict.pdf",
+          "sha256": "cf972e5a5f8717f444a34f9aff275e99e38a72d3da27f07e6f7f06f9e8d3b246",
+          "page": "ch. 2, §2.3, printed p. 2-7 (PDF p. 45)"
+        }
+      ]
+    },
+    {
+      "order": 160,
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 27,
+      "sentence": "The customer's purchase of that service is Category 1. `[GHGP-S3, §5.5, Category 11]`",
+      "key": "GHGP-S3",
+      "page": "",
+      "verdict": "unsupported",
+      "quote": "`This category includes emissions from the use of goods and services sold by the reporting company in the reporting year. A reporting company's scope 3 emissions from use of sold products include the scope 1 and scope 2 emissions of end users.`",
+      "source_page": "GHGP-S3 §5.5 Category 11, printed p. 48 (PDF p. 50)",
+      "read_from": ".verify/sources/ghgp-s3.pdf",
+      "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
+      "reason": "Category 11 covers the use of goods and services sold by the reporting company (the provider's downstream view) and does not state that the customer's purchase of a service is Category 1. The customer-side rule is in Category 1 (purchased goods and services). The cited locator does not support the claim; the citation is a locator error."
     }
   ]
 }

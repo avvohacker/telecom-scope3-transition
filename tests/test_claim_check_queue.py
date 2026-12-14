@@ -1,7 +1,7 @@
 """The claim-check queue page must equal what the tool derives from the data.
 
 The page is generated, so a hand edit or a stale run is a failure. The test
-runs the tool's own guard, then checks the one hundred and fifty recorded checks and
+runs the tool's own guard, then checks the one hundred and sixty recorded checks and
 the summary line the next turn depends on.
 """
 
@@ -31,7 +31,7 @@ class ClaimCheckQueueTest(unittest.TestCase):
     def test_the_record_holds_the_first_one_hundred_and_thirty_rows(self):
         data = json.loads(RECORD.read_text(encoding="utf-8"))
         self.assertEqual(data["queue_size"], 270)
-        self.assertEqual([check["order"] for check in data["checks"]], list(range(1, 151)))
+        self.assertEqual([check["order"] for check in data["checks"]], list(range(1, 161)))
 
     def test_every_check_keeps_the_three_fields(self):
         data = json.loads(RECORD.read_text(encoding="utf-8"))
@@ -59,8 +59,8 @@ class ClaimCheckQueueTest(unittest.TestCase):
     def test_the_summary_names_the_next_row(self):
         page = PAGE.read_text(encoding="utf-8")
         self.assertIn(
-            "**Queue:** 270 sentences; **checked:** 150; **verdicts:** "
-            "supported 109, overstated 29, unsupported 7, not checkable 2, covered 3; **next row:** 151.",
+            "**Queue:** 270 sentences; **checked:** 160; **verdicts:** "
+            "supported 117, overstated 30, unsupported 8, not checkable 2, covered 3; **next row:** 161.",
             page,
         )
 
