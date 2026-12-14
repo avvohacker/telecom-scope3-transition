@@ -52,6 +52,8 @@ approval`.
 | 126 | `corpus/22-csrd-esrs-2026.md:89` | `overstated` at AR 24(c) | `awaiting approval` |
 | 127 | `corpus/22-csrd-esrs-2026.md:91` | `overstated` at AR 24(e)-(f) | `awaiting approval` |
 | 128 | `corpus/22-csrd-esrs-2026.md:93` | `overstated` at para. 123 | `awaiting approval` |
+| 136 | `corpus/22-csrd-esrs-2026.md:120` | `overstated` at AR 19 | `awaiting approval` |
+| 137 | `corpus/22-csrd-esrs-2026.md:121` | `overstated` at AR 23 | `awaiting approval` |
 
 **Commit that applied the first three:** `386e22a0cfd1075756eee737d7877052c7e734fc`.
 
@@ -1198,5 +1200,58 @@ The ESRS transition requires an undertaking, in its first three financial years 
 - p. 29: `For the first three financial years that the undertaking is subject to sustainability reporting requirements ... and in the event that not all the necessary information regarding its value chain is available, the undertaking shall explain the efforts made to obtain the necessary information about its value chain, the reasons why not all of the necessary information could be obtained, and its plans to obtain the necessary information in the future.`
 
 **Why the replacement:** Para. 123 imposes a duty, not an option.
+
+**State:** `awaiting approval`
+
+
+## 136. Financial-control choice: drop the "documented" requirement
+
+**Chapter and line:** `corpus/22-csrd-esrs-2026.md:120`
+
+**Sentence as it stands:**
+
+```text
+The financial-control choice and any departure from it should be documented `[ESRS-2026-1563, ESRS E1-8, AR 19]`.
+```
+
+**Proposed sentence:**
+
+```text
+The reporting boundary follows financial control as defined in the GHG Protocol Corporate Standard; the undertaking may alternatively use the equity share or operational control approach `[ESRS-2026-1563, ESRS E1-8, AR 19]`.
+```
+
+**Page that decides it:** ESRS E1-8, AR 19, p. 72 (PDF p. 72).
+
+**Evidence:**
+
+- p. 72: `Chapter 5 of ESRS 1 General Requirements defines the reporting boundary to be applied, corresponding to financial control as per the GHG Protocol Corporate Accounting and Reporting Standard (2004). Alternatively, the undertaking may use the equity share or operational control approach as defined in the GHG Protocol Corporate Accounting and Reporting Standard (2004).`
+
+**Why the replacement:** AR 19 describes the consolidation choice and its alternatives but does not state that the choice or any departure from it should be documented. The proposal narrows the sentence to what AR 19 states.
+
+**State:** `awaiting approval`
+
+## 137. Scope 2 dual reporting: limit to contractual instruments
+
+**Chapter and line:** `corpus/22-csrd-esrs-2026.md:121`
+
+**Sentence as it stands:**
+
+```text
+**Scope 2 dual reporting.** The location-based factor, the contractual instruments, the residual mix and the reconciliation between the two bases `[ESRS-2026-1563, ESRS E1-8, AR 23]`.
+```
+
+**Proposed sentence:**
+
+```text
+**Scope 2 dual reporting.** The gross scope 2 GHG emissions and the contractual instruments used `[ESRS-2026-1563, ESRS E1-8, AR 23]`.
+```
+
+**Page that decides it:** ESRS E1-8, AR 23, p. 73 (PDF p. 73).
+
+**Evidence:**
+
+- p. 73: `When preparing the information on gross scope 2 GHG emissions required under paragraph 30, the undertaking shall: (a) consider the GHG Protocol scope 2 Guidance (Version 2015), particularly the scope 2 quality criteria in Chapter 7.1 relating to contractual instruments... (b) in accordance with ESRS 2 GDR-M, provide information about any contractual instruments that is necessary to inform users' understanding of the undertaking's scope 2 market based GHG emissions.`
+
+**Why the replacement:** AR 23 supports "contractual instruments" only; "location-based factor", "residual mix" and "reconciliation between the two bases" do not appear in AR 23 or elsewhere in the held text. The proposal narrows the sentence to what AR 23 states.
 
 **State:** `awaiting approval`

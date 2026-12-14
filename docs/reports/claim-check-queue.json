@@ -2021,6 +2021,167 @@
       "read_from": ".verify/lotto10/csrd-2026-470.pdf",
       "sha256": "be724496b7f1d8775578689026636e2c4e4d643b67caafa62cacba3df31c575f",
       "reason": "Art. 34(2a) requires the assurance opinion to be prepared in a manner that fully respects the right of value-chain undertakings with up to 1 000 employees to decline to provide information beyond the voluntary standard."
+    },
+    {
+      "order": 141,
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 131,
+      "sentence": "Earlier voluntary application does not start the clock `[ESRS-2026-1563, ESRS 1, para. 121]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`Accordingly, earlier voluntary application of ESRS does not limit the use of the reliefs in this chapter and does not trigger the start of the phase-in provisions.`",
+      "source_page": "ESRS 1 para. 121, p. 29 (PDF p. 29)",
+      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
+      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
+      "reason": "Para. 121 states that earlier voluntary application of ESRS does not limit the use of the reliefs in the chapter and does not trigger the start of the phase-in provisions."
+    },
+    {
+      "order": 142,
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 133,
+      "sentence": "For the first three financial years, an undertaking that cannot obtain all necessary value-chain information explains its efforts, the reasons and its plans `[ESRS-2026-1563, ESRS 1, para. 123]`; after that period it must meet the value-chain reporting requirements using information directly obtained from value-chain undertakings or estimates, as appropriate `[CSRD-2026-470, Art. 2(4)(b); Art. 19a(3)]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`For the first three financial years that the undertaking is subject to sustainability reporting requirements under Articles 19a and 29a of the Directive 2013/34/EU (Accounting Directive), in accordance with Article 5(2) first and third subparagraphs of the Directive (EU) 2022/2464 (CSRD), as amended by Directive (EU) 2025/794 (Stop the Clock Directive) and Directive (EU) 2026/470 (Omnibus I Directive), and in the event that not all the necessary information regarding its value chain is available, the undertaking shall explain the efforts made to obtain the necessary information about its value chain, the reasons why not all of the necessary information could be obtained, and its plans to obtain the necessary information in the future.` `For the first three years of being subject to sustainability reporting requirements in accordance with paragraph 1, and in the event that not all the necessary information regarding its value chain is available, the undertaking shall explain the efforts made to obtain the necessary information about its value chain, the reasons why not all of the necessary information could be obtained, and its plans to obtain the necessary information in the future. After that three-year transition period, the undertaking shall meet the reporting requirements for value chain information by using information directly obtained from undertakings in its value chain or estimates for that information, as appropriate.`",
+      "source_page": "ESRS 1 para. 123, p. 29 (PDF p. 29); CSRD Art. 19a(3), p. 17 (PDF p. 17)",
+      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
+      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
+      "reason": "ESRS 1 para. 123 imposes the three-year explanation duty; CSRD Art. 19a(3) requires meeting the value-chain reporting requirements after that period using information directly obtained or estimates.",
+      "also_read": [
+        {
+          "path": ".verify/lotto10/csrd-2026-470.pdf",
+          "sha256": "be724496b7f1d8775578689026636e2c4e4d643b67caafa62cacba3df31c575f",
+          "page": "CSRD Art. 19a(3), p. 17 (PDF p. 17)"
+        }
+      ]
+    },
+    {
+      "order": 143,
+      "file": "corpus/22-csrd-esrs-2026.md",
+      "line": 133,
+      "sentence": "It is a relief on the explanation of missing value-chain information, and it sits alongside the rule that E1-8 cannot use the partial-scope relief `[ESRS-2026-1563, ESRS 1, para. 91]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`Except when reporting ESRS E1-8 metrics Gross scope 1, 2, 3 GHG emissions, if the undertaking can provide without incurring undue cost or effort reliable direct or estimated data only for an objectively defined part of its own operations or its upstream or downstream value chain, it shall disclose that it has identified material impacts, risks or opportunities but that the corresponding metric can currently only be reported on a partial reporting scope or for a subset of the value chain.`",
+      "source_page": "ESRS 1 para. 91, p. 23 (PDF p. 23)",
+      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
+      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
+      "reason": "Para. 91 excludes ESRS E1-8 gross scope 1, 2, 3 GHG emissions from the partial-scope relief."
+    },
+    {
+      "order": 144,
+      "file": "corpus/23-esrs-e1-1-transition-plan.md",
+      "line": 21,
+      "sentence": "It applies to an undertaking that is within the scope of the Corporate Sustainability Reporting Directive (CSRD), as amended by Directive (EU) 2026/470, and that reports under the 2026 ESRS `[CSRD-2026-470, Art. 19a]` `[ESRS-2026-1563, ESRS E1-1, paras. 11-13]`.",
+      "key": "CSRD-2026-470",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`Undertakings which, on their balance sheet dates, exceed a net turnover of EUR 450 000 000 and an average number of 1 000 employees during the financial year shall include in their management report information necessary to understand the undertaking's impacts on sustainability matters, and information necessary to understand how sustainability matters affect the undertaking's development, performance and position.` `11. The objective of this DR is to enable an understanding of the undertaking's past, current and future mitigation efforts to ensure that its strategy and business model are compatible with the transition to a sustainable economy and with limiting global warming to 1,5 °C in line with the Paris Agreement and the objectives of the European Climate Law (Regulation (EU) 2021/1119), including achieving climate neutrality by 2050.` `12. The information about the transition plan for climate change mitigation (22) shall include: (a) a description of its key features. This includes GHG emission reduction targets, the decarbonisation levers, key actions, investments and funding needed to support the implementation of the plan, the approval of the plan by the administrative, management and supervisory bodies, and how the plan is embedded in and aligned with the undertaking's overall business strategy.` `13. If the undertaking does not have in place a transition plan for climate change mitigation which includes the key features listed in paragraph 12(a), it shall disclose this fact and indicate whether and, if so, when it expects to adopt one.`",
+      "source_page": "CSRD Art. 19a, p. 16 (PDF p. 16); ESRS E1-1, paras. 11-13, p. 64 (PDF p. 64)",
+      "read_from": ".verify/lotto10/csrd-2026-470.pdf",
+      "sha256": "be724496b7f1d8775578689026636e2c4e4d643b67caafa62cacba3df31c575f",
+      "reason": "CSRD Art. 19a(1) (as amended) sets the scope of undertakings subject to sustainability reporting; ESRS E1-1 paras. 11-13 set the transition plan disclosure for undertakings in scope.",
+      "also_read": [
+        {
+          "path": ".verify/lotto10/esrs-2026-1563.pdf",
+          "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
+          "page": "ESRS E1-1, paras. 11-13, p. 64 (PDF p. 64)"
+        }
+      ]
+    },
+    {
+      "order": 145,
+      "file": "corpus/23-esrs-e1-1-transition-plan.md",
+      "line": 23,
+      "sentence": "The distinction matters: the ESRS tells a reporter what to make visible, while frameworks such as the Transition Plan Taskforce (TPT) Disclosure Framework and IFRS S2 describe how a credible plan can be organised and governed `[TPT, pp. 15-16, 21]` `[IFRS-S2, para. 14(a)(iv), p. 11]`.",
+      "key": "TPT",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`The Framework is organised across five Elements, as shown in Figure 3` `1. Foundations 2. Implementation Strategy 3. Engagement Strategy 4. Metrics & Targets 5. Governance` `(iv) any climate-related transition plan the entity has, including information about key assumptions used in developing its transition plan, and dependencies on which the entity's transition plan relies;`",
+      "source_page": "TPT, pp. 15-16, 21 (PDF pp. 15-16, 21); IFRS S2 para. 14(a)(iv), p. 11 (PDF p. 11)",
+      "read_from": ".verify/sources/tpt-framework.pdf",
+      "sha256": "8749b172c99037e1b192b1f3f508327f631126831b931a7df4dfd910342981da",
+      "reason": "TPT organises a good practice transition plan across five elements (pp. 15-16); IFRS S2 requires disclosure of any climate-related transition plan including key assumptions and dependencies (para. 14(a)(iv), p. 11).",
+      "also_read": [
+        {
+          "path": ".verify/lotto10/ifrs-test.bin",
+          "sha256": "a9b07bef9e2d899615d3a093b1e86deff625567ce6274bc73117d1c2b67d15a4",
+          "page": "IFRS S2 para. 14(a)(iv), p. 11 (PDF p. 11)"
+        }
+      ]
+    },
+    {
+      "order": 146,
+      "file": "corpus/23-esrs-e1-1-transition-plan.md",
+      "line": 48,
+      "sentence": "If it does not have a plan with the key features listed in paragraph 12(a), it must disclose that fact and indicate whether, and if so when, it expects to adopt one `[ESRS-2026-1563, ESRS E1-1, para. 13]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`13. If the undertaking does not have in place a transition plan for climate change mitigation which includes the key features listed in paragraph 12(a), it shall disclose this fact and indicate whether and, if so, when it expects to adopt one.`",
+      "source_page": "ESRS E1-1 para. 13, p. 64 (PDF p. 64)",
+      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
+      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
+      "reason": "Para. 13 requires disclosure of the fact and the expected timing if no transition plan with the key features of para. 12(a) is in place."
+    },
+    {
+      "order": 147,
+      "file": "corpus/23-esrs-e1-1-transition-plan.md",
+      "line": 50,
+      "sentence": "E1-6 requires the targets, including their boundary, base year and method; E1-1 describes the route to them `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "overstated",
+      "quote": "`23. The undertaking shall disclose its climate change targets in accordance with the provisions of ESRS 2 GDR-T.` `24. The undertaking shall disclose the GHG emission reduction targets (24) it has set, including: (a) absolute GHG emission reduction targets for scopes 1, 2 and 3, either separately or combined, and where relevant, in intensity value. The undertaking shall specify, in case of combined GHG emission reduction targets, which GHG emission scopes (1, 2 and/or 3) are covered by the target and the share related to each respective GHG emission scope; (b) if the scope (geography, GHGs covered, entities included) of the GHG emission reduction target diverges from the scope of the GHG inventory (reported under ESRS E1-8), the percentages for scopes 1, 2 and 3 covered by the target, as well as which GHGs are covered; and (c) a statement on whether the GHG emission reduction targets are science-based and compatible with limiting global warming to 1,5 °C. The undertaking shall state which framework and methodology has been used to determine these targets...`",
+      "source_page": "ESRS E1-6 paras. 23-24, p. 68 (PDF p. 68)",
+      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
+      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
+      "reason": "Paras. 23-24 require climate change targets and absolute GHG emission reduction targets with boundary (24b) and method (24c), but do not mention base year, which appears in AR 14."
+    },
+    {
+      "order": 148,
+      "file": "corpus/23-esrs-e1-1-transition-plan.md",
+      "line": 52,
+      "sentence": "The ESRS target disclosures require coverage information where the target boundary differs from the inventory `[ESRS-2026-1563, ESRS E1-6, para. 24(b)]`, and AR 16 requires the target boundary to be consistent with E1-8 `[ESRS-2026-1563, ESRS E1-6, AR 16]`.",
+      "key": "ESRS-2026-1563",
+      "page": "",
+      "verdict": "supported",
+      "quote": "`(b) if the scope (geography, GHGs covered, entities included) of the GHG emission reduction target diverges from the scope of the GHG inventory (reported under ESRS E1-8), the percentages for scopes 1, 2 and 3 covered by the target, as well as which GHGs are covered;` `The undertaking shall adopt a reporting boundary for targets consistent with the one adopted for E1-8.`",
+      "source_page": "ESRS E1-6 para. 24(b), p. 68 (PDF p. 68); AR 16, p. 69 (PDF p. 69)",
+      "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
+      "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
+      "reason": "Para. 24(b) requires coverage information where the target boundary diverges from the inventory; AR 16 requires the target boundary to be consistent with E1-8."
+    },
+    {
+      "order": 149,
+      "file": "corpus/23-esrs-e1-1-transition-plan.md",
+      "line": 56,
+      "sentence": "The five elements cover foundations, implementation strategy, engagement, metrics and targets, and governance `[TPT, pp. 15-16, 21]`.",
+      "key": "TPT",
+      "page": "pp. 15-16",
+      "verdict": "supported",
+      "quote": "`The Framework is organised across five Elements, as shown in Figure 3` `1. Foundations 2. Implementation Strategy 3. Engagement Strategy 4. Metrics & Targets 5. Governance`",
+      "source_page": "TPT, pp. 15-16 (PDF pp. 15-16)",
+      "read_from": ".verify/sources/tpt-framework.pdf",
+      "sha256": "8749b172c99037e1b192b1f3f508327f631126831b931a7df4dfd910342981da",
+      "reason": "TPT organises the disclosure framework across five elements: foundations, implementation strategy, engagement strategy, metrics and targets, and governance."
+    },
+    {
+      "order": 150,
+      "file": "corpus/23-esrs-e1-1-transition-plan.md",
+      "line": 58,
+      "sentence": "IFRS S2 requires disclosure of any climate-related transition plan the entity has, including key assumptions used and the dependencies on which the plan relies, as part of climate-related strategy `[IFRS-S2, para. 14(a)(iv), p. 11]`.",
+      "key": "IFRS-S2",
+      "page": "p. 11",
+      "verdict": "supported",
+      "quote": "`(iv) any climate-related transition plan the entity has, including information about key assumptions used in developing its transition plan, and dependencies on which the entity's transition plan relies;`",
+      "source_page": "IFRS S2 para. 14(a)(iv), p. 11 (PDF p. 11)",
+      "read_from": ".verify/lotto10/ifrs-test.bin",
+      "sha256": "a9b07bef9e2d899615d3a093b1e86deff625567ce6274bc73117d1c2b67d15a4",
+      "reason": "IFRS S2 para. 14(a)(iv) requires disclosure of any climate-related transition plan the entity has, including key assumptions and dependencies."
     }
   ]
 }
