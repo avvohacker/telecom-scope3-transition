@@ -2,7 +2,7 @@
 
 Date: 2026-12-13.
 
-This file holds the fifty-eight chapter sentences that the claim checks
+This file holds the fifty-nine chapter sentences that the claim checks
 selected for an owner decision: the `unsupported` and `overstated` rows, plus
 two `supported` rows whose sentence also cites a file that is not held. The
 owner approved the first three; they were applied in commit
@@ -74,6 +74,7 @@ approval`.
 | 185 | `corpus/24-data-centres-ai-demand.md:99` | `unsupported` at §5.5 Category 2/3 | `awaiting approval` |
 | 198 | `corpus/reference/company-data-cards.md:150` | `overstated` at p. 113 | `awaiting approval` |
 | 200 | `corpus/reference/company-data-cards.md:162` | `overstated` at pp. 382-392 | `awaiting approval` |
+| 217 | `corpus/reference/company-data-cards.md:202` | `overstated` at p. 193 | `awaiting approval` |
 
 ## 171. Shared megawatt-hour: correct the citation
 
@@ -1814,13 +1815,31 @@ The 2025 report says 79% of Scope 3 was calculated with primary data. [ORANGE-UR
 
 **State:** `awaiting approval`
 
-## Locator wrong (corrected by the user)
 
-Short list of rows whose only defect is a wrong page or paragraph; the
-statement itself is correct. These are not counted as overstated.
+## 217. TIM 2024 restatement: drop the unsupported clause on the original categories
 
-| # | Chapter and line | Current locator | Correct locator |
-|---:|---|---|---|
-| 201 | `corpus/reference/company-data-cards.md:164` | `pp. 381-382`; `p. 383` | `p. 381` (E1-6 table and category values); `pp. 388-392` unchanged (method and boundary text) |
-| 202 | `corpus/reference/company-data-cards.md:164` | `p. 383` | `p. 381` (location-based Scope 2 values) |
-| 206 | `corpus/reference/company-data-cards.md:182` | `[BT-CRP-2025, pp. 7-8]` | no category table in the held 12-page summary; publisher serves the 2026 edition. Locators `[BT-AR-2025, p. 71]` and `[BT-AR-2025, p. 70]` are correct. |
+**Chapter and line:** `corpus/reference/company-data-cards.md:202`
+
+**Sentence as it stands:**
+
+```text
+The increase is the eight added categories; the five original categories were not restated. [TIM-AR-2025, pp. 188-190]
+```
+
+**Proposed sentence:**
+
+```text
+The increase comes from the eight added categories (Categories 4, 5, 6, 7, 9, 13, 14 and 15); the 2024 data were integrated and adjusted for CSRD reporting. [TIM-AR-2025, pp. 188-190]
+```
+
+**Page that decides it:** TIM-AR-2025 printed pp. 188-190 and 193 (PDF pp. 188-190 and 193). Printed p. 188 (PDF p. 188) restates the 2024 gross Scope 3 from 2,025,399.85 to 2,170,925.37 tCO2e. Printed p. 193 (PDF p. 193) states that the 2024 data were integrated with the eight additional previously unpublished Scope 3 categories (Categories 4, 5, 6, 7, 9, 13, 14 and 15) and that the 2024 data were adjusted.
+
+**Evidence:**
+
+- p. 188 (PDF p. 188): `the gross Scope 3 GHG emissions from 2,025,399.85 to 2,170,925.37 tCO2eq. The GHG emission totals have consequently been updated.`
+- p. 193 (PDF p. 193): `the calculation of the additional previously unpublished Scope 3 categories (Categories 4, 5, 6, 7, 9, 13, 14, and 15), in order to ensure full comparability with the 2025 financial year.`
+- p. 193 (PDF p. 193): `Data for 2024 have been adjusted, as indicated in section BP-2 [14a].`
+
+**Why the replacement:** The first clause is supported: eight additional categories were integrated into the 2024 data. The second clause is not supported: the source does not state that the five original categories were left unrevised; it states the 2024 data were adjusted. The proposal keeps the supported clause, replaces the unsupported one with what the source states, and keeps the citation.
+
+**State:** `awaiting approval`
