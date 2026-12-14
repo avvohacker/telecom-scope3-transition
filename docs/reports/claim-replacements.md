@@ -2,11 +2,11 @@
 
 Date: 2026-12-14.
 
-This file holds the sixty-one chapter sentences that the claim checks
+This file holds the sixty-two chapter sentences that the claim checks
 selected for an owner decision: the `unsupported` and `overstated` rows, plus
 two `supported` rows whose sentence also cites a file that is not held. The
 owner approved the first three; they were applied in commit
-`386e22a0cfd1075756eee737d7877052c7e734fc`. The other sixty are proposals and
+`386e22a0cfd1075756eee737d7877052c7e734fc`. The other sixty-one are proposals and
 await approval. Each section gives the sentence as it stands, the proposed
 sentence (or the applied sentence for the first three), the page that decides
 it, and the evidence. The state of every section is `applied` or `awaiting
@@ -77,6 +77,7 @@ approval`.
 | 217 | `corpus/reference/company-data-cards.md:202` | `overstated` at p. 193 | `awaiting approval` |
 | 243 | `corpus/reference/company-data-cards.md:290` | `overstated` at p. 3 | `awaiting approval` |
 | 259 | `corpus/reference/glossary.md:59` | `overstated` at ch. 1 | `awaiting approval` |
+| 262 | `corpus/reference/glossary.md:67` | `overstated` at §5.4 | `awaiting approval` |
 
 ## 171. Shared megawatt-hour: correct the citation
 
@@ -1899,5 +1900,33 @@ The GHG Protocol covers the six greenhouse gases of the Kyoto Protocol: carbon d
 - GHGP-S3 ch. 11, printed p. 120 (PDF p. 122): `Emissions of any GHGs other than CO2, CH4, N2O, HFCs, PFCs, and SF6 whose 100-year GWP values have been identified by the IPCC to the extent they are emitted in the company's value chain (e.g., CFCs, HCFCs, NF3, NOX, etc.)`
 
 **Why the replacement:** The cited page lists six gases. The seventh, NF3, is a Kyoto gas, but the held standards report it as an additional gas and keep it outside the six. The proposal keeps the six the page prints, states NF3 where the Scope 3 Standard places it, and changes no number.
+
+**State:** `awaiting approval`
+
+## 262. Minimum boundary: allow a disclosed exclusion
+
+**Chapter and line:** `corpus/reference/glossary.md:67`
+
+**Sentence as it stands:**
+
+```text
+Companies may include more, but not less, and must document exclusions. `[GHGP-S3, §5.5]`
+```
+
+**Proposed sentence:**
+
+```text
+Companies may include more, and may exclude an activity in the minimum boundary only where the exclusion is disclosed and justified. `[GHGP-S3, §5.4]`
+```
+
+**Page that decides it:** GHGP-S3 §5.4, printed p. 31 (PDF p. 33): `Companies may exclude scope 3 activities included in the minimum boundary of each category, provided that any exclusion is disclosed and justified.` Printed p. 32 adds: `Companies may account for additional emissions beyond the minimum boundary where relevant.`
+
+**Evidence:**
+
+- p. 31: the exclusion sentence above.
+- p. 31: `Companies may include emissions from optional activities within each category.`
+- p. 32: `Companies may account for additional emissions beyond the minimum boundary where relevant.`
+
+**Why the replacement:** The page allows an exclusion from the minimum boundary when it is disclosed and justified, so `but not less` is stricter than the standard and contradicts the same page. The rule is in §5.4, not in §5.5, which describes the categories. The proposal states the exclusion rule and moves the citation. No number changes.
 
 **State:** `awaiting approval`

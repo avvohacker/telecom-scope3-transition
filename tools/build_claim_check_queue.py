@@ -508,7 +508,8 @@ def render(queue: list[dict], record: dict, today: str | None = None) -> str:
                "**Queue:** " + str(len(queue)) + " sentences; "
                "**checked:** " + str(checked) + "; "
                "**verdicts:** " + verdict_text + "; "
-               "**next row:** " + str(min(checked + 1, len(queue) + 1)) + ".\n"]
+               "**next row:** " + (str(checked + 1) if checked < len(queue)
+                                   else "none, the queue is complete") + ".\n"]
     lines.extend(summary)
 
     if checks:

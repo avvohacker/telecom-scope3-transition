@@ -3415,7 +3415,7 @@ Definitions are written for telecom practitioners. Where a standard defines a te
 
 **Location-based method.** A Scope 2 accounting method that uses the average emission intensity of the grid where electricity is consumed. `[GHGP-S2, §4.1.1, p. 25]`
 
-**Market-based method.** A Scope 2 accounting method that uses the emission attributes of contractual instruments chosen by the reporting company, or residual-mix factors where no instrument exists. `[GHGP-S2, §7.4]`
+**Market-based method.** A Scope 2 accounting method that uses the emission attributes of contractual instruments chosen by the reporting company, or residual-mix factors where no instrument exists. `[GHGP-S2, §4.1.2, p. 26]`
 
 **Minimum boundary.** The emissions a company must include for a given Scope 3 category, as defined in the Scope 3 Standard. Companies may include more, but not less, and must document exclusions. `[GHGP-S3, §5.5]`
 
@@ -3433,9 +3433,9 @@ Definitions are written for telecom practitioners. Where a standard defines a te
 
 **Scope 1.** Direct greenhouse gas emissions from sources owned or controlled by the reporting company. `[GHGP-CORP, ch. 4]`
 
-**Scope 2.** Indirect emissions from the generation of purchased electricity, heat, steam or cooling consumed by the reporting company. `[GHGP-S2, §7.4]`
+**Scope 2.** Indirect emissions from the generation of purchased electricity, heat, steam or cooling consumed by the reporting company. `[GHGP-S2, ch. 1, p. 5]`
 
-**Scope 3.** All other indirect emissions that occur in the value chain of the reporting company, divided into 15 categories. `[GHGP-S3, §5.5]`
+**Scope 3.** All other indirect emissions that occur in the value chain of the reporting company, divided into 15 categories. `[GHGP-S3, ch. 1, p. 28; §5.4, p. 31]`
 
 **Secondary data.** Data not specific to the reporting company's value chain, such as industry averages, spend-based factors or literature values. `[GHGP-S3, §7.3]`
 
@@ -3449,7 +3449,7 @@ Definitions are written for telecom practitioners. Where a standard defines a te
 
 **Transition plan.** An entity's time-bound plan for how it will adapt its strategy, operations and value chain to a low-carbon economy, including targets, actions, investment and governance. `[TPT, pp. 15-16, 21]`
 
-**Transmission and distribution (T&D) losses.** Electricity lost between generation and consumption. They are reported in Scope 3 Category 3, not in Scope 2. `[GHGP-S2, ch. 6]`
+**Transmission and distribution (T&D) losses.** Electricity lost between generation and consumption. They are reported in Scope 3 Category 3, not in Scope 2. `[GHGP-S2, Appendix B, p. 96]`
 
 **Upstream emissions.** Scope 3 emissions that occur before the reporting company's own operations, for example extraction and production of purchased goods, inbound logistics and business travel.
 
