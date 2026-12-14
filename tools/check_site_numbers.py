@@ -45,6 +45,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGES_GLOB = "docs/*.html"
+
+# Pages that are documentation of verification output, not number pages: their
+# numbers are quoted command output and would otherwise be orphans. They are
+# excluded from the census entirely.
+EXCLUDED_PAGES = {"how-to-verify.html"}
 MD_OUT = ROOT / "docs/reports/site-numbers.md"
 JSON_OUT = ROOT / "docs/reports/site-numbers.json"
 LEDGER_GLOB = "docs/numbers/*.json"
@@ -735,6 +740,8 @@ def census():
 
     for path in pages:
         name = path.relative_to(ROOT / "docs").as_posix()
+        if name in EXCLUDED_PAGES:
+            continue
         raw = path.read_text(encoding="utf-8")
         scopes = citation_scopes(raw)
         version_page = "version" in raw.lower()

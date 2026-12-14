@@ -146,6 +146,8 @@ also does not re-read the source; it checks the register text.
 Expected output: `OK: every row with an outcome carries its proof (16 rows)`
 (exit 0).
 
+Report: `docs/reports/coverage-proof-audit.md`, `docs/reports/evidence-coverage.md`.
+
 ### Claim-queue proof
 
 Command:
@@ -166,6 +168,8 @@ a page and a quote or by a stated reason.
 
 Expected output: `OK: every recorded verdict carries its proof (272 rows)`
 (exit 0).
+
+Report: `docs/reports/claim-queue-proof-audit.md`, `docs/reports/claim-check-queue.json`.
 
 Weakness: a "page" that names only a chapter or section (no page number) is
 accepted when the proof page is recorded in `source_page`. The derived `page`
@@ -339,6 +343,8 @@ as-is.
 Expected output: the fingerprint (64 hex characters) for the first command;
 `OK: pdf-fingerprints.md is up to date` and `OK: every source card is in the
 fingerprint report` for the other two.
+
+Report: `docs/reports/pdf-fingerprints.md`.
 
 Weakness: the procedure depends on one library and one version. A reader using
 a different version of pymupdf, or a different program, may get a different

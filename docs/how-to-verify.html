@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to verify this corpus · Scope 3 in Telecommunications</title>
+  <meta name="description" content="How an external reader can verify the corpus on their own: steps, commands, what is reproducible and what is not.">
+  <link rel="canonical" href="https://avvohacker.github.io/telecom-scope3-transition/how-to-verify.html">
+  <link rel="stylesheet" href="assets/style.css?v=20261209a">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html">Scope 3 in Telecommunications</a>
+    <nav>
+      <a href="findings.html">Findings</a>
+      <a href="verification.html">Verification</a>
+      <a href="estimates.html">Estimates</a>
+      <a href="method.html">Method</a>
+      <a href="corpus.html">Corpus</a>
+      <a href="sources.html">Sources</a>
+      <a href="data.html">Data</a>
+      <a href="gaps.html">Gaps</a>
+      <a href="search.html">Search</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="kicker">Verification</p>
+    <h1>How to verify this corpus on your own</h1>
+    <p class="lede">Generated from <code>docs/verification-guide.md</code> by <code>tools/build_verify_page.py</code>. The guide is the source of truth; this page is its published form.</p>
+
+    <section>
+<h1>How to verify this corpus on your own</h1>
+<p>This guide is for a reader who has cloned the repository and wants to check the claims in it without our help. It lists every control in the suite, the exact command to run it, what it proves, what it does not prove, and the output you should see. It ends with two lists: what you can reproduce with nothing but the repository, and what you cannot, because it needs a document we do not hold, a paid access, or a measurement on hardware.</p>
+<p>The guide is kept honest by a control of its own, <code>tools/check_verification_guide.py</code>, which fails when this page names a tool that no longer exists in <code>tools/</code>. If a command here stops working, that control fails and the page must be updated.</p>
+<h2>How the suite runs</h2>
+<p>One script runs everything locally:</p>
+<pre><code>bash check_all.sh</code></pre>
+<p>It runs, in order:</p>
+<ol><li><code>python3 tools/check_coverage.py --check</code></li><li><code>python3 tools/check_coverage_proof.py --check</code></li><li><code>python3 tools/check_claim_queue_proof.py --check</code></li><li><code>python3 -m unittest discover -s tests -p &#x27;test_*.py&#x27;</code></li><li><code>node --test &quot;tests/**/*.js&quot;</code></li></ol>
+<p>Exit status 0 means all five passed. The Python suite is 398 tests and the Node suite is 3 tests at the time of writing; both finish in seconds and need no network.</p>
+<h2>The controls, one by one</h2>
+<h3>Citation resolution</h3>
+<p>Command:</p>
+<pre><code>python3 tools/lint_citations.py</code></pre>
+<p>What it proves: every bracketed citation in the corpus, the site pages, the single-file corpus and the JSON exports names a key that exists in <code>corpus/reference/bibliography.md</code>, and every key in that bibliography is cited at least once. A citation that resolves to nothing is an assertion with no evidence, and an uncited key is either a leftover or a missing sentence.</p>
+<p>What it does not prove: that the cited document says what the sentence claims. It only checks that the key exists and is used.</p>
+<p>Expected output: <code>OK: every citation resolves and all 2 bibliography keys are cited</code> (exit 0). The exact key count changes as the bibliography grows.</p>
+<p>Weakness: the check reads text and parses keys. It cannot tell whether the locator inside the bracket (for example <code>p. 14</code>) is the page the sentence actually means, only that the key exists.</p>
+<h3>Document key sources</h3>
+<p>Command:</p>
+<pre><code>python3 tools/lint_key_sources.py --check</code></pre>
+<p>What it proves: for every document that carries a <code>key_sources</code> list in its front matter, (1) every key exists in the bibliography and resolves to a card in the source register, (2) every key cited in the body text of that document appears in its own list, so no source the text uses is missing. Rule 3, a key in the list that the text never cites, is reported but does not fail unless you add <code>--fail-on-unused</code>.</p>
+<p>What it does not prove: that the key sources are the right ones, or that the document uses them correctly. It checks consistency between the list and the text, not the substance of the sources.</p>
+<p>Expected output: no violation lines and exit 0.</p>
+<h3>Corpus build and counts</h3>
+<p>Command:</p>
+<pre><code>python3 tools/build_corpus.py --check</code></pre>
+<p>What it proves: the corpus parses as valid Markdown with front matter, the published counts in <code>README.md</code>, <code>docs/index.html</code>, <code>docs/corpus.html</code>, <code>index.md</code>, <code>corpus/reference/bibliography.md</code> and <code>corpus/reference/verification.md</code> agree with the generated corpus, and <code>dist/corpus.jsonl</code>, <code>dist/manifest.json</code> and <code>dist/bibliography.json</code> match what a fresh build would write. It also fails when a bibliography entry is never cited.</p>
+<p>What it does not prove: that the prose is correct, or that the numbers in the text are true. It checks structure and internal consistency of counts, not substance.</p>
+<p>Expected output: exit 0 with no diff.</p>
+<p>Weakness: the build must have been run at least once so that <code>dist/</code> exists; on a fresh clone, run <code>python3 tools/build_corpus.py</code> first to generate it. The <code>generated_at</code> field of the manifest is not compared, so a stale timestamp alone does not fail.</p>
+<h3>Citation coverage</h3>
+<p>Command:</p>
+<pre><code>python3 tools/check_coverage.py --check</code></pre>
+<p>What it proves: every citation in the corpus is either checked (it rests on a document someone read) or listed in the "Uncovered citations" table of <code>docs/reports/evidence-coverage.md</code>, so its status is recorded. A new citation cannot enter the corpus without an accounting row.</p>
+<p>What it does not prove: that a checked citation is correct, or that an uncovered one is wrong. It only proves that nothing is unaccounted for.</p>
+<p>Expected output: <code>OK: every citation is covered by a row in the coverage register (344 citations)</code> (exit 0). The count is the number of citations in the corpus at the time of writing.</p>
+<h3>Coverage proof</h3>
+<p>Command:</p>
+<pre><code>python3 tools/check_coverage_proof.py --check</code></pre>
+<p>What it proves: every row of the "Uncovered citations" table that declares an outcome carries the proof for it. A positive row (its "Why" says "supported") must carry a page reference and the exact quote; a negative row ("unsupported" or "overstated") must carry the sentence that says what the cited passage actually treats; a not-verifiable row must name the missing document. Rows without an outcome are open work and never fail.</p>
+<p>What it does not prove: that the proof is true, only that it is present. It also does not re-read the source; it checks the register text.</p>
+<p>Expected output: <code>OK: every row with an outcome carries its proof (16 rows)</code> (exit 0).</p>
+<p>Report: <code>docs/reports/coverage-proof-audit.md</code>, <code>docs/reports/evidence-coverage.md</code>.</p>
+<h3>Claim-queue proof</h3>
+<p>Command:</p>
+<pre><code>python3 tools/check_claim_queue_proof.py --check</code></pre>
+<p>What it proves: every recorded check in <code>docs/reports/claim-check-queue.json</code> with a verdict carries its proof. A positive verdict (supported, locator wrong) needs a page or a source page plus the exact quote; a negative verdict (overstated, unsupported) needs the reason that says what the passage treats; a not-checkable verdict needs the missing document. Rows without a verdict are open work and never fail.</p>
+<p>What it does not prove: that the verdict is right, only that it is supported by a page and a quote or by a stated reason.</p>
+<p>Expected output: <code>OK: every recorded verdict carries its proof (272 rows)</code> (exit 0).</p>
+<p>Report: <code>docs/reports/claim-queue-proof-audit.md</code>, <code>docs/reports/claim-check-queue.json</code>.</p>
+<p>Weakness: a "page" that names only a chapter or section (no page number) is accepted when the proof page is recorded in <code>source_page</code>. The derived <code>page</code> field is empty by design for those rows. A reader who wants the page number must read <code>source_page</code>, not <code>page</code>.</p>
+<h3>Table prose coherence</h3>
+<p>Command:</p>
+<pre><code>python3 tools/check_table_prose.py</code></pre>
+<p>What it proves: the numbers printed in the prose of the corpus agree with the numbers in the tables, where a table and the prose next to it state the same figure.</p>
+<p>What it does not prove: that the figures themselves are true. It checks agreement between two places in our own text.</p>
+<p>Expected output: exit 0 with no mismatch lines.</p>
+<h3>Site numbers</h3>
+<p>Command:</p>
+<pre><code>python3 tools/check_site_numbers.py</code></pre>
+<p>What it proves: the numbers shown on the published site agree with the numbers in the corpus and the ledgers.</p>
+<p>What it does not prove: that the underlying source values are true. It checks the site against our own records.</p>
+<p>Expected output: exit 0.</p>
+<h3>Site structure</h3>
+<p>Command:</p>
+<pre><code>python3 tools/check_site_structure.py</code></pre>
+<p>What it proves: the static site under <code>docs/</code> has the expected files and internal links.</p>
+<p>What it does not prove: that the site content is correct or complete.</p>
+<p>Expected output: exit 0.</p>
+<h3>Bibliography access</h3>
+<p>Command:</p>
+<pre><code>python3 tools/check_bibliography_access.py</code></pre>
+<p>What it proves: the access status recorded for each bibliography entry is consistent with the source cards, so a key cannot quietly become unreachable without a recorded reason.</p>
+<p>What it does not prove: that the document can actually be downloaded today. Access changes over time and the register records a snapshot.</p>
+<p>Expected output: exit 0.</p>
+<h3>Verify deletions</h3>
+<p>Command:</p>
+<pre><code>python3 tools/check_verify_deletions.py</code></pre>
+<p>What it proves: files removed from <code>.verify/</code> are recorded in the deletion log, so a missing file is an accounted removal and not a silent loss.</p>
+<p>What it does not prove: that the deleted file was not needed. It checks the paper trail, not the decision.</p>
+<p>Expected output: exit 0.</p>
+<h3>Ledger values</h3>
+<p>Command:</p>
+<pre><code>python3 tools/verify_ledger_values.py</code></pre>
+<p>What it proves: the numerical values in the number ledgers agree with the values recorded in the source cards and the extracted source text, where extracted text is available.</p>
+<p>What it does not prove: a value in a source we never extracted. A missing text file is reported as <code>never-verified</code>, not as a pass.</p>
+<p>Expected output: exit 0 with no mismatch.</p>
+<p>Weakness: this control depends on extracted text files under <code>.verify/text/</code>, which are not part of the repository. On a fresh clone without those files, many rows report <code>never-verified</code>. The values themselves are still recorded in the ledgers; only the automated re-check is missing.</p>
+<h3>Source verification</h3>
+<p>Command:</p>
+<pre><code>python3 tools/verify_sources.py</code></pre>
+<p>What it proves: the SHA-256, byte size and page count of each source card match the file the card describes, for the 138 cards in the register. Cards served only to a browser session are checked against the recorded observation in <code>docs/sources/external-observations.json</code> (<code>ok-external</code> or <code>mismatch</code>).</p>
+<p>What it does not prove: that the publisher still serves the file today. The register records a snapshot from 2026-12-10.</p>
+<p>Expected output: the register counts (94 <code>ok</code>, 19 settled offline, 4 web pages, 3 with no public document, 18 <code>unreachable</code> or <code>wrong-endpoint</code>), with exit 0 for the settled set.</p>
+<p>Weakness: this control needs the network and the publisher's servers. On a fresh clone it cannot re-download blocked files. It took 357 seconds on 2026-12-10. One card alone took 60.6 seconds. It is not part of <code>check_all.sh</code> for that reason.</p>
+<h3>PDF text fingerprints</h3>
+<p>Commands:</p>
+<pre><code>python3 tools/pdf_text_fingerprint.py --pdf &lt;file.pdf&gt;
+python3 tools/build_pdf_fingerprints.py --check
+python3 tools/check_pdf_fingerprints.py --check</code></pre>
+<p>What they prove: the first command extracts the text of a PDF with the declared procedure and prints only its SHA-256 fingerprint. The second checks that the report <code>docs/reports/pdf-fingerprints.md</code> matches what the generator would write. The third checks that every source card appears in that report and that, when the held PDF is available locally, re-extraction gives the same fingerprint.</p>
+<p>What they do not prove: that the PDF is the one we read, or that our page and quote references are right. They prove only that our extraction can be reproduced from the same file with the same procedure.</p>
+<p>Declared procedure (fixed, so a reader can reproduce it byte for byte):</p>
+<ul><li>Program: <code>pymupdf</code> (Python package, imported as <code>fitz</code>), version <code>2.2</code>.</li><li>Options: <code>page.get_text()</code> with no arguments, pages in document order,</li></ul>
+<p>  joined by a single newline (<code>\n</code>), no trailing newline added.</p>
+<ul><li>Encoding: UTF-8. Hash: SHA-256 of the extracted text.</li></ul>
+<p>How a reader compares: obtain the same PDF (its SHA-256 must equal the <code>pdf_sha256</code> column of the report), run <code>python3 tools/pdf_text_fingerprint.py --pdf &lt;file.pdf&gt;</code>, and compare the printed fingerprint with the <code>fingerprint</code> column. A match means our page and quote references can be checked against their own extraction. A mismatch means one of the two extractions differs and our page references must not be trusted as-is.</p>
+<p>Expected output: the fingerprint (64 hex characters) for the first command; <code>OK: pdf-fingerprints.md is up to date</code> and <code>OK: every source card is in the fingerprint report</code> for the other two.</p>
+<p>Report: <code>docs/reports/pdf-fingerprints.md</code>.</p>
+<p>Weakness: the procedure depends on one library and one version. A reader using a different version of pymupdf, or a different program, may get a different fingerprint even from the same PDF, because text extraction is not standardized. That is why the program, the version and the options are declared here and in the report. The text itself is never shipped, so a reader who does not hold the PDF cannot compare anything.</p>
+<h3>Value verification</h3>
+<p>Command:</p>
+<pre><code>python3 tools/verify_values.py</code></pre>
+<p>What it proves: the numerical values in <code>docs/values.json</code> appear in the extracted source text, near the anchor the card or the ledger names. The number must stand near the entry it belongs to, not anywhere on the page.</p>
+<p>What it does not prove: a value whose source text was never extracted. A missing text file is <code>never-verified</code>, not a pass.</p>
+<p>Expected output: exit 0 with no mismatch.</p>
+<p>Weakness: this control needs one text file per source key under <code>&lt;text-dir&gt;/&lt;key&gt;.txt</code>, with optional page markers such as <code>===== PDFPAGE 94 =====</code>. Without those files it reports <code>never-verified</code> for every entry. The repository ships no extracted text, because PDF text is extracted from compressed streams and the repository adds no PDF library.</p>
+<h3>Build pages</h3>
+<p>Commands:</p>
+<pre><code>python3 tools/build_reference_pages.py --check
+python3 tools/build_rows_page.py --check
+python3 tools/build_sources.py --check
+python3 tools/build_status.py --check
+python3 tools/build_verification.py --check
+python3 tools/build_verification_summary.py --check
+python3 tools/build_corrections.py --check
+python3 tools/build_card_check_queue.py --check
+python3 tools/build_claim_check_queue.py --check
+python3 tools/build_evidence_coverage.py --check</code></pre>
+<p>What they prove: the generated pages, registers and reports in <code>docs/</code> match what the generators would write from the committed data. A stale page fails.</p>
+<p>What they do not prove: that the data is true. They check that the page follows the data, not that the data is right.</p>
+<p>Expected output: exit 0 with no diff for each.</p>
+<h3>Tests</h3>
+<p>Commands:</p>
+<pre><code>python3 -m unittest discover -s tests -p &#x27;test_*.py&#x27;
+node --test &quot;tests/**/*.js&quot;</code></pre>
+<p>What they prove: the logic of the tools and the contracts of the corpus hold against the committed fixtures. The Python suite is 398 tests and the Node suite is 3 tests at the time of writing.</p>
+<p>What they do not prove: that the sources say what we claim. Tests check code against fixtures, not the world against our claims.</p>
+<p>Expected output: <code>OK (skipped=1)</code> for Python and <code>pass 3, fail 0</code> for Node.</p>
+<h2>What you can reproduce without us</h2>
+<p>With only the repository and a Python 3 and Node installation, you can reproduce:</p>
+<ul><li>Citation resolution: every bracketed citation names a real bibliography key,</li></ul>
+<p>  and every key is cited.</p>
+<ul><li>Document key sources: every document's key-sources list matches what it cites.</li><li>Corpus build and counts: the corpus parses, the published counts agree, and</li></ul>
+<p>  the exports match a fresh build.</p>
+<ul><li>Citation coverage: no citation is unaccounted for.</li><li>Coverage proof: every uncovered row that declares an outcome carries its proof.</li><li>Claim-queue proof: every recorded verdict carries its proof.</li><li>Table prose coherence: prose and tables in the corpus agree.</li><li>Site numbers: the site agrees with the corpus and the ledgers.</li><li>Site structure: the site has the expected files and links.</li><li>Bibliography access: access statuses are consistent with the cards.</li><li>Verify deletions: removed files are recorded.</li><li>Ledger values, where extracted text exists: values agree with the sources.</li><li>PDF text fingerprints: for every source we hold as a PDF, the SHA-256 of the</li></ul>
+<p>  text extracted with the declared procedure, so a reader who holds the same PDF   can compare their own extraction with ours. The text itself is not shipped;   only the fingerprint is.</p>
+<ul><li>Build pages: every generated page follows its data.</li><li>Tests: the tool logic holds against the fixtures.</li></ul>
+<h2>What you cannot reproduce</h2>
+<p>Some checks need something we do not ship, or something we cannot give:</p>
+<ul><li>A document we do not hold. Nine citations rest on documents the repository</li></ul>
+<p>  does not have (IEA, JRC, Ericsson, GSMA Intelligence, ISO 14064-3). Their   status is recorded as not verifiable, and no amount of re-running checks   changes that. You would need to obtain the document.</p>
+<ul><li>A paid or account-gated source. Several sources sit behind a login or a</li></ul>
+<p>  purchase (IEA data, GSMA Intelligence, the ISO standard). We record the   SHA-256 and page count where we could read them; we cannot hand you the file.</p>
+<ul><li>An extracted text file. <code>verify_values.py</code> and <code>verify_ledger_values.py</code></li></ul>
+<p>  need one text file per source key under <code>.verify/text/</code>. The repository   ships none, because PDF text lives in compressed streams and we add no PDF   library. Without those files the controls report <code>never-verified</code>.</p>
+<ul><li>A network round trip. <code>verify_sources.py</code> downloads 138 files. Publishers</li></ul>
+<p>  block scripted clients with 403, and one card takes a minute. We record the   result as a snapshot from 2026-12-10; re-running it today may differ.</p>
+<ul><li>A measurement on hardware. The energy and carbon figures for telecom equipment</li></ul>
+<p>  come from measurements we did not make. The sources are published studies; we   check that our text matches them, not that the measurements are right.</p>
+<ul><li>The extracted text of a PDF. We ship the fingerprint, not the text, because</li></ul>
+<p>  the text belongs to the publisher. A reader who does not hold the PDF cannot   compare anything; a reader who holds it can.</p>
+<ul><li>A judgement on whether a sentence overstates its source. The claim-check</li></ul>
+<p>  queue records a verdict (supported, overstated, unsupported, locator wrong,   not checkable) with a page and a quote. You can re-read the source and   disagree with the verdict; the control only checks that the proof is present,   not that it is right.</p>
+<h2>Weak controls, stated plainly</h2>
+<p>These controls are weaker than they look, and a reader who finds that out alone trusts the rest less. So they are listed here:</p>
+<ul><li><code>lint_citations.py</code> proves resolution, not truth. A citation can resolve to</li></ul>
+<p>  a real key and still say something the source does not.</p>
+<ul><li><code>check_coverage.py</code> proves accounting, not correctness. An uncovered citation</li></ul>
+<p>  is a failure; a covered one is only recorded.</p>
+<ul><li><code>check_coverage_proof.py</code> and <code>check_claim_queue_proof.py</code> prove that proof is</li></ul>
+<p>  present, not that it is right. A row can carry a page and a quote and still   misread the source.</p>
+<ul><li><code>check_numbers.py</code> and <code>verify_ledger_values.py</code> prove agreement between our</li></ul>
+<p>  ledger and our source record. If both are wrong in the same way, the control   passes.</p>
+<ul><li><code>verify_sources.py</code> proves a file matches its card on the day it was fetched.</li></ul>
+<p>  It cannot prove the publisher has not changed the file since.</p>
+<ul><li><code>verify_values.py</code> proves the number appears near the anchor in extracted text.</li></ul>
+<p>  It cannot prove the extraction is complete, because PDF text extraction is   lossy.</p>
+<ul><li><code>build_corpus.py --check</code> proves the counts agree across our own files. It</li></ul>
+<p>  does not prove the counts are true.</p>
+<p>If you find a control that is weaker than this list says, or a new one that should be on it, that is a bug in this guide. Report it.</p>
+    </section>
+
+    <p class="small">Source: <a href="https://github.com/avvohacker/telecom-scope3-transition/blob/main/docs/verification-guide.md">docs/verification-guide.md</a>.</p>
+  </main>
+</body>
+</html>

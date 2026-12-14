@@ -22,7 +22,7 @@ Structural numbers are excluded from every list: years, page and section locator
 | structural, excluded | 4351 |
 | number tokens read | 1754 |
 
-Pages read: 35.
+Pages read: 36.
 
 ## Before and after
 

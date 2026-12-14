@@ -75,6 +75,12 @@ jobs:
       - name: Check that the PDF fingerprint report covers every source
         run: python3 tools/check_pdf_fingerprints.py --check
 
+      - name: Check that the verification page is up to date
+        run: python3 tools/build_verify_page.py --check
+
+      - name: Check that the verification page names only real reports and tools
+        run: python3 tools/check_verify_page.py --check
+
       - name: Check that every bibliography entry has evidence or names its access
         run: python3 tools/check_bibliography_access.py
 
