@@ -112,3 +112,31 @@ The gap this test found was closed the same day, after the clone was measured:
 - Measured on 2026-12-14: deleting the row from the page makes `--check` exit 1 and name the file; re-running the tool without `--check` puts the row back and leaves `git status` empty for the page.
 
 `docs/reports/verify-sources.md` stays as it is: it is a network snapshot, and no check should hold it stable.
+
+## Second test at `b69e3011` — 2026-12-14 (green)
+
+Date of the test: 2026-12-14. Commit tested: `b69e3011dd22ba497e9bc471562d0deffe8eb826`.
+
+A new clone, outside the development workspace, with nothing copied from it: `git clone https://github.com/avvohacker/telecom-scope3-transition.git /tmp/repro2`, then `git checkout b69e3011dd22ba497e9bc471562d0deffe8eb826`. `git rev-parse HEAD` printed that SHA, and `git status --porcelain` printed nothing before the first step (1.5 GB, full history). Python 3.12.3, no package installed: these checks read text files.
+
+Scope: the commands that write or compare generated files, that is the `--check` steps of the build. `check_numbers.py --check` is left out on purpose: it reads the pages and the ledgers and writes no file.
+
+| # | Command | Exit | Last line printed | `git status --porcelain` after |
+|---:|---|---:|---|---|
+| 1 | `python3 tools/build_corpus.py --check` | 0 | `OK: 28 documents, 339 chunks, 89 bibliography keys, all cited; dist/corpus.jsonl, dist/bibliography.json, dist/manifest.json, dist/routing.json and dist/corpus.md are current.` | empty |
+| 2 | `python3 tools/build_corrections.py --check` | 0 | `OK: 33 corrections in /tmp/repro2/dist/corrections.json.` | empty |
+| 3 | `python3 tools/export_tables.py --check` | 0 | `OK: 153 rows across 12 tables; CSV, JSON and SHA-256 checksums match.` | empty |
+| 4 | `python3 tools/build_reference_pages.py --check` | 0 | `OK: bibliography.html and glossary.html are current.` | empty |
+| 5 | `python3 tools/build_sources.py --check` | 0 | `3 source outputs are up to date` | empty |
+| 6 | `python3 tools/build_status.py --check` | 0 | `the published number blocks are up to date` | empty |
+| 7 | `python3 tools/verify_ledger_values.py --check` | 0 | `the ledger value reports are up to date` | empty |
+| 8 | `python3 tools/lint_key_sources.py --check --fail-on-unused` | 0 | `OK: 25 documents, 140 listed keys; every listed key is registered and resolves to a card, every cited key is in its list, 0 unused key(s) reported.` | empty |
+| 9 | `python3 tools/inventory_numbers.py --check` | 0 | `2 reports are up to date` | empty |
+| 10 | `python3 tools/verify_values.py --text-dir .verify/text --check` | 0 | `  declared arithmetic applied: 0` | empty |
+| 11 | `python3 tools/verify_ledger_values.py --text-dir .verify/text` | 0 | `summary: /tmp/repro2/docs/reports/ledger-values.md` | empty |
+
+Step 11 is the write run of the tool that failed the first test: it wrote the summary and the 17 per-ledger reports again, and the page kept the `sba-sustainability-report-2025` row (1 occurrence). The file's modification time is 2026-12-14 16:29:37, so the write happened, and `git status --porcelain` was empty afterwards, untracked files included.
+
+**Verdict of the second test: reproducible, yes. Files that change: none.** Step 7 fails if the page ever diverges from the generator again, and the `validate` job runs it on every push.
+
+`docs/reports/verify-sources.md` is out of this test: it is a network snapshot (see above), so any run that re-checks the sources re-dates it.
