@@ -7,7 +7,7 @@
 - A card is in the queue when it holds a file and the register records no page-level check (`value` or `ocr`) for it. Citation by the corpus is not a condition: a card on a document we hold is a card to read, cited or not, and the `Cited` column says which it is.
 - Order: a card whose figures appear on a published numbers page first, then a card cited in a chapter, then the rest. Inside a group, a card whose file is in the repository comes first, then the card with more ledger rows.
 - `checked` means a person read a file with the card's SHA-256 and recorded the page; `blocked` means no file with that hash was found; `open` means nobody has looked yet.
-- The `File at HEAD` column is the narrow test: a tracked file at HEAD carries the card's SHA-256. The object database and the checkout can hold the same bytes at another path, and the reason of a check names the copy that was read. A row with no such copy anywhere is `blocked` by the data, not by a person.
+- The `File at HEAD` column is the narrow test: a tracked file at HEAD carries the card's SHA-256. The object database and the checkout can hold the same bytes at another path, and the reason of a check names the copy that was read. A row with no such copy anywhere is `blocked` by the data, not by a person. A SHA-256 written between quotes in a card is compared without the quotes on this page; `held_files()` still returns the exact text to the other queues.
 
 ## Queue (96)
 
@@ -38,11 +38,11 @@
 | 23 | `world-bank-greentel` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 13 |
 | 24 | `cordella-2021` | cited in a chapter | yes | no | 2 | `checked` | contradicted, p. 1, p. 8 (printed p. 455) |
 | 25 | `iea-key-ai-2026` | cited in a chapter | yes | no | 2 | `checked` | confirmed, p. 9, p. 10 |
-| 26 | `adem-arcep` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 26 | `adem-arcep` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 4 (English summary) |
 | 27 | `bieser-2024` | cited in a chapter | yes | no | 0 | `checked` | contradicted, p. 1 |
-| 28 | `connect-europe-2026` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 28 | `connect-europe-2026` | cited in a chapter | yes | no | 0 | `checked` | contradicted, p. 69 |
 | 29 | `csrd-2022-2464` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 30 | `dt-cr-2025` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 30 | `dt-cr-2025` | cited in a chapter | yes | no | 0 | `checked` | confirmed, printed p. 58 (PDF p. 24) |
 | 31 | `ecorating-methodology` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 32 | `ericsson-ran` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 33 | `esrs-2023-2772` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
@@ -57,44 +57,44 @@
 | 42 | `itu-l1390` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 43 | `itu-l1410` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 44 | `itu-l1450` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 45 | `itu-l1480` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 46 | `itu-sup57-2023` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 45 | `itu-l1480` | cited in a chapter | yes | no | 0 | `checked` | confirmed, printed p. 5 (PDF p. 13), clause 3.2.3 |
+| 46 | `itu-sup57-2023` | cited in a chapter | yes | no | 0 | `checked` | confirmed, printed pp. 8-9, p. 59, p. 65 |
 | 47 | `itu-sup64` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 48 | `jrc-2020` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 49 | `oecd-networks` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 49 | `oecd-networks` | cited in a chapter | yes | no | 0 | `checked` | contradicted, p. 17 |
 | 50 | `sbti-cnz-v2-clar-2026` | cited in a chapter | yes | no | 0 | `checked` | confirmed, named part: "What is being proposed" and "What happens next" |
 | 51 | `sbti-cnzs-v2-2026` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 52 | `sbti-ict-2020` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 53 | `unctad-der-2024` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 54 | `bt-cdp-climate-response-2025` | cited elsewhere | no | yes | 6 | `checked` | confirmed, pp. 142, 150, 155, 156, 158-174 |
 | 55 | `bt-ar-2026` | cited elsewhere | yes | yes | 3 | `checked` | confirmed, p. 71 |
-| 56 | `bt-ar-2025` | cited elsewhere | yes | yes | 1 | `checked` | confirmed, p. 71 |
-| 57 | `att-2025` | cited elsewhere | yes | yes | 0 | `checked` | confirmed, p. 13 |
-| 58 | `bt-climate-transition-plan-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 22, p. 23 |
-| 59 | `bt-crp-2025` | cited elsewhere | yes | yes | 0 | `checked` | contradicted, pp. 1-12 |
-| 60 | `cellnex-climate-transition-plan-2026` | cited elsewhere | no | yes | 0 | `checked` | confirmed, pp. 3, 10, 11, 12 |
-| 61 | `cellnex-integrated-annual-report-2024` | cited elsewhere | yes | yes | 0 | `checked` | confirmed, p. 186 |
-| 62 | `cisco-8011-lca-2023` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 38 |
-| 63 | `cisco-8201-sys-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 20, p. 21, p. 36 |
-| 64 | `cisco-c8300-1n1s-6t-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 20, p. 21, p. 35 |
-| 65 | `cisco-c9300-48p-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 22 |
-| 66 | `cisco-c9500-48y4c-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 36 |
-| 67 | `cisco-ir1101-k9-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 38 |
-| 68 | `cisco-mds-9148v-pcf-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 2 |
-| 69 | `cisco-n9324c-se1u-lca-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 15 (PDF p. 22), p. 16 (PDF p. 23) |
-| 70 | `freitag-ict-climate-critique-2021` | cited elsewhere | no | yes | 0 | `checked` | confirmed, section "ICT's current carbon footprint" |
-| 71 | `ifrs-transition-guidance` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 2, p. 10, p. 15, p. 20, p. 55, p. 57, p. 58, p. 61 |
-| 72 | `lunden-european-telecom-operators-2022` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 18, p. 24 |
-| 73 | `malmodin-lunden-ict-em-2018` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 28 |
-| 74 | `orange-climate-transition-plan-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 6, p. 7, p. 14 |
-| 75 | `sba-sustainability-report-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 90, p. 91, p. 114, p. 115 |
-| 76 | `telefonica-climate-action-plan-2026` | cited elsewhere | no | yes | 0 | `checked` | corrected, p. 7, p. 10, p. 11 |
-| 77 | `tim-brasil-cdp-climate-response-2026` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 15, p. 151, p. 189 |
-| 78 | `tim-climate-transition-plan-2026` | cited elsewhere | yes | yes | 0 | `checked` | contradicted, printed pp. 6, 12, 17, 20 (PDF pp. 9, 15, 20, 23) |
-| 79 | `vantage-towers-sustainability-report-fy25` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 6, p. 8, p. 10, p. 46, p. 73 |
-| 80 | `vodafone-climate-transition-plan-2025-2027` | cited elsewhere | no | yes | 0 | `checked` | corrected, p. 5, p. 6, p. 9 |
-| 81 | `att-crkpi-2025` | cited elsewhere | yes | no | 3 | `checked` | confirmed, named part: "Greenhouse Gas Emissions" table, columns 2022 to 2025 |
-| 82 | `telefonica-aenor-2025` | cited elsewhere | yes | no | 2 | `checked` | confirmed, printed p. 2 (PDF p. 3), printed p. 9 (PDF p. 10) |
+| 56 | `telefonica-aenor-2025` | cited elsewhere | yes | yes | 2 | `checked` | confirmed, printed p. 2 (PDF p. 3), printed p. 9 (PDF p. 10) |
+| 57 | `bt-ar-2025` | cited elsewhere | yes | yes | 1 | `checked` | confirmed, p. 71 |
+| 58 | `att-2025` | cited elsewhere | yes | yes | 0 | `checked` | confirmed, p. 13 |
+| 59 | `bt-climate-transition-plan-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 22, p. 23 |
+| 60 | `bt-crp-2025` | cited elsewhere | yes | yes | 0 | `checked` | contradicted, pp. 1-12 |
+| 61 | `cellnex-climate-transition-plan-2026` | cited elsewhere | no | yes | 0 | `checked` | confirmed, pp. 3, 10, 11, 12 |
+| 62 | `cellnex-integrated-annual-report-2024` | cited elsewhere | yes | yes | 0 | `checked` | confirmed, p. 186 |
+| 63 | `cisco-8011-lca-2023` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 38 |
+| 64 | `cisco-8201-sys-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 20, p. 21, p. 36 |
+| 65 | `cisco-c8300-1n1s-6t-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 20, p. 21, p. 35 |
+| 66 | `cisco-c9300-48p-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 22 |
+| 67 | `cisco-c9500-48y4c-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 36 |
+| 68 | `cisco-ir1101-k9-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 38 |
+| 69 | `cisco-mds-9148v-pcf-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 2 |
+| 70 | `cisco-n9324c-se1u-lca-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 15 (PDF p. 22), p. 16 (PDF p. 23) |
+| 71 | `freitag-ict-climate-critique-2021` | cited elsewhere | no | yes | 0 | `checked` | confirmed, section "ICT's current carbon footprint" |
+| 72 | `ifrs-transition-guidance` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 2, p. 10, p. 15, p. 20, p. 55, p. 57, p. 58, p. 61 |
+| 73 | `lunden-european-telecom-operators-2022` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 18, p. 24 |
+| 74 | `malmodin-lunden-ict-em-2018` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 28 |
+| 75 | `orange-climate-transition-plan-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 6, p. 7, p. 14 |
+| 76 | `sba-sustainability-report-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 90, p. 91, p. 114, p. 115 |
+| 77 | `telefonica-climate-action-plan-2026` | cited elsewhere | no | yes | 0 | `checked` | corrected, p. 7, p. 10, p. 11 |
+| 78 | `tim-brasil-cdp-climate-response-2026` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 15, p. 151, p. 189 |
+| 79 | `tim-climate-transition-plan-2026` | cited elsewhere | yes | yes | 0 | `checked` | contradicted, printed pp. 6, 12, 17, 20 (PDF pp. 9, 15, 20, 23) |
+| 80 | `vantage-towers-sustainability-report-fy25` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 6, p. 8, p. 10, p. 46, p. 73 |
+| 81 | `vodafone-climate-transition-plan-2025-2027` | cited elsewhere | no | yes | 0 | `checked` | corrected, p. 5, p. 6, p. 9 |
+| 82 | `att-crkpi-2025` | cited elsewhere | yes | no | 3 | `checked` | confirmed, named part: "Greenhouse Gas Emissions" table, columns 2022 to 2025 |
 | 83 | `tmobile-2025` | cited elsewhere | yes | no | 2 | `checked` | confirmed, p. 3, p. 4 |
 | 84 | `bt-esg-2025` | cited elsewhere | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 85 | `bt-method-2025` | cited elsewhere | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
@@ -105,7 +105,7 @@
 | 90 | `mytton-network-energy-power-model-2024` | cited elsewhere | no | no | 0 | `checked` | contradicted, p. 1, pp. 13-14 |
 | 91 | `sbti-cnzs-criteria-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 92 | `sbti-near-term-criteria-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 93 | `telefonica-ar-2024` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 93 | `telefonica-ar-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 113 |
 | 94 | `tmobile-crr-2025` | cited elsewhere | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 95 | `vodafone-ar-2025` | cited elsewhere | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 96 | `vodafone-esg-2025` | cited elsewhere | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
@@ -115,8 +115,8 @@
 | State | Cards |
 |---|---:|
 | `open` | 0 |
-| `checked` | 58 |
-| `blocked` | 38 |
+| `checked` | 65 |
+| `blocked` | 31 |
 | **Total** | **96** |
 
 ## Checks recorded
@@ -144,12 +144,19 @@
 - **`sbti-cnzs-2026`** — confirmed, p. 3, p. 9, p. 18. The copyright sentence is on p. 3; the standard was launched on 28 October 2021 (p. 9) and this edition is version 1.3.2 of November 2026 (pp. 1 and 3); p. 18 gives a linear reduction rate of 4.2% a year for Scope 1 and 2 and 2.5% a year for Scope 3.
 - **`tpt-disclosure-framework-2023`** — contradicted, p. 16, p. 21. Page 16 names the three guiding principles as ambition, action and accountability, and page 21 names the five elements as foundations, implementation strategy, engagement, metrics and targets, and governance; the card's principles (strategic alignment, governance, target setting) and elements (inner carbon budget, decarbonisation plan, transition plan, transition monitoring, annual reporting) are not the framework's. The 19 sub-elements are confirmed on p. 21.
 - **`world-bank-greentel`** — confirmed, p. 13. The refurbished-equipment and secondary-market passage is printed on p. 13 (PDF p. 17), where p. 17 states that "Use of refurbished equipment is an important strategy to bring down the sector's carbon footprint" and describes the secondary market for used equipment.
-- **`cordella-2021`** — contradicted, p. 1, p. 8 (printed p. 455). Page 1 prints the title, the subtitle 'A life cycle analysis of smartphones', the three authors, DOI 10.1111/jiec.13119 and 'Journal of Industrial Ecology 2021;25:448-464'; the file is 17 pages as the card says. The quoted figure, 'A CF of 77.2 kg CO2,eq over 4.5 years (equivalent to 17.2 kg CO2,eq/year) was quantified', prints in section 3.1.1 on PDF p. 8, which is printed p. 455, as the card says. The body still says the PDF is not available and that 'no hash, byte count or page count is claimed', while the front matter declares all three and the held file carries that hash. Read from `.verify/ten8/cordella.pdf`, which the object database holds and HEAD does not.
+- **`cordella-2021`** — contradicted, p. 1, p. 8 (printed p. 455). Page 1 prints the title, the subtitle 'A life cycle analysis of smartphones', the three authors, DOI 10.1111/jiec.13119 and 'Journal of Industrial Ecology 2021;25:448-464'; the file is 17 pages as the card says. The quoted figure, 'A CF of 77.2 kg CO2,eq over 4.5 years (equivalent to 17.2 kg CO2,eq/year) was quantified', prints in section 3.1.1 on PDF p. 8, which is printed p. 455, as the card says. The body still says the PDF is not available and that 'no hash, byte count or page count is claimed', while the front matter declares all three and the held file carries that hash. Read from `.verify/ten8/cordella.pdf`, which the object database holds and HEAD does not. Card: 77.2 kg CO2,eq over 4.5 years, 17.2 kg CO2,eq/year. Document: the same figures in section 3.1.1 on PDF p. 8 (printed p. 455), so no number differs; only the availability sentence is wrong.
 - **`iea-key-ai-2026`** — confirmed, p. 9, p. 10. The executive summary puts 485 TWh in 2025 and the rise to 950 TWh in 2030, with data-centre consumption tripling in the same period, on p. 10; the 17% growth of data-centre demand and the 50% growth of AI-focused data centres print on p. 9, one page before the p. 10 the card gives for the 50%. The file is 138 pages as the card says. Read from `.verify/l24/key-ai.pdf` in this checkout, which HEAD does not carry.
-- **`bieser-2024`** — contradicted, p. 1. Page 1 prints the title, DOI 10.1111/jiec.13524, the authors Bieser, Coroama, Bergmark and Sturmer and 'Journal of Industrial Ecology 2024;1-15'; the file is 15 pages as the card says. The body still says the PDF is not available and that the key is metadata-only, while the front matter declares the hash and the held file carries it. Read from `.verify/ten8/bieser-test.pdf`, which the object database holds and HEAD does not.
+- **`adem-arcep`** — confirmed, p. 4 (English summary). The held file is the January 2025 update, `etude-impact-environnemental-numerique-france-2025.pdf`, 541,808 bytes, 35 pages, SHA-256 `627a723ad43265f562d82bf872fa31a7b57b6a7811a301178cda9e0f8a10f7e1`; the card describes the March 2023 study, 4,023,320 bytes, 131 pages, SHA-256 `b8e8030ec509596a856924654389497432fe368a70ba6e6b1a60b36efad629b4`, which the repository does not hold. The held update prints on p. 4, in English, that digital use in France in 2022 was 29.5 Mt CO2eq, 4.4% of the national carbon footprint, with terminals at 50%, data centres at 46% and networks at 4%; this matches the corpus claim. Read from `.verify/sources/ademe-arcep-2025.pdf`.
+- **`bieser-2024`** — contradicted, p. 1. Page 1 prints the title, DOI 10.1111/jiec.13524, the authors Bieser, Coroama, Bergmark and Sturmer and 'Journal of Industrial Ecology 2024;1-15'; the file is 15 pages as the card says. The body still says the PDF is not available and that the key is metadata-only, while the front matter declares the hash and the held file carries it. Read from `.verify/ten8/bieser-test.pdf`, which the object database holds and HEAD does not. The card prints no figure from the file, so no number differs; only its availability sentence is wrong.
+- **`connect-europe-2026`** — contradicted, p. 69. The held file is `State of Digital Communications 2026`, the Connect Europe trade association report, 12,124,590 bytes, 116 pages, SHA-256 `85dcbb91d5d3eec8cf47aa5dd790808d749e7e2354327449e1cd8cc24658f308`; the card names a European Commission CEF Digital work programme, 619,747 bytes, 48 pages, SHA-256 `7c7f95ae09079e1f9b8fccc624563892a1ea12b8e93ccee80d75d8f0ab10c855`, so the card names a different publication from the file that carries the corpus figure. Page 69 prints that Scope 3 is around 80% of a telecom operator's total emissions and that 80-90% of Scope 3 is upstream, mainly categories 1 and 2; the corpus cites exactly this. Read from `.verify/sources/connect-europe.pdf`.
+- **`dt-cr-2025`** — confirmed, printed p. 58 (PDF p. 24). The held file is `env-environment-dtag-cr25.pdf`, the 52-page Environment extract of the Corporate Responsibility Report 2025, 2,990,240 bytes, SHA-256 `a8bcdd156d3a2075cbd256461afd7bb31cba6f5afc4e77a50e80da4a75404980`; the card describes the whole report, 6,208,897 bytes, 163 pages, SHA-256 `e3abed95e3d717a62ac554834ed949e1b8df175be927dc96cbdcd66250397d30`, which the repository does not hold. Printed p. 58 (PDF p. 24) prints 2,451,124 fixed-line devices and 224,077 mobile devices refurbished in 2025, and the same section names the Telekom Equipment Exchange; this matches the card and the corpus. Read from `.verify/ops/dt-env.pdf`, which is also the file of the card `telekom-climate-transition-plan-2025`.
+- **`itu-l1480`** — confirmed, printed p. 5 (PDF p. 13), clause 3.2.3. The held file is the 12/2022 edition, 2,708,007 bytes, 70 pages, SHA-256 `09c16419eeed5f91383ccee4367cc8f834b8c335dceb5354023964841501850e`; the card describes the 07/2025 revision, 6,110,757 bytes, 144 pages, SHA-256 `92e65a410460ca080607cfaa3f26d9963ef91c0ce05e607e6e05364fdbedf83f`, which the repository does not hold. Clause 3.2.3 on printed p. 5 (PDF p. 13) defines avoided emissions as reductions from the use of a solution but outside that solution's life cycle or value chain, and names enablement as a parallel concept; this matches the corpus citation to §3.2. Read from `.verify/sources/itu-l1480.pdf`.
+- **`itu-sup57-2023`** — confirmed, printed pp. 8-9, p. 59, p. 65. The held file is the Scope 3 guidance for telecommunication operators, 34,194,505 bytes, 77 pages, SHA-256 `8722499f73cff402fb96c953e1a86093344321a896796e4ab9b69e9a3b66607f`; the card gives 1,142,323 bytes and 60 pages with SHA-256 `e3f4a84de1a9221aebdafd9783d7302e6ee9621629c3b6563a406bd840238fd7`, so the byte count, the page count and the hash differ from the card's copy. The six priority categories, 1, 2, 3, 8, 11 and 13, print on printed pp. 8-9. The contents page gives Category 11 at p. 58 and Category 12 at p. 64, but in the held copy the sections start on printed p. 59 and p. 65, one page later than the card and the corpus say. The cover carries no text layer, so the edition date comes from the card. Read from `.verify/sources/itu-sup57.pdf`.
+- **`oecd-networks`** — contradicted, p. 17. The held file is OECD Digital Economy Paper No. 372, `The environmental sustainability of communication networks`, February 2025, 4,494,357 bytes, 57 pages, SHA-256 `97382ec57f0a610ba20d05ac9ea25ceffd28f5bb5c2d056fd7e978e481209338`; the card names Paper No. 374, `Enhancing the resilience of communication networks`, May 2025, 3,873,082 bytes, 36 pages, SHA-256 `49d4d31cc295bd77b702301fd4bf8543a5dfc3aa36bf1300f4fab2eca399d912`, a different paper that the repository does not hold. Page 17 prints the 57% devices, 26% networks and 16% data centres split, and the French 79/16/5 split; the corpus cites page 17 for both. The held paper is about the environmental footprint, not about network resilience. Read from `.verify/sources/oecd-networks.pdf`.
 - **`sbti-cnz-v2-clar-2026`** — confirmed, named part: "What is being proposed" and "What happens next". The cached page, 238030 bytes with the declared hash, carries both headings. Under 'What is being proposed' it gives the proposal to allow market-based inventory for scope 2 target setting, with energy certificates named; under 'What happens next' it gives the interim approval 'under the SBTi's Standard Operating Procedure (clause 157)', the comment period 'from December 10, 2026 until 11:59 PM PST on January 15, 2027', the continuity with V1 and the statement that no other change takes effect first. The page has no page numbers. Read from the git-ignored cache copy `sources_cache/512b8e62e1917d697d14a20c2e14142e10d6e87550574e0c403dd834c24fb5ad.html`.
 - **`bt-cdp-climate-response-2025`** — confirmed, pp. 142, 150, 155, 156, 158-174. Operational control, described as the same approach as the financial accounts (p. 142); base year end 31 March 2017 (p. 150); gross Scope 1 146,600 tCO2e (p. 155); Scope 2 502,974 location-based and 343,340 market-based (p. 156); every one of the fifteen categories carries a value in C7.8 (pp. 158-174); AA1000AS assurance by LRQA (pp. 175 and 597).
 - **`bt-ar-2026`** — confirmed, p. 71. Printed p. 71 (PDF p. 65) carries the worldwide energy and GHG table: Total Scope 1 126,803 tCO2e, Total Scope 2 396,330 location-based and 365,427 market-based, Total Scope 3 2,504,064 and total emissions 3,027,197, with footnote c on the restatement of historical years.
+- **`telefonica-aenor-2025`** — confirmed, printed p. 2 (PDF p. 3), printed p. 9 (PDF p. 10). Printed p. 2 (PDF p. 3) sets out the verification's financial-control approach, with GTAC and Unired Colombia consolidated in the financial perimeter; printed p. 9 (PDF p. 10) gives gross Scope 1, market-based and location-based Scope 2, and gross Scope 3 by country, with the totals 80,176.83, 49,255.10, 705,207.28 and 2,817,938.96 tCO2e. The file is 17 pages as the card says. The body still prints the 404 address as the official URL and its four 'what it contains' bullets stay generic; neither is edited. The file is tracked at HEAD as `.verify/ten/telefonica-aenor-2025.pdf`; the card writes its hash in double quotes, and the page now compares it without the quotes, so the `File at HEAD` column reads yes.
 - **`bt-ar-2025`** — confirmed, p. 71. Printed p. 71 (PDF p. 73) carries the emissions table for the year ended 31 March 2025, with the Total Scope 1 line and the Scope 2 electricity lines, as the card says.
 - **`att-2025`** — confirmed, p. 13. Page 13 carries the Efficiency & Emissions section and the year-by-year chart from 2015 to 2025 with the Scope 2 market-based and Scope 3 values, and prints 459,700 MT CO2e and 4,386,172 MT CO2e beside the targets.
 - **`bt-climate-transition-plan-2025`** — confirmed, p. 22, p. 23. The quoted 42% supply-chain target is on printed p. 22, and the table with the FY17 total 5,414,038 tCO2e, FY24 3,687,035 and the components 549,907 estate and network, 136,255 fleet, 2,424,820 supply chain and 576,053 customer use is on printed p. 23, two pages after the p. 21 the card gives.
@@ -172,20 +179,17 @@
 - **`sba-sustainability-report-2025`** — confirmed, p. 90, p. 91, p. 114, p. 115. Table 7 on PDF p. 115 gives 54.5 thousand MWh of electricity, 22.3 renewable, 35.5 of fuel and the printed 0.8 MWh per tower; p. 114 gives Scope 1 9.3, Scope 2 22.6 and 14.6, Scope 3 216.4 and Category 13 at 127.5; the 17% fall in intensity is on p. 90 and the 1.5-2.0 MWh LED saving on p. 91. The 0.5 tCO2e per tower is 23.9 over 46,328, which the card does not call printed.
 - **`telefonica-climate-action-plan-2026`** — corrected, p. 7, p. 10, p. 11. The quotation printed on p. 7, not p. 8, and closes with a colon, not a full stop; both are corrected. The 2025 inventory, including 575,478 location-based, is on p. 10 and 11.
 - **`tim-brasil-cdp-climate-response-2026`** — confirmed, p. 15, p. 151, p. 189. Base year 2019 on p. 15, Scope 1 12,008.147 with EY's limited assurance on p. 151, and 11,876 location-based with 0 market-based on p. 189.
-- **`tim-climate-transition-plan-2026`** — contradicted, printed pp. 6, 12, 17, 20 (PDF pp. 9, 15, 20, 23). The file is held and its hash matches. The quotation and its note print on printed p. 6 (PDF p. 9), with the Net Zero 2050 cut of at least 90% and residual neutralisation capped at 10%; 'oltre 2.500 fornitori Tier 1 attivi' prints on printed p. 12 (PDF p. 15); the totals 2.223,5 and 2.302,8 print on printed p. 17 (PDF p. 20). The card's 'EUR 550 million' is wrong: printed p. 20 (PDF p. 23) says 'circa 540 milioni di euro'. The inventory table on printed p. 5 (PDF p. 8) is an image with no text layer, so the scope split 30,5 and 2.193,0, the country split 1.629,9 and 593,6, and the -83, -15 and -55 percentages cannot be read.
+- **`tim-climate-transition-plan-2026`** — contradicted, printed pp. 6, 12, 17, 20 (PDF pp. 9, 15, 20, 23). The file is held and its hash matches. The quotation and its note print on printed p. 6 (PDF p. 9), with the Net Zero 2050 cut of at least 90% and residual neutralisation capped at 10%; 'oltre 2.500 fornitori Tier 1 attivi' prints on printed p. 12 (PDF p. 15); the totals 2.223,5 and 2.302,8 print on printed p. 17 (PDF p. 20). The card's 'EUR 550 million' is wrong: printed p. 20 (PDF p. 23) says 'circa 540 milioni di euro'. The inventory table on printed p. 5 (PDF p. 8) is an image with no text layer, so the scope split 30,5 and 2.193,0, the country split 1.629,9 and 593,6, and the -83, -15 and -55 percentages cannot be read. Card: EUR 550 million. Document: 'circa 540 milioni di euro', printed p. 20 (PDF p. 23).
 - **`vantage-towers-sustainability-report-fy25`** — confirmed, p. 6, p. 8, p. 10, p. 46, p. 73. 48,167 towers and the 342,016 headline with its rounding note on p. 10, the site split on p. 8, and the full table on p. 46: 164,315 MWh, 159,686 renewable, 3,273 Scope 1, 165 Scope 2, 338,575 Scope 3, Category 2 at 141,161.
 - **`vodafone-climate-transition-plan-2025-2027`** — corrected, p. 5, p. 6, p. 9. The quotation prints on p. 5 and the card gave no page or the wrong section name, so the locator is corrected. The 1.70 and 5.05 base-year figures and the 2030 targets are on p. 9, the 20% scope 3 rise on p. 6.
 - **`att-crkpi-2025`** — confirmed, named part: "Greenhouse Gas Emissions" table, columns 2022 to 2025. The held page, 66214 bytes with the declared hash, prints the 'Greenhouse Gas Emissions' table with columns 2022, 2023, 2024 and 2025. Scope 2 location-based reads 4,962,516, 4,816,513, 4,479,117 and 4,553,005; Scope 1 reads 917,036, 643,346, 545,052 and 526,205; the market-based Scope 2 and Scope 3 rows follow, with the 2025 Scope 3 category table. The footnote '2024 emissions value has been restated due to adjustment in data methodology.' prints at the foot of the same table. The page has no page numbers. Read from `.verify/ten6/att-kpi-live.html`, which the object database holds and HEAD does not.
-- **`telefonica-aenor-2025`** — confirmed, printed p. 2 (PDF p. 3), printed p. 9 (PDF p. 10). Printed p. 2 (PDF p. 3) sets out the verification's financial-control approach, with GTAC and Unired Colombia consolidated in the financial perimeter; printed p. 9 (PDF p. 10) gives gross Scope 1, market-based and location-based Scope 2, and gross Scope 3 by country, with the totals 80,176.83, 49,255.10, 705,207.28 and 2,817,938.96 tCO2e. The file is 17 pages as the card says. The body still prints the 404 address as the official URL and its four 'what it contains' bullets stay generic; neither is edited. The file is tracked at HEAD as `.verify/ten/telefonica-aenor-2025.pdf`, but the card writes its hash in double quotes and the tool's hash test does not strip them, so the `File at HEAD` column reads no for this row.
 - **`tmobile-2025`** — confirmed, p. 3, p. 4. Page 3 carries the environmental emissions table with columns 2025, 2024, 2023, 2022 and 2020, holding Scope 1, market-based and location-based Scope 2, every Scope 3 category and the three totals, with the recast note (footnote 2) and the 2020 baseline note. The renewable-procurement note is footnote 7 and prints on p. 4, not on p. 3 as the card says. The file is 5 pages as the card says. Read from `.verify/probe/tmobile.pdf` in this checkout, which HEAD does not carry.
-- **`mytton-network-energy-power-model-2024`** — contradicted, p. 1, pp. 13-14. Page 1 prints the title, DOI 10.1111/jiec.13512, the authors Mytton, Lunden and Malmodin, the Creative Commons Attribution statement and 'Journal of Industrial Ecology 2024;28:966-980'; the file is 15 pages as the card says. The abstract on p. 1 gives no sector total and says kWh per gigabyte is insufficient, and the words 'Scope 1' never appear in the file, which matches the card's description. The body still says 'None obtained' and 'records no checksum', while the front matter declares the hash and the held file carries it. Read from `.verify/ten8/mytton.pdf`, which the object database holds and HEAD does not.
+- **`mytton-network-energy-power-model-2024`** — contradicted, p. 1, pp. 13-14. Page 1 prints the title, DOI 10.1111/jiec.13512, the authors Mytton, Lunden and Malmodin, the Creative Commons Attribution statement and 'Journal of Industrial Ecology 2024;28:966-980'; the file is 15 pages as the card says. The abstract on p. 1 gives no sector total and says kWh per gigabyte is insufficient, and the words 'Scope 1' never appear in the file, which matches the card's description. The body still says 'None obtained' and 'records no checksum', while the front matter declares the hash and the held file carries it. Read from `.verify/ten8/mytton.pdf`, which the object database holds and HEAD does not. Card: no sector total, and kWh per gigabyte is insufficient. Document: the abstract on p. 1 says the same, so no number differs; only the availability sentence is wrong.
+- **`telefonica-ar-2024`** — confirmed, p. 113. The held file is the Consolidated Annual Report 2023, 42,553,866 bytes, 620 pages, SHA-256 `b5f8cc583e41898211de2a23d712d0ec1b266be271573095f9fc39b81df15837`; the card describes the Consolidated Annual Accounts 2024, 41,273,417 bytes, 638 pages, SHA-256 `b6c56d0a447abeab9026a293b238f55ce6c5b3f4b22f2ae5b99785a1603ba02d`, which the repository does not hold. Page 113 prints the 2023 series: Scope 1 122,460 tCO2e, Scope 2 market-based 214,659, location-based 1,036,537, Scope 3 1,970,583 and total 2,307,702, with 84% renewable electricity. The card is cited by no corpus key. Read from `.verify/ten/telefonica-ar-2023.pdf`.
 
 ## Blocked
 
-- **`adem-arcep`** — no tracked file under `.verify/` has the card's SHA-256
-- **`connect-europe-2026`** — no tracked file under `.verify/` has the card's SHA-256
 - **`csrd-2022-2464`** — no tracked file under `.verify/` has the card's SHA-256
-- **`dt-cr-2025`** — no tracked file under `.verify/` has the card's SHA-256
 - **`ecorating-methodology`** — no tracked file under `.verify/` has the card's SHA-256
 - **`ericsson-ran`** — no tracked file under `.verify/` has the card's SHA-256
 - **`esrs-2023-2772`** — no tracked file under `.verify/` has the card's SHA-256
@@ -200,11 +204,8 @@
 - **`itu-l1390`** — no tracked file under `.verify/` has the card's SHA-256
 - **`itu-l1410`** — no tracked file under `.verify/` has the card's SHA-256
 - **`itu-l1450`** — no tracked file under `.verify/` has the card's SHA-256
-- **`itu-l1480`** — no tracked file under `.verify/` has the card's SHA-256
-- **`itu-sup57-2023`** — no tracked file under `.verify/` has the card's SHA-256
 - **`itu-sup64`** — no tracked file under `.verify/` has the card's SHA-256
 - **`jrc-2020`** — no tracked file under `.verify/` has the card's SHA-256
-- **`oecd-networks`** — no tracked file under `.verify/` has the card's SHA-256
 - **`sbti-cnzs-v2-2026`** — no tracked file under `.verify/` has the card's SHA-256
 - **`sbti-ict-2020`** — no tracked file under `.verify/` has the card's SHA-256
 - **`unctad-der-2024`** — no tracked file under `.verify/` has the card's SHA-256
@@ -216,7 +217,6 @@
 - **`itu-l1450-2025`** — no tracked file under `.verify/` has the card's SHA-256
 - **`sbti-cnzs-criteria-2026`** — no tracked file under `.verify/` has the card's SHA-256
 - **`sbti-near-term-criteria-2026`** — no tracked file under `.verify/` has the card's SHA-256
-- **`telefonica-ar-2024`** — no tracked file under `.verify/` has the card's SHA-256
 - **`tmobile-crr-2025`** — no tracked file under `.verify/` has the card's SHA-256
 - **`vodafone-ar-2025`** — no tracked file under `.verify/` has the card's SHA-256
 - **`vodafone-esg-2025`** — no tracked file under `.verify/` has the card's SHA-256

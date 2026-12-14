@@ -231,7 +231,7 @@
    "verdict": "contradicted",
    "page": "printed pp. 6, 12, 17, 20 (PDF pp. 9, 15, 20, 23)",
    "checked_on": "2026-12-14",
-   "reason": "The file is held and its hash matches. The quotation and its note print on printed p. 6 (PDF p. 9), with the Net Zero 2050 cut of at least 90% and residual neutralisation capped at 10%; 'oltre 2.500 fornitori Tier 1 attivi' prints on printed p. 12 (PDF p. 15); the totals 2.223,5 and 2.302,8 print on printed p. 17 (PDF p. 20). The card's 'EUR 550 million' is wrong: printed p. 20 (PDF p. 23) says 'circa 540 milioni di euro'. The inventory table on printed p. 5 (PDF p. 8) is an image with no text layer, so the scope split 30,5 and 2.193,0, the country split 1.629,9 and 593,6, and the -83, -15 and -55 percentages cannot be read."
+   "reason": "The file is held and its hash matches. The quotation and its note print on printed p. 6 (PDF p. 9), with the Net Zero 2050 cut of at least 90% and residual neutralisation capped at 10%; 'oltre 2.500 fornitori Tier 1 attivi' prints on printed p. 12 (PDF p. 15); the totals 2.223,5 and 2.302,8 print on printed p. 17 (PDF p. 20). The card's 'EUR 550 million' is wrong: printed p. 20 (PDF p. 23) says 'circa 540 milioni di euro'. The inventory table on printed p. 5 (PDF p. 8) is an image with no text layer, so the scope split 30,5 and 2.193,0, the country split 1.629,9 and 593,6, and the -83, -15 and -55 percentages cannot be read. Card: EUR 550 million. Document: 'circa 540 milioni di euro', printed p. 20 (PDF p. 23)."
   },
   {
    "key": "bt-cdp-climate-response-2025",
@@ -407,7 +407,7 @@
    "verdict": "contradicted",
    "page": "p. 1, p. 8 (printed p. 455)",
    "checked_on": "2026-12-14",
-   "reason": "Page 1 prints the title, the subtitle 'A life cycle analysis of smartphones', the three authors, DOI 10.1111/jiec.13119 and 'Journal of Industrial Ecology 2021;25:448-464'; the file is 17 pages as the card says. The quoted figure, 'A CF of 77.2 kg CO2,eq over 4.5 years (equivalent to 17.2 kg CO2,eq/year) was quantified', prints in section 3.1.1 on PDF p. 8, which is printed p. 455, as the card says. The body still says the PDF is not available and that 'no hash, byte count or page count is claimed', while the front matter declares all three and the held file carries that hash. Read from `.verify/ten8/cordella.pdf`, which the object database holds and HEAD does not."
+   "reason": "Page 1 prints the title, the subtitle 'A life cycle analysis of smartphones', the three authors, DOI 10.1111/jiec.13119 and 'Journal of Industrial Ecology 2021;25:448-464'; the file is 17 pages as the card says. The quoted figure, 'A CF of 77.2 kg CO2,eq over 4.5 years (equivalent to 17.2 kg CO2,eq/year) was quantified', prints in section 3.1.1 on PDF p. 8, which is printed p. 455, as the card says. The body still says the PDF is not available and that 'no hash, byte count or page count is claimed', while the front matter declares all three and the held file carries that hash. Read from `.verify/ten8/cordella.pdf`, which the object database holds and HEAD does not. Card: 77.2 kg CO2,eq over 4.5 years, 17.2 kg CO2,eq/year. Document: the same figures in section 3.1.1 on PDF p. 8 (printed p. 455), so no number differs; only the availability sentence is wrong."
   },
   {
    "key": "iea-key-ai-2026",
@@ -423,7 +423,7 @@
    "verdict": "contradicted",
    "page": "p. 1",
    "checked_on": "2026-12-14",
-   "reason": "Page 1 prints the title, DOI 10.1111/jiec.13524, the authors Bieser, Coroama, Bergmark and Sturmer and 'Journal of Industrial Ecology 2024;1-15'; the file is 15 pages as the card says. The body still says the PDF is not available and that the key is metadata-only, while the front matter declares the hash and the held file carries it. Read from `.verify/ten8/bieser-test.pdf`, which the object database holds and HEAD does not."
+   "reason": "Page 1 prints the title, DOI 10.1111/jiec.13524, the authors Bieser, Coroama, Bergmark and Sturmer and 'Journal of Industrial Ecology 2024;1-15'; the file is 15 pages as the card says. The body still says the PDF is not available and that the key is metadata-only, while the front matter declares the hash and the held file carries it. Read from `.verify/ten8/bieser-test.pdf`, which the object database holds and HEAD does not. The card prints no figure from the file, so no number differs; only its availability sentence is wrong."
   },
   {
    "key": "sbti-cnz-v2-clar-2026",
@@ -447,7 +447,7 @@
    "verdict": "confirmed",
    "page": "printed p. 2 (PDF p. 3), printed p. 9 (PDF p. 10)",
    "checked_on": "2026-12-14",
-   "reason": "Printed p. 2 (PDF p. 3) sets out the verification's financial-control approach, with GTAC and Unired Colombia consolidated in the financial perimeter; printed p. 9 (PDF p. 10) gives gross Scope 1, market-based and location-based Scope 2, and gross Scope 3 by country, with the totals 80,176.83, 49,255.10, 705,207.28 and 2,817,938.96 tCO2e. The file is 17 pages as the card says. The body still prints the 404 address as the official URL and its four 'what it contains' bullets stay generic; neither is edited. The file is tracked at HEAD as `.verify/ten/telefonica-aenor-2025.pdf`, but the card writes its hash in double quotes and the tool's hash test does not strip them, so the `File at HEAD` column reads no for this row."
+   "reason": "Printed p. 2 (PDF p. 3) sets out the verification's financial-control approach, with GTAC and Unired Colombia consolidated in the financial perimeter; printed p. 9 (PDF p. 10) gives gross Scope 1, market-based and location-based Scope 2, and gross Scope 3 by country, with the totals 80,176.83, 49,255.10, 705,207.28 and 2,817,938.96 tCO2e. The file is 17 pages as the card says. The body still prints the 404 address as the official URL and its four 'what it contains' bullets stay generic; neither is edited. The file is tracked at HEAD as `.verify/ten/telefonica-aenor-2025.pdf`; the card writes its hash in double quotes, and the page now compares it without the quotes, so the `File at HEAD` column reads yes."
   },
   {
    "key": "tmobile-2025",
@@ -463,7 +463,63 @@
    "verdict": "contradicted",
    "page": "p. 1, pp. 13-14",
    "checked_on": "2026-12-14",
-   "reason": "Page 1 prints the title, DOI 10.1111/jiec.13512, the authors Mytton, Lunden and Malmodin, the Creative Commons Attribution statement and 'Journal of Industrial Ecology 2024;28:966-980'; the file is 15 pages as the card says. The abstract on p. 1 gives no sector total and says kWh per gigabyte is insufficient, and the words 'Scope 1' never appear in the file, which matches the card's description. The body still says 'None obtained' and 'records no checksum', while the front matter declares the hash and the held file carries it. Read from `.verify/ten8/mytton.pdf`, which the object database holds and HEAD does not."
+   "reason": "Page 1 prints the title, DOI 10.1111/jiec.13512, the authors Mytton, Lunden and Malmodin, the Creative Commons Attribution statement and 'Journal of Industrial Ecology 2024;28:966-980'; the file is 15 pages as the card says. The abstract on p. 1 gives no sector total and says kWh per gigabyte is insufficient, and the words 'Scope 1' never appear in the file, which matches the card's description. The body still says 'None obtained' and 'records no checksum', while the front matter declares the hash and the held file carries it. Read from `.verify/ten8/mytton.pdf`, which the object database holds and HEAD does not. Card: no sector total, and kWh per gigabyte is insufficient. Document: the abstract on p. 1 says the same, so no number differs; only the availability sentence is wrong."
+  },
+  {
+   "key": "adem-arcep",
+   "state": "checked",
+   "verdict": "confirmed",
+   "page": "p. 4 (English summary)",
+   "checked_on": "2026-12-14",
+   "reason": "The held file is the January 2025 update, `etude-impact-environnemental-numerique-france-2025.pdf`, 541,808 bytes, 35 pages, SHA-256 `627a723ad43265f562d82bf872fa31a7b57b6a7811a301178cda9e0f8a10f7e1`; the card describes the March 2023 study, 4,023,320 bytes, 131 pages, SHA-256 `b8e8030ec509596a856924654389497432fe368a70ba6e6b1a60b36efad629b4`, which the repository does not hold. The held update prints on p. 4, in English, that digital use in France in 2022 was 29.5 Mt CO2eq, 4.4% of the national carbon footprint, with terminals at 50%, data centres at 46% and networks at 4%; this matches the corpus claim. Read from `.verify/sources/ademe-arcep-2025.pdf`."
+  },
+  {
+   "key": "connect-europe-2026",
+   "state": "checked",
+   "verdict": "contradicted",
+   "page": "p. 69",
+   "checked_on": "2026-12-14",
+   "reason": "The held file is `State of Digital Communications 2026`, the Connect Europe trade association report, 12,124,590 bytes, 116 pages, SHA-256 `85dcbb91d5d3eec8cf47aa5dd790808d749e7e2354327449e1cd8cc24658f308`; the card names a European Commission CEF Digital work programme, 619,747 bytes, 48 pages, SHA-256 `7c7f95ae09079e1f9b8fccc624563892a1ea12b8e93ccee80d75d8f0ab10c855`, so the card names a different publication from the file that carries the corpus figure. Page 69 prints that Scope 3 is around 80% of a telecom operator's total emissions and that 80-90% of Scope 3 is upstream, mainly categories 1 and 2; the corpus cites exactly this. Read from `.verify/sources/connect-europe.pdf`."
+  },
+  {
+   "key": "dt-cr-2025",
+   "state": "checked",
+   "verdict": "confirmed",
+   "page": "printed p. 58 (PDF p. 24)",
+   "checked_on": "2026-12-14",
+   "reason": "The held file is `env-environment-dtag-cr25.pdf`, the 52-page Environment extract of the Corporate Responsibility Report 2025, 2,990,240 bytes, SHA-256 `a8bcdd156d3a2075cbd256461afd7bb31cba6f5afc4e77a50e80da4a75404980`; the card describes the whole report, 6,208,897 bytes, 163 pages, SHA-256 `e3abed95e3d717a62ac554834ed949e1b8df175be927dc96cbdcd66250397d30`, which the repository does not hold. Printed p. 58 (PDF p. 24) prints 2,451,124 fixed-line devices and 224,077 mobile devices refurbished in 2025, and the same section names the Telekom Equipment Exchange; this matches the card and the corpus. Read from `.verify/ops/dt-env.pdf`, which is also the file of the card `telekom-climate-transition-plan-2025`."
+  },
+  {
+   "key": "itu-l1480",
+   "state": "checked",
+   "verdict": "confirmed",
+   "page": "printed p. 5 (PDF p. 13), clause 3.2.3",
+   "checked_on": "2026-12-14",
+   "reason": "The held file is the 12/2022 edition, 2,708,007 bytes, 70 pages, SHA-256 `09c16419eeed5f91383ccee4367cc8f834b8c335dceb5354023964841501850e`; the card describes the 07/2025 revision, 6,110,757 bytes, 144 pages, SHA-256 `92e65a410460ca080607cfaa3f26d9963ef91c0ce05e607e6e05364fdbedf83f`, which the repository does not hold. Clause 3.2.3 on printed p. 5 (PDF p. 13) defines avoided emissions as reductions from the use of a solution but outside that solution's life cycle or value chain, and names enablement as a parallel concept; this matches the corpus citation to §3.2. Read from `.verify/sources/itu-l1480.pdf`."
+  },
+  {
+   "key": "itu-sup57-2023",
+   "state": "checked",
+   "verdict": "confirmed",
+   "page": "printed pp. 8-9, p. 59, p. 65",
+   "checked_on": "2026-12-14",
+   "reason": "The held file is the Scope 3 guidance for telecommunication operators, 34,194,505 bytes, 77 pages, SHA-256 `8722499f73cff402fb96c953e1a86093344321a896796e4ab9b69e9a3b66607f`; the card gives 1,142,323 bytes and 60 pages with SHA-256 `e3f4a84de1a9221aebdafd9783d7302e6ee9621629c3b6563a406bd840238fd7`, so the byte count, the page count and the hash differ from the card's copy. The six priority categories, 1, 2, 3, 8, 11 and 13, print on printed pp. 8-9. The contents page gives Category 11 at p. 58 and Category 12 at p. 64, but in the held copy the sections start on printed p. 59 and p. 65, one page later than the card and the corpus say. The cover carries no text layer, so the edition date comes from the card. Read from `.verify/sources/itu-sup57.pdf`."
+  },
+  {
+   "key": "oecd-networks",
+   "state": "checked",
+   "verdict": "contradicted",
+   "page": "p. 17",
+   "checked_on": "2026-12-14",
+   "reason": "The held file is OECD Digital Economy Paper No. 372, `The environmental sustainability of communication networks`, February 2025, 4,494,357 bytes, 57 pages, SHA-256 `97382ec57f0a610ba20d05ac9ea25ceffd28f5bb5c2d056fd7e978e481209338`; the card names Paper No. 374, `Enhancing the resilience of communication networks`, May 2025, 3,873,082 bytes, 36 pages, SHA-256 `49d4d31cc295bd77b702301fd4bf8543a5dfc3aa36bf1300f4fab2eca399d912`, a different paper that the repository does not hold. Page 17 prints the 57% devices, 26% networks and 16% data centres split, and the French 79/16/5 split; the corpus cites page 17 for both. The held paper is about the environmental footprint, not about network resilience. Read from `.verify/sources/oecd-networks.pdf`."
+  },
+  {
+   "key": "telefonica-ar-2024",
+   "state": "checked",
+   "verdict": "confirmed",
+   "page": "p. 113",
+   "checked_on": "2026-12-14",
+   "reason": "The held file is the Consolidated Annual Report 2023, 42,553,866 bytes, 620 pages, SHA-256 `b5f8cc583e41898211de2a23d712d0ec1b266be271573095f9fc39b81df15837`; the card describes the Consolidated Annual Accounts 2024, 41,273,417 bytes, 638 pages, SHA-256 `b6c56d0a447abeab9026a293b238f55ce6c5b3f4b22f2ae5b99785a1603ba02d`, which the repository does not hold. Page 113 prints the 2023 series: Scope 1 122,460 tCO2e, Scope 2 market-based 214,659, location-based 1,036,537, Scope 3 1,970,583 and total 2,307,702, with 84% renewable electricity. The card is cited by no corpus key. Read from `.verify/ten/telefonica-ar-2023.pdf`."
   }
  ]
 }

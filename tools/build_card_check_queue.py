@@ -75,12 +75,21 @@ def published_row_ids(pages_dir=None):
     return printed
 
 
-def held_files(verify_dir=VERIFY_DIR):
+def normalised_sha256(value):
+    """Return a SHA-256 as written in a card, without the quotes of a quoted scalar."""
+    return value.strip().strip('"').strip("'").strip()
+
+
+def held_files(verify_dir=VERIFY_DIR, normalise_sha=False):
     """Return {card key: path} for every card whose file is in the repository.
 
     A file counts as held when a tracked file under `.verify/` has the card's
     SHA-256. The working tree may hold only part of `.verify/`, so the object
     database decides, not the checkout.
+
+    With `normalise_sha`, a SHA-256 written as a quoted scalar is compared
+    without its quotes. The default keeps the exact text, which is what the
+    other queues read.
     """
     try:
         listing = subprocess.run(
@@ -110,10 +119,11 @@ def held_files(verify_dir=VERIFY_DIR):
         sha = re.search(r"^sha256:\s*(\S+)", text, re.M)
         if not (size and sha):
             continue
+        declared = normalised_sha256(sha.group(1)) if normalise_sha else sha.group(1)
         for blob, blob_path in by_size.get(int(size.group(1)), []):
             data = subprocess.run(["git", "cat-file", "-p", blob],
                                   cwd=PROJECT_ROOT, capture_output=True).stdout
-            if hashlib.sha256(data).hexdigest() == sha.group(1):
+            if hashlib.sha256(data).hexdigest() == declared:
                 held[card["key"]] = blob_path
                 break
     return held
@@ -253,7 +263,9 @@ def render(queue, record, today=None):
         "- The `File at HEAD` column is the narrow test: a tracked file at HEAD carries the "
         "card's SHA-256. The object database and the checkout can hold the same bytes at "
         "another path, and the reason of a check names the copy that was read. A row with "
-        "no such copy anywhere is `blocked` by the data, not by a person.\n\n",
+        "no such copy anywhere is `blocked` by the data, not by a person. A SHA-256 "
+        "written between quotes in a card is compared without the quotes on this page; "
+        "`held_files()` still returns the exact text to the other queues.\n\n",
         "## Queue (" + str(len(queue)) + ")\n\n",
         "| # | Card | Group | Cited | File at HEAD | Ledger rows | State | Note |\n",
         "|---:|---|---|---|---|---:|---|---|\n",
@@ -301,7 +313,9 @@ def main():
                         help="Exit 1 if the page differs from the data")
     args = parser.parse_args()
 
-    queue = build_queue()
+    # This page reads a quoted SHA-256 without its quotes. held_files() keeps the
+    # exact text by default, which is what the claim queue reads.
+    queue = build_queue(held=held_files(normalise_sha=True))
     markdown = render(queue, load_record())
 
     if args.check:
