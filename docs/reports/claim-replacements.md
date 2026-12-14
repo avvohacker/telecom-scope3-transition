@@ -2,11 +2,11 @@
 
 Date: 2026-12-13.
 
-This file holds the thirty-eight chapter sentences that the claim checks
+This file holds the forty-six chapter sentences that the claim checks
 selected for an owner decision: the `unsupported` and `overstated` rows, plus
 two `supported` rows whose sentence also cites a file that is not held. The
 owner approved the first three; they were applied in commit
-`386e22a0cfd1075756eee737d7877052c7e734fc`. The other thirty-five are proposals and
+`386e22a0cfd1075756eee737d7877052c7e734fc`. The other forty-three are proposals and
 await approval. Each section gives the sentence as it stands, the proposed
 sentence (or the applied sentence for the first three), the page that decides
 it, and the evidence. The state of every section is `applied` or `awaiting
@@ -56,6 +56,12 @@ approval`.
 | 137 | `corpus/22-csrd-esrs-2026.md:121` | `overstated` at AR 23 | `awaiting approval` |
 | 155 | `corpus/23-esrs-e1-1-transition-plan.md:96` | `overstated` at para. 12(a) | `awaiting approval` |
 | 160 | `corpus/24-data-centres-ai-demand.md:27` | `unsupported` at Category 11 | `awaiting approval` |
+| 163 | `corpus/24-data-centres-ai-demand.md:47` | `overstated` at Annex II/III | `awaiting approval` |
+| 164 | `corpus/24-data-centres-ai-demand.md:49` | `overstated` at §7.4/§7.5 | `awaiting approval` |
+| 165 | `corpus/24-data-centres-ai-demand.md:51` | `unsupported` at Category 3 | `awaiting approval` |
+| 166 | `corpus/24-data-centres-ai-demand.md:55` | `unsupported` at Box 5.4 | `awaiting approval` |
+| 167 | `corpus/24-data-centres-ai-demand.md:57` | `overstated` at Category 1 | `awaiting approval` |
+| 170 | `corpus/24-data-centres-ai-demand.md:65` | `unsupported` at §7.3 | `awaiting approval` |
 
 **Commit that applied the first three:** `386e22a0cfd1075756eee737d7877052c7e734fc`.
 
@@ -1308,5 +1314,164 @@ The customer's purchase of that service is Category 1. `[GHGP-S3, §5.5, Categor
 - Category 1, p. 38: `This category includes all upstream (i.e., cradle-to-gate) emissions from the production of products purchased or acquired by the reporting company in the reporting year. Products include both goods (tangible products) and services (intangible products).`
 
 **Why the replacement:** Category 11 covers the use of goods and services sold by the reporting company (the provider's downstream view) and does not state that the customer's purchase of a service is Category 1. The customer-side rule is in Category 1 (purchased goods and services). The proposal corrects the cited locator from Category 11 to Category 1; the claim itself is unchanged.
+
+**State:** `awaiting approval`
+
+## 163. Data-centre report list: drop "utilisation" from the Annex II/III list
+
+**Chapter and line:** `corpus/24-data-centres-ai-demand.md:47`
+
+**Sentence as it stands:**
+
+```text
+Report PUE with IT energy, utilisation, the renewable energy factor (REF), the energy reuse factor (ERF) and, where relevant, water usage effectiveness (WUE). `[EU-DC-2024, Annex II]` `[EU-DC-2024, Annex III]`
+```
+
+**Proposed sentence:**
+
+```text
+Report PUE with IT energy, the renewable energy factor (REF), the energy reuse factor (ERF) and, where relevant, water usage effectiveness (WUE). `[EU-DC-2024, Annex II]` `[EU-DC-2024, Annex III]`
+```
+
+**Page that decides it:** Commission Delegated Regulation (EU) 2024/1364, Annex III (PDF pp. 15-16) and Annex II (PDF pp. 8-14).
+
+**Evidence:**
+
+- Annex III (a)-(d): `Power Usage Effectiveness (PUE) ... PUE = EDC/EIT`; `Water Usage Effectiveness (WUE) ... WUE = WIN/EIT`; `Energy Reuse Factor (ERF) ... ERF = EREUSE/EDC`; `Renewable Energy Factor (REF) ... REF = ERES-TOT/EDC`.
+- Annex II (d)-(e): `Total energy consumption ('EDC', in kWh)` and `Total energy consumption of information technology equipment ('EIT', in kWh)`.
+
+**Why the replacement:** the held regulation defines PUE, WUE, ERF and REF and the IT-energy (EIT) input, but neither Annex II nor Annex III defines a "utilisation" indicator. The proposal removes the unsourced item; the remaining list matches the defined indicators.
+
+**State:** `awaiting approval`
+
+## 164. Scope 2 instrument disclosure: drop the "boundary" item
+
+**Chapter and line:** `corpus/24-data-centres-ai-demand.md:49`
+
+**Sentence as it stands:**
+
+```text
+Disclose the instrument, its boundary and whether it is used in the market-based result. `[GHGP-S2, §7.4]` `[GHGP-S2, §7.5]`
+```
+
+**Proposed sentence:**
+
+```text
+Disclose the instrument and whether it is used in the market-based result. `[GHGP-S2, §7.4]` `[GHGP-S2, §7.5]`
+```
+
+**Page that decides it:** GHGP-S2 §7.4 Dual reporting, printed p. 62 (PDF p. 64) and §7.5 Additional guidance on Scope 2, printed p. 63 (PDF p. 65).
+
+**Evidence:**
+
+- p. 62: `Companies should disclose key features of contractual instruments, including any certification labels, characteristics of the energy generation facilities themselves, and policy context.`
+- p. 62: `Companies shall specify which method is used for goal-setting, tracking, and goal-achievement claims, and for scope 3 or product-level communication.`
+
+**Why the replacement:** the held source supports disclosure of the contractual instrument's key features and of which method is used, but does not require disclosure of an instrument "boundary". The proposal narrows the sentence to what §7.4 and §7.5 state.
+
+**State:** `awaiting approval`
+
+## 165. Backup generation: drop the "easy to omit" clause
+
+**Chapter and line:** `corpus/24-data-centres-ai-demand.md:51`
+
+**Sentence as it stands:**
+
+```text
+These streams are easy to omit when the reporting focus is electricity. `[GHGP-S3, §5.5, Category 3]`
+```
+
+**Proposed sentence:**
+
+```text
+These streams sit outside the electricity-focused reporting and are easy to overlook. `[GHGP-S3, §5.5, Category 3]`
+```
+
+**Page that decides it:** GHGP-S3 §5.5 Category 3, printed p. 41 (PDF p. 43).
+
+**Evidence:**
+
+- p. 41: `This category includes emissions related to the production of fuels and energy purchased and consumed by the reporting company in the reporting year that are not included in scope 1 or scope 2.` `Category 3 excludes emissions from the combustion of fuels or electricity consumed by the reporting company, since they are already included in scope 1 or scope 2.`
+
+**Why the replacement:** Category 3 describes the upstream fuel and energy chain but does not state that these streams are "easy to omit". The proposal keeps the editorial observation but removes the unsourced claim of ease; alternatively the clause may be deleted.
+
+**State:** `awaiting approval`
+
+## 166. Capital goods: correct the box citation
+
+**Chapter and line:** `corpus/24-data-centres-ai-demand.md:55`
+
+**Sentence as it stands:**
+
+```text
+The GHG Protocol does not permit depreciating those emissions over the asset's useful life; the emissions are counted once, in the year of acquisition. `[GHGP-S3, §5.5, Category 2, Box 5.4]`
+```
+
+**Proposed sentence:**
+
+```text
+The GHG Protocol does not permit depreciating those emissions over the asset's useful life; the emissions are counted once, in the year of acquisition. `[GHGP-S3, §5.5, Category 2, Box 5.3]`
+```
+
+**Page that decides it:** GHGP-S3 §5.5 Category 2, printed p. 39 (PDF p. 41), Box 5.3.
+
+**Evidence:**
+
+- Box 5.3, p. 39: `In financial accounting, capital goods (sometimes called "capital assets") are typically depreciated or amortized over the life of the asset. For purposes of accounting for scope 3 emissions companies should not depreciate, discount, or amortize the emissions from the production of capital goods over time. Instead companies should account for the total cradle-to-gate emissions of purchased capital goods in the year of acquisition, the same way the company accounts for emissions from other purchased products in category 1.`
+
+**Why the replacement:** the no-depreciation rule is stated in Box 5.3, not Box 5.4 (which is the BASF example). The claim itself is unchanged; only the cited locator is corrected.
+
+**State:** `awaiting approval`
+
+## 167. Colocation boundary: drop the unsourced "contract and PCF" clause
+
+**Chapter and line:** `corpus/24-data-centres-ai-demand.md:57`
+
+**Sentence as it stands:**
+
+```text
+For a colocation customer, the provider's hardware and building are inside the purchased service and belong in Category 1; the customer should not also add the provider's capital goods to its own Category 2. The contract and the provider's product carbon footprint (PCF) determine what is included. `[GHGP-S3, §5.5, Category 1]` `[GHGP-ICT, ch. 2, §2.3]`
+```
+
+**Proposed sentence:**
+
+```text
+For a colocation customer, the provider's hardware and building are inside the purchased service and belong in Category 1; the customer should not also add the provider's capital goods to its own Category 2. `[GHGP-S3, §5.5, Category 1]`
+```
+
+**Page that decides it:** GHGP-S3 §5.5 Category 1, printed p. 38 (PDF p. 40); GHGP-ICT ch. 2, §2.3, printed p. 2-7 (PDF p. 45).
+
+**Evidence:**
+
+- Category 1, p. 38: `This category includes all upstream (i.e., cradle-to-gate) emissions from the production of products purchased or acquired by the reporting company in the reporting year. Products include both goods (tangible products) and services (intangible products).` `Cradle-to-gate emissions include all emissions that occur in the life cycle of purchased products, up to the point of receipt by the reporting company (excluding emissions from sources that are owned or controlled by the reporting company).`
+- §2.3, p. 2-7: `2.3 Establishing the scope of a TNS GHG inventory` `2.3.1 Defining the functional unit`.
+
+**Why the replacement:** the held sources support that the provider's hardware and building, as part of the purchased service, fall in Category 1 and must not be double-counted in Category 2. Neither Category 1 nor §2.3 states that "the contract and the provider's PCF determine what is included"; that clause is an unsourced elaboration. The proposal keeps the supported clause and drops the unsourced one, along with the §2.3 citation that supported only the dropped clause.
+
+**State:** `awaiting approval`
+
+## 170. Cloud allocation: align the disclosure with §7.3
+
+**Chapter and line:** `corpus/24-data-centres-ai-demand.md:65`
+
+**Sentence as it stands:**
+
+```text
+Disclose the allocation key, the reporting period and whether the provider's PCF covers the same boundary. `[GHGP-S3, §5.5, Category 1]` `[GHGP-S3, §7.3]`
+```
+
+**Proposed sentence:**
+
+```text
+Disclose the types and sources of data used, including the percentage calculated from supplier or provider data, and the data quality of the result. `[GHGP-S3, §5.5, Category 1]` `[GHGP-S3, §7.3]`
+```
+
+**Page that decides it:** GHGP-S3 §7.3 Guidance for selecting data, printed p. 74 (PDF p. 76); §5.5 Category 1, printed p. 38 (PDF p. 40).
+
+**Evidence:**
+
+- §7.3, p. 74: `Companies are required to report a description of the types and sources of data (including activity data, emission factors, and GWP values) used to calculate emissions, and the percentage of emissions calculated using data obtained from suppliers or other value chain partners (see chapter 11).` `Companies are required to report a description of the data quality of reported emissions data (see chapter 11).`
+
+**Why the replacement:** §7.3 requires reporting the types and sources of data, the share calculated from supplier or value-chain-partner data, and the data quality. It does not require disclosure of an "allocation key", a "reporting period" or whether the provider's PCF "covers the same boundary". The proposal aligns the sentence with what §7.3 states.
 
 **State:** `awaiting approval`
