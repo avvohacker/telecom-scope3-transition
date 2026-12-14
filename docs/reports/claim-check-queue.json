@@ -2938,6 +2938,160 @@
       "read_from": ".verify/ten2/orange-urd-2025.pdf",
       "sha256": "844c7fdf8bfd21bed694b02a80a67448c1b659d84991c47731875c472ce0f370",
       "reason": "The 79% figure is printed on p. 381 (PDF p. 383) in the E1-6 table, while the cited range pp. 382-392 covers the method and boundary text on the following pages, where the percentage is defined but not stated. The citation should read pp. 381-392."
+    },
+    {
+      "order": 201,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 164,
+      "sentence": "**Source and page.** The three-year E1-6 table is [ORANGE-URD-2025, pp. 381-382]; the category values are on p. 383; the method and boundary text is at pp. 388-392.",
+      "key": "ORANGE-URD-2025",
+      "page": "pp. 381-382",
+      "verdict": "locator wrong",
+      "quote": "Disclosure Requirement E1-6 - Gross Scopes 1, 2, 3 and Total GHG Emissions ... Percentage of Scope 3 calculated using primary data % 79% (printed p. 381)",
+      "source_page": "ORANGE-URD-2025 printed p. 381 (PDF p. 383): the E1-6 table is on printed p. 381 only; printed p. 383 (PDF p. 385) carries Scope 1/2 energy text; printed pp. 388-392 (PDF pp. 390-394) are the MDR-M method notes.",
+      "read_from": ".verify/ten2/orange-urd-2025.pdf",
+      "sha256": "844c7fdf8bfd21bed694b02a80a67448c1b659d84991c47731875c472ce0f370",
+      "reason": "The E1-6 table with the 2025/2024/2023 columns is on printed p. 381 only, not pp. 381-382; the category values (3.1-3.13) are also on printed p. 381, not p. 383 (printed p. 383 carries Scope 1/2 energy consumption text); the method and boundary text at printed pp. 388-392 is correct (MDR-M notes). Only the page locators are wrong; the cited content exists."
+    },
+    {
+      "order": 202,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 164,
+      "sentence": "The by-scope table on p. 383 prints location-based Scope 2 of 1,063,777 tCO2e for 2023, 1,104,385 tCO2e for 2024 and 1,025,455 tCO2e for 2025. [ORANGE-URD-2025, p. 383]",
+      "key": "ORANGE-URD-2025",
+      "page": "p. 383",
+      "verdict": "locator wrong",
+      "quote": "Gross GHG emissions from scope 2 (location based) ... 1,025,455 1,104,385 -7% 1,063,777 (printed p. 381)",
+      "source_page": "ORANGE-URD-2025 printed p. 381 (PDF p. 383)",
+      "read_from": ".verify/ten2/orange-urd-2025.pdf",
+      "sha256": "844c7fdf8bfd21bed694b02a80a67448c1b659d84991c47731875c472ce0f370",
+      "reason": "The three location-based Scope 2 values are printed in the E1-6 table on printed p. 381 (PDF p. 383), not p. 383; the values themselves match (1,063,777 for 2023, 1,104,385 for 2024, 1,025,455 for 2025). Only the page locator is wrong."
+    },
+    {
+      "order": 203,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 166,
+      "sentence": "**GSMA comparison.** Scope 3 is 82.6% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14].",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 14",
+      "verdict": "supported",
+      "quote": "Value chain emissions (Scope 3) were an estimated 310 MtCO2e or around three-quarters of the industry's total emissions. (printed p. 14)",
+      "source_page": "GSMA-MNZ-2026 printed p. 14 (PDF p. 16)",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "Orange market-based Scope 3 4,054,932 / total 4,906,540 = 82.6%; GSMA printed p. 14 (PDF p. 16) states value-chain (Scope 3) emissions are around three-quarters (73%) of the industry's total."
+    },
+    {
+      "order": 204,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 166,
+      "sentence": "Category 1 is 52.0% and Category 2 is 22.4%, so Category 1+2 is 74.4%, against the GSMA's approximate 52% [GSMA-MNZ-2026, p. 33].",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 33",
+      "verdict": "supported",
+      "quote": "Category 1 accounting for 37% and Category 2 for 15%. (printed p. 33)",
+      "source_page": "GSMA-MNZ-2026 printed p. 33 (PDF p. 35)",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "Orange Category 1 = 2,108,179/4,054,932 = 52.0% and Category 2 = 909,913/4,054,932 = 22.4%, sum 74.4%; GSMA printed p. 33 (PDF p. 35) gives Category 1 approx. 37% and Category 2 approx. 15%, i.e. approx. 52% combined."
+    },
+    {
+      "order": 205,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 180,
+      "sentence": "Category 1 and 2 are primarily spend-based EEIO estimates refined with supplier CDP data and product life-cycle assessments; the other categories use process or hybrid methods. [BT-AR-2025, p. 71; BT-SCOPE3-2025, pp. 2-5]",
+      "key": "BT-AR-2025",
+      "page": "p. 71",
+      "verdict": "not checkable",
+      "quote": "",
+      "source_page": "BT-AR-2025 printed p. 71 (PDF p. 73) contains only the Scope 1/2/3 emissions table; BT-SCOPE3-2025 (pp. 2-5) is not held.",
+      "read_from": ".verify/ten2/bt-ar-2025.pdf",
+      "sha256": "e1e998ed07023eb6e148ef9a39eb0e45365d7b84b8ccbdbc19066cef7bc4b1cc",
+      "reason": "The EEIO/method statement is cited to BT-SCOPE3-2025 pp. 2-5, which is not held (no file in .verify matches it). The held BT-AR-2025 printed p. 71 (PDF p. 73) contains only the Scope 1, 2 and 3 emissions table and no method or EEIO text, so the claim cannot be verified from held sources."
+    },
+    {
+      "order": 206,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 182,
+      "sentence": "**Source and page.** The three-year table is [BT-AR-2025, p. 71]; the FY25 total is printed in Table 5 at [BT-AR-2025, p. 70] and the category table is [BT-CRP-2025, pp. 7-8, not verified in this pass].",
+      "key": "BT-AR-2025",
+      "page": "p. 71",
+      "verdict": "locator wrong",
+      "quote": "Our worldwide energy use and greenhouse gas emissions (printed p. 71); Table 5: Climate-related risk and opportunity metrics ... 3,503,108 (printed p. 70)",
+      "source_page": "BT-AR-2025 printed p. 71 (PDF p. 73) emissions table; printed p. 70 (PDF p. 72) Table 5 with FY25 total 3,503,108 tCO2e; BT-CRP-2025 held pp. 7-8 (PDF pp. 7-8) contain net-zero/circular marketing, not a category table.",
+      "read_from": ".verify/ten2/bt-ar-2025.pdf",
+      "sha256": "e1e998ed07023eb6e148ef9a39eb0e45365d7b84b8ccbdbc19066cef7bc4b1cc",
+      "also_read": [
+        {
+          "path": ".verify/ten2/bt-crp-2025.pdf",
+          "sha256": "e3d744e7aea0e8dd37368d13b24ec496e28d60b8bba16bac1ee344e23e50ae58",
+          "page": "pp. 7-8 (PDF pp. 7-8)"
+        }
+      ],
+      "reason": "The three-year table locator (printed p. 71) and the Table 5/FY25-total locator (printed p. 70, printing 3,503,108 tCO2e) are correct. The BT-CRP-2025 pp. 7-8 locator is wrong: the held 12-page Carbon Reduction Plan summary covers net-zero targets and circular economy on those pages and contains no Scope 3 category table (the publisher's current URL serves the 2026 edition)."
+    },
+    {
+      "order": 207,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 182,
+      "sentence": "The table prints location-based Scope 2 only as UK and non-UK columns (FY23 441,713 + 56,121; FY24 458,247 + 60,770; FY25 443,863 + 59,111 tCO2e), with no worldwide Scope 2 total, so the column stays `n.d.` rather than summing the two regions. [BT-AR-2025, p. 71]",
+      "key": "BT-AR-2025",
+      "page": "p. 71",
+      "verdict": "supported",
+      "quote": "Total consumption (LBM) ... 441,713 ... 56,121 ... 458,247 ... 60,770 ... 443,863 ... 59,111 (printed p. 71)",
+      "source_page": "BT-AR-2025 printed p. 71 (PDF p. 73)",
+      "read_from": ".verify/ten2/bt-ar-2025.pdf",
+      "sha256": "e1e998ed07023eb6e148ef9a39eb0e45365d7b84b8ccbdbc19066cef7bc4b1cc",
+      "reason": "BT-AR-2025 printed p. 71 (PDF p. 73) prints location-based Scope 2 as UK/non-UK columns only (FY23 441,713+56,121; FY24 458,247+60,770; FY25 443,863+59,111 tCO2e) with no worldwide Scope 2 total, so the card leaves the column n.d."
+    },
+    {
+      "order": 208,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 184,
+      "sentence": "**GSMA comparison.** Scope 3 is 81.5% of the location-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14].",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 14",
+      "verdict": "supported",
+      "quote": "Value chain emissions (Scope 3) were an estimated 310 MtCO2e or around three-quarters of the industry's total emissions. (printed p. 14)",
+      "source_page": "GSMA-MNZ-2026 printed p. 14 (PDF p. 16)",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "BT FY25 Scope 3 2,853,536 / (2,853,536 + 649,572) = 81.5% of the location-based footprint; GSMA printed p. 14 (PDF p. 16) gives the value-chain share as around three-quarters (73%)."
+    },
+    {
+      "order": 209,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 184,
+      "sentence": "The category table gives absolute values: Category 1 is 1,862,225 tCO2e, Category 2 is 225,138 tCO2e and Category 1+2 is 2,087,363 tCO2e, against the GSMA's approximate 37%, 15% and 52% of Scope 3 [BT-CRP-2025, pp. 7-8, not verified in this pass] [GSMA-MNZ-2026, p. 33].",
+      "key": "BT-CRP-2025",
+      "page": "pp. 7-8",
+      "verdict": "not checkable",
+      "quote": "",
+      "source_page": "BT-CRP-2025 held pp. 7-8 (PDF pp. 7-8) cover net-zero targets and circular economy, no Scope 3 category table; GSMA-MNZ-2026 printed p. 33 (PDF p. 35) confirms 37%/15%/52%.",
+      "read_from": ".verify/ten2/bt-crp-2025.pdf",
+      "sha256": "e3d744e7aea0e8dd37368d13b24ec496e28d60b8bba16bac1ee344e23e50ae58",
+      "also_read": [
+        {
+          "path": ".verify/sources/gsma-2026.pdf",
+          "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+          "page": "printed p. 33 (PDF p. 35)"
+        }
+      ],
+      "reason": "The held BT-CRP-2025 (12-page 2025 summary) does not contain a Scope 3 category table: printed pp. 7-8 cover net-zero targets and circular economy. The publisher's current URL serves the 2026 edition, so the FY25 category absolute values (1,862,225; 225,138; 2,087,363 tCO2e) cannot be verified from held sources; the GSMA percentages (37%, 15%, 52%) are confirmed on printed p. 33 (PDF p. 35)."
+    },
+    {
+      "order": 210,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 186,
+      "sentence": "BT's FY26 report, published in June 2026, restates FY25 to 2,691,172 tCO2e Scope 3, 654,765 tCO2e Scope 1+2 location-based and 3,345,937 tCO2e total [BT-AR-2026, p. 71].",
+      "key": "BT-AR-2026",
+      "page": "p. 71",
+      "verdict": "supported",
+      "quote": "Total Scope 3 ... 2,691,172; Total Scopes 1 & 2 (Location-based) ... 654,765; Total emissions (Scopes 1, 2, 3) ... 3,345,937 (printed p. 71)",
+      "source_page": "BT-AR-2026 printed p. 71 (PDF p. 65)",
+      "read_from": ".verify/ten2/bt-ar-2026.pdf",
+      "sha256": "42f0f92b9d245108422ef4946954871559823958b8449f4e0f18d92b0b9d565c",
+      "reason": "BT-AR-2026 printed p. 71 (PDF p. 65) prints the restated FY25 values: Total Scope 3 2,691,172 tCO2e, Total Scopes 1 & 2 (location-based) 654,765 tCO2e and Total emissions (Scopes 1, 2, 3) 3,345,937 tCO2e."
     }
   ]
 }

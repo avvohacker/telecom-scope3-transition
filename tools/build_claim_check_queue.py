@@ -72,7 +72,7 @@ GROUP_NAMES = {
     1: "chapter body",
     2: "glossary",
 }
-VERDICTS = ("supported", "overstated", "unsupported", "not checkable")
+VERDICTS = ("supported", "overstated", "unsupported", "not checkable", "locator wrong")
 REFERENCE_ORDER = {
     "corpus/reference/company-data-cards.md": 30,
     "corpus/reference/verification.md": 31,

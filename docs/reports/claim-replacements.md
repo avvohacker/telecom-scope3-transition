@@ -1813,3 +1813,14 @@ The 2025 report says 79% of Scope 3 was calculated with primary data. [ORANGE-UR
 **Why the replacement:** The 79% figure is on printed p. 381, outside the cited range pp. 382-392. The citation should read pp. 381-392.
 
 **State:** `awaiting approval`
+
+## Locator wrong (corrected by the user)
+
+Short list of rows whose only defect is a wrong page or paragraph; the
+statement itself is correct. These are not counted as overstated.
+
+| # | Chapter and line | Current locator | Correct locator |
+|---:|---|---|---|
+| 201 | `corpus/reference/company-data-cards.md:164` | `pp. 381-382`; `p. 383` | `p. 381` (E1-6 table and category values); `pp. 388-392` unchanged (method and boundary text) |
+| 202 | `corpus/reference/company-data-cards.md:164` | `p. 383` | `p. 381` (location-based Scope 2 values) |
+| 206 | `corpus/reference/company-data-cards.md:182` | `[BT-CRP-2025, pp. 7-8]` | no category table in the held 12-page summary; publisher serves the 2026 edition. Locators `[BT-AR-2025, p. 71]` and `[BT-AR-2025, p. 70]` are correct. |

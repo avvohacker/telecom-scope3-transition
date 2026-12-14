@@ -1,7 +1,7 @@
 """The claim-check queue page must equal what the tool derives from the data.
 
 The page is generated, so a hand edit or a stale run is a failure. The test
-runs the tool's own guard, then checks the two hundred recorded checks and
+runs the tool's own guard, then checks the two hundred and ten recorded checks and
 the summary line the next turn depends on.
 """
 
@@ -16,7 +16,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 TOOL = ROOT / "tools" / "build_claim_check_queue.py"
 PAGE = ROOT / "docs" / "reports" / "claim-check-queue.md"
 RECORD = ROOT / "docs" / "reports" / "claim-check-queue.json"
-VERDICTS = ("supported", "overstated", "unsupported", "not checkable")
+VERDICTS = ("supported", "overstated", "unsupported", "not checkable", "locator wrong")
 
 
 class ClaimCheckQueueTest(unittest.TestCase):
@@ -28,10 +28,10 @@ class ClaimCheckQueueTest(unittest.TestCase):
     def test_the_page_exists(self):
         self.assertTrue(PAGE.is_file(), "docs/reports/claim-check-queue.md is missing")
 
-    def test_the_record_holds_the_first_one_hundred_and_thirty_rows(self):
+    def test_the_record_holds_the_first_two_hundred_and_ten_rows(self):
         data = json.loads(RECORD.read_text(encoding="utf-8"))
         self.assertEqual(data["queue_size"], 270)
-        self.assertEqual([check["order"] for check in data["checks"]], list(range(1, 201)))
+        self.assertEqual([check["order"] for check in data["checks"]], list(range(1, 211)))
 
     def test_every_check_keeps_the_three_fields(self):
         data = json.loads(RECORD.read_text(encoding="utf-8"))
@@ -59,8 +59,8 @@ class ClaimCheckQueueTest(unittest.TestCase):
     def test_the_summary_names_the_next_row(self):
         page = PAGE.read_text(encoding="utf-8")
         self.assertIn(
-            "**Queue:** 270 sentences; **checked:** 200; **verdicts:** "
-            "supported 139, overstated 38, unsupported 18, not checkable 2, covered 3; **next row:** 201.",
+            "**Queue:** 270 sentences; **checked:** 210; **verdicts:** "
+            "supported 144, overstated 38, unsupported 18, not checkable 4, locator wrong 3, covered 3; **next row:** 211.",
             page,
         )
 
