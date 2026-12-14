@@ -3414,6 +3414,194 @@
           "sha256": "8ddb98911eec4c358628b7798472098dcc9290089fd3e68e586d16de898365bf"
         }
       ]
+    },
+    {
+      "order": 231,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 240,
+      "sentence": "Category 1 is 71.0% of Scope 3 and Category 2 is 4.3%, so Category 1+2 is 75.3%, against the GSMA's approximate 37%, 15% and 52% [GSMA-MNZ-2026, p. 33].",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 33",
+      "verdict": "supported",
+      "quote": "p. 33 (PDF p. 35): 'Category 1 accounting for 37% and Category 2 for 15%'; VERIZON-2025 printed p. 1 (PDF p. 3): 'Category 1 - Purchased goods and services 8,517,235', 'Category 2 - Capital goods 515,900', 'Scope 3 GHG emissions ... 11,999,234'",
+      "source_page": "GSMA-MNZ-2026 printed p. 33 (PDF p. 35); VERIZON-2025 printed p. 1 (PDF p. 3)",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "Verizon arithmetic on its 2025 schedule: 8,517,235 / 11,999,234 = 70.98%, printed 71.0%; 515,900 / 11,999,234 = 4.30%, printed 4.3%. The two printed shares add to 75.3% and the exact shares add to 75.28%, so the 0.02-point difference is rounding, not an error. GSMA p. 33 prints 37% and 15%; the 52% is their sum.",
+      "also_read": [
+        {
+          "path": ".verify/l25/verizon-2025.pdf",
+          "sha256": "8ddb98911eec4c358628b7798472098dcc9290089fd3e68e586d16de898365bf"
+        }
+      ]
+    },
+    {
+      "order": 232,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 258,
+      "sentence": "**GSMA comparison.** Scope 3 is 98.1% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14].",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 14",
+      "verdict": "supported",
+      "quote": "p. 14, Figure 6: 'Scope 3 73%'; TMOBILE-2025 p. 3: 'Scope 1 emissions 94,243', 'Market-based Scope 2 emissions 0', 'Total Scope 3 emissions (sum of categories above) 4,991,221', 'Total Scope 1, 2, and 3 emissions (using market-based Scope 4) 5,085,464'",
+      "source_page": "GSMA-MNZ-2026 printed p. 14 (PDF p. 16); TMOBILE-2025 p. 3 of 5",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "4,991,221 / 5,085,464 = 98.147%, printed 98.1%; the table's own 98.15% rounds to the same figure. The components reconcile exactly: 4,991,221 + 94,243 Scope 1 + 0 market-based Scope 2 = 5,085,464, no gap. GSMA p. 14 prints 73%.",
+      "also_read": [
+        {
+          "path": ".verify/probe/tmobile.pdf",
+          "sha256": "9dc3380bcf904ad9973ef8bd586c212f906712a0a94126fc3e840ef52d6144a5"
+        }
+      ]
+    },
+    {
+      "order": 233,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 258,
+      "sentence": "Category 1 is 32.4% of Scope 3 and Category 2 is 20.8%, so Category 1+2 is 53.2%, close to the GSMA's 52% [GSMA-MNZ-2026, p. 33].",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 33",
+      "verdict": "supported",
+      "quote": "p. 33 (PDF p. 35): 'Category 1 accounting for 37% and Category 2 for 15%'; TMOBILE-2025 p. 3: 'Category 1 - Purchased goods and services 1,616,043', 'Category 2 - Capital goods 1,039,801', 'Total Scope 3 emissions ... 4,991,221'",
+      "source_page": "GSMA-MNZ-2026 printed p. 33 (PDF p. 35); TMOBILE-2025 p. 3 of 5",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "1,616,043 / 4,991,221 = 32.38% and 1,039,801 / 4,991,221 = 20.83%, printed 32.4% and 20.8%; the exact shares add to 53.21% and the printed ones to 53.2%, so the 0.01-point difference is rounding. The 1.2-point distance from the GSMA's 52% (37% + 15%) is a portfolio difference, not a rounding artefact.",
+      "also_read": [
+        {
+          "path": ".verify/probe/tmobile.pdf",
+          "sha256": "9dc3380bcf904ad9973ef8bd586c212f906712a0a94126fc3e840ef52d6144a5"
+        }
+      ]
+    },
+    {
+      "order": 234,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 270,
+      "sentence": "Scope 3 covers Categories 1, 2, 3, 6, 7, 8, 13 and 15; it does not report Category 11. [CELLNEX-2025, p. 101; CELLNEX-2024, p. 186]",
+      "key": "CELLNEX-2025",
+      "page": "p. 101",
+      "verdict": "supported",
+      "quote": "p. 101: '3.1 Purchased goods and services', '3.2 Capital goods', '3.3 Fuel and energy-related Activities', '3.6 Business travel', '3.7 Employee commuting', '3.8 Upstream leased assets', '3.13 Downstream leased assets', '3.15 Investments'; p. 186 prints the same eight lines for 2024",
+      "source_page": "CELLNEX-2025 printed p. 101; CELLNEX-2024 printed p. 186",
+      "read_from": ".verify/lotto8/cellnex-iar-2025.pdf",
+      "sha256": "cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d",
+      "reason": "Both pages list exactly Categories 1, 2, 3, 6, 7, 8, 13 and 15, and neither lists 3.11; p. 205 of the 2025 report marks Category 11 'No No'. The eight 2025 lines add to 54,340 + 385,688 + 33,093 + 1,171 + 3,119 + 76,659 + 47,351 + 1,652 = 603,073, exactly the printed total, so the list accounts for the whole Scope 3 figure.",
+      "also_read": [
+        {
+          "path": ".verify/lotto8/cellnex-iar-2024.pdf",
+          "sha256": "34f0e67e141d562095f368a7373d0948c2a4f731195b5303a7d09701fe2aede8"
+        }
+      ]
+    },
+    {
+      "order": 235,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 272,
+      "sentence": "The inventory received limited assurance from TÜV Rheinland. [CELLNEX-2025, p. 101]",
+      "key": "CELLNEX-2025",
+      "page": "p. 101",
+      "verdict": "supported",
+      "quote": "p. 101, inventory note: 'Verification: by TÜV Rheinland with limited assurance.'",
+      "source_page": "CELLNEX-2025 printed p. 101",
+      "read_from": ".verify/lotto8/cellnex-iar-2025.pdf",
+      "sha256": "cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d",
+      "reason": "The sentence repeats the page's own wording: 'Verification: by TÜV Rheinland with limited assurance.'"
+    },
+    {
+      "order": 236,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 274,
+      "sentence": "**Source and page.** 2025 and restated 2024: [CELLNEX-2025, p. 101].",
+      "key": "CELLNEX-2025",
+      "page": "p. 101",
+      "verdict": "supported",
+      "quote": "p. 101, table head: 'Retrospective Base year 2020 2025 2024 % 2025/2024 % 2025/2020'; note: 'for comparability 2020 and 2024 inventories have been recalculated to reflect perimeter changes (excluding Austria, Ireland and MBA Datacenters)'",
+      "source_page": "CELLNEX-2025 printed p. 101",
+      "read_from": ".verify/lotto8/cellnex-iar-2025.pdf",
+      "sha256": "cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d",
+      "reason": "The page carries the 2025 column and the recalculated 2024 column side by side, so the locator '2025 and restated 2024: p. 101' is correct. The restatement is described on the same page as a perimeter and methodology recalculation."
+    },
+    {
+      "order": 237,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 274,
+      "sentence": "Location-based Scope 2 is 346,207 tCO2e for 2023 (346,206.87 printed) [CELLNEX-2024, p. 186], and 331,703 tCO2e for 2024 and 288,926 tCO2e for 2025 [CELLNEX-2025, p. 101].",
+      "key": "CELLNEX-2024",
+      "page": "p. 186",
+      "verdict": "supported",
+      "quote": "p. 186: 'Gross location-based Scope 2 GHG emissions ... 336,730.76 346,206.87 340,798.08'; p. 101: 'Gross location-based Scope 2 GHG emissions 327,251 288,926 331,703'",
+      "source_page": "CELLNEX-2024 printed p. 186; CELLNEX-2025 printed p. 101",
+      "read_from": ".verify/lotto8/cellnex-iar-2024.pdf",
+      "sha256": "34f0e67e141d562095f368a7373d0948c2a4f731195b5303a7d09701fe2aede8",
+      "reason": "p. 186 prints 346,206.87 for 2023; 346,207 is that value rounded to the tonne, a 0.13-tonne difference, so it is rounding and not an error. p. 101 prints 331,703 (2024) and 288,926 (2025) as written. The 2023 market-based total reconciles exactly: 414,708.87 + 5,088.03 + 37,139.14 = 456,936.04.",
+      "also_read": [
+        {
+          "path": ".verify/lotto8/cellnex-iar-2025.pdf",
+          "sha256": "cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d"
+        }
+      ]
+    },
+    {
+      "order": 238,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 274,
+      "sentence": "The 2024 report first published 297,577.28 tCO2e for 2024; the 2025 report restates it to 803,745 tCO2e. [CELLNEX-2024, p. 186; CELLNEX-2025, p. 101]",
+      "key": "CELLNEX-2024",
+      "page": "p. 186",
+      "verdict": "supported",
+      "quote": "p. 186: 'Total Gross indirect (Scope 3) GHG emissions (tCO2eq) 652,832.52 414,708.87 297,577.28'; p. 101: 'Total Gross indirect (Scope 3) GHG emissions 1,241,671 603,073 803,745'",
+      "source_page": "CELLNEX-2024 printed p. 186; CELLNEX-2025 printed p. 101",
+      "read_from": ".verify/lotto8/cellnex-iar-2024.pdf",
+      "sha256": "34f0e67e141d562095f368a7373d0948c2a4f731195b5303a7d09701fe2aede8",
+      "reason": "p. 186 prints 297,577.28 for 2024; p. 101 replaces it with 803,745, 2.70 times the original. The jump is a restatement: the page excludes Austria, Ireland and MBA Datacenters from the perimeter and raises supplier-specific factors (3.1 from 28% to 39%, 3.2 from 55% to 75%), and the increase sits almost entirely in Category 2 (41,790 to 491,096). It is not rounding and not an emissions increase. The 2024 lines add to 297,577.28 exactly; the 2025 lines add to 803,746, one tonne above the printed 803,745, which is the rounding of eight components.",
+      "also_read": [
+        {
+          "path": ".verify/lotto8/cellnex-iar-2025.pdf",
+          "sha256": "cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d"
+        }
+      ]
+    },
+    {
+      "order": 239,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 276,
+      "sentence": "A reader working from a 2025 filing will still meet the original, so it is recorded here rather than replaced. [CELLNEX-2024, p. 186; CELLNEX-2025, p. 101]",
+      "key": "CELLNEX-2024",
+      "page": "p. 186",
+      "verdict": "supported",
+      "quote": "p. 186: '297,577.28'; p. 101: '803,745'; 2025 report p. 208, 'IAR 2024 Energy consumption and GHG Emissions': 'This section presents emissions ... as disclosed in the 2024 IAR and does not reflect the 2025 recalculation', with 'Total Gross indirect (Scope 3) GHG emissions 652,833 297,577'",
+      "source_page": "CELLNEX-2024 printed p. 186; CELLNEX-2025 printed p. 101 and p. 208",
+      "read_from": ".verify/lotto8/cellnex-iar-2024.pdf",
+      "sha256": "34f0e67e141d562095f368a7373d0948c2a4f731195b5303a7d09701fe2aede8",
+      "reason": "The 2024 report was published in 2025 and prints the original on p. 186, so a reader of that filing meets 297,577.28; the 2025 report prints 803,745 on p. 101 and reproduces the 2024 table with 297,577 on p. 208, so the statement holds under either reading of 'a 2025 filing'. The original is therefore still in circulation and kept rather than replaced.",
+      "also_read": [
+        {
+          "path": ".verify/lotto8/cellnex-iar-2025.pdf",
+          "sha256": "cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d"
+        }
+      ]
+    },
+    {
+      "order": 240,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 278,
+      "sentence": "**GSMA comparison.** Scope 3 is 99.2% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14].",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 14",
+      "verdict": "supported",
+      "quote": "p. 14, Figure 6: 'Scope 3 73%'; CELLNEX-2025 p. 101: 'Gross Scope 1 GHG emissions ... 5,137', 'Gross market-based Scope 2 GHG emissions ... 28', 'Total Gross indirect (Scope 3) GHG emissions ... 603,073', 'Total GHG emissions (market based) ... 608,238'",
+      "source_page": "GSMA-MNZ-2026 printed p. 14 (PDF p. 16); CELLNEX-2025 printed p. 101",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "603,073 / 608,238 = 99.15%, printed 99.2%, a rounding difference of 0.05 points. The market-based total is exact: 603,073 Scope 3 + 5,137 Scope 1 + 28 Scope 2 = 608,238, so there is no gap to explain. GSMA p. 14 prints 73%.",
+      "also_read": [
+        {
+          "path": ".verify/lotto8/cellnex-iar-2025.pdf",
+          "sha256": "cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d"
+        }
+      ]
     }
   ]
 }
