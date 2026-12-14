@@ -20,7 +20,7 @@ Definitions are written for telecom practitioners. Where a standard defines a te
 
 ## A-C
 
-**Activity data.** A quantity that describes an emitting activity, such as litres of diesel, kilowatt-hours of electricity, tonnes of equipment purchased or passenger-kilometres flown. Emissions are calculated by multiplying activity data by an emission factor. `[GHGP-S3, §5.5]`
+**Activity data.** A quantity that describes an emitting activity, such as litres of diesel, kilowatt-hours of electricity, tonnes of equipment purchased or passenger-kilometres flown. Emissions are calculated by multiplying activity data by an emission factor. `[GHGP-S3, Glossary, p. 135]`
 
 **Attribution factor.** In financed-emissions accounting, the share of a borrower's or investee's emissions assigned to the financier, usually the ratio of the amount invested to the enterprise value or total project cost. `[PCAF, Part A, ch. 5]`
 

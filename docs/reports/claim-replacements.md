@@ -1,12 +1,12 @@
 # Claim replacements
 
-Date: 2026-12-13.
+Date: 2026-12-14.
 
-This file holds the fifty-nine chapter sentences that the claim checks
+This file holds the sixty chapter sentences that the claim checks
 selected for an owner decision: the `unsupported` and `overstated` rows, plus
 two `supported` rows whose sentence also cites a file that is not held. The
 owner approved the first three; they were applied in commit
-`386e22a0cfd1075756eee737d7877052c7e734fc`. The other fifty-five are proposals and
+`386e22a0cfd1075756eee737d7877052c7e734fc`. The other fifty-nine are proposals and
 await approval. Each section gives the sentence as it stands, the proposed
 sentence (or the applied sentence for the first three), the page that decides
 it, and the evidence. The state of every section is `applied` or `awaiting
@@ -75,6 +75,7 @@ approval`.
 | 198 | `corpus/reference/company-data-cards.md:150` | `overstated` at p. 113 | `awaiting approval` |
 | 200 | `corpus/reference/company-data-cards.md:162` | `overstated` at pp. 382-392 | `awaiting approval` |
 | 217 | `corpus/reference/company-data-cards.md:202` | `overstated` at p. 193 | `awaiting approval` |
+| 243 | `corpus/reference/company-data-cards.md:290` | `overstated` at p. 3 | `awaiting approval` |
 
 ## 171. Shared megawatt-hour: correct the citation
 
@@ -1841,5 +1842,33 @@ The increase comes from the eight added categories (Categories 4, 5, 6, 7, 9, 13
 - p. 193 (PDF p. 193): `Data for 2024 have been adjusted, as indicated in section BP-2 [14a].`
 
 **Why the replacement:** The first clause is supported: eight additional categories were integrated into the 2024 data. The second clause is not supported: the source does not state that the five original categories were left unrevised; it states the 2024 data were adjusted. The proposal keeps the supported clause, replaces the unsupported one with what the source states, and keeps the citation.
+
+**State:** `awaiting approval`
+
+## 243. Equinix boundary: drop the year the page does not print
+
+**Chapter and line:** `corpus/reference/company-data-cards.md:290`
+
+**Sentence as it stands:**
+
+```text
+The company updated its GHG boundary in 2025, and the adjustments explain small differences from earlier editions. [EQUINIX-2025, p. 3]
+```
+
+**Proposed sentence:**
+
+```text
+The company updated its GHG boundary, and the adjustments explain the minor discrepancies between current figures and historical values. [EQUINIX-2025, p. 3]
+```
+
+**Page that decides it:** EQUINIX-2025 printed p. 3 (PDF p. 3), Section 1: Environment, first line: `To better reflect the climate impact of our operational footprint, we have updated our GHG boundary, and the resulting adjustments explain the minor discrepancies between current figures and historical values.` The page names no year for the update.
+
+**Evidence:**
+
+- p. 3: the sentence above, which is the whole of the boundary note.
+- p. 3: `Due to rounding, some of the totals and breakouts may differ.`
+- EQUINIX-REPORT-2025 printed p. 14 (PDF p. 14), footnote 8, repeats the same note in the same words and also gives no year.
+
+**Why the replacement:** The page supports the update and the explanation; it does not say that the update happened in 2025. The year is our inference from the edition, and no held Equinix page prints it. The proposal keeps the source's own words and drops the date. No published number changes.
 
 **State:** `awaiting approval`

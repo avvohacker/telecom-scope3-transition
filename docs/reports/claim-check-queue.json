@@ -3602,6 +3602,182 @@
           "sha256": "cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d"
         }
       ]
+    },
+    {
+      "order": 241,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 278,
+      "sentence": "Category 1 is 9.0% of Scope 3 and Category 2 is 64.0%, so Category 1+2 is 73.0%, against the GSMA's approximate 37%, 15% and 52% [GSMA-MNZ-2026, p. 33].",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 33",
+      "verdict": "supported",
+      "quote": "p. 33 (PDF p. 35): 'Category 1 accounting for 37% and Category 2 for 15%'; CELLNEX-2025 p. 101: '3.1 Purchased goods and services 74,405 54,340 66,419', '3.2 Capital goods 630,235 385,688 491,096', 'Total Gross indirect (Scope 3) GHG emissions 1,241,671 603,073 803,745'",
+      "source_page": "GSMA-MNZ-2026 printed p. 33 (PDF p. 35); CELLNEX-2025 printed p. 101",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "54,340 / 603,073 = 9.01% and 385,688 / 603,073 = 63.95%, printed 9.0% and 64.0%. The exact shares add to 72.96% and the printed ones to 73.0%, so the difference is rounding, not growth and not a restatement. The eight category lines add to exactly 603,073, so this is not a leftover category either. The GSMA's 52% is 37% + 15%.",
+      "also_read": [
+        {
+          "path": ".verify/lotto8/cellnex-iar-2025.pdf",
+          "sha256": "cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d"
+        }
+      ]
+    },
+    {
+      "order": 242,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 280,
+      "sentence": "The 2023 share is 90.8%, not the 99.2% of 2025. [CELLNEX-2025, p. 101; CELLNEX-2024, p. 186]",
+      "key": "CELLNEX-2025",
+      "page": "p. 101",
+      "verdict": "supported",
+      "quote": "p. 186: 'Total Gross indirect (Scope 3) GHG emissions (tCO2eq) 652,832.52 414,708.87 297,577.28', gross Scope 1 5,088.03 and market-based Scope 2 37,139.14, 'Total GHG emissions (market based) (tCO2eq) ... 456,936.04'; p. 101: 'Total GHG emissions (market based) ... 608,238'",
+      "source_page": "CELLNEX-2024 printed p. 186; CELLNEX-2025 printed p. 101",
+      "read_from": ".verify/lotto8/cellnex-iar-2025.pdf",
+      "sha256": "cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d",
+      "reason": "2023: 414,708.87 + 5,088.03 + 37,139.14 = 456,936.04, so 414,708.87 / 456,936.04 = 90.755% and 90.8% is rounding. 2025: 603,073 / 608,238 = 99.15% and 99.2% is rounding. The nine-point distance between the two years is the restatement of the 2024 column, not a trend, and the sentence says only that the 2023 share differs.",
+      "also_read": [
+        {
+          "path": ".verify/lotto8/cellnex-iar-2024.pdf",
+          "sha256": "34f0e67e141d562095f368a7373d0948c2a4f731195b5303a7d09701fe2aede8"
+        }
+      ]
+    },
+    {
+      "order": 243,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 290,
+      "sentence": "The company updated its GHG boundary in 2025, and the adjustments explain small differences from earlier editions. [EQUINIX-2025, p. 3]",
+      "key": "EQUINIX-2025",
+      "page": "p. 3",
+      "verdict": "overstated",
+      "quote": "p. 3: 'To better reflect the climate impact of our operational footprint, we have updated our GHG boundary, and the resulting adjustments explain the minor discrepancies between current figures and historical values.'",
+      "source_page": "EQUINIX-2025 printed p. 3 (PDF p. 3)",
+      "read_from": ".verify/ten/equinix-2025.pdf",
+      "sha256": "671918e33325970f031d4e610446ca245d28b0e4f00d9e417a74155a2e95e049",
+      "reason": "The page states the update and that the adjustments explain the discrepancies; it gives no year for the update. 'In 2025' is our inference from the edition, and the page does not print it, so the sentence is overstated by one date. The second clause is a fair reading of 'minor discrepancies between current figures and historical values'. Proposal 243 in claim-replacements.md drops the year; no published number changes.",
+      "also_read": [
+        {
+          "path": ".verify/l25/equinix-report.pdf",
+          "sha256": "65220ceaf02f0bbd5b4a443495d4dc9ac6eaff8b96d123ddae0af230a8934dca"
+        }
+      ]
+    },
+    {
+      "order": 244,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 294,
+      "sentence": "**Source and page.** The three-year table is [EQUINIX-2025, p. 3], which prints location-based Scope 2 of 2,536,000 tCO2e for 2023, 2,482,200 tCO2e for 2024 and 2,478,700 tCO2e for 2025. [EQUINIX-2025, p. 3]",
+      "key": "EQUINIX-2025",
+      "page": "p. 3",
+      "verdict": "supported",
+      "quote": "p. 3: 'Location-based 2,074,300 2,536,000 2,482,200 2,478,700'; 'Subtotal Scope 1 + Scope 2 (market-based) 348,314 273,970 273,263 264,179'; 'Scope 3 (market-based) 1,307,500 1,234,100 1,441,900 1,623,900'; 'Total emissions ... 1,655,800 1,508,100 1,715,200 1,888,100'; 'Due to rounding, some of the totals and breakouts may differ.'",
+      "source_page": "EQUINIX-2025 printed p. 3 (PDF p. 3)",
+      "read_from": ".verify/ten/equinix-2025.pdf",
+      "sha256": "671918e33325970f031d4e610446ca245d28b0e4f00d9e417a74155a2e95e049",
+      "reason": "The three location-based values are printed as written. The totals do not reconcile to the tonne: 1,234,100 + 273,970 = 1,508,070 against a printed 1,508,100 (30 tCO2e), 1,441,900 + 273,263 = 1,715,163 against 1,715,200 (37), 1,623,900 + 264,179 = 1,888,079 against 1,888,100 (21). Every value is a multiple of 100 and the page declares that totals and breakouts may differ, so these gaps are rounding, not errors in the data; the 2025 report's to-the-tonne figures agree with the same series.",
+      "also_read": [
+        {
+          "path": ".verify/l25/equinix-report.pdf",
+          "sha256": "65220ceaf02f0bbd5b4a443495d4dc9ac6eaff8b96d123ddae0af230a8934dca"
+        }
+      ]
+    },
+    {
+      "order": 245,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 296,
+      "sentence": "**GSMA comparison.** Scope 3 is 86.0% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14].",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 14",
+      "verdict": "supported",
+      "quote": "p. 14, Figure 6: 'Scope 3 73%'; EQUINIX-2025 p. 3: 'Scope 3 (market-based) ... 1,623,900', 'Total emissions ... 1,888,100'",
+      "source_page": "GSMA-MNZ-2026 printed p. 14 (PDF p. 16); EQUINIX-2025 printed p. 3 (PDF p. 3)",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "1,623,900 / 1,888,100 = 86.007%, printed 86.0%. The printed total is 21 tCO2e above the sum of its parts, the rounding the page declares; the share moves by less than 0.001 points either way. GSMA p. 14 prints 73%.",
+      "also_read": [
+        {
+          "path": ".verify/ten/equinix-2025.pdf",
+          "sha256": "671918e33325970f031d4e610446ca245d28b0e4f00d9e417a74155a2e95e049"
+        }
+      ]
+    },
+    {
+      "order": 246,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 298,
+      "sentence": "The series is otherwise on the 2025 boundary, but the 2023 and 2024 component values are rounded and the company does not disclose a category table in this source. [EQUINIX-2025, p. 3; EQUINIX-REPORT-2025, p. 14]",
+      "key": "EQUINIX-2025",
+      "page": "p. 3",
+      "verdict": "supported",
+      "quote": "p. 3: 'we have updated our GHG boundary, and the resulting adjustments explain the minor discrepancies between current figures and historical values'; 'Due to rounding, some of the totals and breakouts may differ.'; p. 14: 'Restatements of information None'",
+      "source_page": "EQUINIX-2025 printed p. 3 (PDF p. 3) and p. 14; EQUINIX-REPORT-2025 printed p. 14",
+      "read_from": ".verify/ten/equinix-2025.pdf",
+      "sha256": "671918e33325970f031d4e610446ca245d28b0e4f00d9e417a74155a2e95e049",
+      "reason": "The boundary sentence is the page's own: the boundary was updated and the resulting adjustments are applied to the historical values, which is what 'otherwise on the 2025 boundary' asserts. This is the one clause in the block that rests on a reading rather than on a printed phrase: the page never says 'recast' and its GRI index on p. 14 reads 'Restatements of information None', so the source presents the series as adjusted, not restated. The 2023 and 2024 values are multiples of 100 and the page declares rounding. No page of the 20 mentions purchased goods, capital goods or a Scope 3 category, so the category table is absent, as the sentence says.",
+      "also_read": [
+        {
+          "path": ".verify/l25/equinix-report.pdf",
+          "sha256": "65220ceaf02f0bbd5b4a443495d4dc9ac6eaff8b96d123ddae0af230a8934dca"
+        }
+      ]
+    },
+    {
+      "order": 247,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 302,
+      "sentence": "The GSMA aggregate for 2024 is 115 MtCO2e operational, 310 MtCO2e Scope 3 and a 27%/73% split [GSMA-MNZ-2026, p. 14].",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 14",
+      "verdict": "supported",
+      "quote": "p. 14: 'The mobile industry's operational emissions (Scope 1 and Scope 2 market-based) were an estimated 115 million tonnes (Mt) CO2e in 2024'; 'Operational emissions account for 27% of the industry's carbon footprint (Figure 6).'; 'Value chain emissions (Scope 3) were an estimated 310 MtCO2e or around three-quarters of the industry's total emissions.'",
+      "source_page": "GSMA-MNZ-2026 printed p. 14 (PDF p. 16)",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "All three figures are printed on the page. The split is consistent with them: 310 / (115 + 310) = 72.9%, so 73% Scope 3 and 27% operational, and the page prints 310 as 'around three-quarters'."
+    },
+    {
+      "order": 248,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 302,
+      "sentence": "The GSMA's approximate Scope 3 category shares are 37% for Category 1, 15% for Category 2 and 52% for Category 1+2; it also reports about 10% each for Categories 8 and 15 where they apply, and more than 70% across Categories 1, 2, 3 and 11 [GSMA-MNZ-2026, p. 33].",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 33",
+      "verdict": "supported",
+      "quote": "p. 33 (PDF p. 35): 'Four key Scope 3 categories ... accounted for more than 70% of operators' overall Scope 3 emissions, with Category 1 accounting for 37% and Category 2 for 15%.'; 'Categories 8 (upstream leased assets) and 15 (investments) each accounted for around 10% of all Scope 3 emissions but are not applicable to all operators.'",
+      "source_page": "GSMA-MNZ-2026 printed p. 33 (PDF p. 35)",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "37% and 15% are printed; 52% is their sum and is given as approximate, as the sentence says. The 'more than 70%' is printed for Categories 1, 2, 3 and 11, and 'around 10% each' is printed for Categories 8 and 15 with the qualifier 'where they apply'. No gap to reconcile."
+    },
+    {
+      "order": 249,
+      "file": "corpus/reference/glossary.md",
+      "line": 23,
+      "sentence": "Emissions are calculated by multiplying activity data by an emission factor. `[GHGP-S3, Glossary, p. 135]`",
+      "key": "GHGP-S3",
+      "page": "p. 135",
+      "verdict": "locator wrong",
+      "quote": "p. 135 (PDF p. 137), Glossary: 'Activity data A quantitative measure of a level of activity that results in GHG emissions. Activity data is multiplied by an emissions factor to derive the GHG emissions associated with a process or an operation.'",
+      "source_page": "GHGP-S3 printed p. 135 (PDF p. 137), Glossary",
+      "read_from": ".verify/sources/ghgp-s3.pdf",
+      "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
+      "reason": "The sentence matches the glossary definition. The citation it carried, §5.5, is 'Descriptions of scope 3 categories' (printed p. 38 onward) and states no such rule, so the locator was wrong. Correction applied in the corpus: the citation now reads Glossary, p. 135."
+    },
+    {
+      "order": 250,
+      "file": "corpus/reference/glossary.md",
+      "line": 25,
+      "sentence": "**Attribution factor.** In financed-emissions accounting, the share of a borrower's or investee's emissions assigned to the financier, usually the ratio of the amount invested to the enterprise value or total project cost. `[PCAF, Part A, ch. 5]`",
+      "key": "PCAF",
+      "page": "",
+      "verdict": "supported",
+      "quote": "ch. 5, printed p. 41: 'the financial institution accounts for a portion of the annual emissions of the financed company determined by the ratio between the institution's outstanding amount (numerator) and the value of the financed company (denominator). This ratio is called the attribution factor.'; p. 42: 'Attribution factor = Outstanding amount / Enterprise Value Including Cash'; p. 69: 'Attribution factor = Outstanding amount / Total project value at origination'",
+      "source_page": "PCAF, Part A, ch. 5, printed pp. 41-44 and 69",
+      "read_from": ".verify/sources/pcaf.pdf",
+      "sha256": "7c2b6b9725df9723e2837a42faf96cb5af8d821a7936b401d6ca58fbcc394a2c",
+      "reason": "Chapter 5 defines the factor as the financier's share of the borrower's or investee's emissions and gives the ratios the sentence summarises: outstanding amount over EVIC for listed companies (p. 42), over total equity plus debt for private bonds, and over total project value at origination for project finance (p. 69). 'Usually' covers the asset-class differences."
     }
   ]
 }
