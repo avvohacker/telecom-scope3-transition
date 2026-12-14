@@ -152,6 +152,12 @@ def main(argv=None):
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args(argv)
 
+    verify_dir = ROOT / ".verify"
+    if args.check and not verify_dir.is_dir():
+        print("SKIP: .verify/ is not present; the PDF fingerprint report "
+              "cannot be regenerated without the held PDFs.", file=sys.stderr)
+        return 0
+
     cards = collect_cards()
     pdf_index = index_verify_pdfs()
     content = render(cards, pdf_index)

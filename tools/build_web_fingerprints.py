@@ -87,6 +87,12 @@ def main(argv=None):
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args(argv)
 
+    if args.check and not RECORDS.is_file():
+        print("SKIP: .web-archive/records.json is not present; the web "
+              "fingerprint report cannot be regenerated without the local "
+              "archive.", file=sys.stderr)
+        return 0
+
     records = load_records()
     content = render(records)
 

@@ -13,9 +13,12 @@
 # regular opencv-python install needs libxcb/libGL on Linux runners.
 #
 # Direct dependencies (the exact versions verified 2026-12-10):
+#   OCR path (tools/ocr_image_pages.py):
 rapidocr-onnxruntime==1.4.4
 pypdfium2==5.15.2
 numpy==2.5.5
+#   PDF text fingerprints (tools/pdf_text_fingerprint.py):
+pymupdf==2.2
 # Transitive dependencies of rapidocr-onnxruntime, pinned so the
 # install is reproducible:
 onnxruntime==1.32.0

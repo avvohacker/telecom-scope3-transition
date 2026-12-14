@@ -27,7 +27,7 @@ It runs, in order:
 4. `python3 -m unittest discover -s tests -p 'test_*.py'`
 5. `node --test "tests/**/*.js"`
 
-Exit status 0 means all five passed. The Python suite is 398 tests and the Node
+Exit status 0 means all five passed. The Python suite is 405 tests and the Node
 suite is 3 tests at the time of writing; both finish in seconds and need no
 network.
 
@@ -274,10 +274,12 @@ file is reported as `never-verified`, not as a pass.
 
 Expected output: exit 0 with no mismatch.
 
-Weakness: this control depends on extracted text files under `.verify/text/`,
-which are not part of the repository. On a fresh clone without those files,
-many rows report `never-verified`. The values themselves are still recorded in
-the ledgers; only the automated re-check is missing.
+Weakness: this control depends on extracted text files under `.verify/text/`.
+The repository ships 52 of them; the remaining 7 rows need OCR text produced
+by `tools/ocr_image_pages.py` with the packages in `requirements.txt`. On a
+clone without those files, those rows report `never-verified` (or `ok-ocr`).
+The values themselves are still recorded in the ledgers; only the automated
+re-check is missing.
 
 ### Source verification
 
@@ -351,7 +353,10 @@ a different version of pymupdf, or a different program, may get a different
 fingerprint even from the same PDF, because text extraction is not standardized.
 That is why the program, the version and the options are declared here and in
 the report. The text itself is never shipped, so a reader who does not hold the
-PDF cannot compare anything.
+PDF cannot compare anything. `build_pdf_fingerprints.py --check` needs the
+full set of held PDFs under `.verify/`; six of them do not match their declared
+SHA-256 in the shipped archive, so that command fails on a clean checkout.
+`check_pdf_fingerprints.py --check` is the reproducible control.
 
 ### Web source fingerprints
 
@@ -392,6 +397,9 @@ Weakness: 8 of the 14 web sources answered HTTP 403 when we fetched them
 Their rows carry the status code and no fingerprint, so they are visible as
 unverified rather than silently passing. A reader who holds a copy of one of
 those pages can still compute its fingerprint and add it.
+`build_web_fingerprints.py --check` needs `.web-archive/`, which is gitignored
+and not shipped; on a clean checkout it cannot regenerate its report.
+`check_web_fingerprints.py --check` is the reproducible control.
 
 Report: `docs/reports/web-fingerprints.md`.
 
@@ -415,8 +423,10 @@ Expected output: exit 0 with no mismatch.
 Weakness: this control needs one text file per source key under
 `<text-dir>/<key>.txt`, with optional page markers such as
 `===== PDFPAGE 94 =====`. Without those files it reports `never-verified` for
-every entry. The repository ships no extracted text, because PDF text is
-extracted from compressed streams and the repository adds no PDF library.
+every entry. The repository ships 52 of the 94 text files under
+`.verify/text/`; the rest belong to image-only PDFs and need the OCR path in
+`requirements.txt` (`tools/ocr_image_pages.py`). PDF text is extracted from
+compressed streams and the repository adds no PDF library beyond `pymupdf`.
 
 ### Build pages
 
@@ -503,8 +513,9 @@ Some checks need something we do not ship, or something we cannot give:
   SHA-256 and page count where we could read them; we cannot hand you the file.
 - An extracted text file. `verify_values.py` and `verify_ledger_values.py`
   need one text file per source key under `.verify/text/`. The repository
-  ships none, because PDF text lives in compressed streams and we add no PDF
-  library. Without those files the controls report `never-verified`.
+  ships 52 of the 94; the rest are image-only PDFs that need the OCR path
+  (`tools/ocr_image_pages.py`, packages in `requirements.txt`). Without those
+  files the controls report `never-verified` (or `ok-ocr`).
 - A network round trip. `verify_sources.py` downloads 138 files. Publishers
   block scripted clients with 403, and one card takes a minute. We record the
   result as a snapshot from 2026-12-10; re-running it today may differ.
@@ -514,6 +525,17 @@ Some checks need something we do not ship, or something we cannot give:
 - The extracted text of a PDF. We ship the fingerprint, not the text, because
   the text belongs to the publisher. A reader who does not hold the PDF cannot
   compare anything; a reader who holds it can.
+- A held PDF that does not match its card. Six cards (`bieser-2024`,
+  `cordella-2021`, `equinix-report-2025`, `mytton-network-energy-power-model-2024`,
+  `telefonica-ar-2025`, `tmobile-2025`) carry a fingerprint, but the PDFs present
+  under `.verify/` do not match their declared SHA-256. Their fingerprint cannot
+  be re-derived from the shipped files; obtaining the matching edition is needed.
+- A local web archive. `.web-archive/` is gitignored and is not shipped, so
+  `build_web_fingerprints.py --check` cannot regenerate its report on a clean
+  checkout. `check_web_fingerprints.py --check` still runs the presence check.
+- The pymupdf program. The PDF fingerprint needs `pymupdf==2.2` (imported as
+  `fitz`); install it with `pip install -r requirements.txt`. Without it the
+  extraction step cannot run, although the guardian skips re-extraction.
 - A judgement on whether a sentence overstates its source. The claim-check
   queue records a verdict (supported, overstated, unsupported, locator wrong,
   not checkable) with a page and a quote. You can re-read the source and
