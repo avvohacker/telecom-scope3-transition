@@ -17,51 +17,51 @@
 | 2 | `american-tower-sustainability-report-2025` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 2, p. 3, p. 7, p. 8 |
 | 3 | `cellnex-integrated-annual-report-2025` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 13, p. 100, p. 101, p. 102 |
 | 4 | `ckh-ghg` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 1, p. 2 |
-| 5 | `csrd-2026-470` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 6, p. 8 |
-| 6 | `esrs-2026-1563` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 3, p. 55, p. 56 |
-| 7 | `eu-dc-2024` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 1, p. 5, p. 7 |
-| 8 | `ghgp-corp-2004` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 10, p. 19, p. 20 |
-| 9 | `ghgp-faq` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 1 |
-| 10 | `ghgp-ict-sector-guidance-2017` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 3, p. 10, p. 11, p. 20 |
-| 11 | `ghgp-scope2-guidance-2015` | cited in a chapter | yes | yes | 0 | `checked` | contradicted, p. 11, p. 60 |
-| 12 | `ghgp-scope3-standard-2011` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 64, p. 87, p. 88 |
-| 13 | `ifrs-s2` | cited in a chapter | yes | yes | 0 | `checked` | contradicted, p. 3, pp. 31-33, p. 44 |
-| 14 | `itu-e-2025` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 1, p. 3 |
-| 15 | `itu-l1024` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 26 |
-| 16 | `itu-l1037` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, pp. 4-7, p. 17 |
-| 17 | `itu-l1420-2012` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 1, pp. 5-7 |
-| 18 | `itu-l1470-2020` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 1, pp. 13-17 |
-| 19 | `ngmn-esr` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 14, p. 15 |
-| 20 | `pcaf-2025` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 41, p. 46 |
-| 21 | `sbti-cnzs-2026` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 3, p. 9, p. 18 |
-| 22 | `tpt-disclosure-framework-2023` | cited in a chapter | yes | yes | 0 | `checked` | contradicted, p. 16, p. 21 |
-| 23 | `world-bank-greentel` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 13 |
-| 24 | `cordella-2021` | cited in a chapter | yes | no | 2 | `checked` | contradicted, p. 1, p. 8 (printed p. 455) |
-| 25 | `iea-key-ai-2026` | cited in a chapter | yes | no | 2 | `checked` | confirmed, p. 9, p. 10 |
-| 26 | `adem-arcep` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 4 (English summary) |
-| 27 | `bieser-2024` | cited in a chapter | yes | no | 0 | `checked` | contradicted, p. 1 |
-| 28 | `connect-europe-2026` | cited in a chapter | yes | no | 0 | `checked` | contradicted, p. 69 |
-| 29 | `csrd-2022-2464` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 27, p. 66 |
-| 30 | `dt-cr-2025` | cited in a chapter | yes | no | 0 | `checked` | confirmed, printed p. 58 (PDF p. 24) |
-| 31 | `ecorating-methodology` | cited in a chapter | yes | no | 0 | `checked` | contradicted, p. 21 |
-| 32 | `ericsson-ran` | cited in a chapter | yes | no | 0 | `blocked` | The attempt of 14 December 2026 failed with a browser session too: the Ericsson host answered 403 to the browser and to the cookies of its own page, so the block is on the site side. The card stays blocked until someone takes the file through a session the site accepts. |
-| 33 | `esrs-2023-2772` | cited in a chapter | yes | no | 0 | `checked` | corrected, p. 80 |
-| 34 | `esrs-vc-2026-1560` | cited in a chapter | yes | no | 0 | `checked` | contradicted, p. 3, p. 33 |
-| 35 | `ghgp-cs-p1-2025` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 7, p. 23 |
-| 36 | `ghgp-iso-2026` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 1, p. 4 |
-| 37 | `ghgp-product-standard-2011` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 17, p. 89 |
-| 38 | `ghgp-s3-p1-2026` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 11, p. 54 |
-| 39 | `ghgp-scope3-calculation-guidance-2013` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 4, p. 10 |
-| 40 | `gsma-circ` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 2, p. 3 |
-| 41 | `gsma-mnz-2024` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 5, p. 50 |
-| 42 | `itu-l1390` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 5 |
-| 43 | `itu-l1410` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 3, p. 5 |
-| 44 | `itu-l1450` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 14, p. 37 |
-| 45 | `itu-l1480` | cited in a chapter | yes | no | 0 | `checked` | confirmed, printed p. 5 (PDF p. 13), clause 3.2.3 |
-| 46 | `itu-sup57-2023` | cited in a chapter | yes | no | 0 | `checked` | confirmed, printed pp. 8-9, p. 59, p. 65 |
-| 47 | `itu-sup64` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 1 |
-| 48 | `jrc-2020` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 49 | `oecd-networks` | cited in a chapter | yes | no | 0 | `checked` | contradicted, p. 17 |
+| 5 | `connect-europe-2026` | cited in a chapter | yes | yes | 0 | `checked` | corrected, p. 69 |
+| 6 | `csrd-2026-470` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 6, p. 8 |
+| 7 | `esrs-2026-1563` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 3, p. 55, p. 56 |
+| 8 | `eu-dc-2024` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 1, p. 5, p. 7 |
+| 9 | `ghgp-corp-2004` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 10, p. 19, p. 20 |
+| 10 | `ghgp-faq` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 1 |
+| 11 | `ghgp-ict-sector-guidance-2017` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 3, p. 10, p. 11, p. 20 |
+| 12 | `ghgp-scope2-guidance-2015` | cited in a chapter | yes | yes | 0 | `checked` | contradicted, p. 11, p. 60 |
+| 13 | `ghgp-scope3-standard-2011` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 64, p. 87, p. 88 |
+| 14 | `ifrs-s2` | cited in a chapter | yes | yes | 0 | `checked` | contradicted, p. 3, pp. 31-33, p. 44 |
+| 15 | `itu-e-2025` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 1, p. 3 |
+| 16 | `itu-l1024` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 26 |
+| 17 | `itu-l1037` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, pp. 4-7, p. 17 |
+| 18 | `itu-l1420-2012` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 1, pp. 5-7 |
+| 19 | `itu-l1470-2020` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 1, pp. 13-17 |
+| 20 | `ngmn-esr` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 14, p. 15 |
+| 21 | `oecd-networks` | cited in a chapter | yes | yes | 0 | `checked` | corrected, p. 17 |
+| 22 | `pcaf-2025` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 41, p. 46 |
+| 23 | `sbti-cnzs-2026` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 3, p. 9, p. 18 |
+| 24 | `tpt-disclosure-framework-2023` | cited in a chapter | yes | yes | 0 | `checked` | contradicted, p. 16, p. 21 |
+| 25 | `world-bank-greentel` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 13 |
+| 26 | `cordella-2021` | cited in a chapter | yes | no | 2 | `checked` | contradicted, p. 1, p. 8 (printed p. 455) |
+| 27 | `iea-key-ai-2026` | cited in a chapter | yes | no | 2 | `checked` | confirmed, p. 9, p. 10 |
+| 28 | `adem-arcep` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 4 (English summary) |
+| 29 | `bieser-2024` | cited in a chapter | yes | no | 0 | `checked` | contradicted, p. 1 |
+| 30 | `csrd-2022-2464` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 27, p. 66 |
+| 31 | `dt-cr-2025` | cited in a chapter | yes | no | 0 | `checked` | confirmed, printed p. 58 (PDF p. 24) |
+| 32 | `ecorating-methodology` | cited in a chapter | yes | no | 0 | `checked` | contradicted, p. 21 |
+| 33 | `ericsson-ran` | cited in a chapter | yes | no | 0 | `blocked` | The attempt of 14 December 2026 failed with a browser session too: the Ericsson host answered 403 to the browser and to the cookies of its own page, so the block is on the site side. The card stays blocked until someone takes the file through a session the site accepts. |
+| 34 | `esrs-2023-2772` | cited in a chapter | yes | no | 0 | `checked` | corrected, p. 80 |
+| 35 | `esrs-vc-2026-1560` | cited in a chapter | yes | no | 0 | `checked` | contradicted, p. 3, p. 33 |
+| 36 | `ghgp-cs-p1-2025` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 7, p. 23 |
+| 37 | `ghgp-iso-2026` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 1, p. 4 |
+| 38 | `ghgp-product-standard-2011` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 17, p. 89 |
+| 39 | `ghgp-s3-p1-2026` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 11, p. 54 |
+| 40 | `ghgp-scope3-calculation-guidance-2013` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 4, p. 10 |
+| 41 | `gsma-circ` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 2, p. 3 |
+| 42 | `gsma-mnz-2024` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 5, p. 50 |
+| 43 | `itu-l1390` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 5 |
+| 44 | `itu-l1410` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 3, p. 5 |
+| 45 | `itu-l1450` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 14, p. 37 |
+| 46 | `itu-l1480` | cited in a chapter | yes | no | 0 | `checked` | confirmed, printed p. 5 (PDF p. 13), clause 3.2.3 |
+| 47 | `itu-sup57-2023` | cited in a chapter | yes | no | 0 | `checked` | confirmed, printed pp. 8-9, p. 59, p. 65 |
+| 48 | `itu-sup64` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 1 |
+| 49 | `jrc-2020` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 | 50 | `sbti-cnz-v2-clar-2026` | cited in a chapter | yes | no | 0 | `checked` | confirmed, named part: "What is being proposed" and "What happens next" |
 | 51 | `sbti-cnzs-v2-2026` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 1, p. 4 |
 | 52 | `sbti-ict-2020` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 8 |
@@ -126,6 +126,7 @@
 - **`american-tower-sustainability-report-2025`** — confirmed, p. 2, p. 3, p. 7, p. 8. About 150,000 sites, 42,000+ in the United States and Canada, 107,000+ in international markets, 20+ countries and 30 data-centre facilities (p. 3); the 30% intensity target and the 25% renewable target (pp. 2 and 7); a 15% intensity reduction since 2020, about 133 GWh of on-site clean energy, about 147 MW across nearly 19,000 sites and about 25,500 sites with batteries (p. 8).
 - **`cellnex-integrated-annual-report-2025`** — confirmed, p. 13, p. 100, p. 101, p. 102. 113,801 sites with 112,105 in 2024 (p. 13); total energy 1,421,442 MWh with 1,408,946 renewable (p. 100); Scope 1 5,137, Scope 2 288,926 location-based and 28 market-based, Scope 3 603,073 and restated 2024 Scope 3 803,745 (p. 101); intensity by site 5 in 2025, 7 in 2024 and 21 in 2020, France 12 and Switzerland, Denmark and Sweden 1 (p. 102). The site count is printed on p. 13 and p. 67, not on p. 101 as the card says.
 - **`ckh-ghg`** — confirmed, p. 1, p. 2. Page 1 states the operational control approach and the seven-market organisational boundary; page 2 sets out the TowerCo treatment for passive equipment owned by another company.
+- **`connect-europe-2026`** — corrected, p. 69. The held file is `State of Digital Communications 2026`, the Connect Europe trade association report, 12,124,590 bytes, 116 pages, SHA-256 `85dcbb91d5d3eec8cf47aa5dd790808d749e7e2354327449e1cd8cc24658f308`; the card names a European Commission CEF Digital work programme, 619,747 bytes, 48 pages, SHA-256 `7c7f95ae09079e1f9b8fccc624563892a1ea12b8e93ccee80d75d8f0ab10c855`, so the card names a different publication from the file that carries the corpus figure. Page 69 prints that Scope 3 is around 80% of a telecom operator's total emissions and that 80-90% of Scope 3 is upstream, mainly categories 1 and 2; the corpus cites exactly this. Read from `.verify/sources/connect-europe.pdf`. The card now describes the held report: State of Digital Communications 2026, Connect Europe, February 2026, 116 pages, 12,124,590 bytes, SHA-256 85dcbb91d5d3eec8cf47aa5dd790808d749e7e2354327449e1cd8cc24658f308; the key CONNECT-EUROPE-2026 is unchanged. The corpus citation at p. 69 is supported by that report.
 - **`csrd-2026-470`** — confirmed, p. 6, p. 8. Page 8 sets the changes for financial years starting on or after 1 January 2027; page 6 mentions the double materiality assessment in the sector guidance.
 - **`esrs-2026-1563`** — confirmed, p. 3, p. 55, p. 56. Page 3 says the Regulation enters into force on 10 November 2026 and applies to financial years beginning on or after 1 January 2027; ESRS E1-6 is on p. 55 and ESRS E1-8 on p. 56.
 - **`eu-dc-2024`** — confirmed, p. 1, p. 5, p. 7. The title on page 1 reads "on the first phase of the establishment of a common Union rating scheme for data centres"; Article 4 sets the sustainability indicators (p. 5) and the reporting duties follow on p. 7.
@@ -141,6 +142,7 @@
 - **`itu-l1420-2012`** — confirmed, p. 1, pp. 5-7. The quoted sentence opens clause 1 Scope on printed p. 1, and the boundary list of ICT goods, networks, services, support equipment and buildings is set out on pp. 5-7.
 - **`itu-l1470-2020`** — confirmed, p. 1, pp. 13-17. The quoted scope sentence is on printed p. 1, and the two electricity perspectives A and B are sections 10.2 and 10.3 on pp. 13-17.
 - **`ngmn-esr`** — confirmed, p. 14, p. 15. The leased-asset example is on p. 14 and the leased-site allocation passage on p. 15, inside section 2.2, as the card says.
+- **`oecd-networks`** — corrected, p. 17. The held file is OECD Digital Economy Paper No. 372, `The environmental sustainability of communication networks`, February 2025, 4,494,357 bytes, 57 pages, SHA-256 `97382ec57f0a610ba20d05ac9ea25ceffd28f5bb5c2d056fd7e978e481209338`; the card names Paper No. 374, `Enhancing the resilience of communication networks`, May 2025, 3,873,082 bytes, 36 pages, SHA-256 `49d4d31cc295bd77b702301fd4bf8543a5dfc3aa36bf1300f4fab2eca399d912`, a different paper that the repository does not hold. Page 17 prints the 57% devices, 26% networks and 16% data centres split, and the French 79/16/5 split; the corpus cites page 17 for both. The held paper is about the environmental footprint, not about network resilience. Read from `.verify/sources/oecd-networks.pdf`. The card now describes the held paper: The environmental sustainability of communication networks, OECD Digital Economy Papers No. 372, 28 February 2025, 57 pages, 4,494,357 bytes, SHA-256 97382ec57f0a610ba20d05ac9ea25ceffd28f5bb5c2d056fd7e978e481209338; the key OECD-NETWORKS is unchanged. The corpus citation at p. 17 is supported by that paper.
 - **`pcaf-2025`** — confirmed, p. 41, p. 46. The sentence "This ratio is called the attribution factor" and Table 5.1-1 are on p. 41; Table 5.1-2, the five-point data quality score, is on p. 46.
 - **`sbti-cnzs-2026`** — confirmed, p. 3, p. 9, p. 18. The copyright sentence is on p. 3; the standard was launched on 28 October 2021 (p. 9) and this edition is version 1.3.2 of November 2026 (pp. 1 and 3); p. 18 gives a linear reduction rate of 4.2% a year for Scope 1 and 2 and 2.5% a year for Scope 3.
 - **`tpt-disclosure-framework-2023`** — contradicted, p. 16, p. 21. Page 16 names the three guiding principles as ambition, action and accountability, and page 21 names the five elements as foundations, implementation strategy, engagement, metrics and targets, and governance; the card's principles (strategic alignment, governance, target setting) and elements (inner carbon budget, decarbonisation plan, transition plan, transition monitoring, annual reporting) are not the framework's. The 19 sub-elements are confirmed on p. 21.
@@ -149,7 +151,6 @@
 - **`iea-key-ai-2026`** — confirmed, p. 9, p. 10. The executive summary puts 485 TWh in 2025 and the rise to 950 TWh in 2030, with data-centre consumption tripling in the same period, on p. 10; the 17% growth of data-centre demand and the 50% growth of AI-focused data centres print on p. 9, one page before the p. 10 the card gives for the 50%. The file is 138 pages as the card says. Read from `.verify/l24/key-ai.pdf` in this checkout, which HEAD does not carry.
 - **`adem-arcep`** — confirmed, p. 4 (English summary). The held file is the January 2025 update, `etude-impact-environnemental-numerique-france-2025.pdf`, 541,808 bytes, 35 pages, SHA-256 `627a723ad43265f562d82bf872fa31a7b57b6a7811a301178cda9e0f8a10f7e1`; the card describes the March 2023 study, 4,023,320 bytes, 131 pages, SHA-256 `b8e8030ec509596a856924654389497432fe368a70ba6e6b1a60b36efad629b4`, which the repository does not hold. The held update prints on p. 4, in English, that digital use in France in 2022 was 29.5 Mt CO2eq, 4.4% of the national carbon footprint, with terminals at 50%, data centres at 46% and networks at 4%; this matches the corpus claim. Read from `.verify/sources/ademe-arcep-2025.pdf`.
 - **`bieser-2024`** — contradicted, p. 1. Page 1 prints the title, DOI 10.1111/jiec.13524, the authors Bieser, Coroama, Bergmark and Sturmer and 'Journal of Industrial Ecology 2024;1-15'; the file is 15 pages as the card says. The body still says the PDF is not available and that the key is metadata-only, while the front matter declares the hash and the held file carries it. Read from `.verify/ten8/bieser-test.pdf`, which the object database holds and HEAD does not. The card prints no figure from the file, so no number differs; only its availability sentence is wrong.
-- **`connect-europe-2026`** — contradicted, p. 69. The held file is `State of Digital Communications 2026`, the Connect Europe trade association report, 12,124,590 bytes, 116 pages, SHA-256 `85dcbb91d5d3eec8cf47aa5dd790808d749e7e2354327449e1cd8cc24658f308`; the card names a European Commission CEF Digital work programme, 619,747 bytes, 48 pages, SHA-256 `7c7f95ae09079e1f9b8fccc624563892a1ea12b8e93ccee80d75d8f0ab10c855`, so the card names a different publication from the file that carries the corpus figure. Page 69 prints that Scope 3 is around 80% of a telecom operator's total emissions and that 80-90% of Scope 3 is upstream, mainly categories 1 and 2; the corpus cites exactly this. Read from `.verify/sources/connect-europe.pdf`.
 - **`csrd-2022-2464`** — confirmed, p. 27, p. 66. The card declares 1,172,354 bytes and 66 pages, and the text comes from the PDF of that size, read as extracted text, not as the page image. PDF p. 27 prints 'Article 1 / Amendments to Directive 2013/34/EU / Directive 2013/34/EU is amended as follows', the article the corpus cites, and PDF p. 66, the last page, prints 'Article 8 Addressees', so the page count holds.
 - **`dt-cr-2025`** — confirmed, printed p. 58 (PDF p. 24). The held file is `env-environment-dtag-cr25.pdf`, the 52-page Environment extract of the Corporate Responsibility Report 2025, 2,990,240 bytes, SHA-256 `a8bcdd156d3a2075cbd256461afd7bb31cba6f5afc4e77a50e80da4a75404980`; the card describes the whole report, 6,208,897 bytes, 163 pages, SHA-256 `e3abed95e3d717a62ac554834ed949e1b8df175be927dc96cbdcd66250397d30`, which the repository does not hold. Printed p. 58 (PDF p. 24) prints 2,451,124 fixed-line devices and 224,077 mobile devices refurbished in 2025, and the same section names the Telekom Equipment Exchange; this matches the card and the corpus. Read from `.verify/ops/dt-env.pdf`, which is also the file of the card `telekom-climate-transition-plan-2025`.
 - **`ecorating-methodology`** — contradicted, p. 21. The file's SHA-256 matches the card, but p. 21 prints the input table, field 74 'PERCENTAGE OF COBALT COMING FROM A RECYCLED SOURCE'. The 74/19/6/1 lifecycle split the corpus cites at this page is not in this methodology file, which describes the assessment method and its inputs, not a device result.
@@ -168,7 +169,6 @@
 - **`itu-l1480`** — confirmed, printed p. 5 (PDF p. 13), clause 3.2.3. The held file is the 12/2022 edition, 2,708,007 bytes, 70 pages, SHA-256 `09c16419eeed5f91383ccee4367cc8f834b8c335dceb5354023964841501850e`; the card describes the 07/2025 revision, 6,110,757 bytes, 144 pages, SHA-256 `92e65a410460ca080607cfaa3f26d9963ef91c0ce05e607e6e05364fdbedf83f`, which the repository does not hold. Clause 3.2.3 on printed p. 5 (PDF p. 13) defines avoided emissions as reductions from the use of a solution but outside that solution's life cycle or value chain, and names enablement as a parallel concept; this matches the corpus citation to §3.2. Read from `.verify/sources/itu-l1480.pdf`.
 - **`itu-sup57-2023`** — confirmed, printed pp. 8-9, p. 59, p. 65. The held file is the Scope 3 guidance for telecommunication operators, 34,194,505 bytes, 77 pages, SHA-256 `8722499f73cff402fb96c953e1a86093344321a896796e4ab9b69e9a3b66607f`; the card gives 1,142,323 bytes and 60 pages with SHA-256 `e3f4a84de1a9221aebdafd9783d7302e6ee9621629c3b6563a406bd840238fd7`, so the byte count, the page count and the hash differ from the card's copy. The six priority categories, 1, 2, 3, 8, 11 and 13, print on printed pp. 8-9. The contents page gives Category 11 at p. 58 and Category 12 at p. 64, but in the held copy the sections start on printed p. 59 and p. 65, one page later than the card and the corpus say. The cover carries no text layer, so the edition date comes from the card. Read from `.verify/sources/itu-sup57.pdf`.
 - **`itu-sup64`** — confirmed, p. 1. The file's SHA-256 matches the card. p. 1 carries the title 'ITU-T L.1420 – Supplement on carbon emission accounting and allocation methods for shared infrastructure base station sites', 24 pages as the card records.
-- **`oecd-networks`** — contradicted, p. 17. The held file is OECD Digital Economy Paper No. 372, `The environmental sustainability of communication networks`, February 2025, 4,494,357 bytes, 57 pages, SHA-256 `97382ec57f0a610ba20d05ac9ea25ceffd28f5bb5c2d056fd7e978e481209338`; the card names Paper No. 374, `Enhancing the resilience of communication networks`, May 2025, 3,873,082 bytes, 36 pages, SHA-256 `49d4d31cc295bd77b702301fd4bf8543a5dfc3aa36bf1300f4fab2eca399d912`, a different paper that the repository does not hold. Page 17 prints the 57% devices, 26% networks and 16% data centres split, and the French 79/16/5 split; the corpus cites page 17 for both. The held paper is about the environmental footprint, not about network resilience. Read from `.verify/sources/oecd-networks.pdf`.
 - **`sbti-cnz-v2-clar-2026`** — confirmed, named part: "What is being proposed" and "What happens next". The cached page, 238030 bytes with the declared hash, carries both headings. Under 'What is being proposed' it gives the proposal to allow market-based inventory for scope 2 target setting, with energy certificates named; under 'What happens next' it gives the interim approval 'under the SBTi's Standard Operating Procedure (clause 157)', the comment period 'from December 10, 2026 until 11:59 PM PST on January 15, 2027', the continuity with V1 and the statement that no other change takes effect first. The page has no page numbers. Read from the git-ignored cache copy `sources_cache/512b8e62e1917d697d14a20c2e14142e10d6e87550574e0c403dd834c24fb5ad.html`.
 - **`sbti-cnzs-v2-2026`** — confirmed, p. 1, p. 4. The file's SHA-256 matches the card. p. 1 reads 'SBTi Corporate Net-Zero Standard Version 2.0 June 2026'; p. 4 gives 11 June 2026 and 1 February 2027 as the applicable dates, the timetable the corpus cites.
 - **`sbti-ict-2020`** — confirmed, p. 8. The file's SHA-256 matches the card. p. 8 states that sub-sector trajectories to 2030 have been developed for mobile network operators, fixed network operators, data centre operators, user devices and manufacturers of ICT equipment.

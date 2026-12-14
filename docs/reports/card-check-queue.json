@@ -476,10 +476,10 @@
     {
       "key": "connect-europe-2026",
       "state": "checked",
-      "verdict": "contradicted",
+      "verdict": "corrected",
       "page": "p. 69",
       "checked_on": "2026-12-14",
-      "reason": "The held file is `State of Digital Communications 2026`, the Connect Europe trade association report, 12,124,590 bytes, 116 pages, SHA-256 `85dcbb91d5d3eec8cf47aa5dd790808d749e7e2354327449e1cd8cc24658f308`; the card names a European Commission CEF Digital work programme, 619,747 bytes, 48 pages, SHA-256 `7c7f95ae09079e1f9b8fccc624563892a1ea12b8e93ccee80d75d8f0ab10c855`, so the card names a different publication from the file that carries the corpus figure. Page 69 prints that Scope 3 is around 80% of a telecom operator's total emissions and that 80-90% of Scope 3 is upstream, mainly categories 1 and 2; the corpus cites exactly this. Read from `.verify/sources/connect-europe.pdf`."
+      "reason": "The held file is `State of Digital Communications 2026`, the Connect Europe trade association report, 12,124,590 bytes, 116 pages, SHA-256 `85dcbb91d5d3eec8cf47aa5dd790808d749e7e2354327449e1cd8cc24658f308`; the card names a European Commission CEF Digital work programme, 619,747 bytes, 48 pages, SHA-256 `7c7f95ae09079e1f9b8fccc624563892a1ea12b8e93ccee80d75d8f0ab10c855`, so the card names a different publication from the file that carries the corpus figure. Page 69 prints that Scope 3 is around 80% of a telecom operator's total emissions and that 80-90% of Scope 3 is upstream, mainly categories 1 and 2; the corpus cites exactly this. Read from `.verify/sources/connect-europe.pdf`. The card now describes the held report: State of Digital Communications 2026, Connect Europe, February 2026, 116 pages, 12,124,590 bytes, SHA-256 85dcbb91d5d3eec8cf47aa5dd790808d749e7e2354327449e1cd8cc24658f308; the key CONNECT-EUROPE-2026 is unchanged. The corpus citation at p. 69 is supported by that report."
     },
     {
       "key": "dt-cr-2025",
@@ -508,10 +508,10 @@
     {
       "key": "oecd-networks",
       "state": "checked",
-      "verdict": "contradicted",
+      "verdict": "corrected",
       "page": "p. 17",
       "checked_on": "2026-12-14",
-      "reason": "The held file is OECD Digital Economy Paper No. 372, `The environmental sustainability of communication networks`, February 2025, 4,494,357 bytes, 57 pages, SHA-256 `97382ec57f0a610ba20d05ac9ea25ceffd28f5bb5c2d056fd7e978e481209338`; the card names Paper No. 374, `Enhancing the resilience of communication networks`, May 2025, 3,873,082 bytes, 36 pages, SHA-256 `49d4d31cc295bd77b702301fd4bf8543a5dfc3aa36bf1300f4fab2eca399d912`, a different paper that the repository does not hold. Page 17 prints the 57% devices, 26% networks and 16% data centres split, and the French 79/16/5 split; the corpus cites page 17 for both. The held paper is about the environmental footprint, not about network resilience. Read from `.verify/sources/oecd-networks.pdf`."
+      "reason": "The held file is OECD Digital Economy Paper No. 372, `The environmental sustainability of communication networks`, February 2025, 4,494,357 bytes, 57 pages, SHA-256 `97382ec57f0a610ba20d05ac9ea25ceffd28f5bb5c2d056fd7e978e481209338`; the card names Paper No. 374, `Enhancing the resilience of communication networks`, May 2025, 3,873,082 bytes, 36 pages, SHA-256 `49d4d31cc295bd77b702301fd4bf8543a5dfc3aa36bf1300f4fab2eca399d912`, a different paper that the repository does not hold. Page 17 prints the 57% devices, 26% networks and 16% data centres split, and the French 79/16/5 split; the corpus cites page 17 for both. The held paper is about the environmental footprint, not about network resilience. Read from `.verify/sources/oecd-networks.pdf`. The card now describes the held paper: The environmental sustainability of communication networks, OECD Digital Economy Papers No. 372, 28 February 2025, 57 pages, 4,494,357 bytes, SHA-256 97382ec57f0a610ba20d05ac9ea25ceffd28f5bb5c2d056fd7e978e481209338; the key OECD-NETWORKS is unchanged. The corpus citation at p. 17 is supported by that paper."
     },
     {
       "key": "telefonica-ar-2024",

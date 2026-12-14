@@ -1,44 +1,44 @@
 ---
 id: oecd-networks
-title: "OECD Enhancing the Resilience of Communication Networks"
+title: "The environmental sustainability of communication networks"
 publisher: "OECD"
 domain: net-zero
 year: 2025
-url: https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/05/enhancing-the-resilience-of-communication-networks_a47d78a1/d6920477-en.pdf
-accessed: 2026-12-07
+version: "OECD Digital Economy Papers, No. 372, 28 February 2025"
+url: https://doi.org/10.1787/d1cb2210-en
+accessed: 2026-12-14
 status: downloaded
-sha256: 49d4d31cc295bd77b702301fd4bf8543a5dfc3aa36bf1300f4fab2eca399d912
-bytes: 3873082
-pages: 36
+sha256: 97382ec57f0a610ba20d05ac9ea25ceffd28f5bb5c2d056fd7e978e481209338
+bytes: 4494357
+pages: 57
 licence: "© OECD 2025. All rights reserved."
+link_status: "2026-12-14 the DOI resolves to the OECD publication page for Paper No. 372, which answers HTTP 403 to a scripted client; the file held in `.verify/sources/oecd-networks.pdf` carries SHA-256 97382ec57f0a610ba20d05ac9ea25ceffd28f5bb5c2d056fd7e978e481209338, 4,494,357 bytes and 57 pages."
 corpus_keys: [OECD-NETWORKS]
 ---
 
-# OECD — Enhancing the Resilience of Communication Networks (2025)
+# OECD — The environmental sustainability of communication networks (2025)
 
 **Publisher.** OECD.
 
-**Year and version.** 2025, Digital Economy Paper No. 374, May 2025.
+**Year and version.** OECD Digital Economy Papers, No. 372, 28 February 2025.
 
-**Official URL.** <https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/05/enhancing-the-resilience-of-communication-networks_a47d78a1/d6920477-en.pdf>
+**Official URL.** <https://doi.org/10.1787/d1cb2210-en>
 
-**Accessed.** 2026-12-07.
+**Accessed.** 2026-12-14.
 
-**File.** `d6920477-en.pdf`, 3,873,082 bytes, 36 pages, SHA-256 `49d4d31cc295bd77b702301fd4bf8543a5dfc3aa36bf1300f4fab2eca399d912`. Downloaded directly from the OECD website (`oecd.org/content/dam/`) without form or login; the hash and page count were computed locally. The file starts with `%PDF-`, confirming a valid PDF.
+**File.** 4,494,357 bytes, 57 pages, SHA-256 `97382ec57f0a610ba20d05ac9ea25ceffd28f5bb5c2d056fd7e978e481209338`. The DOI page answers HTTP 403 to a scripted client; the file held in the repository is Paper No. 372, the paper the DOI names.
 
-**Rights.** `© OECD 2025. All rights reserved.` This card records metadata and the link; it does not reproduce the data.
+**Rights.** The file prints `© OECD 2025`. This card records metadata and the link; it does not reproduce the paper.
 
 **What it contains that the corpus needs**
 
-- Analysis of technical aspects of network resilience, existing resilience metrics, and a framework for categorising policies adopted by OECD Member countries to strengthen network resilience.
-- Key strategies for enhancing resilience include redundancy, diversity, and the adoption of innovative technologies such as cloud integration, AI, and software-defined networking.
-- Organisational measures such as crisis simulations and business continuity management.
-- Overview of current policies in OECD Member countries, focusing on infrastructure enhancement, disaster preparedness, transparency, technological innovation, and emergency communications.
-- Insights for shaping robust policies to strengthen network resilience, including the harmonisation of resilience metrics and the promotion of collaboration and information sharing among operators, emergency services, and other stakeholders.
-- Continued investment in infrastructure and the promotion of resilient communication networks.
+- p. 17, on the global footprint: `the production and use of end-user devices has been assessed in a global context to represent about 57% of the annual carbon footprint of the ICT sector compared to 26% for networks and 16% data centres`.
+- p. 17, on France: `end-user devices constituted about 79% of the carbon footprint of ICTs compared to 16% for data centres and 5% for networks`.
+- The rest of the paper: the environmental footprint of communication networks and the policies that address it.
+
+**Recorded correction.** Until 2026-12-14 this card described a different publication: OECD Digital Economy Paper No. 374, *Enhancing the resilience of communication networks*, May 2025, 36 pages and 3,873,082 bytes. The file the corpus cites under the key `OECD-NETWORKS` is Paper No. 372 above, and the key is unchanged.
 
 **Links**
 
-- PDF (direct download): <https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/05/enhancing-the-resilience-of-communication-networks_a47d78a1/d6920477-en.pdf>
-- OECD Digital Economy Papers page: <https://www.oecd.org/en/publications/2025/05/enhancing-the-resilience-of-communication-networks_a47d78a1.html>
+- DOI: <https://doi.org/10.1787/d1cb2210-en>
 - Corpus bibliography entry: `OECD-NETWORKS`.
