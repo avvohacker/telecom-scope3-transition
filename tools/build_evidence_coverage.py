@@ -30,6 +30,7 @@ import argparse
 import collections
 import datetime
 import glob
+import json
 import os
 import re
 import sys
@@ -42,6 +43,7 @@ import lint_citations as lc
 
 PROJECT_ROOT = bv.PROJECT_ROOT
 PAGE_FILE = os.path.join(PROJECT_ROOT, "docs", "reports", "evidence-coverage.md")
+RECORD_FILE = os.path.join(PROJECT_ROOT, "docs", "reports", "evidence-reconciliation.json")
 CHAPTER_RE = re.compile(r"corpus/\d\d-")
 CLASSES = ("checked", "unopened", "no-document", "unresolvable")
 LABELS = {
@@ -201,9 +203,129 @@ def totals_of(rows, attribute="class"):
     return collections.Counter(row[attribute] for row in rows)
 
 
-def render(rows, today=None):
-    """Render the page from the citation rows."""
+def load_record(path=RECORD_FILE):
+    """Read the owner's decisions on the uncovered keys, or an empty record."""
+    try:
+        with open(path, "r", encoding="utf-8") as handle:
+            data = json.load(handle)
+    except (OSError, ValueError):
+        return {"decisions": [], "to_correct": []}
+    if not isinstance(data, dict):
+        return {"decisions": [], "to_correct": []}
+    data.setdefault("decisions", [])
+    data.setdefault("to_correct", [])
+    return data
+
+
+def record_problems(rows, record, index=None):
+    """Return one message per decision that does not match the citations or the cards.
+
+    The record decides a name, not a claim, so the three ways it can go wrong
+    are checked here: a key it decides is not uncovered, a same-document
+    decision names a card that does not declare the key, and a to-correct entry
+    names a citation that is not at that chapter line. A different-document key
+    must have one to-correct entry for every uncovered citation, because no
+    rename can close it.
+    """
+    index = card_index(bv.gather_card_data()) if index is None else index
+    uncovered = collections.Counter(row["key"] for row in rows if row["class"] != "checked")
+    decisions = [item for item in record.get("decisions", [])
+                 if isinstance(item, dict) and item.get("key")]
+    problems = []
+    seen = set()
+    for decision in decisions:
+        key = decision["key"]
+        if key in seen:
+            problems.append("%s: two decisions" % key)
+        seen.add(key)
+        if key not in uncovered:
+            problems.append("%s: the record decides a key the page counts as checked; the record is stale" % key)
+        if decision.get("decision") not in ("same-document", "different-document"):
+            problems.append("%s: the decision must be same-document or different-document" % key)
+            continue
+        declared = index.get(key.upper(), [])
+        if decision.get("decision") == "same-document":
+            if not declared:
+                problems.append("%s: recorded as the same document, but no card declares the key" % key)
+            elif decision.get("card") not in {card["file"] for card in declared}:
+                problems.append("%s: recorded against the card %s, which does not declare the key"
+                                % (key, decision.get("card")))
+        elif declared:
+            problems.append("%s: recorded as another document, but a card declares the key" % key)
+    for key in uncovered:
+        if key not in seen:
+            problems.append("%s: uncovered, but the record has no decision" % key)
+
+    citations = {(row["chapter"], row["line"], row["key"], row["reference"]): row for row in rows}
+    to_correct = [item for item in record.get("to_correct", []) if isinstance(item, dict) and item.get("key")]
+    for entry in to_correct:
+        key = entry["key"]
+        found = citations.get((entry.get("chapter"), entry.get("line"), key, entry.get("reference")))
+        where = "%s:%s" % (entry.get("chapter"), entry.get("line"))
+        if found is None:
+            problems.append("%s: no citation at %s with the reference %r"
+                            % (key, where, entry.get("reference")))
+        elif found["class"] == "checked":
+            problems.append("%s: the citation at %s is checked; the record is stale" % (key, where))
+        decided = next((item for item in decisions if item["key"] == key), None)
+        if decided and decided.get("decision") == "same-document":
+            problems.append("%s: the card holds this document, so a citation cannot be in to_correct" % key)
+    listed = collections.Counter(entry["key"] for entry in to_correct)
+    for key, number in uncovered.items():
+        decided = next((item for item in decisions if item["key"] == key), None)
+        if decided and decided.get("decision") == "different-document" and listed[key] != number:
+            problems.append("%s: %d citations are uncovered, the to-correct list has %d"
+                            % (key, number, listed[key]))
+    return problems
+
+
+def render_reconciliation(record):
+    """Render the decisions on the uncovered keys and the to-correct list."""
+    decisions = [item for item in record.get("decisions", [])
+                 if isinstance(item, dict) and item.get("key")]
+    to_correct = [item for item in record.get("to_correct", [])
+                  if isinstance(item, dict) and item.get("key")]
+    lines = ["## Reconciliation of the uncovered keys (" + str(len(decisions)) + ")\n\n"]
+    lines.append(
+        "Each uncovered key was read against the card that holds the document: title, "
+        "publisher, year and pages on the card against what the citation says. The "
+        "decision is written in `docs/reports/evidence-reconciliation.json`. A rename "
+        "changes no sentence: where the card already declares the key, nothing moves, "
+        "and where the card holds another document, the card is left alone.\n\n"
+    )
+    for decision in decisions:
+        same = decision.get("decision") == "same-document"
+        number = decision.get("citations", 0)
+        lines.append("### `" + decision["key"] + "` — " + str(number)
+                     + (" citation" if number == 1 else " citations") + "\n\n")
+        lines.append("- **Cited:** " + str(decision.get("cited", "")) + "\n")
+        lines.append("- **Card:** `" + str(decision.get("card", "")) + "` (key `"
+                     + str(decision.get("card_key", "")) + "`): "
+                     + str(decision.get("card_document", "")) + "\n")
+        lines.append("- **Decision:** " + ("same document" if same else "different document")
+                     + ". " + str(decision.get("reason", "")) + "\n")
+        lines.append("- **Action:** " + str(decision.get("action", "")) + "\n\n")
+    if to_correct:
+        lines.append("## To correct (" + str(len(to_correct)) + ")\n\n")
+        lines.append("| # | Chapter | Line | Key | Reference | Proposed key | Next step |\n")
+        lines.append("|---:|---|---:|---|---|---|---|\n")
+        for number, entry in enumerate(to_correct, 1):
+            proposed = entry.get("proposed_key") or "none"
+            lines.append("| " + str(number)
+                         + " | `" + str(entry.get("chapter", "")) + "`"
+                         + " | " + str(entry.get("line", ""))
+                         + " | `" + entry["key"] + "`"
+                         + " | `" + str(entry.get("reference", "")) + "`"
+                         + " | " + proposed
+                         + " | " + str(entry.get("next_step", "")) + " |\n")
+        lines.append("\n")
+    return "".join(lines)
+
+
+def render(rows, record=None, today=None):
+    """Render the page from the citation rows and the reconciliation record."""
     today = today or datetime.date.today().isoformat()
+    record = load_record() if record is None else record
     totals = totals_of(rows)
     per_chapter = collections.OrderedDict()
     for row in rows:
@@ -218,9 +340,10 @@ def render(rows, today=None):
         "Every citation in the 25 numbered chapters is joined to the card that ",
         "declares its key, and the card is joined to the record of its reading.\n\n",
         "*Generated by `tools/build_evidence_coverage.py` on " + today
-        + " from the corpus, the source cards, the card-check queue and the "
-        "register of value and OCR reads. Do not edit this page by hand: the "
-        "tool writes it from the data and `--check` fails on a difference.*\n\n",
+        + " from the corpus, the source cards, the card-check queue, the "
+        "register of value and OCR reads and the reconciliation record of the "
+        "uncovered keys. Do not edit this page by hand: the tool writes it from "
+        "the data and `--check` fails on a difference.*\n\n",
         TOTALS_HEADING + "\n\n",
         "| Class | Citations |\n|---|---:|\n",
     ]
@@ -266,8 +389,10 @@ def render(rows, today=None):
             + " | " + row["why"] + " |\n"
         )
 
+    lines.append("\n" + render_reconciliation(record))
+
     lines.append(
-        "\n## How the count is made\n\n"
+        "## How the count is made\n\n"
         "- A citation is a bracket in a chapter's prose that names a key, "
         "`[KEY, locator]`. The `key_sources` lists in front matter name sources "
         "but do not quote a sentence, so they are not counted. Front matter and "
@@ -290,7 +415,9 @@ def render(rows, today=None):
         "- The line number is the line of the chapter file, at the bracket.\n"
         "- `tests/test_evidence_coverage.py` fails when a total at the top "
         "differs from the sum of the chapter rows, and when this page differs "
-        "from what the tool writes.\n"
+        "from what the tool writes. The same check fails when the reconciliation "
+        "record misses an uncovered key, names a card that does not declare the "
+        "key, or lists a citation that is not at that chapter line.\n"
     )
     return "".join(lines)
 
@@ -400,7 +527,9 @@ def main():
                         help="Exit 1 if the page differs from the data")
     args = parser.parse_args()
 
-    markdown = render(citation_rows())
+    rows = citation_rows()
+    record = load_record()
+    markdown = render(rows, record)
 
     if args.check:
         try:
@@ -413,7 +542,7 @@ def main():
         if mask(disk) != mask(markdown):
             print("evidence-coverage.md is out of date: run python3 tools/build_evidence_coverage.py")
             return 1
-        problems = sum_problems(disk)
+        problems = sum_problems(disk) + record_problems(rows, record)
         if problems:
             for problem in problems:
                 print(problem)

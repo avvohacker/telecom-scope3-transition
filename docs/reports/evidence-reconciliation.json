@@ -1,0 +1,130 @@
+{
+  "note": "One decision per key that docs/reports/evidence-coverage.md lists as uncovered, taken on 2026-12-14 by opening the card that holds the document and comparing its title, publisher, year and pages with the citation. This is a reconciliation of names only: no chapter sentence or source card text is changed. A key whose card already declares it needs no rename, and stays uncovered because no file is held; a key that names another document than the card's is listed under to_correct, because the card must not be touched.",
+  "checked_on": "2026-12-14",
+  "decisions": [
+    {
+      "key": "GHGP-S3-ISO-2026",
+      "citations": 7,
+      "card": "ghgp/ghgp-iso-2026.md",
+      "card_key": "GHGP-ISO-2026",
+      "cited": "GHG Protocol, Scope 3 Technical Working Group Meeting, Full TWG Phase 3, Meeting 2: presentation, 8 October 2026, 820.33 KB, cover marked working draft, do not cite (corpus/reference/bibliography.md, line 73); the chapter cites pages 1, 2, 11, 16 and 17 and clause 6.4.4",
+      "card_document": "GHG Protocol Announces Key Standard Development Updates, WRI and WBCSD, 2026, 29 July 2026, 30 pages, 678,721 bytes, file Consolidated-StandardDevelopmentPlan(SDP)-2026.07.29.pdf, SHA-256 46c27c7dab0980c831de7f7175034d975278e1081b0ea4519362ffb2f31d5184",
+      "decision": "different-document",
+      "reason": "The titles, the dates (29 July 2026 against 8 October 2026), the byte counts (678,721 against 820.33 KB) and the files differ. The card's 30 pages carry no clause 6.4.4, no draft marking and no do-not-cite line, and its pages 11, 16 and 17 are Standard Development Plan text.",
+      "action": "card untouched; the 7 citations are in the to-correct list"
+    },
+    {
+      "key": "IEA",
+      "citations": 2,
+      "card": "iea/iea-2025.md",
+      "card_key": "IEA",
+      "cited": "International Energy Agency (IEA), Emissions Factors 2025 database and country-level electricity data, 2025 (corpus/reference/bibliography.md, line 602); the chapter cites the country electricity factors and the current set to use for the reporting year",
+      "card_document": "International Energy Agency (IEA). Emissions Factors 2025 database and country-level electricity data, 2025, no file: metadata-only, the product page answers HTTP 403 to a scripted client and needs an IEA account",
+      "decision": "same-document",
+      "reason": "Title, publisher and year are the same; the card declares the key IEA already.",
+      "action": "no change; the 2 citations stay uncovered because no file is held"
+    },
+    {
+      "key": "ERICSSON-RAN",
+      "citations": 2,
+      "card": "ericsson/ericsson-ran.md",
+      "card_key": "ERICSSON-RAN",
+      "cited": "Ericsson, Breaking the Energy Curve in RAN, Ericsson Technology Review, June 2026 (corpus/reference/bibliography.md, line 572); the chapter cites the RAN share of network energy and the radio share of RAN energy",
+      "card_document": "Ericsson. Breaking the Energy Curve in RAN, Ericsson Technology Review, June 2026, 8 pages, 268,831 bytes, SHA-256 151e0d77d985c1b846e503444559437e7b9c9386f54592b78d9e52d0520922d9, file not held",
+      "decision": "same-document",
+      "reason": "The title is the same and the card declares the key ERICSSON-RAN already.",
+      "action": "no change; the 2 citations stay uncovered because the site answered 403 to a browser session on 14 December 2026"
+    },
+    {
+      "key": "JRC-2020",
+      "citations": 1,
+      "card": "jrc/jrc-2020.md",
+      "card_key": "JRC-2020",
+      "cited": "Joint Research Centre (JRC), European Commission, Guidance for the Assessment of Material Efficiency: Application to Smartphones, JRC116106, 2020 (corpus/reference/bibliography.md, line 611); the chapter cites section 5.4.1.1 and Table 30 for the 77.2 kgCO2e baseline and the stage shares",
+      "card_document": "Guidance for the Assessment of Material Efficiency: Application to Smartphones, JRC of the European Commission, 2020, 197 pages, 4,335,155 bytes, SHA-256 d1c26c6d5d2862a123e3a65f1c9f578a9c7d408472d6c8bde035a1fea4966f56, file not held",
+      "decision": "same-document",
+      "reason": "Title, publisher and year are the same and the card declares the key JRC-2020 already.",
+      "action": "no change; the citation stays uncovered because no file with the card's SHA-256 is held: the edition the publisher serves today has 183 pages, and that edition question is the owner's"
+    },
+    {
+      "key": "GSMAI-EE",
+      "citations": 1,
+      "card": "gsma/gsmai-going-green-2e-2023.md",
+      "card_key": "GSMAI-EE",
+      "cited": "GSMA Intelligence, Going green: benchmarking the energy efficiency of mobile networks, second edition, February 2023 (corpus/reference/bibliography.md, line 467, which places the 87% RAN share and the 0.13 kWh per GB figure on p. 11)",
+      "card_document": "Going green: benchmarking the energy efficiency of mobile networks (second edition), GSMA Intelligence, 2023, 25 pages, no file: metadata-only, the report needs a GSMA Intelligence account",
+      "decision": "same-document",
+      "reason": "Title, publisher, year and edition are the same and the card declares the key GSMAI-EE already; the cited p. 11 sits inside the card's 25 pages.",
+      "action": "no change; the citation stays uncovered because the report needs an account"
+    },
+    {
+      "key": "ISO-IEC-30134-2",
+      "citations": 3,
+      "card": "iso/iso-30134-2.md",
+      "card_key": "ISO-IEC-30134-2",
+      "cited": "International Organization for Standardization and International Electrotechnical Commission, ISO/IEC 30134-2:2026 Information technology - Data centres - Key performance indicators - Part 2: Power usage effectiveness (PUE), 2026 (corpus/reference/bibliography.md, line 110); the chapter cites section 3.1.2 for the PUE definition",
+      "card_document": "ISO/IEC 30134-2:2026, edition 2, 2026-01, ISO and IEC, 2026, no file: the standard is sold at CHF 159, pages 0 and bytes 0 in the card",
+      "decision": "same-document",
+      "reason": "The title, the part, the publisher and the year are the same and the card declares the key ISO-IEC-30134-2 already.",
+      "action": "no change; the 3 citations stay uncovered because the standard is sold and no copy is public"
+    }
+  ],
+  "to_correct": [
+    {
+      "chapter": "corpus/01-scopes-boundaries-consolidation.md",
+      "line": 101,
+      "key": "GHGP-S3-ISO-2026",
+      "reference": "[GHGP-S3-ISO-2026, p. 1]",
+      "proposed_key": null,
+      "next_step": "add a source card for the 8 October 2026 Scope 3 TWG presentation, or remove the citation: the key names the document and no rename helps"
+    },
+    {
+      "chapter": "corpus/01-scopes-boundaries-consolidation.md",
+      "line": 101,
+      "key": "GHGP-S3-ISO-2026",
+      "reference": "[GHGP-S3-ISO-2026, p. 1; p. 2]",
+      "proposed_key": null,
+      "next_step": "add a source card for the 8 October 2026 Scope 3 TWG presentation, or remove the citation: the key names the document and no rename helps"
+    },
+    {
+      "chapter": "corpus/01-scopes-boundaries-consolidation.md",
+      "line": 101,
+      "key": "GHGP-S3-ISO-2026",
+      "reference": "[GHGP-S3-ISO-2026, p. 11]",
+      "proposed_key": null,
+      "next_step": "add a source card for the 8 October 2026 Scope 3 TWG presentation, or remove the citation: the key names the document and no rename helps"
+    },
+    {
+      "chapter": "corpus/01-scopes-boundaries-consolidation.md",
+      "line": 101,
+      "key": "GHGP-S3-ISO-2026",
+      "reference": "[GHGP-S3-ISO-2026, p. 16]",
+      "proposed_key": null,
+      "next_step": "add a source card for the 8 October 2026 Scope 3 TWG presentation, or remove the citation: the key names the document and no rename helps"
+    },
+    {
+      "chapter": "corpus/01-scopes-boundaries-consolidation.md",
+      "line": 101,
+      "key": "GHGP-S3-ISO-2026",
+      "reference": "[GHGP-S3-ISO-2026, §6.4.4, p. 16]",
+      "proposed_key": null,
+      "next_step": "add a source card for the 8 October 2026 Scope 3 TWG presentation, or remove the citation: the key names the document and no rename helps"
+    },
+    {
+      "chapter": "corpus/01-scopes-boundaries-consolidation.md",
+      "line": 101,
+      "key": "GHGP-S3-ISO-2026",
+      "reference": "[GHGP-S3-ISO-2026, §6.4.4, p. 16; p. 17]",
+      "proposed_key": null,
+      "next_step": "add a source card for the 8 October 2026 Scope 3 TWG presentation, or remove the citation: the key names the document and no rename helps"
+    },
+    {
+      "chapter": "corpus/01-scopes-boundaries-consolidation.md",
+      "line": 101,
+      "key": "GHGP-S3-ISO-2026",
+      "reference": "[GHGP-S3-ISO-2026, p. 17]",
+      "proposed_key": null,
+      "next_step": "add a source card for the 8 October 2026 Scope 3 TWG presentation, or remove the citation: the key names the document and no rename helps"
+    }
+  ]
+}

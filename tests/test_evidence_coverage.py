@@ -84,6 +84,13 @@ class EvidenceCoveragePageTest(unittest.TestCase):
         self.assertTrue(any(chapter in problem or "chapter rows" in problem for problem in problems),
                         problems)
 
+    def test_the_reconciliation_record_decides_exactly_the_uncovered_keys(self):
+        decided = {item["key"] for item in coverage.load_record()["decisions"]}
+        uncovered = {row["key"] for row in coverage.parse_uncovered(self.text)}
+        self.assertEqual(decided, uncovered,
+                         "the record must decide exactly the uncovered keys: "
+                         "decided %s, uncovered %s" % (sorted(decided), sorted(uncovered)))
+
     def test_the_uncovered_list_names_every_uncovered_citation(self):
         totals = coverage.parse_totals(self.text)
         uncovered = coverage.parse_uncovered(self.text)
@@ -99,6 +106,73 @@ class EvidenceCoveragePageTest(unittest.TestCase):
             with self.subTest(chapter=row["chapter"], line=row["line"]):
                 self.assertTrue(row["key"], "an uncovered citation needs a key")
                 self.assertTrue(row["why"], "an uncovered citation needs a reason")
+
+
+def citation_row(chapter, line, key, reference, cls="unresolvable"):
+    return {"chapter": chapter, "line": line, "key": key,
+            "reference": reference, "class": cls}
+
+
+def decision(key, kind, card_file="alpha.md", citations=1):
+    return {"key": key, "card": card_file, "decision": kind, "citations": citations}
+
+
+class RecordTest(unittest.TestCase):
+    """The reconciliation record must name the cards and the citations that exist."""
+
+    def setUp(self):
+        self.index = coverage.card_index([card("alpha")])
+
+    def test_a_missing_decision_is_reported(self):
+        rows = [citation_row("corpus/01-x.md", 7, "ALPHA", "[ALPHA, p. 1]")]
+        problems = coverage.record_problems(rows, {"decisions": [], "to_correct": []}, self.index)
+        self.assertTrue(any("no decision" in problem for problem in problems), problems)
+
+    def test_a_same_document_decision_must_name_the_card_that_declares_the_key(self):
+        rows = [citation_row("corpus/01-x.md", 7, "ALPHA", "[ALPHA, p. 1]")]
+        good = coverage.record_problems(
+            rows, {"decisions": [decision("ALPHA", "same-document")], "to_correct": []}, self.index)
+        self.assertEqual(good, [])
+        wrong = coverage.record_problems(
+            rows, {"decisions": [decision("ALPHA", "same-document", "other.md")], "to_correct": []},
+            self.index)
+        self.assertTrue(any("does not declare the key" in problem for problem in wrong), wrong)
+
+    def test_a_different_document_decision_needs_one_row_per_citation(self):
+        rows = [citation_row("corpus/01-x.md", 7, "ALPHA", "[ALPHA, p. 1]"),
+                citation_row("corpus/01-x.md", 7, "ALPHA", "[ALPHA, p. 2]")]
+        partial = coverage.record_problems(
+            rows,
+            {"decisions": [decision("ALPHA", "different-document", citations=2)],
+             "to_correct": [{"chapter": "corpus/01-x.md", "line": 7, "key": "ALPHA",
+                             "reference": "[ALPHA, p. 1]"}]},
+            {})
+        self.assertTrue(any("the to-correct list has 1" in problem for problem in partial), partial)
+        complete = coverage.record_problems(
+            rows,
+            {"decisions": [decision("ALPHA", "different-document", citations=2)],
+             "to_correct": [{"chapter": "corpus/01-x.md", "line": 7, "key": "ALPHA",
+                             "reference": "[ALPHA, p. 1]"},
+                            {"chapter": "corpus/01-x.md", "line": 7, "key": "ALPHA",
+                             "reference": "[ALPHA, p. 2]"}]},
+            {})
+        self.assertEqual(complete, [])
+
+    def test_a_to_correct_entry_must_name_a_real_citation(self):
+        rows = [citation_row("corpus/01-x.md", 7, "ALPHA", "[ALPHA, p. 1]")]
+        problems = coverage.record_problems(
+            rows,
+            {"decisions": [decision("ALPHA", "different-document")],
+             "to_correct": [{"chapter": "corpus/01-x.md", "line": 9, "key": "ALPHA",
+                             "reference": "[ALPHA, p. 1]"}]},
+            {})
+        self.assertTrue(any("no citation at corpus/01-x.md:9" in problem for problem in problems), problems)
+
+    def test_a_decision_for_a_checked_key_is_stale(self):
+        rows = [citation_row("corpus/01-x.md", 7, "ALPHA", "[ALPHA, p. 1]", cls="checked")]
+        problems = coverage.record_problems(
+            rows, {"decisions": [decision("ALPHA", "same-document")], "to_correct": []}, self.index)
+        self.assertTrue(any("stale" in problem for problem in problems), problems)
 
 
 class ClassificationTest(unittest.TestCase):
