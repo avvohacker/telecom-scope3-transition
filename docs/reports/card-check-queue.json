@@ -724,10 +724,10 @@
     {
       "key": "esrs-2023-2772",
       "state": "checked",
-      "verdict": "contradicted",
-      "page": "p. 80, p. 72",
+      "verdict": "corrected",
+      "page": "p. 80",
       "checked_on": "2026-12-14",
-      "reason": "The card declares 6,104,209 bytes and 284 pages, and the text comes from the PDF of that size, read as extracted text, not as the page image. PDF p. 80 prints 'Disclosure Requirement E1-6 – Gross Scopes 1, 2, 3 and Total GHG emissions' and paragraph 44 'The undertaking shall disclose in metric tonnes of CO2eq its ... (d) total GHG emissions', the datapoint the corpus cites, and p. 284 is the last page. The card also says the E1-6 disclosure requirement starts on page 72: p. 72 prints the list of ESRS E1 disclosure requirements, and the requirement itself starts on p. 80, so that sentence is 8 pages out."
+      "reason": "The card declares 6,104,209 bytes and 284 pages, and the text comes from the PDF of that size, read as extracted text, not as the page image. PDF p. 80 prints 'Disclosure Requirement E1-6 – Gross Scopes 1, 2, 3 and Total GHG emissions' and paragraph 44 'The undertaking shall disclose in metric tonnes of CO2eq its ... (d) total GHG emissions', the datapoint the corpus cites, and p. 284 is the last page. The card also said the E1-6 disclosure requirement starts on page 72: p. 72 prints the list of ESRS E1 disclosure requirements, and the requirement itself starts on p. 80, so that sentence is 8 pages out. The card now reads p. 80."
     },
     {
       "key": "esrs-vc-2026-1560",
@@ -740,18 +740,18 @@
     {
       "key": "tmobile-crr-2025",
       "state": "checked",
-      "verdict": "contradicted",
+      "verdict": "corrected",
       "page": "p. 40",
       "checked_on": "2026-12-14",
-      "reason": "The card declares 7,082,955 bytes and 48 pages, and the text comes from the PDF of that size, read as extracted text, not as the page image. Printed p. 40, which is PDF p. 40, prints 'Near-term target: Reduce absolute Scope 1, 2, and 3 GHG emissions by 55% by 2030' and 'Long-term target: Reduce absolute Scope 1, 2, and 3 GHG emissions by 90% by 2040', under a chart labelled '2020 Base year' and 'Net-zero' at 2040, the claims the corpus cites. The page is 40, not the 41 the card and the corpus say: PDF p. 41 prints 'Enhancing climate resilience'."
+      "reason": "The card declares 7,082,955 bytes and 48 pages, and the text comes from the PDF of that size, read as extracted text, not as the page image. Printed p. 40, which is PDF p. 40, prints 'Near-term target: Reduce absolute Scope 1, 2, and 3 GHG emissions by 55% by 2030' and 'Long-term target: Reduce absolute Scope 1, 2, and 3 GHG emissions by 90% by 2040', under a chart labelled '2020 Base year' and 'Net-zero' at 2040, the claims the corpus cites. The page is 40, not the 41 the card and the corpus said: PDF p. 41 prints 'Enhancing climate resilience'. The card and the corpus citation now read p. 40."
     },
     {
       "key": "unctad-der-2024",
       "state": "checked",
-      "verdict": "contradicted",
+      "verdict": "corrected",
       "page": "p. 72, p. 197",
       "checked_on": "2026-12-14",
-      "reason": "The card declares 12,405,084 bytes, and the text comes from the PDF of that size, read as extracted text, not as the page image. PDF p. 102, which prints page number 72, prints 'Around 80 per cent of the life cycle energy and GHG impact of a smartphone comes from the manufacturing stage' and 'the ICT sector used about 4 per cent of global electricity in the use stage and accounted for about 1.4 per cent of global GHG emissions in 2020', the claims the corpus cites at ch. III, p. 72. The file has 288 pages, not the 197 the card records: PDF p. 197 prints page 167 in chapter V, not the last page, and the PDF with the card's SHA-256 has 288 pages, so the card miscounts the pages and the document is the one the card describes."
+      "reason": "The card declares 12,405,084 bytes, and the text comes from the PDF of that size, read as extracted text, not as the page image. PDF p. 102, which prints page number 72, prints 'Around 80 per cent of the life cycle energy and GHG impact of a smartphone comes from the manufacturing stage' and 'the ICT sector used about 4 per cent of global electricity in the use stage and accounted for about 1.4 per cent of global GHG emissions in 2020', the claims the corpus cites at ch. III, p. 72. The file has 288 pages, not the 197 the card recorded: PDF p. 197 prints page 167 in chapter V, not the last page, and the PDF with the card's SHA-256 has 288 pages, so the card miscounts the pages and the document is the one the card describes. The card now records 288 pages."
     },
     {
       "key": "ericsson-ran",

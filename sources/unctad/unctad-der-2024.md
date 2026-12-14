@@ -9,7 +9,7 @@ accessed: 2026-12-07
 status: downloaded
 sha256: 122eba07e8727dc1f973a71a6601a08acd51936f271aeb055bac5f44b42f9fe4
 bytes: 12405084
-pages: 197
+pages: 288
 corpus_keys: [UNCTAD-DER-2024]
 licence: "© United Nations Conference on Trade and Development, 2024. All rights reserved."
 ---

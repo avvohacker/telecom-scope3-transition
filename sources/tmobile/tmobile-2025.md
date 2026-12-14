@@ -40,7 +40,7 @@ corpus_keys: [TMOBILE-2025]
 
 - Environmental data table on p. 3 of 5, with Scope 1, Scope 2 (location-based and market-based) and Scope 3 emissions for 2023, 2024 and 2025.
 - Recast notes and renewable-procurement notes on the same page, explaining restatements and the treatment of renewable energy purchases.
-- The 2025 Corporate Responsibility Report (referenced separately as `TMOBILE-CRR-2025`) contains the climate and net-zero section on p. 41: a near-term target to reduce absolute Scope 1, 2 and 3 emissions by 55% by 2030 and net-zero by 2040, from a 2020 base year.
+- The 2025 Corporate Responsibility Report (referenced separately as `TMOBILE-CRR-2025`) contains the climate and net-zero section on p. 40: a near-term target to reduce absolute Scope 1, 2 and 3 emissions by 55% by 2030 and net-zero by 2040, from a 2020 base year.
 
 ## Links
 

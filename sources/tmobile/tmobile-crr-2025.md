@@ -22,7 +22,7 @@ corpus_keys: [TMOBILE-CRR-2025]
 
 **Publisher.** T-Mobile US, Inc.
 
-**Year and version.** 2025 Corporate Responsibility Report, accessed 2026-12-05. Climate and net-zero section, p. 41: near-term target to reduce absolute Scope 1, 2 and 3 emissions by 55% by 2030 and net-zero by 2040, from a 2020 base year.
+**Year and version.** 2025 Corporate Responsibility Report, accessed 2026-12-05. Climate and net-zero section, p. 40: near-term target to reduce absolute Scope 1, 2 and 3 emissions by 55% by 2030 and net-zero by 2040, from a 2020 base year.
 
 **Official URL.** <https://www.t-mobile.com/content/dam/digx/tmobile/us/en/pdf/T-Mobile_2025_Corporate_Responsibility_Report.pdf>
 
@@ -30,13 +30,13 @@ corpus_keys: [TMOBILE-CRR-2025]
 
 **File.** `T-Mobile_2025_Corporate_Responsibility_Report.pdf`, 7,082,955 bytes, 48 pages, SHA-256 `0e4b2553171449078831c47c2f13a55f34843ea80200ba8a9f4da1904f194fb1`. Served from `t-mobile.com`, which answers scripted requests with HTTP 403 (Akamai CDN); retrieved through a browser session on 2026-12-09 and hashed there.
 
-**What the hash covers.** The recorded hash, byte count and page count prove that the address serves this file, and that the file is long enough to hold p. 41. They do not prove the figures. The target text in this card comes from the publisher's PDF read in a browser session on 2026-12-05.
+**What the hash covers.** The recorded hash, byte count and page count prove that the address serves this file, and that the file is long enough to hold p. 40. They do not prove the figures. The target text in this card comes from the publisher's PDF read in a browser session on 2026-12-05.
 
 **Rights.** © T-Mobile US, Inc., 2026. All rights reserved. This card records metadata and the link; it does not reproduce the report.
 
 ## What it contains that the corpus needs
 
-- Climate and net-zero section, p. 41: near-term target to reduce absolute Scope 1, 2 and 3 emissions by 55% by 2030 and net-zero by 2040, from a 2020 base year.
+- Climate and net-zero section, p. 40: near-term target to reduce absolute Scope 1, 2 and 3 emissions by 55% by 2030 and net-zero by 2040, from a 2020 base year.
 - Perimeter and method details as stated in the report.
 
 ## Links
