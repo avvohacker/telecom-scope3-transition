@@ -1,0 +1,441 @@
+# How to verify this corpus on your own
+
+This guide is for a reader who has cloned the repository and wants to check
+the claims in it without our help. It lists every control in the suite, the
+exact command to run it, what it proves, what it does not prove, and the
+output you should see. It ends with two lists: what you can reproduce with
+nothing but the repository, and what you cannot, because it needs a document
+we do not hold, a paid access, or a measurement on hardware.
+
+The guide is kept honest by a control of its own, `tools/check_verification_guide.py`,
+which fails when this page names a tool that no longer exists in `tools/`. If a
+command here stops working, that control fails and the page must be updated.
+
+## How the suite runs
+
+One script runs everything locally:
+
+```
+bash check_all.sh
+```
+
+It runs, in order:
+
+1. `python3 tools/check_coverage.py --check`
+2. `python3 tools/check_coverage_proof.py --check`
+3. `python3 tools/check_claim_queue_proof.py --check`
+4. `python3 -m unittest discover -s tests -p 'test_*.py'`
+5. `node --test "tests/**/*.js"`
+
+Exit status 0 means all five passed. The Python suite is 398 tests and the Node
+suite is 3 tests at the time of writing; both finish in seconds and need no
+network.
+
+## The controls, one by one
+
+### Citation resolution
+
+Command:
+
+```
+python3 tools/lint_citations.py
+```
+
+What it proves: every bracketed citation in the corpus, the site pages, the
+single-file corpus and the JSON exports names a key that exists in
+`corpus/reference/bibliography.md`, and every key in that bibliography is
+cited at least once. A citation that resolves to nothing is an assertion with
+no evidence, and an uncited key is either a leftover or a missing sentence.
+
+What it does not prove: that the cited document says what the sentence claims.
+It only checks that the key exists and is used.
+
+Expected output: `OK: every citation resolves and all 2 bibliography keys are cited`
+(exit 0). The exact key count changes as the bibliography grows.
+
+Weakness: the check reads text and parses keys. It cannot tell whether the
+locator inside the bracket (for example `p. 14`) is the page the sentence
+actually means, only that the key exists.
+
+### Document key sources
+
+Command:
+
+```
+python3 tools/lint_key_sources.py --check
+```
+
+What it proves: for every document that carries a `key_sources` list in its
+front matter, (1) every key exists in the bibliography and resolves to a card
+in the source register, (2) every key cited in the body text of that document
+appears in its own list, so no source the text uses is missing. Rule 3, a key
+in the list that the text never cites, is reported but does not fail unless you
+add `--fail-on-unused`.
+
+What it does not prove: that the key sources are the right ones, or that the
+document uses them correctly. It checks consistency between the list and the
+text, not the substance of the sources.
+
+Expected output: no violation lines and exit 0.
+
+### Corpus build and counts
+
+Command:
+
+```
+python3 tools/build_corpus.py --check
+```
+
+What it proves: the corpus parses as valid Markdown with front matter, the
+published counts in `README.md`, `docs/index.html`, `docs/corpus.html`,
+`index.md`, `corpus/reference/bibliography.md` and
+`corpus/reference/verification.md` agree with the generated corpus, and
+`dist/corpus.jsonl`, `dist/manifest.json` and `dist/bibliography.json` match
+what a fresh build would write. It also fails when a bibliography entry is
+never cited.
+
+What it does not prove: that the prose is correct, or that the numbers in the
+text are true. It checks structure and internal consistency of counts, not
+substance.
+
+Expected output: exit 0 with no diff.
+
+Weakness: the build must have been run at least once so that `dist/` exists;
+on a fresh clone, run `python3 tools/build_corpus.py` first to generate it.
+The `generated_at` field of the manifest is not compared, so a stale timestamp
+alone does not fail.
+
+### Citation coverage
+
+Command:
+
+```
+python3 tools/check_coverage.py --check
+```
+
+What it proves: every citation in the corpus is either checked (it rests on a
+document someone read) or listed in the "Uncovered citations" table of
+`docs/reports/evidence-coverage.md`, so its status is recorded. A new citation
+cannot enter the corpus without an accounting row.
+
+What it does not prove: that a checked citation is correct, or that an
+uncovered one is wrong. It only proves that nothing is unaccounted for.
+
+Expected output: `OK: every citation is covered by a row in the coverage register (344 citations)`
+(exit 0). The count is the number of citations in the corpus at the time of
+writing.
+
+### Coverage proof
+
+Command:
+
+```
+python3 tools/check_coverage_proof.py --check
+```
+
+What it proves: every row of the "Uncovered citations" table that declares an
+outcome carries the proof for it. A positive row (its "Why" says "supported")
+must carry a page reference and the exact quote; a negative row ("unsupported"
+or "overstated") must carry the sentence that says what the cited passage
+actually treats; a not-verifiable row must name the missing document. Rows
+without an outcome are open work and never fail.
+
+What it does not prove: that the proof is true, only that it is present. It
+also does not re-read the source; it checks the register text.
+
+Expected output: `OK: every row with an outcome carries its proof (16 rows)`
+(exit 0).
+
+### Claim-queue proof
+
+Command:
+
+```
+python3 tools/check_claim_queue_proof.py --check
+```
+
+What it proves: every recorded check in `docs/reports/claim-check-queue.json`
+with a verdict carries its proof. A positive verdict (supported, locator wrong)
+needs a page or a source page plus the exact quote; a negative verdict
+(overstated, unsupported) needs the reason that says what the passage treats;
+a not-checkable verdict needs the missing document. Rows without a verdict are
+open work and never fail.
+
+What it does not prove: that the verdict is right, only that it is supported by
+a page and a quote or by a stated reason.
+
+Expected output: `OK: every recorded verdict carries its proof (272 rows)`
+(exit 0).
+
+Weakness: a "page" that names only a chapter or section (no page number) is
+accepted when the proof page is recorded in `source_page`. The derived `page`
+field is empty by design for those rows. A reader who wants the page number
+must read `source_page`, not `page`.
+
+### Table prose coherence
+
+Command:
+
+```
+python3 tools/check_table_prose.py
+```
+
+What it proves: the numbers printed in the prose of the corpus agree with the
+numbers in the tables, where a table and the prose next to it state the same
+figure.
+
+What it does not prove: that the figures themselves are true. It checks
+agreement between two places in our own text.
+
+Expected output: exit 0 with no mismatch lines.
+
+### Site numbers
+
+Command:
+
+```
+python3 tools/check_site_numbers.py
+```
+
+What it proves: the numbers shown on the published site agree with the numbers
+in the corpus and the ledgers.
+
+What it does not prove: that the underlying source values are true. It checks
+the site against our own records.
+
+Expected output: exit 0.
+
+### Site structure
+
+Command:
+
+```
+python3 tools/check_site_structure.py
+```
+
+What it proves: the static site under `docs/` has the expected files and
+internal links.
+
+What it does not prove: that the site content is correct or complete.
+
+Expected output: exit 0.
+
+### Bibliography access
+
+Command:
+
+```
+python3 tools/check_bibliography_access.py
+```
+
+What it proves: the access status recorded for each bibliography entry is
+consistent with the source cards, so a key cannot quietly become unreachable
+without a recorded reason.
+
+What it does not prove: that the document can actually be downloaded today.
+Access changes over time and the register records a snapshot.
+
+Expected output: exit 0.
+
+### Verify deletions
+
+Command:
+
+```
+python3 tools/check_verify_deletions.py
+```
+
+What it proves: files removed from `.verify/` are recorded in the deletion log,
+so a missing file is an accounted removal and not a silent loss.
+
+What it does not prove: that the deleted file was not needed. It checks the
+paper trail, not the decision.
+
+Expected output: exit 0.
+
+### Ledger values
+
+Command:
+
+```
+python3 tools/verify_ledger_values.py
+```
+
+What it proves: the numerical values in the number ledgers agree with the values
+recorded in the source cards and the extracted source text, where extracted text
+is available.
+
+What it does not prove: a value in a source we never extracted. A missing text
+file is reported as `never-verified`, not as a pass.
+
+Expected output: exit 0 with no mismatch.
+
+Weakness: this control depends on extracted text files under `.verify/text/`,
+which are not part of the repository. On a fresh clone without those files,
+many rows report `never-verified`. The values themselves are still recorded in
+the ledgers; only the automated re-check is missing.
+
+### Source verification
+
+Command:
+
+```
+python3 tools/verify_sources.py
+```
+
+What it proves: the SHA-256, byte size and page count of each source card match
+the file the card describes, for the 138 cards in the register. Cards served
+only to a browser session are checked against the recorded observation in
+`docs/sources/external-observations.json` (`ok-external` or `mismatch`).
+
+What it does not prove: that the publisher still serves the file today. The
+register records a snapshot from 2026-12-10.
+
+Expected output: the register counts (94 `ok`, 19 settled offline, 4 web pages,
+3 with no public document, 18 `unreachable` or `wrong-endpoint`), with exit 0
+for the settled set.
+
+Weakness: this control needs the network and the publisher's servers. On a
+fresh clone it cannot re-download blocked files. It took 357 seconds on
+2026-12-10. One card alone took 60.6 seconds. It is not part of `check_all.sh`
+for that reason.
+
+### Value verification
+
+Command:
+
+```
+python3 tools/verify_values.py
+```
+
+What it proves: the numerical values in `docs/values.json` appear in the
+extracted source text, near the anchor the card or the ledger names. The number
+must stand near the entry it belongs to, not anywhere on the page.
+
+What it does not prove: a value whose source text was never extracted. A
+missing text file is `never-verified`, not a pass.
+
+Expected output: exit 0 with no mismatch.
+
+Weakness: this control needs one text file per source key under
+`<text-dir>/<key>.txt`, with optional page markers such as
+`===== PDFPAGE 94 =====`. Without those files it reports `never-verified` for
+every entry. The repository ships no extracted text, because PDF text is
+extracted from compressed streams and the repository adds no PDF library.
+
+### Build pages
+
+Commands:
+
+```
+python3 tools/build_reference_pages.py --check
+python3 tools/build_rows_page.py --check
+python3 tools/build_sources.py --check
+python3 tools/build_status.py --check
+python3 tools/build_verification.py --check
+python3 tools/build_verification_summary.py --check
+python3 tools/build_corrections.py --check
+python3 tools/build_card_check_queue.py --check
+python3 tools/build_claim_check_queue.py --check
+python3 tools/build_evidence_coverage.py --check
+```
+
+What they prove: the generated pages, registers and reports in `docs/` match
+what the generators would write from the committed data. A stale page fails.
+
+What they do not prove: that the data is true. They check that the page follows
+the data, not that the data is right.
+
+Expected output: exit 0 with no diff for each.
+
+### Tests
+
+Commands:
+
+```
+python3 -m unittest discover -s tests -p 'test_*.py'
+node --test "tests/**/*.js"
+```
+
+What they prove: the logic of the tools and the contracts of the corpus hold
+against the committed fixtures. The Python suite is 398 tests and the Node
+suite is 3 tests at the time of writing.
+
+What they do not prove: that the sources say what we claim. Tests check code
+against fixtures, not the world against our claims.
+
+Expected output: `OK (skipped=1)` for Python and `pass 3, fail 0` for Node.
+
+## What you can reproduce without us
+
+With only the repository and a Python 3 and Node installation, you can reproduce:
+
+- Citation resolution: every bracketed citation names a real bibliography key,
+  and every key is cited.
+- Document key sources: every document's key-sources list matches what it cites.
+- Corpus build and counts: the corpus parses, the published counts agree, and
+  the exports match a fresh build.
+- Citation coverage: no citation is unaccounted for.
+- Coverage proof: every uncovered row that declares an outcome carries its proof.
+- Claim-queue proof: every recorded verdict carries its proof.
+- Table prose coherence: prose and tables in the corpus agree.
+- Site numbers: the site agrees with the corpus and the ledgers.
+- Site structure: the site has the expected files and links.
+- Bibliography access: access statuses are consistent with the cards.
+- Verify deletions: removed files are recorded.
+- Ledger values, where extracted text exists: values agree with the sources.
+- Build pages: every generated page follows its data.
+- Tests: the tool logic holds against the fixtures.
+
+## What you cannot reproduce
+
+Some checks need something we do not ship, or something we cannot give:
+
+- A document we do not hold. Nine citations rest on documents the repository
+  does not have (IEA, JRC, Ericsson, GSMA Intelligence, ISO 14064-3). Their
+  status is recorded as not verifiable, and no amount of re-running checks
+  changes that. You would need to obtain the document.
+- A paid or account-gated source. Several sources sit behind a login or a
+  purchase (IEA data, GSMA Intelligence, the ISO standard). We record the
+  SHA-256 and page count where we could read them; we cannot hand you the file.
+- An extracted text file. `verify_values.py` and `verify_ledger_values.py`
+  need one text file per source key under `.verify/text/`. The repository
+  ships none, because PDF text lives in compressed streams and we add no PDF
+  library. Without those files the controls report `never-verified`.
+- A network round trip. `verify_sources.py` downloads 138 files. Publishers
+  block scripted clients with 403, and one card takes a minute. We record the
+  result as a snapshot from 2026-12-10; re-running it today may differ.
+- A measurement on hardware. The energy and carbon figures for telecom equipment
+  come from measurements we did not make. The sources are published studies; we
+  check that our text matches them, not that the measurements are right.
+- A judgement on whether a sentence overstates its source. The claim-check
+  queue records a verdict (supported, overstated, unsupported, locator wrong,
+  not checkable) with a page and a quote. You can re-read the source and
+  disagree with the verdict; the control only checks that the proof is present,
+  not that it is right.
+
+## Weak controls, stated plainly
+
+These controls are weaker than they look, and a reader who finds that out alone
+trusts the rest less. So they are listed here:
+
+- `lint_citations.py` proves resolution, not truth. A citation can resolve to
+  a real key and still say something the source does not.
+- `check_coverage.py` proves accounting, not correctness. An uncovered citation
+  is a failure; a covered one is only recorded.
+- `check_coverage_proof.py` and `check_claim_queue_proof.py` prove that proof is
+  present, not that it is right. A row can carry a page and a quote and still
+  misread the source.
+- `check_numbers.py` and `verify_ledger_values.py` prove agreement between our
+  ledger and our source record. If both are wrong in the same way, the control
+  passes.
+- `verify_sources.py` proves a file matches its card on the day it was fetched.
+  It cannot prove the publisher has not changed the file since.
+- `verify_values.py` proves the number appears near the anchor in extracted text.
+  It cannot prove the extraction is complete, because PDF text extraction is
+  lossy.
+- `build_corpus.py --check` proves the counts agree across our own files. It
+  does not prove the counts are true.
+
+If you find a control that is weaker than this list says, or a new one that
+should be on it, that is a bug in this guide. Report it.

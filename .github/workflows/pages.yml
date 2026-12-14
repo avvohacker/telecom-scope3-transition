@@ -69,6 +69,9 @@ jobs:
       - name: Check that every claim-queue row carries its proof
         run: python3 tools/check_claim_queue_proof.py --check
 
+      - name: Check that the verification guide names only existing tools
+        run: python3 tools/check_verification_guide.py --check
+
       - name: Check that every bibliography entry has evidence or names its access
         run: python3 tools/check_bibliography_access.py
 
