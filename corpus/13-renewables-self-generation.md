@@ -5,7 +5,7 @@ level: applied
 scope3_categories: [1, 2, 3]
 telecom_segments: [mobile network operator, fixed network operator, tower company]
 methods: [location-based, market-based, contractual instruments]
-key_sources: [GHGP-S2, GSMA-MNZ-2026, SBTI-CNZS-V2, GSMA-MNZ-2025, SBTI-CNZ-V2-CLAR-2026]
+key_sources: [GHGP-S2, GHGP-S3, GSMA-MNZ-2026, SBTI-CNZS-V2, GSMA-MNZ-2025, SBTI-CNZ-V2-CLAR-2026]
 last_reviewed: 2026-12-03
 status: v0.6
 part: levers
@@ -63,7 +63,7 @@ Additionality — the idea that a purchase causes new renewable generation that 
 
 ### Solar and wind
 
-On-site renewable generation consumed behind the meter is not purchased electricity, so it does not enter Scope 2. There are no direct combustion emissions, so Scope 1 is zero for the generation itself. The embodied emissions of panels, inverters, structures and batteries belong in Category 2 if capitalised, or Category 1 if expensed. `[GHGP-S2, §7.4]`
+On-site renewable generation consumed behind the meter is not purchased electricity, so it does not enter Scope 2. There are no direct combustion emissions, so Scope 1 is zero for the generation itself. The embodied emissions of panels, inverters, structures and batteries belong in Category 2 if capitalised, or Category 1 if expensed. `[GHGP-S3, §5.5, Categories 1-2]`
 
 If the site also draws from the grid, only the purchased kWh enter Scope 2. If it exports to the grid, the export is not a negative Scope 2 entry; treat it under the applicable market rules and disclose.
 

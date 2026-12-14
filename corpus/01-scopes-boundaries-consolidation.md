@@ -38,7 +38,7 @@ A company must choose one approach and apply it consistently:
 
 The choice changes the inventory materially. A company that operates a network it does not own may report the electricity under Scope 1-2 under operational control; under equity share it may report only its ownership share. `[GHGP-CORP, ch. 3-4]`
 
-The Scope 3 Standard requires the consolidation approach to be disclosed together with the inventory. `[GHGP-S3, ch. 11]`
+The Corporate Standard requires the consolidation approach to be disclosed together with the inventory. `[GHGP-CORP, ch. 9]`
 
 The Corporate Standard revision would change the financial-control test. The December 2025 phase 1 progress update proposes to define financial control by reference to the company's consolidated financial statements, applying the same accounting standard and consolidation methods, instead of a separate GHG-specific control test. Equity-method investees, associates and joint ventures outside the financial consolidation would leave Scope 1 and 2 and be reported in Category 15 at the owned percentage. `[GHGP-CS-P1-2025, §4.2]` The proposal is a draft, not a standard in force.
 

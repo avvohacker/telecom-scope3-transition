@@ -97,7 +97,7 @@ Unit identities are conversions, not measurements: one megawatt-hour is one thou
 
 ## Common errors
 
-1. **Using a market-based factor for a location-based result.** The two methods answer different questions. Report both where the market offers instruments. `[GHGP-S2, §7.4]`
+1. **Using a market-based factor for a location-based result.** The two methods answer different questions. Report both where the market offers instruments. `[GHGP-S2, §1.5.1, p. 8]`
 2. **Adding T&D losses twice.** Once in the consumed electricity factor, once in Category 3.
 3. **Mixing GWP sets.** AR5 and AR6 values differ, especially for methane. The GHG Protocol requires the seven Kyoto gases, each with a global warming potential; use one IPCC Assessment Report set consistently and disclose it.
 4. **Applying a UK factor to another country.** Grid intensity varies by an order of magnitude.

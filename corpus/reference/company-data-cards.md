@@ -147,7 +147,7 @@ The matrix has to be read with the perimeters in the company sections. `R` for C
 
 **GSMA comparison.** Scope 3 is 95.6% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14]. Category 1 is 65.4% and Category 2 is 14.0%, so Category 1+2 is 79.4%, against the GSMA's approximate 52% [GSMA-MNZ-2026, p. 33]. Category 13 is 10.8% and Category 11 is 2.9%; the company moved customer-premises equipment emissions into downstream leased assets. Category 15 is 0.8%. The very high Category 1 share reflects the weight of network and device purchasing and a narrower operational footprint than the GSMA average.
 
-**Caveat.** The 2025 headline excludes 17,830 tCO2e in categories 5, 12 and 14; including them gives a gross Scope 3 of 2,817,939 tCO2e and a total of 2,947,371 tCO2e (D) [TELEFONICA-AENOR-2025, p. 9]. The 2023 headline excludes Category 15 (35,060 tCO2e); including it gives 2,005,643 tCO2e (D) [TELEFONICA-AR-2023, p. 113]. Do not compare the 2023 and 2025 shares without these boundary changes.
+**Caveat.** The 2025 headline excludes 17,830 tCO2e in categories 5, 12 and 14; including them gives a gross Scope 3 of 2,817,939 tCO2e and a total of 2,947,371 tCO2e (D) [TELEFONICA-AENOR-2025, p. 9]. The 2023 headline excludes Category 15 (35,060 tCO2e); including it gives 2,005,643 tCO2e (D) [TELEFONICA-AR-2023, pp. 113-114]. Do not compare the 2023 and 2025 shares without these boundary changes.
 
 ## Orange
 
@@ -159,7 +159,7 @@ The matrix has to be read with the perimeters in the company sections. `R` for C
 
 **Perimeter.** Financial control, covering all financially consolidated subsidiaries. The 2023 and 2024 figures are restated for the deconsolidation of Orange Energia at the end of June 2025; the restated Group totals equal the digital-sector totals. Scope 3 reporting covers 100% of consolidated revenue. [ORANGE-URD-2025, pp. 381-392]
 
-**Method.** GHG Protocol, supplemented by ITU L.1420 and the ITU/GSMA/GeSI Scope 3 guide. The assessed set is 10 categories: 1, 2, 3, 4, 5, 6, 7, 9, 11 and 13. Categories 8, 10, 12, 14 and 15 are not quantified as not material or not applicable. Market-based Scope 2 is the headline basis; location-based Scope 2 is also reported. The 2025 report says 79% of Scope 3 was calculated with primary data. [ORANGE-URD-2025, pp. 382-392]
+**Method.** GHG Protocol, supplemented by ITU L.1420 and the ITU/GSMA/GeSI Scope 3 guide. The assessed set is 10 categories: 1, 2, 3, 4, 5, 6, 7, 9, 11 and 13. Categories 8, 10, 12, 14 and 15 are not quantified as not material or not applicable. Market-based Scope 2 is the headline basis; location-based Scope 2 is also reported. The 2025 report says 79% of Scope 3 was calculated with primary data. [ORANGE-URD-2025, pp. 381-392]
 
 **Source and page.** The three-year E1-6 table is [ORANGE-URD-2025, p. 381]; the category values are on p. 381; the method and boundary text is at pp. 388-392. The by-scope table on p. 381 prints location-based Scope 2 of 1,063,777 tCO2e for 2023, 1,104,385 tCO2e for 2024 and 1,025,455 tCO2e for 2025. [ORANGE-URD-2025, p. 381]
 

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "corpus_version": "0.6",
-  "generated_at": "2026-12-14T15:21:04+00:00",
+  "generated_at": "2026-12-14T17:18:02+00:00",
   "canonical_url": "https://avvohacker.github.io/telecom-scope3-transition/",
   "license": "All rights reserved.",
   "document_count": 28,
@@ -104,9 +104,9 @@
       ],
       "last_reviewed": "2026-12-11",
       "chunks": 11,
-      "words": 2001,
-      "tokens_est": 2663,
-      "sha256": "e4b442836830a8d0942cc4905a10dfebf9ac8645c588346f3e19cb79d79ab2e5"
+      "words": 2000,
+      "tokens_est": 2661,
+      "sha256": "7ed72f797c2fef501ae51d5303a8dabe76eaeeadf6c302ca897d101819b50ceb"
     },
     {
       "id": "S3-TEL-02",
@@ -158,9 +158,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 11,
-      "words": 1377,
-      "tokens_est": 1832,
-      "sha256": "61b242083c07ff3e587bcb98fcca35642d23633cb51d12712a937bf8e1907b36"
+      "words": 1379,
+      "tokens_est": 1835,
+      "sha256": "4c1a8f73d59c8c0f035e3446c6aaf92bd59b7f4ec344ee239688312475c7814f"
     },
     {
       "id": "S3-TEL-03",
@@ -253,9 +253,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 14,
-      "words": 1151,
-      "tokens_est": 1531,
-      "sha256": "10cf96657ce113819823e954ce3577e32f44de97e949ff073ae53d91587ece79"
+      "words": 1153,
+      "tokens_est": 1533,
+      "sha256": "dadd5913365d293a11c73db140475c128975716da48274a4e7de451dcd59de3a"
     },
     {
       "id": "S3-TEL-05",
@@ -628,6 +628,7 @@
       ],
       "key_sources": [
         "GHGP-S2",
+        "GHGP-S3",
         "GSMA-MNZ-2026",
         "SBTI-CNZS-V2",
         "GSMA-MNZ-2025",
@@ -635,9 +636,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 15,
-      "words": 1272,
-      "tokens_est": 1692,
-      "sha256": "2271febcdf0d67bad066a726922903984f46b8f1f8a2deaa937729fe81ec3dcf"
+      "words": 1274,
+      "tokens_est": 1695,
+      "sha256": "8c7156c8b315e96ee40e9b67b18202b7226e9f1f6a0dbb6cae49c88f8c9eced2"
     },
     {
       "id": "S3-TEL-14",
@@ -684,7 +685,7 @@
       "chunks": 11,
       "words": 1081,
       "tokens_est": 1438,
-      "sha256": "e42b2f6920b503640e3476eefd13b5cba5bfc53fe99888f5b2187ca24c7249bb"
+      "sha256": "7e8ea61440bb80521be57ed880430e73660a03f5415ae416083bdd87d8514a7e"
     },
     {
       "id": "S3-TEL-15",
@@ -811,9 +812,9 @@
       ],
       "last_reviewed": "2026-12-05",
       "chunks": 9,
-      "words": 1017,
-      "tokens_est": 1353,
-      "sha256": "d8fd738dd493fbc52855469687e2e607ad5bbdc62296e3c7c51d53a4ed138ed4"
+      "words": 1020,
+      "tokens_est": 1357,
+      "sha256": "bc3b1ead8636e82538aff592a2502111bffc9442250ea4b0daec15e32fbcb18e"
     },
     {
       "id": "S3-TEL-18",
@@ -964,9 +965,9 @@
       ],
       "last_reviewed": "2026-12-11",
       "chunks": 20,
-      "words": 1282,
-      "tokens_est": 1705,
-      "sha256": "92ac5ffecc914f4d3bebabe43e0b2ad33d188b9bc378633ab5c8ffa4992c37d4"
+      "words": 1284,
+      "tokens_est": 1707,
+      "sha256": "59909eeb104f9414d46c57924e464b6cac5c91604554fd6ccb7cc8a32b47ce35"
     },
     {
       "id": "S3-TEL-21",
@@ -1054,9 +1055,9 @@
       ],
       "last_reviewed": "2026-12-04",
       "chunks": 13,
-      "words": 4294,
-      "tokens_est": 5712,
-      "sha256": "11c90a4a0fa3f7f22f0b1496a936338ca209784d326db3220b5a120419662cbb"
+      "words": 4307,
+      "tokens_est": 5729,
+      "sha256": "332da25cf2c027b37d817c5b84ffa9dbbfc204999cff8662fc589896d6f3df23"
     },
     {
       "id": "S3-TEL-23",
@@ -1150,9 +1151,9 @@
       ],
       "last_reviewed": "2026-12-04",
       "chunks": 13,
-      "words": 2232,
-      "tokens_est": 2968,
-      "sha256": "75d2233fc625cc17de64bbd5b6180c9b77e769bcb3b5fa90049b55e6cab6a126"
+      "words": 2241,
+      "tokens_est": 2980,
+      "sha256": "9e93d85324b1941bc930ddc9824ff20a37d93986cec6328425b3b79c742e4f12"
     },
     {
       "id": "S3-TEL-REF-01",
@@ -1296,7 +1297,7 @@
       "chunks": 17,
       "words": 9006,
       "tokens_est": 11979,
-      "sha256": "03e3a3231c1ee153ff791a800070d5277c16178b2b456c5f0db7e1f703ee62e7"
+      "sha256": "ef0c338f544b5d5e7bf33834944c9a11efe7a63d114a919f7300ea0da9169a6b"
     }
   ],
   "auxiliary": [

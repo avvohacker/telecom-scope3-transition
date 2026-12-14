@@ -6,8 +6,8 @@ Corpus release: `0.6`. Schema version: `1`.
 
 ## Headline
 
-- **4620 values** in 30 files.
-- **2001 in tables**, **2582 in prose**, **37 in fenced code blocks**.
+- **4619 values** in 30 files.
+- **2001 in tables**, **2581 in prose**, **37 in fenced code blocks**.
 - 28 indexed corpus documents, the bibliography register (29 Markdown files under `corpus/`) and the export `dist/tables.csv`.
 - 309 values carry a note: an approximation, a range, a separator that can be read two ways or a derived marker.
 
@@ -24,7 +24,7 @@ Corpus release: `0.6`. Schema version: `1`.
 | 7 | `corpus/00-telecom-value-chain.md` | 115 | 29 | 86 | 0 |
 | 8 | `corpus/02-scope3-categories.md` | 104 | 36 | 58 | 10 |
 | 9 | `corpus/24-data-centres-ai-demand.md` | 88 | 0 | 88 | 0 |
-| 10 | `corpus/01-scopes-boundaries-consolidation.md` | 76 | 6 | 70 | 0 |
+| 10 | `corpus/01-scopes-boundaries-consolidation.md` | 75 | 6 | 69 | 0 |
 
 ## Values by meaning
 
@@ -40,7 +40,7 @@ Corpus release: `0.6`. Schema version: `1`.
 | energy | 29 | An amount of energy or power (kWh, MWh, GWh, TWh, kW, MW). |
 | data | 0 | A data volume (GB, TB, PB). |
 | factor | 14 | A factor used to convert one quantity into another, including emission factors and currency amounts. |
-| reference | 1626 | An ordinal or identifier: a category number, a scope number, a standard edition, a version. |
+| reference | 1625 | An ordinal or identifier: a category number, a scope number, a standard edition, a version. |
 | other | 0 | A value the rules could not place; read the printed text. |
 
 ## Per document
@@ -48,7 +48,7 @@ Corpus release: `0.6`. Schema version: `1`.
 | File | Values | Table | Prose | Code |
 |---|---:|---:|---:|---:|
 | `corpus/00-telecom-value-chain.md` | 115 | 29 | 86 | 0 |
-| `corpus/01-scopes-boundaries-consolidation.md` | 76 | 6 | 70 | 0 |
+| `corpus/01-scopes-boundaries-consolidation.md` | 75 | 6 | 69 | 0 |
 | `corpus/02-scope3-categories.md` | 104 | 36 | 58 | 10 |
 | `corpus/03-data-quality-uncertainty.md` | 34 | 19 | 15 | 0 |
 | `corpus/04-emission-factors.md` | 33 | 7 | 26 | 0 |
@@ -77,7 +77,7 @@ Corpus release: `0.6`. Schema version: `1`.
 | `corpus/reference/glossary.md` | 26 | 0 | 26 | 0 |
 | `corpus/reference/verification.md` | 573 | 528 | 45 | 0 |
 | `dist/tables.csv` | 563 | 563 | 0 | 0 |
-| **Total** | **4620** | **2001** | **2582** | **37** |
+| **Total** | **4619** | **2001** | **2581** | **37** |
 
 ## Exported table values by source column
 

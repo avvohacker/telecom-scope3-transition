@@ -8,13 +8,13 @@ Which chapter citations rest on a source we read, and which do not? Every citati
 
 | Class | Citations |
 |---|---:|
-| Checked | 326 |
+| Checked | 328 |
 | Never opened | 0 |
 | No document | 9 |
 | Not resolvable | 7 |
-| **Total** | **342** |
+| **Total** | **344** |
 
-Of the 326 checked citations, 286 rest on a page-level check that records a page and a verdict, and 40 on a value or OCR read recorded in the register.
+Of the 328 checked citations, 288 rest on a page-level check that records a page and a verdict, and 40 on a value or OCR read recorded in the register.
 
 ## Chapters (25)
 
@@ -44,7 +44,7 @@ Of the 326 checked citations, 286 rest on a page-level check that records a page
 | `corpus/21-enablement-avoided-emissions.md` | 6 | 6 | 0 | 0 | 0 |
 | `corpus/22-csrd-esrs-2026.md` | 55 | 55 | 0 | 0 | 0 |
 | `corpus/23-esrs-e1-1-transition-plan.md` | 19 | 19 | 0 | 0 | 0 |
-| `corpus/24-data-centres-ai-demand.md` | 55 | 52 | 0 | 3 | 0 |
+| `corpus/24-data-centres-ai-demand.md` | 57 | 54 | 0 | 3 | 0 |
 
 6 of the 25 chapters carry at least one uncovered citation.
 
