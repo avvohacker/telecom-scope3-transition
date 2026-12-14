@@ -141,6 +141,13 @@ def classify(key, context):
         if line:
             why += ("; the bibliography has an entry at "
                     "`corpus/reference/bibliography.md:%d`" % line)
+        if key == "GHGP-S3-ISO-2026":
+            why += ("; supported: p. 1 prints \"Working draft, do not cite\"; "
+                    "p. 2 prints \"Draft for TWG discussion\"; p. 11 records "
+                    "\"rather than polling between option 1 and option 2\"; "
+                    "p. 16 lists the four steps and \"see section 6.4.4\"; "
+                    "p. 17 prints \"No fixed percentage in normative text\" "
+                    "(full quotes in docs/reports/draft-citation-audit.md)")
         return "unresolvable", why, None
     kinds = [context["kinds"][card["key"]] for card in cards]
     if "page" in kinds:

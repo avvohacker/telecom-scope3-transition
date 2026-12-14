@@ -63,6 +63,9 @@ jobs:
       - name: Check that every citation is covered by the coverage register
         run: python3 tools/check_coverage.py --check
 
+      - name: Check that every coverage-register row carries its proof
+        run: python3 tools/check_coverage_proof.py --check
+
       - name: Check that every bibliography entry has evidence or names its access
         run: python3 tools/check_bibliography_access.py
 
