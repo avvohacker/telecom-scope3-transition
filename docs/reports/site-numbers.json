@@ -2,10 +2,10 @@
  "schema": 2,
  "counts": {
   "pages": 35,
-  "numbers": 1751,
-  "excluded": 4337,
+  "numbers": 1752,
+  "excluded": 4338,
   "register": 763,
-  "text": 821,
+  "text": 822,
   "declared_structural": 0,
   "shapes": 167,
   "orphans": 0
@@ -7941,6 +7941,14 @@
    "unit": "",
    "sentence": "3-4]",
    "block": "Consolidation approach. The rule that determines which entities' emissions enter a corporate inventory: operational control, financial control or equity share. [GHGP-CORP, ch. 3-4]",
+   "reason": "a page, section or table locator in the block"
+  },
+  {
+   "page": "glossary.html",
+   "number": "1,",
+   "unit": "",
+   "sentence": "1, p.",
+   "block": "Contractual instrument. For Scope 2 market-based accounting, a contract or certificate that conveys the emission-rate attribute of a specific quantity of electricity, such as a power purchase agreement (PPA), a renewable energy certificate (REC) or a guarantee of origin (GO). [GHGP-S2, ch. 1, p. 9]",
    "reason": "a page, section or table locator in the block"
   },
   {

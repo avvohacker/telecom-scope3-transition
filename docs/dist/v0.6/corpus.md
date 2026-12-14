@@ -3379,7 +3379,7 @@ Definitions are written for telecom practitioners. Where a standard defines a te
 
 **Avoided emissions.** Emission reductions that occur outside a product's life cycle or value chain as a consequence of using it, compared with a baseline. They are reported separately from Scope 1, 2 and 3 and are not deducted from the inventory. `[GHGP-PRODUCT, §11.2-11.3.2]` `[ITU-L1480, §3.2]`
 
-**Base year.** The reference year against which targets and progress are measured. Under the SBTi Corporate Net-Zero Standard, the base year must not be earlier than 2015. `[SBTI-CNZS, C16, p. 21]`
+**Base year.** The reference year against which targets and progress are measured. Under the SBTi Corporate Net-Zero Standard, the base year must not be earlier than 2015. `[SBTI-CNZS, C16, p. 38]`
 
 **Capital goods.** Final goods with a useful life of more than one year that are used by the reporting company to produce or provide goods and services. In telecom: radio sites, fibre, data-centre equipment, vehicles, buildings. `[GHGP-S3, §5.5]`
 
@@ -3387,7 +3387,7 @@ Definitions are written for telecom practitioners. Where a standard defines a te
 
 **Consolidation approach.** The rule that determines which entities' emissions enter a corporate inventory: operational control, financial control or equity share. `[GHGP-CORP, ch. 3-4]`
 
-**Contractual instrument.** For Scope 2 market-based accounting, a contract or certificate that conveys the emission-rate attribute of a specific quantity of electricity, such as a power purchase agreement (PPA), a renewable energy certificate (REC) or a guarantee of origin (GO). `[GHGP-S2, §7.5]`
+**Contractual instrument.** For Scope 2 market-based accounting, a contract or certificate that conveys the emission-rate attribute of a specific quantity of electricity, such as a power purchase agreement (PPA), a renewable energy certificate (REC) or a guarantee of origin (GO). `[GHGP-S2, ch. 1, p. 9]`
 
 **Customer premises equipment (CPE).** Equipment located at a customer's site and used to receive or terminate a telecom service, such as a router, set-top box, optical network terminal or small cell.
 
@@ -3413,7 +3413,7 @@ Definitions are written for telecom practitioners. Where a standard defines a te
 
 ## I-O
 
-**Location-based method.** A Scope 2 accounting method that uses the average emission intensity of the grid where electricity is consumed. `[GHGP-S2, §7.4]`
+**Location-based method.** A Scope 2 accounting method that uses the average emission intensity of the grid where electricity is consumed. `[GHGP-S2, §4.1.1, p. 25]`
 
 **Market-based method.** A Scope 2 accounting method that uses the emission attributes of contractual instruments chosen by the reporting company, or residual-mix factors where no instrument exists. `[GHGP-S2, §7.4]`
 

@@ -2,11 +2,11 @@
 
 Date: 2026-12-14.
 
-This file holds the sixty chapter sentences that the claim checks
+This file holds the sixty-one chapter sentences that the claim checks
 selected for an owner decision: the `unsupported` and `overstated` rows, plus
 two `supported` rows whose sentence also cites a file that is not held. The
 owner approved the first three; they were applied in commit
-`386e22a0cfd1075756eee737d7877052c7e734fc`. The other fifty-nine are proposals and
+`386e22a0cfd1075756eee737d7877052c7e734fc`. The other sixty are proposals and
 await approval. Each section gives the sentence as it stands, the proposed
 sentence (or the applied sentence for the first three), the page that decides
 it, and the evidence. The state of every section is `applied` or `awaiting
@@ -76,6 +76,7 @@ approval`.
 | 200 | `corpus/reference/company-data-cards.md:162` | `overstated` at pp. 382-392 | `awaiting approval` |
 | 217 | `corpus/reference/company-data-cards.md:202` | `overstated` at p. 193 | `awaiting approval` |
 | 243 | `corpus/reference/company-data-cards.md:290` | `overstated` at p. 3 | `awaiting approval` |
+| 259 | `corpus/reference/glossary.md:59` | `overstated` at ch. 1 | `awaiting approval` |
 
 ## 171. Shared megawatt-hour: correct the citation
 
@@ -1870,5 +1871,33 @@ The company updated its GHG boundary, and the adjustments explain the minor disc
 - EQUINIX-REPORT-2025 printed p. 14 (PDF p. 14), footnote 8, repeats the same note in the same words and also gives no year.
 
 **Why the replacement:** The page supports the update and the explanation; it does not say that the update happened in 2025. The year is our inference from the edition, and no held Equinix page prints it. The proposal keeps the source's own words and drops the date. No published number changes.
+
+**State:** `awaiting approval`
+
+## 259. Kyoto basket: keep the six gases the GHG Protocol covers
+
+**Chapter and line:** `corpus/reference/glossary.md:59`
+
+**Sentence as it stands:**
+
+```text
+The Kyoto Protocol basket covered by the GHG Protocol comprises carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), sulphur hexafluoride (SF6) and nitrogen trifluoride (NF3). `[GHGP-CORP, ch. 1]`
+```
+
+**Proposed sentence:**
+
+```text
+The GHG Protocol covers the six greenhouse gases of the Kyoto Protocol: carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs) and sulphur hexafluoride (SF6). Nitrogen trifluoride (NF3) is reported as an additional gas. `[GHGP-CORP, ch. 1]` `[GHGP-S3, ch. 11]`
+```
+
+**Page that decides it:** GHGP-CORP ch. 1, printed p. 3 (PDF p. 5): `It covers the accounting and reporting of the six greenhouse gases covered by the Kyoto Protocol — carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), and sulphur hexafluoride (SF6).` No held page prints seven.
+
+**Evidence:**
+
+- GHGP-CORP p. 3: the sentence above, six gases and no NF3.
+- GHGP-S3 §1.5, printed p. 6 (PDF p. 8): `covers the six main greenhouse gases: carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), and sulphur hexafluoride (SF6).`
+- GHGP-S3 ch. 11, printed p. 120 (PDF p. 122): `Emissions of any GHGs other than CO2, CH4, N2O, HFCs, PFCs, and SF6 whose 100-year GWP values have been identified by the IPCC to the extent they are emitted in the company's value chain (e.g., CFCs, HCFCs, NF3, NOX, etc.)`
+
+**Why the replacement:** The cited page lists six gases. The seventh, NF3, is a Kyoto gas, but the held standards report it as an additional gas and keep it outside the six. The proposal keeps the six the page prints, states NF3 where the Scope 3 Standard places it, and changes no number.
 
 **State:** `awaiting approval`
