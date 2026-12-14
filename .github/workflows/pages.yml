@@ -72,6 +72,9 @@ jobs:
       - name: Check that the verification guide names only existing tools
         run: python3 tools/check_verification_guide.py --check
 
+      - name: Check that the PDF fingerprint report covers every source
+        run: python3 tools/check_pdf_fingerprints.py --check
+
       - name: Check that every bibliography entry has evidence or names its access
         run: python3 tools/check_bibliography_access.py
 

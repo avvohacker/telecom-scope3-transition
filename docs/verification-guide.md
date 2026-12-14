@@ -300,6 +300,53 @@ fresh clone it cannot re-download blocked files. It took 357 seconds on
 2026-12-10. One card alone took 60.6 seconds. It is not part of `check_all.sh`
 for that reason.
 
+### PDF text fingerprints
+
+Commands:
+
+```
+python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>
+python3 tools/build_pdf_fingerprints.py --check
+python3 tools/check_pdf_fingerprints.py --check
+```
+
+What they prove: the first command extracts the text of a PDF with the declared
+procedure and prints only its SHA-256 fingerprint. The second checks that the
+report `docs/reports/pdf-fingerprints.md` matches what the generator would
+write. The third checks that every source card appears in that report and that,
+when the held PDF is available locally, re-extraction gives the same
+fingerprint.
+
+What they do not prove: that the PDF is the one we read, or that our page and
+quote references are right. They prove only that our extraction can be
+reproduced from the same file with the same procedure.
+
+Declared procedure (fixed, so a reader can reproduce it byte for byte):
+
+- Program: `pymupdf` (Python package, imported as `fitz`), version `2.2`.
+- Options: `page.get_text()` with no arguments, pages in document order,
+  joined by a single newline (`\n`), no trailing newline added.
+- Encoding: UTF-8. Hash: SHA-256 of the extracted text.
+
+How a reader compares: obtain the same PDF (its SHA-256 must equal the
+`pdf_sha256` column of the report), run
+`python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`, and compare the
+printed fingerprint with the `fingerprint` column. A match means our page and
+quote references can be checked against their own extraction. A mismatch means
+one of the two extractions differs and our page references must not be trusted
+as-is.
+
+Expected output: the fingerprint (64 hex characters) for the first command;
+`OK: pdf-fingerprints.md is up to date` and `OK: every source card is in the
+fingerprint report` for the other two.
+
+Weakness: the procedure depends on one library and one version. A reader using
+a different version of pymupdf, or a different program, may get a different
+fingerprint even from the same PDF, because text extraction is not standardized.
+That is why the program, the version and the options are declared here and in
+the report. The text itself is never shipped, so a reader who does not hold the
+PDF cannot compare anything.
+
 ### Value verification
 
 Command:
@@ -384,6 +431,10 @@ With only the repository and a Python 3 and Node installation, you can reproduce
 - Bibliography access: access statuses are consistent with the cards.
 - Verify deletions: removed files are recorded.
 - Ledger values, where extracted text exists: values agree with the sources.
+- PDF text fingerprints: for every source we hold as a PDF, the SHA-256 of the
+  text extracted with the declared procedure, so a reader who holds the same PDF
+  can compare their own extraction with ours. The text itself is not shipped;
+  only the fingerprint is.
 - Build pages: every generated page follows its data.
 - Tests: the tool logic holds against the fixtures.
 
@@ -408,6 +459,9 @@ Some checks need something we do not ship, or something we cannot give:
 - A measurement on hardware. The energy and carbon figures for telecom equipment
   come from measurements we did not make. The sources are published studies; we
   check that our text matches them, not that the measurements are right.
+- The extracted text of a PDF. We ship the fingerprint, not the text, because
+  the text belongs to the publisher. A reader who does not hold the PDF cannot
+  compare anything; a reader who holds it can.
 - A judgement on whether a sentence overstates its source. The claim-check
   queue records a verdict (supported, overstated, unsupported, locator wrong,
   not checkable) with a page and a quote. You can re-read the source and
