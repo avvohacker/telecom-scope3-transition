@@ -1,0 +1,35 @@
+# Text extracted from the PDF downloaded on 14 December 2026, 6,104,209 bytes, the byte count the card declares.
+# Kept here: the pages read for the card check of 2026-12-14. The sandbox cannot write an attached file to disk, so this file holds the pages read, not all 284.
+===== PAGE 72 =====
+Metrics and targets
+— Disclosure Requirement E1-4 – Targets related to climate change mitigation and adaptation
+— Disclosure Requirement E1-5 – Energy consumption and mix
+— Disclosure Requirement E1-6 – Gross Scopes 1, 2, 3 and Total GHG emissions
+— Disclosure Requirement E1-7 – GHG removals and GHG mitigation projects financed through carbon credits
+— Disclosure Requirement E1-8 – Internal carbon pricing
+— Disclosure Requirement E1-9 – Anticipated financial effects from material physical and transition risks and
+potential climate-related opportunities
+===== PAGE 80 =====
+ELI: http://data.europa.eu/eli/reg_del/2023/2772/oj 80/284
+Energy intensity based on net revenue (37)
+40. The undertaking shall provide information on the energy intensity (total energy consumption per net revenue)
+associated with activities in high climate impact sectors.
+41. The disclosure on energy intensity required by paragraph 40 shall only be derived from the total energy consumption
+and net revenue from activities in high climate impact sectors.
+42. The undertaking shall specify the high climate impact sectors that are used to determine the energy intensity
+required by paragraph 40.
+43. The undertaking shall disclose the reconciliation to the relevant line item or notes in the financial statements of the
+net revenue amount from activities in high climate impact sectors (the denominator in the calculation of the energy
+intensity required by paragraph 40).
+Disclosure Requirement E1-6 – Gross Scopes 1, 2, 3 and Total GHG emissions
+44. The undertaking shall disclose in metric tonnes of CO2eq its (38):
+(a) gross Scope 1 GHG emissions;
+(b) gross Scope 2 GHG emissions;
+(c) gross Scope 3 GHG emissions; and
+(d) total GHG emissions.
+45. The objective of the Disclosure Requirement in paragraph 44 in respect of:
+(a) gross Scope 1 GHG emissions as required by paragraph 44 (a) is to provide an understanding of the direct
+impacts of the undertaking on climate change and the proportion of its total GHG emissions that are regulated
+under emission trading schemes.
+===== PAGE 284 =====
+ELI: http://data.europa.eu/eli/reg_del/2023/2772/oj 284/284

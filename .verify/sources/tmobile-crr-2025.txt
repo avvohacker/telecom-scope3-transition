@@ -1,0 +1,36 @@
+# Text extracted from the PDF downloaded on 14 December 2026, 7,082,955 bytes, the byte count the card declares.
+# Kept here: the pages read for the card check of 2026-12-14. The sandbox cannot write an attached file to disk, so this file holds the pages read, not all 48.
+===== PAGE 40 =====
+2025 Corporate Responsibility Report
+40
+Our company Digital access The T-Mobile way Culture, community, and belonging Growing sustainably
+Working toward net-zero
+Our net-zero ambition is grounded in how we operate every day.
+We focus on improving energy efficiency across our network
+and facilities, matching 100% of our purchased e
+...
+Net-zero progress15
+Achieve net-zero for Scope 1, 2, and 3 GHG emissions by 2040
+2020 2030 2040 2025
+50%
+Reduce 55% Base year Net-zero
+Near-term target: Reduce absolute Scope 1, 2, and 3 GHG emissions
+by 55% by 2030.
+Long-term target: Reduce absolute Scope 1, 2, and 3 GHG emissions
+by 90% by 2040.16
+15 Emissions data for prior years (2020-2025) has been recast to reflect changes in T Mobile’s organizational boundary
+resulting from the acquisitions of Ka’ena, Vistar Media, Blis, and UScellular’s wireless operations in 2025. The recast was
+made in accordance with the GHG Protocol Corporate Accounting and Reporting Standard to improve comparability across
+time periods presented. 2025 data also reflects joint venture acquisitions of Lumos and Metronet.
+16 In accordance with the Science Based Targets initiative’s Corporate Net-Zero Standard, carbon removal may be needed to
+address the remaining 10% or less emissions to help us reach this target. We use market-based Scope 2 emissions figures
+and exclude Scope 3 indirect use-phase emissions.
+===== PAGE 41 =====
+2025 Corporate Responsibility Report
+41
+Our company Digital access The T-Mobile way Culture, community, and belonging Growing sustainably
+Enhancing climate resilience
+Our customers depend on us most when conditions are toughest — during hurricanes,
+wildfires, storms, and regional power outages. Maintaining network reliability through severe
+weather is a core operational priority that is built into our network planning and capital
+allocation.

@@ -634,14 +634,6 @@
       "reason": "The file's SHA-256 matches the card. p. 8 states that sub-sector trajectories to 2030 have been developed for mobile network operators, fixed network operators, data centre operators, user devices and manufacturers of ICT equipment."
     },
     {
-      "key": "unctad-der-2024",
-      "state": "checked",
-      "verdict": "contradicted",
-      "page": "p. 1, p. 114",
-      "checked_on": "2026-12-14",
-      "reason": "The file's SHA-256 matches the card and p. 1 carries 'Digital Economy Report 2024', but the file has 288 pages, not the 197 the card records, so the card's page count is wrong. p. 114 carries the data-centre electricity text: 'In Denmark, data centres used about 1.1 TWh of electricity in 2021 (3 per cent of national use)'."
-    },
-    {
       "key": "bt-esg-2025",
       "state": "checked",
       "verdict": "confirmed",
@@ -720,6 +712,52 @@
       "page": "p. 8",
       "checked_on": "2026-12-14",
       "reason": "The file's SHA-256 matches the card. p. 8 prints Scope 2 of 1.96 million tonnes CO2e location-based and 0.01 market-based, with Scope 1 at 0.26; the contents on p. 2 place the Scope 3 section at p. 18."
+    },
+    {
+      "key": "csrd-2022-2464",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 27, p. 66",
+      "checked_on": "2026-12-14",
+      "reason": "The card declares 1,172,354 bytes and 66 pages, and the text comes from the PDF of that size, read as extracted text, not as the page image. PDF p. 27 prints 'Article 1 / Amendments to Directive 2013/34/EU / Directive 2013/34/EU is amended as follows', the article the corpus cites, and PDF p. 66, the last page, prints 'Article 8 Addressees', so the page count holds."
+    },
+    {
+      "key": "esrs-2023-2772",
+      "state": "checked",
+      "verdict": "contradicted",
+      "page": "p. 80, p. 72",
+      "checked_on": "2026-12-14",
+      "reason": "The card declares 6,104,209 bytes and 284 pages, and the text comes from the PDF of that size, read as extracted text, not as the page image. PDF p. 80 prints 'Disclosure Requirement E1-6 – Gross Scopes 1, 2, 3 and Total GHG emissions' and paragraph 44 'The undertaking shall disclose in metric tonnes of CO2eq its ... (d) total GHG emissions', the datapoint the corpus cites, and p. 284 is the last page. The card also says the E1-6 disclosure requirement starts on page 72: p. 72 prints the list of ESRS E1 disclosure requirements, and the requirement itself starts on p. 80, so that sentence is 8 pages out."
+    },
+    {
+      "key": "esrs-vc-2026-1560",
+      "state": "checked",
+      "verdict": "contradicted",
+      "page": "p. 3, p. 33",
+      "checked_on": "2026-12-14",
+      "reason": "The card declares 1,097,087 bytes and 34 pages, and the text comes from the PDF of that size, read as extracted text, not as the page image. PDF p. 3 prints Art. 3(2) 'The value chain cap shall only comprise the datapoints specified in Annex II to this Regulation' and Art. 4 'Article 3 shall apply from the financial years beginning on or after 1 January 2027'; p. 33 prints 'ANNEX II / List of disclosures covered by the value chain cap' with one column for 'undertakings with 10 employees or less' and one for 'undertakings with more than 10 employees'; p. 34 is the last page. The card's bullet 'five categories of voluntary standard datapoints' has no match in the text: the Standard has two modules, Basic (B1 to B11) and Comprehensive (C1 to C9), and Appendix B lists nine topics."
+    },
+    {
+      "key": "tmobile-crr-2025",
+      "state": "checked",
+      "verdict": "contradicted",
+      "page": "p. 40",
+      "checked_on": "2026-12-14",
+      "reason": "The card declares 7,082,955 bytes and 48 pages, and the text comes from the PDF of that size, read as extracted text, not as the page image. Printed p. 40, which is PDF p. 40, prints 'Near-term target: Reduce absolute Scope 1, 2, and 3 GHG emissions by 55% by 2030' and 'Long-term target: Reduce absolute Scope 1, 2, and 3 GHG emissions by 90% by 2040', under a chart labelled '2020 Base year' and 'Net-zero' at 2040, the claims the corpus cites. The page is 40, not the 41 the card and the corpus say: PDF p. 41 prints 'Enhancing climate resilience'."
+    },
+    {
+      "key": "unctad-der-2024",
+      "state": "checked",
+      "verdict": "contradicted",
+      "page": "p. 72, p. 197",
+      "checked_on": "2026-12-14",
+      "reason": "The card declares 12,405,084 bytes, and the text comes from the PDF of that size, read as extracted text, not as the page image. PDF p. 102, which prints page number 72, prints 'Around 80 per cent of the life cycle energy and GHG impact of a smartphone comes from the manufacturing stage' and 'the ICT sector used about 4 per cent of global electricity in the use stage and accounted for about 1.4 per cent of global GHG emissions in 2020', the claims the corpus cites at ch. III, p. 72. The file has 288 pages, not the 197 the card records: PDF p. 197 prints page 167 in chapter V, not the last page, and the PDF with the card's SHA-256 has 288 pages, so the card miscounts the pages and the document is the one the card describes."
+    },
+    {
+      "key": "ericsson-ran",
+      "state": "blocked",
+      "checked_on": "2026-12-14",
+      "reason": "The attempt of 14 December 2026 failed with a browser session too: the Ericsson host answered 403 to the browser and to the cookies of its own page, so the block is on the site side. The card stays blocked until someone takes the file through a session the site accepts."
     }
   ]
 }
