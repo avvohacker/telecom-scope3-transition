@@ -84,6 +84,8 @@ Question: does the committed state at `fdbca3562127681bb3b3e5db387cf883f5834440`
 
 The network job copies its merged report over this file. A run today writes date 2026-12-14, 140 of 140 checked, the verdicts above, and the plain merged table; the committed file is the 2026-12-12 snapshot with 139 of 140 and hand-written prose. The workflow writes this file but never commits it, so the committed copy is a dated snapshot by design. This is a difference in the file, not a defect in the build: the check depends on what the publishers answer that day.
 
+**This file must not be stable.** It is a network snapshot: each run re-dates it and lists that day's answers, so a difference here is normal and no check should hold it fixed. Nothing in the offline build reads it.
+
 ## Real failures and environmental failures
 
 | Item | Class | Detail |
@@ -98,4 +100,15 @@ The network job copies its merged report over this file. A run today writes date
 
 ## Verdict
 
-Not reproducible, by one file: `docs/reports/ledger-values.md`. Everything else rebuilds and checks clean, and `git status` stays empty after the `validate` job. Nothing was changed in the development workspace: the row and the snapshot are left as they are, for the owner to decide whether the history row joins the generator or leaves the page.
+At `fdbca35`: not reproducible, by one file, `docs/reports/ledger-values.md`. Everything else rebuilds and checks clean, and `git status` stays empty after the `validate` job. Nothing was changed in the development workspace during the test.
+
+## After the test: the generator now writes the row (2026-12-14)
+
+The gap this test found was closed the same day, after the clone was measured:
+
+- `tools/verify_ledger_values.py` builds the `sba-sustainability-report-2025` row from `SBA_HISTORY_REASON`, a constant in the tool; the page prints the same sentence. The row no longer lives only in the hand-edited page, so a regeneration cannot delete the decision.
+- The tool has `--check`: it writes nothing and exits 1 when the summary or a per-ledger report differs from the tree. `--fail-on-mismatch` keeps the old "exit 1 on a mismatch" meaning.
+- The `validate` job runs `python3 tools/verify_ledger_values.py --check`, after the source-archive numbers.
+- Measured on 2026-12-14: deleting the row from the page makes `--check` exit 1 and name the file; re-running the tool without `--check` puts the row back and leaves `git status` empty for the page.
+
+`docs/reports/verify-sources.md` stays as it is: it is a network snapshot, and no check should hold it stable.

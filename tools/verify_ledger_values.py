@@ -11,6 +11,11 @@ prints. This tool applies the same anchor rule as `verify_values.py`:
 
 It writes one Markdown report per ledger and one summary. The summary also
 counts how many of the 94 `ok` source cards now have a value reading.
+
+The page also carries the settled rows below the open ones. They sit in the
+generator, not in the hand-edited page, so a regeneration cannot drop them.
+`--check` writes nothing and exits 1 when a generated report differs from the
+tree, as `build_corpus.py --check` and the other builders do.
 """
 import argparse
 import json
@@ -31,6 +36,25 @@ COVERAGE_PATH = ROOT / "docs/reports/ledger-values-coverage.json"
 OCR_TEXT_DIR = ROOT / ".verify/text/ocr"
 REPORTS_DIR = ROOT / "docs/reports/ledger-values"
 SUMMARY_PATH = ROOT / "docs/reports/ledger-values.md"
+
+# The third row of the page's table has no ledger row: it records the SBA
+# mismatch the owner settled on 2026-12-11. The reason was written into the
+# page by hand and the generator had no copy, so a regeneration deleted it.
+# It is a constant here now, and the page prints the same sentence.
+SBA_HISTORY_REASON = (
+    "Page opened on 2026-12-11. The owner ruled the source wins: the card now "
+    "names the printed `0.8 MWh/tower`, and `1.2` is kept as history. Our 1.2 "
+    "was wrong because 54.5 thousand MWh also covers data centres and offices."
+)
+SBA_HISTORY_ROW = (
+    "| `sba-sustainability-report-2025` (no ledger row) | "
+    "`sources/sba/sba-sustainability-report-2025.md` | "
+    "`1.2 MWh per tower`, the card's arithmetic on 54.5 thousand MWh over "
+    "46,328 towers | "
+    "\"Electricity intensity per tower (MWh/towers) 1.0 0.9 0.8\" | "
+    "SBA 2025 Sustainability Report, Table 7, printed p. 113 (PDF p. 115) | "
+    + SBA_HISTORY_REASON + " |"
+)
 
 ALIASES = {
     "desnz-2026-methodology": "desnz-methodology",
@@ -137,7 +161,8 @@ def escape(text):
     return str(text or "").replace("|", "\\|")
 
 
-def write_report(path, ledger, results):
+def render_report(ledger, results):
+    """Return the report text and its verdict counts, without writing."""
     lines = [
         "# Ledger value check — " + str(ledger.get("chapter_title") or ledger.get("chapter")),
         "",
@@ -166,8 +191,13 @@ def write_report(path, ledger, results):
     lines += ["", "## Summary", ""]
     for verdict in ("ok", "mismatch", "not-locatable", "never-verified"):
         lines.append("- " + verdict + ": " + str(counts.get(verdict, 0)))
+    return "\n".join(lines) + "\n", counts
+
+
+def write_report(path, ledger, results):
+    text, counts = render_report(ledger, results)
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    path.write_text(text, encoding="utf-8")
     return counts
 
 
@@ -175,6 +205,9 @@ def main():
     parser = argparse.ArgumentParser(description="Check ledger numbers against source text")
     parser.add_argument("--text-dir", default=".verify/text")
     parser.add_argument("--check", action="store_true",
+                        help="Write nothing; exit 1 when a generated report "
+                             "differs from the tree")
+    parser.add_argument("--fail-on-mismatch", action="store_true",
                         help="Exit 1 if any row is mismatch or not-locatable")
     parser.add_argument("--only-ledger", action="append", default=[],
                         help="Check only these ledger paths")
@@ -217,15 +250,23 @@ def main():
     all_results = []
     total = {}
     per_ledger = []
+    stale = []
     for item in ledgers:
         ledger = json.loads((ROOT / item["ledger"]).read_text())
         rows = [row for row in ledger.get("rows", [])
                 if row.get("card") in register and row.get("card") not in values]
         results = [check_row(row, args.text_dir, declarations, ocr_cards)
                    for row in rows]
-        counts = write_report(REPORTS_DIR / (Path(item["ledger"]).stem + ".md"),
-                              {**ledger, "ledger": item["ledger"], "page": item["page"]},
-                              results)
+        text, counts = render_report(
+            {**ledger, "ledger": item["ledger"], "page": item["page"]}, results)
+        report_path = REPORTS_DIR / (Path(item["ledger"]).stem + ".md")
+        if args.check:
+            if not report_path.is_file() or \
+                    report_path.read_text(encoding="utf-8") != text:
+                stale.append(str(report_path.relative_to(ROOT)))
+        else:
+            report_path.parent.mkdir(parents=True, exist_ok=True)
+            report_path.write_text(text, encoding="utf-8")
         per_ledger.append((item["ledger"], item["page"], len(results), counts))
         all_results.extend(results)
         for verdict, count in counts.items():
@@ -246,6 +287,7 @@ def main():
         "|---|---|---|---|---|---|",
         "| `bib-02` | `docs/numbers/bib.json` | `nearest 100 tCO2e` (value `100`) | no figure; only \"Due to rounding, some of the totals and breakouts may differ.\" | Equinix 2025 Sustainability Data Summary, p. 3 | Page opened on 2026-12-11; that sentence is the only rounding statement, so the source is ambiguous and no value was changed. |",
         "| `eq-18` | `docs/numbers/company-data-cards.json` | `100 tCO2e` | same page, same sentence, no figure | Equinix 2025 Sustainability Data Summary, p. 3 | Same reading on 2026-12-11; both values and the page are recorded as an owner decision in `docs/reports/INDEX.md`. |",
+        SBA_HISTORY_ROW,
         "",
         "The 2023-2025 cells on p. 3 are multiples of 100 (27,600;",
         "2,536,000; 2,478,700), so a precision of `100` is compatible with",
@@ -309,8 +351,14 @@ def main():
     lines.append("None." if not never else "\n".join(
         "- " + str(result["id"]) + " (`" + str(result["card"]) + "`): "
         + str(result["detail"]) for result in never))
-    SUMMARY_PATH.parent.mkdir(parents=True, exist_ok=True)
-    SUMMARY_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    summary_text = "\n".join(lines) + "\n"
+    if args.check:
+        if not SUMMARY_PATH.is_file() or \
+                SUMMARY_PATH.read_text(encoding="utf-8") != summary_text:
+            stale.append(str(SUMMARY_PATH.relative_to(ROOT)))
+    else:
+        SUMMARY_PATH.parent.mkdir(parents=True, exist_ok=True)
+        SUMMARY_PATH.write_text(summary_text, encoding="utf-8")
     print("rows:", len(all_results))
     for verdict in ("ok", "ok-ocr", "mismatch", "mismatch-ocr",
                     "not-locatable", "not-locatable-ocr", "never-verified"):
@@ -319,9 +367,20 @@ def main():
     print("cards with a value reading (coverage):", covered_count, "of 94; raw:",
           len(all_reading_cards), "ocr:", ocr_count, "hash+bytes:", hash_only_count)
     print("summary:", SUMMARY_PATH)
-    if args.check and (total.get("mismatch", 0) or total.get("mismatch-ocr", 0)
-                       or total.get("not-locatable", 0)
-                       or total.get("not-locatable-ocr", 0)):
+    if args.check:
+        if stale:
+            sys.stderr.write(
+                "verify_ledger_values.py: these generated files differ from the "
+                "tree:\n"
+                + "".join("  " + name + "\n" for name in stale)
+                + "Run the tool without --check to regenerate them.\n")
+            sys.exit(1)
+        print("the ledger value reports are up to date")
+        return
+    if args.fail_on_mismatch and (total.get("mismatch", 0)
+                                  or total.get("mismatch-ocr", 0)
+                                  or total.get("not-locatable", 0)
+                                  or total.get("not-locatable-ocr", 0)):
         sys.exit(1)
 
 

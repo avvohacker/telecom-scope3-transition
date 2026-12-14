@@ -54,6 +54,9 @@ jobs:
       - name: Check the published source-archive numbers
         run: python3 tools/build_status.py --check
 
+      - name: Check the ledger value report
+        run: python3 tools/verify_ledger_values.py --check
+
       - name: Check that every citation resolves
         run: python3 tools/lint_citations.py
 
