@@ -227,11 +227,11 @@
   },
   {
    "key": "tim-climate-transition-plan-2026",
-   "state": "blocked",
-   "verdict": "",
-   "page": "pp. 5-6, 17",
-   "checked_on": "2026-12-12",
-   "reason": "The 2025 inventory table on printed p. 5 (PDF p. 8) is an image with no text layer, so the scope split of 30.5 and 2,193.0 and the country split of 1,629.9 and 593.6 cannot be read; the totals 2,302.8 and 2,223.5 are printed on printed p. 17, and the target note and the quotation on printed p. 6 match the card."
+   "state": "checked",
+   "verdict": "contradicted",
+   "page": "printed pp. 6, 12, 17, 20 (PDF pp. 9, 15, 20, 23)",
+   "checked_on": "2026-12-14",
+   "reason": "The file is held and its hash matches. The quotation and its note print on printed p. 6 (PDF p. 9), with the Net Zero 2050 cut of at least 90% and residual neutralisation capped at 10%; 'oltre 2.500 fornitori Tier 1 attivi' prints on printed p. 12 (PDF p. 15); the totals 2.223,5 and 2.302,8 print on printed p. 17 (PDF p. 20). The card's 'EUR 550 million' is wrong: printed p. 20 (PDF p. 23) says 'circa 540 milioni di euro'. The inventory table on printed p. 5 (PDF p. 8) is an image with no text layer, so the scope split 30,5 and 2.193,0, the country split 1.629,9 and 593,6, and the -83, -15 and -55 percentages cannot be read."
   },
   {
    "key": "bt-cdp-climate-response-2025",
@@ -400,6 +400,70 @@
    "page": "p. 5, p. 6, p. 9",
    "checked_on": "2026-12-12",
    "reason": "The quotation prints on p. 5 and the card gave no page or the wrong section name, so the locator is corrected. The 1.70 and 5.05 base-year figures and the 2030 targets are on p. 9, the 20% scope 3 rise on p. 6."
+  },
+  {
+   "key": "cordella-2021",
+   "state": "checked",
+   "verdict": "contradicted",
+   "page": "p. 1, p. 8 (printed p. 455)",
+   "checked_on": "2026-12-14",
+   "reason": "Page 1 prints the title, the subtitle 'A life cycle analysis of smartphones', the three authors, DOI 10.1111/jiec.13119 and 'Journal of Industrial Ecology 2021;25:448-464'; the file is 17 pages as the card says. The quoted figure, 'A CF of 77.2 kg CO2,eq over 4.5 years (equivalent to 17.2 kg CO2,eq/year) was quantified', prints in section 3.1.1 on PDF p. 8, which is printed p. 455, as the card says. The body still says the PDF is not available and that 'no hash, byte count or page count is claimed', while the front matter declares all three and the held file carries that hash. Read from `.verify/ten8/cordella.pdf`, which the object database holds and HEAD does not."
+  },
+  {
+   "key": "iea-key-ai-2026",
+   "state": "checked",
+   "verdict": "confirmed",
+   "page": "p. 9, p. 10",
+   "checked_on": "2026-12-14",
+   "reason": "The executive summary puts 485 TWh in 2025 and the rise to 950 TWh in 2030, with data-centre consumption tripling in the same period, on p. 10; the 17% growth of data-centre demand and the 50% growth of AI-focused data centres print on p. 9, one page before the p. 10 the card gives for the 50%. The file is 138 pages as the card says. Read from `.verify/l24/key-ai.pdf` in this checkout, which HEAD does not carry."
+  },
+  {
+   "key": "bieser-2024",
+   "state": "checked",
+   "verdict": "contradicted",
+   "page": "p. 1",
+   "checked_on": "2026-12-14",
+   "reason": "Page 1 prints the title, DOI 10.1111/jiec.13524, the authors Bieser, Coroama, Bergmark and Sturmer and 'Journal of Industrial Ecology 2024;1-15'; the file is 15 pages as the card says. The body still says the PDF is not available and that the key is metadata-only, while the front matter declares the hash and the held file carries it. Read from `.verify/ten8/bieser-test.pdf`, which the object database holds and HEAD does not."
+  },
+  {
+   "key": "sbti-cnz-v2-clar-2026",
+   "state": "checked",
+   "verdict": "confirmed",
+   "page": "named part: \"What is being proposed\" and \"What happens next\"",
+   "checked_on": "2026-12-14",
+   "reason": "The cached page, 238030 bytes with the declared hash, carries both headings. Under 'What is being proposed' it gives the proposal to allow market-based inventory for scope 2 target setting, with energy certificates named; under 'What happens next' it gives the interim approval 'under the SBTi's Standard Operating Procedure (clause 157)', the comment period 'from December 10, 2026 until 11:59 PM PST on January 15, 2027', the continuity with V1 and the statement that no other change takes effect first. The page has no page numbers. Read from the git-ignored cache copy `sources_cache/512b8e62e1917d697d14a20c2e14142e10d6e87550574e0c403dd834c24fb5ad.html`."
+  },
+  {
+   "key": "att-crkpi-2025",
+   "state": "checked",
+   "verdict": "confirmed",
+   "page": "named part: \"Greenhouse Gas Emissions\" table, columns 2022 to 2025",
+   "checked_on": "2026-12-14",
+   "reason": "The held page, 66214 bytes with the declared hash, prints the 'Greenhouse Gas Emissions' table with columns 2022, 2023, 2024 and 2025. Scope 2 location-based reads 4,962,516, 4,816,513, 4,479,117 and 4,553,005; Scope 1 reads 917,036, 643,346, 545,052 and 526,205; the market-based Scope 2 and Scope 3 rows follow, with the 2025 Scope 3 category table. The footnote '2024 emissions value has been restated due to adjustment in data methodology.' prints at the foot of the same table. The page has no page numbers. Read from `.verify/ten6/att-kpi-live.html`, which the object database holds and HEAD does not."
+  },
+  {
+   "key": "telefonica-aenor-2025",
+   "state": "checked",
+   "verdict": "confirmed",
+   "page": "printed p. 2 (PDF p. 3), printed p. 9 (PDF p. 10)",
+   "checked_on": "2026-12-14",
+   "reason": "Printed p. 2 (PDF p. 3) sets out the verification's financial-control approach, with GTAC and Unired Colombia consolidated in the financial perimeter; printed p. 9 (PDF p. 10) gives gross Scope 1, market-based and location-based Scope 2, and gross Scope 3 by country, with the totals 80,176.83, 49,255.10, 705,207.28 and 2,817,938.96 tCO2e. The file is 17 pages as the card says. The body still prints the 404 address as the official URL and its four 'what it contains' bullets stay generic; neither is edited. The file is tracked at HEAD as `.verify/ten/telefonica-aenor-2025.pdf`, but the card writes its hash in double quotes and the tool's hash test does not strip them, so the `File at HEAD` column reads no for this row."
+  },
+  {
+   "key": "tmobile-2025",
+   "state": "checked",
+   "verdict": "confirmed",
+   "page": "p. 3, p. 4",
+   "checked_on": "2026-12-14",
+   "reason": "Page 3 carries the environmental emissions table with columns 2025, 2024, 2023, 2022 and 2020, holding Scope 1, market-based and location-based Scope 2, every Scope 3 category and the three totals, with the recast note (footnote 2) and the 2020 baseline note. The renewable-procurement note is footnote 7 and prints on p. 4, not on p. 3 as the card says. The file is 5 pages as the card says. Read from `.verify/probe/tmobile.pdf` in this checkout, which HEAD does not carry."
+  },
+  {
+   "key": "mytton-network-energy-power-model-2024",
+   "state": "checked",
+   "verdict": "contradicted",
+   "page": "p. 1, pp. 13-14",
+   "checked_on": "2026-12-14",
+   "reason": "Page 1 prints the title, DOI 10.1111/jiec.13512, the authors Mytton, Lunden and Malmodin, the Creative Commons Attribution statement and 'Journal of Industrial Ecology 2024;28:966-980'; the file is 15 pages as the card says. The abstract on p. 1 gives no sector total and says kWh per gigabyte is insufficient, and the words 'Scope 1' never appear in the file, which matches the card's description. The body still says 'None obtained' and 'records no checksum', while the front matter declares the hash and the held file carries it. Read from `.verify/ten8/mytton.pdf`, which the object database holds and HEAD does not."
   }
  ]
 }

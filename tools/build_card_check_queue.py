@@ -247,13 +247,15 @@ def render(queue, record, today=None):
         "- Order: a card whose figures appear on a published numbers page first, then a "
         "card cited in a chapter, then the rest. Inside a group, a card whose file is in "
         "the repository comes first, then the card with more ledger rows.\n",
-        "- `checked` means a person read the held file and recorded the page; `blocked` "
-        "means the file is not in the repository or cannot be read; `open` means nobody "
-        "has looked yet.\n",
-        "- A row whose file is not in the repository is `blocked` by the data, not by a "
-        "person: the queue cannot read what it does not hold.\n\n",
+        "- `checked` means a person read a file with the card's SHA-256 and recorded the "
+        "page; `blocked` means no file with that hash was found; `open` means nobody has "
+        "looked yet.\n",
+        "- The `File at HEAD` column is the narrow test: a tracked file at HEAD carries the "
+        "card's SHA-256. The object database and the checkout can hold the same bytes at "
+        "another path, and the reason of a check names the copy that was read. A row with "
+        "no such copy anywhere is `blocked` by the data, not by a person.\n\n",
         "## Queue (" + str(len(queue)) + ")\n\n",
-        "| # | Card | Group | Cited | File held | Ledger rows | State | Note |\n",
+        "| # | Card | Group | Cited | File at HEAD | Ledger rows | State | Note |\n",
         "|---:|---|---|---|---|---:|---|---|\n",
     ]
     for row in queue:
