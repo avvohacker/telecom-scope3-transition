@@ -2,11 +2,11 @@
 
 Date: 2026-12-13.
 
-This file holds the fifty-six chapter sentences that the claim checks
+This file holds the fifty-eight chapter sentences that the claim checks
 selected for an owner decision: the `unsupported` and `overstated` rows, plus
 two `supported` rows whose sentence also cites a file that is not held. The
 owner approved the first three; they were applied in commit
-`386e22a0cfd1075756eee737d7877052c7e734fc`. The other fifty-three are proposals and
+`386e22a0cfd1075756eee737d7877052c7e734fc`. The other fifty-five are proposals and
 await approval. Each section gives the sentence as it stands, the proposed
 sentence (or the applied sentence for the first three), the page that decides
 it, and the evidence. The state of every section is `applied` or `awaiting
@@ -72,6 +72,8 @@ approval`.
 | 183 | `corpus/24-data-centres-ai-demand.md:93` | `overstated` at §7.5/Category 1 | `awaiting approval` |
 | 184 | `corpus/24-data-centres-ai-demand.md:95` | `overstated` at §7.5/Ch. 2 | `awaiting approval` |
 | 185 | `corpus/24-data-centres-ai-demand.md:99` | `unsupported` at §5.5 Category 2/3 | `awaiting approval` |
+| 198 | `corpus/reference/company-data-cards.md:150` | `overstated` at p. 113 | `awaiting approval` |
+| 200 | `corpus/reference/company-data-cards.md:162` | `overstated` at pp. 382-392 | `awaiting approval` |
 
 ## 171. Shared megawatt-hour: correct the citation
 
@@ -1751,5 +1753,63 @@ Disclose the types and sources of data used, including the percentage calculated
 - §7.3, p. 74: `Companies are required to report a description of the types and sources of data (including activity data, emission factors, and GWP values) used to calculate emissions, and the percentage of emissions calculated using data obtained from suppliers or other value chain partners (see chapter 11).` `Companies are required to report a description of the data quality of reported emissions data (see chapter 11).`
 
 **Why the replacement:** §7.3 requires reporting the types and sources of data, the share calculated from supplier or value-chain-partner data, and the data quality. It does not require disclosure of an "allocation key", a "reporting period" or whether the provider's PCF "covers the same boundary". The proposal aligns the sentence with what §7.3 states.
+
+**State:** `awaiting approval`
+
+## 198. Telefónica 2023 Category 15: correct the page to pp. 113-114
+
+**Chapter and line:** `corpus/reference/company-data-cards.md:150`
+
+**Sentence as it stands:**
+
+```text
+The 2023 headline excludes Category 15 (35,060 tCO2e); including it gives 2,005,643 tCO2e (D) [TELEFONICA-AR-2023, p. 113].
+```
+
+**Proposed sentence — citation route:**
+
+```text
+The 2023 headline excludes Category 15 (35,060 tCO2e); including it gives 2,005,643 tCO2e (D) [TELEFONICA-AR-2023, pp. 113-114].
+```
+
+**Route taken:** citation. I rejected keeping `p. 113` alone: the 35,060 tCO2e figure is on p. 114.
+
+**Page that decides it:** TELEFONICA-AR-2023 p. 113 (PDF p. 113) prints the 2023 Scope 3 headline of 1,970,583 tCO2e and its category footnote (Categories 1, 2, 3, 6 and 11), which exclude Category 15. TELEFONICA-AR-2023 p. 114 (PDF p. 114) states that Category 15 (Investments) amounted to 35,060 tCO2e in 2023.
+
+**Evidence:**
+
+- p. 113: `Scope 3 4 ... 1,970,583` and `4 Scope 3 emissions include the emissions from material categories: Cat.1 (1,026,696 tCO2e), Cat.2 (225,403 tCO2e), Cat.3 (105,225 tCO2e), Cat.6 (34,284 tCO2e) and Cat.11 (578,975 tCO2e).`
+- p. 114: `We also calculate and report other emissions that we consider strategic to our business such as "Category 15. Investments", which in 2023 amounted to 35,060 tCO2e.`
+
+**Why the replacement:** The arithmetic 1,970,583 + 35,060 = 2,005,643 is exact, but the 35,060 value is on p. 114, not p. 113. The citation should read pp. 113-114.
+
+**State:** `awaiting approval`
+
+## 200. Orange 2025 primary-data share: correct the page to pp. 381-392
+
+**Chapter and line:** `corpus/reference/company-data-cards.md:162`
+
+**Sentence as it stands:**
+
+```text
+The 2025 report says 79% of Scope 3 was calculated with primary data. [ORANGE-URD-2025, pp. 382-392]
+```
+
+**Proposed sentence — citation route:**
+
+```text
+The 2025 report says 79% of Scope 3 was calculated with primary data. [ORANGE-URD-2025, pp. 381-392]
+```
+
+**Route taken:** citation. I rejected keeping `pp. 382-392`: the 79% value is on p. 381.
+
+**Page that decides it:** ORANGE-URD-2025 p. 381 (PDF p. 383) prints the E1-6 table with `Percentage of Scope 3 calculated using primary data % 79%`. The following pages (printed pp. 382-392, PDF pp. 384-394) define the percentage and the method but do not state the 79% value.
+
+**Evidence:**
+
+- p. 381 (PDF p. 383): `Percentage of Scope 3 calculated using primary data % 79%`
+- p. 393 (PDF p. 395): `The percentage of emissions calculated using primary data is calculated by an average of the percentages of emissions calculated using primary emission data by category or subcategory weighted by location-based emissions in metric tons of GHG for those same emission categories or subcategories.`
+
+**Why the replacement:** The 79% figure is on printed p. 381, outside the cited range pp. 382-392. The citation should read pp. 381-392.
 
 **State:** `awaiting approval`
