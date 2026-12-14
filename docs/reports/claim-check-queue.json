@@ -3232,6 +3232,188 @@
       "read_from": ".verify/ten2/tim-ar-2025.pdf",
       "sha256": "45e328ae6253ce5ee00b4399ca557272443f5685f7bfa046430686479aa335ee",
       "reason": "TIM-AR-2025 printed p. 188 (PDF p. 188) restates the 2024 gross Scope 3 from 2,025,399.85 to 2,170,925.37 tCO2e by integrating eight additional categories (printed p. 193), so the 2024 first-published figure must not be spliced onto the restated series."
+    },
+    {
+      "order": 221,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 216,
+      "sentence": "The 2025 Scope 3 table covers Categories 1, 2, 3, 4+9, 5, 6, 7, 11, 13 and 15; Categories 8, 10, 12 and 14 are not in the 2025 table. [ATT-GHG-2025, pp. 2, 9]",
+      "key": "ATT-GHG-2025",
+      "page": "pp. 2",
+      "verdict": "supported",
+      "quote": "p. 2: 'AT&T utilizes the operational control approach to consolidate GHG emissions.' and 'network operations in the US and Mexico with additional business customers across the globe'; p. 9: ten rows, 'Category 1: Purchased Goods & Services 2,836,562' through 'Category 15: Investments 17,643 10 100.0% 0.2%'",
+      "source_page": "ATT-GHG-2025 printed pp. 2 and 9 (PDF pp. 2 and 9)",
+      "read_from": ".verify/ten3/att-ghg-2025.pdf",
+      "sha256": "eabc39f970de6cfcf911d1291e4f12a309b4dd1ac44b12861635f8344198b460",
+      "reason": "Printed p. 2 sets the perimeter under operational control with operations in the US and Mexico and business customers worldwide. Printed p. 9 lists exactly ten 2025 Scope 3 rows: Categories 1, 2, 3, 4 (9), 5, 6, 7, 11, 13 and 15. The headings 'Category 8', 'Category 10', 'Category 12' and 'Category 14' do not appear anywhere in the 10-page file, so the four are not in the 2025 table."
+    },
+    {
+      "order": 222,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 218,
+      "sentence": "Operational control; Scope 2 market-based; Scope 3 uses supplier-specific, spend-based and activity data; the inventory applies IPCC AR6 global warming potentials where available and AR5 otherwise. [ATT-GHG-2025, pp. 2-4]",
+      "key": "ATT-GHG-2025",
+      "page": "pp. 2-4",
+      "verdict": "locator wrong",
+      "quote": "p. 2: 'AT&T utilizes the operational control approach to consolidate GHG emissions.'; p. 3: 'Scope 2 Guidance ... for Scope 2 Market-Based emissions', 'Supply Chain Greenhouse Gas Emission Factors v1.4.0, Cornerstone, 2025', '2024 CDP supplier-specific self-reported emissions factors', 'IPCC Sixth Assessment Report (AR6) by default ... AR5'; p. 4: 'AT&T calculates emissions whenever possible, utilizing purchasing records, real estate portfolio systems, flight operations data, HVAC system records and procurement data.'",
+      "source_page": "ATT-GHG-2025 printed pp. 2-4 (PDF pp. 2-4)",
+      "read_from": ".verify/ten3/att-ghg-2025.pdf",
+      "sha256": "eabc39f970de6cfcf911d1291e4f12a309b4dd1ac44b12861635f8344198b460",
+      "reason": "The boundary and the standards are on printed pp. 2-3: operational control, the Scope 2 Guidance for market-based emissions, the Scope 3 Standard, the CDP supplier-specific factors and the Cornerstone supply-chain factors. The activity records behind the figure are on printed p. 4, in the paragraph that names purchasing records, real estate systems, flight operations data, HVAC records and procurement data. The cited p. 7 is the recalculation policy and does not describe the method. Citation corrected from pp. 2-3, 7 to pp. 2-4; the sentence is unchanged."
+    },
+    {
+      "order": 223,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 220,
+      "sentence": "**Source and page.** The exact 2023-2025 figures are in the Corporate Responsibility KPIs table linked from [ATT-2025, KPI table], which also prints location-based Scope 2 of 4,816,513 tCO2e for 2023, 4,479,117 tCO2e for 2024 and 4,553,005 tCO2e for 2025 [ATT-2025, KPI table]; the 2025 Sustainability Update prints the same series at million precision and the 2025 total on p. 13 [ATT-2025, p. 13].",
+      "key": "ATT-2025",
+      "page": "p. 13",
+      "verdict": "supported",
+      "quote": "KPI page, GHG table: 'Scope 2 location-based GHG emissions (MT CO2e) ... 4,816,513 4,479,117 4,553,005' in the 2023, 2024 and 2025 columns; p. 13: 'Total reported emissions 15.23M 12.69M 11.67M'",
+      "source_page": "ATT Corporate Responsibility KPIs, GHG table (web page, no page number); ATT-2025 printed p. 13 (PDF p. 13)",
+      "read_from": ".verify/ten3/att-2025.pdf",
+      "sha256": "12d7782269f6c69433f5cbb1a34ef1f2a0c8878a71a7e663b8ec9c32eaed5862",
+      "reason": "The KPI page prints the GHG table with columns 2022 to 2025; the Scope 2 location-based row reads 4,962,516 (2022), 4,816,513 (2023), 4,479,117 (2024) and 4,553,005 (2025), and the Scope 3 row reads 14,130,075, 11,004,731, 8,540,371 and 7,831,937. Printed p. 13 of the update prints the same series at million precision (total 15.23M, 12.69M, 11.67M), so the six-digit values rest on the KPI table and the PDF gives the rounded check.",
+      "also_read": [
+        {
+          "path": ".verify/ten6/att-kpi-live.html",
+          "sha256": "7f821cd33c1dcd88d485824ea94020b1b08f7e21306a77175935c397cbc2707b"
+        }
+      ]
+    },
+    {
+      "order": 224,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 220,
+      "sentence": "The KPI table carries the 2024 restatement; the update says the 2024 value was restated for a data-methodology adjustment. [ATT-2025, p. 13]",
+      "key": "ATT-2025",
+      "page": "p. 13",
+      "verdict": "supported",
+      "quote": "p. 13: '2024 emissions value has been restated due to adjustment in data methodology.'; KPI page, same footnote under the GHG table: '2024 emissions value has been restated due to adjustment in data methodology.'",
+      "source_page": "ATT-2025 printed p. 13 (PDF p. 13); ATT Corporate Responsibility KPIs, footnote to the GHG table",
+      "read_from": ".verify/ten3/att-2025.pdf",
+      "sha256": "12d7782269f6c69433f5cbb1a34ef1f2a0c8878a71a7e663b8ec9c32eaed5862",
+      "reason": "The footnote '2024 emissions value has been restated due to adjustment in data methodology.' prints at the foot of p. 13 of the update. The same footnote prints on the KPI page under the GHG table, and the 2024 column there carries the restated 545,052 and 3,603,725 figures, so both places carry the restatement.",
+      "also_read": [
+        {
+          "path": ".verify/ten6/att-kpi-live.html",
+          "sha256": "7f821cd33c1dcd88d485824ea94020b1b08f7e21306a77175935c397cbc2707b"
+        }
+      ]
+    },
+    {
+      "order": 225,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 222,
+      "sentence": "**GSMA comparison.** Scope 3 is 67.1% of the market-based footprint, below the GSMA aggregate of 73% [GSMA-MNZ-2026, p. 14].",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 14",
+      "verdict": "supported",
+      "quote": "p. 14, Figure 6: 'Scope 3 73%' beside 'Scope 1 2%' and 'Scope 2 (market-based) 25%'",
+      "source_page": "GSMA-MNZ-2026 printed p. 14 (PDF p. 16)",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "Printed p. 14 (PDF p. 16), Figure 6, prints the mobile industry's 2024 split: Scope 1 2%, Scope 2 market-based 25% and Scope 3 73%. The AT&T share is arithmetic on the KPI table: 7,831,937 / 11,666,888 = 67.13%, printed as 67.1%.",
+      "also_read": [
+        {
+          "path": ".verify/ten6/att-kpi-live.html",
+          "sha256": "7f821cd33c1dcd88d485824ea94020b1b08f7e21306a77175935c397cbc2707b"
+        }
+      ]
+    },
+    {
+      "order": 226,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 222,
+      "sentence": "Category 1 is 36.2% of Scope 3 and Category 2 is 28.3%, so Category 1+2 is 64.5%, against the GSMA's approximate 37%, 15% and 52% [GSMA-MNZ-2026, p. 33].",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 33",
+      "verdict": "supported",
+      "quote": "p. 33: 'Category 1 accounting for 37% and Category 2 for 15%'; KPI page, FY25 Scope 3 sources: 'Category 1: Purchased Goods and Services 2,836,562', 'Category 2: Capital Goods 2,214,103'",
+      "source_page": "GSMA-MNZ-2026 printed p. 33 (PDF p. 35); ATT Corporate Responsibility KPIs, 2025 Scope 3 sources table",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "Printed p. 33 (PDF p. 35) prints Category 1 at 37% and Category 2 at 15% of operators' Scope 3, so the GSMA pair sums to 52%. The AT&T shares are arithmetic on the KPI table: 2,836,562 / 7,831,937 = 36.2% and 2,214,103 / 7,831,937 = 28.3%, a sum of 64.5%, which printed p. 9 of the Basis of Calculations also prints as 36.2%, 28.3% and a cumulative 64.5%.",
+      "also_read": [
+        {
+          "path": ".verify/ten6/att-kpi-live.html",
+          "sha256": "7f821cd33c1dcd88d485824ea94020b1b08f7e21306a77175935c397cbc2707b"
+        }
+      ]
+    },
+    {
+      "order": 227,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 224,
+      "sentence": "The 2025 category lines sum to 7,831,938 tCO2e, one tonne above the reported total. [ATT-2025, KPI table]",
+      "key": "ATT-2025",
+      "page": "",
+      "verdict": "supported",
+      "quote": "KPI page: 'Scope 3 GHG emissions (MT CO2e) ... 7,831,937'; FY25 lines 2,836,562 + 2,214,103 + 989,006 + 105,733 + 78,884 + 54,746 + 463,597 + 325,923 + 745,741 + 17,643",
+      "source_page": "ATT Corporate Responsibility KPIs, GHG table and 2025 Scope 3 sources table (web page, no page number)",
+      "read_from": ".verify/ten6/att-kpi-live.html",
+      "sha256": "7f821cd33c1dcd88d485824ea94020b1b08f7e21306a77175935c397cbc2707b",
+      "reason": "The ten FY25 category lines on the KPI page sum to 7,831,938 tCO2e; the Scope 3 row of the same GHG table prints 7,831,937, so the category lines are one tonne above the reported total. Printed p. 9 of the Basis of Calculations prints the same ten lines under 'Scope 3 Emissions by Reporting Category'.",
+      "also_read": [
+        {
+          "path": ".verify/ten3/att-ghg-2025.pdf",
+          "sha256": "eabc39f970de6cfcf911d1291e4f12a309b4dd1ac44b12861635f8344198b460"
+        }
+      ]
+    },
+    {
+      "order": 228,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 238,
+      "sentence": "**Source and page.** 2023 and 2024: [VERIZON-2024, p. 18].",
+      "key": "VERIZON-2024",
+      "page": "p. 18",
+      "verdict": "supported",
+      "quote": "p. 18: 'Scope 2 (location-based) 4,006,874 3,511,076 3,596,917 10%'; 'Scope 3 18,979,748 15,124,184 13,743,238 28%'; columns 2019, 2023, 2024",
+      "source_page": "VERIZON-2024 printed p. 18 (PDF p. 18)",
+      "read_from": ".verify/ten3/verizon-2024.pdf",
+      "sha256": "2c915f3c7b19ea0ed488d52cbaa901289b040ee490a82c4733c5f0901c59a3bd",
+      "reason": "Printed p. 18 (PDF p. 18) carries the '2024 GHG emissions breakdown' table with 2019, 2023 and 2024 columns. The 2023 and 2024 Scope 1, Scope 2 location-based and market-based, and Scope 3 values all print there, so both years of the card rest on that page."
+    },
+    {
+      "order": 229,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 238,
+      "sentence": "2025: [VERIZON-2025, p. 1]; location-based Scope 2 is 3,511,076 tCO2e for 2023 and 3,596,917 tCO2e for 2024 [VERIZON-2024, p. 18], and 3,335,994 tCO2e for 2025 [VERIZON-2025, p. 1].",
+      "key": "VERIZON-2024",
+      "page": "p. 18",
+      "verdict": "locator wrong",
+      "quote": "p. 18: 'Scope 2 (location-based) 4,006,874 3,511,076 3,596,917'; Appendix A schedule of select environmental metrics, printed p. 1 (PDF p. 3): 'Scope 2 GHG emissions (location-based) ... 3,335,994'",
+      "source_page": "VERIZON-2024 printed p. 18 (PDF p. 18); VERIZON-2025 printed p. 1 (PDF p. 3)",
+      "read_from": ".verify/ten3/verizon-2024.pdf",
+      "sha256": "2c915f3c7b19ea0ed488d52cbaa901289b040ee490a82c4733c5f0901c59a3bd",
+      "reason": "The 2023 and 2024 values, 3,511,076 and 3,596,917, print in the table on printed p. 18 of the 2024 update. The 2025 value, 3,335,994, prints in the schedule of select environmental metrics on printed p. 1 of Appendix A (PDF p. 3), not on printed p. 3, which is the Scope 3 category schedule and carries no Scope 2 row. Citation corrected from p. 3 to p. 1 for that value; the next sentence keeps p. 3 for the category schedule, where it is right.",
+      "also_read": [
+        {
+          "path": ".verify/l25/verizon-2025.pdf",
+          "sha256": "8ddb98911eec4c358628b7798472098dcc9290089fd3e68e586d16de898365bf"
+        }
+      ]
+    },
+    {
+      "order": 230,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 240,
+      "sentence": "**GSMA comparison.** Scope 3 is 91.2% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14].",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 14",
+      "verdict": "supported",
+      "quote": "p. 14, Figure 6: 'Scope 3 73%'; VERIZON-2025 printed p. 1 (PDF p. 3): 'Scope 3 GHG emissions ... 11,999,234', 'Total scopes 1 & 2 (market-based)' components 283,397 and 878,832",
+      "source_page": "GSMA-MNZ-2026 printed p. 14 (PDF p. 16); VERIZON-2025 printed p. 1 (PDF p. 3)",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "Printed p. 14 (PDF p. 16) prints the 73% Scope 3 share for the GSMA aggregate. The Verizon share is arithmetic on its 2025 schedule: 11,999,234 / (11,999,234 + 283,397 + 878,832) = 91.17%, printed as 91.2%.",
+      "also_read": [
+        {
+          "path": ".verify/l25/verizon-2025.pdf",
+          "sha256": "8ddb98911eec4c358628b7798472098dcc9290089fd3e68e586d16de898365bf"
+        }
+      ]
     }
   ]
 }

@@ -3997,7 +3997,7 @@ TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalon
 
 **Perimeter.** AT&T Inc. reports global operations under operational control, with network operations in the United States and Mexico and business customers worldwide. The 2025 Scope 3 table covers Categories 1, 2, 3, 4+9, 5, 6, 7, 11, 13 and 15; Categories 8, 10, 12 and 14 are not in the 2025 table. [ATT-GHG-2025, pp. 2, 9]
 
-**Method.** GHG Protocol Corporate Standard, Scope 2 Guidance and Corporate Value Chain Standard. Operational control; Scope 2 market-based; Scope 3 uses supplier-specific, spend-based and activity data; the inventory applies IPCC AR6 global warming potentials where available and AR5 otherwise. [ATT-GHG-2025, pp. 2-3, 7]
+**Method.** GHG Protocol Corporate Standard, Scope 2 Guidance and Corporate Value Chain Standard. Operational control; Scope 2 market-based; Scope 3 uses supplier-specific, spend-based and activity data; the inventory applies IPCC AR6 global warming potentials where available and AR5 otherwise. [ATT-GHG-2025, pp. 2-4]
 
 **Source and page.** The exact 2023-2025 figures are in the Corporate Responsibility KPIs table linked from [ATT-2025, KPI table], which also prints location-based Scope 2 of 4,816,513 tCO2e for 2023, 4,479,117 tCO2e for 2024 and 4,553,005 tCO2e for 2025 [ATT-2025, KPI table]; the 2025 Sustainability Update prints the same series at million precision and the 2025 total on p. 13 [ATT-2025, p. 13]. The KPI table carries the 2024 restatement; the update says the 2024 value was restated for a data-methodology adjustment. [ATT-2025, p. 13]
 
@@ -4017,7 +4017,7 @@ TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalon
 
 **Method.** GHG Protocol Corporate Standard, Scope 2 Guidance and Corporate Value Chain Standard. Scope 2 is market-based in the table; Scope 3 uses spend-based and supplier-specific data for purchased goods and capital goods, with activity data for the other categories. The 2025 schedule received limited assurance from Ernst & Young LLP. [VERIZON-2025, pp. 1-3; VERIZON-2024, p. 18]
 
-**Source and page.** 2023 and 2024: [VERIZON-2024, p. 18]. 2025: [VERIZON-2025, p. 1]; location-based Scope 2 is 3,511,076 tCO2e for 2023 and 3,596,917 tCO2e for 2024 [VERIZON-2024, p. 18], and 3,335,994 tCO2e for 2025 [VERIZON-2025, p. 3]. The Scope 3 category schedule is [VERIZON-2025, p. 3]. The 2025 report recalculated the 2019 baseline to 18,189,022 tCO2e after emission-factor and boundary updates, but it does not restate 2023 or 2024. [VERIZON-2025, pp. 3-4]
+**Source and page.** 2023 and 2024: [VERIZON-2024, p. 18]. 2025: [VERIZON-2025, p. 1]; location-based Scope 2 is 3,511,076 tCO2e for 2023 and 3,596,917 tCO2e for 2024 [VERIZON-2024, p. 18], and 3,335,994 tCO2e for 2025 [VERIZON-2025, p. 1]. The Scope 3 category schedule is [VERIZON-2025, p. 3]. The 2025 report recalculated the 2019 baseline to 18,189,022 tCO2e after emission-factor and boundary updates, but it does not restate 2023 or 2024. [VERIZON-2025, pp. 3-4]
 
 **GSMA comparison.** Scope 3 is 91.2% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14]. Category 1 is 71.0% of Scope 3 and Category 2 is 4.3%, so Category 1+2 is 75.3%, against the GSMA's approximate 37%, 15% and 52% [GSMA-MNZ-2026, p. 33]. Category 11 is 18.6%; Category 15 is not calculated. The very high Category 1 share reflects network, device and services procurement.
 
