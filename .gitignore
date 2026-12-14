@@ -3,3 +3,4 @@ __pycache__/
 docs/dist/*
 !docs/dist/v[0-9]*/
 sources_cache/
+.web-archive/

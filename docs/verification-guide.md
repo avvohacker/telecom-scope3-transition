@@ -353,6 +353,48 @@ That is why the program, the version and the options are declared here and in
 the report. The text itself is never shipped, so a reader who does not hold the
 PDF cannot compare anything.
 
+### Web source fingerprints
+
+Commands:
+
+```
+python3 tools/web_source_archive.py --url <url> --id <source-id>
+python3 tools/build_web_fingerprints.py --check
+python3 tools/check_web_fingerprints.py --check
+```
+
+What they prove: the first command fetches one web source, saves a local copy
+under `.web-archive/` (gitignored), and prints the fingerprint of its normalized
+content. The second checks that `docs/reports/web-fingerprints.md` matches
+what the generator would write. The third checks that every cited web source
+appears in that report and that, when a local archive exists, re-normalization
+gives the same fingerprint.
+
+What they do not prove: that the page still says what it said when we read it.
+A web page can change or disappear at any time. The fingerprint records what we
+read and when; it does not freeze the page.
+
+Normalization: decode the response as UTF-8 (replace invalid bytes); remove HTML
+tags; collapse every run of whitespace to a single space; strip leading and
+trailing whitespace; SHA-256 of the resulting string encoded as UTF-8.
+
+How a reader compares: fetch the same address, apply the normalization, and
+compare the SHA-256 with the `fingerprint` column. A match means the page we
+read is the page you read. A mismatch means the page changed or one of the two
+extractions differs, and our references to it must not be trusted as-is.
+
+Expected output: the fingerprint (64 hex characters) for the first command;
+`OK: web-fingerprints.md is up to date` and `OK: every web source is in the
+fingerprint report` for the other two.
+
+Weakness: 8 of the 14 web sources answered HTTP 403 when we fetched them
+(Sciencedirect, ISO, Ericsson, IEA, GSMA Intelligence, Nokia, OECD, Belkhir).
+Their rows carry the status code and no fingerprint, so they are visible as
+unverified rather than silently passing. A reader who holds a copy of one of
+those pages can still compute its fingerprint and add it.
+
+Report: `docs/reports/web-fingerprints.md`.
+
 ### Value verification
 
 Command:
@@ -441,6 +483,10 @@ With only the repository and a Python 3 and Node installation, you can reproduce
   text extracted with the declared procedure, so a reader who holds the same PDF
   can compare their own extraction with ours. The text itself is not shipped;
   only the fingerprint is.
+- Web source fingerprints: for every cited web source, the fingerprint of its
+  normalized content, with the retrieval timestamp and the HTTP status code, so
+  a reader who fetches the same address can compare. 6 of the 14 answered 200;
+  8 answered 403 and carry no fingerprint. The archived text is not shipped.
 - Build pages: every generated page follows its data.
 - Tests: the tool logic holds against the fixtures.
 
