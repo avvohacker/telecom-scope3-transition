@@ -218,27 +218,32 @@ GROUP_NAMES = {
 }
 
 
+def row_state(row, checks):
+    """Return (state, note) for one queue row.
+
+    The one rule that turns a card into open, checked or blocked. The page and
+    the evidence-coverage join both read it, so a card cannot be checked on one
+    page and open on another.
+    """
+    entry = checks.get(row["key"])
+    if entry and entry.get("state") == "blocked":
+        return "blocked", entry.get("reason", "")
+    if entry and entry.get("verdict"):
+        return "checked", "%s, %s" % (entry["verdict"], entry.get("page", "no page"))
+    if not row["held"]:
+        # A file we do not hold is a fact about the holdings, not a person's
+        # decision: the row is blocked by the data itself.
+        return "blocked", "no tracked file under `.verify/` has the card's SHA-256"
+    return "open", ""
+
+
 def render(queue, record, today=None):
     """Render the queue page."""
     today = today or datetime.date.today().isoformat()
     checks = {entry.get("key"): entry for entry in record.get("checks", [])
               if isinstance(entry, dict) and entry.get("key")}
     for row in queue:
-        entry = checks.get(row["key"])
-        if entry and entry.get("state") == "blocked":
-            row["state"] = "blocked"
-            row["note"] = entry.get("reason", "")
-        elif entry and entry.get("verdict"):
-            row["state"] = "checked"
-            row["note"] = "%s, %s" % (entry["verdict"], entry.get("page", "no page"))
-        elif not row["held"]:
-            # A file we do not hold is a fact about the holdings, not a
-            # person's decision: the row is blocked by the data itself.
-            row["state"] = "blocked"
-            row["note"] = "no tracked file under `.verify/` has the card's SHA-256"
-        else:
-            row["state"] = "open"
-            row["note"] = ""
+        row["state"], row["note"] = row_state(row, checks)
 
     counts = {"open": 0, "checked": 0, "blocked": 0}
     for row in queue:
