@@ -31,7 +31,7 @@ class ClaimCheckQueueTest(unittest.TestCase):
     def test_the_record_holds_the_first_one_hundred_and_thirty_rows(self):
         data = json.loads(RECORD.read_text(encoding="utf-8"))
         self.assertEqual(data["queue_size"], 270)
-        self.assertEqual([check["order"] for check in data["checks"]], list(range(1, 181)))
+        self.assertEqual([check["order"] for check in data["checks"]], list(range(1, 191)))
 
     def test_every_check_keeps_the_three_fields(self):
         data = json.loads(RECORD.read_text(encoding="utf-8"))
@@ -59,8 +59,8 @@ class ClaimCheckQueueTest(unittest.TestCase):
     def test_the_summary_names_the_next_row(self):
         page = PAGE.read_text(encoding="utf-8")
         self.assertIn(
-            "**Queue:** 270 sentences; **checked:** 180; **verdicts:** "
-            "supported 126, overstated 34, unsupported 15, not checkable 2, covered 3; **next row:** 181.",
+            "**Queue:** 270 sentences; **checked:** 190; **verdicts:** "
+            "supported 131, overstated 36, unsupported 18, not checkable 2, covered 3; **next row:** 191.",
             page,
         )
 

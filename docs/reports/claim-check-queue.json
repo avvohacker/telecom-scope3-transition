@@ -2637,6 +2637,160 @@
           "page": "Annex IV, printed pp. 16-17 (PDF pp. 18-19)"
         }
       ]
+    },
+    {
+      "order": 181,
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 89,
+      "sentence": "PUE captures some of this, but not the carbon intensity of the grid or the embodied emissions of the equipment. `[ISO-IEC-30134-2, §3.1.2]` `[EU-DC-2024, Annex III]`",
+      "key": "EU-DC-2024",
+      "page": "",
+      "verdict": "unsupported",
+      "quote": "Annex III, printed p. 15 (PDF p. 15): `Power Usage Effectiveness (PUE) EDC and EIT, as both defined in Annex II, shall be used to calculate the PUE of a data centre: PUE = EDC/EIT;` plus the WUE, ERF and REF formulas. No statement about what PUE fails to capture.",
+      "source_page": "EU-DC-2024 Annex III, printed p. 15 (PDF p. 15)",
+      "read_from": ".verify/lotto10/cellar-32024R1364.pdf",
+      "sha256": "8d14e946f76d9c7c41116dd0228addba16053e7221cbf96d103863f349599f34",
+      "reason": "EU-DC-2024 Annex III lists the calculation methods for PUE, WUE, ERF and REF; it does not state that PUE omits the carbon intensity of the grid or the embodied emissions of the equipment. The other cited source, ISO-IEC-30134-2, is metadata-only (no file held), so its support for that clause could not be verified."
+    },
+    {
+      "order": 182,
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 91,
+      "sentence": "Hardware lifetime extension, refurbishment and reuse reduce annual embodied emissions; the accounting treatment depends on whether the asset is owned or purchased as a service. `[GHGP-S3, §5.5, Category 2]`",
+      "key": "GHGP-S3",
+      "page": "",
+      "verdict": "unsupported",
+      "quote": "§5.5 Category 2, printed p. 39 (PDF p. 41): `This category includes all upstream (i.e., cradle-to-gate) emissions from the production of capital goods purchased or acquired by the reporting company in the reporting year.` `In financial accounting, capital goods ... are typically depreciated or amortized over the life of the asset. For purposes of accounting for scope 3 emissions companies should not depreciate, discount, or amortize the emissions from the production of capital goods over time. Instead companies should account for the total cradle-to-gate emissions of purchased capital goods in the year of acquisition.`",
+      "source_page": "GHGP-S3 §5.5, Category 2, printed p. 39 (PDF p. 41)",
+      "read_from": ".verify/sources/ghgp-s3.pdf",
+      "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
+      "reason": "GHGP-S3 Category 2 defines capital goods as cradle-to-gate emissions of purchased or acquired capital goods and requires them to be accounted in full in the year of acquisition rather than depreciated. It does not mention hardware lifetime extension, refurbishment or reuse reducing annual embodied emissions, nor does it condition the accounting treatment on whether the asset is owned or purchased as a service."
+    },
+    {
+      "order": 183,
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 93,
+      "sentence": "Procurement matters for both operational and embodied emissions: renewable electricity contracts that meet the Scope 2 quality criteria, low-carbon concrete and steel, and supplier PCFs with a declared boundary. `[GHGP-S2, §7.5]` `[GHGP-S3, §5.5, Category 1]`",
+      "key": "GHGP-S2",
+      "page": "",
+      "verdict": "overstated",
+      "quote": "GHGP-S2 §7.5, printed pp. 60-62 (PDF pp. 62-64): `All contractual instruments used in the market-based method for scope 2 accounting shall: 1. Convey the direct GHG emission rate attribute ... 2. Be the only instruments that carry the GHG emission rate attribute claim ... 3. Be tracked and redeemed, retired, or canceled ... 4. Be issued and redeemed as close as possible ... 5. Be sourced from the same market ...` `Further explanation on select Scope 2 Quality Criteria can be found in Section 7.5.` GHGP-S3 §5.5 Category 1, printed p. 38 (PDF p. 40): `This category includes all upstream (i.e., cradle-to-gate) emissions from the production of products purchased or acquired by the reporting company in the reporting year. Products include both goods (tangible products) and services (intangible products).`",
+      "source_page": "GHGP-S2 §7.5, printed pp. 60-62 (PDF pp. 62-64); GHGP-S3 §5.5, Category 1, printed p. 38 (PDF p. 40)",
+      "read_from": ".verify/sources/ghgp-s2.pdf",
+      "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
+      "reason": "GHGP-S2 §7.5 sets the quality criteria for contractual instruments used in the market-based method (renewable electricity contracts), and GHGP-S3 Category 1 defines purchased goods and services as cradle-to-gate emissions. Neither cited paragraph mentions low-carbon concrete and steel or supplier product carbon footprints with a declared boundary.",
+      "also_read": [
+        {
+          "path": ".verify/sources/ghgp-s3.pdf",
+          "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
+          "page": "§5.5, Category 1, printed p. 38 (PDF p. 40)"
+        }
+      ]
+    },
+    {
+      "order": 184,
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 95,
+      "sentence": "The common pitfalls are treating PUE as a target rather than a diagnostic, claiming renewable electricity without the contractual chain, ignoring embodied emissions because they are hard to measure, double counting a provider's electricity in the customer's Scope 2, using spend-based factors for AI hardware whose price is volatile, and assuming that efficiency reduces total demand when it may lower the cost of consuming more. `[GHGP-S2, §7.5]` `[IEA-ENERGY-AI, Ch. 2, \"Energy for AI\"]`",
+      "key": "GHGP-S2",
+      "page": "",
+      "verdict": "overstated",
+      "quote": "GHGP-S2 §7.5, printed pp. 60-62 (PDF pp. 62-64): `The environmental integrity of the market-based method depends on ensuring that contractual instruments reliably and uniquely convey GHG emission rate claims to consumers.` `Criteria 1. Conveying GHG emission rate claims.` plus the quality criteria 1-5 and the warning that without a reliable tracking system `weakens the ability for consumer decisions to influence market supply` and that missing residual mix `may result in double counting between electricity consumers.`",
+      "source_page": "GHGP-S2 §7.5, printed pp. 60-62 (PDF pp. 62-64)",
+      "read_from": ".verify/sources/ghgp-s2.pdf",
+      "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
+      "reason": "GHGP-S2 §7.5 supports the pitfalls about claiming renewable electricity without the contractual chain and double counting a provider's electricity in the customer's Scope 2. The IEA Energy and AI text supports the rebound-effect pitfall (efficiency lowering cost and inducing more consumption). The pitfalls about treating PUE as a target rather than a diagnostic, ignoring embodied emissions because they are hard to measure, and using spend-based factors for AI hardware whose price is volatile are not stated in either cited source."
+    },
+    {
+      "order": 185,
+      "file": "corpus/24-data-centres-ai-demand.md",
+      "line": 99,
+      "sentence": "Report the operational, embodied and upstream parts separately. `[ISO-IEC-30134-2, §3.1.2]` `[GHGP-S3, §5.5, Category 2]` `[GHGP-S3, §5.5, Category 3]`",
+      "key": "GHGP-S3",
+      "page": "",
+      "verdict": "unsupported",
+      "quote": "§5.5 Category 2, printed p. 39 (PDF p. 41): `This category includes all upstream (i.e., cradle-to-gate) emissions from the production of capital goods purchased or acquired by the reporting company in the reporting year.` §5.5 Category 3, printed p. 41 (PDF p. 43): `This category includes emissions related to the production of fuels and energy purchased and consumed by the reporting company in the reporting year that are not included in scope 1 or scope 2.`",
+      "source_page": "GHGP-S3 §5.5, Category 2, printed p. 39 (PDF p. 41); Category 3, printed p. 41 (PDF p. 43)",
+      "read_from": ".verify/sources/ghgp-s3.pdf",
+      "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
+      "reason": "GHGP-S3 Categories 2 and 3 define the scope of capital-goods and fuel- and energy-related emissions; they do not require or describe reporting the operational, embodied and upstream parts separately. ISO-IEC-30134-2 is metadata-only (no file held), so its support for that clause could not be verified."
+    },
+    {
+      "order": 186,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 106,
+      "sentence": "The inventory covers 12 of the 15 GHG Protocol categories; categories 8 (upstream leased assets), 10 (processing of sold products) and 14 (franchises) are excluded as not relevant. [DT-AR-2025, pp. 132-133, 264]",
+      "key": "DT-AR-2025",
+      "page": "pp. 132-133",
+      "verdict": "supported",
+      "quote": "p. 133 (PDF p. 133): `Scope 3 GHG emission categories comprise all indirect GHG emissions that occur in a company's value chain, both upstream and downstream. These categories are described in the GHG Protocol and comprise 15 specific types of emissions ranging from the production of raw materials up to the use and disposal of the products. Deutsche Telekom does not cover category 8 \"Upstream leased assets,\" category 10 \"Processing of sold products,\" and category 14 \"Franchises\" because these are not relevant for our business model.`",
+      "source_page": "DT-AR-2025 p. 133 (PDF p. 133)",
+      "read_from": ".verify/ten/dt-ar-2025.pdf",
+      "sha256": "de5d9b0705793c4bf0b994b52ecc242800d79ee18736958dbff32aade7b79a5c",
+      "reason": "The report states that the GHG Protocol comprises 15 specific types of Scope 3 emissions and that Deutsche Telekom does not cover categories 8, 10 and 14 because they are not relevant. The remaining 12 categories are therefore covered, matching the sentence."
+    },
+    {
+      "order": 187,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 108,
+      "sentence": "Categories 1 and 2 use supplier-specific emissions factors per euro of procurement, with fallbacks. [DT-AR-2025, pp. 132-134]",
+      "key": "DT-AR-2025",
+      "page": "pp. 132-134",
+      "verdict": "supported",
+      "quote": "p. 134 (PDF p. 134): `1. Purchased goods and services Emissions factors per euro, which are based on our suppliers' Scope 1-3 emissions data divided by their total revenue, are taken from CDP questionnaires and multiplied by the order volume in the relevant procurement categories. If no CDP factors are available for a given supplier, we normally calculate an average emissions factor in the corresponding procurement category for this supplier. For 48 % of emissions in category 1 from suppliers without CDP data, we use the Comprehensive Environmental Data Archive (CEDA) database ...` `2. Capital goods Similar procedure to Scope 3 category 1.`",
+      "source_page": "DT-AR-2025 p. 134 (PDF p. 134)",
+      "read_from": ".verify/ten/dt-ar-2025.pdf",
+      "sha256": "de5d9b0705793c4bf0b994b52ecc242800d79ee18736958dbff32aade7b79a5c",
+      "reason": "The report states that category 1 uses emissions factors per euro based on suppliers' Scope 1-3 data divided by total revenue, from CDP questionnaires, multiplied by order volume, with an average-factor fallback and a CEDA fallback for suppliers without CDP data, and that category 2 follows a similar procedure. This matches the sentence."
+    },
+    {
+      "order": 188,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 110,
+      "sentence": "**Source and page.** 2025 and restated 2024: [DT-AR-2025, p. 133].",
+      "key": "DT-AR-2025",
+      "page": "p. 133",
+      "verdict": "supported",
+      "quote": "p. 133 (PDF p. 133): `t CO2e emissions, Scope 3 (total) ... 2025 8,507,234 ... 2024 9,733,536` with the note `The figures for 2024 were adjusted retrospectively in the reporting year due to updated emissions factors and changes in methods and structures applied.`",
+      "source_page": "DT-AR-2025 p. 133 (PDF p. 133)",
+      "read_from": ".verify/ten/dt-ar-2025.pdf",
+      "sha256": "de5d9b0705793c4bf0b994b52ecc242800d79ee18736958dbff32aade7b79a5c",
+      "reason": "The report's p. 133 table prints the 2025 Scope 3 total and the restated 2024 figure, with a note that the 2024 figure was adjusted retrospectively. This matches the sentence."
+    },
+    {
+      "order": 189,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 110,
+      "sentence": "Location-based Scope 2 is 3,979,565 tCO2e for 2023 [DT-AR-2024, p. 135], and 4,002,218 tCO2e for 2024 and 3,736,800 tCO2e for 2025 [DT-AR-2025, p. 133].",
+      "key": "DT-AR-2024",
+      "page": "p. 135",
+      "verdict": "supported",
+      "quote": "DT-AR-2024 p. 135 (PDF p. 135): `t CO2e emissions Scope 2 (location-based) ... 2024 4,002,218 ... 2023 3,979,565`. DT-AR-2025 p. 133 (PDF p. 133): `t CO2e emissions, Scope 2 (location-based) ... 2025 3,736,800 ... 2024 4,002,218`.",
+      "source_page": "DT-AR-2024 p. 135 (PDF p. 135); DT-AR-2025 p. 133 (PDF p. 133)",
+      "read_from": ".verify/ten/dt-ar-2024.pdf",
+      "sha256": "4062b3a48b145ff91077d99f99e17e0e1f968d493f2b807bb66336340e62fa66",
+      "reason": "The 2024 report's p. 135 table prints location-based Scope 2 of 3,979,565 tCO2e for 2023, and the 2025 report's p. 133 table prints 4,002,218 tCO2e for 2024 and 3,736,800 tCO2e for 2025. All three figures match the sentence.",
+      "also_read": [
+        {
+          "path": ".verify/ten/dt-ar-2025.pdf",
+          "sha256": "de5d9b0705793c4bf0b994b52ecc242800d79ee18736958dbff32aade7b79a5c",
+          "page": "p. 133 (PDF p. 133)"
+        }
+      ]
+    },
+    {
+      "order": 190,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 112,
+      "sentence": "**GSMA comparison.** Scope 3 is 97.3% of the market-based footprint, against the GSMA aggregate of 73% [GSMA-MNZ-2026, p. 14].",
+      "key": "GSMA-MNZ-2026",
+      "page": "p. 14",
+      "verdict": "supported",
+      "quote": "p. 16 (PDF p. 16): `Value chain emissions (Scope 3) were an estimated 310 MtCO2e or around three-quarters of the industry's total emissions.` `Figure 6 Mobile industry emissions by scope, 2024 ... Scope 3 73%` `Nearly three-quarters of mobile operators' overall emissions come from supply chains and customers`.",
+      "source_page": "GSMA-MNZ-2026 p. 16 (PDF p. 16)",
+      "read_from": ".verify/sources/gsma-2026.pdf",
+      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
+      "reason": "The GSMA report states that value chain (Scope 3) emissions are around three-quarters of the industry's total emissions and prints Scope 3 as 73% in Figure 6. The 97.3% is Deutsche Telekom's own share from its 2025 report, not a GSMA figure, so the sentence attributes only the 73% aggregate to GSMA."
     }
   ]
 }

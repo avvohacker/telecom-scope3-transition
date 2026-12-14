@@ -2,11 +2,11 @@
 
 Date: 2026-12-13.
 
-This file holds the fifty-one chapter sentences that the claim checks
+This file holds the fifty-six chapter sentences that the claim checks
 selected for an owner decision: the `unsupported` and `overstated` rows, plus
 two `supported` rows whose sentence also cites a file that is not held. The
 owner approved the first three; they were applied in commit
-`386e22a0cfd1075756eee737d7877052c7e734fc`. The other forty-eight are proposals and
+`386e22a0cfd1075756eee737d7877052c7e734fc`. The other fifty-three are proposals and
 await approval. Each section gives the sentence as it stands, the proposed
 sentence (or the applied sentence for the first three), the page that decides
 it, and the evidence. The state of every section is `applied` or `awaiting
@@ -67,6 +67,11 @@ approval`.
 | 175 | `corpus/24-data-centres-ai-demand.md:77` | `unsupported` at §7.3 | `awaiting approval` |
 | 177 | `corpus/24-data-centres-ai-demand.md:83` | `overstated` at AR 24(g) | `awaiting approval` |
 | 180 | `corpus/24-data-centres-ai-demand.md:85` | `unsupported` at ch. 11/Annex IV | `awaiting approval` |
+| 181 | `corpus/24-data-centres-ai-demand.md:89` | `unsupported` at Annex III | `awaiting approval` |
+| 182 | `corpus/24-data-centres-ai-demand.md:91` | `unsupported` at §5.5 Category 2 | `awaiting approval` |
+| 183 | `corpus/24-data-centres-ai-demand.md:93` | `overstated` at §7.5/Category 1 | `awaiting approval` |
+| 184 | `corpus/24-data-centres-ai-demand.md:95` | `overstated` at §7.5/Ch. 2 | `awaiting approval` |
+| 185 | `corpus/24-data-centres-ai-demand.md:99` | `unsupported` at §5.5 Category 2/3 | `awaiting approval` |
 
 ## 171. Shared megawatt-hour: correct the citation
 
@@ -203,6 +208,140 @@ For AI, it also states the hardware mix, the assumed lifetime and whether traini
 **State:** `awaiting approval`
 
 **Commit that applied the first three:** `386e22a0cfd1075756eee737d7877052c7e734fc`.
+
+## 181. PUE limits: drop the unsupported EU-DC citation
+
+**Chapter and line:** `corpus/24-data-centres-ai-demand.md:89`
+
+**Sentence as it stands:**
+
+```text
+PUE captures some of this, but not the carbon intensity of the grid or the embodied emissions of the equipment. `[ISO-IEC-30134-2, §3.1.2]` `[EU-DC-2024, Annex III]`
+```
+
+**Proposed sentence:**
+
+```text
+PUE captures some of this, but not the carbon intensity of the grid or the embodied emissions of the equipment. `[ISO-IEC-30134-2, §3.1.2]`
+```
+
+**Page that decides it:** EU-DC-2024 Annex III, printed p. 15 (PDF p. 15), lists the calculation methods for PUE, WUE, ERF and REF; it does not state that PUE omits the carbon intensity of the grid or the embodied emissions of the equipment. ISO-IEC-30134-2 is metadata-only (no file held), so its support for that clause could not be verified.
+
+**Evidence:**
+
+- EU-DC-2024 Annex III, p. 15: `Power Usage Effectiveness (PUE) EDC and EIT, as both defined in Annex II, shall be used to calculate the PUE of a data centre: PUE = EDC/EIT;` plus the WUE, ERF and REF formulas. No statement about what PUE fails to capture.
+
+**Why the replacement:** The cited EU-DC-2024 paragraph does not support the limitation claim. The proposal removes that citation; the sentence keeps the ISO citation, which is not held and could not be verified.
+
+**State:** `awaiting approval`
+
+## 182. Hardware lifetime: drop the unsupported citation
+
+**Chapter and line:** `corpus/24-data-centres-ai-demand.md:91`
+
+**Sentence as it stands:**
+
+```text
+Hardware lifetime extension, refurbishment and reuse reduce annual embodied emissions; the accounting treatment depends on whether the asset is owned or purchased as a service. `[GHGP-S3, §5.5, Category 2]`
+```
+
+**Proposed sentence:**
+
+```text
+Hardware lifetime extension, refurbishment and reuse reduce annual embodied emissions; the accounting treatment depends on whether the asset is owned or purchased as a service.
+```
+
+**Page that decides it:** GHGP-S3 §5.5, Category 2, printed p. 39 (PDF p. 41), defines capital goods as cradle-to-gate emissions of purchased or acquired capital goods and requires them to be accounted in full in the year of acquisition rather than depreciated. It does not mention hardware lifetime extension, refurbishment or reuse reducing annual embodied emissions, nor does it condition the accounting treatment on whether the asset is owned or purchased as a service.
+
+**Evidence:**
+
+- §5.5 Category 2, p. 39: `This category includes all upstream (i.e., cradle-to-gate) emissions from the production of capital goods purchased or acquired by the reporting company in the reporting year.`
+- §5.5 Category 2, p. 39: `In financial accounting, capital goods ... are typically depreciated or amortized over the life of the asset. For purposes of accounting for scope 3 emissions companies should not depreciate, discount, or amortize the emissions from the production of capital goods over time. Instead companies should account for the total cradle-to-gate emissions of purchased capital goods in the year of acquisition.`
+
+**Why the replacement:** The cited paragraph does not support the sentence. The proposal removes the citation; the sentence stays as a chapter recommendation.
+
+**State:** `awaiting approval`
+
+## 183. Procurement: keep the supported clause, drop the unsourced levers
+
+**Chapter and line:** `corpus/24-data-centres-ai-demand.md:93`
+
+**Sentence as it stands:**
+
+```text
+Procurement matters for both operational and embodied emissions: renewable electricity contracts that meet the Scope 2 quality criteria, low-carbon concrete and steel, and supplier PCFs with a declared boundary. `[GHGP-S2, §7.5]` `[GHGP-S3, §5.5, Category 1]`
+```
+
+**Proposed sentence:**
+
+```text
+Procurement matters for both operational and embodied emissions: renewable electricity contracts that meet the Scope 2 quality criteria. `[GHGP-S2, §7.5]`
+```
+
+**Page that decides it:** GHGP-S2 §7.5, printed pp. 60-62 (PDF pp. 62-64), sets the quality criteria for contractual instruments used in the market-based method. GHGP-S3 §5.5, Category 1, printed p. 38 (PDF p. 40), defines purchased goods and services as cradle-to-gate emissions. Neither cited paragraph mentions low-carbon concrete and steel or supplier product carbon footprints with a declared boundary.
+
+**Evidence:**
+
+- GHGP-S2 §7.5, pp. 60-62: `All contractual instruments used in the market-based method for scope 2 accounting shall: 1. Convey the direct GHG emission rate attribute ... 2. Be the only instruments that carry the GHG emission rate attribute claim ... 3. Be tracked and redeemed, retired, or canceled ... 4. Be issued and redeemed as close as possible ... 5. Be sourced from the same market ...`
+- GHGP-S3 §5.5 Category 1, p. 38: `This category includes all upstream (i.e., cradle-to-gate) emissions from the production of products purchased or acquired by the reporting company in the reporting year. Products include both goods (tangible products) and services (intangible products).`
+
+**Why the replacement:** The held sources support the renewable-electricity quality-criteria clause. The low-carbon concrete and steel and supplier-PCF clauses are unsourced elaborations. The proposal keeps the supported clause with its citation and drops the unsourced ones, along with the Category 1 citation that supported only the general procurement point.
+
+**State:** `awaiting approval`
+
+## 184. Common pitfalls: keep the supported ones, drop the rest
+
+**Chapter and line:** `corpus/24-data-centres-ai-demand.md:95`
+
+**Sentence as it stands:**
+
+```text
+The common pitfalls are treating PUE as a target rather than a diagnostic, claiming renewable electricity without the contractual chain, ignoring embodied emissions because they are hard to measure, double counting a provider's electricity in the customer's Scope 2, using spend-based factors for AI hardware whose price is volatile, and assuming that efficiency reduces total demand when it may lower the cost of consuming more. `[GHGP-S2, §7.5]` `[IEA-ENERGY-AI, Ch. 2, "Energy for AI"]`
+```
+
+**Proposed sentence:**
+
+```text
+The common pitfalls are claiming renewable electricity without the contractual chain, double counting a provider's electricity in the customer's Scope 2, and assuming that efficiency reduces total demand when it may lower the cost of consuming more. `[GHGP-S2, §7.5]` `[IEA-ENERGY-AI, Ch. 2, "Energy for AI"]`
+```
+
+**Page that decides it:** GHGP-S2 §7.5, printed pp. 60-62 (PDF pp. 62-64), supports the pitfalls about renewable electricity without the contractual chain and double counting a provider's electricity in the customer's Scope 2. The IEA Energy and AI text supports the rebound-effect pitfall (efficiency lowering cost and inducing more consumption). Neither cited source addresses treating PUE as a target rather than a diagnostic, ignoring embodied emissions because they are hard to measure, or using spend-based factors for AI hardware whose price is volatile.
+
+**Evidence:**
+
+- GHGP-S2 §7.5, pp. 60-62: `The environmental integrity of the market-based method depends on ensuring that contractual instruments reliably and uniquely convey GHG emission rate claims to consumers.` plus the quality criteria and the warning that a missing residual mix `may result in double counting between electricity consumers.`
+- IEA Energy and AI: discusses rebound effects (Jevons paradox) and that efficiency gains can be offset by increased consumption.
+
+**Why the replacement:** The proposal keeps the three pitfalls that the cited sources support and drops the three that neither source states. The citations stay for the supported clauses.
+
+**State:** `awaiting approval`
+
+## 185. Reporting separation: drop the unsupported citations
+
+**Chapter and line:** `corpus/24-data-centres-ai-demand.md:99`
+
+**Sentence as it stands:**
+
+```text
+Report the operational, embodied and upstream parts separately. `[ISO-IEC-30134-2, §3.1.2]` `[GHGP-S3, §5.5, Category 2]` `[GHGP-S3, §5.5, Category 3]`
+```
+
+**Proposed sentence:**
+
+```text
+Report the operational, embodied and upstream parts separately.
+```
+
+**Page that decides it:** GHGP-S3 §5.5, Category 2, printed p. 39 (PDF p. 41), and Category 3, printed p. 41 (PDF p. 43), define the scope of capital-goods and fuel- and energy-related emissions. They do not require or describe reporting the operational, embodied and upstream parts separately. ISO-IEC-30134-2 is metadata-only (no file held), so its support for that clause could not be verified.
+
+**Evidence:**
+
+- §5.5 Category 2, p. 39: `This category includes all upstream (i.e., cradle-to-gate) emissions from the production of capital goods purchased or acquired by the reporting company in the reporting year.`
+- §5.5 Category 3, p. 41: `This category includes emissions related to the production of fuels and energy purchased and consumed by the reporting company in the reporting year that are not included in scope 1 or scope 2.`
+
+**Why the replacement:** The cited paragraphs do not support the sentence. The proposal removes all three citations; the sentence stays as a chapter recommendation.
+
+**State:** `awaiting approval`
 
 ## 2. Cellnex energy per site: change the page citation
 
