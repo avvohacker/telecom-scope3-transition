@@ -83,6 +83,18 @@ Rows (4): 15, 73, 86, 179
 
 Rows (5): 81, 102, 107, 245, 261
 
+### The text proposed for group 3
+
+One row per sentence. The current text is copied from the corpus; the proposal changes only the value, or drops a value the page does not print.
+
+| # | Current sentence | Proposed sentence | Why |
+|---:|---|---|---|
+| 81 | Under V1.3.1, the SBTi accepts supplier engagement targets as a route to cover Scope 3 emissions, provided the target meets the applicable coverage threshold and timeframe. `[SBTI-CNZS, C17-C20]` | Under V1.3.2, the SBTi accepts supplier engagement targets as a route to cover Scope 3 emissions, provided the target meets the applicable coverage threshold and timeframe. `[SBTI-CNZS, C23]` | The held file is V1.3.2, and C23 is the supplier engagement criterion; C17-C20 cover the target year and ambition. |
+| 102 | For project finance, use outstanding project debt or equity divided by total project cost. `[PCAF, Part A, "Attribution of emissions", p. 41]` | For project finance, use outstanding project debt or equity divided by the total equity and debt of the project. `[PCAF, Part A, "Attribution of emissions", p. 41]` | The page prints the denominator as "total equity and debt"; "total project cost" is not the standard's word. |
+| 107 | Member States must transpose the Directive by 19 March 2027, so the national text and any transitional option should be checked before a company concludes that it is in or out `[CSRD-2026-470, Art. 5(1)]`. | Member States must transpose Articles 1-3 by 19 March 2027 and Article 4 by 26 July 2028, so the national text and any transitional option should be checked before a company concludes that it is in or out `[CSRD-2026-470, Art. 5(1)]`. | Art. 5(1) prints two dates: 19 March 2027 for Articles 1-3 and 26 July 2028 for Article 4. |
+| 245 | The company updated its GHG boundary in 2025, and the adjustments explain small differences from earlier editions. [EQUINIX-2025, p. 3] | The company updated its GHG boundary, and the adjustments explain small differences from earlier editions. [EQUINIX-2025, p. 3] | p. 3 states the update and the discrepancies but prints no year; "in 2025" is our reading of the edition year. Alternative: "The 2025 edition reports that the company updated its GHG boundary, and the adjustments explain small differences from earlier editions" keeps the year as the edition's, not as the update's. I prefer the first: it is the smaller change, and the year adds nothing to the claim. |
+| 261 | The Kyoto Protocol basket covered by the GHG Protocol comprises carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), sulphur hexafluoride (SF6) and nitrogen trifluoride (NF3). `[GHGP-CORP, ch. 1]` | The Kyoto Protocol basket covered by the GHG Protocol comprises carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs) and sulphur hexafluoride (SF6). Nitrogen trifluoride (NF3) is one of the other gases a company may report. `[GHGP-CORP, ch. 1]` `[GHGP-S3, ch. 11, p. 120]` | ch. 1 prints six gases and no NF3; the Scope 3 Standard places NF3 among the other gases a company may report. Alternative: drop NF3 from the sentence. I prefer the version above because it keeps the NF3 fact without misstating the basket, and it matches proposal 259 already on file in `claim-replacements.md`. |
+
 ## Group 4 — the clause says more, less or other than the page (10)
 
 **Defect.** The page states the rule, but with another force (may, shall, should), another scope (utility companies, the industry average) or another content. Keeping the clause would keep a wrong statement.
@@ -123,6 +135,23 @@ Rows (10): 17, 30, 43, 67, 72, 83, 101, 130, 219, 264
 
 Rows (10): 32, 138, 139, 149, 157, 165, 166, 172, 185, 186
 
+### The text proposed for group 5
+
+One row per sentence. The proposal removes the element the page does not name and keeps the rest, with the same citation.
+
+| # | Current sentence | Proposed sentence | Why |
+|---:|---|---|---|
+| 32 | These belong in Category 3, not in the Scope 1 or Scope 2 totals. `[DESNZ-2026, "WTT- UK electricity" and "WTT- fuels" worksheets]` | These belong in Scope 3, not in the Scope 1 or Scope 2 totals. `[DESNZ-2026, "WTT- UK electricity" and "WTT- fuels" worksheets]` | Both sheets print `Scope: Scope 3`; the number 3 is the chapter's classification, not the sheet's. |
+| 138 | The financial-control choice and any departure from it should be documented `[ESRS-2026-1563, ESRS E1-8, AR 19]`. | The standard sets financial control as the boundary and allows the equity-share or operational-control approach `[ESRS-2026-1563, ESRS E1-8, AR 19]`. | AR 19 sets the choice and its alternatives; the word "document" does not appear in it. |
+| 139 | **Scope 2 dual reporting.** The location-based factor, the contractual instruments, the residual mix and the reconciliation between the two bases `[ESRS-2026-1563, ESRS E1-8, AR 23]`. | **Scope 2 dual reporting.** The contractual instruments and the information about the market-based total `[ESRS-2026-1563, ESRS E1-8, AR 23]`. | AR 23 names the contractual instruments and the ESRS 2 information; it does not name the location-based factor, the residual mix or a reconciliation. |
+| 149 | E1-6 requires the targets, including their boundary, base year and method; E1-1 describes the route to them `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`. | E1-6 requires the targets, including their boundary and method; E1-1 describes the route to them `[ESRS-2026-1563, ESRS E1-6, paras. 23-24]`. | Paras. 23-24 print the target, its boundary (24b) and its method (24c); the base year is in AR 14. Alternative: keep the base year and add AR 14 to the citation. I prefer the drop: the base year is not the point of this sentence, and the smaller change is easier to sign. |
+| 157 | E1-1 supplies the levers, capital expenditure and milestones that are claimed to close the gap between the projected inventory and each target `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`; the presentation follows the TPT implementation-strategy logic of actions, investment and milestones `[TPT, pp. 15-16, 21]`. | E1-1 supplies the levers and capital expenditure that are claimed to close the gap between the projected inventory and each target `[ESRS-2026-1563, ESRS E1-1, para. 12(a)]`; the presentation follows the TPT implementation-strategy logic of actions, investment and milestones `[TPT, pp. 15-16, 21]`. | Para. 12(a) prints levers, actions, investments and funding; it prints no milestones, which the TPT sentence already carries with its own citation. Alternative: write "levers, capital expenditure and funding". I prefer the plain drop: "funding" would be a new word in a sentence that does not need it. |
+| 165 | Report PUE with IT energy, utilisation, the renewable energy factor (REF), the energy reuse factor (ERF) and, where relevant, water usage effectiveness (WUE). `[EU-DC-2024, Annex II]` `[EU-DC-2024, Annex III]` | Report PUE with IT energy, the renewable energy factor (REF), the energy reuse factor (ERF) and, where relevant, water usage effectiveness (WUE). `[EU-DC-2024, Annex II]` `[EU-DC-2024, Annex III]` | The two annexes define PUE, WUE, ERF, REF, EDC and EIT; no annex defines an indicator called utilisation. |
+| 166 | Disclose the instrument, its boundary and whether it is used in the market-based result. `[GHGP-S2, §7.4]` `[GHGP-S2, §7.5]` | Disclose the instrument and whether it is used in the market-based result. `[GHGP-S2, §7.4]` `[GHGP-S2, §7.5]` | §7.4 asks for the key features of the instrument and for the method used; it asks for no boundary. Alternative: "Disclose the instrument, its key features and whether it is used in the market-based result". I prefer the plain drop, because "key features" is group 4's kind of rewrite. |
+| 172 | Disclose the allocation key, the reporting period and whether the provider's PCF covers the same boundary. `[GHGP-S3, §5.5, Category 1]` `[GHGP-S3, §7.3]` | Remove the sentence. | §7.3 asks for the types and sources of data, the share calculated from supplier data and the data quality. None of the three elements of the sentence is printed, so nothing survives the drop. Alternative: rewrite it as §7.3's own list, "Disclose the types and sources of data, the share calculated from supplier data and the data quality". I prefer the removal: the rewrite is group 4's work and would need its own reading. |
+| 185 | Procurement matters for both operational and embodied emissions: renewable electricity contracts that meet the Scope 2 quality criteria, low-carbon concrete and steel, and supplier PCFs with a declared boundary. `[GHGP-S2, §7.5]` `[GHGP-S3, §5.5, Category 1]` | Procurement matters for both operational and embodied emissions: renewable electricity contracts that meet the Scope 2 quality criteria, and the cradle-to-gate emissions of the goods and services purchased. `[GHGP-S2, §7.5]` `[GHGP-S3, §5.5, Category 1]` | §7.5 sets the quality criteria for contracts, and Category 1 prints cradle-to-gate emissions of purchased goods and services. Neither names concrete, steel or a declared PCF boundary. Alternative: keep only the renewables clause. I prefer the version above: it keeps both cited sources alive and says what the goods clause means. |
+| 186 | The common pitfalls are treating PUE as a target rather than a diagnostic, claiming renewable electricity without the contractual chain, ignoring embodied emissions because they are hard to measure, double counting a provider's electricity in the customer's Scope 2, using spend-based factors for AI hardware whose price is volatile, and assuming that efficiency reduces total demand when it may lower the cost of consuming more. `[GHGP-S2, §7.5]` `[IEA-ENERGY-AI, Ch. 2, "Energy for AI"]` | The common pitfalls are claiming renewable electricity without the contractual chain, double counting a provider's electricity in the customer's Scope 2, and assuming that efficiency reduces total demand when it may lower the cost of consuming more. `[GHGP-S2, §7.5]` `[IEA-ENERGY-AI, Ch. 2, "Energy for AI"]` | §7.5 prints the first two pitfalls and the IEA chapter prints the rebound effect. It prints neither PUE as a target, nor embodied emissions called hard to measure, nor spend-based factors for volatile hardware. |
+
 ## Group 6 — our reading, with the document's name on it (15)
 
 **Defect.** The sentence is our inference, our evaluation or our recommendation. The cited page says nothing on the point and does not contradict it. The sentence is not false; it is not the document's.
@@ -142,6 +171,22 @@ Rows (10): 32, 138, 139, 149, 157, 165, 166, 172, 185, 186
 - Repair: "The share is rising, but most electricity is still grid electricity, so location-based emissions remain the physical reality." No citation.
 
 Rows (15): 24, 27, 46, 51, 60, 74, 91, 167, 169, 175, 177, 182, 183, 184, 187
+
+## The row left apart — 173
+
+`corpus/24-data-centres-ai-demand.md:67` says: "Without that rule, the same megawatt-hour can appear in both parties' inventories or in neither. `[GHGP-ICT, ch. 2, §2.3]`" The report put it in group 1, with the repair "cite §2.7 and §2.4". The repair was tested on 2026-12-14 and no page carries the words, so the row is not corrected.
+
+What the two places print:
+
+- **§2.7 Allocation, printed p. 2-15:** "A key step in the assessment of TNS is the allocation of emissions from each piece of ICT equipment to the TNS being studied. This chapter includes allocation methods that can be used for TNS with a level of quality sufficient to meet the assessment goals." The section gives the allocation methods; it states no consequence for a missing rule.
+- **§2.4.1, printed p. 2-9:** "Note: It is necessary to clearly document whether end-user equipment is included within the scope of the assessment, particularly if this is being carried out alongside a desktop managed services study to avoid the possibility of double counting." The note gives one risk, double counting, for one case, the boundary between a managed service and a customer study. It does not say that the same megawatt-hour can appear in both inventories or in neither.
+
+The choice for the owner:
+
+1. **Keep the sentence, drop the citation.** It reads as our reading: a missing allocation rule lets one megawatt-hour be counted twice or not at all. The repair is group 6's, and no document is claimed for it.
+2. **Rewrite it in §2.4.1's words.** For example: "If the boundary between the provider and the customer is not documented, the same megawatt-hour can be counted twice. `[GHGP-ICT, §2.4.1, p. 2-9]`" This claims only double counting, which the note prints, and drops "or in neither".
+
+I prefer the second: it keeps the useful warning and gives it a page that says it, and it removes the one clause no page carries. The first keeps a sentence that no source backs, which is the defect group 6 collects.
 
 ## Totals
 
