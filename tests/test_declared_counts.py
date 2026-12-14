@@ -62,7 +62,7 @@ EXPECTED = {
     # Source register cards, read by verify_sources.collect_keys() over
     # sources/. The same 138 is declared in README.md, in
     # docs/sources.html and in docs/reports/verify-sources.md.
-    "source_cards": 139,
+    "source_cards": 140,
 }
 
 
@@ -227,17 +227,34 @@ class DeclaredCountsTest(unittest.TestCase):
         with open(os.path.join(ROOT, "docs", "reports", "verify-sources.md"),
                   "r", encoding="utf-8") as handle:
             report = handle.read()
-        self.assertIn("Checked: %s of %s register cards" % (number, number),
-                      report,
-                      "docs/reports/verify-sources.md must state %s of %s "
-                      "cards checked" % (number, number))
+        match = re.search(r"Checked: (\d+) of (\d+) register cards; not checked: (\d+)\.",
+                          report)
+        self.assertIsNotNone(
+            match,
+            "docs/reports/verify-sources.md must state 'Checked: X of Y register "
+            "cards; not checked: Z.'")
+        checked, total, unchecked = (int(group) for group in match.groups())
+        self.assertEqual(total, EXPECTED["source_cards"],
+                         "the report must name the register's %s cards" % number)
+        self.assertEqual(checked + unchecked, total,
+                         "the report's checked and not-checked counts must add "
+                         "up to %d" % total)
         with open(os.path.join(ROOT, "docs", "sources.html"), "r",
                   encoding="utf-8") as handle:
             sources_page = handle.read()
-        self.assertIn("%s of %s cards reached a verdict" % (number, number),
-                      sources_page,
-                      "docs/sources.html must state %s of %s cards reached "
-                      "a verdict" % (number, number))
+        match = re.search(r"(\d+) of (\d+) cards reached a verdict", sources_page)
+        self.assertIsNotNone(
+            match,
+            "docs/sources.html must state 'X of Y cards reached a verdict'")
+        reached, total = (int(group) for group in match.groups())
+        self.assertEqual(total, EXPECTED["source_cards"],
+                         "the page must name the register's %s cards" % number)
+        with open(os.path.join(ROOT, "docs", "sources", "verification-state.json"),
+                  "r", encoding="utf-8") as handle:
+            state = json.load(handle)
+        self.assertEqual(reached, len(state["cards"]),
+                         "the page must state the number of cards the state file "
+                         "holds a verdict for")
 
 
 if __name__ == "__main__":

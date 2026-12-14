@@ -78,7 +78,7 @@ Each uncovered key was read against the card that holds the document: title, pub
 - **Cited:** GHG Protocol, Scope 3 Technical Working Group Meeting, Full TWG Phase 3, Meeting 2: presentation, 8 October 2026, 820.33 KB, cover marked working draft, do not cite (corpus/reference/bibliography.md, line 73); the chapter cites pages 1, 2, 11, 16 and 17 and clause 6.4.4
 - **Card:** `ghgp/ghgp-iso-2026.md` (key `GHGP-ISO-2026`): GHG Protocol Announces Key Standard Development Updates, WRI and WBCSD, 2026, 29 July 2026, 30 pages, 678,721 bytes, file Consolidated-StandardDevelopmentPlan(SDP)-2026.07.29.pdf, SHA-256 46c27c7dab0980c831de7f7175034d975278e1081b0ea4519362ffb2f31d5184
 - **Decision:** different document. The titles, the dates (29 July 2026 against 8 October 2026), the byte counts (678,721 against 820.33 KB) and the files differ. The card's 30 pages carry no clause 6.4.4, no draft marking and no do-not-cite line, and its pages 11, 16 and 17 are Standard Development Plan text.
-- **Action:** card untouched; the 7 citations are in the to-correct list
+- **Action:** card untouched; the 7 citations are in the to-correct list. The presentation now has its own card, ghgp-s3-twg-2026-10-08, which carries no corpus key because the cover says do not cite; the audit of the 7 citations is in docs/reports/draft-citation-audit.md
 
 ### `IEA` — 2 citations
 
@@ -119,13 +119,13 @@ Each uncovered key was read against the card that holds the document: title, pub
 
 | # | Chapter | Line | Key | Reference | Proposed key | Next step |
 |---:|---|---:|---|---|---|---|
-| 1 | `corpus/01-scopes-boundaries-consolidation.md` | 101 | `GHGP-S3-ISO-2026` | `[GHGP-S3-ISO-2026, p. 1]` | none | add a source card for the 8 October 2026 Scope 3 TWG presentation, or remove the citation: the key names the document and no rename helps |
-| 2 | `corpus/01-scopes-boundaries-consolidation.md` | 101 | `GHGP-S3-ISO-2026` | `[GHGP-S3-ISO-2026, p. 1; p. 2]` | none | add a source card for the 8 October 2026 Scope 3 TWG presentation, or remove the citation: the key names the document and no rename helps |
-| 3 | `corpus/01-scopes-boundaries-consolidation.md` | 101 | `GHGP-S3-ISO-2026` | `[GHGP-S3-ISO-2026, p. 11]` | none | add a source card for the 8 October 2026 Scope 3 TWG presentation, or remove the citation: the key names the document and no rename helps |
-| 4 | `corpus/01-scopes-boundaries-consolidation.md` | 101 | `GHGP-S3-ISO-2026` | `[GHGP-S3-ISO-2026, p. 16]` | none | add a source card for the 8 October 2026 Scope 3 TWG presentation, or remove the citation: the key names the document and no rename helps |
-| 5 | `corpus/01-scopes-boundaries-consolidation.md` | 101 | `GHGP-S3-ISO-2026` | `[GHGP-S3-ISO-2026, §6.4.4, p. 16]` | none | add a source card for the 8 October 2026 Scope 3 TWG presentation, or remove the citation: the key names the document and no rename helps |
-| 6 | `corpus/01-scopes-boundaries-consolidation.md` | 101 | `GHGP-S3-ISO-2026` | `[GHGP-S3-ISO-2026, §6.4.4, p. 16; p. 17]` | none | add a source card for the 8 October 2026 Scope 3 TWG presentation, or remove the citation: the key names the document and no rename helps |
-| 7 | `corpus/01-scopes-boundaries-consolidation.md` | 101 | `GHGP-S3-ISO-2026` | `[GHGP-S3-ISO-2026, p. 17]` | none | add a source card for the 8 October 2026 Scope 3 TWG presentation, or remove the citation: the key names the document and no rename helps |
+| 1 | `corpus/01-scopes-boundaries-consolidation.md` | 101 | `GHGP-S3-ISO-2026` | `[GHGP-S3-ISO-2026, p. 1]` | none | the presentation has a card (ghgp-s3-twg-2026-10-08) that carries no corpus key; decide whether to attach the key, remove the citations, or remove the sentences (docs/reports/draft-citation-audit.md) |
+| 2 | `corpus/01-scopes-boundaries-consolidation.md` | 101 | `GHGP-S3-ISO-2026` | `[GHGP-S3-ISO-2026, p. 1; p. 2]` | none | the presentation has a card (ghgp-s3-twg-2026-10-08) that carries no corpus key; decide whether to attach the key, remove the citations, or remove the sentences (docs/reports/draft-citation-audit.md) |
+| 3 | `corpus/01-scopes-boundaries-consolidation.md` | 101 | `GHGP-S3-ISO-2026` | `[GHGP-S3-ISO-2026, p. 11]` | none | the presentation has a card (ghgp-s3-twg-2026-10-08) that carries no corpus key; decide whether to attach the key, remove the citations, or remove the sentences (docs/reports/draft-citation-audit.md) |
+| 4 | `corpus/01-scopes-boundaries-consolidation.md` | 101 | `GHGP-S3-ISO-2026` | `[GHGP-S3-ISO-2026, p. 16]` | none | the presentation has a card (ghgp-s3-twg-2026-10-08) that carries no corpus key; decide whether to attach the key, remove the citations, or remove the sentences (docs/reports/draft-citation-audit.md) |
+| 5 | `corpus/01-scopes-boundaries-consolidation.md` | 101 | `GHGP-S3-ISO-2026` | `[GHGP-S3-ISO-2026, §6.4.4, p. 16]` | none | the presentation has a card (ghgp-s3-twg-2026-10-08) that carries no corpus key; decide whether to attach the key, remove the citations, or remove the sentences (docs/reports/draft-citation-audit.md) |
+| 6 | `corpus/01-scopes-boundaries-consolidation.md` | 101 | `GHGP-S3-ISO-2026` | `[GHGP-S3-ISO-2026, §6.4.4, p. 16; p. 17]` | none | the presentation has a card (ghgp-s3-twg-2026-10-08) that carries no corpus key; decide whether to attach the key, remove the citations, or remove the sentences (docs/reports/draft-citation-audit.md) |
+| 7 | `corpus/01-scopes-boundaries-consolidation.md` | 101 | `GHGP-S3-ISO-2026` | `[GHGP-S3-ISO-2026, p. 17]` | none | the presentation has a card (ghgp-s3-twg-2026-10-08) that carries no corpus key; decide whether to attach the key, remove the citations, or remove the sentences (docs/reports/draft-citation-audit.md) |
 
 ## How the count is made
 

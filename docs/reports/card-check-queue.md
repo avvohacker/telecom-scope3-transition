@@ -9,7 +9,7 @@
 - `checked` means a person read a file with the card's SHA-256 and recorded the page; `blocked` means no file with that hash was found; `open` means nobody has looked yet.
 - The `File at HEAD` column is the narrow test: a tracked file at HEAD carries the card's SHA-256. The object database and the checkout can hold the same bytes at another path, and the reason of a check names the copy that was read. A row with no such copy anywhere is `blocked` by the data, not by a person. A SHA-256 written between quotes in a card is compared without the quotes on this page; `held_files()` still returns the exact text to the other queues.
 
-## Queue (96)
+## Queue (97)
 
 | # | Card | Group | Cited | File at HEAD | Ledger rows | State | Note |
 |---:|---|---|---|---|---:|---|---|
@@ -99,25 +99,26 @@
 | 84 | `bt-esg-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 5 |
 | 85 | `bt-method-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 2, p. 3 |
 | 86 | `bt-scope3-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 2, p. 3 |
-| 87 | `gsma-esg-metrics-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 1, p. 4 |
-| 88 | `gsmai-true-north-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 3 |
-| 89 | `itu-l1450-2025` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 14, p. 37 |
-| 90 | `mytton-network-energy-power-model-2024` | cited elsewhere | no | no | 0 | `checked` | contradicted, p. 1, pp. 13-14 |
-| 91 | `sbti-cnzs-criteria-2026` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 4, p. 5 |
-| 92 | `sbti-near-term-criteria-2026` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 9 |
-| 93 | `telefonica-ar-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 113 |
-| 94 | `tmobile-crr-2025` | cited elsewhere | yes | no | 0 | `checked` | contradicted, p. 40 |
-| 95 | `vodafone-ar-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 7 |
-| 96 | `vodafone-esg-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 8 |
+| 87 | `ghgp-s3-twg-2026-10-08` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 1, p. 11, p. 16, p. 17 |
+| 88 | `gsma-esg-metrics-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 1, p. 4 |
+| 89 | `gsmai-true-north-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 3 |
+| 90 | `itu-l1450-2025` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 14, p. 37 |
+| 91 | `mytton-network-energy-power-model-2024` | cited elsewhere | no | no | 0 | `checked` | contradicted, p. 1, pp. 13-14 |
+| 92 | `sbti-cnzs-criteria-2026` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 4, p. 5 |
+| 93 | `sbti-near-term-criteria-2026` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 9 |
+| 94 | `telefonica-ar-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 113 |
+| 95 | `tmobile-crr-2025` | cited elsewhere | yes | no | 0 | `checked` | contradicted, p. 40 |
+| 96 | `vodafone-ar-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 7 |
+| 97 | `vodafone-esg-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 8 |
 
 ## Count
 
 | State | Cards |
 |---|---:|
 | `open` | 0 |
-| `checked` | 94 |
+| `checked` | 95 |
 | `blocked` | 2 |
-| **Total** | **96** |
+| **Total** | **97** |
 
 ## Checks recorded
 
@@ -205,6 +206,7 @@
 - **`bt-esg-2025`** — confirmed, p. 5. The file's SHA-256 matches the card. p. 5 prints Scope 3 emissions of 2,853,536 tonnes CO2e for FY25 against 3,132,656 for FY24, and the 31 March 2031 target on operational carbon.
 - **`bt-method-2025`** — confirmed, p. 2, p. 3. The file's SHA-256 matches the card. p. 2 states the Scope 3 supply chain commitment over categories 1-8, 42% by 31 March 2031 from an FY17 baseline, SBTi-approved; p. 3 gives the market-based hierarchy from supplier-specific factors to the residual factor.
 - **`bt-scope3-2025`** — confirmed, p. 2, p. 3. The file's SHA-256 matches the card. p. 2 describes the EEIO and process-based hybrid method; p. 3 prints the category table with its approach and methodology, names categories 1, 2 and 11 as 80% of Scope 3, and states that categories marked not applicable are negligible, included elsewhere or do not occur.
+- **`ghgp-s3-twg-2026-10-08`** — confirmed, p. 1, p. 11, p. 16, p. 17. The file's SHA-256 matches the card. p. 1 prints 'October 8, 2026 / Scope 3 Technical Working Group Meeting / Working draft, do not cite / Full TWG / Phase 3, Meeting 2'; p. 11 prints the N331 record of the 95% threshold against the ISO significance test; p. 16 prints the four steps and 'Full four-step process for determining reporting boundary - see section 6.4.4'; p. 17 prints 'No fixed percentage in normative text'. The card declares 39 pages and the file has 39.
 - **`gsma-esg-metrics-2024`** — confirmed, p. 1, p. 4. The file's SHA-256 matches the card. p. 1 and p. 4 give the four KPI groups, digital inclusion, environment, digital integrity and supply chain, with the detailed guidance after them.
 - **`gsmai-true-north-2024`** — confirmed, p. 3. The file's SHA-256 matches the card. p. 3 carries the contents: 'A green measurement framework' with 'Defining a green network' and 'Establishing a green network framework', and the progress section 'Efficiency slowly improving, but uneven progress'.
 - **`itu-l1450-2025`** — confirmed, p. 14, p. 37. The file's SHA-256 matches the card and is the same 4,009,826 bytes as itu-l1450. p. 14 limits the sector footprint to first order effects; p. 37 gives the absolute contraction route; 3.1.2 defines the allocation approach.

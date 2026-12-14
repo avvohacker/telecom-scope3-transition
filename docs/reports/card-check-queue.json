@@ -758,6 +758,14 @@
       "state": "blocked",
       "checked_on": "2026-12-14",
       "reason": "The attempt of 14 December 2026 failed with a browser session too: the Ericsson host answered 403 to the browser and to the cookies of its own page, so the block is on the site side. The card stays blocked until someone takes the file through a session the site accepts."
+    },
+    {
+      "key": "ghgp-s3-twg-2026-10-08",
+      "state": "checked",
+      "verdict": "confirmed",
+      "page": "p. 1, p. 11, p. 16, p. 17",
+      "checked_on": "2026-12-14",
+      "reason": "The file's SHA-256 matches the card. p. 1 prints 'October 8, 2026 / Scope 3 Technical Working Group Meeting / Working draft, do not cite / Full TWG / Phase 3, Meeting 2'; p. 11 prints the N331 record of the 95% threshold against the ISO significance test; p. 16 prints the four steps and 'Full four-step process for determining reporting boundary - see section 6.4.4'; p. 17 prints 'No fixed percentage in normative text'. The card declares 39 pages and the file has 39."
     }
   ]
 }

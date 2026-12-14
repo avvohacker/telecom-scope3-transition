@@ -1,6 +1,6 @@
 # Register of source card verification
 
-*Generated automatically by `tools/build_verification.py` on 2026-12-12*
+*Generated automatically by `tools/build_verification.py` on 2026-12-14*
 
 Column `card` legend (state from the front matter):
 
@@ -48,11 +48,11 @@ Column `evidence` legend (what the verdict rests on):
 
   none             — no evidence of a file or of a value
 
-## Summary (2026-12-12)
+## Summary (2026-12-14)
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 123 |
+| card state | complete | 124 |
 | card state | incomplete | 3 |
 | card state | metadata-only | 13 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 0 |
+| verdict     | never-verified | 1 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 13 |
-| **Total** | **139** |
+| evidence    | none | 14 |
+| **Total** | **140** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -168,6 +168,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | ghgp-iso-2026 | complete | ok | archive only | ghgp/ghgp-iso-2026.md |
 | ghgp-product-standard-2011 | complete | ok | archive only | ghgp/ghgp-product-standard-2011.md |
 | ghgp-s3-p1-2026 | complete | ok | archive only | ghgp/ghgp-s3-p1-2026.md |
+| ghgp-s3-twg-2026-10-08 | complete | never-verified | none | ghgp/ghgp-s3-twg-2026-10-08.md |
 | ghgp-scope2-guidance-2015 | complete | ok | archive only | ghgp/ghgp-scope2-guidance-2015.md |
 | ghgp-scope3-calculation-guidance-2013 | complete | ok | archive only | ghgp/ghgp-scope3-calculation-guidance-2013.md |
 | ghgp-scope3-standard-2011 | complete | ok | archive only | ghgp/ghgp-scope3-standard-2011.md |
@@ -255,7 +256,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (35, computed on 2026-12-12)
+## Cards the corpus never names (36, computed on 2026-12-14)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -274,6 +275,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **cisco/cisco-n9324c-se1u-lca-2025.md** — file held
 - **ericsson/ericsson-no-public-product-pcf.md** — no file
 - **freitag/freitag-ict-climate-critique-2021.md** — file held
+- **ghgp/ghgp-s3-twg-2026-10-08.md** — file held
 - **gsma/gsma-esg-metrics-2024.md** — file held
 - **gsma/gsmai-5g-energy-2020.md** — no file
 - **gsma/gsmai-true-north-2024.md** — file held
