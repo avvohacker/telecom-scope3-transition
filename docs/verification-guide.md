@@ -13,7 +13,7 @@ command here stops working, that control fails and the page must be updated.
 
 ## How the suite runs
 
-One script runs everything locally:
+One script runs the offline checks (first family) locally:
 
 ```
 bash check_all.sh
@@ -24,12 +24,28 @@ It runs, in order:
 1. `python3 tools/check_coverage.py --check`
 2. `python3 tools/check_coverage_proof.py --check`
 3. `python3 tools/check_claim_queue_proof.py --check`
-4. `python3 -m unittest discover -s tests -p 'test_*.py'`
-5. `node --test "tests/**/*.js"`
+4. `python3 tools/check_verification_guide.py --check`
+5. `python3 tools/build_verify_page.py --check`
+6. `python3 tools/check_verify_page.py --check`
+7. `python3 -m unittest discover -s tests -p 'test_*.py'`
+8. `node --test "tests/**/*.js"`
 
-Exit status 0 means all five passed. The Python suite is 405 tests and the Node
+Exit status 0 means all eight passed. The Python suite is 405 tests and the Node
 suite is 3 tests at the time of writing; both finish in seconds and need no
 network.
+
+Checks that need network access or external packages (OCR, pymupdf, downloads)
+belong to the second family. They are never run from `check_all.sh`. Run them
+explicitly with:
+
+```
+bash check_all_external.sh
+```
+
+That script runs `check_pdf_fingerprints.py --check`, `check_web_fingerprints.py --check`,
+`verify_sources.py`, `verify_ledger_values.py --text-dir .verify/text` and
+`verify_values.py`. It may fail on a clean clone without network or without the
+OCR stack; that is expected and is recorded in the family table below.
 
 ## The controls, one by one
 
@@ -463,13 +479,64 @@ node --test "tests/**/*.js"
 ```
 
 What they prove: the logic of the tools and the contracts of the corpus hold
-against the committed fixtures. The Python suite is 398 tests and the Node
+against the committed fixtures. The Python suite is 405 tests and the Node
 suite is 3 tests at the time of writing.
 
 What they do not prove: that the sources say what we claim. Tests check code
 against fixtures, not the world against our claims.
 
 Expected output: `OK (skipped=1)` for Python and `pass 3, fail 0` for Node.
+
+## Families of checks
+
+Every control below belongs to one of two families.
+
+- **First family (offline).** Needs only the repository, Python 3 and Node.
+  Runs from `check_all.sh` and is green on a clean clone without network.
+- **Second family (external).** Needs network access, external packages
+  (OCR, pymupdf) or artefacts that are not shipped (`.verify/` PDFs,
+  `.web-archive/`, extracted text). Never runs from `check_all.sh`; run it
+  with `check_all_external.sh`.
+
+| Control | Family | Why |
+|---|---|---|
+| Citation resolution (`lint_citations.py`) | First | Reads text and parses keys; no network, no packages. |
+| Document key sources (`lint_key_sources.py`) | First | Compares front matter with body text. |
+| Corpus build and counts (`build_corpus.py --check`) | First | Parses committed Markdown and exports. |
+| Citation coverage (`check_coverage.py --check`) | First | Counts citations against the coverage register. |
+| Coverage proof (`check_coverage_proof.py --check`) | First | Checks proof text in the register. |
+| Claim-queue proof (`check_claim_queue_proof.py --check`) | First | Checks proof text in the claim queue. |
+| Table prose coherence (`check_table_prose.py`) | First | Compares numbers in our own text. |
+| Site numbers (`check_site_numbers.py`) | First | Compares site numbers with corpus and ledgers. |
+| Site structure (`check_site_structure.py`) | First | Checks files and links under `docs/`. |
+| Bibliography access (`check_bibliography_access.py`) | First | Compares access status with source cards. |
+| Verify deletions (`check_verify_deletions.py`) | First | Checks the deletion log. |
+| Build pages (`build_*_page.py --check`) | First | Regenerates pages from committed data. |
+| Tests (`unittest`, `node --test`) | First | Logic against committed fixtures. |
+| PDF text fingerprints (`check_pdf_fingerprints.py --check`) | Second | Re-extraction needs pymupdf and the held PDFs under `.verify/`. |
+| PDF fingerprint report build (`build_pdf_fingerprints.py --check`) | Second | Needs the full set of held PDFs; six of them do not match their declared SHA-256. |
+| Web source fingerprints (`check_web_fingerprints.py --check`) | Second | Needs `.web-archive/`, which is gitignored and not shipped. |
+| Web fingerprint report build (`build_web_fingerprints.py --check`) | Second | Needs `.web-archive/`. |
+| Source verification (`verify_sources.py`) | Second | Downloads 138 files over the network. |
+| Ledger values (`verify_ledger_values.py`) | Second | Needs the OCR stack and the OCR text files for 7 rows. |
+| Value verification (`verify_values.py`) | Second | Needs extracted text files under `.verify/text/`; 42 of the 94 are missing without OCR. |
+
+### What is lost by skipping the second family
+
+Skipping the second family does not change the corpus, the numbers or the
+conclusions. It only skips the re-checks that need a document we do not hold,
+the network, or a package that is not in the standard library:
+
+- The fingerprint of a PDF cannot be re-derived from the shipped files for six
+cards whose held PDFs do not match their declared SHA-256.
+- The fingerprint of a web page cannot be re-derived for the 8 of 14 sources
+that answered HTTP 403, and for all of them on a clone without `.web-archive/`.
+- The source cards cannot be re-downloaded; the register records a snapshot from
+2026-12-10.
+- The 7 rows that rest on image-only PDFs cannot be re-checked without the OCR
+stack; they report `never-verified` (or `ok-ocr` when OCR is available).
+- A reader who holds the same PDF or fetches the same page can still compute
+the fingerprint with the declared procedure and compare it with the report.
 
 ## What you can reproduce without us
 
@@ -489,14 +556,6 @@ With only the repository and a Python 3 and Node installation, you can reproduce
 - Bibliography access: access statuses are consistent with the cards.
 - Verify deletions: removed files are recorded.
 - Ledger values, where extracted text exists: values agree with the sources.
-- PDF text fingerprints: for every source we hold as a PDF, the SHA-256 of the
-  text extracted with the declared procedure, so a reader who holds the same PDF
-  can compare their own extraction with ours. The text itself is not shipped;
-  only the fingerprint is.
-- Web source fingerprints: for every cited web source, the fingerprint of its
-  normalized content, with the retrieval timestamp and the HTTP status code, so
-  a reader who fetches the same address can compare. 6 of the 14 answered 200;
-  8 answered 403 and carry no fingerprint. The archived text is not shipped.
 - Build pages: every generated page follows its data.
 - Tests: the tool logic holds against the fixtures.
 
@@ -533,6 +592,13 @@ Some checks need something we do not ship, or something we cannot give:
 - A local web archive. `.web-archive/` is gitignored and is not shipped, so
   `build_web_fingerprints.py --check` cannot regenerate its report on a clean
   checkout. `check_web_fingerprints.py --check` still runs the presence check.
+- PDF text fingerprints on a machine without pymupdf. `pymupdf==2.2` is not part
+  of the standard library; install it with `pip install -r requirements.txt`.
+  Without it the extraction step cannot run, although the guardian skips
+  re-extraction.
+- The second family as a whole. `check_all_external.sh` may fail on a clean
+  clone without network or without the OCR stack; that is expected and is not a
+  defect in the corpus.
 - The pymupdf program. The PDF fingerprint needs `pymupdf==2.2` (imported as
   `fitz`); install it with `pip install -r requirements.txt`. Without it the
   extraction step cannot run, although the guardian skips re-extraction.
