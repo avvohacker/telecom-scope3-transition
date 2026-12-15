@@ -32,6 +32,11 @@ import build_evidence_coverage as bec
 from build_claim_check_queue import split_sentences
 
 SHEET = os.path.join(ROOT, "docs", "reports", "signature-sheet.md")
+PROPOSAL_SHEET = os.path.join(ROOT, "docs", "reports", "proposal-sheet.md")
+REVIEW_PAGE = os.path.join(ROOT, "docs", "reports", "claim-replacements-review.md")
+PROPOSAL_ROW_RE = re.compile(
+    r"^\|\s*(\d+)\s*\|\s*([^|]+?)\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|\s*([0-9a-f]{64})\s*\|\s*([0-9a-f]{64})\s*\|\s*(.+?)\s*\|$"
+)
 ROW_RE = re.compile(r"^\|\s*(\d+)\s*\|\s*([^|]+?)\s*\|\s*(.+?)\s*\|\s*([0-9a-f]{64})\s*\|$")
 
 
@@ -109,6 +114,85 @@ def find_issues(sheet_rows, derived):
     return issues
 
 
+
+def parse_proposal_sheet(path):
+    rows = []
+    with open(path, encoding="utf-8") as handle:
+        for line in handle:
+            line = line.rstrip("\n")
+            match = PROPOSAL_ROW_RE.match(line.strip())
+            if not match:
+                continue
+            rid = int(match.group(1))
+            location = match.group(2).strip().replace("\\|", "|")
+            exiting = match.group(3).strip().replace("\\|", "|")
+            entering = match.group(4).strip().replace("\\|", "|")
+            hexit = match.group(5).strip()
+            henter = match.group(6).strip()
+            diff = match.group(7).strip().replace("\\|", "|")
+            rows.append({"id": rid, "location": location, "exiting": exiting,
+                        "entering": entering, "hash_exiting": hexit,
+                        "hash_entering": henter, "diff": diff})
+    return rows
+
+
+def review_page_row_numbers(path):
+    nums = set()
+    with open(path, encoding="utf-8") as handle:
+        for line in handle:
+            match = re.match(r"^\|\s*(\d+)\s*\|", line.strip())
+            if match:
+                nums.add(int(match.group(1)))
+    return nums
+
+
+def check_proposals():
+    issues = []
+    rows = parse_proposal_sheet(PROPOSAL_SHEET)
+    expected = review_page_row_numbers(REVIEW_PAGE)
+
+    ids = [r["id"] for r in rows]
+    if len(ids) != len(set(ids)):
+        issues.append("duplicate ID in proposal sheet")
+
+    if len(rows) != len(expected):
+        issues.append("count mismatch: sheet has %d rows, review page has %d"
+                      % (len(rows), len(expected)))
+
+    sheet_ids = {r["id"] for r in rows}
+    for rid in sorted(expected - sheet_ids):
+        issues.append("missing from sheet: row %d (cited in review page)" % rid)
+    for rid in sorted(sheet_ids - expected):
+        issues.append("not in review page: row %d" % rid)
+
+    by_id = {r["id"]: r for r in rows}
+    for r in rows:
+        exiting_norm = normalise(r["exiting"])
+        entering_norm = normalise(r["entering"])
+        # hash checks
+        if r["hash_exiting"] != hashlib.sha256(exiting_norm.encode()).hexdigest():
+            issues.append("exiting hash mismatch for row %d" % r["id"])
+        if r["hash_entering"] != hashlib.sha256(entering_norm.encode()).hexdigest():
+            issues.append("entering hash mismatch for row %d" % r["id"])
+        # entering must differ from exiting
+        if exiting_norm == entering_norm:
+            issues.append("entering text identical to exiting for row %d" % r["id"])
+        # exiting must match the corpus text at file:line
+        loc = r["location"]
+        if ":" in loc:
+            path_part, line_part = loc.rsplit(":", 1)
+            try:
+                line_no = int(line_part)
+                full_path = os.path.join(ROOT, path_part)
+                with open(full_path, encoding="utf-8") as handle:
+                    corpus_lines = handle.read().splitlines()
+                corpus_line = corpus_lines[line_no - 1]
+                if exiting_norm not in normalise(corpus_line):
+                    issues.append("exiting text does not match corpus for row %d" % r["id"])
+            except (ValueError, IndexError, OSError):
+                issues.append("cannot read corpus location for row %d" % r["id"])
+    return issues, len(rows)
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
@@ -124,6 +208,14 @@ def main(argv=None):
             print("  %s" % issue)
         return 1
     print("OK: signature sheet matches the value/OCR sentences (%d)" % len(sheet_rows))
+
+    p_issues, p_count = check_proposals()
+    if p_issues:
+        print("Proposal sheet issues: %d" % len(p_issues))
+        for issue in p_issues:
+            print("  %s" % issue)
+        return 1
+    print("OK: proposal sheet matches the review page and corpus (%d)" % p_count)
     return 0
 
 
