@@ -116,32 +116,38 @@ def main(argv=None):
                 else:
                     content = raw
 
-                def _strip_title_number(line: str) -> str:
-                    # drop a leading "3." / "5.2" / "5.2.1" title number
-                    return re.sub(r"^\s*\d+(?:\.\d+)*\.?\s+", "", line)
-
-                def _normalize(s: str) -> str:
-                    # lowercase; strip title numbers per line; collapse all
-                    # whitespace (including newlines) to one space; turn
-                    # hyphens/dashes into spaces. This lets a heading that is
-                    # split across two lines match a single-line quoted name.
-                    lines = [_strip_title_number(ln) for ln in s.splitlines()]
-                    s = " ".join(lines)
+                def _normalize(s: str, strip_numbers: bool = False) -> str:
+                    # lowercase; collapse all whitespace (including newlines) to
+                    # one space; turn hyphens/dashes into spaces. Optionally drop
+                    # a leading "3." / "5.2" / "5.2.1" title number per line,
+                    # so a quoted heading matches even when the source prefixes
+                    # it with a section number.
+                    if strip_numbers:
+                        s = "\n".join(
+                            re.sub(r"^\s*\d+(?:\.\d+)*\.?\s+", "", ln)
+                            for ln in s.splitlines()
+                        )
                     s = s.lower()
                     s = s.replace("-", " ").replace("\u2013", " ").replace("\u2014", " ")
                     s = re.sub(r"\s+", " ", s)
                     return s.strip()
 
-                cn = _normalize(content)
-                cn_lines_flat = cn
+                # Full text (numbers kept) is used for section-number checks,
+                # so that a cited "§5.2.2" can be found in the source.
+                cn = _normalize(content, strip_numbers=False)
+                # Number-stripped text is used for quoted-name checks, so that
+                # a quoted heading matches even with a leading section number.
+                cn_stripped = _normalize(content, strip_numbers=True)
 
                 section_found = True
                 if secs:
                     for s in secs:
-                        if _normalize(s) not in cn_lines_flat:
+                        if _normalize(s, strip_numbers=False) not in cn:
                             section_found = False
-                if quoted and _normalize(quoted) not in cn_lines_flat:
-                    section_found = False
+                if quoted:
+                    qn = _normalize(quoted, strip_numbers=True)
+                    if qn not in cn and qn not in cn_stripped:
+                        section_found = False
 
                 record = {
                     "file": str(path), "line": line_no, "key": key,
