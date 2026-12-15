@@ -42,10 +42,33 @@ explicitly with:
 bash check_all_external.sh
 ```
 
-That script runs `check_pdf_fingerprints.py --check`, `check_web_fingerprints.py --check`,
-`verify_sources.py`, `verify_ledger_values.py --text-dir .verify/text --check` and
-`verify_values.py`. It may fail on a clean clone without network or without the
-OCR stack; that is expected and is recorded in the family table below.
+## Two families, in plain words
+
+- **First family (offline).** These run every time, on any clone, with nothing
+  but Python 3 and Node. They need no network, no paid access and no extra
+  packages. They are the ones `check_all.sh` runs. If one of them is red, the
+corpus has an internal inconsistency.
+- **Second family (external, nightly).** These need the network, external
+  packages (OCR, pymupdf), or files we do not ship (the PDFs under
+  `.verify/`, the web archive under `.web-archive/`, the extracted text under
+  `.verify/text/`). They run once a day and on every push, and their results
+  are recorded in `docs/reports/external-checks-status.json`. On a clean clone
+  without network they may be red; that is expected and is not a defect in the
+corpus. Each red row states why it could not run.
+
+That script runs `run_external_checks.py`, which runs, in order:
+
+1. `python3 tools/check_pdf_fingerprints.py --check`
+2. `python3 tools/check_web_fingerprints.py --check`
+3. `python3 tools/verify_sources.py`
+4. `python3 tools/verify_ledger_values.py --text-dir .verify/text`
+5. `python3 tools/verify_values.py --text-dir .verify/text`
+6. `python3 tools/check_quote_fidelity.py --check`
+7. `python3 tools/check_locator_plausibility.py --check`
+
+It may fail on a clean clone without network or without the OCR stack; that is
+expected and is recorded in the family table below and in
+`docs/reports/external-checks-status.json`.
 
 ## The controls, one by one
 
@@ -511,6 +534,60 @@ every entry. The repository ships 52 of the 94 text files under
 `requirements.txt` (`tools/ocr_image_pages.py`). PDF text is extracted from
 compressed streams and the repository adds no PDF library beyond `pymupdf`.
 
+### Quote fidelity
+
+Command:
+
+```
+python3 tools/check_quote_fidelity.py --check
+```
+
+What it proves: every phrase in quotation marks in a citation locator (for
+example `"What happens next"`) actually appears in the held archive text of
+that source. Each citation is classified into one of four groups: identical,
+identical except for punctuation or spacing, different in some words (both
+versions shown), or not found. The control fails only on the fourth group.
+
+What it does not prove: that the source says what the sentence claims, only
+that the quoted words are there. It also reports when a source's fingerprint
+changed between the declared and the fetched version, so a reader can see
+which citations rest on a changed page.
+
+Expected output: `Quote fidelity: G1=<n> G2=0 G3=1 G4=0 not_available=2 changed_sources=1`
+(exit 0). The counts change as the corpus grows; G4 must be 0 and
+`changed_sources` is a number to watch, not a failure.
+
+Weakness: this control needs the held archive text under `.verify/text/`.
+Without it, every citation is `not_available`. The text files are shipped for
+52 of the 94 source keys.
+
+### Locator plausibility
+
+Command:
+
+```
+python3 tools/check_locator_plausibility.py --check
+```
+
+What it proves: for every citation that declares a page or a section, the
+locator is compared with the held archive text. A citation is classified as
+plausible (page within the document and covered by extracted text, cited
+section present), out of range (cited page higher than the number of pages),
+or implausible (page exists but has no extracted text, or the cited section or
+quoted name does not appear). The control fails only on out-of-range locators;
+implausible ones are a number to watch.
+
+What it does not prove: that the page or section is the right one for the
+sentence. It checks that the locator points at something that exists in the
+document, not that the sentence's claim rests on it.
+
+Expected output: `Locator plausibility: plausible=<n> out_of_range=0 implausible=<n> not_available=2`
+(exit 0). `out_of_range` must be 0.
+
+Weakness: this control needs the held archive text under `.verify/text/`,
+with page markers such as `===== PDFPAGE 94 =====`. Without those files the
+citation is `not_available`.
+
 ### Build pages
 
 Commands:
@@ -593,6 +670,7 @@ Every control below belongs to one of two families.
 | Source verification (`verify_sources.py`) | Second | Downloads 138 files over the network. |
 | Ledger values (`verify_ledger_values.py`) | Second | Needs the OCR stack and the OCR text files for 7 rows. |
 | Quote fidelity (`tools/check_quote_fidelity.py`) | Second | Needs the held archive text under `.verify/text/`; fails only on quotes not found. |
+| Locator plausibility (`tools/check_locator_plausibility.py`) | Second | Needs the held archive text under `.verify/text/`; fails only on locators whose cited page is higher than the document's page count. |
 | Value verification (`verify_values.py`) | Second | Needs extracted text files under `.verify/text/`; 42 of the 94 are missing without OCR. |
 
 ### What is lost by skipping the second family
