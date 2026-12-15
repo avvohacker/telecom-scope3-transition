@@ -1,5 +1,6 @@
-DESNZ 2026 full set workbook. Selected worksheet rows, one page per row.
-Source: ghg-conversion-factors-2026-full-set.xlsx, sheets UK electricity, Waste disposal, Passenger vehicles, Freighting goods, Business travel- air.
+DESNZ 2026 full set workbook (ghg-conversion-factors-2026-full-set.xlsx).
+All 40 worksheet tabs: Introduction, What's new, Index, Fuels, Bioenergy, Refrigerant & other, Passenger vehicles, Delivery vehicles, SECR kWh pass & delivery vehs, UK electricity, Overseas electricity, UK electricity for EVs, SECR kWh UK electricity for EVs, Heat and steam, WTT- fuels, WTT- bioenergy, Transmission and distribution, UK electricity T&D for EVs, WTT- UK electricity, WTT- heat and steam, Water supply, Water treatment, Material use, Waste disposal, Business travel- air, WTT- business travel- air, Business travel- sea, WTT- business travel- sea, Business travel- land, WTT- pass vehs & travel- land, Freighting goods, WTT- delivery vehs & freight, Hotel stay, Managed assets- electricity, Managed assets- vehicles, Homeworking, Outside of scopes, Conversions, Fuel properties, Haul definition.
+Selected worksheet rows below, one page per row.
 ===== PDFPAGE 25 =====
 UK electricity | row 25 | Electricity generated | Electricity: UK | kWh | Year: 2026 | kg CO2e: 0.13096 | cell E25
 

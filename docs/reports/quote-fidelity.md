@@ -6,32 +6,19 @@ Method: for every citation whose locator contains a quoted phrase, the quoted ph
 
 | Group | Count | Meaning |
 |---|---|---|
-| G1 | 24 | identical to the archive text after normalisation |
+| G1 | 30 | identical to the archive text after normalisation |
 | G2 | 0 | identical except punctuation or spacing |
-| G3 | 3 | differs in one or more words |
-| G4 | 4 | not found in the archive text |
+| G3 | 1 | differs in one or more words |
+| G4 | 0 | not found in the archive text |
 | (not available) | 23 | source has no held archive text |
 
 Checkable citations: 31; not available: 23; total quoted citations: 54.
 
 ## G3 - differs in some words (both versions)
 
-- `corpus/04-emission-factors.md:41` - source `DESNZ-2026`
-  - quote:   `WTT- UK electricity`
-  - archive: `sheets uk electricity`
-- `corpus/20-calculation-recipes.md:49` - source `DESNZ-2026`
-  - quote:   `WTT- UK electricity`
-  - archive: `sheets uk electricity`
 - `corpus/24-data-centres-ai-demand.md:24` - source `IEA-ENERGY-AI`
   - quote:   `AI and energy security`
   - archive: `ai on energy security`
-
-## G4 - not found in the archive text
-
-- `corpus/04-emission-factors.md:77` - source `DESNZ-2026` - quote: `WTT- fuels`
-- `corpus/07-cat3-fuel-energy-related.md:40` - source `DESNZ-2026` - quote: `WTT- fuels`
-- `corpus/07-cat3-fuel-energy-related.md:42` - source `DESNZ-2026` - quote: `WTT- fuels`
-- `corpus/20-calculation-recipes.md:39` - source `DESNZ-2026` - quote: `Fuels`
 
 ## Not available (no held archive text)
 
