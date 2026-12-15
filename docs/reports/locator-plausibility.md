@@ -21,7 +21,3 @@ None.
 
 - `corpus/12-network-energy-efficiency.md:18` - source `ERICSSON-RAN`
 - `corpus/12-network-energy-efficiency.md:18` - source `ERICSSON-RAN`
-
-## Locator correction applied
-
-- `corpus/24-data-centres-ai-demand.md:39`: the old locator `[IEA-ENERGY-AI, §6, "AI and energy security"]` was wrong: the IEA report has no section 6, and `AI and energy security` is not a heading. The IEA report does support the sentence (critical-mineral concentration flagged as a supply-chain/security issue in section 5.2.2, subsection `Critical mineral supply chains for AI`). Locator corrected to `[IEA-ENERGY-AI, §5.2.2, "Critical mineral supply chains for AI"]`. No published number changed.

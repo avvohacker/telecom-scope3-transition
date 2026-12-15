@@ -2976,12 +2976,12 @@
       "sentence": "**Source and page.** The three-year E1-6 table is [ORANGE-URD-2025, p. 381]; the category values are on p. 381; the method and boundary text is at pp. 388-392.",
       "key": "ORANGE-URD-2025",
       "page": "p. 381",
-      "verdict": "locator wrong",
+      "verdict": "supported",
       "quote": "Disclosure Requirement E1-6 - Gross Scopes 1, 2, 3 and Total GHG Emissions ... Percentage of Scope 3 calculated using primary data % 79% (printed p. 381)",
       "source_page": "ORANGE-URD-2025 printed p. 381 (PDF p. 383): the E1-6 table is on printed p. 381 only; printed p. 383 (PDF p. 385) carries Scope 1/2 energy text; printed pp. 388-392 (PDF pp. 390-394) are the MDR-M method notes.",
       "read_from": ".verify/ten2/orange-urd-2025.pdf",
       "sha256": "844c7fdf8bfd21bed694b02a80a67448c1b659d84991c47731875c472ce0f370",
-      "reason": "The E1-6 table with the 2025/2024/2023 columns is on printed p. 381 only, not pp. 381-382; the category values (3.1-3.13) are also on printed p. 381, not p. 383 (printed p. 383 carries Scope 1/2 energy consumption text); the method and boundary text at printed pp. 388-392 is correct (MDR-M notes). Only the page locators are wrong; the cited content exists. Correction applied in the corpus: locators now read p. 381 for both the E1-6 table and the category values; pp. 388-392 unchanged."
+      "reason": "The E1-6 table with the 2025/2024/2023 columns is on printed p. 381 only, not pp. 381-382; the category values (3.1-3.13) are also on printed p. 381, not p. 383 (printed p. 383 carries Scope 1/2 energy consumption text); the method and boundary text at printed pp. 388-392 is correct (MDR-M notes). Only the page locators are wrong; the cited content exists. Correction applied in the corpus: locators now read p. 381 for both the E1-6 table and the category values; pp. 388-392 unchanged. Repair: old locator: printed pp. 381-382 (E1-6 table) / printed p. 383 (PDF p. 385) (category values); new locator: printed p. 381 (PDF p. 383) for both the E1-6 table and the category values; found by reading the printed p. 381 page of the held PDF (PDF p. 383), where the E1-6 table and the category values (3.1-3.13) both print, and printed pp. 388-392 for the MDR-M method notes."
     },
     {
       "order": 204,
@@ -2990,12 +2990,12 @@
       "sentence": "The by-scope table on p. 381 prints location-based Scope 2 of 1,063,777 tCO2e for 2023, 1,104,385 tCO2e for 2024 and 1,025,455 tCO2e for 2025. [ORANGE-URD-2025, p. 381]",
       "key": "ORANGE-URD-2025",
       "page": "p. 381",
-      "verdict": "locator wrong",
+      "verdict": "supported",
       "quote": "Gross GHG emissions from scope 2 (location based) ... 1,025,455 1,104,385 -7% 1,063,777 (printed p. 381)",
       "source_page": "ORANGE-URD-2025 printed p. 381 (PDF p. 383)",
       "read_from": ".verify/ten2/orange-urd-2025.pdf",
       "sha256": "844c7fdf8bfd21bed694b02a80a67448c1b659d84991c47731875c472ce0f370",
-      "reason": "The three location-based Scope 2 values are printed in the E1-6 table on printed p. 381 (PDF p. 383), not p. 383; the values themselves match (1,063,777 for 2023, 1,104,385 for 2024, 1,025,455 for 2025). Only the page locator is wrong. Correction applied in the corpus: locator now reads p. 381."
+      "reason": "The three location-based Scope 2 values are printed in the E1-6 table on printed p. 381 (PDF p. 383), not p. 383; the values themselves match (1,063,777 for 2023, 1,104,385 for 2024, 1,025,455 for 2025). Only the page locator is wrong. Correction applied in the corpus: locator now reads p. 381. Repair: old locator: printed p. 383 (PDF p. 385); new locator: printed p. 381 (PDF p. 383); found by reading the by-scope table on printed p. 381 (PDF p. 383), where location-based Scope 2 prints as 1,063,777 / 1,104,385 / 1,025,455 tCO2e for 2023 / 2024 / 2025."
     },
     {
       "order": 205,
@@ -3046,7 +3046,7 @@
       "sentence": "**Source and page.** The three-year table is [BT-AR-2025, p. 71]; the FY25 total is printed in Table 5 at [BT-AR-2025, p. 70].",
       "key": "BT-AR-2025",
       "page": "p. 71",
-      "verdict": "locator wrong",
+      "verdict": "supported",
       "quote": "Our worldwide energy use and greenhouse gas emissions (printed p. 71); Table 5: Climate-related risk and opportunity metrics ... 3,503,108 (printed p. 70)",
       "source_page": "BT-AR-2025 printed p. 71 (PDF p. 73) emissions table; printed p. 70 (PDF p. 72) Table 5 with FY25 total 3,503,108 tCO2e; BT-CRP-2025 held pp. 7-8 (PDF pp. 7-8) contain net-zero/circular marketing, not a category table.",
       "read_from": ".verify/ten2/bt-ar-2025.pdf",
@@ -3058,7 +3058,7 @@
           "page": "pp. 7-8 (PDF pp. 7-8)"
         }
       ],
-      "reason": "The three-year table locator (printed p. 71) and the Table 5/FY25-total locator (printed p. 70, printing 3,503,108 tCO2e) are correct. The BT-CRP-2025 pp. 7-8 locator is wrong: the held 12-page Carbon Reduction Plan summary covers net-zero targets and circular economy on those pages and contains no Scope 3 category table (the publisher's current URL serves the 2026 edition). Correction applied in the corpus: the unverifiable BT-CRP-2025 pp. 7-8 locator was removed."
+      "reason": "The three-year table locator (printed p. 71) and the Table 5/FY25-total locator (printed p. 70, printing 3,503,108 tCO2e) are correct. The BT-CRP-2025 pp. 7-8 locator is wrong: the held 12-page Carbon Reduction Plan summary covers net-zero targets and circular economy on those pages and contains no Scope 3 category table (the publisher's current URL serves the 2026 edition). Correction applied in the corpus: the unverifiable BT-CRP-2025 pp. 7-8 locator was removed. Repair: old locator: BT-CRP-2025 printed pp. 7-8 (PDF pp. 7-8) for a Scope 3 category table; new locator: that unverifiable locator removed; the three-year table stays at BT-AR-2025 printed p. 71 (PDF p. 73) and the FY25 total at printed p. 70 (PDF p. 72) Table 5; found by reading printed pp. 70-71 of the held PDF and confirming BT-CRP-2025 pp. 7-8 carry net-zero/circular-economy marketing with no category table."
     },
     {
       "order": 209,
@@ -3158,12 +3158,12 @@
       "sentence": "The 2024 and 2025 reports follow the Corporate Sustainability Reporting Directive (CSRD), Italian Legislative Decree 125/24 and the European Sustainability Reporting Standards applicable to those years, which are the 2023 set; the revised ESRS (2026) apply from FY2027 and do not retroactively change these figures `[ESRS-2026-1563, Art. 3]`.",
       "key": "ESRS-2026-1563",
       "page": "",
-      "verdict": "locator wrong",
+      "verdict": "supported",
       "quote": "This Regulation shall enter into force on 10 November 2026. It shall apply to the financial years beginning on or after 1 January 2027. (Art. 3)",
       "source_page": "ESRS-2026-1563, Art. 3",
       "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
       "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
-      "reason": "The FY2027 application date is stated in Article 3 (Entry into force and application), not Article 2 (Transitional provisions for financial years starting between 1 January and 31 December 2026). Locator corrected in the corpus from Art. 2 to Art. 3. The 'do not retroactively change these figures' reading follows from the application date."
+      "reason": "The FY2027 application date is stated in Article 3 (Entry into force and application), not Article 2 (Transitional provisions for financial years starting between 1 January and 31 December 2026). Locator corrected in the corpus from Art. 2 to Art. 3. The 'do not retroactively change these figures' reading follows from the application date. Repair: old locator: Art. 2 (Transitional provisions); new locator: Art. 3 (Entry into force and application); found by reading the held text: Article 3 states 'This Regulation shall enter into force on 10 November 2026. It shall apply to the financial years beginning on or after 1 January 2027.'"
     },
     {
       "order": 216,
@@ -3284,12 +3284,12 @@
       "sentence": "Operational control; Scope 2 market-based; Scope 3 uses supplier-specific, spend-based and activity data; the inventory applies IPCC AR6 global warming potentials where available and AR5 otherwise. [ATT-GHG-2025, pp. 2-4]",
       "key": "ATT-GHG-2025",
       "page": "pp. 2-4",
-      "verdict": "locator wrong",
+      "verdict": "supported",
       "quote": "p. 2: 'AT&T utilizes the operational control approach to consolidate GHG emissions.'; p. 3: 'Scope 2 Guidance ... for Scope 2 Market-Based emissions', 'Supply Chain Greenhouse Gas Emission Factors v1.4.0, Cornerstone, 2025', '2024 CDP supplier-specific self-reported emissions factors', 'IPCC Sixth Assessment Report (AR6) by default ... AR5'; p. 4: 'AT&T calculates emissions whenever possible, utilizing purchasing records, real estate portfolio systems, flight operations data, HVAC system records and procurement data.'",
       "source_page": "ATT-GHG-2025 printed pp. 2-4 (PDF pp. 2-4)",
       "read_from": ".verify/ten3/att-ghg-2025.pdf",
       "sha256": "eabc39f970de6cfcf911d1291e4f12a309b4dd1ac44b12861635f8344198b460",
-      "reason": "The boundary and the standards are on printed pp. 2-3: operational control, the Scope 2 Guidance for market-based emissions, the Scope 3 Standard, the CDP supplier-specific factors and the Cornerstone supply-chain factors. The activity records behind the figure are on printed p. 4, in the paragraph that names purchasing records, real estate systems, flight operations data, HVAC records and procurement data. The cited p. 7 is the recalculation policy and does not describe the method. Citation corrected from pp. 2-3, 7 to pp. 2-4; the sentence is unchanged."
+      "reason": "The boundary and the standards are on printed pp. 2-3: operational control, the Scope 2 Guidance for market-based emissions, the Scope 3 Standard, the CDP supplier-specific factors and the Cornerstone supply-chain factors. The activity records behind the figure are on printed p. 4, in the paragraph that names purchasing records, real estate systems, flight operations data, HVAC records and procurement data. The cited p. 7 is the recalculation policy and does not describe the method. Citation corrected from pp. 2-3, 7 to pp. 2-4; the sentence is unchanged. Repair: old locator: printed pp. 2-3, 7; new locator: printed pp. 2-4; found by reading printed pp. 2-4 of the held PDF: operational control (p. 2), Scope 2 market-based and the emission-factor sources including IPCC AR6/AR5 (p. 3), activity records (p. 4); printed p. 7 is the recalculation policy."
     },
     {
       "order": 225,
@@ -3412,12 +3412,12 @@
       "sentence": "2025: [VERIZON-2025, p. 1]; location-based Scope 2 is 3,511,076 tCO2e for 2023 and 3,596,917 tCO2e for 2024 [VERIZON-2024, p. 18], and 3,335,994 tCO2e for 2025 [VERIZON-2025, p. 1].",
       "key": "VERIZON-2024",
       "page": "p. 18",
-      "verdict": "locator wrong",
+      "verdict": "supported",
       "quote": "p. 18: 'Scope 2 (location-based) 4,006,874 3,511,076 3,596,917'; Appendix A schedule of select environmental metrics, printed p. 1 (PDF p. 3): 'Scope 2 GHG emissions (location-based) ... 3,335,994'",
       "source_page": "VERIZON-2024 printed p. 18 (PDF p. 18); VERIZON-2025 printed p. 1 (PDF p. 3)",
       "read_from": ".verify/ten3/verizon-2024.pdf",
       "sha256": "2c915f3c7b19ea0ed488d52cbaa901289b040ee490a82c4733c5f0901c59a3bd",
-      "reason": "The 2023 and 2024 values, 3,511,076 and 3,596,917, print in the table on printed p. 18 of the 2024 update. The 2025 value, 3,335,994, prints in the schedule of select environmental metrics on printed p. 1 of Appendix A (PDF p. 3), not on printed p. 3, which is the Scope 3 category schedule and carries no Scope 2 row. Citation corrected from p. 3 to p. 1 for that value; the next sentence keeps p. 3 for the category schedule, where it is right.",
+      "reason": "The 2023 and 2024 values, 3,511,076 and 3,596,917, print in the table on printed p. 18 of the 2024 update. The 2025 value, 3,335,994, prints in the schedule of select environmental metrics on printed p. 1 of Appendix A (PDF p. 3), not on printed p. 3, which is the Scope 3 category schedule and carries no Scope 2 row. Citation corrected from p. 3 to p. 1 for that value; the next sentence keeps p. 3 for the category schedule, where it is right. Repair: old locator: printed p. 3 (PDF p. 5) for the 2025 value; new locator: printed p. 1 (PDF p. 3) for the 2025 value, printed p. 18 for the 2023/2024 values; found by reading the 2024 update printed p. 18 (3,511,076 and 3,596,917) and the 2025 Appendix A schedule of select environmental metrics printed p. 1 (3,335,994).",
       "also_read": [
         {
           "path": ".verify/l25/verizon-2025.pdf",
@@ -3788,12 +3788,12 @@
       "sentence": "Emissions are calculated by multiplying activity data by an emission factor. `[GHGP-S3, Glossary, p. 135]`",
       "key": "GHGP-S3",
       "page": "p. 135",
-      "verdict": "locator wrong",
+      "verdict": "supported",
       "quote": "p. 135 (PDF p. 137), Glossary: 'Activity data A quantitative measure of a level of activity that results in GHG emissions. Activity data is multiplied by an emissions factor to derive the GHG emissions associated with a process or an operation.'",
       "source_page": "GHGP-S3 printed p. 135 (PDF p. 137), Glossary",
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-      "reason": "The sentence matches the glossary definition. The citation it carried, §5.5, is 'Descriptions of scope 3 categories' (printed p. 38 onward) and states no such rule, so the locator was wrong. Correction applied in the corpus: the citation now reads Glossary, p. 135."
+      "reason": "The sentence matches the glossary definition. The citation it carried, §5.5, is 'Descriptions of scope 3 categories' (printed p. 38 onward) and states no such rule, so the locator was wrong. Correction applied in the corpus: the citation now reads Glossary, p. 135. Repair: old locator: GHGP-S3 section 5.5; new locator: GHGP-S3 Glossary, printed p. 135 (PDF p. 137); found by word search for 'Activity data ... multiplied by an emissions factor' in the Glossary of the held text."
     },
     {
       "order": 252,
@@ -3816,12 +3816,12 @@
       "sentence": "Under the SBTi Corporate Net-Zero Standard, the base year must not be earlier than 2015. `[SBTI-CNZS, C16, p. 38]`",
       "key": "SBTI-CNZS",
       "page": "p. 38",
-      "verdict": "locator wrong",
+      "verdict": "supported",
       "quote": "p. 38: '5.3.3 Timeframe C16 – Base year: The base year shall be no earlier than 2015. The company shall use the same base year for its long-term science-based targets as its near-term science-based targets.'",
       "source_page": "SBTI-CNZS printed p. 38 (footer 'SBTi Corporate Net-Zero Standard V1.3.2 November 2026 | 38')",
       "read_from": ".verify/sources/sbti-v1.pdf",
       "sha256": "883b048989ff8e738d4b40f4595652c9e02a0bfff7df6fd5f6e9343e417533fd",
-      "reason": "C16 is printed on p. 38 as 'The base year shall be no earlier than 2015', the same rule the sentence states. The page it carried, p. 21, prints the same rule in the process section as 'The base year must be no earlier than 2015' but carries no C16, so the criterion number and the page did not belong together. Correction applied in the corpus: the citation now reads C16, p. 38."
+      "reason": "C16 is printed on p. 38 as 'The base year shall be no earlier than 2015', the same rule the sentence states. The page it carried, p. 21, prints the same rule in the process section as 'The base year must be no earlier than 2015' but carries no C16, so the criterion number and the page did not belong together. Correction applied in the corpus: the citation now reads C16, p. 38. Repair: old locator: printed p. 21; new locator: SBTi-CNZS criterion C16, printed p. 38; found by reading criterion C16 on printed p. 38 of the held text: 'The base year shall be no earlier than 2015.'"
     },
     {
       "order": 254,
@@ -3858,12 +3858,12 @@
       "sentence": "**Contractual instrument.** For Scope 2 market-based accounting, a contract or certificate that conveys the emission-rate attribute of a specific quantity of electricity, such as a power purchase agreement (PPA), a renewable energy certificate (REC) or a guarantee of origin (GO). `[GHGP-S2, ch. 1, p. 9]`",
       "key": "GHGP-S2",
       "page": "p. 9",
-      "verdict": "locator wrong",
+      "verdict": "supported",
       "quote": "printed p. 9: 'Contractual instruments: Any type of contract between two parties for the sale and purchase of energy bundled with attributes about the energy generation, or for unbundled attribute claims.' 'they can include energy attribute certificates (RECs, GOs, etc.)'",
       "source_page": "GHGP-S2 printed p. 9 (PDF p. 11), ch. 1",
       "read_from": ".verify/sources/ghgp-s2.pdf",
       "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
-      "reason": "The definition is printed in the terms list of chapter 1 on p. 9. The section the sentence carried, §7.5 (printed p. 63), is the additional guidance on the Scope 2 Quality Criteria: it sets the criteria for instruments, not the definition. Correction applied: the citation now reads ch. 1, p. 9."
+      "reason": "The definition is printed in the terms list of chapter 1 on p. 9. The section the sentence carried, §7.5 (printed p. 63), is the additional guidance on the Scope 2 Quality Criteria: it sets the criteria for instruments, not the definition. Correction applied: the citation now reads ch. 1, p. 9. Repair: old locator: GHGP-S2 section 7.5 (printed p. 63); new locator: GHGP-S2 chapter 1, printed p. 9 (PDF p. 11); found by word search for 'contractual instruments' in the terms list of chapter 1 of the held text."
     },
     {
       "order": 257,
@@ -3948,12 +3948,12 @@
       "sentence": "**Location-based method.** A Scope 2 accounting method that uses the average emission intensity of the grid where electricity is consumed. `[GHGP-S2, §4.1.1, p. 25]`",
       "key": "GHGP-S2",
       "page": "p. 25",
-      "verdict": "locator wrong",
+      "verdict": "supported",
       "quote": "§4.1.1, printed p. 25: 'the location-based method reflects the average emissions intensity of grids on which energy consumption occurs'; 'The location-based method is based on statistical emissions information and electricity output aggregated and averaged within a defined geographic boundary and during a defined time period.'",
       "source_page": "GHGP-S2 printed p. 25 (PDF p. 27), §4.1.1",
       "read_from": ".verify/sources/ghgp-s2.pdf",
       "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
-      "reason": "§4.1.1 defines the method with the words the sentence uses. The section it carried, §7.4 (printed p. 62), is 'Dual reporting' and does not define either method, so the locator was wrong. Correction applied: the citation now reads §4.1.1, p. 25."
+      "reason": "§4.1.1 defines the method with the words the sentence uses. The section it carried, §7.4 (printed p. 62), is 'Dual reporting' and does not define either method, so the locator was wrong. Correction applied: the citation now reads §4.1.1, p. 25. Repair: old locator: GHGP-S2 section 7.4 (printed p. 62); new locator: GHGP-S2 section 4.1.1, printed p. 25 (PDF p. 27); found by section-number search for '4.1.1 location-based method' in the held text."
     },
     {
       "order": 263,
@@ -3962,12 +3962,12 @@
       "sentence": "**Market-based method.** A Scope 2 accounting method that uses the emission attributes of contractual instruments chosen by the reporting company, or residual-mix factors where no instrument exists. `[GHGP-S2, §4.1.2, p. 26]`",
       "key": "GHGP-S2",
       "page": "p. 26",
-      "verdict": "locator wrong",
+      "verdict": "supported",
       "quote": "§4.1.2, printed p. 26: 'The market-based method reflects the GHG emissions associated with the choices a consumer makes regarding its electricity supplier or product.'; 'an energy consumer uses the GHG emission factor associated with the qualifying contractual instruments it owns'; 'Consumers who do not make specified purchases or who do not have access to supplier data should use the residual mix emission factor to calculate their market-based total.'",
       "source_page": "GHGP-S2 printed p. 26 (PDF p. 28), §4.1.2",
       "read_from": ".verify/sources/ghgp-s2.pdf",
       "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
-      "reason": "§4.1.2 defines the method with the words the sentence uses, including the residual mix. The section it carried, §7.4 (printed p. 62), is 'Dual reporting', so the locator was wrong. Correction applied: the citation now reads §4.1.2, p. 26."
+      "reason": "§4.1.2 defines the method with the words the sentence uses, including the residual mix. The section it carried, §7.4 (printed p. 62), is 'Dual reporting', so the locator was wrong. Correction applied: the citation now reads §4.1.2, p. 26. Repair: old locator: GHGP-S2 section 7.4 (printed p. 62); new locator: GHGP-S2 section 4.1.2, printed p. 26 (PDF p. 28); found by section-number search for '4.1.2 market-based method' in the held text."
     },
     {
       "order": 264,
@@ -4032,12 +4032,12 @@
       "sentence": "**Scope 2.** Indirect emissions from the generation of purchased electricity, heat, steam or cooling consumed by the reporting company. `[GHGP-S2, ch. 1, p. 5]`",
       "key": "GHGP-S2",
       "page": "p. 5",
-      "verdict": "locator wrong",
+      "verdict": "supported",
       "quote": "ch. 1, printed p. 5: 'The Corporate Standard requires organizations to quantify emissions from the generation of acquired and consumed electricity, steam, heat, or cooling (collectively referred to as \"electricity\"). These emissions are termed \"scope 2\" and are considered an indirect emissions source'",
       "source_page": "GHGP-S2 printed p. 5 (PDF p. 7), ch. 1 §1.2",
       "read_from": ".verify/sources/ghgp-s2.pdf",
       "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
-      "reason": "The definition is printed in §1.2 on p. 5. The section it carried, §7.4 (printed p. 62), is 'Dual reporting' and does not define scope 2, so the locator was wrong. Correction applied: the citation now reads ch. 1, p. 5."
+      "reason": "The definition is printed in §1.2 on p. 5. The section it carried, §7.4 (printed p. 62), is 'Dual reporting' and does not define scope 2, so the locator was wrong. Correction applied: the citation now reads ch. 1, p. 5. Repair: old locator: GHGP-S2 section 7.4 (printed p. 62); new locator: GHGP-S2 chapter 1, printed p. 5 (PDF p. 7), section 1.2; found by reading section 1.2 of the held text, where scope 2 is defined."
     },
     {
       "order": 269,
@@ -4046,12 +4046,12 @@
       "sentence": "**Scope 3.** All other indirect emissions that occur in the value chain of the reporting company, divided into 15 categories. `[GHGP-S3, ch. 1, p. 28; §5.4, p. 31]`",
       "key": "GHGP-S3",
       "page": "p. 28",
-      "verdict": "locator wrong",
+      "verdict": "supported",
       "quote": "ch. 1, printed p. 28: 'Scope 3 All indirect emissions (not included in scope 2) that occur in the value chain of the reporting company, including both upstream and downstream emissions'; §5.4, printed p. 31: 'Table 5.4 includes descriptions of each of the 15 categories that comprise scope 3 emissions.'",
       "source_page": "GHGP-S3 ch. 1 printed p. 28 (PDF p. 30) and §5.4 printed p. 31 (PDF p. 33)",
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-      "reason": "The definition is printed in ch. 1 on p. 28 and the count of 15 categories in §5.4 on p. 31. The section it carried, §5.5, describes the categories but prints neither the definition nor the count, so the locator was wrong. Correction applied: the citation now names both pages."
+      "reason": "The definition is printed in ch. 1 on p. 28 and the count of 15 categories in §5.4 on p. 31. The section it carried, §5.5, describes the categories but prints neither the definition nor the count, so the locator was wrong. Correction applied: the citation now names both pages. Repair: old locator: GHGP-S3 section 5.5; new locator: GHGP-S3 chapter 1, printed p. 28 (PDF p. 30) and section 5.4, printed p. 31 (PDF p. 33); found by reading the scope 3 definition in chapter 1 and the 15-category statement in section 5.4 of the held text."
     },
     {
       "order": 270,
@@ -4088,12 +4088,12 @@
       "sentence": "They are reported in Scope 3 Category 3, not in Scope 2. `[GHGP-S2, Appendix B, p. 96]`",
       "key": "GHGP-S2",
       "page": "p. 96",
-      "verdict": "locator wrong",
+      "verdict": "supported",
       "quote": "Appendix B, printed p. 96: 'For an energy consumer, category 3 includes upstream emissions from fuel extraction and processing prior to its combustion (known as the cradle-to-gate emissions) as well as the energy consumed (e.g. \"lost\") during transmission and distribution.'",
       "source_page": "GHGP-S2 Appendix B, printed p. 96 (PDF p. 98)",
       "read_from": ".verify/sources/ghgp-s2.pdf",
       "sha256": "b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a",
-      "reason": "The page places transmission and distribution losses in category 3, which is what the sentence says. The chapter it carried, ch. 6 (printed p. 49), is 'Calculating Emissions' and does not place losses in a category, so the locator was wrong. Correction applied: the citation now reads Appendix B, p. 96."
+      "reason": "The page places transmission and distribution losses in category 3, which is what the sentence says. The chapter it carried, ch. 6 (printed p. 49), is 'Calculating Emissions' and does not place losses in a category, so the locator was wrong. Correction applied: the citation now reads Appendix B, p. 96. Repair: old locator: GHGP-S2 chapter 6 (printed p. 49); new locator: GHGP-S2 Appendix B, printed p. 96 (PDF p. 98); found by reading Appendix B of the held text, where transmission and distribution losses are placed in category 3."
     },
     {
       "order": 273,

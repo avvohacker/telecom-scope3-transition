@@ -60,7 +60,7 @@ class ClaimCheckQueueTest(unittest.TestCase):
         page = PAGE.read_text(encoding="utf-8")
         self.assertIn(
             "**Queue:** 286 sentences; **checked:** 286; **verdicts:** "
-            "supported 202, overstated 43, unsupported 19, not checkable 5, locator wrong 14, covered 3; "
+            "supported 216, overstated 43, unsupported 19, not checkable 5, locator wrong 0, covered 3; "
             "**next row:** none, the queue is complete.",
             page,
         )
