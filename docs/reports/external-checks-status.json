@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "run_id": "49657349154",
+  "run_id": "49660987519",
   "workflow": "external-checks",
   "checks_run": 7,
   "checks": [
@@ -9,7 +9,7 @@
       "command": "python3 tools/check_pdf_fingerprints.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 27.3,
+      "duration_seconds": 27.0,
       "detail": "OK: every source card is in the fingerprint report (140 cards, 76 with held PDF)"
     },
     {
@@ -25,8 +25,8 @@
       "command": "python3 tools/verify_sources.py",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 255.9,
-      "detail": "Block: 140 of 140 cards reached a verdict in 255.8s; 0 cards are in other blocks and were not checked by this run."
+      "duration_seconds": 293.7,
+      "detail": "Block: 140 of 140 cards reached a verdict in 293.6s; 0 cards are in other blocks and were not checked by this run."
     },
     {
       "name": "verify_ledger_values",
@@ -57,7 +57,7 @@
       "command": "python3 tools/check_locator_plausibility.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 1.2,
+      "duration_seconds": 1.1,
       "detail": "Locator plausibility: plausible=52 out_of_range=0 implausible=0 not_available=2"
     }
   ],
