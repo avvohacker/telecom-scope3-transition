@@ -13,7 +13,7 @@ source_type: web-page
 accept: "text/html, charset=utf-8"
 status: downloaded
 link_status: "2026-12-12 fetched directly from the official address: HTTP 200, 238030 bytes, text/html. The page links one document, the consultation Terms of Reference at https://files.sciencebasedtargets.org/production/files/Proposed-Clarifications-CNZS-V2-Public-Consultation-ToR.pdf, which answered HTTP 200 with 1017743 bytes, application/pdf and 8 pages. No registration, form or payment was asked for either file."
-sha256: 512b8e62e1917d697d14a20c2e14142e10d6e87550574e0c403dd834c24fb5ad
+sha256: 4ff53a29838c0bc8126c60619f60ae0ba43e018d0dca92b9967e64af7fd59002
 bytes: 238030
 pages:
 licence: "© Science Based Targets Initiative 2026, as printed in the page footer. All rights reserved by the publisher."
@@ -30,7 +30,7 @@ corpus_keys: [SBTI-CNZ-V2-CLAR-2026]
 
 **Accessed.** 2026-12-12, without registration.
 
-**File.** The page as served, 238,030 bytes, SHA-256 `512b8e62e1917d697d14a20c2e14142e10d6e87550574e0c403dd834c24fb5ad`, computed on the fetched bytes. The page is not paginated, so it has no page count. The corpus cites the section heading "What happens next" and "What is being proposed".
+**File.** The page as served, 238,030 bytes, SHA-256 `4ff53a29838c0bc8126c60619f60ae0ba43e018d0dca92b9967e64af7fd59002`, computed on the fetched bytes. The page is not paginated, so it has no page count. The corpus cites the section heading "What happens next" and "What is being proposed".
 
 **Linked document.** The page carries one document: the consultation Terms of Reference, *Proposed Clarifications to the Corporate Net-Zero Standard V2 — Public Consultation Terms of Reference*, 8 pages, 1,017,743 bytes, SHA-256 `3146f152ad46cd457236db2e6fa21e9a2c6d51ec5bfb101e526c8f98f9d9f731`, fetched the same day with HTTP 200 and `application/pdf`. The address is <https://files.sciencebasedtargets.org/production/files/Proposed-Clarifications-CNZS-V2-Public-Consultation-ToR.pdf>.
 

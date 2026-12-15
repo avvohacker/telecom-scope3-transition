@@ -131,7 +131,7 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `pcaf-2025` | `7c2b6b9725df9723e2837a42faf96cb5af8d821a7936b401d6ca58fbcc394a2c` | `56e4b18520d985581979fdb816edc1d686f1a213304a72294d68a489a3113d83` | held PDF |
 | `radonjic-tompa-telecom-scope3-2018` | `—` | `—` | metadata-only card (no file held) |
 | `sba-sustainability-report-2025` | `aa590894b6a2ab538c084494c96724cfc7c30bda069c3ec09109189de7314380` | `2e50d2af7ec70cf8a6193c7a55214ada777e2a49a89bdd1d02086533842d754c` | held PDF |
-| `sbti-cnz-v2-clar-2026` | `512b8e62e1917d697d14a20c2e14142e10d6e87550574e0c403dd834c24fb5ad` | `—` | no PDF held with this SHA-256 |
+| `sbti-cnz-v2-clar-2026` | `4ff53a29838c0bc8126c60619f60ae0ba43e018d0dca92b9967e64af7fd59002` | `—` | no PDF held with this SHA-256 |
 | `sbti-cnzs-2026` | `883b048989ff8e738d4b40f4595652c9e02a0bfff7df6fd5f6e9343e417533fd` | `a7fdaace21c319e9fe1719b94a6f91093865bbf58cf029a23b73cef17e193071` | held PDF |
 | `sbti-cnzs-criteria-2026` | `a809cbd84ea01e4ab02cad9e4fbf65c1fe1420b9157d072948a2a5ca313c54e9` | `—` | no PDF held with this SHA-256 |
 | `sbti-cnzs-v2-2026` | `3f61766aa5c0411de8b09106aecfd549dcf075bf59bec3e47fdb59db64af0a1d` | `—` | no PDF held with this SHA-256 |
