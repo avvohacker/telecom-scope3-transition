@@ -3158,12 +3158,12 @@
       "sentence": "The 2024 and 2025 reports follow the Corporate Sustainability Reporting Directive (CSRD), Italian Legislative Decree 125/24 and the European Sustainability Reporting Standards applicable to those years, which are the 2023 set; the revised ESRS (2026) apply from FY2027 and do not retroactively change these figures `[ESRS-2026-1563, Art. 3]`.",
       "key": "ESRS-2026-1563",
       "page": "",
-      "verdict": "supported",
+      "verdict": "overstated",
       "quote": "This Regulation shall enter into force on 10 November 2026. It shall apply to the financial years beginning on or after 1 January 2027. (Art. 3)",
       "source_page": "ESRS-2026-1563, Art. 3",
       "read_from": ".verify/lotto10/esrs-2026-1563.pdf",
       "sha256": "ea70c28166a9437d45fe9350f7f47ba8c3a45dadffde140316c80c22c1094f90",
-      "reason": "The FY2027 application date is stated in Article 3 (Entry into force and application), not Article 2 (Transitional provisions for financial years starting between 1 January and 31 December 2026). Locator corrected in the corpus from Art. 2 to Art. 3. The 'do not retroactively change these figures' reading follows from the application date. Repair: old locator: Art. 2 (Transitional provisions); new locator: Art. 3 (Entry into force and application); found by reading the held text: Article 3 states 'This Regulation shall enter into force on 10 November 2026. It shall apply to the financial years beginning on or after 1 January 2027.'"
+      "reason": "The FY2027 application date is stated in Article 3 (Entry into force and application), not Article 2 (Transitional provisions for financial years starting between 1 January and 31 December 2026). Locator corrected in the corpus from Art. 2 to Art. 3. The 'do not retroactively change these figures' reading follows from the application date. Repair: old locator: Art. 2 (Transitional provisions); new locator: Art. 3 (Entry into force and application); found by reading the held text: Article 3 states 'This Regulation shall enter into force on 10 November 2026. It shall apply to the financial years beginning on or after 1 January 2027.' Sample re-check 2026-12-15: the cited source states less than the sentence (see docs/reports/claim-check-sample-20.md); verdict changed from supported to overstated. Sentence left unchanged."
     },
     {
       "order": 216,
@@ -3830,12 +3830,12 @@
       "sentence": "In telecom: radio sites, fibre, data-centre equipment, vehicles, buildings. `[GHGP-S3, §5.5]`",
       "key": "GHGP-S3",
       "page": "",
-      "verdict": "supported",
+      "verdict": "overstated",
       "quote": "§5.5 Category 2, printed p. 39: 'Capital goods are final products that have an extended life and are used by the company to manufacture a product, provide a service, or sell, store, and deliver merchandise... Examples of capital goods include equipment, machinery, buildings, facilities, and vehicles.'",
       "source_page": "GHGP-S3 printed p. 39 (PDF p. 41), §5.5 Category 2",
       "read_from": ".verify/sources/ghgp-s3.pdf",
       "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91",
-      "reason": "The page defines capital goods and gives equipment, machinery, buildings, facilities and vehicles as its examples. It names no telecom asset, so radio sites, fibre and data-centre equipment are our mapping of telecom assets onto equipment and buildings. Declared reading: the category is the standard's, the telecom list is ours, and no page supports the list word for word."
+      "reason": "The page defines capital goods and gives equipment, machinery, buildings, facilities and vehicles as its examples. It names no telecom asset, so radio sites, fibre and data-centre equipment are our mapping of telecom assets onto equipment and buildings. Declared reading: the category is the standard's, the telecom list is ours, and no page supports the list word for word. Sample re-check 2026-12-15: the cited source states less than the sentence (see docs/reports/claim-check-sample-20.md); verdict changed from supported to overstated. Sentence left unchanged."
     },
     {
       "order": 255,
