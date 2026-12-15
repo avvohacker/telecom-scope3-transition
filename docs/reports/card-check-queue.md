@@ -41,30 +41,30 @@
 | 26 | `oecd-networks` | cited in a chapter | yes | yes | 0 | `checked` | corrected, p. 17 |
 | 27 | `pcaf-2025` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 41, p. 46 |
 | 28 | `sbti-cnzs-2026` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 3, p. 9, p. 18 |
-| 29 | `sbti-ict-2020` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 8 |
-| 30 | `tpt-disclosure-framework-2023` | cited in a chapter | yes | yes | 0 | `checked` | contradicted, p. 16, p. 21 |
-| 31 | `world-bank-greentel` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 13 |
-| 32 | `cordella-2021` | cited in a chapter | yes | no | 2 | `checked` | contradicted, p. 1, p. 8 (printed p. 455) |
-| 33 | `iea-key-ai-2026` | cited in a chapter | yes | no | 2 | `checked` | confirmed, p. 9, p. 10 |
-| 34 | `adem-arcep` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 4 (English summary) |
-| 35 | `bieser-2024` | cited in a chapter | yes | no | 0 | `checked` | contradicted, p. 1 |
-| 36 | `csrd-2022-2464` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 27, p. 66 |
-| 37 | `ecorating-methodology` | cited in a chapter | yes | no | 0 | `checked` | contradicted, p. 21 |
-| 38 | `ericsson-ran` | cited in a chapter | yes | no | 0 | `blocked` | The attempt of 14 December 2026 failed with a browser session too: the Ericsson host answered 403 to the browser and to the cookies of its own page, so the block is on the site side. The card stays blocked until someone takes the file through a session the site accepts. |
-| 39 | `esrs-2023-2772` | cited in a chapter | yes | no | 0 | `checked` | corrected, p. 80 |
-| 40 | `esrs-vc-2026-1560` | cited in a chapter | yes | no | 0 | `checked` | contradicted, p. 3, p. 33 |
-| 41 | `ghgp-cs-p1-2025` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 7, p. 23 |
-| 42 | `ghgp-product-standard-2011` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 17, p. 89 |
-| 43 | `ghgp-s3-p1-2026` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 11, p. 54 |
-| 44 | `itu-l1390` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 5 |
-| 45 | `itu-l1410` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 3, p. 5 |
-| 46 | `itu-l1450` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 14, p. 37 |
-| 47 | `itu-l1480` | cited in a chapter | yes | no | 0 | `checked` | confirmed, printed p. 5 (PDF p. 13), clause 3.2.3 |
-| 48 | `itu-sup57-2023` | cited in a chapter | yes | no | 0 | `checked` | confirmed, printed pp. 8-9, p. 59, p. 65 |
-| 49 | `itu-sup64` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 1 |
-| 50 | `jrc-2020` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 51 | `sbti-cnz-v2-clar-2026` | cited in a chapter | yes | no | 0 | `checked` | confirmed, named part: "What is being proposed" and "What happens next" |
-| 52 | `sbti-cnzs-v2-2026` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 1, p. 4 |
+| 29 | `sbti-cnzs-v2-2026` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 1, p. 4 |
+| 30 | `sbti-ict-2020` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 8 |
+| 31 | `tpt-disclosure-framework-2023` | cited in a chapter | yes | yes | 0 | `checked` | contradicted, p. 16, p. 21 |
+| 32 | `world-bank-greentel` | cited in a chapter | yes | yes | 0 | `checked` | confirmed, p. 13 |
+| 33 | `cordella-2021` | cited in a chapter | yes | no | 2 | `checked` | contradicted, p. 1, p. 8 (printed p. 455) |
+| 34 | `iea-key-ai-2026` | cited in a chapter | yes | no | 2 | `checked` | confirmed, p. 9, p. 10 |
+| 35 | `adem-arcep` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 4 (English summary) |
+| 36 | `bieser-2024` | cited in a chapter | yes | no | 0 | `checked` | contradicted, p. 1 |
+| 37 | `csrd-2022-2464` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 27, p. 66 |
+| 38 | `ecorating-methodology` | cited in a chapter | yes | no | 0 | `checked` | contradicted, p. 21 |
+| 39 | `ericsson-ran` | cited in a chapter | yes | no | 0 | `blocked` | The attempt of 14 December 2026 failed with a browser session too: the Ericsson host answered 403 to the browser and to the cookies of its own page, so the block is on the site side. The card stays blocked until someone takes the file through a session the site accepts. |
+| 40 | `esrs-2023-2772` | cited in a chapter | yes | no | 0 | `checked` | corrected, p. 80 |
+| 41 | `esrs-vc-2026-1560` | cited in a chapter | yes | no | 0 | `checked` | contradicted, p. 3, p. 33 |
+| 42 | `ghgp-cs-p1-2025` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 7, p. 23 |
+| 43 | `ghgp-product-standard-2011` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 17, p. 89 |
+| 44 | `ghgp-s3-p1-2026` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 11, p. 54 |
+| 45 | `itu-l1390` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 5 |
+| 46 | `itu-l1410` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 3, p. 5 |
+| 47 | `itu-l1450` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 14, p. 37 |
+| 48 | `itu-l1480` | cited in a chapter | yes | no | 0 | `checked` | confirmed, printed p. 5 (PDF p. 13), clause 3.2.3 |
+| 49 | `itu-sup57-2023` | cited in a chapter | yes | no | 0 | `checked` | confirmed, printed pp. 8-9, p. 59, p. 65 |
+| 50 | `itu-sup64` | cited in a chapter | yes | no | 0 | `checked` | confirmed, p. 1 |
+| 51 | `jrc-2020` | cited in a chapter | yes | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 52 | `sbti-cnz-v2-clar-2026` | cited in a chapter | yes | no | 0 | `checked` | confirmed, named part: "What is being proposed" and "What happens next" |
 | 53 | `unctad-der-2024` | cited in a chapter | yes | no | 0 | `checked` | corrected, p. 72, p. 197 |
 | 54 | `bt-cdp-climate-response-2025` | cited elsewhere | no | yes | 6 | `checked` | confirmed, pp. 142, 150, 155, 156, 158-174 |
 | 55 | `bt-ar-2026` | cited elsewhere | yes | yes | 3 | `checked` | confirmed, p. 71 |
@@ -73,32 +73,32 @@
 | 58 | `att-2025` | cited elsewhere | yes | yes | 0 | `checked` | confirmed, p. 13 |
 | 59 | `bt-climate-transition-plan-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 22, p. 23 |
 | 60 | `bt-crp-2025` | cited elsewhere | yes | yes | 0 | `checked` | contradicted, pp. 1-12 |
-| 61 | `cellnex-climate-transition-plan-2026` | cited elsewhere | no | yes | 0 | `checked` | confirmed, pp. 3, 10, 11, 12 |
-| 62 | `cellnex-integrated-annual-report-2024` | cited elsewhere | yes | yes | 0 | `checked` | confirmed, p. 186 |
-| 63 | `cisco-8011-lca-2023` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 38 |
-| 64 | `cisco-8201-sys-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 20, p. 21, p. 36 |
-| 65 | `cisco-c8300-1n1s-6t-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 20, p. 21, p. 35 |
-| 66 | `cisco-c9300-48p-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 22 |
-| 67 | `cisco-c9500-48y4c-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 36 |
-| 68 | `cisco-ir1101-k9-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 38 |
-| 69 | `cisco-mds-9148v-pcf-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 2 |
-| 70 | `cisco-n9324c-se1u-lca-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 15 (PDF p. 22), p. 16 (PDF p. 23) |
-| 71 | `freitag-ict-climate-critique-2021` | cited elsewhere | no | yes | 0 | `checked` | confirmed, section "ICT's current carbon footprint" |
-| 72 | `ifrs-transition-guidance` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 2, p. 10, p. 15, p. 20, p. 55, p. 57, p. 58, p. 61 |
-| 73 | `lunden-european-telecom-operators-2022` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 18, p. 24 |
-| 74 | `malmodin-lunden-ict-em-2018` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 28 |
-| 75 | `orange-climate-transition-plan-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 6, p. 7, p. 14 |
-| 76 | `sba-sustainability-report-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 90, p. 91, p. 114, p. 115 |
-| 77 | `telefonica-climate-action-plan-2026` | cited elsewhere | no | yes | 0 | `checked` | corrected, p. 7, p. 10, p. 11 |
-| 78 | `tim-brasil-cdp-climate-response-2026` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 15, p. 151, p. 189 |
-| 79 | `tim-climate-transition-plan-2026` | cited elsewhere | yes | yes | 0 | `checked` | contradicted, printed pp. 6, 12, 17, 20 (PDF pp. 9, 15, 20, 23) |
-| 80 | `vantage-towers-sustainability-report-fy25` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 6, p. 8, p. 10, p. 46, p. 73 |
-| 81 | `vodafone-climate-transition-plan-2025-2027` | cited elsewhere | no | yes | 0 | `checked` | corrected, p. 5, p. 6, p. 9 |
-| 82 | `att-crkpi-2025` | cited elsewhere | yes | no | 3 | `checked` | confirmed, named part: "Greenhouse Gas Emissions" table, columns 2022 to 2025 |
-| 83 | `tmobile-2025` | cited elsewhere | yes | no | 2 | `checked` | confirmed, p. 3, p. 4 |
-| 84 | `bt-esg-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 5 |
-| 85 | `bt-method-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 2, p. 3 |
-| 86 | `bt-scope3-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 2, p. 3 |
+| 61 | `bt-scope3-2025` | cited elsewhere | yes | yes | 0 | `checked` | confirmed, p. 2, p. 3 |
+| 62 | `cellnex-climate-transition-plan-2026` | cited elsewhere | no | yes | 0 | `checked` | confirmed, pp. 3, 10, 11, 12 |
+| 63 | `cellnex-integrated-annual-report-2024` | cited elsewhere | yes | yes | 0 | `checked` | confirmed, p. 186 |
+| 64 | `cisco-8011-lca-2023` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 38 |
+| 65 | `cisco-8201-sys-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 20, p. 21, p. 36 |
+| 66 | `cisco-c8300-1n1s-6t-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 20, p. 21, p. 35 |
+| 67 | `cisco-c9300-48p-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 22 |
+| 68 | `cisco-c9500-48y4c-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 36 |
+| 69 | `cisco-ir1101-k9-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 38 |
+| 70 | `cisco-mds-9148v-pcf-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 2 |
+| 71 | `cisco-n9324c-se1u-lca-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 15 (PDF p. 22), p. 16 (PDF p. 23) |
+| 72 | `freitag-ict-climate-critique-2021` | cited elsewhere | no | yes | 0 | `checked` | confirmed, section "ICT's current carbon footprint" |
+| 73 | `ifrs-transition-guidance` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 2, p. 10, p. 15, p. 20, p. 55, p. 57, p. 58, p. 61 |
+| 74 | `lunden-european-telecom-operators-2022` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 18, p. 24 |
+| 75 | `malmodin-lunden-ict-em-2018` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 28 |
+| 76 | `orange-climate-transition-plan-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 6, p. 7, p. 14 |
+| 77 | `sba-sustainability-report-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 90, p. 91, p. 114, p. 115 |
+| 78 | `telefonica-climate-action-plan-2026` | cited elsewhere | no | yes | 0 | `checked` | corrected, p. 7, p. 10, p. 11 |
+| 79 | `tim-brasil-cdp-climate-response-2026` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 15, p. 151, p. 189 |
+| 80 | `tim-climate-transition-plan-2026` | cited elsewhere | yes | yes | 0 | `checked` | contradicted, printed pp. 6, 12, 17, 20 (PDF pp. 9, 15, 20, 23) |
+| 81 | `vantage-towers-sustainability-report-fy25` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 6, p. 8, p. 10, p. 46, p. 73 |
+| 82 | `vodafone-climate-transition-plan-2025-2027` | cited elsewhere | no | yes | 0 | `checked` | corrected, p. 5, p. 6, p. 9 |
+| 83 | `att-crkpi-2025` | cited elsewhere | yes | no | 3 | `checked` | confirmed, named part: "Greenhouse Gas Emissions" table, columns 2022 to 2025 |
+| 84 | `tmobile-2025` | cited elsewhere | yes | no | 2 | `checked` | confirmed, p. 3, p. 4 |
+| 85 | `bt-esg-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 5 |
+| 86 | `bt-method-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 2, p. 3 |
 | 87 | `ghgp-s3-twg-2026-10-08` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 1, p. 11, p. 16, p. 17 |
 | 88 | `gsma-esg-metrics-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 1, p. 4 |
 | 89 | `gsmai-true-north-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 3 |
@@ -150,6 +150,7 @@
 - **`oecd-networks`** — corrected, p. 17. The held file is OECD Digital Economy Paper No. 372, `The environmental sustainability of communication networks`, February 2025, 4,494,357 bytes, 57 pages, SHA-256 `97382ec57f0a610ba20d05ac9ea25ceffd28f5bb5c2d056fd7e978e481209338`; the card names Paper No. 374, `Enhancing the resilience of communication networks`, May 2025, 3,873,082 bytes, 36 pages, SHA-256 `49d4d31cc295bd77b702301fd4bf8543a5dfc3aa36bf1300f4fab2eca399d912`, a different paper that the repository does not hold. Page 17 prints the 57% devices, 26% networks and 16% data centres split, and the French 79/16/5 split; the corpus cites page 17 for both. The held paper is about the environmental footprint, not about network resilience. Read from `.verify/sources/oecd-networks.pdf`. The card now describes the held paper: The environmental sustainability of communication networks, OECD Digital Economy Papers No. 372, 28 February 2025, 57 pages, 4,494,357 bytes, SHA-256 97382ec57f0a610ba20d05ac9ea25ceffd28f5bb5c2d056fd7e978e481209338; the key OECD-NETWORKS is unchanged. The corpus citation at p. 17 is supported by that paper.
 - **`pcaf-2025`** — confirmed, p. 41, p. 46. The sentence "This ratio is called the attribution factor" and Table 5.1-1 are on p. 41; Table 5.1-2, the five-point data quality score, is on p. 46.
 - **`sbti-cnzs-2026`** — confirmed, p. 3, p. 9, p. 18. The copyright sentence is on p. 3; the standard was launched on 28 October 2021 (p. 9) and this edition is version 1.3.2 of November 2026 (pp. 1 and 3); p. 18 gives a linear reduction rate of 4.2% a year for Scope 1 and 2 and 2.5% a year for Scope 3.
+- **`sbti-cnzs-v2-2026`** — confirmed, p. 1, p. 4. The file's SHA-256 matches the card. p. 1 reads 'SBTi Corporate Net-Zero Standard Version 2.0 June 2026'; p. 4 gives 11 June 2026 and 1 February 2027 as the applicable dates, the timetable the corpus cites.
 - **`sbti-ict-2020`** — confirmed, p. 8. The file's SHA-256 matches the card. p. 8 states that sub-sector trajectories to 2030 have been developed for mobile network operators, fixed network operators, data centre operators, user devices and manufacturers of ICT equipment.
 - **`tpt-disclosure-framework-2023`** — contradicted, p. 16, p. 21. Page 16 names the three guiding principles as ambition, action and accountability, and page 21 names the five elements as foundations, implementation strategy, engagement, metrics and targets, and governance; the card's principles (strategic alignment, governance, target setting) and elements (inner carbon budget, decarbonisation plan, transition plan, transition monitoring, annual reporting) are not the framework's. The 19 sub-elements are confirmed on p. 21.
 - **`world-bank-greentel`** — confirmed, p. 13. The refurbished-equipment and secondary-market passage is printed on p. 13 (PDF p. 17), where p. 17 states that "Use of refurbished equipment is an important strategy to bring down the sector's carbon footprint" and describes the secondary market for used equipment.
@@ -171,7 +172,6 @@
 - **`itu-sup57-2023`** — confirmed, printed pp. 8-9, p. 59, p. 65. The held file is the Scope 3 guidance for telecommunication operators, 34,194,505 bytes, 77 pages, SHA-256 `8722499f73cff402fb96c953e1a86093344321a896796e4ab9b69e9a3b66607f`; the card gives 1,142,323 bytes and 60 pages with SHA-256 `e3f4a84de1a9221aebdafd9783d7302e6ee9621629c3b6563a406bd840238fd7`, so the byte count, the page count and the hash differ from the card's copy. The six priority categories, 1, 2, 3, 8, 11 and 13, print on printed pp. 8-9. The contents page gives Category 11 at p. 58 and Category 12 at p. 64, but in the held copy the sections start on printed p. 59 and p. 65, one page later than the card and the corpus say. The cover carries no text layer, so the edition date comes from the card. Read from `.verify/sources/itu-sup57.pdf`.
 - **`itu-sup64`** — confirmed, p. 1. The file's SHA-256 matches the card. p. 1 carries the title 'ITU-T L.1420 – Supplement on carbon emission accounting and allocation methods for shared infrastructure base station sites', 24 pages as the card records.
 - **`sbti-cnz-v2-clar-2026`** — confirmed, named part: "What is being proposed" and "What happens next". The cached page, 238030 bytes with the declared hash, carries both headings. Under 'What is being proposed' it gives the proposal to allow market-based inventory for scope 2 target setting, with energy certificates named; under 'What happens next' it gives the interim approval 'under the SBTi's Standard Operating Procedure (clause 157)', the comment period 'from December 10, 2026 until 11:59 PM PST on January 15, 2027', the continuity with V1 and the statement that no other change takes effect first. The page has no page numbers. Read from the git-ignored cache copy `sources_cache/4ff53a29838c0bc8126c60619f60ae0ba43e018d0dca92b9967e64af7fd59002.html`.
-- **`sbti-cnzs-v2-2026`** — confirmed, p. 1, p. 4. The file's SHA-256 matches the card. p. 1 reads 'SBTi Corporate Net-Zero Standard Version 2.0 June 2026'; p. 4 gives 11 June 2026 and 1 February 2027 as the applicable dates, the timetable the corpus cites.
 - **`unctad-der-2024`** — corrected, p. 72, p. 197. The card declares 12,405,084 bytes, and the text comes from the PDF of that size, read as extracted text, not as the page image. PDF p. 102, which prints page number 72, prints 'Around 80 per cent of the life cycle energy and GHG impact of a smartphone comes from the manufacturing stage' and 'the ICT sector used about 4 per cent of global electricity in the use stage and accounted for about 1.4 per cent of global GHG emissions in 2020', the claims the corpus cites at ch. III, p. 72. The file has 288 pages, not the 197 the card recorded: PDF p. 197 prints page 167 in chapter V, not the last page, and the PDF with the card's SHA-256 has 288 pages, so the card miscounts the pages and the document is the one the card describes. The card now records 288 pages.
 - **`bt-cdp-climate-response-2025`** — confirmed, pp. 142, 150, 155, 156, 158-174. Operational control, described as the same approach as the financial accounts (p. 142); base year end 31 March 2017 (p. 150); gross Scope 1 146,600 tCO2e (p. 155); Scope 2 502,974 location-based and 343,340 market-based (p. 156); every one of the fifteen categories carries a value in C7.8 (pp. 158-174); AA1000AS assurance by LRQA (pp. 175 and 597).
 - **`bt-ar-2026`** — confirmed, p. 71. Printed p. 71 (PDF p. 65) carries the worldwide energy and GHG table: Total Scope 1 126,803 tCO2e, Total Scope 2 396,330 location-based and 365,427 market-based, Total Scope 3 2,504,064 and total emissions 3,027,197, with footnote c on the restatement of historical years.
@@ -180,6 +180,7 @@
 - **`att-2025`** — confirmed, p. 13. Page 13 carries the Efficiency & Emissions section and the year-by-year chart from 2015 to 2025 with the Scope 2 market-based and Scope 3 values, and prints 459,700 MT CO2e and 4,386,172 MT CO2e beside the targets.
 - **`bt-climate-transition-plan-2025`** — confirmed, p. 22, p. 23. The quoted 42% supply-chain target is on printed p. 22, and the table with the FY17 total 5,414,038 tCO2e, FY24 3,687,035 and the components 549,907 estate and network, 136,255 fleet, 2,424,820 supply chain and 576,053 customer use is on printed p. 23, two pages after the p. 21 the card gives.
 - **`bt-crp-2025`** — contradicted, pp. 1-12. The 12-page file is a summary titled "A better BT for all of us" and carries no emissions table, no Scope 1 figure, no SASB index, no TCFD index and no gas breakdown; the data the card lists is in the separate ESG Addendum, which this file names as an external address.
+- **`bt-scope3-2025`** — confirmed, p. 2, p. 3. The file's SHA-256 matches the card. p. 2 describes the EEIO and process-based hybrid method; p. 3 prints the category table with its approach and methodology, names categories 1, 2 and 11 as 80% of Scope 3, and states that categories marked not applicable are negligible, included elsewhere or do not occur.
 - **`cellnex-climate-transition-plan-2026`** — confirmed, pp. 3, 10, 11, 12. The 400 GWh a year PPA is printed on printed p. 3 (PDF p. 5) and on printed p. 12 (PDF p. 14); Scope 1 5,137 tCO2e and the near-zero market-based Scope 2 are on printed p. 10 (PDF p. 12); the country table with the intensity ratio in tCO2e/site is on printed p. 11 (PDF p. 13), and it carries no group site total, as the card says.
 - **`cellnex-integrated-annual-report-2024`** — confirmed, p. 186. Page 186 prints Scope 1 4,979.96, Scope 2 340,798.08 location-based and 16,529.34 market-based and Scope 3 297,577.28 tCO2e, the 2023 series 5,088.03, 346,206.87, 37,139.14 and 414,708.87, the 2020 base 6,028.14, 440,463.56 and 652,832.52, and Categories 3.1 40,194.43, 3.2 41,789.62 and 3.3 44,239.24.
 - **`cisco-8011-lca-2023`** — confirmed, p. 21, p. 22, p. 38. 4,436 kg CO2e for the previous generation and 3,374 kg CO2e for the 8011-4G24Y4H-I (p. 21), a 24% difference and a 92% use share (p. 22), and the same totals on p. 38.
@@ -205,7 +206,6 @@
 - **`tmobile-2025`** — confirmed, p. 3, p. 4. Page 3 carries the environmental emissions table with columns 2025, 2024, 2023, 2022 and 2020, holding Scope 1, market-based and location-based Scope 2, every Scope 3 category and the three totals, with the recast note (footnote 2) and the 2020 baseline note. The renewable-procurement note is footnote 7 and prints on p. 4, not on p. 3 as the card says. The file is 5 pages as the card says. Read from `.verify/probe/tmobile.pdf` in this checkout, which HEAD does not carry.
 - **`bt-esg-2025`** — confirmed, p. 5. The file's SHA-256 matches the card. p. 5 prints Scope 3 emissions of 2,853,536 tonnes CO2e for FY25 against 3,132,656 for FY24, and the 31 March 2031 target on operational carbon.
 - **`bt-method-2025`** — confirmed, p. 2, p. 3. The file's SHA-256 matches the card. p. 2 states the Scope 3 supply chain commitment over categories 1-8, 42% by 31 March 2031 from an FY17 baseline, SBTi-approved; p. 3 gives the market-based hierarchy from supplier-specific factors to the residual factor.
-- **`bt-scope3-2025`** — confirmed, p. 2, p. 3. The file's SHA-256 matches the card. p. 2 describes the EEIO and process-based hybrid method; p. 3 prints the category table with its approach and methodology, names categories 1, 2 and 11 as 80% of Scope 3, and states that categories marked not applicable are negligible, included elsewhere or do not occur.
 - **`ghgp-s3-twg-2026-10-08`** — confirmed, p. 1, p. 11, p. 16, p. 17. The file's SHA-256 matches the card. p. 1 prints 'October 8, 2026 / Scope 3 Technical Working Group Meeting / Working draft, do not cite / Full TWG / Phase 3, Meeting 2'; p. 11 prints the N331 record of the 95% threshold against the ISO significance test; p. 16 prints the four steps and 'Full four-step process for determining reporting boundary - see section 6.4.4'; p. 17 prints 'No fixed percentage in normative text'. The card declares 39 pages and the file has 39.
 - **`gsma-esg-metrics-2024`** — confirmed, p. 1, p. 4. The file's SHA-256 matches the card. p. 1 and p. 4 give the four KPI groups, digital inclusion, environment, digital integrity and supply chain, with the detailed guidance after them.
 - **`gsmai-true-north-2024`** — confirmed, p. 3. The file's SHA-256 matches the card. p. 3 carries the contents: 'A green measurement framework' with 'Defining a green network' and 'Establishing a green network framework', and the progress section 'Efficiency slowly improving, but uneven progress'.

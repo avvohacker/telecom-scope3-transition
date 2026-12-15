@@ -3264,7 +3264,7 @@ Those are scenario estimates, not measured global totals. They are useful for ma
 
 The emissions figure is narrower still. The IEA estimated 180 MtCO2 of indirect emissions from data-centre electricity in 2024, about 0.5% of fuel-combustion CO2. That estimate excludes backup generation and all embodied or upstream emissions. `[IEA-ENERGY-AI, §5.8.1, Figure 5.28, p. 246]` A company that reports only the electricity number therefore reports the smallest and best-measured part of the footprint.
 
-AI also changes the hardware mix. Accelerated servers have higher embodied emissions per unit, shorter useful lives in some deployments, and supply chains concentrated in a small number of countries; the IEA flags critical-mineral concentration as an energy-security and supply-chain issue. `[IEA-ENERGY-AI, §6, "AI and energy security"]` For Scope 3, that means Category 2 and Category 1 data become more important, not less.
+AI also changes the hardware mix. Accelerated servers have higher embodied emissions per unit, shorter useful lives in some deployments, and supply chains concentrated in a small number of countries; the IEA flags critical-mineral concentration as an energy-security and supply-chain issue. `[IEA-ENERGY-AI, §5.2.2, "Critical mineral supply chains for AI"]` For Scope 3, that means Category 2 and Category 1 data become more important, not less.
 
 ## 3. Operational emissions and PUE
 

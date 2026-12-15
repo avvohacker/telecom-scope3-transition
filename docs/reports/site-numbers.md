@@ -19,7 +19,7 @@ Structural numbers are excluded from every list: years, page and section locator
 | declared structural | 0 |
 | excluded by shape | 167 |
 | orphans | 0 |
-| structural, excluded | 4351 |
+| structural, excluded | 4354 |
 | number tokens read | 1754 |
 
 Pages read: 36.

@@ -522,6 +522,25 @@ not appear in any other published file beyond the one the row names.
 
 Report: `docs/reports/published-claims-review.md`.
 
+### Proposal quotes
+
+Command:
+
+```
+python3 tools/check_proposal_quotes.py --check
+```
+
+What it proves: each passage in `docs/reports/proposal-sheet.md` is found
+verbatim on the page the proposal names, or on another page of the same
+cited source, using the held archive texts. It reports passages that are not
+found, sources that cannot be read, and passages that need an owner decision.
+
+What it does not prove: that the proposed replacement is the right wording or
+that the owner has approved it. A passage the owner must decide is reported, not
+resolved.
+
+Report: `docs/reports/proposal-quote-check.md`.
+
 ### Source claim census
 
 Command:

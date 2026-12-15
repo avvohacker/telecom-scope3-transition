@@ -3,7 +3,7 @@
  "counts": {
   "pages": 36,
   "numbers": 1754,
-  "excluded": 4351,
+  "excluded": 4354,
   "register": 764,
   "text": 823,
   "declared_structural": 0,
@@ -5626,7 +5626,7 @@
    "number": "2,",
    "unit": "",
    "sentence": "The three no-file cards, nokia-epd-no-public-declaration, orange-cdp-climate-response-2026 and iso-30134-2, declare that no public document exists and are not listed here.",
-   "block": "Last automated check: 2026-12-12, four blocks of 35 cards with 15 seconds of wait per request, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT Group files were r",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT ",
    "key": "cr-59"
   },
   {
@@ -11531,32 +11531,32 @@
    "page": "sources.html",
    "number": "35",
    "unit": "",
-   "sentence": "Last automated check: 2026-12-12, four blocks of 35 cards with 15 seconds of wait per request, and 139 of 140 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-12, four blocks of 35 cards with 15 seconds of wait per request, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT Group files were r",
+   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 140 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT ",
    "reason": "a source-card or workbook key in the block"
   },
   {
    "page": "sources.html",
    "number": "15",
    "unit": "",
-   "sentence": "Last automated check: 2026-12-12, four blocks of 35 cards with 15 seconds of wait per request, and 139 of 140 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-12, four blocks of 35 cards with 15 seconds of wait per request, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT Group files were r",
+   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 140 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT ",
    "reason": "a source-card or workbook key in the block"
   },
   {
    "page": "sources.html",
    "number": "139",
    "unit": "",
-   "sentence": "Last automated check: 2026-12-12, four blocks of 35 cards with 15 seconds of wait per request, and 139 of 140 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-12, four blocks of 35 cards with 15 seconds of wait per request, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT Group files were r",
+   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 140 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT ",
    "reason": "a source-card or workbook key in the block"
   },
   {
    "page": "sources.html",
    "number": "140",
    "unit": "",
-   "sentence": "Last automated check: 2026-12-12, four blocks of 35 cards with 15 seconds of wait per request, and 139 of 140 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-12, four blocks of 35 cards with 15 seconds of wait per request, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT Group files were r",
+   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 140 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT ",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11564,7 +11564,7 @@
    "number": "19",
    "unit": "",
    "sentence": "The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT Group files were read in the browser session and matched their cards, so those rows left this list and now read ok-external.",
-   "block": "Last automated check: 2026-12-12, four blocks of 35 cards with 15 seconds of wait per request, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT Group files were r",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT ",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11572,7 +11572,7 @@
    "number": "10",
    "unit": "",
    "sentence": "10 cards remain: 9 unreachable and 1 mismatch.",
-   "block": "Last automated check: 2026-12-12, four blocks of 35 cards with 15 seconds of wait per request, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT Group files were r",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT ",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11580,7 +11580,7 @@
    "number": "9",
    "unit": "",
    "sentence": "10 cards remain: 9 unreachable and 1 mismatch.",
-   "block": "Last automated check: 2026-12-12, four blocks of 35 cards with 15 seconds of wait per request, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT Group files were r",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT ",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11588,7 +11588,7 @@
    "number": "1",
    "unit": "",
    "sentence": "10 cards remain: 9 unreachable and 1 mismatch.",
-   "block": "Last automated check: 2026-12-12, four blocks of 35 cards with 15 seconds of wait per request, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT Group files were r",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT ",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11596,7 +11596,7 @@
    "number": "30134",
    "unit": "",
    "sentence": "The three no-file cards, nokia-epd-no-public-declaration, orange-cdp-climate-response-2026 and iso-30134-2, declare that no public document exists and are not listed here.",
-   "block": "Last automated check: 2026-12-12, four blocks of 35 cards with 15 seconds of wait per request, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT Group files were r",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 140 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet. The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT ",
    "reason": "a source-card or workbook key in the block"
   },
   {
