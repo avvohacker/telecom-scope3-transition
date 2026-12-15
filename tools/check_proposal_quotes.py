@@ -4,22 +4,28 @@
 Each row of ``docs/reports/proposal-sheet.md`` names a source and carries a
 supporting passage quoted verbatim with its page.  This tool extracts each
 quoted passage and the page it names, searches the held archive text of the
-cited source, and puts every proposal in one of three groups:
+cited source, and counts five outcomes:
 
   found at named page    the passage is on the page the row names (or in the
                          source when the row names no page)
   found on another page  the passage is in the source but on a different page
-  not found              the passage is not in any held text of the cited source
+  not found              the quoted passage is not in any held text of the
+                         cited source
+  source unreadable      no extractable text is held for any cited source
+  passage to decide      the row is an absence claim about a source (it says
+                         a source does not address or mention something), not
+                         a quotation; the owner decides it
 
 Normalisation collapses spaces and line breaks without changing words.
 Exact matches are tried first.  A word-token fallback accepts differences of
 case or punctuation (same words in the same order), and a final fallback
 ignores line-leading footnote marker digits in the archive extraction.
 Ellipses are accepted when the pieces around them occur in order.  Sources
-whose archive text is missing (no extractable text) are listed separately and
-their passages fall in the not-found group, never in either found group.
-Rows that name no page are counted as found when the passage occurs in the
-cited source.
+whose archive text is missing are counted as source unreadable, never as
+found and never mixed with not found.  Held PDFs and XLSX workbooks with text
+layers are read directly when no extracted text exists or the extracted text
+omits cells (for example GHGP-ICT, ITU-L1420 and DESNZ-2026).  Rows that name
+no page are counted as found when the passage occurs in the cited source.
 
 Supported archive layouts:
   * ``===== PDFPAGE N =====`` / ``===== PAGE N =====`` markers, with the
@@ -30,7 +36,7 @@ Supported archive layouts:
 
 Usage:
     python3 tools/check_proposal_quotes.py
-    python3 tools/check_proposal_quotes.py --check   # exit 1 on any not found
+    python3 tools/check_proposal_quotes.py --check   # exit 1 on any unresolved passage
 """
 
 from __future__ import annotations
@@ -39,6 +45,9 @@ import argparse
 import re
 import sys
 import unicodedata
+import xml.etree.ElementTree as ET
+import zipfile
+import zlib
 from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -52,6 +61,24 @@ ARCHIVE_ROOTS = (
     ROOT / ".verify/text/ocr2",
     ROOT / ".verify/lotto8/txt",
     ROOT / ".verify/lotto10/text",
+)
+
+# Sources whose held PDF has a text layer but no extracted .txt file.
+PDF_FALLBACKS = {
+    "ghgp-ict": ROOT / ".verify/sources/ghgp-ict.pdf",
+    "itu-l1420": ROOT / ".verify/sources/itu-l1420.pdf",
+}
+
+# Workbooks whose extracted .txt omitted guidance cells still in the source.
+XLSX_FALLBACKS = {
+    "desnz-2026": ROOT / ".verify/desnz-2026.xlsx",
+}
+
+# A row that says a source does not address something is a proposal to decide,
+# not a failed verbatim quotation.
+ABSENCE_CLAIM_RE = re.compile(
+    r"\bdoes not\s+(?:address|mention|require|state|include|list|cover)\b",
+    re.I,
 )
 
 # Corpus key (lower case) -> archive text file stems.
@@ -76,9 +103,10 @@ TEXT_STEMS = {
     # under IFRS-S2.  Both held texts are searched.
     "ifrs-s2": ("ifrs-guidance-2025", "ifrs-transition"),
     "ihs-2025": ("ihs-2025-sustainability-report",),
+    "ghgp-ict": (),  # PDF held; read its text layer as a fallback
     "iso-iec-30134-2": (),  # metadata only, no extractable text held
     "itu-l1024": ("itu-l1024",),
-    "itu-l1420": (),  # PDF held, no extracted text
+    "itu-l1420": (),  # PDF held; read its text layer as a fallback
     "itu-sup57": ("itu-sup57",),
     "ngmn-esr": ("ngmn",),
     "orange-urd-2025": ("orange-urd-2025",),
@@ -510,7 +538,295 @@ def detect_printed_page(body: str, marker: int) -> int | None:
     return None
 
 
+def _pdf_decode_literal(data: bytes) -> str:
+    """Decode a PDF literal string used by Tj/TJ text operators."""
+    out = bytearray()
+    simple = {
+        ord("n"): 10,
+        ord("r"): 13,
+        ord("t"): 9,
+        ord("b"): 8,
+        ord("f"): 12,
+        ord("("): 40,
+        ord(")"): 41,
+        ord("\\"): 92,
+    }
+    i = 0
+    while i < len(data):
+        ch = data[i]
+        if ch == 0x5C and i + 1 < len(data):
+            nxt = data[i + 1]
+            if nxt in simple:
+                out.append(simple[nxt])
+                i += 2
+                continue
+            if 48 <= nxt <= 55:
+                j = i + 1
+                value = 0
+                count = 0
+                while j < len(data) and 48 <= data[j] <= 55 and count < 3:
+                    value = value * 8 + (data[j] - 48)
+                    j += 1
+                    count += 1
+                out.append(value & 0xFF)
+                i = j
+                continue
+            if nxt in (10, 13):
+                i += 2
+                if nxt == 13 and i < len(data) and data[i] == 10:
+                    i += 1
+                continue
+            out.append(nxt)
+            i += 2
+            continue
+        out.append(ch)
+        i += 1
+    return bytes(out).decode("latin-1", "replace")
+
+
+PDF_TEXT_RE = re.compile(
+    rb"\((?:\\.|[^\\()])*\)\s*Tj|\[(?:[^\[\]\\]|\\.)*\]\s*TJ", re.S
+)
+
+
+def _pdf_text(data: bytes) -> str:
+    """Read literal text operators from one PDF content stream."""
+    chunks: list[str] = []
+    for match in PDF_TEXT_RE.finditer(data):
+        token = match.group(0).rstrip()
+        if token.endswith(b"Tj"):
+            literal = token[:-2].strip()
+            if literal.startswith(b"("):
+                chunks.append(_pdf_decode_literal(literal[1:-1]))
+        else:
+            array = token[:-2].strip()
+            if not array.startswith(b"["):
+                continue
+            for item in re.finditer(
+                rb"\((?:\\.|[^\\()])*\)|(-?\d+(?:\.\d+)?)", array[1:-1]
+            ):
+                group = item.group(0)
+                if group.startswith(b"("):
+                    chunks.append(_pdf_decode_literal(group[1:-1]))
+                else:
+                    try:
+                        if float(item.group(1)) < -150:
+                            chunks.append(" ")
+                    except ValueError:
+                        pass
+    return " ".join("".join(chunks).split())
+
+
+def load_pdf_pages(path: Path) -> list[ArchivePage]:
+    """Read page text from a held PDF with a native or OCR text layer."""
+    raw = path.read_bytes()
+    objects: dict[int, bytes] = {}
+    for match in re.finditer(rb"(?:^|[\r\n])(\d+)\s+\d+\s+obj\b", raw):
+        number = int(match.group(1))
+        start = match.end()
+        end = raw.find(b"endobj", start)
+        if end > start:
+            objects[number] = raw[start:end]
+
+    for number, body in list(objects.items()):
+        if b"/Type/ObjStm" not in body and b"/Type /ObjStm" not in body:
+            continue
+        count_match = re.search(rb"/N\s+(\d+)", body)
+        first_match = re.search(rb"/First\s+(\d+)", body)
+        stream_match = re.search(rb"stream\r?\n", body)
+        if not (count_match and first_match and stream_match):
+            continue
+        data = body[stream_match.end() :]
+        end = data.rfind(b"endstream")
+        data = data[:end].rstrip(b"\r\n")
+        try:
+            decoded = zlib.decompress(data)
+        except zlib.error:
+            continue
+        first = int(first_match.group(1))
+        header = decoded[:first].split()
+        try:
+            numbers = [int(item) for item in header[0::2]]
+            offsets = [int(item) for item in header[1::2]]
+        except ValueError:
+            continue
+        for i, (obj_number, offset) in enumerate(zip(numbers, offsets)):
+            end_offset = (
+                offsets[i + 1] if i + 1 < len(offsets) else len(decoded) - first
+            )
+            objects.setdefault(
+                obj_number, decoded[first + offset : first + end_offset]
+            )
+
+    root: int | None = None
+    for number, body in objects.items():
+        if b"/Type/Catalog" in body or b"/Type /Catalog" in body:
+            pages_match = re.search(rb"/Pages\s+(\d+)\s+0\s+R", body)
+            if pages_match:
+                root = int(pages_match.group(1))
+                break
+    if root is None:
+        root = next(
+            number
+            for number, body in objects.items()
+            if (b"/Type/Pages" in body or b"/Type /Pages" in body)
+            and b"/Parent" not in body
+        )
+
+    def walk(node: int) -> list[int]:
+        body = objects[node]
+        if b"/Type/Pages" in body or b"/Type /Pages" in body:
+            kids = re.search(rb"/Kids\s*\[(.*?)\]", body, re.S)
+            out: list[int] = []
+            if kids:
+                for ref in re.findall(rb"(\d+)\s+0\s+R", kids.group(1)):
+                    out.extend(walk(int(ref)))
+            return out
+        return [node]
+
+    order = walk(root)
+
+    def stream(ref: int) -> bytes:
+        body = objects[ref]
+        stream_match = re.search(rb"stream\r?\n", body)
+        if not stream_match:
+            return b""
+        data = body[stream_match.end() :]
+        end = data.rfind(b"endstream")
+        data = data[:end].rstrip(b"\r\n")
+        if b"FlateDecode" in body[: stream_match.start()]:
+            try:
+                data = zlib.decompress(data)
+            except zlib.error:
+                pass
+        return data
+
+    pages: list[ArchivePage] = []
+    for marker, node in enumerate(order, 1):
+        body = objects[node]
+        parts: list[bytes] = []
+        single = re.search(rb"/Contents\s+(\d+)\s+0\s+R", body)
+        if single:
+            parts.append(stream(int(single.group(1))))
+        else:
+            array = re.search(rb"/Contents\s*\[(.*?)\]", body, re.S)
+            if array:
+                parts.extend(
+                    stream(int(ref))
+                    for ref in re.findall(rb"(\d+)\s+0\s+R", array.group(1))
+                )
+        text = " ".join(_pdf_text(part) for part in parts)
+        pages.append(
+            ArchivePage(
+                printed=detect_printed_page(text, marker),
+                marker=marker,
+                text=text,
+                source=path,
+            )
+        )
+    return pages
+
+
+def load_xlsx_pages(path: Path) -> list[ArchivePage]:
+    """Read worksheet text, including guidance rows, from a held workbook."""
+    def local(tag: str) -> str:
+        return tag.rsplit("}", 1)[-1]
+
+    try:
+        with zipfile.ZipFile(path) as archive:
+            shared_root = ET.fromstring(archive.read("xl/sharedStrings.xml"))
+            shared = [
+                "".join(
+                    node.text or "" for node in item.iter() if local(node.tag) == "t"
+                )
+                for item in shared_root
+            ]
+            workbook = ET.fromstring(archive.read("xl/workbook.xml"))
+            rels = ET.fromstring(archive.read("xl/_rels/workbook.xml.rels"))
+            relmap = {
+                rel.attrib.get("Id"): rel.attrib.get("Target", "") for rel in rels
+            }
+            pages: list[ArchivePage] = []
+            for sheet in workbook.iter():
+                if local(sheet.tag) != "sheet":
+                    continue
+                name = sheet.attrib.get("name", "")
+                rel_id = next(
+                    (
+                        value
+                        for key, value in sheet.attrib.items()
+                        if local(key) == "id"
+                    ),
+                    None,
+                )
+                target = relmap.get(rel_id or "")
+                if not target:
+                    continue
+                if target.startswith("/"):
+                    member = target.lstrip("/")
+                elif target.startswith("xl/"):
+                    member = target
+                else:
+                    member = "xl/" + target
+                if member not in archive.namelist():
+                    continue
+                sheet_root = ET.fromstring(archive.read(member))
+                lines = [name]
+                for row in sheet_root.iter():
+                    if local(row.tag) != "row":
+                        continue
+                    values: list[str] = []
+                    for cell in row:
+                        if local(cell.tag) != "c":
+                            continue
+                        node = next(
+                            (child for child in cell if local(child.tag) == "v"),
+                            None,
+                        )
+                        if node is None or node.text is None:
+                            inline = next(
+                                (child for child in cell if local(child.tag) == "is"),
+                                None,
+                            )
+                            if inline is not None:
+                                text = "".join(
+                                    item.text or ""
+                                    for item in inline.iter()
+                                    if local(item.tag) == "t"
+                                )
+                                if text:
+                                    values.append(text)
+                            continue
+                        if cell.attrib.get("t") == "s":
+                            try:
+                                value = shared[int(node.text)]
+                            except (ValueError, IndexError):
+                                value = node.text
+                        else:
+                            value = node.text
+                        values.append(value)
+                    if values:
+                        lines.append(" ".join(values))
+                pages.append(
+                    ArchivePage(
+                        printed=None,
+                        marker=None,
+                        text="\n".join(lines),
+                        source=path,
+                    )
+                )
+            if pages:
+                return pages
+    except (KeyError, zipfile.BadZipFile, ET.ParseError):
+        pass
+    return [ArchivePage(printed=None, marker=None, text="", source=path)]
+
+
 def load_pages(path: Path) -> list[ArchivePage]:
+    if path.suffix.lower() == ".pdf":
+        return load_pdf_pages(path)
+    if path.suffix.lower() == ".xlsx":
+        return load_xlsx_pages(path)
     raw = path.read_text(encoding="utf-8", errors="replace")
     if "===== CONTENT =====" in raw:
         raw = raw.split("===== CONTENT =====", 1)[1]
@@ -618,6 +934,23 @@ def text_files_for_key(key: str) -> list[Path]:
                 seen.add(candidate)
                 found.append(candidate)
     return found
+
+
+def source_files_for_key(key: str) -> list[Path]:
+    files = list(text_files_for_key(key))
+    seen = set(files)
+    low = canonical_key(key)
+    for table in (PDF_FALLBACKS, XLSX_FALLBACKS):
+        extra = table.get(low)
+        if extra is not None and extra.is_file() and extra not in seen:
+            seen.add(extra)
+            files.append(extra)
+    return files
+
+
+def is_decision_passage(passage: str) -> bool:
+    """True for an absence claim with no quotation that the owner must decide."""
+    return not find_quote_spans(passage) and bool(ABSENCE_CLAIM_RE.search(passage))
 
 
 def split_pieces(text: str) -> list[str]:
@@ -732,8 +1065,8 @@ def check_chunk(
     if not candidate_display:
         return ChunkResult("no_text", [], unit.label.pages, [])
 
-    # Candidate keys that have extractable archive text.
-    candidates = [k for k in candidate_display if text_files_for_key(k)]
+    # Candidate keys that have extractable archive, PDF or workbook text.
+    candidates = [k for k in candidate_display if source_files_for_key(k)]
     if not candidates:
         return ChunkResult("no_text", [], unit.label.pages, candidate_display)
 
@@ -742,7 +1075,7 @@ def check_chunk(
     for key in candidates:
         key_matches: list[ArchivePage] = []
         seen_pages: set[tuple[str, int | None, int | None]] = set()
-        paths = text_files_for_key(key)
+        paths = source_files_for_key(key)
         for path in paths:
             if path not in cache:
                 cache[path] = load_pages(path)
@@ -872,8 +1205,13 @@ def main(argv=None) -> int:
             )
 
         statuses = [u["result"].status for u in unit_results]
-        if "not_found" in statuses or "no_text" in statuses:
-            status = "not_found"
+        if "no_text" in statuses:
+            status = "source_unreadable"
+        elif "not_found" in statuses:
+            if is_decision_passage(row["passage"]):
+                status = "passage_to_decide"
+            else:
+                status = "not_found"
         elif "moved" in statuses:
             status = "moved"
         else:
@@ -922,9 +1260,14 @@ def main(argv=None) -> int:
         )
 
     counts = {
-        "at": sum(1 for r in results if r["status"] == "at"),
-        "moved": sum(1 for r in results if r["status"] == "moved"),
-        "not_found": sum(1 for r in results if r["status"] == "not_found"),
+        key: sum(1 for r in results if r["status"] == key)
+        for key in (
+            "at",
+            "moved",
+            "not_found",
+            "source_unreadable",
+            "passage_to_decide",
+        )
     }
     no_text_ids = [
         r["row"]["id"]
@@ -934,7 +1277,7 @@ def main(argv=None) -> int:
 
     no_text_sources = []
     for key in sorted(all_cited_keys):
-        if not text_files_for_key(key):
+        if not source_files_for_key(key):
             no_text_sources.append((key.upper(), sorted(all_cited_keys[key], key=int)))
 
     print(f"Proposal quote check — {sheet_path.relative_to(ROOT) if sheet_path.is_relative_to(ROOT) else sheet_path}")
@@ -944,13 +1287,20 @@ def main(argv=None) -> int:
     print(f"Proposals read: {len(results)}")
     print(f"Found at named page: {counts['at']} (includes {no_named_page} with no page named, found in the cited source)")
     print(f"Found on another page: {counts['moved']}")
-    print(f"Not found: {counts['not_found']} (includes {len(no_text_ids)} whose cited source has no extractable text; never counted as found)")
+    print(f"Not found: {counts['not_found']}")
+    print(f"Source unreadable: {counts['source_unreadable']}")
+    print(f"Passage to decide: {counts['passage_to_decide']}")
     print()
 
-    print("Missing or moved passages:")
+    print("Missing, unreadable or open passages:")
     any_issue = False
     for r in results:
-        if r["status"] not in ("moved", "not_found"):
+        if r["status"] not in (
+            "moved",
+            "not_found",
+            "source_unreadable",
+            "passage_to_decide",
+        ):
             continue
         any_issue = True
         named = page_specs_label(r["named_specs"])
@@ -959,8 +1309,10 @@ def main(argv=None) -> int:
         )
         if r["status"] == "moved":
             real = ", ".join(p.label() for p in r["matches"])
-        elif all_no_text:
+        elif r["status"] == "source_unreadable" or all_no_text:
             real = "no extractable text"
+        elif r["status"] == "passage_to_decide":
+            real = "passage to decide"
         else:
             real = "not found"
         keys = ", ".join(r["source_keys"]) or "unknown"
@@ -991,8 +1343,17 @@ def main(argv=None) -> int:
 
     if args.check:
         print()
-        if counts["not_found"] > 0:
-            print(f"FAIL: {counts['not_found']} passage(s) not found.")
+        unresolved = (
+            counts["not_found"]
+            + counts["source_unreadable"]
+            + counts["passage_to_decide"]
+        )
+        if unresolved > 0:
+            print(
+                f"FAIL: {counts['not_found']} not found, "
+                f"{counts['source_unreadable']} source unreadable, "
+                f"{counts['passage_to_decide']} passage(s) to decide."
+            )
             return 1
         print("PASS: every checkable passage is found in its cited source.")
     return 0
