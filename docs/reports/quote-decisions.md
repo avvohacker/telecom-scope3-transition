@@ -2,7 +2,7 @@
 
 Date: 2026-12-15.
 
-Base `main` SHA: `ecd2708335418c46fcc03e2fa1a736b01a99fa72`.
+Base `main` SHA: `79d1d56245ed7343290fdbae6928d01e32c21661`.
 
 ## Counts in the head of the sheet
 
@@ -12,6 +12,7 @@ Live output of `python3 tools/check_proposal_quotes.py --summary`:
 Proposals: 68
 Found at named page: 62
 Found on another page: 0
+Found with different punctuation: 0
 Not found: 3
 Source unreadable: 0
 Passage to decide: 3
