@@ -1,5 +1,5 @@
 {
-  "queue_size": 286,
+  "queue_size": 296,
   "checks": [
     {
       "order": 1,
@@ -4290,6 +4290,161 @@
       "read_from": ".verify/text/ghgp-s3-guide.txt",
       "sha256": "0801db0aad49b29067df2d122a2cc255bc312e7e25d2763d98d2cc5cbc314869",
       "source_page": "p. 16"
+    },
+    {
+      "order": 287,
+      "file": "corpus/13-renewables-self-generation.md",
+      "line": 84,
+      "sentence": "Requirements for market instruments are addressed in the implementation hierarchy, not by treating certificates as an unlimited reduction. `[SBTI-CNZS-V2, §3.3, p. 10]`",
+      "key": "SBTI-CNZS-V2",
+      "page": "p. 10",
+      "verdict": "locator wrong",
+      "quote": "Requirements for using market instruments in scope 2 targets are addressed in the implementation hierarchy in Chapter 4.",
+      "source_page": "SBTi CNZS V2.0 Main Changes Document, p. 6 (implementation hierarchy); standard section 3.3 is printed p. 34, not p. 10",
+      "read_from": "held .verify/sources/sbti-cnz-v2.pdf (V2.0 PDF p. 40 = printed p. 34, section 3.3) plus the public Main Changes Document (location-based and implementation hierarchy)",
+      "sha256": "3f61766aa5c0411de8b09106aecfd549dcf075bf59bec3e47fdb59db64af0a1d",
+      "reason": "Claim verified: the Main Changes Document states 'In contrast to V1, scope 2 emissions targets are based only on the physical (i.e., location-based) inventory' and 'Requirements for using market instruments in scope 2 targets are addressed in the implementation hierarchy in Chapter 4.' The cited locator 'SBTI-CNZS-V2, section 3.3, p. 10' is wrong: section 3.3 (Scope 2 targets) is printed p. 34 (PDF p. 40), and the implementation-hierarchy statement is in the Main Changes Document. Verdict: locator wrong.",
+      "also_read": []
+    },
+    {
+      "order": 288,
+      "file": "corpus/13-renewables-self-generation.md",
+      "line": 84,
+      "sentence": "The SBTi Corporate Net-Zero Standard V2.0, in effect from 1 February 2027, bases Scope 2 targets on the location-based inventory. `[SBTI-CNZS-V2, §3.3, p. 10]`",
+      "key": "SBTI-CNZS-V2",
+      "page": "p. 10",
+      "verdict": "locator wrong",
+      "quote": "Version 2.0 of the SBTi Corporate Net-Zero Standard has been developed through a formal and transparent multi-stakeholder process... Effective dates: February 1, 2027. | In contrast to V1, scope 2 emissions targets are based only on the physical (i.e., location-based) inventory.",
+      "source_page": "SBTi CNZS V2.0 printed p. 4 (version history, effective February 1, 2027) and Main Changes Document p. 6 (location-based)",
+      "read_from": "held .verify/sources/sbti-cnz-v2.pdf p. 4 (version history) plus the public Main Changes Document",
+      "sha256": "3f61766aa5c0411de8b09106aecfd549dcf075bf59bec3e47fdb59db64af0a1d",
+      "reason": "Claim verified: the V2.0 version history (printed p. 4) lists the effective date as February 1, 2027, and the Main Changes Document states scope 2 targets are 'based only on the physical (i.e., location-based) inventory.' The cited locator 'section 3.3, p. 10' is wrong (section 3.3 is printed p. 34). Verdict: locator wrong.",
+      "also_read": []
+    },
+    {
+      "order": 289,
+      "file": "corpus/15-supplier-engagement.md",
+      "line": 101,
+      "sentence": "It also expands supplier engagement into broader supplier or customer alignment pathways, measured as the share of in-transition or net-zero-aligned suppliers or customers. `[SBTI-CNZS-V2, §3.4, p. 10]`",
+      "key": "SBTI-CNZS-V2",
+      "page": "p. 10",
+      "verdict": "locator wrong",
+      "quote": "Option 2 - overarching supplier and/or customer alignment target: Target to increase the share of tier 1 suppliers and/or customers (based on emissions, spend, or revenue) that are in transition or net-zero aligned.",
+      "source_page": "SBTi CNZS V2.0 printed p. 37 (section 3.4, criterion C15.2)",
+      "read_from": "held .verify/sources/sbti-cnz-v2.pdf p. 42 (PDF) = printed p. 36-37, section 3.4",
+      "sha256": "3f61766aa5c0411de8b09106aecfd549dcf075bf59bec3e47fdb59db64af0a1d",
+      "reason": "Claim verified: criterion C15.2 (printed p. 37) defines the supplier/customer alignment target as increasing the share of tier 1 suppliers and/or customers that are in transition or net-zero aligned. The cited locator 'section 3.4, p. 10' is wrong (section 3.4 is printed p. 36). Verdict: locator wrong.",
+      "also_read": []
+    },
+    {
+      "order": 290,
+      "file": "corpus/16-target-setting-sbti.md",
+      "line": 30,
+      "sentence": "Both dates, and the Q1 2027 to Q1 2028 transition, are stated in the Main Changes Document rather than in the standard. `[SBTI-CNZS-V2, Main Changes Document, p. 4]`",
+      "key": "SBTI-CNZS-V2",
+      "page": "p. 4",
+      "verdict": "locator wrong",
+      "quote": "Corporate Net-Zero Standard V2.0 will be in effect as of 31 January 2027. Corporate Net-Zero Standard V2.0 has a transition period between Q1 2027 and Q1 2028.",
+      "source_page": "SBTi CNZS V2.0 Main Changes Document, printed p. 6",
+      "read_from": "public Main Changes Document PDF (downloaded to /tmp/mcd.pdf), p. 6",
+      "sha256": "3f61766aa5c0411de8b09106aecfd549dcf075bf59bec3e47fdb59db64af0a1d",
+      "reason": "Claim verified: the Main Changes Document (printed p. 6) states the standard is in effect as of 31 January 2027 and has a transition period between Q1 2027 and Q1 2028. The cited locator 'Main Changes Document, p. 4' is wrong (the transition passage is on p. 6; p. 4 is the version history). Verdict: locator wrong.",
+      "also_read": []
+    },
+    {
+      "order": 291,
+      "file": "corpus/16-target-setting-sbti.md",
+      "line": 72,
+      "sentence": "The company must disclose which categories it excluded and justify each exclusion; a category that is material under the 5% test still has to be covered. `[SBTI-CNZS-V2, §3.4, p. 10]`",
+      "key": "SBTI-CNZS-V2",
+      "page": "p. 10",
+      "verdict": "locator wrong",
+      "quote": "Significant categories: Near-term targets shall cover at least all scope 3 categories that individually represent 5% or more of the company's scope 3 emissions in categories 1-14 based on the physical GHG inventory. | Reporting and justifying exclusions: For each excluded activity, companies shall report: a. The applicable exclusion condition from CNZS-C14.2 and explain why it applies to their specific circumstances.",
+      "source_page": "SBTi CNZS V2.0 printed p. 36-37 (section 3.4, criteria C14.1 and C14.3)",
+      "read_from": "held .verify/sources/sbti-cnz-v2.pdf p. 41-42 (PDF) = printed p. 35-37, section 3.4",
+      "sha256": "3f61766aa5c0411de8b09106aecfd549dcf075bf59bec3e47fdb59db64af0a1d",
+      "reason": "Claim verified: criterion C14.1 (printed p. 36) sets the 5% significance threshold for scope 3 categories 1-14, and C14.3 (printed p. 37) requires reporting and justifying each exclusion. The cited locator 'section 3.4, p. 10' is wrong (section 3.4 is printed p. 36). Verdict: locator wrong.",
+      "also_read": []
+    },
+    {
+      "order": 292,
+      "file": "corpus/16-target-setting-sbti.md",
+      "line": 74,
+      "sentence": "V2.0 as printed bases Scope 2 targets on the location-based inventory, so the certificate shortcut is closed on that basis. `[SBTI-CNZS-V2, §3.3, p. 10]`",
+      "key": "SBTI-CNZS-V2",
+      "page": "p. 10",
+      "verdict": "locator wrong",
+      "quote": "In contrast to V1, scope 2 emissions targets are based only on the physical (i.e., location-based) inventory.",
+      "source_page": "SBTi CNZS V2.0 Main Changes Document, printed p. 7",
+      "read_from": "public Main Changes Document PDF (downloaded to /tmp/mcd.pdf), p. 7",
+      "sha256": "3f61766aa5c0411de8b09106aecfd549dcf075bf59bec3e47fdb59db64af0a1d",
+      "reason": "Claim verified: the Main Changes Document states 'In contrast to V1, scope 2 emissions targets are based only on the physical (i.e., location-based) inventory.' The cited locator 'section 3.3, p. 10' is wrong (section 3.3 is printed p. 34; the location-based statement is in the Main Changes Document). Verdict: locator wrong.",
+      "also_read": []
+    },
+    {
+      "order": 293,
+      "file": "corpus/16-target-setting-sbti.md",
+      "line": 114,
+      "sentence": "Treat renewable energy instruments carefully under V2.0; the standard as printed bases target accounting on the location-based inventory `[SBTI-CNZS-V2, §3.3, p. 10]`, and the SBTi now permits market-based inventory as a basis for scope 2 target setting, under interim approval until the public comment period ends on 15 January 2027. `[SBTI-CNZ-V2-CLAR-2026, \"What happens next\"]`",
+      "key": "SBTI-CNZS-V2",
+      "page": "p. 10",
+      "verdict": "locator wrong",
+      "quote": "In contrast to V1, scope 2 emissions targets are based only on the physical (i.e., location-based) inventory. | the proposal to allow market-based inventory as a basis for scope 2 target setting has received interim approval under the SBTi's Standard Operating Procedure (clause 157) and is available for use during the public comment period.",
+      "source_page": "SBTi CNZS V2.0 Main Changes Document p. 7; clarification document 'What happens next'",
+      "read_from": "public Main Changes Document PDF plus held .verify/sources/sbti-cnz-v2-clar-2026.html",
+      "sha256": "3f61766aa5c0411de8b09106aecfd549dcf075bf59bec3e47fdb59db64af0a1d",
+      "reason": "Claim verified: the Main Changes Document states scope 2 targets are location-based, and the clarification document ('What happens next') states the market-based inventory proposal 'has received interim approval ... available for use during the public comment period' with the comment period open until 11:59 PM PST on January 15, 2027. The first cited locator 'section 3.3, p. 10' is wrong (section 3.3 is printed p. 34). Verdict: locator wrong.",
+      "also_read": [
+        {
+          "path": ".verify/sources/sbti-cnz-v2-clar-2026.html",
+          "sha256": "4ff53a29838c0bc8126c60619f60ae0ba43e018d0dca92b9967e64af7fd59002"
+        }
+      ]
+    },
+    {
+      "order": 294,
+      "file": "corpus/16-target-setting-sbti.md",
+      "line": 119,
+      "sentence": "**Using market-based Scope 2 to claim progress while the physical grid intensity is unchanged.** V2.0 as published bases Scope 2 targets on the location-based inventory, so the gap is closed on that basis. `[SBTI-CNZS-V2, §3.3, p. 10]`",
+      "key": "SBTI-CNZS-V2",
+      "page": "p. 10",
+      "verdict": "locator wrong",
+      "quote": "In contrast to V1, scope 2 emissions targets are based only on the physical (i.e., location-based) inventory.",
+      "source_page": "SBTi CNZS V2.0 Main Changes Document, printed p. 7",
+      "read_from": "public Main Changes Document PDF (downloaded to /tmp/mcd.pdf), p. 7",
+      "sha256": "3f61766aa5c0411de8b09106aecfd549dcf075bf59bec3e47fdb59db64af0a1d",
+      "reason": "Claim verified: the Main Changes Document states 'In contrast to V1, scope 2 emissions targets are based only on the physical (i.e., location-based) inventory.' The cited locator 'section 3.3, p. 10' is wrong (section 3.3 is printed p. 34). Verdict: locator wrong.",
+      "also_read": []
+    },
+    {
+      "order": 295,
+      "file": "corpus/23-esrs-e1-1-transition-plan.md",
+      "line": 67,
+      "sentence": "Under the SBTi Corporate Net-Zero Standard V2, a company must cover every Scope 3 category that represents at least 5% of its Categories 1-14 inventory, and it must disclose and justify any optional exclusion of a category `[SBTI-CNZS-V2, §3.4, p. 10]`.",
+      "key": "SBTI-CNZS-V2",
+      "page": "p. 10",
+      "verdict": "locator wrong",
+      "quote": "Significant categories: Near-term targets shall cover at least all scope 3 categories that individually represent 5% or more of the company's scope 3 emissions in categories 1-14 based on the physical GHG inventory. | Reporting and justifying exclusions: For each excluded activity, companies shall report: a. The applicable exclusion condition from CNZS-C14.2 and explain why it applies to their specific circumstances.",
+      "source_page": "SBTi CNZS V2.0 printed p. 36-37 (section 3.4, criteria C14.1 and C14.3)",
+      "read_from": "held .verify/sources/sbti-cnz-v2.pdf p. 41-42 (PDF) = printed p. 35-37, section 3.4",
+      "sha256": "3f61766aa5c0411de8b09106aecfd549dcf075bf59bec3e47fdb59db64af0a1d",
+      "reason": "Claim verified: criterion C14.1 (printed p. 36) requires covering every scope 3 category representing at least 5% of categories 1-14, and C14.3 (printed p. 37) requires disclosing and justifying any exclusion. The cited locator 'section 3.4, p. 10' is wrong (section 3.4 is printed p. 36). Verdict: locator wrong.",
+      "also_read": []
+    },
+    {
+      "order": 296,
+      "file": "corpus/reference/company-data-cards.md",
+      "line": 182,
+      "sentence": "BT says Scope 3 is 81% of its end-to-end footprint. [BT-SCOPE3-2025, p. 2]",
+      "key": "BT-SCOPE3-2025",
+      "page": "p. 2",
+      "verdict": "supported",
+      "quote": "Our Scope 3 emissions constitute 81% of our end-to-end net carbon footprint.",
+      "source_page": "BT Group Value Chain Scope 3 Reporting 2024/25, section 1.1, PDF p. 3 (content p. 2)",
+      "read_from": "held .verify/sources/bt-scope3-2025.pdf",
+      "sha256": "f8921e9ac02632c5c80e637271eeb323430bfe6700b39b0b211c0f3f07ab79fc",
+      "reason": "The BT Scope 3 report (held at .verify/sources/bt-scope3-2025.pdf, SHA-256 matches the card) states on PDF p. 3, section 1.1: 'Our Scope 3 emissions constitute 81% of our end-to-end net carbon footprint.' The sentence is supported; the cited locator p. 2 matches the content page.",
+      "also_read": []
     }
   ]
 }
