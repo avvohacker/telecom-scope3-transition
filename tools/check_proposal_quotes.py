@@ -4,11 +4,15 @@
 Each row of ``docs/reports/proposal-sheet.md`` names a source and carries a
 supporting passage quoted verbatim with its page.  This tool extracts each
 quoted passage and the page it names, searches the held archive text of the
-cited source, and counts five outcomes:
+cited source, and counts six outcomes:
 
   found at named page    the passage is on the page the row names (or in the
                          source when the row names no page)
   found on another page  the passage is in the source but on a different page
+  found with different punctuation
+                         the passage has the same words in the same order and
+                         case, but differs from the source in punctuation;
+                         both versions are shown side by side
   not found              the quoted passage is not in any held text of the
                          cited source
   source unreadable      no extractable text is held for any cited source
@@ -16,11 +20,13 @@ cited source, and counts five outcomes:
                          a source does not address or mention something), not
                          a quotation; the owner decides it
 
-Normalisation collapses spaces and line breaks without changing words.
-Exact matches are tried first.  A word-token fallback accepts differences of
-case or punctuation (same words in the same order), and a final fallback
-ignores line-leading footnote marker digits in the archive extraction.
-Ellipses are accepted when the pieces around them occur in order.  Sources
+Normalisation collapses line breaks and repeated spaces only; it keeps case
+and punctuation unchanged.  Exact matches are tried first.  A separate
+punctuation check compares case-sensitive word sequences and reports the
+different-punctuation outcome instead of accepting the quote.  A final
+fallback ignores line-leading footnote marker digits in the archive
+extraction.  Ellipses are accepted when the pieces around them occur in
+order.  Sources
 whose archive text is missing are counted as source unreadable, never as
 found and never mixed with not found.  Held PDFs and XLSX workbooks with text
 layers are read directly when no extracted text exists or the extracted text
@@ -45,7 +51,6 @@ from __future__ import annotations
 import argparse
 import re
 import sys
-import unicodedata
 import xml.etree.ElementTree as ET
 import zipfile
 import zlib
@@ -238,15 +243,7 @@ def canonical_key(key: str) -> str:
 
 
 def normalise(text: str) -> str:
-    """Collapse spaces and line breaks, preserving words and punctuation."""
-    text = unicodedata.normalize("NFKC", text)
-    text = text.replace("\u00ad", "")
-    text = (
-        text.replace("’", "'")
-        .replace("‘", "'")
-        .replace("“", '"')
-        .replace("”", '"')
-    )
+    """Collapse line breaks and repeated spaces; keep punctuation and case."""
     text = text.replace("\u00a0", " ")
     return re.sub(r"\s+", " ", text).strip()
 
@@ -963,8 +960,25 @@ def split_pieces(text: str) -> list[str]:
 WORD_RE = re.compile(r"\w+", re.UNICODE)
 
 
-def _words(text: str) -> list[str]:
-    return WORD_RE.findall(text.lower())
+def _word_tokens(text: str) -> list[str]:
+    return WORD_RE.findall(text)
+
+
+def _token_spans(text: str) -> list[tuple[str, int, int]]:
+    return [(m.group(0), m.start(), m.end()) for m in WORD_RE.finditer(text)]
+
+
+def _source_excerpt(text: str, start: int, end: int) -> str:
+    """Keep punctuation attached to the matched word span."""
+    while start > 0 and not text[start - 1].isspace() and not (
+        text[start - 1].isalnum() or text[start - 1] == "_"
+    ):
+        start -= 1
+    while end < len(text) and not text[end].isspace() and not (
+        text[end].isalnum() or text[end] == "_"
+    ):
+        end += 1
+    return text[start:end]
 
 
 def match_pieces(page_norm: str, pieces: list[str]) -> bool:
@@ -979,24 +993,48 @@ def match_pieces(page_norm: str, pieces: list[str]) -> bool:
     return True
 
 
-def match_pieces_words(page_norm: str, pieces: list[str]) -> bool:
-    """Case/punctuation-insensitive fallback: same words in the same order."""
-    page_words = _words(page_norm)
+def match_pieces_punctuation(
+    page_norm: str,
+    pieces: list[str],
+    *,
+    allow_last_prefix: bool = False,
+) -> str | None:
+    """Return the source excerpt when only punctuation differs, else None.
+
+    Word tokens are compared in order with case preserved.  Whitespace and
+    punctuation between tokens may differ, but no word may change.  A sheet
+    passage cut at the 220-character cap may end in the middle of its final
+    word; ``allow_last_prefix`` handles that cut after punctuation changes.
+    """
+    page_tokens = _token_spans(page_norm)
+    page_words = [token[0] for token in page_tokens]
+    piece_word_lists = [_word_tokens(piece) for piece in pieces]
+    piece_word_lists = [words for words in piece_word_lists if words]
     pos = 0
-    for piece in pieces:
-        piece_words = _words(piece)
-        if not piece_words:
-            continue
+    excerpts: list[str] = []
+    for index, piece_words in enumerate(piece_word_lists):
         found = -1
         limit = len(page_words) - len(piece_words)
         for start in range(pos, limit + 1):
             if page_words[start : start + len(piece_words)] == piece_words:
                 found = start
                 break
+        if found < 0 and allow_last_prefix and index == len(piece_word_lists) - 1:
+            prefix = piece_words[-1]
+            for start in range(pos, limit + 1):
+                if (
+                    page_words[start : start + len(piece_words) - 1] == piece_words[:-1]
+                    and page_words[start + len(piece_words) - 1].startswith(prefix)
+                ):
+                    found = start
+                    break
         if found < 0:
-            return False
+            return None
+        start_char = page_tokens[found][1]
+        end_char = page_tokens[found + len(piece_words) - 1][2]
+        excerpts.append(_source_excerpt(page_norm, start_char, end_char))
         pos = found + len(piece_words)
-    return True
+    return " ... ".join(excerpts) if excerpts else None
 
 
 FOOTNOTE_LINE_PREFIX_RE = re.compile(r"^\s*\d{1,2}(?=\s*[A-Za-z])", re.M)
@@ -1029,10 +1067,11 @@ def page_matches_specs(page: ArchivePage, specs: list[PageSpec]) -> bool:
 
 @dataclass
 class ChunkResult:
-    status: str  # at, moved, not_found, no_text
+    status: str  # at, moved, different_punctuation, not_found, no_text
     matches: list[ArchivePage]
     named_specs: list[PageSpec]
     candidates: list[str]
+    source_texts: list[str] = field(default_factory=list)
 
 
 def citation_pages_for_key(citations: list[dict], key: str) -> list[PageSpec]:
@@ -1072,68 +1111,106 @@ def check_chunk(
         return ChunkResult("no_text", [], unit.label.pages, candidate_display)
 
     pieces = split_pieces(chunk)
-    matches_by_key: dict[str, list[ArchivePage]] = {}
+    allow_last_prefix = bool(re.search(r"(?:\.\s*){3,}$|…\s*$", normalise(chunk)))
+    page_lists: dict[str, list[ArchivePage]] = {}
     for key in candidates:
-        key_matches: list[ArchivePage] = []
-        seen_pages: set[tuple[str, int | None, int | None]] = set()
         paths = source_files_for_key(key)
         for path in paths:
             if path not in cache:
                 cache[path] = load_pages(path)
-        pages_for_key = [page for path in paths for page in cache[path]]
-        attempts = (
-            lambda page: match_pieces(normalise(page.text), pieces),
-            lambda page: match_pieces_words(normalise(page.text), pieces),
-            lambda page: match_pieces(
-                normalise(strip_footnote_line_prefixes(page.text)), pieces
-            ),
-            lambda page: match_pieces_words(
-                normalise(strip_footnote_line_prefixes(page.text)), pieces
-            ),
-        )
-        for matches_page in attempts:
-            for page in pages_for_key:
-                if matches_page(page):
-                    ident = (str(page.source), page.printed, page.marker)
-                    if ident not in seen_pages:
-                        seen_pages.add(ident)
-                        key_matches.append(page)
+        page_lists[key] = [page for path in paths for page in cache[path]]
+
+    # First pass: exact comparison after whitespace normalisation only.
+    matches_by_key: dict[str, list[ArchivePage]] = {}
+    for key in candidates:
+        key_matches: list[ArchivePage] = []
+        seen_pages = set()
+        for page in page_lists[key]:
+            page_norm = normalise(page.text)
+            matched = match_pieces(page_norm, pieces)
+            if not matched:
+                stripped = normalise(strip_footnote_line_prefixes(page.text))
+                if stripped != page_norm:
+                    matched = match_pieces(stripped, pieces)
+            if matched:
+                ident = (str(page.source), page.printed, page.marker)
+                if ident not in seen_pages:
+                    seen_pages.add(ident)
+                    key_matches.append(page)
         if key_matches:
             matches_by_key[key] = key_matches
 
-    if not matches_by_key:
-        # Report the row's named page even when the passage is missing.
-        named_specs: list[PageSpec] = []
-        if unit.label.pages:
-            named_specs = list(unit.label.pages)
-        else:
-            for key in candidates:
-                for spec in citation_pages_for_key(citations, key):
-                    if all(spec.raw != old.raw for old in named_specs):
-                        named_specs.append(spec)
-        return ChunkResult("not_found", [], named_specs, candidate_display)
+    if matches_by_key:
+        outcomes: list[ChunkResult] = []
+        for key, key_matches in matches_by_key.items():
+            if unit.label.pages:
+                specs = list(unit.label.pages)
+            else:
+                specs = citation_pages_for_key(citations, key)
+            if not specs:
+                outcomes.append(ChunkResult("at", key_matches, [], [key]))
+            elif any(page_matches_specs(p, specs) for p in key_matches):
+                outcomes.append(ChunkResult("at", key_matches, specs, [key]))
+            else:
+                outcomes.append(ChunkResult("moved", key_matches, specs, [key]))
 
-    outcomes: list[ChunkResult] = []
-    for key, key_matches in matches_by_key.items():
-        if unit.label.pages:
-            specs = list(unit.label.pages)
-        else:
-            specs = citation_pages_for_key(citations, key)
-        if not specs:
-            outcomes.append(ChunkResult("at", key_matches, [], [key]))
-        elif any(page_matches_specs(p, specs) for p in key_matches):
-            outcomes.append(ChunkResult("at", key_matches, specs, [key]))
-        else:
-            outcomes.append(ChunkResult("moved", key_matches, specs, [key]))
+        # Prefer a match on the named page; otherwise report a moved match.
+        for wanted in ("at", "moved"):
+            for outcome in outcomes:
+                if outcome.status == wanted:
+                    outcome.candidates = candidate_display
+                    return outcome
+        # All outcomes were not_found/no_text is impossible here.
+        return outcomes[0]
 
-    # Prefer a match on the named page; otherwise report a moved match.
-    for wanted in ("at", "moved"):
-        for outcome in outcomes:
-            if outcome.status == wanted:
-                outcome.candidates = candidate_display
-                return outcome
-    # All outcomes were not_found/no_text is impossible here.
-    return outcomes[0]
+    # Second pass: the same words in the same order and case, but punctuation
+    # differs.  This is a separate outcome, never treated as an exact match.
+    punct_by_key: dict[str, list[ArchivePage]] = {}
+    source_texts: list[str] = []
+    for key in candidates:
+        key_matches = []
+        seen_pages = set()
+        for page in page_lists[key]:
+            page_norm = normalise(page.text)
+            excerpt = match_pieces_punctuation(
+                page_norm, pieces, allow_last_prefix=allow_last_prefix
+            )
+            if excerpt is None:
+                stripped = normalise(strip_footnote_line_prefixes(page.text))
+                if stripped != page_norm:
+                    excerpt = match_pieces_punctuation(
+                        stripped, pieces, allow_last_prefix=allow_last_prefix
+                    )
+            if excerpt is not None:
+                ident = (str(page.source), page.printed, page.marker)
+                if ident not in seen_pages:
+                    seen_pages.add(ident)
+                    key_matches.append(page)
+                if excerpt not in source_texts:
+                    source_texts.append(excerpt)
+        if key_matches:
+            punct_by_key[key] = key_matches
+
+    named_specs: list[PageSpec] = []
+    if unit.label.pages:
+        named_specs = list(unit.label.pages)
+    else:
+        for key in candidates:
+            for spec in citation_pages_for_key(citations, key):
+                if all(spec.raw != old.raw for old in named_specs):
+                    named_specs.append(spec)
+
+    if punct_by_key:
+        punct_pages = [page for pages in punct_by_key.values() for page in pages]
+        return ChunkResult(
+            "different_punctuation",
+            punct_pages,
+            named_specs,
+            candidate_display,
+            source_texts,
+        )
+
+    return ChunkResult("not_found", [], named_specs, candidate_display)
 
 
 def unique_pages(pages: list[ArchivePage]) -> list[ArchivePage]:
@@ -1153,7 +1230,7 @@ def main(argv=None) -> int:
     parser.add_argument(
         "--check",
         action="store_true",
-        help="exit 1 if any passage is not found in its cited source",
+        help="exit 1 if any passage is not found exactly or needs a decision",
     )
     parser.add_argument(
         "--summary",
@@ -1218,6 +1295,8 @@ def main(argv=None) -> int:
                 status = "passage_to_decide"
             else:
                 status = "not_found"
+        elif "different_punctuation" in statuses:
+            status = "different_punctuation"
         elif "moved" in statuses:
             status = "moved"
         else:
@@ -1270,6 +1349,7 @@ def main(argv=None) -> int:
         for key in (
             "at",
             "moved",
+            "different_punctuation",
             "not_found",
             "source_unreadable",
             "passage_to_decide",
@@ -1277,13 +1357,15 @@ def main(argv=None) -> int:
     }
     if args.summary:
         waiting = (
-            counts["not_found"]
+            counts["different_punctuation"]
+            + counts["not_found"]
             + counts["source_unreadable"]
             + counts["passage_to_decide"]
         )
         print(f"Proposals: {len(results)}")
         print(f"Found at named page: {counts['at']}")
         print(f"Found on another page: {counts['moved']}")
+        print(f"Found with different punctuation: {counts['different_punctuation']}")
         print(f"Not found: {counts['not_found']}")
         print(f"Source unreadable: {counts['source_unreadable']}")
         print(f"Passage to decide: {counts['passage_to_decide']}")
@@ -1308,9 +1390,37 @@ def main(argv=None) -> int:
     print(f"Proposals read: {len(results)}")
     print(f"Found at named page: {counts['at']} (includes {no_named_page} with no page named, found in the cited source)")
     print(f"Found on another page: {counts['moved']}")
+    print(f"Found with different punctuation: {counts['different_punctuation']}")
     print(f"Not found: {counts['not_found']}")
     print(f"Source unreadable: {counts['source_unreadable']}")
     print(f"Passage to decide: {counts['passage_to_decide']}")
+    print()
+
+    print("Different punctuation:")
+    punct_rows = [r for r in results if r["status"] == "different_punctuation"]
+    if not punct_rows:
+        print("  None.")
+    else:
+        for r in punct_rows:
+            named = page_specs_label(r["named_specs"])
+            real = ", ".join(p.label() for p in r["matches"]) or "unknown"
+            keys = ", ".join(r["source_keys"]) or "unknown"
+            print(
+                f"  id {r['row']['id']}: different punctuation | "
+                f"named page: {named} | real page: {real} | source: {keys}"
+            )
+            for u in r["units"]:
+                res = u["result"]
+                if res.status != "different_punctuation":
+                    continue
+                chunk = u["chunk"].replace("\n", " ")
+                source_version = (
+                    " ... ".join(res.source_texts)
+                    if res.source_texts
+                    else "(source text unavailable)"
+                )
+                print(f"    proposal: {chunk}")
+                print(f"    source  : {source_version}")
     print()
 
     print("Missing, unreadable or open passages:")
@@ -1365,13 +1475,15 @@ def main(argv=None) -> int:
     if args.check:
         print()
         unresolved = (
-            counts["not_found"]
+            counts["different_punctuation"]
+            + counts["not_found"]
             + counts["source_unreadable"]
             + counts["passage_to_decide"]
         )
         if unresolved > 0:
             print(
                 f"FAIL: {counts['not_found']} not found, "
+                f"{counts['different_punctuation']} with different punctuation, "
                 f"{counts['source_unreadable']} source unreadable, "
                 f"{counts['passage_to_decide']} passage(s) to decide."
             )
