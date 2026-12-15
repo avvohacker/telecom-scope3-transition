@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "run_id": "49498480823",
+  "run_id": "49503359554",
   "workflow": "external-checks",
   "checks_run": 7,
   "checks": [
@@ -9,7 +9,7 @@
       "command": "python3 tools/check_pdf_fingerprints.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 19.1,
+      "duration_seconds": 19.5,
       "detail": "OK: every source card is in the fingerprint report (140 cards, 76 with held PDF)"
     },
     {
@@ -25,8 +25,8 @@
       "command": "python3 tools/verify_sources.py",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 392.8,
-      "detail": "Block: 140 of 140 cards reached a verdict in 392.8s; 0 cards are in other blocks and were not checked by this run."
+      "duration_seconds": 363.1,
+      "detail": "Block: 140 of 140 cards reached a verdict in 363.1s; 0 cards are in other blocks and were not checked by this run."
     },
     {
       "name": "verify_ledger_values",
