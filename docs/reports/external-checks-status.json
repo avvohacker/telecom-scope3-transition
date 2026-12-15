@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "run_id": "49477413608",
+  "run_id": "49478978258",
   "workflow": "external-checks",
   "checks_run": 7,
   "checks": [
@@ -9,7 +9,7 @@
       "command": "python3 tools/check_pdf_fingerprints.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 19.1,
+      "duration_seconds": 22.2,
       "detail": "OK: every source card is in the fingerprint report (140 cards, 76 with held PDF)"
     },
     {
@@ -25,15 +25,15 @@
       "command": "python3 tools/verify_sources.py",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 319.1,
-      "detail": "Block: 140 of 140 cards reached a verdict in 319.1s; 0 cards are in other blocks and were not checked by this run."
+      "duration_seconds": 337.5,
+      "detail": "Block: 140 of 140 cards reached a verdict in 337.4s; 0 cards are in other blocks and were not checked by this run."
     },
     {
       "name": "verify_ledger_values",
       "command": "python3 tools/verify_ledger_values.py --text-dir .verify/text",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.5,
+      "duration_seconds": 0.7,
       "detail": "summary: /home/runner/work/telecom-scope3-transition/telecom-scope3-transition/docs/reports/ledger-values.md"
     },
     {
@@ -49,7 +49,7 @@
       "command": "python3 tools/check_quote_fidelity.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.5,
+      "duration_seconds": 0.4,
       "detail": "SBTI-CNZ-V2-CLAR-2026: 512b8e62e1917d697d14a20c2e14142e10d6e87550574e0c403dd834c24fb5ad != 4ff53a29838c0bc8126c60619f60ae0ba43e018d0dca92b9967e64af7fd59002"
     },
     {
@@ -57,8 +57,8 @@
       "command": "python3 tools/check_locator_plausibility.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.5,
-      "detail": "Locator plausibility: plausible=51 out_of_range=0 implausible=1 not_available=2"
+      "duration_seconds": 0.9,
+      "detail": "Locator plausibility: plausible=52 out_of_range=0 implausible=0 not_available=2"
     }
   ],
   "not_executable_in_ci": [
