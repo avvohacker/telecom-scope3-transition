@@ -228,19 +228,27 @@ node --test &quot;tests/**/*.js&quot;</code></pre>
 <ul><li>A reader who holds the same PDF or fetches the same page can still compute</li></ul>
 <p>the fingerprint with the declared procedure and compare it with the report.</p>
 <h3>Observed runs of the second family</h3>
-<p>The controls below were run at least once in this repository's environment on 2026-12-15 and passed (exit status 0). The table records what each run needed and what it did not prove, so a reader can tell a control that has actually run from one that has never been run.</p>
+<p>The date and the per-check result below are generated from <code>docs/reports/external-checks-status.json</code> by <code>tools/build_verify_page.py</code>. They are not written by hand: the file is committed by the <code>external-checks</code> workflow (run on every push to <code>main</code> and once a day) or by a local run of <code>bash check_all_external.sh</code>. A reader can check the machine-readable record in <code>docs/reports/external-checks-status.json</code> (date, run id, one row per check). <code>tools/check_external_status.py --check</code> fails when the date shown on this page differs from the date in that file.</p>
+<p>Run on 2026-12-15 (run id local). Checks actually run: 5.</p>
 <table>
-<thead><tr><th>Control (command)</th><th>Run on</th><th>Presuppositions</th><th>Result</th></tr></thead>
+<thead><tr><th>Control (command)</th><th>Status</th><th>Duration (s)</th><th>Detail</th></tr></thead>
 <tbody>
-<tr><td><code>check_pdf_fingerprints.py --check</code></td><td>2026-12-15</td><td>pymupdf 2.2 and the held PDFs under <code>.verify/</code></td><td>pass: 140 cards, 76 with a held PDF</td></tr>
-<tr><td><code>build_pdf_fingerprints.py --check</code></td><td>2026-12-15</td><td>the full set of held PDFs under <code>.verify/</code></td><td>pass: 140 cards</td></tr>
-<tr><td><code>check_web_fingerprints.py --check</code></td><td>2026-12-15</td><td><code>.web-archive/</code> present</td><td>pass: 14 sources</td></tr>
-<tr><td><code>build_web_fingerprints.py --check</code></td><td>2026-12-15</td><td><code>.web-archive/</code> present</td><td>pass: 14 sources</td></tr>
-<tr><td><code>verify_sources.py</code></td><td>2026-12-15</td><td>network access</td><td>pass (exit 0): 95 ok, 26 ok-external, 4 ok-page, 2 mismatch, 10 unreachable, 3 no-file</td></tr>
-<tr><td><code>verify_ledger_values.py --text-dir .verify/text</code></td><td>2026-12-15</td><td><code>.verify/text/</code> (51 files) and the OCR texts for 7 cards</td><td>pass (exit 0): 66 ok, 7 ok-ocr, 2 mismatch</td></tr>
-<tr><td><code>verify_values.py --text-dir .verify/text</code></td><td>2026-12-15</td><td><code>.verify/text/</code> (51 files)</td><td>pass (exit 0): 23 ok</td></tr>
+<tr><td><code>python3 tools/check_pdf_fingerprints.py --check</code></td><td>pass</td><td>27.8</td><td>OK: every source card is in the fingerprint report (140 cards, 76 with held PDF)</td></tr>
+<tr><td><code>python3 tools/check_web_fingerprints.py --check</code></td><td>pass</td><td>0.4</td><td>OK: every web source is in the fingerprint report (14 sources)</td></tr>
+<tr><td><code>python3 tools/verify_sources.py</code></td><td>pass</td><td>185.3</td><td>Block: 140 of 140 cards reached a verdict in 185.0s; 0 cards are in other blocks and were not checked by this run.</td></tr>
+<tr><td><code>python3 tools/verify_ledger_values.py --text-dir .verify/text</code></td><td>pass</td><td>0.8</td><td>summary: /workspace/chats/141e1a9336b9224fa1aada0f/docs/reports/ledger-values.md</td></tr>
+<tr><td><code>python3 tools/verify_values.py --text-dir .verify/text</code></td><td>pass</td><td>0.2</td><td>declared arithmetic applied: 0</td></tr>
 </tbody></table>
-<p>The <code>verify_sources.py</code> run took 313 seconds; the other runs took seconds. <code>verify_values.py</code> had been run without <code>--text-dir</code> before that date and reported <code>never-verified</code> for all 23 entries, because the tool has no default text directory. That run proved nothing and is not counted above. The wrapper <code>check_all_external.sh</code> now passes <code>--text-dir .verify/text</code>.</p>
+<h4>Not executable in CI</h4>
+<ul>
+<li><code>build_pdf_fingerprints</code> — needs every held PDF to match its declared SHA-256; six do not, so it cannot pass on a clean checkout (CI included).</li>
+<li><code>build_web_fingerprints</code> — needs .web-archive/, which is gitignored and never shipped; CI has no local web archive.</li>
+<li><code>pdf_text_fingerprint</code> — needs a reader-chosen held PDF (single-document command); not a batch control.</li>
+<li><code>web_source_archive</code> — needs a reader-chosen URL and a writable .web-archive/ (single-document command); not a batch control.</li>
+<li><code>verify_sources (chunked)</code> — the --chunk-size/--chunk-index split is only used to spread a run across machines; it is not a separate check.</li>
+</ul>
+<!-- external-checks-date: 2026-12-15 -->
+<!-- external-checks-run-id: local -->
 <p>Controls that have never been run in this environment:</p>
 <ul><li><code>python3 tools/pdf_text_fingerprint.py --pdf &lt;file.pdf&gt;</code>: needs one specific</li></ul>
 <p>  held PDF chosen by the reader.</p>
@@ -248,6 +256,14 @@ node --test &quot;tests/**/*.js&quot;</code></pre>
 <p>  specific URL chosen by the reader.</p>
 <ul><li><code>verify_sources.py</code> with <code>--chunk-size</code> / <code>--chunk-index</code>: only needed to</li></ul>
 <p>  split the 140-card run across machines.</p>
+<p>Controls not executable in CI (the runner declares how many it really ran; see <code>docs/reports/external-checks-status.json</code>):</p>
+<ul><li><code>build_pdf_fingerprints.py --check</code>: needs every held PDF to match its</li></ul>
+<p>  declared SHA-256; six do not, so it cannot pass on a clean checkout.</p>
+<ul><li><code>build_web_fingerprints.py --check</code>: needs <code>.web-archive/</code>, which is</li></ul>
+<p>  gitignored and never shipped.</p>
+<ul><li><code>pdf_text_fingerprint.py --pdf &lt;file.pdf&gt;</code>: single-document command.</li><li><code>web_source_archive.py --url &lt;url&gt; --id &lt;source-id&gt;</code>: single-document</li></ul>
+<p>  command.</p>
+<ul><li><code>verify_sources.py --chunk-size/--chunk-index</code>: only splits a run.</li></ul>
 <p>A reader who changes the environment (no network, no <code>.verify/</code>, no <code>.web-archive/</code>, no OCR texts, no pymupdf) must treat the corresponding row as not run, not as a pass.</p>
 <h2>What you can reproduce without us</h2>
 <p>With only the repository and a Python 3 and Node installation, you can reproduce:</p>

@@ -1,0 +1,57 @@
+name: External verification checks
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # Once a day, 03:00 UTC.
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: external-checks-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  external:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pinned dependencies
+        run: python3 -m pip install -r requirements.txt
+
+      - name: Run the external checks
+        env:
+          GITHUB_RUN_ID: ${{ github.run_id }}
+        run: bash check_all_external.sh
+
+      - name: Regenerate the verification page from the status file
+        # Runs even if the checks failed, so the page reflects the latest run.
+        if: always()
+        run: python3 tools/build_verify_page.py
+
+      - name: Commit the status file and regenerated page
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/reports/external-checks-status.json docs/how-to-verify.html
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Record external verification run ${GITHUB_RUN_ID} [skip ci]"
+          git push

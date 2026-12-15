@@ -540,26 +540,16 @@ the fingerprint with the declared procedure and compare it with the report.
 
 ### Observed runs of the second family
 
-The controls below were run at least once in this repository's environment on
-2026-12-15 and passed (exit status 0). The table records what each run needed
-and what it did not prove, so a reader can tell a control that has actually
-run from one that has never been run.
+The date and the per-check result below are generated from
+`docs/reports/external-checks-status.json` by `tools/build_verify_page.py`.
+They are not written by hand: the file is committed by the `external-checks`
+workflow (run on every push to `main` and once a day) or by a local run of
+`bash check_all_external.sh`. A reader can check the machine-readable record
+in `docs/reports/external-checks-status.json` (date, run id, one row per
+check). `tools/check_external_status.py --check` fails when the date shown on
+this page differs from the date in that file.
 
-| Control (command) | Run on | Presuppositions | Result |
-|---|---|---|---|
-| `check_pdf_fingerprints.py --check` | 2026-12-15 | pymupdf 2.2 and the held PDFs under `.verify/` | pass: 140 cards, 76 with a held PDF |
-| `build_pdf_fingerprints.py --check` | 2026-12-15 | the full set of held PDFs under `.verify/` | pass: 140 cards |
-| `check_web_fingerprints.py --check` | 2026-12-15 | `.web-archive/` present | pass: 14 sources |
-| `build_web_fingerprints.py --check` | 2026-12-15 | `.web-archive/` present | pass: 14 sources |
-| `verify_sources.py` | 2026-12-15 | network access | pass (exit 0): 95 ok, 26 ok-external, 4 ok-page, 2 mismatch, 10 unreachable, 3 no-file |
-| `verify_ledger_values.py --text-dir .verify/text` | 2026-12-15 | `.verify/text/` (51 files) and the OCR texts for 7 cards | pass (exit 0): 66 ok, 7 ok-ocr, 2 mismatch |
-| `verify_values.py --text-dir .verify/text` | 2026-12-15 | `.verify/text/` (51 files) | pass (exit 0): 23 ok |
-
-The `verify_sources.py` run took 313 seconds; the other runs took seconds.
-`verify_values.py` had been run without `--text-dir` before that date and
-reported `never-verified` for all 23 entries, because the tool has no default
-text directory. That run proved nothing and is not counted above. The wrapper
-`check_all_external.sh` now passes `--text-dir .verify/text`.
+<!-- EXTERNAL_CHECKS_STATUS_TABLE -->
 
 Controls that have never been run in this environment:
 
@@ -569,6 +559,18 @@ Controls that have never been run in this environment:
   specific URL chosen by the reader.
 - `verify_sources.py` with `--chunk-size` / `--chunk-index`: only needed to
   split the 140-card run across machines.
+
+Controls not executable in CI (the runner declares how many it really ran;
+see `docs/reports/external-checks-status.json`):
+
+- `build_pdf_fingerprints.py --check`: needs every held PDF to match its
+  declared SHA-256; six do not, so it cannot pass on a clean checkout.
+- `build_web_fingerprints.py --check`: needs `.web-archive/`, which is
+  gitignored and never shipped.
+- `pdf_text_fingerprint.py --pdf <file.pdf>`: single-document command.
+- `web_source_archive.py --url <url> --id <source-id>`: single-document
+  command.
+- `verify_sources.py --chunk-size/--chunk-index`: only splits a run.
 
 A reader who changes the environment (no network, no `.verify/`, no
 `.web-archive/`, no OCR texts, no pymupdf) must treat the corresponding row

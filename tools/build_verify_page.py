@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import html
+import json
 import re
 import sys
 from pathlib import Path
@@ -22,6 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 GUIDE = ROOT / "docs" / "verification-guide.md"
 PAGE = ROOT / "docs" / "how-to-verify.html"
+STATUS = ROOT / "docs" / "reports" / "external-checks-status.json"
 
 SITE_URL = "https://avvohacker.github.io/telecom-scope3-transition"
 
@@ -53,6 +55,11 @@ def convert(md):
     # skip title? keep it
     while i < n:
         line = lines[i]
+        # observed-runs status table injected from external-checks-status.json
+        if line.strip() == "<!-- EXTERNAL_CHECKS_STATUS_TABLE -->":
+            out.append("__EXTERNAL_CHECKS_STATUS_TABLE__")
+            i += 1
+            continue
         # fenced code block
         if line.strip().startswith("```"):
             code_lines = []
@@ -122,6 +129,43 @@ def convert(md):
     return "\n".join(out)
 
 
+def render_status_table(status):
+    """Render the observed external-check runs as HTML from the status file."""
+    if not status:
+        return ("<p>No external check run has been recorded yet. "
+                "Run <code>bash check_all_external.sh</code> to create one.</p>")
+    date = status.get("date", "")
+    run_id = status.get("run_id", "")
+    checks = status.get("checks", [])
+    not_exec = status.get("not_executable_in_ci", [])
+    parts = []
+    parts.append("<p>Run on %s (run id %s). Checks actually run: %d.</p>"
+                 % (date, run_id, status.get("checks_run", len(checks))))
+    parts.append("<table>")
+    parts.append("<thead><tr><th>Control (command)</th><th>Status</th>"
+                 "<th>Duration (s)</th><th>Detail</th></tr></thead>")
+    parts.append("<tbody>")
+    for check in checks:
+        parts.append("<tr><td><code>%s</code></td><td>%s</td><td>%s</td>"
+                     "<td>%s</td></tr>"
+                     % (check.get("command", check.get("name", "")),
+                        check.get("status", ""),
+                        check.get("duration_seconds", ""),
+                        check.get("detail", "")))
+    parts.append("</tbody></table>")
+    if not_exec:
+        parts.append("<h4>Not executable in CI</h4>")
+        parts.append("<ul>")
+        for item in not_exec:
+            parts.append("<li><code>%s</code> — %s</li>"
+                         % (item.get("name", ""), item.get("reason", "")))
+        parts.append("</ul>")
+    # machine-readable date marker for the guardian check
+    parts.append("<!-- external-checks-date: %s -->" % date)
+    parts.append("<!-- external-checks-run-id: %s -->" % run_id)
+    return "\n".join(parts)
+
+
 def build_html(body):
     return """<!doctype html>
 <html lang="en">
@@ -174,7 +218,16 @@ def main(argv=None):
     md = GUIDE.read_text(encoding="utf-8")
     # drop the top-level title line (we render our own h1)
     body_md = md
-    content = build_html(convert(body_md))
+    body = convert(body_md)
+    status = None
+    if STATUS.is_file():
+        try:
+            status = json.loads(STATUS.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            status = None
+    table_html = render_status_table(status)
+    body = body.replace("__EXTERNAL_CHECKS_STATUS_TABLE__", table_html)
+    content = build_html(body)
 
     if args.check:
         if not PAGE.is_file():
