@@ -184,7 +184,7 @@ Cloud computing and data-centre services are a sub-category of Scope 3 Category 
 
 **Why the replacement:** AR 24(g) supports only the first clause. The other two clauses (electricity for owned data centres is Scope 2; owned equipment is Category 2) are true under the GHG Protocol but are not in the cited application requirement. The proposal restricts the sentence to the clause AR 24(g) states and drops the two uncited clauses.
 
-**State:** `awaiting approval`
+**State:** `to decide`
 
 ## 180. AI disclosure: remove the unsupported citations
 
@@ -239,7 +239,7 @@ PUE captures some of this, but not the carbon intensity of the grid or the embod
 
 **Why the replacement:** The cited EU-DC-2024 paragraph does not support the limitation claim. The proposal removes that citation; the sentence keeps the ISO citation, which is not held and could not be verified.
 
-**State:** `awaiting approval`
+**State:** `to decide`
 
 ## 182. Hardware lifetime: drop the unsupported citation
 
@@ -477,7 +477,7 @@ Standard is the text that names the consolidation approach. The proposal
 narrows the subject to the standard that states the requirement and moves the
 citation to the page that prints it.
 
-**State:** `awaiting approval`
+**State:** `applied`
 
 ## 15. Contract clause: state the split, not who measures and reports
 
@@ -569,7 +569,7 @@ Emissions` and calculates Scope 2 emissions.
 discuss Category 3. The Category 3 text is in Appendix B. The proposal changes
 only the citation.
 
-**State:** `awaiting approval`
+**State:** `applied`
 
 ## 25. Category 15: cite the category definition, not the attribution method
 
@@ -692,7 +692,7 @@ Report both where the market offers instruments. `[GHGP-S2, §1.5.1, p. 8]`
 **Why the replacement:** Section 7.4 explains dual reporting and its benefits;
 §1.5.1, p. 8 states the requirement and the market condition.
 
-**State:** `awaiting approval`
+**State:** `applied`
 
 ## 41. Resold electricity: limit Category 3 to utility and energy-retailer resale
 
@@ -784,7 +784,7 @@ Without it, the lease does not state the split. `[NGMN-ESR, §2.2, p. 15]`
 emissions are allocated to the operator's Category 8; it does not say they can
 disappear. The proposal narrows the consequence to what the page states.
 
-**State:** `awaiting approval`
+**State:** `to decide`
 
 ## 58. ICT method and sold equipment: narrow the claim
 
@@ -906,7 +906,7 @@ The embodied emissions of panels, inverters, structures and batteries belong in 
 
 **Why the replacement:** §7.4 covers dual reporting; the Category 1/2 split is in the Scope 3 Standard.
 
-**State:** `awaiting approval`
+**State:** `applied`
 
 ## 72. Location-based reality: cite the definition
 
@@ -964,7 +964,7 @@ ITU-T L.1024 estimates that extending the lifetime of desktops, laptops and Wi-F
 
 **Why the replacement:** The data is on printed p. 20; p. 26 is the PDF page.
 
-**State:** `awaiting approval`
+**State:** `applied`
 
 ## 79. SBTi supplier engagement: cite C23 and V1.3.2
 
@@ -1055,7 +1055,7 @@ The IFRS Foundation assumed responsibility for the TPT's disclosure-specific mat
 
 **Why the replacement:** The TPT page describes the framework; the IFRS takeover is in the IFRS guidance p. 2.
 
-**State:** `awaiting approval`
+**State:** `applied`
 
 ## 85. IFRS S2 transition plan: correct the page and cite the TPT appendix
 
@@ -1113,7 +1113,7 @@ The guidance builds on the TPT disclosure materials and adapts them for global a
 
 **Why the replacement:** The guidance statement is on p. 2; p. 11 is section 2.5.1.
 
-**State:** `awaiting approval`
+**State:** `applied`
 
 ## 89. L.1420 aggregation: cite §7.2 and keep the §8.8.5 warning
 
@@ -1172,7 +1172,7 @@ IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MW
 
 **Why the replacement:** The energy total and diesel are on p. 31; the 37,590 tower count is on p. 4. 3,833,903 / 37,590 = 101.99, so 102.0 is correct.
 
-**State:** `awaiting approval`
+**State:** `applied`
 
 ## 99. Tower-boundary comparison: rest the American Tower clause on the supplement
 
@@ -1259,7 +1259,7 @@ The GHG Protocol Product Standard is explicit that avoided emissions shall not b
 
 **Why the note:** The held FAQ supports the corporate-inventory clause; the missing GHGP-PRODUCT file is named above and is not the basis of the verdict.
 
-**State:** `awaiting approval`
+**State:** `discarded`
 
 ## 103. 2026 ESRS headings: keep the sentence; ESRS-2023-2772 is not held
 
@@ -1288,7 +1288,7 @@ In the 2026 ESRS, E1-6 is **Targets related to climate change**, and E1-8 is **G
 
 **Why the note:** The 2026 headings match; the missing ESRS-2023-2772 file is named above and is not the basis of the verdict.
 
-**State:** `awaiting approval`
+**State:** `discarded`
 
 ## 105. CSRD transposition: separate the two deadlines
 
@@ -1406,7 +1406,7 @@ The undertaking identifies the significant categories, reports gross emissions f
 
 **Why the replacement:** AR 24(b)-(d) set the screen and criteria; the explanation of methods and sources is GDR-M para. 49(a), not the cited paragraphs.
 
-**State:** `awaiting approval`
+**State:** `applied`
 
 ## 126. Scope 3 criteria: AR 24(c) does not require the screening method
 
@@ -1599,7 +1599,7 @@ The customer's purchase of that service is Category 1. `[GHGP-S3, §5.5, Categor
 
 **Why the replacement:** Category 11 covers the use of goods and services sold by the reporting company (the provider's downstream view) and does not state that the customer's purchase of a service is Category 1. The customer-side rule is in Category 1 (purchased goods and services). The proposal corrects the cited locator from Category 11 to Category 1; the claim itself is unchanged.
 
-**State:** `awaiting approval`
+**State:** `applied`
 
 ## 163. Data-centre report list: drop "utilisation" from the Annex II/III list
 
@@ -1705,7 +1705,7 @@ The GHG Protocol does not permit depreciating those emissions over the asset's u
 
 **Why the replacement:** the no-depreciation rule is stated in Box 5.3, not Box 5.4 (which is the BASF example). The claim itself is unchanged; only the cited locator is corrected.
 
-**State:** `awaiting approval`
+**State:** `applied`
 
 ## 167. Colocation boundary: drop the unsourced "contract and PCF" clause
 
@@ -1787,7 +1787,7 @@ The 2023 headline excludes Category 15 (35,060 tCO2e); including it gives 2,005,
 
 **Why the replacement:** The arithmetic 1,970,583 + 35,060 = 2,005,643 is exact, but the 35,060 value is on p. 114, not p. 113. The citation should read pp. 113-114.
 
-**State:** `awaiting approval`
+**State:** `applied`
 
 ## 200. Orange 2025 primary-data share: correct the page to pp. 381-392
 
@@ -1816,7 +1816,7 @@ The 2025 report says 79% of Scope 3 was calculated with primary data. [ORANGE-UR
 
 **Why the replacement:** The 79% figure is on printed p. 381, outside the cited range pp. 382-392. The citation should read pp. 381-392.
 
-**State:** `awaiting approval`
+**State:** `applied`
 
 
 ## 217. TIM 2024 restatement: drop the unsupported clause on the original categories
