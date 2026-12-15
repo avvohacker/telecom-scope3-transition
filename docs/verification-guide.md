@@ -507,6 +507,21 @@ they are work already done, not a defect.
 
 Report: `docs/reports/published-claims.md`.
 
+### Published claims review integrity
+
+Command:
+
+```
+python3 tools/check_published_claims_review.py
+```
+
+What it proves: every row of `docs/reports/published-claims-review.md` still
+matches the published site — the current text exists in the cited file, its
+SHA-256 fingerprint matches the one printed in the sheet, and the text does
+not appear in any other published file beyond the one the row names.
+
+Report: `docs/reports/published-claims-review.md`.
+
 ### Source claim census
 
 Command:
