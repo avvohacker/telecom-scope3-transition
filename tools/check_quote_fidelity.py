@@ -40,6 +40,7 @@ FRONTMATTER_RE = re.compile(r"\A---\n.*?\n---\n", re.S)
 
 ALIASES = {
     "desnz-2026-methodology": "desnz-methodology",
+    "gsma-mnz-2024": "gsma-2024",
     "gsma-mnz-2025": "gsma-2025",
     "gsma-mnz-2026": "gsma-2026",
 }
