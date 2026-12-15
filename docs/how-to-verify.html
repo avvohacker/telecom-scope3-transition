@@ -162,7 +162,7 @@ python3 tools/check_web_fingerprints.py --check</code></pre>
 <p>What it proves: the report <code>docs/reports/source-access-status.md</code> and the public table below agree with the committed source cards. A source cannot move between the four access categories (verified, verified via archive copy, not verifiable without access, different edition) without regenerating the report, and every source in the report must appear on this page with the same category.</p>
 <p>What it does not prove: that a source behind a paywall can be read today. It records a snapshot of what is publicly reachable; access can change at any time.</p>
 <p>For a reader who finds a citation and cannot open the source: a paywalled or bot-filtered source is not a fake citation. Publishers put many documents behind a login or a fee, and a bot filter can block a scripted fetch while a browser session still renders the page. The register below records, for each of the 14 sources the fetcher could not read or could not fingerprint, which of the four cases applies. Where a public archive copy exists, its address and capture date are given so the reader can fetch the same bytes we did. Where no public copy exists, the row states what a person with access must do. No citation, corpus page, number or conclusion changes because of this table.</p>
-<p>14 sources: 6 verified, 4 verified via archive copy, 4 not verifiable without access, 0 different edition.</p>
+<p>15 sources: 6 verified, 4 verified via archive copy, 5 not verifiable without access, 0 different edition.</p>
 <table>
 <thead><tr><th>Source</th><th>Access category</th><th>Where to read it</th></tr></thead>
 <tbody>
@@ -174,6 +174,7 @@ python3 tools/check_web_fingerprints.py --check</code></pre>
 <tr><td><code>malmodin-ict-sector-2020-outcome</code></td><td>not verifiable without access</td><td>Original (publisher): https://www.sciencedirect.com/science/article/pii/S0308596123002124<br>What is needed: The published article is paywalled (Elsevier). An SSRN preprint exists (DOI 10.2139/ssrn.4424264) but it is the submitted manuscript, not the published version of record, so it is a different edition and is not counted as a copy of the same document. OpenAlex lists no other open location.</td></tr>
 <tr><td><code>lovehagen-user-devices-embodied-2023</code></td><td>not verifiable without access</td><td>Original (publisher): https://www.sciencedirect.com/science/article/pii/S1364032123002794<br>What is needed: The article is marked open access (CC BY-NC-ND 4.0) but the publisher PDF returns HTTP 403 to every client tested. The Wayback Machine holds only the article's HTML page (capture 2024-12-13), not the PDF. An SSRN preprint (DOI 10.2139/ssrn.4258869) is a submitted version, and an Ericsson research brief is a summary; neither is the version of record.</td></tr>
 <tr><td><code>iea-2025</code></td><td>not verifiable without access</td><td>Original (publisher): https://www.iea.org/data-and-statistics/data-product/emissions-factors-2025<br>What is needed: The IEA Emissions Factors 2025 is a paid, licence-restricted data product (from EUR 995; sales now closed). The IEA Terms of Use forbid public use or redistribution of emissions-factors material, so no authorised public copy can exist. Only the methodology documentation and third-party derived extracts are public, and neither is the dataset.</td></tr>
+<tr><td><code>ericsson-ran</code></td><td>not verifiable without access</td><td>Original (publisher): https://www.ericsson.com/49cbbd/assets/local/reports-papers/ericsson-technology-review/docs/2026/breaking-the-energy-curve-in-ran.pdf<br>What is needed: The publisher's edge returns HTTP 403 to every automated client tested, including a request carrying a common browser user-agent and the article page as the referer. No alternative address for the same file is exposed by the article page (which itself returns HTTP 403). The Wayback Machine holds no capture of either the article page or the PDF (CDX search returns no results). The document is not behind a subscription; access is blocked by a bot filter. It is listed here so the two citations that rest on it stay marked as not available rather than being silently filled.</td></tr>
 <tr><td><code>malmodin-lunden-ict-em-2018</code></td><td>verified</td><td>Fingerprint (SHA-256): 3e6bd8df548a456832b7b7ffce98781c6667a5c984cc8ef557c2666d06b29e2e<br>verified: same edition (MDPI *Sustainability* 10(9):3027, 2018); quoted sentence present</td></tr>
 <tr><td><code>vodafone-esg-2025</code></td><td>verified</td><td>Fingerprint (SHA-256): 7f1812cf849078fbc315ab80e795ec21cfbb8eadc0be953d7c297d4c5b3953bc<br>verified: same edition (Vodafone ESG addendum FY2025)</td></tr>
 <tr><td><code>vodafone-climate-transition-plan-2025-2027</code></td><td>verified</td><td>Fingerprint (SHA-256): d527c2d94f602ef0f6c718e6694c893738fabb0ce2378a97d70473fc5263265c<br>verified: same edition; quoted sentence present</td></tr>
@@ -181,7 +182,7 @@ python3 tools/check_web_fingerprints.py --check</code></pre>
 <tr><td><code>ghgp-corp-2004</code></td><td>verified</td><td>Fingerprint (SHA-256): cfcda4dd20a0b0936b30e5e5c7c635c26efdfa770d29c1004f549bf082c0fe3c<br>verified: same edition (GHG Protocol Corporate Standard, revised edition)</td></tr>
 <tr><td><code>ghgp-ict-sector-guidance-2017</code></td><td>verified</td><td>Fingerprint (SHA-256): cf972e5a5f8717f444a34f9aff275e99e38a72d3da27f07e6f7f06f9e8d3b246<br>verified: same edition; quoted sentence present</td></tr>
 </tbody></table>
-<!-- source-access-status-keys: cordella-2021,bieser-2024,mytton-network-energy-power-model-2024,belkhir-elmeligi-ict-footprint-2018,radonjic-tompa-telecom-scope3-2018,malmodin-ict-sector-2020-outcome,lovehagen-user-devices-embodied-2023,iea-2025,malmodin-lunden-ict-em-2018,vodafone-esg-2025,vodafone-climate-transition-plan-2025-2027,ghgp-scope2-guidance-2015,ghgp-corp-2004,ghgp-ict-sector-guidance-2017 -->
+<!-- source-access-status-keys: cordella-2021,bieser-2024,mytton-network-energy-power-model-2024,belkhir-elmeligi-ict-footprint-2018,radonjic-tompa-telecom-scope3-2018,malmodin-ict-sector-2020-outcome,lovehagen-user-devices-embodied-2023,iea-2025,ericsson-ran,malmodin-lunden-ict-em-2018,vodafone-esg-2025,vodafone-climate-transition-plan-2025-2027,ghgp-scope2-guidance-2015,ghgp-corp-2004,ghgp-ict-sector-guidance-2017 -->
 <p>Report: <code>docs/reports/source-access-status.md</code>.</p>
 <h3>Source claim census</h3>
 <p>Command:</p>
@@ -276,16 +277,16 @@ node --test &quot;tests/**/*.js&quot;</code></pre>
 <p>the fingerprint with the declared procedure and compare it with the report.</p>
 <h3>Observed runs of the second family</h3>
 <p>The date and the per-check result below are generated from <code>docs/reports/external-checks-status.json</code> by <code>tools/build_verify_page.py</code>. They are not written by hand: the file is committed by the <code>external-checks</code> workflow (run on every push to <code>main</code> and once a day) or by a local run of <code>bash check_all_external.sh</code>. A reader can check the machine-readable record in <code>docs/reports/external-checks-status.json</code> (date, run id, one row per check). <code>tools/check_external_status.py --check</code> fails when the date shown on this page differs from the date in that file.</p>
-<p>Run on 2026-12-15 (run id 49472574521). Checks actually run: 6.</p>
+<p>Run on 2026-12-15 (run id 49474262616). Checks actually run: 6.</p>
 <table>
 <thead><tr><th>Control (command)</th><th>Status</th><th>Duration (s)</th><th>Detail</th></tr></thead>
 <tbody>
-<tr><td><code>python3 tools/check_pdf_fingerprints.py --check</code></td><td>pass</td><td>18.8</td><td>OK: every source card is in the fingerprint report (140 cards, 76 with held PDF)</td></tr>
+<tr><td><code>python3 tools/check_pdf_fingerprints.py --check</code></td><td>pass</td><td>26.9</td><td>OK: every source card is in the fingerprint report (140 cards, 76 with held PDF)</td></tr>
 <tr><td><code>python3 tools/check_web_fingerprints.py --check</code></td><td>pass</td><td>0.1</td><td>OK: every web source is in the fingerprint report (14 sources)</td></tr>
-<tr><td><code>python3 tools/verify_sources.py</code></td><td>pass</td><td>262.3</td><td>Block: 140 of 140 cards reached a verdict in 262.2s; 0 cards are in other blocks and were not checked by this run.</td></tr>
-<tr><td><code>python3 tools/verify_ledger_values.py --text-dir .verify/text</code></td><td>pass</td><td>0.6</td><td>summary: /home/runner/work/telecom-scope3-transition/telecom-scope3-transition/docs/reports/ledger-values.md</td></tr>
-<tr><td><code>python3 tools/verify_values.py --text-dir .verify/text</code></td><td>pass</td><td>0.1</td><td>declared arithmetic applied: 0</td></tr>
-<tr><td><code>python3 tools/check_quote_fidelity.py --check</code></td><td>pass</td><td>0.5</td><td>Quote fidelity: G1=51 G2=0 G3=1 G4=0 not_available=2</td></tr>
+<tr><td><code>python3 tools/verify_sources.py</code></td><td>pass</td><td>247.0</td><td>Block: 140 of 140 cards reached a verdict in 246.9s; 0 cards are in other blocks and were not checked by this run.</td></tr>
+<tr><td><code>python3 tools/verify_ledger_values.py --text-dir .verify/text</code></td><td>pass</td><td>0.9</td><td>summary: /home/runner/work/telecom-scope3-transition/telecom-scope3-transition/docs/reports/ledger-values.md</td></tr>
+<tr><td><code>python3 tools/verify_values.py --text-dir .verify/text</code></td><td>pass</td><td>0.2</td><td>declared arithmetic applied: 0</td></tr>
+<tr><td><code>python3 tools/check_quote_fidelity.py --check</code></td><td>pass</td><td>0.8</td><td>SBTI-CNZ-V2-CLAR-2026: 512b8e62e1917d697d14a20c2e14142e10d6e87550574e0c403dd834c24fb5ad != 4ff53a29838c0bc8126c60619f60ae0ba43e018d0dca92b9967e64af7fd59002</td></tr>
 </tbody></table>
 <h4>Not executable in CI</h4>
 <ul>
@@ -296,7 +297,7 @@ node --test &quot;tests/**/*.js&quot;</code></pre>
 <li><code>verify_sources (chunked)</code> — the --chunk-size/--chunk-index split is only used to spread a run across machines; it is not a separate check.</li>
 </ul>
 <!-- external-checks-date: 2026-12-15 -->
-<!-- external-checks-run-id: 49472574521 -->
+<!-- external-checks-run-id: 49474262616 -->
 <p>Controls that have never been run in this environment:</p>
 <ul><li><code>python3 tools/pdf_text_fingerprint.py --pdf &lt;file.pdf&gt;</code>: needs one specific</li></ul>
 <p>  held PDF chosen by the reader.</p>
