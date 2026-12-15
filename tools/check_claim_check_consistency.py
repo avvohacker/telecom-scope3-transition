@@ -69,19 +69,9 @@ def check_one():
                 rid = int(m.group(1))
                 proposal_ids.add(rid)
                 proposal_lines[rid] = idx
-    # claim-replacements ids
-    cr_ids = set()
-    cr_lines = {}
-    with open(CLAIM_REPLACEMENTS, encoding="utf-8") as handle:
-        for idx, line in enumerate(handle, 1):
-            m = re.match(r"^\|\s*(\d+)\s*\|", line.strip())
-            if m:
-                rid = int(m.group(1))
-                cr_ids.add(rid)
-                cr_lines[rid] = idx
-
-    # union of proposal sources (a row is "proposed" if in either)
-    proposed = proposal_ids | cr_ids
+    # (claim-replacements.md is the detailed record; the sign-off sheet is
+    # proposal-sheet.md, which is what check 1 compares against the queue.)
+    proposed = proposal_ids
 
     # every bad row must be proposed
     for order in sorted(bad_orders):
@@ -93,14 +83,11 @@ def check_one():
     # every proposal must point to a bad row
     for rid in sorted(proposed):
         if rid not in queue:
-            problems.append(issue("proposal-sheet.md" if rid in proposal_ids else "claim-replacements.md",
-                                  proposal_lines.get(rid, cr_lines.get(rid, 1)),
+            problems.append(issue("proposal-sheet.md", proposal_lines.get(rid, 1),
                                   "proposal %d points to a queue row that does not exist" % rid))
             continue
         if queue[rid]["verdict"] not in bad_verdicts:
-            doc = "proposal-sheet.md" if rid in proposal_ids else "claim-replacements.md"
-            ln = proposal_lines.get(rid, cr_lines.get(rid, 1))
-            problems.append(issue(doc, ln,
+            problems.append(issue("proposal-sheet.md", proposal_lines.get(rid, 1),
                                   "proposal %d points to queue row with verdict %s, not overstated/unsupported"
                                   % (rid, queue[rid]["verdict"])))
 
