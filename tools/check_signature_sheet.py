@@ -9,6 +9,11 @@ Reads docs/reports/signature-sheet.md and checks:
 3. The text of a shared sentence is identical in both places.
 4. Every SHA-256 in the sheet equals the hash of the printed sentence,
    normalised by stripping and collapsing whitespace.
+5. Every sentence in the sheet is found verbatim in the corpus. A sentence
+   that is not found is reported with its ID and the file where it should
+   be. A sentence that is legitimately pending (a pending proposal already
+   accounts for its substitution in the corpus) is counted separately and
+   is not an error.
 
 Row order and pagination do not affect the result: rows are matched by ID.
 
@@ -34,6 +39,7 @@ from build_claim_check_queue import split_sentences
 SHEET = os.path.join(ROOT, "docs", "reports", "signature-sheet.md")
 PROPOSAL_SHEET = os.path.join(ROOT, "docs", "reports", "proposal-sheet.md")
 REVIEW_PAGE = os.path.join(ROOT, "docs", "reports", "claim-replacements-review.md")
+CLAIM_REPLACEMENTS = os.path.join(ROOT, "docs", "reports", "claim-replacements.md")
 PROPOSAL_ROW_RE = re.compile(
     r"^\|\s*(\d+)\s*\|\s*([^|]+?)\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|\s*([0-9a-f]{64})\s*\|\s*([0-9a-f]{64})\s*\|\s*(.+?)\s*\|$"
 )
@@ -45,7 +51,7 @@ def normalise(text):
 
 
 def derived_entries():
-    """Return list of (id_placeholder, group, text) for value/OCR citations."""
+    """Return list of (chapter, line, key, text) for value/OCR citations."""
     ctx = bec.build_context()
     rows = bec.citation_rows(context=ctx)
     val_rows = [r for r in rows if r["kind"] == "value"]
@@ -79,8 +85,54 @@ def parse_sheet(path):
     return rows
 
 
-def find_issues(sheet_rows, derived):
+def corpus_lines():
+    """Return [(file, line, normalised line)] for every corpus Markdown file."""
+    result = []
+    corpus_dir = os.path.join(ROOT, "corpus")
+    for dp, _dirs, files in os.walk(corpus_dir):
+        for name in files:
+            if not name.endswith(".md"):
+                continue
+            path = os.path.join(dp, name)
+            relative = os.path.relpath(path, ROOT).replace(os.sep, "/")
+            with open(path, encoding="utf-8") as handle:
+                for index, line in enumerate(handle, 1):
+                    result.append((relative, index, normalise(line)))
+    return result
+
+
+def pending_locations():
+    """Return set of (file, line) for proposals still awaiting a decision.
+
+    A proposal that is still awaiting approval or still to be decided accounts
+    for a substitution the corpus may already have absorbed: in that case the
+    old sentence is legitimately pending and is not an error.
+    """
+    locs = set()
+    try:
+        with open(CLAIM_REPLACEMENTS, encoding="utf-8") as handle:
+            text = handle.read()
+    except OSError:
+        return locs
+    pat = re.compile(r"\*\*State:\*\* `([^`]+)`")
+    for match in pat.finditer(text):
+        if match.group(1) not in ("awaiting approval", "to decide"):
+            continue
+        start = max(0, match.start() - 2500)
+        chunk = text[start:match.start()]
+        locm = re.search(r"`corpus/([^`]+):(\d+)`", chunk)
+        if locm:
+            locs.add(("corpus/" + locm.group(1), int(locm.group(2))))
+    return locs
+
+
+def find_issues(sheet_rows, derived, corpus=None, pending=None):
     issues = []
+    if corpus is None:
+        corpus = corpus_lines()
+    if pending is None:
+        pending = pending_locations()
+
     # duplicate ids
     ids = [r["id"] for r in sheet_rows]
     if len(ids) != len(set(ids)):
@@ -111,8 +163,31 @@ def find_issues(sheet_rows, derived):
         if row["group"] != d[2]:
             issues.append("group mismatch for ID %d: sheet=%s derived=%s"
                           % (rid, row["group"], d[2]))
-    return issues
 
+    # corpus presence: every sheet sentence must be found verbatim in the corpus
+    pending_count = 0
+    verified_count = 0
+    for row in sheet_rows:
+        text_norm = normalise(row["text"])
+        found = [entry for entry in corpus if text_norm in entry[2]]
+        if found:
+            verified_count += 1
+            continue
+        # not found in the corpus
+        d = derived_by_id.get(row["id"])
+        expected_file = d[0] if d else "?"
+        expected_line = d[1] if d else None
+        loc = (expected_file, expected_line) if expected_line is not None else None
+        if loc is not None and loc in pending:
+            pending_count += 1
+            continue
+        issues.append("sentence not found in corpus for ID %d (expected %s)"
+                      % (row["id"], expected_file))
+
+    # store counts on the issues list carrier via attributes? Return separately.
+    find_issues._verified = verified_count
+    find_issues._pending = pending_count
+    return issues
 
 
 def parse_proposal_sheet(path):
@@ -193,6 +268,7 @@ def check_proposals():
                 issues.append("cannot read corpus location for row %d" % r["id"])
     return issues, len(rows)
 
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
@@ -202,12 +278,17 @@ def main(argv=None):
     sheet_rows = parse_sheet(SHEET)
 
     issues = find_issues(sheet_rows, derived)
+    verified = getattr(find_issues, "_verified", 0)
+    pending = getattr(find_issues, "_pending", 0)
+
     if issues:
         print("Signature sheet issues: %d" % len(issues))
         for issue in issues:
             print("  %s" % issue)
         return 1
     print("OK: signature sheet matches the value/OCR sentences (%d)" % len(sheet_rows))
+    print("OK: signature sheet verified against corpus (%d), pending (%d)"
+          % (verified, pending))
 
     p_issues, p_count = check_proposals()
     if p_issues:
