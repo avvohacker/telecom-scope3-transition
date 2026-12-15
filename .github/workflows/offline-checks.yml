@@ -33,4 +33,16 @@ jobs:
           node-version: 24
 
       - name: Run the offline check family
-        run: bash check_all.sh
+        run: |
+          set +e
+          bash check_all.sh 2>&1 | tee /tmp/offline.log
+          echo "${PIPESTATUS[0]}" > /tmp/offline.exit
+          exit "$(cat /tmp/offline.exit)"
+
+      - name: Upload offline check log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: offline-check-log
+          path: /tmp/offline.log
+          if-no-files-found: ignore
