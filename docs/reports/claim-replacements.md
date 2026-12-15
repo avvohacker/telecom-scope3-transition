@@ -6,80 +6,80 @@ This file holds the sixty-two chapter sentences that the claim checks
 selected for an owner decision: the `unsupported` and `overstated` rows, plus
 two `supported` rows whose sentence also cites a file that is not held. The
 owner approved the first three; they were applied in commit
-`386e22a0cfd1075756eee737d7877052c7e734fc`. The other sixty-one are proposals and
-await approval. Each section gives the sentence as it stands, the proposed
-sentence (or the applied sentence for the first three), the page that decides
-it, and the evidence. The state of every section is `applied` or `awaiting
-approval`.
+`386e22a0cfd1075756eee737d7877052c7e734fc`. Each section gives the sentence as
+it stands, the proposed sentence (or the applied sentence where one was
+applied), the page that decides it, and the evidence. The states counted from
+the section bodies are 43 `awaiting approval`, 16 `applied`, 3 `to decide` and
+2 `discarded`.
 
 | # | Chapter and line | Verdict | State |
 |---:|---|---|---|
 | 2 | `corpus/20-calculation-recipes.md:141` | `unsupported` at p. 101 | `applied` |
-| 7 | `corpus/00-telecom-value-chain.md:66` | `unsupported` at p. 33 | `applied` |
-| 8 | `corpus/00-telecom-value-chain.md:80` | `unsupported` at p. 3 | `applied` |
-| 13 | `corpus/01-scopes-boundaries-consolidation.md:41` | `overstated` at ch. 11 | `awaiting approval` |
-| 15 | `corpus/01-scopes-boundaries-consolidation.md:65` | `unsupported` at p. 15 | `awaiting approval` |
-| 22 | `corpus/02-scope3-categories.md:76` | `unsupported` at §5.4 | `awaiting approval` |
-| 24 | `corpus/02-scope3-categories.md:78` | `unsupported` at ch. 6 | `awaiting approval` |
-| 25 | `corpus/02-scope3-categories.md:80` | `unsupported` at p. 41 | `awaiting approval` |
-| 28 | `corpus/03-data-quality-uncertainty.md:31` | `overstated` at §7.3 | `awaiting approval` |
-| 30 | `corpus/04-emission-factors.md:56` | `overstated` at the WTT worksheets | `awaiting approval` |
-| 31 | `corpus/04-emission-factors.md:100` | `overstated` at §7.4 | `awaiting approval` |
-| 41 | `corpus/07-cat3-fuel-energy-related.md:26` | `overstated` at Table 5.5 | `awaiting approval` |
-| 44 | `corpus/07-cat3-fuel-energy-related.md:79` | `unsupported` at §7.5 | `awaiting approval` |
-| 49 | `corpus/09-downstream-non-use.md:112` | `overstated` at p. 15 | `awaiting approval` |
-| 58 | `corpus/10-cat11-use-of-sold-products.md:37` | `overstated` at ch. 2 | `awaiting approval` |
-| 65 | `corpus/12-network-energy-efficiency.md:23` | `overstated` at p. 3 | `awaiting approval` |
-| 70 | `corpus/13-renewables-self-generation.md:56` | `overstated` at criterion 8 | `awaiting approval` |
-| 71 | `corpus/13-renewables-self-generation.md:66` | `unsupported` at §7.4 | `awaiting approval` |
-| 72 | `corpus/13-renewables-self-generation.md:80` | `overstated` at p. 3 | `awaiting approval` |
-| 75 | `corpus/14-circular-economy.md:66` | `overstated` at p. 26 | `awaiting approval` |
-| 79 | `corpus/15-supplier-engagement.md:101` | `overstated` at C17-C20 | `awaiting approval` |
-| 81 | `corpus/16-target-setting-sbti.md:50` | `overstated` at p. 3 | `awaiting approval` |
-| 84 | `corpus/17-transition-plan-frameworks.md:32` | `unsupported` at p. 21 | `awaiting approval` |
-| 85 | `corpus/17-transition-plan-frameworks.md:54` | `overstated` at p. 11 | `awaiting approval` |
-| 86 | `corpus/17-transition-plan-frameworks.md:56` | `overstated` at p. 11 | `awaiting approval` |
-| 89 | `corpus/19-measurement-workflow.md:100` | `overstated` at §8 | `awaiting approval` |
-| 98 | `corpus/20-calculation-recipes.md:141` | `overstated` at p. 31 | `awaiting approval` |
-| 99 | `corpus/20-calculation-recipes.md:145` | `overstated` at p. 97 | `awaiting approval` |
-| 100 | `corpus/20-calculation-recipes.md:176` | `overstated` at p. 41 | `awaiting approval` |
-| 101 | `corpus/21-enablement-avoided-emissions.md:33` | `supported` at pp. 19-20 | `awaiting approval` |
-| 103 | `corpus/22-csrd-esrs-2026.md:23` | `supported` at p. 68/72 | `awaiting approval` |
-| 105 | `corpus/22-csrd-esrs-2026.md:36` | `overstated` at Art. 5(1) | `awaiting approval` |
-| 106 | `corpus/22-csrd-esrs-2026.md:36` | `overstated` at Art. 5(2) | `awaiting approval` |
-| 122 | `corpus/22-csrd-esrs-2026.md:81` | `overstated` at AR 24(e)-(f) | `awaiting approval` |
-| 123 | `corpus/22-csrd-esrs-2026.md:81` | `overstated` at AR 24(b)-(d) | `awaiting approval` |
-| 126 | `corpus/22-csrd-esrs-2026.md:89` | `overstated` at AR 24(c) | `awaiting approval` |
-| 127 | `corpus/22-csrd-esrs-2026.md:91` | `overstated` at AR 24(e)-(f) | `awaiting approval` |
-| 128 | `corpus/22-csrd-esrs-2026.md:93` | `overstated` at para. 123 | `awaiting approval` |
-| 136 | `corpus/22-csrd-esrs-2026.md:120` | `overstated` at AR 19 | `awaiting approval` |
-| 137 | `corpus/22-csrd-esrs-2026.md:121` | `overstated` at AR 23 | `awaiting approval` |
-| 155 | `corpus/23-esrs-e1-1-transition-plan.md:96` | `overstated` at para. 12(a) | `awaiting approval` |
-| 160 | `corpus/24-data-centres-ai-demand.md:27` | `unsupported` at Category 11 | `awaiting approval` |
-| 163 | `corpus/24-data-centres-ai-demand.md:47` | `overstated` at Annex II/III | `awaiting approval` |
-| 164 | `corpus/24-data-centres-ai-demand.md:49` | `overstated` at §7.4/§7.5 | `awaiting approval` |
-| 165 | `corpus/24-data-centres-ai-demand.md:51` | `unsupported` at Category 3 | `awaiting approval` |
-| 166 | `corpus/24-data-centres-ai-demand.md:55` | `unsupported` at Box 5.4 | `awaiting approval` |
-| 167 | `corpus/24-data-centres-ai-demand.md:57` | `overstated` at Category 1 | `awaiting approval` |
-| 170 | `corpus/24-data-centres-ai-demand.md:65` | `unsupported` at §7.3 | `awaiting approval` |
-| 171 | `corpus/24-data-centres-ai-demand.md:67` | `unsupported` at §2.3 | `awaiting approval` |
-| 173 | `corpus/24-data-centres-ai-demand.md:73` | `unsupported` at Annex II/§7.3 | `awaiting approval` |
-| 175 | `corpus/24-data-centres-ai-demand.md:77` | `unsupported` at §7.3 | `awaiting approval` |
-| 177 | `corpus/24-data-centres-ai-demand.md:83` | `overstated` at AR 24(g) | `awaiting approval` |
-| 180 | `corpus/24-data-centres-ai-demand.md:85` | `unsupported` at ch. 11/Annex IV | `awaiting approval` |
-| 181 | `corpus/24-data-centres-ai-demand.md:89` | `unsupported` at Annex III | `awaiting approval` |
-| 182 | `corpus/24-data-centres-ai-demand.md:91` | `unsupported` at §5.5 Category 2 | `awaiting approval` |
-| 183 | `corpus/24-data-centres-ai-demand.md:93` | `overstated` at §7.5/Category 1 | `awaiting approval` |
-| 184 | `corpus/24-data-centres-ai-demand.md:95` | `overstated` at §7.5/Ch. 2 | `awaiting approval` |
-| 185 | `corpus/24-data-centres-ai-demand.md:99` | `unsupported` at §5.5 Category 2/3 | `awaiting approval` |
-| 198 | `corpus/reference/company-data-cards.md:150` | `overstated` at p. 113 | `awaiting approval` |
-| 200 | `corpus/reference/company-data-cards.md:162` | `overstated` at pp. 382-392 | `awaiting approval` |
-| 217 | `corpus/reference/company-data-cards.md:202` | `overstated` at p. 193 | `awaiting approval` |
-| 243 | `corpus/reference/company-data-cards.md:290` | `overstated` at p. 3 | `awaiting approval` |
-| 259 | `corpus/reference/glossary.md:59` | `overstated` at ch. 1 | `awaiting approval` |
-| 262 | `corpus/reference/glossary.md:67` | `overstated` at §5.4 | `awaiting approval` |
+| 8 | `corpus/00-telecom-value-chain.md:66` | `unsupported` at p. 33 | `applied` |
+| 11 | `corpus/00-telecom-value-chain.md:80` | `unsupported` at p. 3 | `applied` |
+| 15 | `corpus/01-scopes-boundaries-consolidation.md:41` | `overstated` at ch. 11 | `applied` |
+| 17 | `corpus/01-scopes-boundaries-consolidation.md:65` | `unsupported` at p. 15 | `awaiting approval` |
+| 24 | `corpus/02-scope3-categories.md:76` | `unsupported` at §5.4 | `awaiting approval` |
+| 26 | `corpus/02-scope3-categories.md:78` | `unsupported` at ch. 6 | `applied` |
+| 27 | `corpus/02-scope3-categories.md:80` | `unsupported` at p. 41 | `awaiting approval` |
+| 30 | `corpus/03-data-quality-uncertainty.md:31` | `overstated` at §7.3 | `awaiting approval` |
+| 32 | `corpus/04-emission-factors.md:56` | `overstated` at the WTT worksheets | `awaiting approval` |
+| 33 | `corpus/04-emission-factors.md:100` | `overstated` at §7.4 | `applied` |
+| 43 | `corpus/07-cat3-fuel-energy-related.md:26` | `overstated` at Table 5.5 | `awaiting approval` |
+| 46 | `corpus/07-cat3-fuel-energy-related.md:79` | `unsupported` at §7.5 | `awaiting approval` |
+| 51 | `corpus/09-downstream-non-use.md:112` | `overstated` at p. 15 | `to decide` |
+| 60 | `corpus/10-cat11-use-of-sold-products.md:37` | `overstated` at ch. 2 | `awaiting approval` |
+| 67 | `corpus/12-network-energy-efficiency.md:23` | `overstated` at p. 3 | `awaiting approval` |
+| 72 | `corpus/13-renewables-self-generation.md:56` | `overstated` at criterion 8 | `awaiting approval` |
+| 73 | `corpus/13-renewables-self-generation.md:66` | `unsupported` at §7.4 | `applied` |
+| 74 | `corpus/13-renewables-self-generation.md:80` | `overstated` at p. 3 | `awaiting approval` |
+| 77 | `corpus/14-circular-economy.md:66` | `overstated` at p. 26 | `applied` |
+| 81 | `corpus/15-supplier-engagement.md:101` | `overstated` at C17-C20 | `awaiting approval` |
+| 83 | `corpus/16-target-setting-sbti.md:50` | `overstated` at p. 3 | `awaiting approval` |
+| 86 | `corpus/17-transition-plan-frameworks.md:32` | `unsupported` at p. 21 | `applied` |
+| 87 | `corpus/17-transition-plan-frameworks.md:54` | `overstated` at p. 11 | `awaiting approval` |
+| 88 | `corpus/17-transition-plan-frameworks.md:56` | `overstated` at p. 11 | `applied` |
+| 91 | `corpus/19-measurement-workflow.md:100` | `overstated` at §8 | `awaiting approval` |
+| 100 | `corpus/20-calculation-recipes.md:141` | `overstated` at p. 31 | `applied` |
+| 101 | `corpus/20-calculation-recipes.md:145` | `overstated` at p. 97 | `awaiting approval` |
+| 102 | `corpus/20-calculation-recipes.md:176` | `overstated` at p. 41 | `awaiting approval` |
+| 103 | `corpus/21-enablement-avoided-emissions.md:33` | `supported` at pp. 19-20 | `discarded` |
+| 105 | `corpus/22-csrd-esrs-2026.md:23` | `supported` at p. 68/72 | `discarded` |
+| 107 | `corpus/22-csrd-esrs-2026.md:36` | `overstated` at Art. 5(1) | `awaiting approval` |
+| 108 | `corpus/22-csrd-esrs-2026.md:36` | `overstated` at Art. 5(2) | `awaiting approval` |
+| 124 | `corpus/22-csrd-esrs-2026.md:81` | `overstated` at AR 24(e)-(f) | `awaiting approval` |
+| 125 | `corpus/22-csrd-esrs-2026.md:81` | `overstated` at AR 24(b)-(d) | `applied` |
+| 128 | `corpus/22-csrd-esrs-2026.md:89` | `overstated` at AR 24(c) | `awaiting approval` |
+| 129 | `corpus/22-csrd-esrs-2026.md:91` | `overstated` at AR 24(e)-(f) | `awaiting approval` |
+| 130 | `corpus/22-csrd-esrs-2026.md:93` | `overstated` at para. 123 | `awaiting approval` |
+| 138 | `corpus/22-csrd-esrs-2026.md:120` | `overstated` at AR 19 | `awaiting approval` |
+| 139 | `corpus/22-csrd-esrs-2026.md:121` | `overstated` at AR 23 | `awaiting approval` |
+| 157 | `corpus/23-esrs-e1-1-transition-plan.md:96` | `overstated` at para. 12(a) | `awaiting approval` |
+| 162 | `corpus/24-data-centres-ai-demand.md:27` | `unsupported` at Category 11 | `applied` |
+| 165 | `corpus/24-data-centres-ai-demand.md:47` | `overstated` at Annex II/III | `awaiting approval` |
+| 166 | `corpus/24-data-centres-ai-demand.md:49` | `overstated` at §7.4/§7.5 | `awaiting approval` |
+| 167 | `corpus/24-data-centres-ai-demand.md:51` | `unsupported` at Category 3 | `awaiting approval` |
+| 168 | `corpus/24-data-centres-ai-demand.md:55` | `unsupported` at Box 5.4 | `applied` |
+| 169 | `corpus/24-data-centres-ai-demand.md:57` | `overstated` at Category 1 | `awaiting approval` |
+| 172 | `corpus/24-data-centres-ai-demand.md:65` | `unsupported` at §7.3 | `awaiting approval` |
+| 173 | `corpus/24-data-centres-ai-demand.md:67` | `unsupported` at §2.3 | `awaiting approval` |
+| 175 | `corpus/24-data-centres-ai-demand.md:73` | `unsupported` at Annex II/§7.3 | `awaiting approval` |
+| 177 | `corpus/24-data-centres-ai-demand.md:77` | `unsupported` at §7.3 | `awaiting approval` |
+| 179 | `corpus/24-data-centres-ai-demand.md:83` | `overstated` at AR 24(g) | `to decide` |
+| 182 | `corpus/24-data-centres-ai-demand.md:85` | `unsupported` at ch. 11/Annex IV | `awaiting approval` |
+| 183 | `corpus/24-data-centres-ai-demand.md:89` | `unsupported` at Annex III | `to decide` |
+| 184 | `corpus/24-data-centres-ai-demand.md:91` | `unsupported` at §5.5 Category 2 | `awaiting approval` |
+| 185 | `corpus/24-data-centres-ai-demand.md:93` | `overstated` at §7.5/Category 1 | `awaiting approval` |
+| 186 | `corpus/24-data-centres-ai-demand.md:95` | `overstated` at §7.5/Ch. 2 | `awaiting approval` |
+| 187 | `corpus/24-data-centres-ai-demand.md:99` | `unsupported` at §5.5 Category 2/3 | `awaiting approval` |
+| 200 | `corpus/reference/company-data-cards.md:150` | `overstated` at p. 113 | `applied` |
+| 202 | `corpus/reference/company-data-cards.md:162` | `overstated` at pp. 382-392 | `applied` |
+| 219 | `corpus/reference/company-data-cards.md:202` | `overstated` at p. 193 | `awaiting approval` |
+| 245 | `corpus/reference/company-data-cards.md:290` | `overstated` at p. 3 | `awaiting approval` |
+| 261 | `corpus/reference/glossary.md:59` | `overstated` at ch. 1 | `awaiting approval` |
+| 264 | `corpus/reference/glossary.md:67` | `overstated` at §5.4 | `awaiting approval` |
 
-## 171. Shared megawatt-hour: correct the citation
+## 173. Shared megawatt-hour: correct the citation
 
 **Chapter and line:** `corpus/24-data-centres-ai-demand.md:67`
 
@@ -107,7 +107,7 @@ Without that rule, the same megawatt-hour can appear in both parties' inventorie
 
 **State:** `awaiting approval`
 
-## 173. Cloud allocation: remove the unsupported citations
+## 175. Cloud allocation: remove the unsupported citations
 
 **Chapter and line:** `corpus/24-data-centres-ai-demand.md:73`
 
@@ -134,7 +134,7 @@ For cloud services, add the provider's allocation method and the share of the se
 
 **State:** `awaiting approval`
 
-## 175. AI metric assumptions: remove the unsupported citation
+## 177. AI metric assumptions: remove the unsupported citation
 
 **Chapter and line:** `corpus/24-data-centres-ai-demand.md:77`
 
@@ -160,7 +160,7 @@ A company can report such a metric internally, but should state those assumption
 
 **State:** `awaiting approval`
 
-## 177. Cloud and data-centre services: restrict to the ESRS clause
+## 179. Cloud and data-centre services: restrict to the ESRS clause
 
 **Chapter and line:** `corpus/24-data-centres-ai-demand.md:83`
 
@@ -186,7 +186,7 @@ Cloud computing and data-centre services are a sub-category of Scope 3 Category 
 
 **State:** `to decide`
 
-## 180. AI disclosure: remove the unsupported citations
+## 182. AI disclosure: remove the unsupported citations
 
 **Chapter and line:** `corpus/24-data-centres-ai-demand.md:85`
 
@@ -215,7 +215,7 @@ For AI, it also states the hardware mix, the assumed lifetime and whether traini
 
 **Commit that applied the first three:** `386e22a0cfd1075756eee737d7877052c7e734fc`.
 
-## 181. PUE limits: drop the unsupported EU-DC citation
+## 183. PUE limits: drop the unsupported EU-DC citation
 
 **Chapter and line:** `corpus/24-data-centres-ai-demand.md:89`
 
@@ -241,7 +241,7 @@ PUE captures some of this, but not the carbon intensity of the grid or the embod
 
 **State:** `to decide`
 
-## 182. Hardware lifetime: drop the unsupported citation
+## 184. Hardware lifetime: drop the unsupported citation
 
 **Chapter and line:** `corpus/24-data-centres-ai-demand.md:91`
 
@@ -268,7 +268,7 @@ Hardware lifetime extension, refurbishment and reuse reduce annual embodied emis
 
 **State:** `awaiting approval`
 
-## 183. Procurement: keep the supported clause, drop the unsourced levers
+## 185. Procurement: keep the supported clause, drop the unsourced levers
 
 **Chapter and line:** `corpus/24-data-centres-ai-demand.md:93`
 
@@ -295,7 +295,7 @@ Procurement matters for both operational and embodied emissions: renewable elect
 
 **State:** `awaiting approval`
 
-## 184. Common pitfalls: keep the supported ones, drop the rest
+## 186. Common pitfalls: keep the supported ones, drop the rest
 
 **Chapter and line:** `corpus/24-data-centres-ai-demand.md:95`
 
@@ -322,7 +322,7 @@ The common pitfalls are claiming renewable electricity without the contractual c
 
 **State:** `awaiting approval`
 
-## 185. Reporting separation: drop the unsupported citations
+## 187. Reporting separation: drop the unsupported citations
 
 **Chapter and line:** `corpus/24-data-centres-ai-demand.md:99`
 
@@ -381,7 +381,7 @@ The energy total is on p. 100 and the site count is on p. 67. The quotient is
 
 **State:** `applied`
 
-## 7. GSMA six categories and disclosure: split the citation
+## 8. GSMA six categories and disclosure: split the citation
 
 **Chapter and line:** `corpus/00-telecom-value-chain.md:66`
 
@@ -413,7 +413,7 @@ citation cannot cover both.
 
 **State:** `applied`
 
-## 8. GSMA coverage and the single-operator recommendation
+## 11. GSMA coverage and the single-operator recommendation
 
 **Chapter and line:** `corpus/00-telecom-value-chain.md:80`
 
@@ -445,7 +445,7 @@ states the aggregate explicitly and leaves the recommendation uncited.
 
 **State:** `applied`
 
-## 13. Consolidation approach: attribute the requirement to the Corporate Standard
+## 15. Consolidation approach: attribute the requirement to the Corporate Standard
 
 **Chapter and line:** `corpus/01-scopes-boundaries-consolidation.md:41`
 
@@ -479,7 +479,7 @@ citation to the page that prints it.
 
 **State:** `applied`
 
-## 15. Contract clause: state the split, not who measures and reports
+## 17. Contract clause: state the split, not who measures and reports
 
 **Chapter and line:** `corpus/01-scopes-boundaries-consolidation.md:65`
 
@@ -511,7 +511,7 @@ proposal narrows the clause to the split and drops the unheld citation.
 
 **State:** `awaiting approval`
 
-## 22. Supplier inventory: cite the scope definition
+## 24. Supplier inventory: cite the scope definition
 
 **Chapter and line:** `corpus/02-scope3-categories.md:76`
 
@@ -540,7 +540,7 @@ are its Scope 1 and 2. The proposal changes only the citation.
 
 **State:** `awaiting approval`
 
-## 24. Category 3: cite Appendix B, not the Scope 2 calculation chapter
+## 26. Category 3: cite Appendix B, not the Scope 2 calculation chapter
 
 **Chapter and line:** `corpus/02-scope3-categories.md:78`
 
@@ -571,7 +571,7 @@ only the citation.
 
 **State:** `applied`
 
-## 25. Category 15: cite the category definition, not the attribution method
+## 27. Category 15: cite the category definition, not the attribution method
 
 **Chapter and line:** `corpus/02-scope3-categories.md:80`
 
@@ -602,7 +602,7 @@ fund is one of those investment types. The proposal changes only the citation.
 
 **State:** `awaiting approval`
 
-## 28. Box 7.2: correct the worst grade
+## 30. Box 7.2: correct the worst grade
 
 **Chapter and line:** `corpus/03-data-quality-uncertainty.md:31`
 
@@ -633,7 +633,7 @@ proposal corrects the grades; the citation stays.
 
 **State:** `awaiting approval`
 
-## 30. WTT factors: narrow the category to the scope the sheets print
+## 32. WTT factors: narrow the category to the scope the sheets print
 
 **Chapter and line:** `corpus/04-emission-factors.md:56`
 
@@ -665,7 +665,7 @@ to GHGP-S2 Appendix B, p. 96, which prints the category number.
 
 **State:** `awaiting approval`
 
-## 31. Dual reporting: cite the requirement, not the explanation
+## 33. Dual reporting: cite the requirement, not the explanation
 
 **Chapter and line:** `corpus/04-emission-factors.md:100`
 
@@ -694,7 +694,7 @@ Report both where the market offers instruments. `[GHGP-S2, §1.5.1, p. 8]`
 
 **State:** `applied`
 
-## 41. Resold electricity: limit Category 3 to utility and energy-retailer resale
+## 43. Resold electricity: limit Category 3 to utility and energy-retailer resale
 
 **Chapter and line:** `corpus/07-cat3-fuel-energy-related.md:26`
 
@@ -724,7 +724,7 @@ tenants or customers.
 
 **State:** `awaiting approval`
 
-## 44. Instrument boundary and losses: remove the unsupported citation
+## 46. Instrument boundary and losses: remove the unsupported citation
 
 **Chapter and line:** `corpus/07-cat3-fuel-energy-related.md:79`
 
@@ -757,7 +757,7 @@ recommendation, so the citation is removed.
 
 **State:** `awaiting approval`
 
-## 49. Lessor and lessee: narrow the consequence to the lease
+## 51. Lessor and lessee: narrow the consequence to the lease
 
 **Chapter and line:** `corpus/09-downstream-non-use.md:112`
 
@@ -786,7 +786,7 @@ disappear. The proposal narrows the consequence to what the page states.
 
 **State:** `to decide`
 
-## 58. ICT method and sold equipment: narrow the claim
+## 60. ICT method and sold equipment: narrow the claim
 
 **Chapter and line:** `corpus/10-cat11-use-of-sold-products.md:37`
 
@@ -819,7 +819,7 @@ The GHG Protocol ICT Sector Guidance treats a telecommunications network service
 
 **State:** `awaiting approval`
 
-## 65. Efficiency and renewables: narrow the main-driver claim
+## 67. Efficiency and renewables: narrow the main-driver claim
 
 **Chapter and line:** `corpus/12-network-energy-efficiency.md:23`
 
@@ -851,7 +851,7 @@ Operational emissions fell 13% between 2019 and 2024 even as mobile connections 
 
 **State:** `awaiting approval`
 
-## 70. Residual mix: disclose the missing factor, not a proxy
+## 72. Residual mix: disclose the missing factor, not a proxy
 
 **Chapter and line:** `corpus/13-renewables-self-generation.md:56`
 
@@ -878,7 +878,7 @@ If no residual mix is available, disclose that an adjusted emissions factor is n
 
 **State:** `awaiting approval`
 
-## 71. Solar and battery embodied emissions: cite the Scope 3 Standard
+## 73. Solar and battery embodied emissions: cite the Scope 3 Standard
 
 **Chapter and line:** `corpus/13-renewables-self-generation.md:66`
 
@@ -908,7 +908,7 @@ The embodied emissions of panels, inverters, structures and batteries belong in 
 
 **State:** `applied`
 
-## 72. Location-based reality: cite the definition
+## 74. Location-based reality: cite the definition
 
 **Chapter and line:** `corpus/13-renewables-self-generation.md:80`
 
@@ -937,7 +937,7 @@ The share is rising, but most electricity is still grid electricity, so location
 
 **State:** `awaiting approval`
 
-## 75. ITU lifetime estimate: correct the page to p. 20
+## 77. ITU lifetime estimate: correct the page to p. 20
 
 **Chapter and line:** `corpus/14-circular-economy.md:66`
 
@@ -966,7 +966,7 @@ ITU-T L.1024 estimates that extending the lifetime of desktops, laptops and Wi-F
 
 **State:** `applied`
 
-## 79. SBTi supplier engagement: cite C23 and V1.3.2
+## 81. SBTi supplier engagement: cite C23 and V1.3.2
 
 **Chapter and line:** `corpus/15-supplier-engagement.md:101`
 
@@ -999,7 +999,7 @@ Under V1.3.2, the SBTi accepts supplier engagement targets as a route to cover S
 
 **State:** `awaiting approval`
 
-## 81. Scope 3 trigger: cite the industry share and the 40% rule
+## 83. Scope 3 trigger: cite the industry share and the 40% rule
 
 **Chapter and line:** `corpus/16-target-setting-sbti.md:50`
 
@@ -1028,7 +1028,7 @@ Scope 3 is about three-quarters of the industry's carbon footprint, and the SBTi
 
 **State:** `awaiting approval`
 
-## 84. IFRS takeover of TPT materials: cite the IFRS guidance
+## 86. IFRS takeover of TPT materials: cite the IFRS guidance
 
 **Chapter and line:** `corpus/17-transition-plan-frameworks.md:32`
 
@@ -1057,7 +1057,7 @@ The IFRS Foundation assumed responsibility for the TPT's disclosure-specific mat
 
 **State:** `applied`
 
-## 85. IFRS S2 transition plan: correct the page and cite the TPT appendix
+## 87. IFRS S2 transition plan: correct the page and cite the TPT appendix
 
 **Chapter and line:** `corpus/17-transition-plan-frameworks.md:54`
 
@@ -1086,7 +1086,7 @@ The standard does not mandate that a company have a transition plan; it requires
 
 **State:** `awaiting approval`
 
-## 86. IFRS guidance: correct the page to p. 2
+## 88. IFRS guidance: correct the page to p. 2
 
 **Chapter and line:** `corpus/17-transition-plan-frameworks.md:56`
 
@@ -1115,7 +1115,7 @@ The guidance builds on the TPT disclosure materials and adapts them for global a
 
 **State:** `applied`
 
-## 89. L.1420 aggregation: cite §7.2 and keep the §8.8.5 warning
+## 91. L.1420 aggregation: cite §7.2 and keep the §8.8.5 warning
 
 **Chapter and line:** `corpus/19-measurement-workflow.md:100`
 
@@ -1145,7 +1145,7 @@ L.1420 aggregates LCA results at organisational level under §7.2, but §8.8.5 w
 
 **State:** `awaiting approval`
 
-## 98. IHS energy per tower: add the page for the tower count
+## 100. IHS energy per tower: add the page for the tower count
 
 **Chapter and line:** `corpus/20-calculation-recipes.md:141`
 
@@ -1174,7 +1174,7 @@ IHS Towers reports **3,833,903 MWh** over **37,590 towers**, which is **102.0 MW
 
 **State:** `applied`
 
-## 99. Tower-boundary comparison: rest the American Tower clause on the supplement
+## 101. Tower-boundary comparison: rest the American Tower clause on the supplement
 
 **Chapter and line:** `corpus/20-calculation-recipes.md:145`
 
@@ -1204,7 +1204,7 @@ American Tower excludes energy consumed by customer equipment at its sites from 
 
 **State:** `awaiting approval`
 
-## 100. PCAF project finance: use total equity and debt
+## 102. PCAF project finance: use total equity and debt
 
 **Chapter and line:** `corpus/20-calculation-recipes.md:176`
 
@@ -1233,7 +1233,7 @@ For project finance, use the institution's outstanding project debt or equity di
 
 **State:** `awaiting approval`
 
-## 101. Product Standard and FAQ: keep the sentence; GHGP-PRODUCT is not held
+## 103. Product Standard and FAQ: keep the sentence; GHGP-PRODUCT is not held
 
 **Chapter and line:** `corpus/21-enablement-avoided-emissions.md:33`
 
@@ -1261,7 +1261,7 @@ The GHG Protocol Product Standard is explicit that avoided emissions shall not b
 
 **State:** `discarded`
 
-## 103. 2026 ESRS headings: keep the sentence; ESRS-2023-2772 is not held
+## 105. 2026 ESRS headings: keep the sentence; ESRS-2023-2772 is not held
 
 **Chapter and line:** `corpus/22-csrd-esrs-2026.md:23`
 
@@ -1290,7 +1290,7 @@ In the 2026 ESRS, E1-6 is **Targets related to climate change**, and E1-8 is **G
 
 **State:** `discarded`
 
-## 105. CSRD transposition: separate the two deadlines
+## 107. CSRD transposition: separate the two deadlines
 
 **Chapter and line:** `corpus/22-csrd-esrs-2026.md:36`
 
@@ -1319,7 +1319,7 @@ Member States must bring into force the laws, regulations and administrative pro
 
 **State:** `awaiting approval`
 
-## 106. CSRD application date: use recital 31, not Art. 5(2)
+## 108. CSRD application date: use recital 31, not Art. 5(2)
 
 **Chapter and line:** `corpus/22-csrd-esrs-2026.md:36`
 
@@ -1348,7 +1348,7 @@ The new scope applies to financial years beginning on or after 1 January 2027. `
 
 **State:** `awaiting approval`
 
-## 122. Scope 3 refresh: cite AR 24(e), not (e)-(f)
+## 124. Scope 3 refresh: cite AR 24(e), not (e)-(f)
 
 **Chapter and line:** `corpus/22-csrd-esrs-2026.md:81`
 
@@ -1377,7 +1377,7 @@ Each significant category is updated annually; the full inventory is refreshed a
 
 **State:** `awaiting approval`
 
-## 123. Scope 3 screening: add GDR-M for the method and data sources
+## 125. Scope 3 screening: add GDR-M for the method and data sources
 
 **Chapter and line:** `corpus/22-csrd-esrs-2026.md:81`
 
@@ -1408,7 +1408,7 @@ The undertaking identifies the significant categories, reports gross emissions f
 
 **State:** `applied`
 
-## 126. Scope 3 criteria: AR 24(c) does not require the screening method
+## 128. Scope 3 criteria: AR 24(c) does not require the screening method
 
 **Chapter and line:** `corpus/22-csrd-esrs-2026.md:89`
 
@@ -1437,7 +1437,7 @@ The undertaking identifies the categories that are significant on the basis of m
 
 **State:** `awaiting approval`
 
-## 127. Scope 3 estimates: cite AR 24(e) and GDR-M, not (e)-(f)
+## 129. Scope 3 estimates: cite AR 24(e) and GDR-M, not (e)-(f)
 
 **Chapter and line:** `corpus/22-csrd-esrs-2026.md:91`
 
@@ -1467,7 +1467,7 @@ The data can be estimated, but the estimate must use current activity data, and 
 
 **State:** `awaiting approval`
 
-## 128. Value-chain transition: "requires", not "allows"
+## 130. Value-chain transition: "requires", not "allows"
 
 **Chapter and line:** `corpus/22-csrd-esrs-2026.md:93`
 
@@ -1496,7 +1496,7 @@ The ESRS transition requires an undertaking, in its first three financial years 
 **State:** `awaiting approval`
 
 
-## 136. Financial-control choice: drop the "documented" requirement
+## 138. Financial-control choice: drop the "documented" requirement
 
 **Chapter and line:** `corpus/22-csrd-esrs-2026.md:120`
 
@@ -1522,7 +1522,7 @@ The reporting boundary follows financial control as defined in the GHG Protocol 
 
 **State:** `awaiting approval`
 
-## 137. Scope 2 dual reporting: limit to contractual instruments
+## 139. Scope 2 dual reporting: limit to contractual instruments
 
 **Chapter and line:** `corpus/22-csrd-esrs-2026.md:121`
 
@@ -1548,7 +1548,7 @@ The reporting boundary follows financial control as defined in the GHG Protocol 
 
 **State:** `awaiting approval`
 
-## 155. E1-1 levers: drop "milestones" from the para. 12(a) clause
+## 157. E1-1 levers: drop "milestones" from the para. 12(a) clause
 
 **Chapter and line:** `corpus/23-esrs-e1-1-transition-plan.md:96`
 
@@ -1574,7 +1574,7 @@ E1-1 supplies the levers, key actions and investments that are claimed to close 
 
 **State:** `awaiting approval`
 
-## 160. Data-centre service purchase: fix the cited category
+## 162. Data-centre service purchase: fix the cited category
 
 **Chapter and line:** `corpus/24-data-centres-ai-demand.md:27`
 
@@ -1601,7 +1601,7 @@ The customer's purchase of that service is Category 1. `[GHGP-S3, §5.5, Categor
 
 **State:** `applied`
 
-## 163. Data-centre report list: drop "utilisation" from the Annex II/III list
+## 165. Data-centre report list: drop "utilisation" from the Annex II/III list
 
 **Chapter and line:** `corpus/24-data-centres-ai-demand.md:47`
 
@@ -1628,7 +1628,7 @@ Report PUE with IT energy, the renewable energy factor (REF), the energy reuse f
 
 **State:** `awaiting approval`
 
-## 164. Scope 2 instrument disclosure: drop the "boundary" item
+## 166. Scope 2 instrument disclosure: drop the "boundary" item
 
 **Chapter and line:** `corpus/24-data-centres-ai-demand.md:49`
 
@@ -1655,7 +1655,7 @@ Disclose the instrument and whether it is used in the market-based result. `[GHG
 
 **State:** `awaiting approval`
 
-## 165. Backup generation: drop the "easy to omit" clause
+## 167. Backup generation: drop the "easy to omit" clause
 
 **Chapter and line:** `corpus/24-data-centres-ai-demand.md:51`
 
@@ -1681,7 +1681,7 @@ These streams sit outside the electricity-focused reporting and are easy to over
 
 **State:** `awaiting approval`
 
-## 166. Capital goods: correct the box citation
+## 168. Capital goods: correct the box citation
 
 **Chapter and line:** `corpus/24-data-centres-ai-demand.md:55`
 
@@ -1707,7 +1707,7 @@ The GHG Protocol does not permit depreciating those emissions over the asset's u
 
 **State:** `applied`
 
-## 167. Colocation boundary: drop the unsourced "contract and PCF" clause
+## 169. Colocation boundary: drop the unsourced "contract and PCF" clause
 
 **Chapter and line:** `corpus/24-data-centres-ai-demand.md:57`
 
@@ -1734,7 +1734,7 @@ For a colocation customer, the provider's hardware and building are inside the p
 
 **State:** `awaiting approval`
 
-## 170. Cloud allocation: align the disclosure with §7.3
+## 172. Cloud allocation: align the disclosure with §7.3
 
 **Chapter and line:** `corpus/24-data-centres-ai-demand.md:65`
 
@@ -1760,7 +1760,7 @@ Disclose the types and sources of data used, including the percentage calculated
 
 **State:** `awaiting approval`
 
-## 198. Telefónica 2023 Category 15: correct the page to pp. 113-114
+## 200. Telefónica 2023 Category 15: correct the page to pp. 113-114
 
 **Chapter and line:** `corpus/reference/company-data-cards.md:150`
 
@@ -1789,7 +1789,7 @@ The 2023 headline excludes Category 15 (35,060 tCO2e); including it gives 2,005,
 
 **State:** `applied`
 
-## 200. Orange 2025 primary-data share: correct the page to pp. 381-392
+## 202. Orange 2025 primary-data share: correct the page to pp. 381-392
 
 **Chapter and line:** `corpus/reference/company-data-cards.md:162`
 
@@ -1819,7 +1819,7 @@ The 2025 report says 79% of Scope 3 was calculated with primary data. [ORANGE-UR
 **State:** `applied`
 
 
-## 217. TIM 2024 restatement: drop the unsupported clause on the original categories
+## 219. TIM 2024 restatement: drop the unsupported clause on the original categories
 
 **Chapter and line:** `corpus/reference/company-data-cards.md:202`
 
@@ -1847,7 +1847,7 @@ The increase comes from the eight added categories (Categories 4, 5, 6, 7, 9, 13
 
 **State:** `awaiting approval`
 
-## 243. Equinix boundary: drop the year the page does not print
+## 245. Equinix boundary: drop the year the page does not print
 
 **Chapter and line:** `corpus/reference/company-data-cards.md:290`
 
@@ -1875,7 +1875,7 @@ The company updated its GHG boundary, and the adjustments explain the minor disc
 
 **State:** `awaiting approval`
 
-## 259. Kyoto basket: keep the six gases the GHG Protocol covers
+## 261. Kyoto basket: keep the six gases the GHG Protocol covers
 
 **Chapter and line:** `corpus/reference/glossary.md:59`
 
@@ -1903,7 +1903,7 @@ The GHG Protocol covers the six greenhouse gases of the Kyoto Protocol: carbon d
 
 **State:** `awaiting approval`
 
-## 262. Minimum boundary: allow a disclosed exclusion
+## 264. Minimum boundary: allow a disclosed exclusion
 
 **Chapter and line:** `corpus/reference/glossary.md:67`
 
