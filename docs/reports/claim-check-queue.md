@@ -303,7 +303,7 @@
 
 ## Summary
 
-**Queue:** 286 sentences; **checked:** 286; **verdicts:** supported 214, overstated 45, unsupported 19, not checkable 5, locator wrong 0, covered 3; **next row:** none, the queue is complete.
+**Queue:** 286 sentences; **checked:** 286; **verdicts:** supported 213, overstated 46, unsupported 19, not checkable 5, locator wrong 0, covered 3; **next row:** none, the queue is complete.
 
 ## Verdicts recorded
 
@@ -509,7 +509,7 @@
 | 198 | `supported` | GSMA-MNZ-2026 p. 14 (PDF p. 16) | `.verify/sources/gsma-2026.pdf`; `e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30` | p. 14 (PDF p. 16): `Value chain emissions (Scope 3) were an estimated 310 MtCO2e or around three-quarters of the industry's total emissions.` `Figure 6 Mobile industry emissions by scope, 2024 ... Scope 3 73%` |
 | 199 | `supported` | GSMA-MNZ-2026 p. 33 (PDF p. 35) | `.verify/sources/gsma-2026.pdf`; `e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30` | p. 33 (PDF p. 35): `with Category 1 accounting for 37% and Category 2 for 15.` |
 | 200 | `overstated` | TELEFONICA-AR-2023 p. 113 (headline Scope 3) and p. 114 (Category 15, 35,060 tCO2e) | `.verify/ten/telefonica-ar-2023.pdf`; `b5f8cc583e41898211de2a23d712d0ec1b266be271573095f9fc39b81df15837` | p. 114: “Category 15. Investments”, which in 2023 amounted to 35,060 tCO2e. |
-| 201 | `supported` | ORANGE-URD-2025 p. 381 (PDF p. 383) | `.verify/ten2/orange-urd-2025.pdf`; `844c7fdf8bfd21bed694b02a80a67448c1b659d84991c47731875c472ce0f370` | p. 381 (PDF p. 383): `The coverage rate for the reporting on Scope 3 is 100% of Orange's 2025 consolidated revenues, with the exception of Orange Energia, which was disposed of in 2025.` |
+| 201 | `overstated` | ORANGE-URD-2025 p. 381 (PDF p. 383) | `.verify/ten2/orange-urd-2025.pdf`; `844c7fdf8bfd21bed694b02a80a67448c1b659d84991c47731875c472ce0f370` | p. 381 (PDF p. 383): `The coverage rate for the reporting on Scope 3 is 100% of Orange's 2025 consolidated revenues, with the exception of Orange Energia, which was disposed of in 2025.` |
 | 202 | `overstated` | ORANGE-URD-2025 E1-6 table, printed p. 381 (PDF p. 383) | `.verify/ten2/orange-urd-2025.pdf`; `844c7fdf8bfd21bed694b02a80a67448c1b659d84991c47731875c472ce0f370` | Percentage of Scope 3 calculated using primary data % 79% (printed p. 381) |
 | 203 | `supported` | ORANGE-URD-2025 printed p. 381 (PDF p. 383): the E1-6 table is on printed p. 381 only; printed p. 383 (PDF p. 385) carries Scope 1/2 energy text; printed pp. 388-392 (PDF pp. 390-394) are the MDR-M method notes. | `.verify/ten2/orange-urd-2025.pdf`; `844c7fdf8bfd21bed694b02a80a67448c1b659d84991c47731875c472ce0f370` | Disclosure Requirement E1-6 - Gross Scopes 1, 2, 3 and Total GHG Emissions ... Percentage of Scope 3 calculated using primary data % 79% (printed p. 381) |
 | 204 | `supported` | ORANGE-URD-2025 printed p. 381 (PDF p. 383) | `.verify/ten2/orange-urd-2025.pdf`; `844c7fdf8bfd21bed694b02a80a67448c1b659d84991c47731875c472ce0f370` | Gross GHG emissions from scope 2 (location based) ... 1,025,455 1,104,385 -7% 1,063,777 (printed p. 381) |

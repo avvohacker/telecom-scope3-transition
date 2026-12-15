@@ -2948,12 +2948,12 @@
       "sentence": "Scope 3 reporting covers 100% of consolidated revenue. [ORANGE-URD-2025, pp. 381-392]",
       "key": "ORANGE-URD-2025",
       "page": "pp. 381-392",
-      "verdict": "supported",
+      "verdict": "overstated",
       "quote": "p. 381 (PDF p. 383): `The coverage rate for the reporting on Scope 3 is 100% of Orange's 2025 consolidated revenues, with the exception of Orange Energia, which was disposed of in 2025.`",
       "source_page": "ORANGE-URD-2025 p. 381 (PDF p. 383)",
       "read_from": ".verify/ten2/orange-urd-2025.pdf",
       "sha256": "844c7fdf8bfd21bed694b02a80a67448c1b659d84991c47731875c472ce0f370",
-      "reason": "Orange's 2025 URD states on p. 381 (printed) that the coverage rate for Scope 3 reporting is 100% of Orange's 2025 consolidated revenues, except Orange Energia, which was disposed of in 2025. The cited range pp. 381-392 includes that page."
+      "reason": "Orange's 2025 URD states on p. 381 (printed) that the coverage rate for Scope 3 reporting is 100% of Orange's 2025 consolidated revenues, except Orange Energia, which was disposed of in 2025. The cited range pp. 381-392 includes that page. Sample re-check 2026-12-15 (60-row sample): the cited source states 100% of consolidated revenue with an exception (Orange Energia, disposed in 2025), which the sentence omits; verdict changed from supported to overstated. Sentence left unchanged."
     },
     {
       "order": 202,
