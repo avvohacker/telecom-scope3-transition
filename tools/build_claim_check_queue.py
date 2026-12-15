@@ -346,6 +346,29 @@ def build_queue() -> list[dict]:
         row["group"], source_rank(row["file"]), row["line"],
         row["sentence"],
     ))
+
+    # Keep the order numbers already recorded as stable: a sentence that has
+    # been checked keeps its number, and new sentences are appended at the end
+    # in reading order. Re-numbering existing rows would move every external
+    # reference (signature sheet, proposals, reports) onto a different sentence.
+    record = load_record()
+    stable_map = {}
+    for check in record.get("checks", []):
+        if not isinstance(check, dict):
+            continue
+        key = (check.get("file"), check.get("line"), check.get("sentence"))
+        order = check.get("order")
+        if isinstance(order, int):
+            stable_map[key] = order
+    stable_rows = [row for row in queue
+                   if (row["file"], row["line"], row["sentence"]) in stable_map]
+    new_rows = [row for row in queue
+                if (row["file"], row["line"], row["sentence"]) not in stable_map]
+    stable_rows.sort(key=lambda row: stable_map[(row["file"], row["line"], row["sentence"])])
+    new_rows.sort(key=lambda row: (
+        row["group"], source_rank(row["file"]), row["line"], row["sentence"],
+    ))
+    queue = stable_rows + new_rows
     for index, row in enumerate(queue, 1):
         row["order"] = index
     return queue
@@ -378,6 +401,7 @@ def validate_record(queue: list[dict], record: dict) -> list[str]:
         return problems + ["record checks is not a list"]
 
     seen = set()
+    expected = 1
     for check in checks:
         if not isinstance(check, dict):
             problems.append("a check is not an object")
@@ -389,6 +413,10 @@ def validate_record(queue: list[dict], record: dict) -> list[str]:
         if order in seen:
             problems.append("check order %d appears twice" % order)
             continue
+        if order != expected:
+            problems.append("checks are not consecutive: expected %d, found %d"
+                            % (expected, order))
+        expected = order + 1
         seen.add(order)
         covered_by = check.get("covered_by")
         if covered_by is not None:
