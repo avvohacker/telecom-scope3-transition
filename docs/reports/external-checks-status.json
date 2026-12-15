@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "run_id": "49512590872",
+  "run_id": "49517207466",
   "workflow": "external-checks",
   "checks_run": 7,
   "checks": [
@@ -9,7 +9,7 @@
       "command": "python3 tools/check_pdf_fingerprints.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 25.2,
+      "duration_seconds": 21.1,
       "detail": "OK: every source card is in the fingerprint report (140 cards, 76 with held PDF)"
     },
     {
@@ -25,15 +25,15 @@
       "command": "python3 tools/verify_sources.py",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 257.9,
-      "detail": "Block: 140 of 140 cards reached a verdict in 257.9s; 0 cards are in other blocks and were not checked by this run."
+      "duration_seconds": 246.2,
+      "detail": "Block: 140 of 140 cards reached a verdict in 246.1s; 0 cards are in other blocks and were not checked by this run."
     },
     {
       "name": "verify_ledger_values",
       "command": "python3 tools/verify_ledger_values.py --text-dir .verify/text",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.7,
+      "duration_seconds": 0.6,
       "detail": "summary: /home/runner/work/telecom-scope3-transition/telecom-scope3-transition/docs/reports/ledger-values.md"
     },
     {
@@ -49,8 +49,8 @@
       "command": "python3 tools/check_quote_fidelity.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.5,
-      "detail": "SBTI-CNZ-V2-CLAR-2026: 4ff53a29838c0bc8126c60619f60ae0ba43e018d0dca92b9967e64af7fd59002 != 4ff53a29838c0bc8126c60619f60ae0ba43e018d0dca92b9967e64af7fd59002"
+      "duration_seconds": 0.4,
+      "detail": "Quote fidelity: G1=52 G2=0 G3=0 G4=0 not_available=2 changed_sources=0"
     },
     {
       "name": "check_locator_plausibility",
