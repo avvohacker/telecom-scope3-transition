@@ -139,7 +139,14 @@ def main(argv=None):
                         "quote": quote,
                     })
                     continue
-                archive = tp.read_text(encoding="utf-8")
+                raw_archive = tp.read_text(encoding="utf-8")
+                # Only the content section counts: everything before the
+                # "===== CONTENT =====" marker is service metadata (header,
+                # tab lists, fingerprints, notes) and must never be searched.
+                if "===== CONTENT =====" in raw_archive:
+                    archive = raw_archive.split("===== CONTENT =====", 1)[1]
+                else:
+                    archive = raw_archive
                 group, snippet = classify(quote, archive)
                 results.append({
                     "file": str(path), "line": line_no, "key": key,

@@ -1,6 +1,10 @@
 DESNZ 2026 full set workbook (ghg-conversion-factors-2026-full-set.xlsx).
-All 40 worksheet tabs: Introduction, What's new, Index, Fuels, Bioenergy, Refrigerant & other, Passenger vehicles, Delivery vehicles, SECR kWh pass & delivery vehs, UK electricity, Overseas electricity, UK electricity for EVs, SECR kWh UK electricity for EVs, Heat and steam, WTT- fuels, WTT- bioenergy, Transmission and distribution, UK electricity T&D for EVs, WTT- UK electricity, WTT- heat and steam, Water supply, Water treatment, Material use, Waste disposal, Business travel- air, WTT- business travel- air, Business travel- sea, WTT- business travel- sea, Business travel- land, WTT- pass vehs & travel- land, Freighting goods, WTT- delivery vehs & freight, Hotel stay, Managed assets- electricity, Managed assets- vehicles, Homeworking, Outside of scopes, Conversions, Fuel properties, Haul definition.
-Selected worksheet rows below, one page per row.
+Source card: sources/desnz/desnz-2026.md.
+SHA-256 of held workbook: b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205.
+All 40 worksheet tabs (service metadata, not searchable content): Introduction, What's new, Index, Fuels, Bioenergy, Refrigerant & other, Passenger vehicles, Delivery vehicles, SECR kWh pass & delivery vehs, UK electricity, Overseas electricity, UK electricity for EVs, SECR kWh UK electricity for EVs, Heat and steam, WTT- fuels, WTT- bioenergy, Transmission and distribution, UK electricity T&D for EVs, WTT- UK electricity, WTT- heat and steam, Water supply, Water treatment, Material use, Waste disposal, Business travel- air, WTT- business travel- air, Business travel- sea, WTT- business travel- sea, Business travel- land, WTT- pass vehs & travel- land, Freighting goods, WTT- delivery vehs & freight, Hotel stay, Managed assets- electricity, Managed assets- vehicles, Homeworking, Outside of scopes, Conversions, Fuel properties, Haul definition.
+===== CONTENT =====
+DESNZ 2026 full set workbook. Selected worksheet rows, one page per row.
+Source: ghg-conversion-factors-2026-full-set.xlsx, sheets UK electricity, Waste disposal, Passenger vehicles, Freighting goods, Business travel- air.
 ===== PDFPAGE 25 =====
 UK electricity | row 25 | Electricity generated | Electricity: UK | kWh | Year: 2026 | kg CO2e: 0.13096 | cell E25
 
@@ -18,3 +22,35 @@ Freighting goods | row 57 | Articulated (>33t) | tonne.km | Diesel: Diesel | kg 
 
 ===== PDFPAGE 59 =====
 Waste disposal | row 59 | WEEE - mixed | tonnes | Landfill: 9.00687 | cell I59
+
+===== EXTRACTED ROWS (sheet 1) =====
+row 5: Emissions source: | Fuels | Next publication date:  | June 2027 | Factor set: | Full set
+row 6: Scope: | Scope 1 | Version: | 1 | Year: | 2026
+row 10: Guidance
+row 22: Activity | Fuel | Unit | kg CO2e | kg CO2e of CO2 per unit | kg CO2e of CH4 per unit | kg CO2e of N2O per unit
+row 58: Activity | Fuel | Unit | kg CO2e | kg CO2e of CO2 per unit | kg CO2e of CH4 per unit | kg CO2e of N2O per unit
+row 130: Activity | Fuel | Unit | kg CO2e | kg CO2e of CO2 per unit | kg CO2e of CH4 per unit | kg CO2e of N2O per unit
+row 23: Gaseous fuels | Butane | tonnes | 3033.38067 | 3029.26 | 2.52 | 1.60067
+row 24: 287 | litres | 1.74533 | 1.7429600000000001 | 1.4400000000000001E-3 | 9.2000000000000003E-4
+row 25: 287 | kWh (Net CV) | 0.24107000000000001 | 0.24074000000000001 | 2.0000000000000001E-4 | 1.2E-4
+
+===== EXTRACTED ROWS (sheet 2) =====
+row 5: Emissions source: | WTT- fuels | Next publication date:  | June 2027 | Factor set: | Full set
+row 6: Scope: | Scope 3 | Version: | 1 | Year: | 2026
+row 10: Guidance
+row 21: Activity | Fuel | Unit | kg CO2e
+row 57: Activity | Fuel | Unit | kg CO2e
+row 129: Activity | Fuel | Unit | kg CO2e
+row 22: Gaseous fuels | Butane | tonnes | 344.30946999999998
+row 23: 287 | litres | 0.19764999999999999
+row 24: 287 | kWh (Net CV) | 2.7359999999999999E-2
+
+===== EXTRACTED ROWS (sheet 3) =====
+row 5: Emissions source: | WTT- UK electricity | Next publication date:  | June 2027 | Factor set: | Full set
+row 6: Scope: | Scope 3 | Version: | 1 | Year: | 2026
+row 10: Guidance
+row 18: Activity | Country | Unit | Year | kg CO2e
+row 23: Activity | Country | Unit | Year | kg CO2e
+row 19: WTT- UK electricity (generation) | Electricity: UK | kWh | 2026 | 3.6819999999999999E-2
+row 23: Activity | Country | Unit | Year | kg CO2e
+row 24: WTT- UK electricity (T&D) | Electricity: UK | kWh | 2026 | 3.5899999999999999E-3
