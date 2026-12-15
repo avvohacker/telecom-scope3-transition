@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "run_id": "49484745406",
+  "run_id": "49490078897",
   "workflow": "external-checks",
   "checks_run": 7,
   "checks": [
@@ -9,7 +9,7 @@
       "command": "python3 tools/check_pdf_fingerprints.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 27.0,
+      "duration_seconds": 16.9,
       "detail": "OK: every source card is in the fingerprint report (140 cards, 76 with held PDF)"
     },
     {
@@ -25,15 +25,15 @@
       "command": "python3 tools/verify_sources.py",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 290.9,
-      "detail": "Block: 140 of 140 cards reached a verdict in 290.8s; 0 cards are in other blocks and were not checked by this run."
+      "duration_seconds": 267.9,
+      "detail": "Block: 140 of 140 cards reached a verdict in 267.8s; 0 cards are in other blocks and were not checked by this run."
     },
     {
       "name": "verify_ledger_values",
       "command": "python3 tools/verify_ledger_values.py --text-dir .verify/text",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.9,
+      "duration_seconds": 0.5,
       "detail": "summary: /home/runner/work/telecom-scope3-transition/telecom-scope3-transition/docs/reports/ledger-values.md"
     },
     {
@@ -41,7 +41,7 @@
       "command": "python3 tools/verify_values.py --text-dir .verify/text",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.2,
+      "duration_seconds": 0.1,
       "detail": "declared arithmetic applied: 0"
     },
     {
@@ -49,7 +49,7 @@
       "command": "python3 tools/check_quote_fidelity.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.5,
+      "duration_seconds": 0.3,
       "detail": "SBTI-CNZ-V2-CLAR-2026: 512b8e62e1917d697d14a20c2e14142e10d6e87550574e0c403dd834c24fb5ad != 4ff53a29838c0bc8126c60619f60ae0ba43e018d0dca92b9967e64af7fd59002"
     },
     {
@@ -57,7 +57,7 @@
       "command": "python3 tools/check_locator_plausibility.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 1.1,
+      "duration_seconds": 0.6,
       "detail": "Locator plausibility: plausible=52 out_of_range=0 implausible=0 not_available=2"
     }
   ],
