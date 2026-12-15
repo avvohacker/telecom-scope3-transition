@@ -592,6 +592,7 @@ Every control below belongs to one of two families.
 | Web fingerprint report build (`build_web_fingerprints.py --check`) | Second | Needs `.web-archive/`. |
 | Source verification (`verify_sources.py`) | Second | Downloads 138 files over the network. |
 | Ledger values (`verify_ledger_values.py`) | Second | Needs the OCR stack and the OCR text files for 7 rows. |
+| Quote fidelity (`tools/check_quote_fidelity.py`) | Second | Needs the held archive text under `.verify/text/`; fails only on quotes not found. |
 | Value verification (`verify_values.py`) | Second | Needs extracted text files under `.verify/text/`; 42 of the 94 are missing without OCR. |
 
 ### What is lost by skipping the second family

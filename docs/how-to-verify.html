@@ -259,6 +259,7 @@ node --test &quot;tests/**/*.js&quot;</code></pre>
 <tr><td>Web fingerprint report build (<code>build_web_fingerprints.py --check</code>)</td><td>Second</td><td>Needs <code>.web-archive/</code>.</td></tr>
 <tr><td>Source verification (<code>verify_sources.py</code>)</td><td>Second</td><td>Downloads 138 files over the network.</td></tr>
 <tr><td>Ledger values (<code>verify_ledger_values.py</code>)</td><td>Second</td><td>Needs the OCR stack and the OCR text files for 7 rows.</td></tr>
+<tr><td>Quote fidelity (<code>tools/check_quote_fidelity.py</code>)</td><td>Second</td><td>Needs the held archive text under <code>.verify/text/</code>; fails only on quotes not found.</td></tr>
 <tr><td>Value verification (<code>verify_values.py</code>)</td><td>Second</td><td>Needs extracted text files under <code>.verify/text/</code>; 42 of the 94 are missing without OCR.</td></tr>
 </tbody></table>
 <h3>What is lost by skipping the second family</h3>
