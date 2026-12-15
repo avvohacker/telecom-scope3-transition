@@ -67,6 +67,31 @@ def text_path(key: str, text_dir: Path) -> Path | None:
     return candidate if candidate.is_file() else None
 
 
+SHA_DECLARED_RE = re.compile(r"SHA-256 \(declared\):\s*([0-9a-fA-F]{7,64})")
+SHA_FETCHED_RE = re.compile(r"SHA-256 \(fetched\):\s*([0-9a-fA-F]{7,64})")
+
+
+def source_change_status(tp: Path) -> tuple[bool, str | None, str | None]:
+    """Return (changed, declared_sha, fetched_sha).
+
+    A source is "changed" when its archive text records both a declared
+    fingerprint (the value the card carried when the citation was written)
+    and a freshly fetched fingerprint, and the two differ. Sources with a
+    single fingerprint are treated as unchanged.
+    """
+    try:
+        raw = tp.read_text(encoding="utf-8")
+    except OSError:
+        return False, None, None
+    d = SHA_DECLARED_RE.search(raw)
+    f = SHA_FETCHED_RE.search(raw)
+    declared = d.group(1).lower() if d else None
+    fetched = f.group(1).lower() if f else None
+    if declared and fetched and declared != fetched:
+        return True, declared, fetched
+    return False, declared, fetched
+
+
 def best_window(quote_words: list[str], archive_words: list[str]):
     L = len(quote_words)
     if L == 0 or not archive_words:
@@ -122,6 +147,7 @@ def main(argv=None):
 
     results = []  # list of dicts: file, line, key, quote, group, snippet
     not_available = []
+    changed_sources = {}  # key -> (declared, fetched)
 
     for path in sorted(Path(".").glob("corpus/*.md")):
         text = path.read_text(encoding="utf-8")
@@ -140,6 +166,9 @@ def main(argv=None):
                         "quote": quote,
                     })
                     continue
+                changed, declared, fetched = source_change_status(tp)
+                if changed and key not in changed_sources:
+                    changed_sources[key] = (declared, fetched)
                 raw_archive = tp.read_text(encoding="utf-8")
                 # Only the content section counts: everything before the
                 # "===== CONTENT =====" marker is service metadata (header,
@@ -204,6 +233,26 @@ def main(argv=None):
             lines.append(f"- `{r['file']}:{r['line']}` - source `{r['key']}` - quote: `{r['quote']}`")
         lines.append("")
 
+    if changed_sources:
+        lines.append("## Sources changed (fingerprint mismatch)")
+        lines.append("")
+        lines.append("A source is listed here when its archive text records both a "
+                     "declared fingerprint and a freshly fetched fingerprint that "
+                     "differ: the source page changed since the citation was "
+                     "written. Citations that rest on that source are listed so "
+                     "the change can be reviewed; they are not failed on this "
+                     "ground alone.")
+        lines.append("")
+        for key in sorted(changed_sources):
+            declared, fetched = changed_sources[key]
+            lines.append(f"- source `{key}`: declared `{declared}` != fetched `{fetched}`")
+            for r in results:
+                if r["key"] != key:
+                    continue
+                lines.append(f"  - `{r['file']}:{r['line']}` - quote: `{r['quote']}` "
+                             f"(group {r['group']})")
+        lines.append("")
+
     if not_available:
         lines.append("## Not available (no held archive text)")
         lines.append("")
@@ -215,7 +264,13 @@ def main(argv=None):
 
     # Console summary
     print(f"Quote fidelity: G1={counts['G1']} G2={counts['G2']} "
-          f"G3={counts['G3']} G4={counts['G4']} not_available={len(not_available)}")
+          f"G3={counts['G3']} G4={counts['G4']} not_available={len(not_available)} "
+          f"changed_sources={len(changed_sources)}")
+    if changed_sources:
+        print("Sources changed (fingerprint mismatch):")
+        for key in sorted(changed_sources):
+            declared, fetched = changed_sources[key]
+            print(f"  {key}: {declared} != {fetched}")
     if counts["G4"] > 0:
         print("G4 citations (not found):")
         for r in results:

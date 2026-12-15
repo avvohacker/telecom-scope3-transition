@@ -26,9 +26,9 @@ Four categories are used, one per source:
 |---|---:|
 | verified | 6 |
 | verified via archive copy | 4 |
-| not verifiable without access | 4 |
+| not verifiable without access | 5 |
 | different edition | 0 |
-| **Total** | **14** |
+| **Total** | **15** |
 
 ## Archive copies found (verified via archive copy)
 
@@ -52,6 +52,7 @@ Notes on the archive copies:
 | `malmodin-ict-sector-2020-outcome` | https://www.sciencedirect.com/science/article/pii/S0308596123002124 | The published article is paywalled (Elsevier). An SSRN preprint exists (DOI 10.2139/ssrn.4424264) but it is the submitted manuscript, not the published version of record, so it is a different edition and is not counted as a copy of the same document. OpenAlex lists no other open location. |
 | `lovehagen-user-devices-embodied-2023` | https://www.sciencedirect.com/science/article/pii/S1364032123002794 | The article is marked open access (CC BY-NC-ND 4.0) but the publisher PDF returns HTTP 403 to every client tested. The Wayback Machine holds only the article's HTML page (capture 2024-12-13), not the PDF. An SSRN preprint (DOI 10.2139/ssrn.4258869) is a submitted version, and an Ericsson research brief is a summary; neither is the version of record. |
 | `iea-2025` | https://www.iea.org/data-and-statistics/data-product/emissions-factors-2025 | The IEA Emissions Factors 2025 is a paid, licence-restricted data product (from EUR 995; sales now closed). The IEA Terms of Use forbid public use or redistribution of emissions-factors material, so no authorised public copy can exist. Only the methodology documentation and third-party derived extracts are public, and neither is the dataset. |
+| `ericsson-ran` | https://www.ericsson.com/49cbbd/assets/local/reports-papers/ericsson-technology-review/docs/2026/breaking-the-energy-curve-in-ran.pdf | The publisher's edge returns HTTP 403 to every automated client tested, including a request carrying a common browser user-agent and the article page as the referer. No alternative address for the same file is exposed by the article page (which itself returns HTTP 403). The Wayback Machine holds no capture of either the article page or the PDF (CDX search returns no results). The document is not behind a subscription; access is blocked by a bot filter. It is listed here so the two citations that rest on it stay marked as not available rather than being silently filled. |
 
 ## PDF editions checked (verified)
 
@@ -95,6 +96,12 @@ byte count and page count agree, and the quoted sentences are present.
    (EUR 995, or an institutional Dotstat subscription, or contact
    datasales@iea.org). Until then, only the methodology documentation
    and third-party derived extracts are available.
+5. `ericsson-ran` — read the full text of *Breaking the Energy Curve in
+   RAN* (Ericsson Technology Review, June 2026, 8 pages) in a browser
+   session that passes the publisher's bot filter, or obtain the PDF
+   directly from the publisher. The two corpus citations that rest on
+   it (`corpus/12-network-energy-efficiency.md:18`, twice) stay marked
+   as not available until then.
 
 No corpus page, citation, number or conclusion changes as a result of
 this report. The four archive copies above are verification aids only.
