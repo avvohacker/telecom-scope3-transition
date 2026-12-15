@@ -36,6 +36,7 @@ Supported archive layouts:
 
 Usage:
     python3 tools/check_proposal_quotes.py
+    python3 tools/check_proposal_quotes.py --summary # counts only
     python3 tools/check_proposal_quotes.py --check   # exit 1 on any unresolved passage
 """
 
@@ -1154,6 +1155,11 @@ def main(argv=None) -> int:
         action="store_true",
         help="exit 1 if any passage is not found in its cited source",
     )
+    parser.add_argument(
+        "--summary",
+        action="store_true",
+        help="print only the proposal and outcome counts",
+    )
     args = parser.parse_args(argv)
 
     sheet_path = Path(args.sheet)
@@ -1269,6 +1275,21 @@ def main(argv=None) -> int:
             "passage_to_decide",
         )
     }
+    if args.summary:
+        waiting = (
+            counts["not_found"]
+            + counts["source_unreadable"]
+            + counts["passage_to_decide"]
+        )
+        print(f"Proposals: {len(results)}")
+        print(f"Found at named page: {counts['at']}")
+        print(f"Found on another page: {counts['moved']}")
+        print(f"Not found: {counts['not_found']}")
+        print(f"Source unreadable: {counts['source_unreadable']}")
+        print(f"Passage to decide: {counts['passage_to_decide']}")
+        print(f"Waiting: {waiting}")
+        return 0
+
     no_text_ids = [
         r["row"]["id"]
         for r in results
