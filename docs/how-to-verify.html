@@ -320,17 +320,17 @@ node --test &quot;tests/**/*.js&quot;</code></pre>
 <p>the fingerprint with the declared procedure and compare it with the report.</p>
 <h3>Observed runs of the second family</h3>
 <p>The date and the per-check result below are generated from <code>docs/reports/external-checks-status.json</code> by <code>tools/build_verify_page.py</code>. They are not written by hand: the file is committed by the <code>external-checks</code> workflow (run on every push to <code>main</code> and once a day) or by a local run of <code>bash check_all_external.sh</code>. A reader can check the machine-readable record in <code>docs/reports/external-checks-status.json</code> (date, run id, one row per check). <code>tools/check_external_status.py --check</code> fails when the date shown on this page differs from the date in that file.</p>
-<p>Run on 2026-12-15 (run id 49655986662). Checks actually run: 7.</p>
+<p>Run on 2026-12-15 (run id 49657349154). Checks actually run: 7.</p>
 <table>
 <thead><tr><th>Control (command)</th><th>Status</th><th>Duration (s)</th><th>Detail</th></tr></thead>
 <tbody>
-<tr><td><code>python3 tools/check_pdf_fingerprints.py --check</code></td><td>pass</td><td>16.5</td><td>OK: every source card is in the fingerprint report (140 cards, 76 with held PDF)</td></tr>
+<tr><td><code>python3 tools/check_pdf_fingerprints.py --check</code></td><td>pass</td><td>27.3</td><td>OK: every source card is in the fingerprint report (140 cards, 76 with held PDF)</td></tr>
 <tr><td><code>python3 tools/check_web_fingerprints.py --check</code></td><td>pass</td><td>0.1</td><td>OK: every web source is in the fingerprint report (14 sources)</td></tr>
-<tr><td><code>python3 tools/verify_sources.py</code></td><td>pass</td><td>330.9</td><td>Block: 140 of 140 cards reached a verdict in 330.8s; 0 cards are in other blocks and were not checked by this run.</td></tr>
-<tr><td><code>python3 tools/verify_ledger_values.py --text-dir .verify/text</code></td><td>pass</td><td>0.5</td><td>summary: /home/runner/work/telecom-scope3-transition/telecom-scope3-transition/docs/reports/ledger-values.md</td></tr>
-<tr><td><code>python3 tools/verify_values.py --text-dir .verify/text</code></td><td>pass</td><td>0.1</td><td>declared arithmetic applied: 0</td></tr>
-<tr><td><code>python3 tools/check_quote_fidelity.py --check</code></td><td>pass</td><td>0.4</td><td>Quote fidelity: G1=52 G2=0 G3=0 G4=0 not_available=2 changed_sources=0</td></tr>
-<tr><td><code>python3 tools/check_locator_plausibility.py --check</code></td><td>pass</td><td>0.7</td><td>Locator plausibility: plausible=52 out_of_range=0 implausible=0 not_available=2</td></tr>
+<tr><td><code>python3 tools/verify_sources.py</code></td><td>pass</td><td>255.9</td><td>Block: 140 of 140 cards reached a verdict in 255.8s; 0 cards are in other blocks and were not checked by this run.</td></tr>
+<tr><td><code>python3 tools/verify_ledger_values.py --text-dir .verify/text</code></td><td>pass</td><td>0.9</td><td>summary: /home/runner/work/telecom-scope3-transition/telecom-scope3-transition/docs/reports/ledger-values.md</td></tr>
+<tr><td><code>python3 tools/verify_values.py --text-dir .verify/text</code></td><td>pass</td><td>0.2</td><td>declared arithmetic applied: 0</td></tr>
+<tr><td><code>python3 tools/check_quote_fidelity.py --check</code></td><td>pass</td><td>0.5</td><td>Quote fidelity: G1=52 G2=0 G3=0 G4=0 not_available=2 changed_sources=0</td></tr>
+<tr><td><code>python3 tools/check_locator_plausibility.py --check</code></td><td>pass</td><td>1.2</td><td>Locator plausibility: plausible=52 out_of_range=0 implausible=0 not_available=2</td></tr>
 </tbody></table>
 <h4>Not executable in CI</h4>
 <ul>
@@ -341,7 +341,7 @@ node --test &quot;tests/**/*.js&quot;</code></pre>
 <li><code>verify_sources (chunked)</code> — the --chunk-size/--chunk-index split is only used to spread a run across machines; it is not a separate check.</li>
 </ul>
 <!-- external-checks-date: 2026-12-15 -->
-<!-- external-checks-run-id: 49655986662 -->
+<!-- external-checks-run-id: 49657349154 -->
 <p>Controls that have never been run in this environment:</p>
 <ul><li><code>python3 tools/pdf_text_fingerprint.py --pdf &lt;file.pdf&gt;</code>: needs one specific</li></ul>
 <p>  held PDF chosen by the reader.</p>
