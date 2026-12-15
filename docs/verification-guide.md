@@ -579,6 +579,12 @@ Every control below belongs to one of two families.
 | Bibliography access (`check_bibliography_access.py`) | First | Compares access status with source cards. |
 | Verify deletions (`check_verify_deletions.py`) | First | Checks the deletion log. |
 | Build pages (`build_*_page.py --check`) | First | Regenerates pages from committed data. |
+| Numbers check (`tools/check_numbers.py`) | First | Compares every ledger against its page. |
+| Table export check (`tools/check_tables.py`) | First | Validates table exports against schema and CSV. |
+| Table exports (`tools/export_tables.py`) | First | Rebuilds and checks table exports. |
+| Corpus exports (`tools/validate_corpus_exports.py`) | First | Validates corpus exports against schema. |
+| Numeric value inventory (`tools/inventory_numbers.py`) | First | Checks the numeric value inventory. |
+| Versioned site exports (`tools/check_site_exports.py`) | First | Checks versioned site exports and checksums. |
 | Tests (`unittest`, `node --test`) | First | Logic against committed fixtures. |
 | PDF text fingerprints (`check_pdf_fingerprints.py --check`) | Second | Re-extraction needs pymupdf and the held PDFs under `.verify/`. |
 | PDF fingerprint report build (`build_pdf_fingerprints.py --check`) | Second | Needs the full set of held PDFs; six of them do not match their declared SHA-256. |

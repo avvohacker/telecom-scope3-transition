@@ -246,6 +246,12 @@ node --test &quot;tests/**/*.js&quot;</code></pre>
 <tr><td>Bibliography access (<code>check_bibliography_access.py</code>)</td><td>First</td><td>Compares access status with source cards.</td></tr>
 <tr><td>Verify deletions (<code>check_verify_deletions.py</code>)</td><td>First</td><td>Checks the deletion log.</td></tr>
 <tr><td>Build pages (<code>build_*_page.py --check</code>)</td><td>First</td><td>Regenerates pages from committed data.</td></tr>
+<tr><td>Numbers check (<code>tools/check_numbers.py</code>)</td><td>First</td><td>Compares every ledger against its page.</td></tr>
+<tr><td>Table export check (<code>tools/check_tables.py</code>)</td><td>First</td><td>Validates table exports against schema and CSV.</td></tr>
+<tr><td>Table exports (<code>tools/export_tables.py</code>)</td><td>First</td><td>Rebuilds and checks table exports.</td></tr>
+<tr><td>Corpus exports (<code>tools/validate_corpus_exports.py</code>)</td><td>First</td><td>Validates corpus exports against schema.</td></tr>
+<tr><td>Numeric value inventory (<code>tools/inventory_numbers.py</code>)</td><td>First</td><td>Checks the numeric value inventory.</td></tr>
+<tr><td>Versioned site exports (<code>tools/check_site_exports.py</code>)</td><td>First</td><td>Checks versioned site exports and checksums.</td></tr>
 <tr><td>Tests (<code>unittest</code>, <code>node --test</code>)</td><td>First</td><td>Logic against committed fixtures.</td></tr>
 <tr><td>PDF text fingerprints (<code>check_pdf_fingerprints.py --check</code>)</td><td>Second</td><td>Re-extraction needs pymupdf and the held PDFs under <code>.verify/</code>.</td></tr>
 <tr><td>PDF fingerprint report build (<code>build_pdf_fingerprints.py --check</code>)</td><td>Second</td><td>Needs the full set of held PDFs; six of them do not match their declared SHA-256.</td></tr>

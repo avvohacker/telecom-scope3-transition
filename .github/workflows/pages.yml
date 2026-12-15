@@ -10,176 +10,84 @@ on:
 permissions:
   contents: read
 
-# Let runs of the same branch queue instead of cancelling one another: two
-# simultaneous push runs could finish a deploy out of order. The owner chose
-# the queue on 2026-12-11.
 concurrency:
   group: pages-${{ github.event_name }}-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
-  validate:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      # Full history is needed for the date guard in the test suite.
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install pinned dependencies
+        run: python3 -m pip install -r requirements.txt
+
+      - name: Run the offline check family
+        run: bash check_all.sh
+
+      # The date guard skips itself in a shallow clone, so a green suite
+      # alone does not prove it ran. Run it alone and fail if "skipped"
+      # appears in its output.
+      - name: Prove the date guard ran
+        run: |
+          set -o pipefail
+          python3 -m unittest tests/test_check_dates.py -v 2>&1 | tee /tmp/date-guard.log
+          ! grep -q "skipped" /tmp/date-guard.log
+
+  test-node:
+    needs: [check]
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Run the Node test suite
+        run: node --test "tests/**/*.js"
 
-      - name: Validate corpus and published counts
-        run: python3 tools/build_corpus.py --check
-
-      - name: Validate corpus exports against corpus.schema.json
-        run: python3 tools/validate_corpus_exports.py
-
-      - name: Validate the correction log
-        run: python3 tools/build_corrections.py --check
-
-      - name: Check quantitative table exports
-        run: python3 tools/export_tables.py --check
-
-      - name: Validate table export against its schema and the CSV
-        run: python3 tools/check_tables.py
-
-      - name: Check generated reference pages
-        run: python3 tools/build_reference_pages.py --check
-
-      - name: Check site links, JSON-LD and duplicate IDs
-        run: python3 tools/check_site_structure.py
-
-      - name: Check the source import register
-        run: python3 tools/build_sources.py --check
-
-      - name: Check the published register copy is identical
-        run: cmp sources/index.json docs/sources/index.json
-
-      - name: Check the published source-archive numbers
-        run: python3 tools/build_status.py --check
-
-      - name: Check the ledger value report
-        run: python3 tools/verify_ledger_values.py --check
-
-      - name: Check that every citation resolves
-        run: python3 tools/lint_citations.py
-
-      - name: Check that every citation is covered by the coverage register
-        run: python3 tools/check_coverage.py --check
-
-      - name: Check that every coverage-register row carries its proof
-        run: python3 tools/check_coverage_proof.py --check
-
-      - name: Check that every claim-queue row carries its proof
-        run: python3 tools/check_claim_queue_proof.py --check
-
-      - name: Check that the verification guide names only existing tools
-        run: python3 tools/check_verification_guide.py --check
-
-      - name: Check that the PDF fingerprint report covers every source
-        run: python3 tools/check_pdf_fingerprints.py --check
-
-      - name: Check that the web fingerprint report covers every web source
-        run: python3 tools/check_web_fingerprints.py --check
-
-      - name: Check that the verification page is up to date
-        run: python3 tools/build_verify_page.py --check
-
-      - name: Check that the verification page names only real reports and tools
-        run: python3 tools/check_verify_page.py --check
-
-      - name: Check that the verification page matches the committed external-check status
-        run: python3 tools/check_external_status.py --check
-
-      - name: Check that every bibliography entry has evidence or names its access
-        run: python3 tools/check_bibliography_access.py
-
-      - name: Check that every document's key sources are registered, cited and used
-        run: python3 tools/lint_key_sources.py --check --fail-on-unused
-
-      - name: Check the chapter numbers against the source
-        run: python3 tools/check_numbers.py --check
-
-      - name: Check the operator totals against the reports
-        run: python3 tools/check_numbers.py --check --ledger docs/numbers/scope3-totals.json --page docs/numbers-scope3.html
-
-      - name: Check the calculation recipes against the source
-        run: python3 tools/check_numbers.py --check --ledger docs/numbers/calculation-recipes.json --page docs/numbers-recipes.html
-
-      - name: Check the E1-1 numbers, autonomous and derived
-        run: python3 tools/check_numbers.py --check --ledger docs/numbers/esrs-e1-1.json --page docs/numbers-e1-1.html
-
-      - name: Check the data-centre numbers, autonomous and derived
-        run: python3 tools/check_numbers.py --check --ledger docs/numbers/data-centres.json --page docs/numbers-data-centres.html
-
-      - name: Check the renewables numbers, autonomous and derived
-        run: python3 tools/check_numbers.py --check --ledger docs/numbers/renewables.json --page docs/numbers-renewables.html
-
-      - name: Check every number of the company data cards
-        run: python3 tools/check_numbers.py --check --ledger docs/numbers/company-data-cards.json --page docs/numbers-company-cards.html
-
-      - name: Check every number of Category 1
-        run: python3 tools/check_numbers.py --check --ledger docs/numbers/cat1.json --page docs/numbers-cat1.html
-
-      - name: Check every number of Category 3
-        run: python3 tools/check_numbers.py --check --ledger docs/numbers/cat3.json --page docs/numbers-cat3.html
-
-      - name: Check every number of the verification register
-        run: python3 tools/check_numbers.py --check --ledger docs/numbers/verification.json --page docs/numbers-verification.html
-
-      - name: Check every number of Category 2
-        run: python3 tools/check_numbers.py --check --ledger docs/numbers/cat2.json --page docs/numbers-cat2.html
-
-      - name: Check every number of Category 11
-        run: python3 tools/check_numbers.py --check --ledger docs/numbers/cat11.json --page docs/numbers-cat11.html
-
-      - name: Check every number of the network-efficiency chapter
-        run: python3 tools/check_numbers.py --check --ledger docs/numbers/net12.json --page docs/numbers-net12.html
-
-      - name: Check every number of the enablement chapter
-        run: python3 tools/check_numbers.py --check --ledger docs/numbers/en21.json --page docs/numbers-en21.html
-
-      - name: Check every number of the downstream non-use chapter
-        run: python3 tools/check_numbers.py --check --ledger docs/numbers/dn09.json --page docs/numbers-dn09.html
-
-      - name: Check every number of Category 15
-        run: python3 tools/check_numbers.py --check --ledger docs/numbers/in11.json --page docs/numbers-in11.html
-
-      - name: Check every number of the CSRD and ESRS chapter
-        run: python3 tools/check_numbers.py --check --ledger docs/numbers/es22.json --page docs/numbers-es22.html
-
-      - name: Check every number of the bibliography
-        run: python3 tools/check_numbers.py --check --ledger docs/numbers/bib.json --page docs/numbers-bib.html
-
-      - name: Check the coverage table against the ledger register
-        run: python3 tools/check_numbers.py --check --coverage docs/numbers-coverage.html
-
-      - name: Check the substitution page against its data file
-        run: python3 tools/check_numbers.py --check --substitutions docs/substitutions.html
-
-      - name: Check the numeric value inventory
-        run: python3 tools/inventory_numbers.py --check
-
-      - name: Check the numerical values against the extracted source texts
-        # A missing text is never-verified, not a pass. A text that is present
-        # must place the value near its anchor, or this step exits 1.
-        run: python3 tools/verify_values.py --text-dir .verify/text --check
-
-      - name: Check the versioned site exports
+  ocr-check:
+    needs: [check]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pinned dependencies
+        run: python3 -m pip install -r requirements.txt
+      - name: Check OCR imports
+        run: python3 tools/ocr_image_pages.py --pdf unused.pdf --pages 1 --output /tmp/unused.txt --check-imports
+      - name: Check ledger OCR verdict counts
         run: |
-          python3 tools/check_site_exports.py
-          version=$(python3 -c 'import json; print("v" + json.load(open("dist/manifest.json"))["corpus_version"])')
-          for file in corpus.jsonl manifest.json routing.json bibliography.json corrections.json corpus.md tables.csv tables.json tables.schema.json tables.sha256 corpus.schema.json; do
-            cmp "dist/$file" "docs/dist/$version/$file"
-          done
-          cmp dist/corpus.md docs/llms-full.txt
-          sha256sum -c "docs/dist/$version/checksums.sha256"
+          out=$(python3 tools/verify_ledger_values.py --text-dir .verify/text)
+          echo "$out"
+          ok_ocr=$(echo "$out" | sed -n 's/^ok-ocr: //p')
+          mismatch_ocr=$(echo "$out" | sed -n 's/^mismatch-ocr: //p')
+          echo "ok-ocr=$ok_ocr mismatch-ocr=$mismatch_ocr (expected 7 / 0)"
+          test "$ok_ocr" = "7" && test "$mismatch_ocr" = "0"
 
   verify-sources:
-    # Re-checks the publisher addresses of the source register. It never
-    # blocks `build`, so a publisher block (403) cannot stop the site from
-    # publishing; it fails only when a block of the check itself fails or
-    # when a run leaves cards unchecked. The 18 or so cards whose publishers
-    # refuse a scripted client answer `unreachable` and stay in the step
-    # summary with their reason; that is a fact about the publisher, not an
-    # error in the corpus. The four blocks are the same command a person
-    # runs by hand, with the declared 15-second wait per request.
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -190,6 +98,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install pinned dependencies
+        run: python3 -m pip install -r requirements.txt
       - name: Re-check the source addresses (four blocks, 15 seconds per request)
         shell: bash
         run: |
@@ -212,8 +122,6 @@ jobs:
                   reports.append(json.load(handle))
           checked = sum(r["checked"] for r in reports)
           register = reports[0]["chunk"]["of_register"] if reports else 0
-          # Cards of the register that no block checked: what is left when
-          # the rows of every block are taken together must be the register.
           unchecked = register - checked
           counts = {}
           problem_rows = []
@@ -223,9 +131,6 @@ jobs:
               for row in report["rows"]:
                   if row["verdict"] not in ("ok", "ok-external", "ok-page", "no-file"):
                       problem_rows.append(row)
-          # The versioned proof: one file in the repository, one row per
-          # card, written before the step exits. The artifact below stays
-          # as an extra; this file is what a reader can check without keys.
           ok_rows = []
           for report in reports:
               for row in report["rows"]:
@@ -282,85 +187,12 @@ jobs:
           name: verify-sources-reports
           path: verify-runs/
           if-no-files-found: ignore
-  test-python:
-    runs-on: ubuntu-latest
-    steps:
-      # The date guard in tests/test_check_dates.py reads `git log` for each
-      # ledger, chapter and page it covers. A depth-1 checkout makes every
-      # path's last commit the checkout itself, so the guard would skip. This
-      # job, and only this job, needs the full history; the other jobs stay on
-      # the default single commit.
-      - name: Check out repository
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
-      # requirements.txt pins the OCR stack (rapidocr-onnxruntime,
-      # pypdfium2, numpy) to exact versions: the committed ledger
-      # report's ok-ocr counts only reproduce with them installed.
-      - name: Install pinned dependencies
-        run: python3 -m pip install -r requirements.txt
-
-      - name: Run the Python test suite
-        run: python3 -m unittest discover -s tests -p 'test_*.py'
-
-      # The date guard skips itself in a shallow clone, so a green suite alone
-      # does not prove it ran. This step runs it alone and fails if the word
-      # "skipped" appears in its output, so a green job proves the guard ran.
-      - name: Prove the date guard ran
-        run: |
-          set -o pipefail
-          python3 -m unittest tests/test_check_dates.py -v 2>&1 | tee /tmp/date-guard.log
-          ! grep -q "skipped" /tmp/date-guard.log
-
-      # The OCR import guard lives here, not in the unit tests: the
-      # test suite must stay runnable without the OCR stack installed
-      # (see tests/test_ocr_*.py, which uses import stubs).
-      - name: Check OCR imports
-        run: python3 tools/ocr_image_pages.py --pdf unused.pdf --pages 1 --output /tmp/unused.txt --check-imports
-
-      # The committed ledger report claims ok-ocr 7 / mismatch-ocr 0.
-      # That state needs the OCR texts in .verify/text/ocr/ *and* the
-      # pinned OCR packages; without either, 7 rows flip to
-      # mismatch-ocr (the failure seen in the clean-clone proof,
-      # docs/reports/clean-clone-reproduction.md). Print the counts
-      # so the log shows them, and fail unless they match exactly.
-      - name: Check ledger OCR verdict counts
-        run: |
-          out=$(python3 tools/verify_ledger_values.py --text-dir .verify/text)
-          echo "$out"
-          ok_ocr=$(echo "$out" | sed -n 's/^ok-ocr: //p')
-          mismatch_ocr=$(echo "$out" | sed -n 's/^mismatch-ocr: //p')
-          echo "ok-ocr=$ok_ocr mismatch-ocr=$mismatch_ocr (expected 7 / 0)"
-          test "$ok_ocr" = "7" && test "$mismatch_ocr" = "0"
-
-  test-node:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 24
-
-      - name: Run the Node test suite
-        run: node --test "tests/**/*.js"
-
-  # The artifact is uploaded here and deployed from the next job, so the
-  # deployment never looks for an artifact the run is still creating.
   build:
-    needs: [validate, test-python, test-node]
+    needs: [check]
     if: github.event_name != 'pull_request'
     permissions:
       contents: read
-      # Needed to delete a leftover github-pages artifact from an earlier attempt.
       actions: write
     runs-on: ubuntu-latest
     steps:
@@ -370,9 +202,6 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
-      # Artifacts belong to the run, not to the attempt: re-running a failed job
-      # uploads a second github-pages artifact, and deploy-pages refuses to pick
-      # one when it finds two. Clear the earlier uploads first.
       - name: Delete a leftover github-pages artifact
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
