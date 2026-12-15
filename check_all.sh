@@ -16,5 +16,6 @@ python3 tools/check_verify_page.py --check
 python3 tools/check_external_status.py --check
 python3 tools/check_source_access_status.py --check
 python3 tools/check_source_claim_census.py --check
+python3 tools/check_signature_sheet.py --check
 python3 -m unittest discover -s tests -p 'test_*.py'
 node --test "tests/**/*.js"

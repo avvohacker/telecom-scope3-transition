@@ -190,6 +190,12 @@ python3 tools/check_web_fingerprints.py --check</code></pre>
 <p>What it does not prove: that the claim is correct, or that the source can be read. It checks accounting between the census and the corpus.</p>
 <p>Expected output: <code>OK: source claim census matches the corpus (3 cited, 5 not cited)</code>.</p>
 <p>Report: <code>docs/reports/source-claim-census.md</code>.</p>
+<h3>Signature sheet</h3>
+<p>Command:</p>
+<pre><code>python3 tools/check_signature_sheet.py --check</code></pre>
+<p>What it proves: the signature sheet <code>docs/reports/signature-sheet.md</code> holds exactly the sentences that evidence coverage records as verified by a value or OCR read, with matching text and a valid SHA-256 on every row.</p>
+<p>What it does not prove: that any sentence is true. It binds a signature to the exact text.</p>
+<p>Expected output: <code>OK: signature sheet matches the value/OCR sentences (40)</code>.</p>
 <h3>Value verification</h3>
 <p>Command:</p>
 <pre><code>python3 tools/verify_values.py --text-dir .verify/text --check</code></pre>

@@ -469,6 +469,23 @@ Expected output: `OK: source claim census matches the corpus (3 cited, 5 not cit
 
 Report: `docs/reports/source-claim-census.md`.
 
+### Signature sheet
+
+Command:
+
+```
+python3 tools/check_signature_sheet.py --check
+```
+
+What it proves: the signature sheet `docs/reports/signature-sheet.md` holds
+exactly the sentences that evidence coverage records as verified by a value
+or OCR read, with matching text and a valid SHA-256 on every row.
+
+What it does not prove: that any sentence is true. It binds a signature to
+the exact text.
+
+Expected output: `OK: signature sheet matches the value/OCR sentences (40)`.
+
 ### Value verification
 
 Command:

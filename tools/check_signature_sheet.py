@@ -1,0 +1,131 @@
+#!/usr/bin/env python3
+"""Guardian: the signature sheet agrees with the value/OCR sentences.
+
+Reads docs/reports/signature-sheet.md and checks:
+
+1. The sheet holds exactly the sentences that evidence coverage records as
+   verified by a value or OCR read (one row per citation).
+2. Every sentence in the sheet is in that derived set and vice versa.
+3. The text of a shared sentence is identical in both places.
+4. Every SHA-256 in the sheet equals the hash of the printed sentence,
+   normalised by stripping and collapsing whitespace.
+
+Row order and pagination do not affect the result: rows are matched by ID.
+
+Usage:
+    python3 tools/check_signature_sheet.py           # exit 1 on a mismatch
+    python3 tools/check_signature_sheet.py --check   # same
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import build_evidence_coverage as bec
+from build_claim_check_queue import split_sentences
+
+SHEET = os.path.join(ROOT, "docs", "reports", "signature-sheet.md")
+ROW_RE = re.compile(r"^\|\s*(\d+)\s*\|\s*([^|]+?)\s*\|\s*(.+?)\s*\|\s*([0-9a-f]{64})\s*\|$")
+
+
+def normalise(text):
+    return " ".join(text.split())
+
+
+def derived_entries():
+    """Return list of (id_placeholder, group, text) for value/OCR citations."""
+    ctx = bec.build_context()
+    rows = bec.citation_rows(context=ctx)
+    val_rows = [r for r in rows if r["kind"] == "value"]
+    entries = []
+    for r in val_rows:
+        path = os.path.join(ROOT, r["chapter"])
+        with open(path, encoding="utf-8") as handle:
+            lines = handle.read().splitlines()
+        line = lines[r["line"] - 1]
+        sents = split_sentences(line)
+        cand = [s for s in sents if r["key"] in s]
+        text = cand[0] if cand else line.strip()
+        entries.append((r["chapter"], r["line"], r["key"], normalise(text)))
+    entries.sort(key=lambda e: (e[0], e[1], e[2]))
+    return entries
+
+
+def parse_sheet(path):
+    rows = []
+    with open(path, encoding="utf-8") as handle:
+        for line in handle:
+            line = line.rstrip("\n")
+            match = ROW_RE.match(line.strip())
+            if not match:
+                continue
+            rid = int(match.group(1))
+            group = match.group(2).strip()
+            text = match.group(3).strip().replace("\\|", "|")
+            digest = match.group(4).strip()
+            rows.append({"id": rid, "group": group, "text": text, "hash": digest})
+    return rows
+
+
+def find_issues(sheet_rows, derived):
+    issues = []
+    # duplicate ids
+    ids = [r["id"] for r in sheet_rows]
+    if len(ids) != len(set(ids)):
+        issues.append("duplicate ID in signature sheet")
+    # count
+    if len(sheet_rows) != len(derived):
+        issues.append("count mismatch: sheet has %d rows, derived has %d"
+                      % (len(sheet_rows), len(derived)))
+    # map derived by position -> id is 1..N in derived order
+    derived_by_id = {i + 1: d for i, d in enumerate(derived)}
+    # vice versa on ids
+    sheet_ids = {r["id"] for r in sheet_rows}
+    derived_ids = set(derived_by_id)
+    for rid in sorted(derived_ids - sheet_ids):
+        issues.append("missing from sheet: ID %d" % rid)
+    for rid in sorted(sheet_ids - derived_ids):
+        issues.append("not in derived set: ID %d" % rid)
+    # text match and hash check
+    by_id = {r["id"]: r for r in sheet_rows}
+    for rid, d in derived_by_id.items():
+        if rid not in by_id:
+            continue
+        row = by_id[rid]
+        if normalise(row["text"]) != d[3]:
+            issues.append("text mismatch for ID %d" % rid)
+        if row["hash"] != hashlib.sha256(normalise(row["text"]).encode()).hexdigest():
+            issues.append("hash mismatch for ID %d" % rid)
+        if row["group"] != d[2]:
+            issues.append("group mismatch for ID %d: sheet=%s derived=%s"
+                          % (rid, row["group"], d[2]))
+    return issues
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true")
+    args = parser.parse_args(argv)
+
+    derived = derived_entries()
+    sheet_rows = parse_sheet(SHEET)
+
+    issues = find_issues(sheet_rows, derived)
+    if issues:
+        print("Signature sheet issues: %d" % len(issues))
+        for issue in issues:
+            print("  %s" % issue)
+        return 1
+    print("OK: signature sheet matches the value/OCR sentences (%d)" % len(sheet_rows))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
