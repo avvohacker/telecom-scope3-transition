@@ -39,10 +39,15 @@ jobs:
           echo "${PIPESTATUS[0]}" > /tmp/offline.exit
           exit "$(cat /tmp/offline.exit)"
 
-      - name: Upload offline check log
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: offline-check-log
-          path: /tmp/offline.log
-          if-no-files-found: ignore
+      - name: Save offline check log to repository on failure
+        if: failure()
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          cp /tmp/offline.log docs/reports/ci-offline-log.md 2>/dev/null || true
+          git add docs/reports/ci-offline-log.md
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Record offline check failure log [skip ci]"
+          git push
