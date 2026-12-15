@@ -41,6 +41,8 @@ CHECKS = [
      ["python3", "tools/verify_values.py", "--text-dir", ".verify/text"]),
     ("check_quote_fidelity",
      ["python3", "tools/check_quote_fidelity.py", "--check"]),
+    ("check_locator_plausibility",
+     ["python3", "tools/check_locator_plausibility.py", "--check"]),
 ]
 
 # Checks that cannot run in CI, with the reason. Recorded in the status file
