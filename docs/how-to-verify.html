@@ -42,7 +42,14 @@
 <p>Exit status 0 means all eight passed. The Python suite is 405 tests and the Node suite is 3 tests at the time of writing; both finish in seconds and need no network.</p>
 <p>Checks that need network access or external packages (OCR, pymupdf, downloads) belong to the second family. They are never run from <code>check_all.sh</code>. Run them explicitly with:</p>
 <pre><code>bash check_all_external.sh</code></pre>
-<p>That script runs <code>check_pdf_fingerprints.py --check</code>, <code>check_web_fingerprints.py --check</code>, <code>verify_sources.py</code>, <code>verify_ledger_values.py --text-dir .verify/text --check</code> and <code>verify_values.py</code>. It may fail on a clean clone without network or without the OCR stack; that is expected and is recorded in the family table below.</p>
+<h2>Two families, in plain words</h2>
+<ul><li><strong>First family (offline).</strong> These run every time, on any clone, with nothing</li></ul>
+<p>  but Python 3 and Node. They need no network, no paid access and no extra   packages. They are the ones <code>check_all.sh</code> runs. If one of them is red, the corpus has an internal inconsistency.</p>
+<ul><li><strong>Second family (external, nightly).</strong> These need the network, external</li></ul>
+<p>  packages (OCR, pymupdf), or files we do not ship (the PDFs under   <code>.verify/</code>, the web archive under <code>.web-archive/</code>, the extracted text under   <code>.verify/text/</code>). They run once a day and on every push, and their results   are recorded in <code>docs/reports/external-checks-status.json</code>. On a clean clone   without network they may be red; that is expected and is not a defect in the corpus. Each red row states why it could not run.</p>
+<p>That script runs <code>run_external_checks.py</code>, which runs, in order:</p>
+<ol><li><code>python3 tools/check_pdf_fingerprints.py --check</code></li><li><code>python3 tools/check_web_fingerprints.py --check</code></li><li><code>python3 tools/verify_sources.py</code></li><li><code>python3 tools/verify_ledger_values.py --text-dir .verify/text</code></li><li><code>python3 tools/verify_values.py --text-dir .verify/text</code></li><li><code>python3 tools/check_quote_fidelity.py --check</code></li><li><code>python3 tools/check_locator_plausibility.py --check</code></li></ol>
+<p>It may fail on a clean clone without network or without the OCR stack; that is expected and is recorded in the family table below and in <code>docs/reports/external-checks-status.json</code>.</p>
 <h2>The controls, one by one</h2>
 <h3>Citation resolution</h3>
 <p>Command:</p>
@@ -204,6 +211,20 @@ python3 tools/check_web_fingerprints.py --check</code></pre>
 <p>What it does not prove: a value whose source text was never extracted. A missing text file is <code>never-verified</code>, not a pass.</p>
 <p>Expected output: exit 0 with no mismatch.</p>
 <p>Weakness: this control needs one text file per source key under <code>&lt;text-dir&gt;/&lt;key&gt;.txt</code>, with optional page markers such as <code>===== PDFPAGE 94 =====</code>. Without those files it reports <code>never-verified</code> for every entry. The repository ships 52 of the 94 text files under <code>.verify/text/</code>; the rest belong to image-only PDFs and need the OCR path in <code>requirements.txt</code> (<code>tools/ocr_image_pages.py</code>). PDF text is extracted from compressed streams and the repository adds no PDF library beyond <code>pymupdf</code>.</p>
+<h3>Quote fidelity</h3>
+<p>Command:</p>
+<pre><code>python3 tools/check_quote_fidelity.py --check</code></pre>
+<p>What it proves: every phrase in quotation marks in a citation locator (for example <code>&quot;What happens next&quot;</code>) actually appears in the held archive text of that source. Each citation is classified into one of four groups: identical, identical except for punctuation or spacing, different in some words (both versions shown), or not found. The control fails only on the fourth group.</p>
+<p>What it does not prove: that the source says what the sentence claims, only that the quoted words are there. It also reports when a source's fingerprint changed between the declared and the fetched version, so a reader can see which citations rest on a changed page.</p>
+<p>Expected output: <code>Quote fidelity: G1=&lt;n&gt; G2=0 G3=1 G4=0 not_available=2 changed_sources=1</code> (exit 0). The counts change as the corpus grows; G4 must be 0 and <code>changed_sources</code> is a number to watch, not a failure.</p>
+<p>Weakness: this control needs the held archive text under <code>.verify/text/</code>. Without it, every citation is <code>not_available</code>. The text files are shipped for 52 of the 94 source keys.</p>
+<h3>Locator plausibility</h3>
+<p>Command:</p>
+<pre><code>python3 tools/check_locator_plausibility.py --check</code></pre>
+<p>What it proves: for every citation that declares a page or a section, the locator is compared with the held archive text. A citation is classified as plausible (page within the document and covered by extracted text, cited section present), out of range (cited page higher than the number of pages), or implausible (page exists but has no extracted text, or the cited section or quoted name does not appear). The control fails only on out-of-range locators; implausible ones are a number to watch.</p>
+<p>What it does not prove: that the page or section is the right one for the sentence. It checks that the locator points at something that exists in the document, not that the sentence's claim rests on it.</p>
+<p>Expected output: <code>Locator plausibility: plausible=&lt;n&gt; out_of_range=0 implausible=&lt;n&gt; not_available=2</code> (exit 0). <code>out_of_range</code> must be 0.</p>
+<p>Weakness: this control needs the held archive text under <code>.verify/text/</code>, with page markers such as <code>===== PDFPAGE 94 =====</code>. Without those files the citation is <code>not_available</code>.</p>
 <h3>Build pages</h3>
 <p>Commands:</p>
 <pre><code>python3 tools/build_reference_pages.py --check
@@ -261,6 +282,7 @@ node --test &quot;tests/**/*.js&quot;</code></pre>
 <tr><td>Source verification (<code>verify_sources.py</code>)</td><td>Second</td><td>Downloads 138 files over the network.</td></tr>
 <tr><td>Ledger values (<code>verify_ledger_values.py</code>)</td><td>Second</td><td>Needs the OCR stack and the OCR text files for 7 rows.</td></tr>
 <tr><td>Quote fidelity (<code>tools/check_quote_fidelity.py</code>)</td><td>Second</td><td>Needs the held archive text under <code>.verify/text/</code>; fails only on quotes not found.</td></tr>
+<tr><td>Locator plausibility (<code>tools/check_locator_plausibility.py</code>)</td><td>Second</td><td>Needs the held archive text under <code>.verify/text/</code>; fails only on locators whose cited page is higher than the document's page count.</td></tr>
 <tr><td>Value verification (<code>verify_values.py</code>)</td><td>Second</td><td>Needs extracted text files under <code>.verify/text/</code>; 42 of the 94 are missing without OCR.</td></tr>
 </tbody></table>
 <h3>What is lost by skipping the second family</h3>
@@ -277,17 +299,17 @@ node --test &quot;tests/**/*.js&quot;</code></pre>
 <p>the fingerprint with the declared procedure and compare it with the report.</p>
 <h3>Observed runs of the second family</h3>
 <p>The date and the per-check result below are generated from <code>docs/reports/external-checks-status.json</code> by <code>tools/build_verify_page.py</code>. They are not written by hand: the file is committed by the <code>external-checks</code> workflow (run on every push to <code>main</code> and once a day) or by a local run of <code>bash check_all_external.sh</code>. A reader can check the machine-readable record in <code>docs/reports/external-checks-status.json</code> (date, run id, one row per check). <code>tools/check_external_status.py --check</code> fails when the date shown on this page differs from the date in that file.</p>
-<p>Run on 2026-12-15 (run id 49478978258). Checks actually run: 7.</p>
+<p>Run on 2026-12-15 (run id 49480929515). Checks actually run: 7.</p>
 <table>
 <thead><tr><th>Control (command)</th><th>Status</th><th>Duration (s)</th><th>Detail</th></tr></thead>
 <tbody>
-<tr><td><code>python3 tools/check_pdf_fingerprints.py --check</code></td><td>pass</td><td>22.2</td><td>OK: every source card is in the fingerprint report (140 cards, 76 with held PDF)</td></tr>
-<tr><td><code>python3 tools/check_web_fingerprints.py --check</code></td><td>pass</td><td>0.1</td><td>OK: every web source is in the fingerprint report (14 sources)</td></tr>
-<tr><td><code>python3 tools/verify_sources.py</code></td><td>pass</td><td>337.5</td><td>Block: 140 of 140 cards reached a verdict in 337.4s; 0 cards are in other blocks and were not checked by this run.</td></tr>
-<tr><td><code>python3 tools/verify_ledger_values.py --text-dir .verify/text</code></td><td>pass</td><td>0.7</td><td>summary: /home/runner/work/telecom-scope3-transition/telecom-scope3-transition/docs/reports/ledger-values.md</td></tr>
+<tr><td><code>python3 tools/check_pdf_fingerprints.py --check</code></td><td>pass</td><td>15.9</td><td>OK: every source card is in the fingerprint report (140 cards, 76 with held PDF)</td></tr>
+<tr><td><code>python3 tools/check_web_fingerprints.py --check</code></td><td>pass</td><td>0.0</td><td>OK: every web source is in the fingerprint report (14 sources)</td></tr>
+<tr><td><code>python3 tools/verify_sources.py</code></td><td>pass</td><td>312.8</td><td>Block: 140 of 140 cards reached a verdict in 312.7s; 0 cards are in other blocks and were not checked by this run.</td></tr>
+<tr><td><code>python3 tools/verify_ledger_values.py --text-dir .verify/text</code></td><td>pass</td><td>0.6</td><td>summary: /home/runner/work/telecom-scope3-transition/telecom-scope3-transition/docs/reports/ledger-values.md</td></tr>
 <tr><td><code>python3 tools/verify_values.py --text-dir .verify/text</code></td><td>pass</td><td>0.1</td><td>declared arithmetic applied: 0</td></tr>
-<tr><td><code>python3 tools/check_quote_fidelity.py --check</code></td><td>pass</td><td>0.4</td><td>SBTI-CNZ-V2-CLAR-2026: 512b8e62e1917d697d14a20c2e14142e10d6e87550574e0c403dd834c24fb5ad != 4ff53a29838c0bc8126c60619f60ae0ba43e018d0dca92b9967e64af7fd59002</td></tr>
-<tr><td><code>python3 tools/check_locator_plausibility.py --check</code></td><td>pass</td><td>0.9</td><td>Locator plausibility: plausible=52 out_of_range=0 implausible=0 not_available=2</td></tr>
+<tr><td><code>python3 tools/check_quote_fidelity.py --check</code></td><td>pass</td><td>0.3</td><td>SBTI-CNZ-V2-CLAR-2026: 512b8e62e1917d697d14a20c2e14142e10d6e87550574e0c403dd834c24fb5ad != 4ff53a29838c0bc8126c60619f60ae0ba43e018d0dca92b9967e64af7fd59002</td></tr>
+<tr><td><code>python3 tools/check_locator_plausibility.py --check</code></td><td>pass</td><td>0.7</td><td>Locator plausibility: plausible=52 out_of_range=0 implausible=0 not_available=2</td></tr>
 </tbody></table>
 <h4>Not executable in CI</h4>
 <ul>
@@ -298,7 +320,7 @@ node --test &quot;tests/**/*.js&quot;</code></pre>
 <li><code>verify_sources (chunked)</code> — the --chunk-size/--chunk-index split is only used to spread a run across machines; it is not a separate check.</li>
 </ul>
 <!-- external-checks-date: 2026-12-15 -->
-<!-- external-checks-run-id: 49478978258 -->
+<!-- external-checks-run-id: 49480929515 -->
 <p>Controls that have never been run in this environment:</p>
 <ul><li><code>python3 tools/pdf_text_fingerprint.py --pdf &lt;file.pdf&gt;</code>: needs one specific</li></ul>
 <p>  held PDF chosen by the reader.</p>
