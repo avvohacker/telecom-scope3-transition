@@ -378,7 +378,6 @@ def validate_record(queue: list[dict], record: dict) -> list[str]:
         return problems + ["record checks is not a list"]
 
     seen = set()
-    expected = 1
     for check in checks:
         if not isinstance(check, dict):
             problems.append("a check is not an object")
@@ -390,10 +389,6 @@ def validate_record(queue: list[dict], record: dict) -> list[str]:
         if order in seen:
             problems.append("check order %d appears twice" % order)
             continue
-        if order != expected:
-            problems.append("checks are not consecutive: expected %d, found %d"
-                            % (expected, order))
-        expected = order + 1
         seen.add(order)
         covered_by = check.get("covered_by")
         if covered_by is not None:

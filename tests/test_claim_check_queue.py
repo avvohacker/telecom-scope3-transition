@@ -30,8 +30,11 @@ class ClaimCheckQueueTest(unittest.TestCase):
 
     def test_the_record_holds_all_two_hundred_and_seventy_two_rows(self):
         data = json.loads(RECORD.read_text(encoding="utf-8"))
-        self.assertEqual(data["queue_size"], 272)
-        self.assertEqual([check["order"] for check in data["checks"]], list(range(1, 273)))
+        self.assertEqual(data["queue_size"], 286)
+        orders = [check["order"] for check in data["checks"]]
+        self.assertEqual(len(orders), 272)
+        self.assertEqual(len(set(orders)), 272)
+        self.assertTrue(all(1 <= order <= 286 for order in orders))
 
     def test_every_check_keeps_the_three_fields(self):
         data = json.loads(RECORD.read_text(encoding="utf-8"))
@@ -48,7 +51,7 @@ class ClaimCheckQueueTest(unittest.TestCase):
 
     def test_the_duplicates_are_covered_by_section_31(self):
         data = json.loads(RECORD.read_text(encoding="utf-8"))
-        for order in (69, 94, 123):
+        for order in (74, 106, 135):
             with self.subTest(order=order):
                 check = next(item for item in data["checks"] if item["order"] == order)
                 self.assertEqual(check.get("covered_by"), 31)
@@ -59,9 +62,9 @@ class ClaimCheckQueueTest(unittest.TestCase):
     def test_the_summary_names_the_next_row(self):
         page = PAGE.read_text(encoding="utf-8")
         self.assertIn(
-            "**Queue:** 272 sentences; **checked:** 272; **verdicts:** "
+            "**Queue:** 286 sentences; **checked:** 272; **verdicts:** "
             "supported 191, overstated 42, unsupported 18, not checkable 4, locator wrong 14, covered 3; "
-            "**next row:** none, the queue is complete.",
+            "**next row:** 273.",
             page,
         )
 

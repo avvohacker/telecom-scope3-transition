@@ -196,6 +196,16 @@ python3 tools/check_web_fingerprints.py --check</code></pre>
 <pre><code>python3 tools/check_source_registry_parity.py --check</code></pre>
 <p>What it proves: the internal source-access registry (<code>docs/reports/source-access-status.md</code>) and the public table on this page agree entry by entry: same sources on both sides, and, for each source, the same access category, verification status, fingerprint (SHA-256) and date. Ordering and date format are normalised, so a reordered list or a differently formatted date does not fail. A source that exists in one copy but not the other, or whose category, status, fingerprint or date differs, fails with the source's name.</p>
 <p>Report: <code>docs/reports/source-access-status.md</code>.</p>
+<h3>Published claims</h3>
+<p>Command:</p>
+<pre><code>python3 tools/check_published_claims.py --check</code></pre>
+<p>What it proves: no claim marked <code>unsupported</code> in <code>docs/reports/claim-check-queue.json</code> appears verbatim in the published site pages or the derived exports the site shows. Attenuated or rewritten forms, and overstated claims, are counted in a separate group and never fail, because they are work already done, not a defect.</p>
+<p>Report: <code>docs/reports/published-claims.md</code>.</p>
+<h3>Published claims review integrity</h3>
+<p>Command:</p>
+<pre><code>python3 tools/check_published_claims_review.py</code></pre>
+<p>What it proves: every row of <code>docs/reports/published-claims-review.md</code> still matches the published site — the current text exists in the cited file, its SHA-256 fingerprint matches the one printed in the sheet, and the text does not appear in any other published file beyond the one the row names.</p>
+<p>Report: <code>docs/reports/published-claims-review.md</code>.</p>
 <h3>Source claim census</h3>
 <p>Command:</p>
 <pre><code>python3 tools/check_source_claim_census.py --check</code></pre>
