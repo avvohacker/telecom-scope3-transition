@@ -60,6 +60,11 @@ def convert(md):
             out.append("__EXTERNAL_CHECKS_STATUS_TABLE__")
             i += 1
             continue
+        # source access status table injected from source-access-status.md
+        if line.strip() == "<!-- SOURCE_ACCESS_STATUS_TABLE -->":
+            out.append("__SOURCE_ACCESS_STATUS_TABLE__")
+            i += 1
+            continue
         # fenced code block
         if line.strip().startswith("```"):
             code_lines = []
@@ -166,6 +171,113 @@ def render_status_table(status):
     return "\n".join(parts)
 
 
+def parse_source_access_report(report_text):
+    """Parse docs/reports/source-access-status.md into per-source records.
+
+    Returns a list of dicts: key, category, original_url, archive_url,
+    capture_date, fingerprint, note.
+    """
+    records = []
+    # split by ## sections
+    sections = re.split(r"^## ", report_text, flags=re.M)
+    for sec in sections:
+        head = sec.split("\n", 1)[0].strip().lower()
+        if "archive copies found" in head:
+            category = "verified via archive copy"
+        elif "not verifiable without access" in head:
+            category = "not verifiable without access"
+        elif "pdf editions checked" in head:
+            category = "verified"
+        else:
+            continue
+        lines = sec.splitlines()
+        # find table rows
+        rows = []
+        for line in lines:
+            s = line.strip()
+            if not s.startswith("|"):
+                continue
+            cells = [c.strip() for c in s.strip().strip("|").split("|")]
+            # skip header and separator
+            if all(re.fullmatch(r"[-: ]+", c) for c in cells if c):
+                continue
+            if cells and cells[0].lower().startswith("source key"):
+                continue
+            if cells and cells[0].lower().startswith("source"):
+                continue
+            rows.append(cells)
+        for cells in rows:
+            if not cells or not cells[0]:
+                continue
+            key = cells[0].strip().strip("`")
+            if category == "verified via archive copy":
+                # Source key | Original URL | Archive copy URL | Capture date | Fingerprint | Pages
+                original = cells[1] if len(cells) > 1 else ""
+                archive = cells[2] if len(cells) > 2 else ""
+                capture = cells[3] if len(cells) > 3 else ""
+                fp = cells[4].strip().strip("`") if len(cells) > 4 else ""
+                records.append({"key": key, "category": category,
+                               "original_url": original, "archive_url": archive,
+                               "capture_date": capture, "fingerprint": fp,
+                               "note": "Archive copy of the published PDF; not the publisher page."})
+            elif category == "not verifiable without access":
+                # Source key | Original URL | Why no public copy exists
+                original = cells[1] if len(cells) > 1 else ""
+                reason = cells[2] if len(cells) > 2 else ""
+                records.append({"key": key, "category": category,
+                               "original_url": original, "archive_url": "",
+                               "capture_date": "", "fingerprint": "",
+                               "note": reason})
+            else:
+                # Source key | SHA-256 | Bytes | Pages | Result
+                sha = cells[1].strip().strip("`") if len(cells) > 1 else ""
+                result = cells[4] if len(cells) > 4 else ""
+                records.append({"key": key, "category": category,
+                               "original_url": "", "archive_url": "",
+                               "capture_date": "", "fingerprint": sha,
+                               "note": result})
+    return records
+
+
+def render_source_access_table(report_text):
+    records = parse_source_access_report(report_text)
+    if not records:
+        return ("<p>No source access status has been recorded yet. Run "
+                "<code>python3 tools/check_source_access_status.py --check</code>.</p>")
+    parts = []
+    parts.append("<p>%d sources: %d verified, %d verified via archive copy, "
+                 "%d not verifiable without access, %d different edition.</p>"
+                 % (len(records),
+                    sum(1 for r in records if r["category"] == "verified"),
+                    sum(1 for r in records if r["category"] == "verified via archive copy"),
+                    sum(1 for r in records if r["category"] == "not verifiable without access"),
+                    sum(1 for r in records if r["category"] == "different edition")))
+    parts.append("<table>")
+    parts.append("<thead><tr><th>Source</th><th>Access category</th>"
+                 "<th>Where to read it</th></tr></thead>")
+    parts.append("<tbody>")
+    for r in records:
+        key = r["key"]
+        cat = r["category"]
+        if cat == "verified via archive copy":
+            where = ("Original (publisher): %s<br>Archive copy: %s<br>"
+                     "Capture date (UTC): %s<br>Fingerprint (SHA-256): %s"
+                     % (r["original_url"], r["archive_url"], r["capture_date"],
+                        r["fingerprint"]))
+        elif cat == "not verifiable without access":
+            where = ("Original (publisher): %s<br>What is needed: %s"
+                     % (r["original_url"], r["note"]))
+        else:
+            where = ("Fingerprint (SHA-256): %s<br>%s" % (r["fingerprint"], r["note"]))
+        parts.append("<tr><td><code>%s</code></td><td>%s</td><td>%s</td></tr>"
+                     % (key, cat, where))
+    parts.append("</tbody></table>")
+    # marker for the guardian
+    parts.append("<!-- source-access-status-keys: %s -->"
+                 % ",".join(r["key"] for r in records))
+    return "\n".join(parts)
+
+
 def build_html(body):
     return """<!doctype html>
 <html lang="en">
@@ -227,6 +339,12 @@ def main(argv=None):
             status = None
     table_html = render_status_table(status)
     body = body.replace("__EXTERNAL_CHECKS_STATUS_TABLE__", table_html)
+
+    # source access status table from the report
+    report_path = ROOT / "docs" / "reports" / "source-access-status.md"
+    report_text = report_path.read_text(encoding="utf-8") if report_path.is_file() else ""
+    sa_html = render_source_access_table(report_text)
+    body = body.replace("__SOURCE_ACCESS_STATUS_TABLE__", sa_html)
     content = build_html(body)
 
     if args.check:

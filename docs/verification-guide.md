@@ -419,6 +419,37 @@ and not shipped; on a clean checkout it cannot regenerate its report.
 
 Report: `docs/reports/web-fingerprints.md`.
 
+### Source access status
+
+Command:
+
+```
+python3 tools/check_source_access_status.py --check
+```
+
+What it proves: the report `docs/reports/source-access-status.md` and the
+public table below agree with the committed source cards. A source cannot move
+between the four access categories (verified, verified via archive copy, not
+verifiable without access, different edition) without regenerating the report,
+and every source in the report must appear on this page with the same category.
+
+What it does not prove: that a source behind a paywall can be read today. It
+records a snapshot of what is publicly reachable; access can change at any time.
+
+For a reader who finds a citation and cannot open the source: a paywalled or
+bot-filtered source is not a fake citation. Publishers put many documents
+behind a login or a fee, and a bot filter can block a scripted fetch while a
+browser session still renders the page. The register below records, for each of
+the 14 sources the fetcher could not read or could not fingerprint, which of
+the four cases applies. Where a public archive copy exists, its address and
+capture date are given so the reader can fetch the same bytes we did. Where no
+public copy exists, the row states what a person with access must do. No
+citation, corpus page, number or conclusion changes because of this table.
+
+<!-- SOURCE_ACCESS_STATUS_TABLE -->
+
+Report: `docs/reports/source-access-status.md`.
+
 ### Value verification
 
 Command:

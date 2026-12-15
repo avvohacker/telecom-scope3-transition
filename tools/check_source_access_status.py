@@ -35,6 +35,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "docs" / "reports" / "source-access-status.md"
+PAGE = ROOT / "docs" / "how-to-verify.html"
 SOURCES_DIR = ROOT / "sources"
 VERIFY_DIR = ROOT / ".verify"
 
@@ -186,6 +187,13 @@ def main(argv=None):
 
     recorded, recorded_sha = parse_report(text)
 
+    # Parse the published verification page's source access table.
+    page_categories = {}
+    if PAGE.is_file():
+        page_text = PAGE.read_text(encoding="utf-8")
+        for m in re.finditer(r"<tr><td><code>([a-z0-9-]+)</code></td><td>([^<]+)</td>", page_text):
+            page_categories[m.group(1)] = m.group(2).strip()
+
     defects = []
     all_keys = PDF_KEYS + WEB_KEYS
     for key in all_keys:
@@ -207,6 +215,14 @@ def main(argv=None):
                     defects.append("SHA-256 changed for %s: report %s, card %s"
                                    % (key, recorded_sha[key], card_sha))
 
+    # Page checks: every source in the report must appear on the page with
+    # the same category; a missing or mismatched entry fails.
+    for key in all_keys:
+        if key not in page_categories:
+            defects.append("source %s missing from the published verification page" % key)
+        elif page_categories[key] != recorded.get(key):
+            defects.append("category on the published page differs for %s: page says %r, report says %r"
+                           % (key, page_categories[key], recorded.get(key)))
     for key, cat in recorded.items():
         if cat not in CATEGORIES:
             defects.append("unknown category %r for %s" % (cat, key))
