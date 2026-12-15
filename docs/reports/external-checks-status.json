@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "run_id": "49456191731",
+  "run_id": "49458415961",
   "workflow": "external-checks",
   "checks_run": 5,
   "checks": [
@@ -9,7 +9,7 @@
       "command": "python3 tools/check_pdf_fingerprints.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 25.8,
+      "duration_seconds": 16.5,
       "detail": "OK: every source card is in the fingerprint report (140 cards, 76 with held PDF)"
     },
     {
@@ -25,15 +25,15 @@
       "command": "python3 tools/verify_sources.py",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 255.1,
-      "detail": "Block: 140 of 140 cards reached a verdict in 255.0s; 0 cards are in other blocks and were not checked by this run."
+      "duration_seconds": 296.7,
+      "detail": "Block: 140 of 140 cards reached a verdict in 296.7s; 0 cards are in other blocks and were not checked by this run."
     },
     {
       "name": "verify_ledger_values",
       "command": "python3 tools/verify_ledger_values.py --text-dir .verify/text",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.7,
+      "duration_seconds": 0.5,
       "detail": "summary: /home/runner/work/telecom-scope3-transition/telecom-scope3-transition/docs/reports/ledger-values.md"
     },
     {
