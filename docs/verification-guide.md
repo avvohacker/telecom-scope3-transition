@@ -43,7 +43,7 @@ bash check_all_external.sh
 ```
 
 That script runs `check_pdf_fingerprints.py --check`, `check_web_fingerprints.py --check`,
-`verify_sources.py`, `verify_ledger_values.py --text-dir .verify/text` and
+`verify_sources.py`, `verify_ledger_values.py --text-dir .verify/text --check` and
 `verify_values.py`. It may fail on a clean clone without network or without the
 OCR stack; that is expected and is recorded in the family table below.
 
@@ -197,7 +197,7 @@ must read `source_page`, not `page`.
 Command:
 
 ```
-python3 tools/check_table_prose.py
+python3 tools/check_table_prose.py --check
 ```
 
 What it proves: the numbers printed in the prose of the corpus agree with the
@@ -214,7 +214,7 @@ Expected output: exit 0 with no mismatch lines.
 Command:
 
 ```
-python3 tools/check_site_numbers.py
+python3 tools/check_site_numbers.py --check
 ```
 
 What it proves: the numbers shown on the published site agree with the numbers
@@ -278,7 +278,7 @@ Expected output: exit 0.
 Command:
 
 ```
-python3 tools/verify_ledger_values.py
+python3 tools/verify_ledger_values.py --check
 ```
 
 What it proves: the numerical values in the number ledgers agree with the values
@@ -450,12 +450,31 @@ citation, corpus page, number or conclusion changes because of this table.
 
 Report: `docs/reports/source-access-status.md`.
 
+### Source claim census
+
+Command:
+
+```
+python3 tools/check_source_claim_census.py --check
+```
+
+What it proves: the census `docs/reports/source-claim-census.md` agrees with the
+corpus. A source cited by a published claim cannot be missing from the census,
+and a source in the census must be cited by at least one published claim.
+
+What it does not prove: that the claim is correct, or that the source can be
+read. It checks accounting between the census and the corpus.
+
+Expected output: `OK: source claim census matches the corpus (3 cited, 5 not cited)`.
+
+Report: `docs/reports/source-claim-census.md`.
+
 ### Value verification
 
 Command:
 
 ```
-python3 tools/verify_values.py --text-dir .verify/text
+python3 tools/verify_values.py --text-dir .verify/text --check
 ```
 
 What it proves: the numerical values in `docs/values.json` appear in the

@@ -42,7 +42,7 @@
 <p>Exit status 0 means all eight passed. The Python suite is 405 tests and the Node suite is 3 tests at the time of writing; both finish in seconds and need no network.</p>
 <p>Checks that need network access or external packages (OCR, pymupdf, downloads) belong to the second family. They are never run from <code>check_all.sh</code>. Run them explicitly with:</p>
 <pre><code>bash check_all_external.sh</code></pre>
-<p>That script runs <code>check_pdf_fingerprints.py --check</code>, <code>check_web_fingerprints.py --check</code>, <code>verify_sources.py</code>, <code>verify_ledger_values.py --text-dir .verify/text</code> and <code>verify_values.py</code>. It may fail on a clean clone without network or without the OCR stack; that is expected and is recorded in the family table below.</p>
+<p>That script runs <code>check_pdf_fingerprints.py --check</code>, <code>check_web_fingerprints.py --check</code>, <code>verify_sources.py</code>, <code>verify_ledger_values.py --text-dir .verify/text --check</code> and <code>verify_values.py</code>. It may fail on a clean clone without network or without the OCR stack; that is expected and is recorded in the family table below.</p>
 <h2>The controls, one by one</h2>
 <h3>Citation resolution</h3>
 <p>Command:</p>
@@ -87,13 +87,13 @@
 <p>Weakness: a "page" that names only a chapter or section (no page number) is accepted when the proof page is recorded in <code>source_page</code>. The derived <code>page</code> field is empty by design for those rows. A reader who wants the page number must read <code>source_page</code>, not <code>page</code>.</p>
 <h3>Table prose coherence</h3>
 <p>Command:</p>
-<pre><code>python3 tools/check_table_prose.py</code></pre>
+<pre><code>python3 tools/check_table_prose.py --check</code></pre>
 <p>What it proves: the numbers printed in the prose of the corpus agree with the numbers in the tables, where a table and the prose next to it state the same figure.</p>
 <p>What it does not prove: that the figures themselves are true. It checks agreement between two places in our own text.</p>
 <p>Expected output: exit 0 with no mismatch lines.</p>
 <h3>Site numbers</h3>
 <p>Command:</p>
-<pre><code>python3 tools/check_site_numbers.py</code></pre>
+<pre><code>python3 tools/check_site_numbers.py --check</code></pre>
 <p>What it proves: the numbers shown on the published site agree with the numbers in the corpus and the ledgers.</p>
 <p>What it does not prove: that the underlying source values are true. It checks the site against our own records.</p>
 <p>Expected output: exit 0.</p>
@@ -117,7 +117,7 @@
 <p>Expected output: exit 0.</p>
 <h3>Ledger values</h3>
 <p>Command:</p>
-<pre><code>python3 tools/verify_ledger_values.py</code></pre>
+<pre><code>python3 tools/verify_ledger_values.py --check</code></pre>
 <p>What it proves: the numerical values in the number ledgers agree with the values recorded in the source cards and the extracted source text, where extracted text is available.</p>
 <p>What it does not prove: a value in a source we never extracted. A missing text file is reported as <code>never-verified</code>, not as a pass.</p>
 <p>Expected output: exit 0 with no mismatch.</p>
@@ -183,9 +183,16 @@ python3 tools/check_web_fingerprints.py --check</code></pre>
 </tbody></table>
 <!-- source-access-status-keys: cordella-2021,bieser-2024,mytton-network-energy-power-model-2024,belkhir-elmeligi-ict-footprint-2018,radonjic-tompa-telecom-scope3-2018,malmodin-ict-sector-2020-outcome,lovehagen-user-devices-embodied-2023,iea-2025,malmodin-lunden-ict-em-2018,vodafone-esg-2025,vodafone-climate-transition-plan-2025-2027,ghgp-scope2-guidance-2015,ghgp-corp-2004,ghgp-ict-sector-guidance-2017 -->
 <p>Report: <code>docs/reports/source-access-status.md</code>.</p>
+<h3>Source claim census</h3>
+<p>Command:</p>
+<pre><code>python3 tools/check_source_claim_census.py --check</code></pre>
+<p>What it proves: the census <code>docs/reports/source-claim-census.md</code> agrees with the corpus. A source cited by a published claim cannot be missing from the census, and a source in the census must be cited by at least one published claim.</p>
+<p>What it does not prove: that the claim is correct, or that the source can be read. It checks accounting between the census and the corpus.</p>
+<p>Expected output: <code>OK: source claim census matches the corpus (3 cited, 5 not cited)</code>.</p>
+<p>Report: <code>docs/reports/source-claim-census.md</code>.</p>
 <h3>Value verification</h3>
 <p>Command:</p>
-<pre><code>python3 tools/verify_values.py --text-dir .verify/text</code></pre>
+<pre><code>python3 tools/verify_values.py --text-dir .verify/text --check</code></pre>
 <p>What it proves: the numerical values in <code>docs/values.json</code> appear in the extracted source text, near the anchor the card or the ledger names. The number must stand near the entry it belongs to, not anywhere on the page.</p>
 <p>What it does not prove: a value whose source text was never extracted. A missing text file is <code>never-verified</code>, not a pass.</p>
 <p>Expected output: exit 0 with no mismatch.</p>
