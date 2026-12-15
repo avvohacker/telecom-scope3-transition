@@ -38,6 +38,7 @@ run_check "citation resolution" python3 tools/lint_citations.py
 run_check "coverage register" python3 tools/check_coverage.py --check
 run_check "coverage proof" python3 tools/check_coverage_proof.py --check
 run_check "claim-queue proof" python3 tools/check_claim_queue_proof.py --check
+run_check "proposal quotes" python3 tools/check_proposal_quotes.py --check
 run_check "verification guide audit" python3 tools/check_verification_guide.py --check
 run_check "PDF fingerprints" python3 tools/check_pdf_fingerprints.py --check
 run_check "web fingerprints" python3 tools/check_web_fingerprints.py --check
