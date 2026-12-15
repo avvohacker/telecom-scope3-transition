@@ -473,6 +473,24 @@ citation, corpus page, number or conclusion changes because of this table.
 
 Report: `docs/reports/source-access-status.md`.
 
+### Source registry parity
+
+Command:
+
+```
+python3 tools/check_source_registry_parity.py --check
+```
+
+What it proves: the internal source-access registry (`docs/reports/source-access-status.md`)
+and the public table on this page agree entry by entry: same sources on both sides,
+and, for each source, the same access category, verification status, fingerprint
+(SHA-256) and date. Ordering and date format are normalised, so a reordered list
+or a differently formatted date does not fail. A source that exists in one copy
+but not the other, or whose category, status, fingerprint or date differs, fails
+with the source's name.
+
+Report: `docs/reports/source-access-status.md`.
+
 ### Source claim census
 
 Command:
