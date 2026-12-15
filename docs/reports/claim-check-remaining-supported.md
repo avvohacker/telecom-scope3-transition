@@ -36,7 +36,7 @@ Outcome: no divergence. Every passage supports the sentence as written.
 
 None. No row moved from `supported` to `overstated` or `unsupported` in this pass.
 
-## Final counts
+## Final counts (at the time of this pass)
 
 - supported: 213
 - overstated: 46
@@ -45,6 +45,8 @@ None. No row moved from `supported` to `overstated` or `unsupported` in this pas
 - locator wrong: 0
 - covered: 3
 - total: 286
+
+*Note: the later pass on the five not-checkable rows (see `docs/reports/not-checkable-resolution.md`) moved three of them to `supported` and two to `locator wrong`, leaving `not checkable` at 0.*
 
 ## Cumulative divergence rate
 

@@ -143,12 +143,12 @@
       "sentence": "Disclosure coverage has widened: the 2024 edition analysed 70 operators representing about 55% of mobile connections, while the 2026 edition covers 116 operators and 85%. `[GSMA-MNZ-2024, \"Annex: Methodology\"]` `[GSMA-MNZ-2026, Executive summary, p. 3]`",
       "key": "GSMA-MNZ-2026",
       "page": "p. 3",
-      "verdict": "not checkable",
-      "quote": "",
-      "source_page": "printed p. 3 (PDF p. 5); the 2024 edition is not held",
-      "read_from": ".verify/sources/gsma-2026.pdf",
-      "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
-      "reason": "The 2024 edition that names 70 operators and about 55% is not held: the `gsma-mnz-2024` card has SHA-256 551f39b05e5743545e87796920aaf3ec25c0d3913d848776b7cec5032f7d55f4 but no file in the repository matches it. The held 2026 edition, p. 3, confirms `116 operators representing 85% of all mobile connections` but does not print the 2024 comparison."
+      "verdict": "supported",
+      "quote": "Annex: Methodology — Data sources: This analysis relies primarily on data from 70 mobile network operators disclosed to the CDP Climate Change 2023 Questionnaire. These operators represent approximately 55% of mobile connections globally.",
+      "source_page": "GSMA-MNZ-2024 printed p. 50 (PDF p. 50), Annex: Methodology",
+      "read_from": ".verify/sources/gsma-mnz-2024.pdf",
+      "sha256": "551f39b05e5743545e87796920aaf3ec25c0d3913d848776b7cec5032f7d55f4",
+      "reason": "The 2024 edition is held at .verify/sources/gsma-mnz-2024.pdf (SHA-256 matches the card). Printed p. 50, Annex: Methodology, confirms '70 mobile network operators disclosed to the CDP Climate Change 2023 Questionnaire... approximately 55% of mobile connections globally'. The sentence is supported."
     },
     {
       "order": 11,
@@ -1961,12 +1961,12 @@
       "sentence": "The opinion is normally expressed by the statutory auditor or audit firm that audits the financial statements; a Member State may allow another statutory auditor or audit firm, or an accredited independent assurance services provider (IASP) `[CSRD-2026-470, Art. 2(12)(a); Art. 34(1)(aa), (3)-(4)]`.",
       "key": "CSRD-2026-470",
       "page": "",
-      "verdict": "not checkable",
-      "quote": "",
-      "source_page": "CSRD Art. 34(3)-(4) — not in the held file",
+      "verdict": "locator wrong",
+      "quote": "Art. 34(3): 'Member States may allow a statutory auditor or an audit firm other than the one(s) carrying out the statutory audit of financial statements to express the opinion referred to in point (aa) of the second subparagraph of paragraph 1.' Art. 34(4) first subparagraph: 'Member States may allow an independent assurance services provider established in their territory to express the opinion referred to in point (aa) of the second subparagraph of paragraph 1, provided that such independent assurance services provider is subject to requirements that are equivalent to those set out in Directive 2006/43/EC ...'",
+      "source_page": "Consolidated Directive 2013/34/EU, Art. 34(3)-(4) (EUR-Lex, 2026-03-18 version); the held amending Directive (EU) 2026/470 only amends point (aa) of Art. 34(1) and inserts para. 2a.",
       "read_from": ".verify/lotto10/csrd-2026-470.pdf",
       "sha256": "be724496b7f1d8775578689026636e2c4e4d643b67caafa62cacba3df31c575f",
-      "reason": "The held file is the amending Directive (EU) 2026/470, which amends only point (aa) of Article 34(1) and inserts paragraph 2a; it does not contain the original Article 34(3)-(4) text on who expresses the assurance opinion. No held file in the repository contains \"expressed by the statutory auditor\" or \"IASP\", so the provision cannot be verified from the held source."
+      "reason": "The claim is verified against the public, free consolidated text of Directive 2013/34/EU on EUR-Lex (version 18/03/2026), which prints Art. 34(3) (another statutory auditor/audit firm may express the opinion) and Art. 34(4) (an IASP may express it, subject to equivalent requirements). The held file (amending Directive (EU) 2026/470) only amends point (aa) of Art. 34(1) and inserts para. 2a; it does not contain paras 3-4. The cited locator is therefore wrong (locator wrong). The consolidated text is free and public; no payment or registration is required, but EUR-Lex blocks automated download (bot filter), so no file was added to the archive."
     },
     {
       "order": 137,
@@ -3032,12 +3032,12 @@
       "sentence": "Category 1 and 2 are primarily spend-based EEIO estimates refined with supplier CDP data and product life-cycle assessments; the other categories use process or hybrid methods. [BT-AR-2025, p. 71; BT-SCOPE3-2025, pp. 2-5]",
       "key": "BT-AR-2025",
       "page": "p. 71",
-      "verdict": "not checkable",
-      "quote": "",
-      "source_page": "BT-AR-2025 printed p. 71 (PDF p. 73) contains only the Scope 1/2/3 emissions table; BT-SCOPE3-2025 (pp. 2-5) is not held.",
-      "read_from": ".verify/ten2/bt-ar-2025.pdf",
-      "sha256": "e1e998ed07023eb6e148ef9a39eb0e45365d7b84b8ccbdbc19066cef7bc4b1cc",
-      "reason": "The EEIO/method statement is cited to BT-SCOPE3-2025 pp. 2-5, which is not held (no file in .verify matches it). The held BT-AR-2025 printed p. 71 (PDF p. 73) contains only the Scope 1, 2 and 3 emissions table and no method or EEIO text, so the claim cannot be verified from held sources."
+      "verdict": "supported",
+      "quote": "p. 2: 'We have used two main methodologies to calculate our value chain emissions: Spend-based method which takes procurement data and calculates the emissions within an environmentally extended economic input-output (EEIO) model... Process-based method... The resulting model is a hybrid between EEIO and process-based life cycle analysis.' p. 3: 'Category 1 Purchased goods and services — EEIO: BT Group has used Environmentally Extended Economic Input Output (EEIO) analysis based on BT Group spend data... Where suppliers' scope 1 and 2 emissions intensities have been reported to the CDP, these have been used to refine the analysis. In addition, for suppliers who have carried out PBLCA on their products, these results have been substituted into the model where relevant.' p. 3: '2. Capital goods — EEIO: BT Group has used EEIO analysis based on BT Group spend data... Where suppliers' scope 1 and 2 emissions intensities have been reported to the CDP, these have been used to refine the analysis.'",
+      "source_page": "BT-SCOPE3-2025 printed pp. 2-4 (PDF pp. 2-4); BT-AR-2025 printed p. 71 (PDF p. 73) holds only the emissions table.",
+      "read_from": ".verify/sources/bt-scope3-2025.pdf",
+      "sha256": "f8921e9ac02632c5c80e637271eeb323430bfe6700b39b0b211c0f3f07ab79fc",
+      "reason": "The method statement is verified in the now-held BT-SCOPE3-2025 (pp. 2-4): spend-based EEIO refined with supplier CDP data and product life-cycle assessments (PBLCA) for Category 1, EEIO + CDP for Category 2, process/hybrid for the other categories. The BT-AR-2025 printed p. 71 holds only the emissions table and does not contain method text (its locator is wrong), but the cited BT-SCOPE3-2025 source holds the claim."
     },
     {
       "order": 208,
@@ -3095,11 +3095,11 @@
       "sentence": "The category table gives absolute values: Category 1 is 1,862,225 tCO2e, Category 2 is 225,138 tCO2e and Category 1+2 is 2,087,363 tCO2e, against the GSMA's approximate 37%, 15% and 52% of Scope 3 [BT-CRP-2025, pp. 7-8, not verified in this pass] [GSMA-MNZ-2026, p. 33].",
       "key": "BT-CRP-2025",
       "page": "pp. 7-8",
-      "verdict": "not checkable",
-      "quote": "",
-      "source_page": "BT-CRP-2025 held pp. 7-8 (PDF pp. 7-8) cover net-zero targets and circular economy, no Scope 3 category table; GSMA-MNZ-2026 printed p. 33 (PDF p. 35) confirms 37%/15%/52%.",
-      "read_from": ".verify/ten2/bt-crp-2025.pdf",
-      "sha256": "e3d744e7aea0e8dd37368d13b24ec496e28d60b8bba16bac1ee344e23e50ae58",
+      "verdict": "locator wrong",
+      "quote": "p. 158: 'Purchased goods and services (7.8.2) Emissions in reporting year (metric tons CO2e) 1862225'. p. 159: 'Capital goods (7.8.2) Emissions in reporting year (metric tons CO2e) 225138'. Sum = 2,087,363 tCO2e.",
+      "source_page": "BT CDP climate response 2025, p. 158 (Category 1 = 1,862,225 tCO2e) and p. 159 (Category 2 = 225,138 tCO2e); BT-CRP-2025 (12-page 2025 summary) holds no Scope 3 category table.",
+      "read_from": ".verify/ten2/bt-cdp-climate-response-2025.pdf",
+      "sha256": "cc17ab3c05a5764a3b62becbe6b2c0b2cc9118ef07063422431f793ff7cf0b0a",
       "also_read": [
         {
           "path": ".verify/sources/gsma-2026.pdf",
@@ -3107,7 +3107,7 @@
           "page": "printed p. 33 (PDF p. 35)"
         }
       ],
-      "reason": "The held BT-CRP-2025 (12-page 2025 summary) does not contain a Scope 3 category table: printed pp. 7-8 cover net-zero targets and circular economy. The publisher's current URL serves the 2026 edition, so the FY25 category absolute values (1,862,225; 225,138; 2,087,363 tCO2e) cannot be verified from held sources; the GSMA percentages (37%, 15%, 52%) are confirmed on printed p. 33 (PDF p. 35)."
+      "reason": "The FY25 category absolute values are verified in the now-held BT CDP climate response 2025 (p. 158: Category 1 = 1,862,225; p. 159: Category 2 = 225,138; sum = 2,087,363 tCO2e), not in BT-CRP-2025 (12-page 2025 summary, which holds no Scope 3 category table). The cited locator (BT-CRP-2025, pp. 7-8) is wrong (locator wrong). The GSMA percentages (37%, 15%, 52%) are confirmed on GSMA-MNZ-2026 printed p. 33 (PDF p. 35)."
     },
     {
       "order": 212,
@@ -4200,12 +4200,12 @@
       "sentence": "It provides decarbonisation pathways for the electricity and diesel used in ICT operations, and encourages companies to use the cross-sector absolute contraction approach for Scope 3, or, under V1.3.1, a supplier engagement target where appropriate; V2.0 replaces that option with supplier or customer alignment pathways. `[SBTI-ICT, \"Scope 3\"]` `[SBTI-CNZS-V2, §3.4, p. 10]`",
       "key": "SBTI-ICT",
       "page": "",
-      "verdict": "not checkable",
-      "reason": "The first clause is supported by SBTI-ICT section 3.2 (p.14), which provides ICT sector trajectories for the electricity and diesel used in ICT operations and states that companies may set a Scope 3 emissions reduction target or a supplier or customer engagement target. The second clause, that V2.0 replaces the supplier engagement option with supplier or customer alignment pathways, cites SBTI-CNZS-V2, which is not held in the repository's archive, so it could not be verified against that document.",
-      "quote": "",
-      "read_from": ".verify/text/sbti-ict.txt",
-      "sha256": "3b58855f11952621eb06794d6139845117f9dbb5077a8ddf7b788ff60a5c40a6",
-      "source_page": "p. 14"
+      "verdict": "supported",
+      "reason": "Both clauses now verified. SBTI-ICT section 3.2 (p. 14) confirms the ICT sector trajectories for electricity and diesel and the option of a supplier or customer engagement target for Scope 3. The held SBTI-CNZS-V2 (June 2026), section 3.4 criterion C15.2 (printed p. 43), offers 'Option 2 – overarching supplier and/or customer alignment target', and the Main Changes Document states that V2 expands supplier/customer engagement targets into supplier/customer alignment pathways. The SBTI-CNZS-V2 key is now held.",
+      "quote": "SBTI-ICT p. 14: 'Companies can set either a Scope 3 emissions reduction target, or a supplier or customer engagement target, or a combination of the two.' SBTI-CNZS-V2 section 3.4, p. 43 (C15.2): 'Option 2 – overarching supplier and/or customer alignment target: Target to increase the share of tier 1 suppliers and/or customers (based on emissions, spend, or revenue) that are in transition or net-zero aligned.' Main Changes Document: 'V2 expands supplier/customer engagement targets into broader supplier/customer alignment pathways.'",
+      "read_from": ".verify/sources/sbti-cnz-v2.pdf",
+      "sha256": "3f61766aa5c0411de8b09106aecfd549dcf075bf59bec3e47fdb59db64af0a1d",
+      "source_page": "SBTI-ICT section 3.2 (printed p. 14); SBTI-CNZS-V2 (June 2026) section 3.4, criterion C15.2, printed p. 43; Main Changes Document."
     },
     {
       "order": 281,
