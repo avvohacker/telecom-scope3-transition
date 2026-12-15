@@ -424,7 +424,7 @@ Report: `docs/reports/web-fingerprints.md`.
 Command:
 
 ```
-python3 tools/verify_values.py
+python3 tools/verify_values.py --text-dir .verify/text
 ```
 
 What it proves: the numerical values in `docs/values.json` appear in the
@@ -537,6 +537,42 @@ that answered HTTP 403, and for all of them on a clone without `.web-archive/`.
 stack; they report `never-verified` (or `ok-ocr` when OCR is available).
 - A reader who holds the same PDF or fetches the same page can still compute
 the fingerprint with the declared procedure and compare it with the report.
+
+### Observed runs of the second family
+
+The controls below were run at least once in this repository's environment on
+2026-12-15 and passed (exit status 0). The table records what each run needed
+and what it did not prove, so a reader can tell a control that has actually
+run from one that has never been run.
+
+| Control (command) | Run on | Presuppositions | Result |
+|---|---|---|---|
+| `check_pdf_fingerprints.py --check` | 2026-12-15 | pymupdf 2.2 and the held PDFs under `.verify/` | pass: 140 cards, 76 with a held PDF |
+| `build_pdf_fingerprints.py --check` | 2026-12-15 | the full set of held PDFs under `.verify/` | pass: 140 cards |
+| `check_web_fingerprints.py --check` | 2026-12-15 | `.web-archive/` present | pass: 14 sources |
+| `build_web_fingerprints.py --check` | 2026-12-15 | `.web-archive/` present | pass: 14 sources |
+| `verify_sources.py` | 2026-12-15 | network access | pass (exit 0): 95 ok, 26 ok-external, 4 ok-page, 2 mismatch, 10 unreachable, 3 no-file |
+| `verify_ledger_values.py --text-dir .verify/text` | 2026-12-15 | `.verify/text/` (51 files) and the OCR texts for 7 cards | pass (exit 0): 66 ok, 7 ok-ocr, 2 mismatch |
+| `verify_values.py --text-dir .verify/text` | 2026-12-15 | `.verify/text/` (51 files) | pass (exit 0): 23 ok |
+
+The `verify_sources.py` run took 313 seconds; the other runs took seconds.
+`verify_values.py` had been run without `--text-dir` before that date and
+reported `never-verified` for all 23 entries, because the tool has no default
+text directory. That run proved nothing and is not counted above. The wrapper
+`check_all_external.sh` now passes `--text-dir .verify/text`.
+
+Controls that have never been run in this environment:
+
+- `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`: needs one specific
+  held PDF chosen by the reader.
+- `python3 tools/web_source_archive.py --url <url> --id <source-id>`: needs one
+  specific URL chosen by the reader.
+- `verify_sources.py` with `--chunk-size` / `--chunk-index`: only needed to
+  split the 140-card run across machines.
+
+A reader who changes the environment (no network, no `.verify/`, no
+`.web-archive/`, no OCR texts, no pymupdf) must treat the corresponding row
+as not run, not as a pass.
 
 ## What you can reproduce without us
 

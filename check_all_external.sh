@@ -20,4 +20,4 @@ python3 tools/verify_sources.py
 python3 tools/verify_ledger_values.py --text-dir .verify/text
 
 # Value verification: needs extracted text files under .verify/text/
-python3 tools/verify_values.py
+python3 tools/verify_values.py --text-dir .verify/text
