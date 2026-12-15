@@ -48,6 +48,7 @@ run_check "bibliography access" python3 tools/check_bibliography_access.py
 run_check "key sources" python3 tools/lint_key_sources.py --check --fail-on-unused
 run_check "source access status" python3 tools/check_source_access_status.py --check
 run_check "source registry parity" python3 tools/check_source_registry_parity.py --check
+run_check "published claims" python3 tools/check_published_claims.py --check
 run_check "source claim census" python3 tools/check_source_claim_census.py --check
 run_check "signature sheet vs corpus" python3 tools/check_signature_sheet.py --check
 

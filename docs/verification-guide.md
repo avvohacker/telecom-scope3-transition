@@ -491,6 +491,22 @@ with the source's name.
 
 Report: `docs/reports/source-access-status.md`.
 
+### Published claims
+
+Command:
+
+```
+python3 tools/check_published_claims.py --check
+```
+
+What it proves: no claim marked `unsupported` in
+`docs/reports/claim-check-queue.json` appears verbatim in the published site
+pages or the derived exports the site shows. Attenuated or rewritten forms,
+and overstated claims, are counted in a separate group and never fail, because
+they are work already done, not a defect.
+
+Report: `docs/reports/published-claims.md`.
+
 ### Source claim census
 
 Command:
