@@ -142,7 +142,7 @@ The table above records the v0.2 verification pass. The table below records the 
 | Data quality rubric | Box 7.2 example scoring | GHGP-S3, Box 7.2 | R |
 | Dual Scope 2 reporting | Location-based and market-based results both reported | GHGP-S2, §7.4 | R |
 | Scope 2 quality criteria | Eight criteria, not six | GHGP-S2, §7.5, pp. 63-65 | R |
-| Consolidation disclosure | Approach disclosed with the inventory | GHGP-S3, ch. 11 | R |
+| Consolidation disclosure | Approach disclosed with the inventory | GHGP-CORP, ch. 9, p. 63 | R |
 | Corporate boundaries | Operational control, financial control or equity share | GHGP-CORP, ch. 3 | R |
 
 ### 3.4 SBTi Corporate Net-Zero Standard

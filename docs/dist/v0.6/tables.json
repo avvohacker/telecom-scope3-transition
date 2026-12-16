@@ -3,7 +3,7 @@
   "schema_version": "1.3",
   "source": {
     "path": "corpus/reference/verification.md",
-    "sha256": "564c74d78292bcf4acb4d54cce37e031f99b0989c6fc235efd2b18d6eca44336"
+    "sha256": "15a9156b37dbfb1fcaac549d1a306fd402817877a77fcf6552fe35003c6cdca9"
   },
   "company_data_cards": {
     "path": "corpus/reference/company-data-cards.md",
@@ -15,7 +15,7 @@
   },
   "csv": {
     "path": "dist/tables.csv",
-    "sha256": "82b345ee72f89c543953baec8f4f73d598a54a0283841e40817c2c2a6299bc98",
+    "sha256": "76f95179e693be1602186391c0932475c6f2056df740f0ef1e7f812789078743",
     "row_count": 153
   },
   "table_count": 12,
@@ -1325,18 +1325,18 @@
           "year_basis": "rule",
           "perimeter": "Corporate GHG inventory",
           "method": "Accounting rule or definition",
-          "source": "GHGP-S3",
-          "page": "",
+          "source": "GHGP-CORP",
+          "page": "63",
           "status": "R",
-          "source_year": "2011",
-          "source_title": "GHG Protocol. *Corporate Value Chain (Scope 3) Accounting and Reporting Standard*. WRI and WBCSD, 2011 (e-reader edition 2013).",
-          "source_url": "https://ghgprotocol.org/corporate-value-chain-scope-3-standard",
-          "locator": "GHGP-S3, ch. 11",
+          "source_year": "2004",
+          "source_title": "GHG Protocol. *The Greenhouse Gas Protocol: A Corporate Accounting and Reporting Standard*, revised edition. World Resources Institute (WRI) and World Business Council for Sustainable Development (WBCSD), 2004.",
+          "source_url": "https://ghgprotocol.org/corporate-standard",
+          "locator": "GHGP-CORP, ch. 9, p. 63",
           "note": "",
           "cells": {
             "Figure or rule": "Consolidation disclosure",
             "Value": "Approach disclosed with the inventory",
-            "Locator": "GHGP-S3, ch. 11",
+            "Locator": "GHGP-CORP, ch. 9, p. 63",
             "Status": "R"
           }
         },
