@@ -561,7 +561,7 @@ This mirrors the calculation-method hierarchy in the Scope 3 guidance: more spec
 | Supplier product carbon footprints | Product-specific | Category 1 and 2 where available | Per model or year |
 | Environmental Product Declarations (EPDs) | Product-specific | Construction materials, some equipment | Per product |
 
-The UK 2026 set illustrates the level of detail available: grid electricity generated 0.13096 kgCO2e per kWh; transmission and distribution losses 0.01299 kgCO2e per kWh; the published consumed figure is their sum, 0.14396 kgCO2e per kWh (rounding aside); natural gas 0.18231 kgCO2e per kWh (gross calorific value); diesel (average biofuel blend) 2.58354 kgCO2e per litre; and an average diesel car 0.17265 kgCO2e per vehicle-kilometre. `[DESNZ-2026, "UK electricity", "Transmission and distribution", "Fuels" and "Passenger vehicles" worksheets]` These are UK factors; do not apply them globally.
+The UK 2026 set illustrates the level of detail available: grid electricity generated 0.13096 kgCO2e per kWh; transmission and distribution losses 0.01299 kgCO2e per kWh; the published consumed figure is their sum, 0.14396 kgCO2e per kWh (rounding aside); natural gas 0.18231 kgCO2e per kWh (gross calorific value); diesel (average biofuel blend) 2.58354 kgCO2e per litre; and an average diesel car 0.17265 kgCO2e per vehicle-kilometre. `[DESNZ-2026, "UK electricity", "Transmission and distribution", "Fuels" and "Passenger vehicles" worksheets; methodology paper, p. 35]` These are UK factors; do not apply them globally.
 
 DESNZ 2026 also gives the upstream well-to-tank (WTT) factors: 0.03682 kgCO2e per kWh for UK electricity generation and 0.61101 kgCO2e per litre for diesel (average biofuel blend). These belong in Category 3, not in the Scope 1 or Scope 2 totals. `[DESNZ-2026, "WTT- UK electricity" and "WTT- fuels" worksheets]`
 
@@ -599,7 +599,7 @@ Category 3 covers the upstream fuel chain and grid losses, not combustion:
 | Transmission and distribution (T&D) losses | Loss factor per kWh | Separate from the generation factor; DESNZ publishes both |
 | Electricity sold to tenants or customers | Upstream factor of the sold electricity | Report in Category 3 where the company resells electricity |
 
-`[GHGP-S2, Appendix B, p. 96]` `[DESNZ-2026, "WTT- fuels" and "Transmission and distribution" worksheets]`
+`[GHGP-S2, Appendix B, p. 96]` `[DESNZ-2026, "WTT- fuels", "WTT- UK electricity" and "Transmission and distribution" worksheets]`
 
 ## Converting between energy units
 

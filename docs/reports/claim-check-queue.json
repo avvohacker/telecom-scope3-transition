@@ -5,7 +5,7 @@
       "order": 1,
       "file": "corpus/04-emission-factors.md",
       "line": 54,
-      "sentence": "The UK 2026 set illustrates the level of detail available: grid electricity generated 0.13096 kgCO2e per kWh; transmission and distribution losses 0.01299 kgCO2e per kWh; the published consumed figure is their sum, 0.14396 kgCO2e per kWh (rounding aside); natural gas 0.18231 kgCO2e per kWh (gross calorific value); diesel (average biofuel blend) 2.58354 kgCO2e per litre; and an average diesel car 0.17265 kgCO2e per vehicle-kilometre. `[DESNZ-2026, \"UK electricity\", \"Transmission and distribution\", \"Fuels\" and \"Passenger vehicles\" worksheets]`",
+      "sentence": "The UK 2026 set illustrates the level of detail available: grid electricity generated 0.13096 kgCO2e per kWh; transmission and distribution losses 0.01299 kgCO2e per kWh; the published consumed figure is their sum, 0.14396 kgCO2e per kWh (rounding aside); natural gas 0.18231 kgCO2e per kWh (gross calorific value); diesel (average biofuel blend) 2.58354 kgCO2e per litre; and an average diesel car 0.17265 kgCO2e per vehicle-kilometre. `[DESNZ-2026, \"UK electricity\", \"Transmission and distribution\", \"Fuels\" and \"Passenger vehicles\" worksheets; methodology paper, p. 35]`",
       "key": "DESNZ-2026",
       "page": "",
       "verdict": "supported",
