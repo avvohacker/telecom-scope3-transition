@@ -3306,7 +3306,7 @@ AI workloads add a measurement problem. No common metric yet covers training and
 
 ## 7. Reporting and disclosure
 
-The EU data-centre reporting obligation is annual and applies to operators at or above 500 kW of installed IT power. The reported indicators cover energy, water, renewable energy, heat reuse and the sustainability indicators in the annexes; part of the data is published in the European database. `[EU-DC-2024, Art. 1]` `[EU-DC-2024, Annex IV]`
+The EU data-centre reporting obligation is annual and applies to operators at or above 500 kW of installed IT power. The reported indicators cover energy, water, renewable energy, heat reuse and the sustainability indicators in the annexes; part of the data is published in the European database. `[EU-DC-2024, Art. 1; Art. 3(1); Annex II; Annex III]` `[EU-DC-2024, Annex IV]`
 
 For a telecom operator subject to the Corporate Sustainability Reporting Directive (CSRD), the data-centre figures feed the climate statement rather than replacing it. Under the revised European Sustainability Reporting Standards (ESRS 2026), gross Scope 1, 2 and 3 emissions are disclosed under E1-8; E1-6 covers climate targets, not the inventory `[ESRS-2026-1563, ESRS E1-6, para. 23; ESRS E1-8, para. 29]`. Cloud computing and data-centre services are a sub-category of Scope 3 Category 1, while electricity for owned data centres is Scope 2 and owned equipment is Category 2 `[ESRS-2026-1563, ESRS E1-8, AR 24(g)]` `[GHGP-S2, ch. 1, p. 5]` `[GHGP-S3, §5.5, Category 2]`. The operator still needs the Scope 3 category map, the boundary, the calculation methods and the data quality disclosure required by the GHG Protocol and the ESRS `[GHGP-S3, ch. 11]`.
 

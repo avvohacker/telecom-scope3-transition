@@ -1,0 +1,73 @@
+# EU-DC-2024 citation audit
+
+Date: 2026-12-16.
+
+Base `main` SHA: `9968a10852da8196017b774b0e05f2585b97c56c`.
+
+Source: the 11 bracketed citations to `EU-DC-2024` in `corpus/` at the base SHA; the held PDF `.verify/lotto10/cellar-32024R1364.pdf` (1,053,027 bytes, 17 pages, SHA-256 `8d14e946f76d9c7c41116dd0228addba16053e7221cbf96d103863f349599f34`; card `sources/eu/eu-dc-2024.md`; rights `© European Union, 2024. Official Journal L, 2024. The document states no reuse licence.`). The source is Commission Delegated Regulation (EU) 2024/1364 of 14 March 2024 on the first phase of a common Union rating scheme for data centres, in the Official Journal (OJ) L, 17.5.2024. `EU-DC-2024` is tied at 11 citations with `CELLNEX-2025`, `TIM-AR-2025` and `TMOBILE-2025`; it is the next source with no citation audit in `docs/reports/` and is chosen as the European Union (EU) legal act with a held 17-page PDF and a card.
+
+## Method
+
+Edition. The held PDF is the 17-page OJ copy, SHA-256 `8d14e946…9f34`. The card records 1,053,027 bytes, 17 pages and the same hash. The rights notice is unchanged; this audit copies only short quotations and changes no rights notice.
+
+Page rule. Read with PyMuPDF on all 17 pages: every page prints its own number in the footer as `n/17`, including PDF p. 1 (`1/17`), PDF p. 3 (`3/17`), PDF p. 4 (`4/17`), PDF p. 8 (`8/17`), PDF p. 15 (`15/17`), PDF p. 16 (`16/17`) and PDF p. 17 (`17/17`). The printed page coincides with the PDF page for all 17 pages: printed page = PDF page. There is no offset and no unnumbered page. The audit writes printed pages and names the PDF page (the same number).
+
+Sections. Article 1 (subject matter and scope), printed p. 3; Article 3(1) (reporting mechanism; "by 15 September 2024, then by 15 May 2025, and every year thereafter"), printed p. 4; Article 4 (data centre sustainability indicators), printed p. 5; Article 5(2) (publication in an aggregated manner), printed p. 5; Annex II (key performance indicators (KPIs) and measurement methodologies), printed pp. 8-14: total energy consumption (EDC) p. 8, total energy consumption of information technology (IT) equipment (EIT) p. 9, total water input (WIN) pp. 9-10, waste heat reused (EREUSE) p. 10, total renewable energy consumption (ERES-TOT) p. 12; Annex III (data centre sustainability indicators and calculation methodologies), printed p. 15: power usage effectiveness (PUE), water usage effectiveness (WUE), energy reuse factor (ERF) and renewable energy factor (REF); Annex IV (publicly available information in the European database on data centres), printed pp. 16-17. The audit writes the locators as the corpus does.
+
+Claim-check record. The queue has 7 records whose sentences cite `EU-DC-2024`: orders 163, 164, 165, 175, 178, 182 and 183. Verdicts: orders 163, 164 and 178 are `supported`; order 165 is `overstated`; orders 175, 182 and 183 are `unsupported`. Some page labels and parentheticals in those records do not match the held copy: order 165 gives Annex III printed pp. 15-16, but Annex III is printed p. 15 and p. 16 starts Annex IV; order 175 gives Annex II PDF pp. 10-16, but the printed pages are 8-14 and printed page = PDF page; order 178 gives Article 1 printed p. 3 (PDF p. 5) and Annex IV printed pp. 16-17 (PDF pp. 18-19), but the PDF pages are 3 and 16-17; order 182 gives Annex IV printed pp. 16-17 (PDF pp. 18-19), but the PDF pages are 16-17. Orders 163, 164 and 183 give correct printed pages. In this turn the `sentence` field of order 178 was updated to the corrected line 81 citation; no verdict, reason, quote, `read_from` or `source_page` was edited.
+
+Signature sheet. No row in `docs/reports/signature-sheet.md` mentions `EU-DC-2024` or line 81 of `corpus/24-data-centres-ai-demand.md`; no signature-sheet row was changed.
+
+The table has one row for each bracketed citation to `EU-DC-2024` in `corpus/`: 11 rows (line 45 carries four citations, line 47 two, line 81 two; lines 73, 85 and 89 carry one each). Citations to other sources are not in the table. "Fragment" is the phrase or claim the citation supports. "Reference cited" is the Article or Annex the corpus writes at the base SHA. "Reference where the passage is" is the Article, Annex and printed page in the held copy. "Source text" is copied from the printed page, up to 20 words, in double quotes. Outcome: `ok` = the reference points to the Article or Annex that prints the fragment; `page wrong` = the section is right and another page prints the passage (no citation names a page in this source, so 0); `section wrong` = another Article or Annex prints the passage; `figure not printed` = a figure of the fragment is printed on no page; `passage not found` = no passage prints it. The claim-check queue order is named in the note where the earlier check recorded a verdict.
+
+| File and line | Fragment the citation supports | Reference cited | Reference where the passage is | Source text | Outcome | Note |
+|---|---|---|---|---|---|---|
+| `corpus/24-data-centres-ai-demand.md:45` | Operators of data centres with installed IT power demand of at least 500 kW communicate information and KPIs to the European database | Art. 1 | Art. 1, printed p. 3 (PDF p. 3) | "operators of data centres with an installed information technology power demand of at least 500 kW" | ok | Article 1 also says the Regulation sets out the information and KPIs to be communicated to the European database and defines the first data centre sustainability indicators. Queue order 164 is `supported`. |
+| `corpus/24-data-centres-ai-demand.md:45` | Reporting indicators are set out in Annex II, which defines EDC and EIT | Annex II | Annex II, printed pp. 8-9 (PDF pp. 8-9) | "Total energy consumption of information technology equipment (‘EIT’, in kWh)" | ok | Annex II defines EDC on p. 8 and EIT on p. 9; the PUE formula is Annex III(a), printed p. 15, cited separately on the same line. Queue order 164 is `supported`. |
+| `corpus/24-data-centres-ai-demand.md:45` | PUE calculation is total data-centre energy divided by IT energy | Annex III(a) | Annex III(a), printed p. 15 (PDF p. 15) | "PUE = EDC/EIT;" | ok | EDC and EIT are defined in Annex II pp. 8-9; Annex III(a) gives the formula. Queue order 164 is `supported`. |
+| `corpus/24-data-centres-ai-demand.md:45` | The public database information is specified in Annex IV | Annex IV | Annex IV, printed pp. 16-17 (PDF pp. 16-17) | "PUBLICLY AVAILABLE INFORMATION IN THE EUROPEAN DATABASE ON DATA CENTRES" | ok | Annex IV lists the publicly available information at Member State and Union level. Queue order 163 is `supported` and its page labels are correct. |
+| `corpus/24-data-centres-ai-demand.md:47` | IT energy (EIT) is the IT-energy input to the PUE and related indicators | Annex II | Annex II, printed p. 9 (PDF p. 9) | "Total energy consumption of information technology equipment (‘EIT’, in kWh)" | ok | Annex II defines EDC and EIT and the Annex II indicators for water, waste heat and renewable energy; Annex III p. 15 prints the PUE, WUE, ERF and REF formulas. "Utilisation" is not a regulation indicator; queue order 165 is `overstated` and proposal 165 removes it. |
+| `corpus/24-data-centres-ai-demand.md:47` | Report PUE with IT energy, utilisation, REF, ERF and, where relevant, WUE | Annex III | Annex III, printed p. 15 (PDF p. 15); Annex II p. 9 for EIT | "PUE = EDC/EIT;" | passage not found | Annex III defines PUE, WUE, ERF and REF and Annex II defines EDC and EIT, but neither Annex defines a standalone "utilisation" indicator. Only recital (9), printed p. 2, mentions "power utilisation" and "waste heat utilisation" in the Directive (EU) 2023/1791 context. Queue order 165 is `overstated`; proposal 165, `awaiting approval`, removes "utilisation". |
+| `corpus/24-data-centres-ai-demand.md:73` | For cloud services, add the provider's allocation method and the share of the service used | Annex II | Annex II, printed pp. 8-14 (PDF pp. 8-14); no such passage | "KEY PERFORMANCE INDICATORS TO BE MONITORED, GATHERED AND COMMUNICATED TO THE EUROPEAN DATABASE ON DATA CENTRES" | passage not found | Annex II lists data-centre KPIs (energy, water, ICT capacity, traffic) and does not mention cloud services, allocation methods or a share of service used. Queue order 175 is `unsupported`; proposal 175, `awaiting approval`, removes both citations from the cloud-services sentence and keeps the sentence as a chapter recommendation. |
+| `corpus/24-data-centres-ai-demand.md:81` | The reporting obligation is annual and applies at or above 500 kW; reported indicators cover energy, water, renewable energy, heat reuse and the sustainability indicators in the annexes | Art. 1 | Art. 3(1), printed p. 4 (PDF p. 4) for annual; Art. 1, p. 3 for the 500 kW threshold; Annex II, pp. 8-12 for the indicators; Annex III, p. 15 for the sustainability indicators | "By 15 September 2024, then by 15 May 2025, and every year thereafter" | section wrong | Article 1 p. 3 gives the 500 kW threshold and the general information and KPI duty, but does not print the annual cycle or the full indicator list. Article 3(1) p. 4 prints "every year thereafter"; Annex II pp. 8-12 prints EDC, WIN, ERES-TOT and EREUSE; Annex III p. 15 prints PUE, WUE, ERF and REF. Corrected locator adds Art. 3(1), Annex II and Annex III. Queue order 178 is `supported` but did not name Art. 3(1) or the list; its PDF page parentheticals are wrong (Art. 1 PDF p. 5; Annex IV PDF pp. 18-19) while printed pages are p. 3 and pp. 16-17. |
+| `corpus/24-data-centres-ai-demand.md:81` | Part of the data is published in the European database | Annex IV | Annex IV, printed pp. 16-17 (PDF pp. 16-17) | "The European database shall be publicly available on an aggregated level." | ok | Article 5(2) p. 5 says the communicated information and sustainability indicators are made public in an aggregated manner; Annex IV lists the public information at Member State and Union level. Queue order 178 is `supported`; its PDF parenthetical (pp. 18-19) is wrong, while printed pp. 16-17 are correct. |
+| `corpus/24-data-centres-ai-demand.md:85` | For AI, the disclosure states the hardware mix, the assumed lifetime and whether training and inference are separated | Annex IV | Annex IV, printed pp. 16-17 (PDF pp. 16-17); no such passage | "The following information shall be publicly available" | passage not found | Annex IV lists publicly available aggregated data-centre indicators and size categories; it does not mention AI, hardware mix, assumed lifetime, training or inference. Queue order 182 is `unsupported`; proposal 182, `awaiting approval`, removes both citations from the AI sentence and keeps the sentence as a chapter recommendation. |
+| `corpus/24-data-centres-ai-demand.md:89` | PUE captures some of this, but not the carbon intensity of the grid or the embodied emissions of the equipment | Annex III | Annex III, printed p. 15 (PDF p. 15); no such passage | "PUE = EDC/EIT;" | passage not found | Annex III prints the PUE, WUE, ERF and REF formulas; it does not state that PUE omits grid carbon intensity or embodied emissions. ISO/IEC 30134-2 is metadata-only and not held. Queue order 183 is `unsupported`; proposal 183, `to decide`, removes the EU-DC-2024 citation and keeps the ISO citation. |
+
+## Register locators checked the same way
+
+`corpus/reference/verification.md` names `EU-DC-2024` in one row (line 222): "EU data-centre reporting threshold | installed IT power demand of at least 500 kW | EU-DC-2024, Art. 1". Article 1 printed p. 3 prints "an installed information technology power demand of at least 500 kW". The row is `ok`; no register row was edited.
+
+## Summary
+
+| Outcome | Rows |
+|---|---:|
+| `ok` | 6 |
+| `page wrong` | 0 |
+| `section wrong` | 1 |
+| `figure not printed` | 0 |
+| `passage not found` | 4 |
+| **Total** | **11** |
+
+Citations corrected in this turn: **1**.
+
+- `corpus/24-data-centres-ai-demand.md:81`: `[EU-DC-2024, Art. 1]` becomes `[EU-DC-2024, Art. 1; Art. 3(1); Annex II; Annex III]` (`section wrong`; Art. 3(1) p. 4 prints the annual cycle, Annex II pp. 8-12 prints the energy, water, renewable and heat-reuse indicators, and Annex III p. 15 prints the sustainability indicators).
+
+Rows left untouched: the 6 `ok` rows keep their locators; the 4 `passage not found` rows keep their locators and are listed below as open proposals. No row has outcome `page wrong` or `figure not printed`.
+
+Open proposals (text before and after; no proposal text was changed in this turn):
+
+1. `corpus/24-data-centres-ai-demand.md:47`, proposal 165, state `awaiting approval`:
+   Before: `Report PUE with IT energy, utilisation, the renewable energy factor (REF), the energy reuse factor (ERF) and, where relevant, water usage effectiveness (WUE).` `[EU-DC-2024, Annex II]` `[EU-DC-2024, Annex III]`
+   After: `Report PUE with IT energy, the renewable energy factor (REF), the energy reuse factor (ERF) and, where relevant, water usage effectiveness (WUE).` `[EU-DC-2024, Annex II]` `[EU-DC-2024, Annex III]`
+2. `corpus/24-data-centres-ai-demand.md:73`, proposal 175, state `awaiting approval`:
+   Before: `For cloud services, add the provider's allocation method and the share of the service used.` `[EU-DC-2024, Annex II]` `[GHGP-S3, §7.3]`
+   After: `For cloud services, add the provider's allocation method and the share of the service used.`
+3. `corpus/24-data-centres-ai-demand.md:85`, proposal 182, state `awaiting approval`:
+   Before: `For AI, it also states the hardware mix, the assumed lifetime and whether training and inference are separated.` `[GHGP-S3, ch. 11]` `[EU-DC-2024, Annex IV]`
+   After: `For AI, it also states the hardware mix, the assumed lifetime and whether training and inference are separated.`
+4. `corpus/24-data-centres-ai-demand.md:89`, proposal 183, state `to decide`:
+   Before: `PUE captures some of this, but not the carbon intensity of the grid or the embodied emissions of the equipment.` `[ISO-IEC-30134-2, §3.1.2]` `[EU-DC-2024, Annex III]`
+   After: `PUE captures some of this, but not the carbon intensity of the grid or the embodied emissions of the equipment.` `[ISO-IEC-30134-2, §3.1.2]`
+
+Files touched: `docs/reports/eu-dc-2024-citation-audit.md` (new), `docs/reports/INDEX.md` (one row added), `corpus/24-data-centres-ai-demand.md` (line 81, locator only), `docs/reports/claim-check-queue.json` (order 178 sentence), `docs/reports/claim-check-queue.md`, and the regenerated exports and control pages: `dist/corpus.jsonl`, `dist/corpus.md`, `dist/manifest.json`, `dist/routing.json`, `docs/dist/v0.6/corpus.jsonl`, `docs/dist/v0.6/corpus.md`, `docs/dist/v0.6/manifest.json`, `docs/dist/v0.6/routing.json`, `docs/dist/v0.6/checksums.sha256` and `docs/llms-full.txt`.

@@ -2595,7 +2595,7 @@
       "order": 178,
       "file": "corpus/24-data-centres-ai-demand.md",
       "line": 81,
-      "sentence": "The reported indicators cover energy, water, renewable energy, heat reuse and the sustainability indicators in the annexes; part of the data is published in the European database. `[EU-DC-2024, Art. 1]` `[EU-DC-2024, Annex IV]`",
+      "sentence": "The reported indicators cover energy, water, renewable energy, heat reuse and the sustainability indicators in the annexes; part of the data is published in the European database. `[EU-DC-2024, Art. 1; Art. 3(1); Annex II; Annex III]` `[EU-DC-2024, Annex IV]`",
       "key": "EU-DC-2024",
       "page": "",
       "verdict": "supported",
