@@ -1222,7 +1222,7 @@ If the company sells through distributors, the transport from the distributor to
 emissions = units sold x average mass per unit (t) x treatment factor (kgCO2e per t)
 ```
 
-Treatment routes: reuse, recycling, incineration, landfill. Use the actual take-back route where the company collects devices, and the country's average waste handling where it does not. ITU-T Supplement 57 recommends using actual treatment for equipment taken back, and country, regional or global averages for the rest. `[ITU-SUP57, Category 12, p. 64]`
+Treatment routes: reuse, recycling, incineration, landfill. Use the actual take-back route where the company collects devices, and the country's average waste handling where it does not. ITU-T Supplement 57 recommends using actual treatment for equipment taken back, and country, regional or global averages for the rest. `[ITU-SUP57, Category 12, p. 66]`
 
 Material to treatment is units sold multiplied by average mass per unit, converted with the mass identity; treatment emissions are that mass multiplied by the treatment-specific factor for the route actually used. Use a treatment-specific factor: recycling has a different profile from landfill or incineration.
 
@@ -1323,7 +1323,7 @@ The category is about products the company sells, not about the company's own op
 | Connectivity service (voice, data) | Generally no | The network energy is the operator's Scope 2; the customer's use of the service is not a product use phase |
 | Cloud and hosting service | Generally no in Category 11 | Data-centre energy is the provider's Scope 1-2; the customer reports purchased cloud in Category 1 |
 
-ITU-T Supplement 57 describes Category 11 for telecom operators as the operation of products and services, including support equipment for power supply and cooling. It should be read together with the GHG Protocol: the operator's own network remains Scope 2. `[ITU-SUP57, Category 11, p. 58]` `[GHGP-S3, §5.5, Category 11]` The GHG Protocol ICT Sector Guidance treats a telecommunications network service as a product system with a functional unit and a defined boundary, which is the right frame when equipment is sold to another operator. `[GHGP-ICT, ch. 2, §2.3]`
+ITU-T Supplement 57 describes Category 11 for telecom operators as the operation of products and services, including support equipment for power supply and cooling. It should be read together with the GHG Protocol: the operator's own network remains Scope 2. `[ITU-SUP57, §6, p. 8]` `[GHGP-S3, §5.5, Category 11]` The GHG Protocol ICT Sector Guidance treats a telecommunications network service as a product system with a functional unit and a defined boundary, which is the right frame when equipment is sold to another operator. `[GHGP-ICT, ch. 2, §2.3]`
 
 ## Methods
 

@@ -461,7 +461,7 @@
       "chunks": 8,
       "words": 886,
       "tokens_est": 1178,
-      "sha256": "a1eafcb5f55ca46df4d8ebcd4f4cf296ce60c5b451434927992b5973fb33b577"
+      "sha256": "a64025e2654908c6fd4296937d1157fc8888928a79e17c1fd2d69bfeeeb5cdf0"
     },
     {
       "id": "S3-TEL-10",
@@ -503,9 +503,9 @@
       ],
       "last_reviewed": "2026-12-03",
       "chunks": 13,
-      "words": 1036,
-      "tokens_est": 1377,
-      "sha256": "e1fd6d6cb89266a8d9491fa6ee53c289b7bc8e9cd8edef9b2fda17e2364d4289"
+      "words": 1035,
+      "tokens_est": 1376,
+      "sha256": "06030882d43181f1be0b9226da1287e931b85915defdebadfa9b0c10fa43cc0c"
     },
     {
       "id": "S3-TEL-11",

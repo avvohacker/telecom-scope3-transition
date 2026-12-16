@@ -51,7 +51,7 @@ If the company sells through distributors, the transport from the distributor to
 emissions = units sold x average mass per unit (t) x treatment factor (kgCO2e per t)
 ```
 
-Treatment routes: reuse, recycling, incineration, landfill. Use the actual take-back route where the company collects devices, and the country's average waste handling where it does not. ITU-T Supplement 57 recommends using actual treatment for equipment taken back, and country, regional or global averages for the rest. `[ITU-SUP57, Category 12, p. 64]`
+Treatment routes: reuse, recycling, incineration, landfill. Use the actual take-back route where the company collects devices, and the country's average waste handling where it does not. ITU-T Supplement 57 recommends using actual treatment for equipment taken back, and country, regional or global averages for the rest. `[ITU-SUP57, Category 12, p. 66]`
 
 Material to treatment is units sold multiplied by average mass per unit, converted with the mass identity; treatment emissions are that mass multiplied by the treatment-specific factor for the route actually used. Use a treatment-specific factor: recycling has a different profile from landfill or incineration.
 
