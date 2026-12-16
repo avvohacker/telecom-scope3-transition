@@ -4051,7 +4051,7 @@ TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalon
 
 **Perimeter.** Cellnex Telecom, S.A. Group, a tower and telecom-infrastructure company, on a calendar year. The 2025 report excludes Austria, Ireland and MBA Datacenters and restates 2024 and 2020 to that perimeter; 2023 is the 2024-report value and is not restated. Scope 3 covers Categories 1, 2, 3, 6, 7, 8, 13 and 15; it does not report Category 11. [CELLNEX-2025, p. 101; CELLNEX-2024, p. 186]
 
-**Method.** ISO 14064-1:2018 and the GHG Protocol. Scope 2 is market-based in the table; location-based Scope 2 is 288,926 tCO2e in 2025. The inventory received limited assurance from TÜV Rheinland. [CELLNEX-2025, p. 101]
+**Method.** ISO 14064-1:2018 and the GHG Protocol. Scope 2 is market-based in the table; location-based Scope 2 is 288,926 tCO2e in 2025. The inventory received limited assurance from TÜV Rheinland. [CELLNEX-2025, pp. 101, 205]
 
 **Source and page.** 2025 and restated 2024: [CELLNEX-2025, p. 101]. 2023: [CELLNEX-2024, p. 186]. Location-based Scope 2 is 346,207 tCO2e for 2023 (346,206.87 printed) [CELLNEX-2024, p. 186], and 331,703 tCO2e for 2024 and 288,926 tCO2e for 2025 [CELLNEX-2025, p. 101]. The 2023 source reports 5,088.03, 37,139.14 and 414,708.87 tCO2e; the table rounds them to the nearest tonne. The 2024 report first published 297,577.28 tCO2e for 2024; the 2025 report restates it to 803,745 tCO2e. [CELLNEX-2024, p. 186; CELLNEX-2025, p. 101]
 
