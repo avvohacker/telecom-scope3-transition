@@ -64,7 +64,7 @@ IFRS S2 requires disclosure of any climate-related transition plan the entity ha
 | IFRS S2 | Investor-facing climate disclosure | Strategy, transition plan, targets and actions in one narrative |
 | SBTi Corporate Net-Zero Standard | Target validation | Target boundary, coverage and pathway criteria |
 
-The SBTi standard is relevant to the ambition test, not to the E1-1 format. Under the SBTi Corporate Net-Zero Standard V2, a company must cover every Scope 3 category that represents at least 5% of its Categories 1-14 inventory, and it must disclose and justify any optional exclusion of a category `[SBTI-CNZS-V2, §3.4, p. 10]`. An E1-1 plan that claims to be SBTi-aligned should therefore show the same category coverage as the validated target. A plan that covers only the categories with the largest reductions, while omitting a material category, is not aligned with the target it claims to implement.
+The SBTi standard is relevant to the ambition test, not to the E1-1 format. Under the SBTi Corporate Net-Zero Standard V2, a company must cover every Scope 3 category that represents at least 5% of its Categories 1-14 inventory, and it must disclose and justify any optional exclusion of a category `[SBTI-CNZS-V2, §3.4, pp. 36-37]`. An E1-1 plan that claims to be SBTi-aligned should therefore show the same category coverage as the validated target. A plan that covers only the categories with the largest reductions, while omitting a material category, is not aligned with the target it claims to implement.
 
 ## How E1-1 relates to E1-6 and E1-8
 

@@ -81,7 +81,7 @@ In 2023, operators disclosing to CDP purchased 37% of their electricity from ren
 
 ## What changes under SBTi V2.0
 
-The SBTi Corporate Net-Zero Standard V2.0, in effect from 1 February 2027, bases Scope 2 targets on the location-based inventory. `[SBTI-CNZS-V2, §3.3, p. 10]` Requirements for market instruments are addressed in the implementation hierarchy, not by treating certificates as an unlimited reduction. `[SBTI-CNZS-V2, §3.3, p. 10]`
+The SBTi Corporate Net-Zero Standard V2.0, in effect from 1 February 2027, bases Scope 2 targets on the location-based inventory. `[SBTI-CNZS-V2, Version history, p. 4; §3.1, p. 30]` Requirements for market instruments are addressed in the implementation hierarchy, not by treating certificates as an unlimited reduction. `[SBTI-CNZS-V2, Main Changes Document, p. 8]`
 
 The standard is unchanged, but the SBTi now allows the other basis in practice. On 10 December 2026 the SBTi proposed to allow market-based inventory as a basis for scope 2 target setting, and that proposal has interim approval under the SBTi's Standard Operating Procedure (clause 157), so the market-based basis is available for use during the public comment period, which ends on 15 January 2027. `[SBTI-CNZ-V2-CLAR-2026, "What happens next"]`
 

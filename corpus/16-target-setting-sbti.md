@@ -63,19 +63,19 @@ For almost every telecom operator, Scope 3 is far above 40% of the total, so a S
 | Target cycle | 5-10 years, with a five-year review | All targets set on a five-year basis; mandatory five-year review retired in favour of continuous evaluation |
 | Net-zero target | Central to the standard | Optional |
 
-`[SBTI-CNZS-V2, pp. 9-10]` `[SBTI-CNZ-V2-CLAR-2026, "What is being proposed"]`
+`[SBTI-CNZS-V2, A. Executive Summary, pp. 5-6; §2.2, p. 22; §2.5, p. 26; §3.1, p. 30; §3.4, p. 36; Main Changes Document, p. 8]` `[SBTI-CNZ-V2-CLAR-2026, "What is being proposed"]`
 
 The Scope 2 row carries two statements. V2.0 is unchanged: it prints the location-based inventory as the basis for target accounting. The SBTi's proposal of 10 December 2026 would allow market-based inventory as a basis for scope 2 target setting, and that proposal has interim approval under the SBTi's Standard Operating Procedure (clause 157) for use during the public comment period, which runs from 10 December 2026 to 15 January 2027. `[SBTI-CNZ-V2-CLAR-2026, "What happens next"]`
 
-The 5% relevance threshold matters: a telecom operator will normally cover Categories 1, 2, 3 and 11. Categories 1 and 2 alone are 52% of Scope 3, and the four together exceed 70%. `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]` `[SBTI-CNZS-V2, §3.4, p. 10]` Categories 8 and 15 may also cross the threshold, depending on the business model.
+The 5% relevance threshold matters: a telecom operator will normally cover Categories 1, 2, 3 and 11. Categories 1 and 2 alone are 52% of Scope 3, and the four together exceed 70%. `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]` `[SBTI-CNZS-V2, §3.4, p. 36]` Categories 8 and 15 may also cross the threshold, depending on the business model.
 
-V2 also permits optional exclusions in specified Scope 3 categories, including Categories 3, 7, 8, 9, 10 and 14, but an exclusion is not automatic and is not a substitute for the 5% test. The company must disclose which categories it excluded and justify each exclusion; a category that is material under the 5% test still has to be covered. `[SBTI-CNZS-V2, §3.4, p. 10]`
+V2 also permits optional exclusions in specified Scope 3 categories, including Categories 3, 7, 8, 9, 10 and 14, but an exclusion is not automatic and is not a substitute for the 5% test. The company must disclose which categories it excluded and justify each exclusion; a category that is material under the 5% test still has to be covered. `[SBTI-CNZS-V2, §3.4, pp. 36-37]`
 
-Do not assume that V2.0 is easier because long-term Scope 3 targets are optional. The relevance test can pull in categories that a company previously excluded. V2.0 as printed bases Scope 2 targets on the location-based inventory, so the certificate shortcut is closed on that basis. `[SBTI-CNZS-V2, §3.3, p. 10]` The SBTi now permits market-based inventory as a basis for scope 2 target setting, under interim approval during the public comment period that ends on 15 January 2027, so the shortcut stays open until then. `[SBTI-CNZ-V2-CLAR-2026, "What happens next"]`
+Do not assume that V2.0 is easier because long-term Scope 3 targets are optional. The relevance test can pull in categories that a company previously excluded. V2.0 as printed bases Scope 2 targets on the location-based inventory, so the certificate shortcut is closed on that basis. `[SBTI-CNZS-V2, §3.1, p. 30]` The SBTi now permits market-based inventory as a basis for scope 2 target setting, under interim approval during the public comment period that ends on 15 January 2027, so the shortcut stays open until then. `[SBTI-CNZ-V2-CLAR-2026, "What happens next"]`
 
 ## Sector guidance for ICT
 
-The SBTi, ITU, GeSI and GSMA guidance for ICT companies covers mobile network operators, fixed network operators and data-centre operators. It provides decarbonisation pathways for the electricity and diesel used in ICT operations, and encourages companies to use the cross-sector absolute contraction approach for Scope 3, or, under V1.3.1, a supplier engagement target where appropriate; V2.0 replaces that option with supplier or customer alignment pathways. `[SBTI-ICT, "Scope 3"]` `[SBTI-CNZS-V2, §3.4, p. 10]`
+The SBTi, ITU, GeSI and GSMA guidance for ICT companies covers mobile network operators, fixed network operators and data-centre operators. It provides decarbonisation pathways for the electricity and diesel used in ICT operations, and encourages companies to use the cross-sector absolute contraction approach for Scope 3, or, under V1.3.1, a supplier engagement target where appropriate; V2.0 replaces that option with supplier or customer alignment pathways. `[SBTI-ICT, "Scope 3"]` `[SBTI-CNZS-V2, §3.4, p. 37]`
 
 The underlying sector pathways are set out in ITU-T L.1470, which aligns ICT trajectories with the Paris Agreement and the IPCC 1.5°C report. `[ITU-L1470, §9]`
 
@@ -111,12 +111,12 @@ The boundary of each target must be explicit: which categories, which entities, 
 - Recalculate the base year for structural changes (acquisitions, divestments, outsourcing) that would materially alter the inventory.
 - Keep methodology changes separate from performance changes; restate prior years when a change is material.
 - Do not use offsets to meet a science-based target. Offsets may be used for residual emissions only after reductions, and must be disclosed separately.
-- Treat renewable energy instruments carefully under V2.0; the standard as printed bases target accounting on the location-based inventory `[SBTI-CNZS-V2, §3.3, p. 10]`, and the SBTi now permits market-based inventory as a basis for scope 2 target setting, under interim approval until the public comment period ends on 15 January 2027. `[SBTI-CNZ-V2-CLAR-2026, "What happens next"]`
+- Treat renewable energy instruments carefully under V2.0; the standard as printed bases target accounting on the location-based inventory `[SBTI-CNZS-V2, §3.1, p. 30]`, and the SBTi now permits market-based inventory as a basis for scope 2 target setting, under interim approval until the public comment period ends on 15 January 2027. `[SBTI-CNZ-V2-CLAR-2026, "What happens next"]`
 
 ## Pitfalls
 
 - **Setting a target on a partial inventory.** A 67% coverage target can hide the most carbon-intensive part of the value chain.
-- **Using market-based Scope 2 to claim progress while the physical grid intensity is unchanged.** V2.0 as published bases Scope 2 targets on the location-based inventory, so the gap is closed on that basis. `[SBTI-CNZS-V2, §3.3, p. 10]` The gap is now conditional, not closed: on 10 December 2026 the SBTi proposed, with interim approval under clause 157 of its Standard Operating Procedure, to allow market-based inventory as a basis for scope 2 target setting during the public comment period, which ends on 15 January 2027. `[SBTI-CNZ-V2-CLAR-2026, "What happens next"]`
+- **Using market-based Scope 2 to claim progress while the physical grid intensity is unchanged.** V2.0 as published bases Scope 2 targets on the location-based inventory, so the gap is closed on that basis. `[SBTI-CNZS-V2, §3.1, p. 30]` The gap is now conditional, not closed: on 10 December 2026 the SBTi proposed, with interim approval under clause 157 of its Standard Operating Procedure, to allow market-based inventory as a basis for scope 2 target setting during the public comment period, which ends on 15 January 2027. `[SBTI-CNZ-V2-CLAR-2026, "What happens next"]`
 - **Assuming a supplier engagement target replaces an absolute target.** It can complement, not replace, the requirement for covered categories.
 - **Choosing a base year with unusually high emissions.** Under V1.3.1, the base year must be representative and no earlier than 2015; V2.0 uses the most recent comprehensive data.
 - **Ignoring Category 11.** For device sellers and CPE-heavy operators, use-phase emissions can exceed Scope 1 and 2.
