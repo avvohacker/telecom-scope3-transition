@@ -44,7 +44,7 @@ The corpus review date is 2026-12-05. Sources published after that date are outs
 
 | Item | Original text | Correction | Source and locator |
 |---|---|---|---|
-| GSMA materiality | "The 2024 report found over 90% of Scope 3 in five categories, adding Category 15 to the four above." | Replaced with the 2026 finding: six categories (1, 2, 3, 8, 11, 15) account for about 92% of Scope 3; about 60% of operators disclose at least ten categories. | GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33 |
+| GSMA materiality | "The 2024 report found over 90% of Scope 3 in five categories, adding Category 15 to the four above." | Replaced with the 2026 finding: six categories (1, 2, 3, 8, 11, 15) account for about 92% of Scope 3; about 60% of operators disclose at least ten categories. | GSMA-MNZ-2026, "Emissions from mobile operators", p. 14; "Emissions from supply chains and customers", p. 33 |
 | GSMA operational share | 27% operational / 73% value chain, cited to the whole report | Locator added: p. 14. The executive summary gives the same split as "around a quarter" and "three-quarters". | GSMA-MNZ-2026, "Emissions from mobile operators", p. 14; Executive summary, p. 3 |
 | GSMA network share | "For most operators, networks account for more than three-quarters of electricity use." | Corrected to: networks are the majority; on average, around three-quarters of operators' electricity use is consumed in fixed and mobile access networks. | GSMA-MNZ-2026, "Emissions from mobile operators", p. 22 |
 | ITU Sup57 priorities | "prioritises Categories 1, 2, 11 and 3, and also addresses 8 and 13" | Corrected to six most significant categories: 1, 2, 3, 8, 11 and 13. | ITU-SUP57, §6, p. 8 |

@@ -2816,8 +2816,8 @@
       "key": "GSMA-MNZ-2026",
       "page": "p. 14",
       "verdict": "supported",
-      "quote": "p. 16 (PDF p. 16): `Value chain emissions (Scope 3) were an estimated 310 MtCO2e or around three-quarters of the industry's total emissions.` `Figure 6 Mobile industry emissions by scope, 2024 ... Scope 3 73%` `Nearly three-quarters of mobile operators' overall emissions come from supply chains and customers`.",
-      "source_page": "GSMA-MNZ-2026 p. 16 (PDF p. 16)",
+      "quote": "p. 14 (PDF p. 16): `Value chain emissions (Scope 3) were an estimated 310 MtCO2e or around three-quarters of the industry's total emissions.` `Figure 6 Mobile industry emissions by scope, 2024 ... Scope 3 73%` `Nearly three-quarters of mobile operators' overall emissions come from supply chains and customers`.",
+      "source_page": "GSMA-MNZ-2026 p. 14 (PDF p. 16)",
       "read_from": ".verify/sources/gsma-2026.pdf",
       "sha256": "e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30",
       "reason": "The GSMA report states that value chain (Scope 3) emissions are around three-quarters of the industry's total emissions and prints Scope 3 as 73% in Figure 6. The 97.3% is Deutsche Telekom's own share from its 2025 report, not a GSMA figure, so the sentence attributes only the 73% aggregate to GSMA."

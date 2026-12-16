@@ -1206,9 +1206,9 @@
       "key_sources": [],
       "last_reviewed": "2026-12-05",
       "chunks": 22,
-      "words": 5730,
-      "tokens_est": 7622,
-      "sha256": "6fe8cfe3e3e7a1ce272a9ad599febda0d1e6a3fa8a282d85b68ac89eae6a0b0a"
+      "words": 5736,
+      "tokens_est": 7630,
+      "sha256": "564c74d78292bcf4acb4d54cce37e031f99b0989c6fc235efd2b18d6eca44336"
     },
     {
       "id": "S3-TEL-REF-04",

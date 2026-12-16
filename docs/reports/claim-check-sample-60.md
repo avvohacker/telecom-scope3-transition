@@ -74,7 +74,7 @@ Counts: 59 confirm the prior verdict `supported`; 1 diverges (order 201).
 | 31 | 170 | confirm | GHGP-S3 §7.3 prints that primary and secondary data may be used and their types, sources and quality must be described. |
 | 32 | 171 | confirm | GHGP-S3 §5.5 Categories 5 and 12 print decommissioning waste as Category 5 and end-of-life treatment of sold products as Category 12. |
 | 33 | 181 | confirm | ESRS-2026-1563 ESRS E1-6 para. 23 and E1-8 para. 29 print the split between targets and the gross inventory. |
-| 34 | 192 | confirm | GSMA-MNZ-2026 p. 16 (PDF p. 16) prints Scope 3 at 73% of mobile-industry emissions. |
+| 34 | 192 | confirm | GSMA-MNZ-2026 p. 14 (PDF p. 16) prints Scope 3 at 73% of mobile-industry emissions. |
 | 35 | 194 | confirm | DT-AR-2025 p. 133 prints the retrospective adjustment of 2024 figures and the 51% of Scope 3 in categories 1, 2 and 4 not yet adjusted. |
 | 36 | 201 | DIVERGE | See below. |
 | 37 | 205 | confirm | GSMA-MNZ-2026 p. 14 prints Scope 3 at about three-quarters of industry emissions. |

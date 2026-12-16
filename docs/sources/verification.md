@@ -1,6 +1,6 @@
 # Register of source card verification
 
-*Generated automatically by `tools/build_verification.py` on 2026-12-14*
+*Generated automatically by `tools/build_verification.py` on 2026-12-16*
 
 Column `card` legend (state from the front matter):
 
@@ -48,7 +48,7 @@ Column `evidence` legend (what the verdict rests on):
 
   none             — no evidence of a file or of a value
 
-## Summary (2026-12-14)
+## Summary (2026-12-16)
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
@@ -256,7 +256,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (36, computed on 2026-12-14)
+## Cards the corpus never names (36, computed on 2026-12-16)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
