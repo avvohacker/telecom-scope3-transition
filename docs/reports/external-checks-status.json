@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "run_id": "49838272923",
+  "run_id": "49851690880",
   "workflow": "external-checks",
   "checks_run": 7,
   "checks": [
@@ -9,7 +9,7 @@
       "command": "python3 tools/check_pdf_fingerprints.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 27.0,
+      "duration_seconds": 19.0,
       "detail": "OK: every source card is in the fingerprint report (140 cards, 76 with held PDF)"
     },
     {
@@ -25,15 +25,15 @@
       "command": "python3 tools/verify_sources.py",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 297.8,
-      "detail": "Block: 140 of 140 cards reached a verdict in 297.7s; 0 cards are in other blocks and were not checked by this run."
+      "duration_seconds": 357.7,
+      "detail": "Block: 140 of 140 cards reached a verdict in 357.7s; 0 cards are in other blocks and were not checked by this run."
     },
     {
       "name": "verify_ledger_values",
       "command": "python3 tools/verify_ledger_values.py --text-dir .verify/text",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.9,
+      "duration_seconds": 0.5,
       "detail": "summary: /home/runner/work/telecom-scope3-transition/telecom-scope3-transition/docs/reports/ledger-values.md"
     },
     {
@@ -41,7 +41,7 @@
       "command": "python3 tools/verify_values.py --text-dir .verify/text",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.2,
+      "duration_seconds": 0.1,
       "detail": "declared arithmetic applied: 0"
     },
     {
@@ -49,7 +49,7 @@
       "command": "python3 tools/check_quote_fidelity.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.5,
+      "duration_seconds": 0.4,
       "detail": "Quote fidelity: G1=52 G2=0 G3=0 G4=0 not_available=2 changed_sources=0"
     },
     {
@@ -57,7 +57,7 @@
       "command": "python3 tools/check_locator_plausibility.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 1.1,
+      "duration_seconds": 0.7,
       "detail": "Locator plausibility: plausible=52 out_of_range=0 implausible=0 not_available=2"
     }
   ],
