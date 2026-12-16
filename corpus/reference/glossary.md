@@ -64,7 +64,7 @@ Definitions are written for telecom practitioners. Where a standard defines a te
 
 **Market-based method.** A Scope 2 accounting method that uses the emission attributes of contractual instruments chosen by the reporting company, or residual-mix factors where no instrument exists. `[GHGP-S2, §4.1.2, p. 26]`
 
-**Minimum boundary.** The emissions a company must include for a given Scope 3 category, as defined in the Scope 3 Standard. Companies may include more, but not less, and must document exclusions. `[GHGP-S3, §5.5]`
+**Minimum boundary.** The emissions a company must include for a given Scope 3 category, as defined in the Scope 3 Standard. Companies may include more, but not less, and must document exclusions. `[GHGP-S3, §5.4]`
 
 **Mobile network operator (MNO).** A company that owns or controls radio spectrum and operates a mobile network. An MVNO (mobile virtual network operator) resells access without owning the radio network.
 
@@ -82,7 +82,7 @@ Definitions are written for telecom practitioners. Where a standard defines a te
 
 **Scope 2.** Indirect emissions from the generation of purchased electricity, heat, steam or cooling consumed by the reporting company. `[GHGP-S2, ch. 1, p. 5]`
 
-**Scope 3.** All other indirect emissions that occur in the value chain of the reporting company, divided into 15 categories. `[GHGP-S3, ch. 1, p. 28; §5.4, p. 31]`
+**Scope 3.** All other indirect emissions that occur in the value chain of the reporting company, divided into 15 categories. `[GHGP-S3, ch. 1, p. 5; §5.4, p. 31]`
 
 **Secondary data.** Data not specific to the reporting company's value chain, such as industry averages, spend-based factors or literature values. `[GHGP-S3, §7.3]`
 

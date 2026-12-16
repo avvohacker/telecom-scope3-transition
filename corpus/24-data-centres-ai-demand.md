@@ -20,7 +20,7 @@ Data centres sit at the intersection of a company's own operations and its value
 
 ## 1. Boundary comes before the category
 
-Start with control and contract. If the reporting company owns or controls the data centre, electricity is Scope 2 and fuel burned on site is Scope 1; upstream fuel production and grid losses are Category 3; servers, cooling equipment, power distribution and construction are Category 2 when they are capitalised. `[GHGP-S3, §5.4, Table 5.4]` `[GHGP-S3, §5.5, Category 2]` `[GHGP-S3, §5.5, Category 3]`
+Start with control and contract. If the reporting company owns or controls the data centre, electricity is Scope 2 and fuel burned on site is Scope 1; upstream fuel production and grid losses are Category 3; servers, cooling equipment, power distribution and construction are Category 2 when they are capitalised. `[GHGP-S3, §5.1, Table 5.1]` `[GHGP-S3, §5.5, Category 2]` `[GHGP-S3, §5.5, Category 3]`
 
 If the company buys colocation or cloud capacity, the service is Category 1. The provider's operational emissions stay in the provider's Scope 1-2, and the customer must not add the provider's electricity again as its own Scope 2. `[GHGP-S3, §5.5, Category 1]` `[GHGP-ICT, ch. 2, §2.3]`
 
@@ -52,7 +52,7 @@ Backup generation is a separate stream. Fuel burned in on-site generators is Sco
 
 ## 4. Embodied emissions: hardware, buildings and accelerators
 
-Category 2 covers the extraction, production and transportation of capital goods acquired in the reporting year. The GHG Protocol does not permit depreciating those emissions over the asset's useful life; the emissions are counted once, in the year of acquisition. `[GHGP-S3, §5.5, Category 2, Box 5.3]`
+Category 2 covers the extraction, production and transportation of capital goods acquired in the reporting year. The GHG Protocol does not permit depreciating those emissions over the asset's useful life; the emissions are counted once, in the year of acquisition. `[GHGP-S3, §5.5, Category 2, Box 5.4]`
 
 For a data centre operator, the capital goods include servers, storage, network equipment, power distribution, cooling plant, generators and the building itself. For a colocation customer, the provider's hardware and building are inside the purchased service and belong in Category 1; the customer should not also add the provider's capital goods to its own Category 2. The contract and the provider's product carbon footprint (PCF) determine what is included. `[GHGP-S3, §5.5, Category 1]` `[GHGP-ICT, ch. 2, §2.3]`
 
