@@ -80,7 +80,7 @@ Efficiency gains can be offset by growth in traffic, devices and services. This 
 - Define traffic: total bytes, busy-hour bytes, or downlink plus uplink.
 - Normalise weather and site mix when comparing years.
 - Reconcile energy invoices with meter data; bill variance is a common assurance finding.
-- Report Scope 2 both location-based and market-based. `[GHGP-S2, §7.4]`
+- Report Scope 2 both location-based and market-based. `[GHGP-S2, §1.5.1, p. 8]`
 
 ## Related documents
 

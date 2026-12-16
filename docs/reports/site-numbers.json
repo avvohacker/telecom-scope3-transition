@@ -3,7 +3,7 @@
  "counts": {
   "pages": 36,
   "numbers": 1754,
-  "excluded": 4354,
+  "excluded": 4355,
   "register": 764,
   "text": 823,
   "declared_structural": 0,
@@ -8028,7 +8028,7 @@
    "number": "1,",
    "unit": "",
    "sentence": "1, p.",
-   "block": "Scope 3. All other indirect emissions that occur in the value chain of the reporting company, divided into 15 categories. [GHGP-S3, ch. 1, p. 28; §5.4, p. 31]",
+   "block": "Scope 3. All other indirect emissions that occur in the value chain of the reporting company, divided into 15 categories. [GHGP-S3, ch. 1, p. 5; §5.4, p. 31]",
    "reason": "a page, section or table locator in the block"
   },
   {

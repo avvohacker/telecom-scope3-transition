@@ -89,7 +89,7 @@ Category 3 covers the upstream fuel chain and grid losses, not combustion:
 | Transmission and distribution (T&D) losses | Loss factor per kWh | Separate from the generation factor; DESNZ publishes both |
 | Electricity sold to tenants or customers | Upstream factor of the sold electricity | Report in Category 3 where the company resells electricity |
 
-`[GHGP-S2, ch. 6]` `[DESNZ-2026, "WTT- fuels" and "Transmission and distribution" worksheets]`
+`[GHGP-S2, Appendix B, p. 96]` `[DESNZ-2026, "WTT- fuels" and "Transmission and distribution" worksheets]`
 
 ## Converting between energy units
 
@@ -103,7 +103,7 @@ Unit identities are conversions, not measurements: one megawatt-hour is one thou
 4. **Applying a UK factor to another country.** Grid intensity varies by an order of magnitude.
 5. **Using a spend-based factor for capital goods without adjustment.** EEIO factors are sector averages and can misprice specialised equipment.
 6. **Forgetting refrigerants.** Refrigerant leakage is Scope 1 and can be material at data centres and cooling-heavy sites.
-7. **Treating renewable electricity as zero in the location-based result.** Market instruments affect the market-based result; the location-based result uses grid average. `[GHGP-S2, §7.4]`
+7. **Treating renewable electricity as zero in the location-based result.** Market instruments affect the market-based result; the location-based result uses grid average. `[GHGP-S2, §4.1, p. 25]`
 8. **Using a combustion factor for a life-cycle question.** Combustion factors exclude extraction and transport; add WTT where the question is life-cycle.
 
 ## Factor governance

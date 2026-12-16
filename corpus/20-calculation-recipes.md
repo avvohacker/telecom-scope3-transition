@@ -42,7 +42,7 @@ market-based   = sum over instruments (kWh x instrument factor)
 Grid factor 0.13096 kgCO2e/kWh. `[DESNZ-2026, "UK electricity"]` Multiply the metered kilowatt-hours by this factor, then convert kilograms to tonnes with the mass identity.
 
 
-Report both methods where instruments exist. `[GHGP-S2, §7.4]`
+Report both methods where instruments exist. `[GHGP-S2, §1.5.1, p. 8]`
 
 ## Recipe 2: diesel generator (Scope 1 and Category 3)
 

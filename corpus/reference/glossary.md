@@ -62,7 +62,7 @@ Definitions are written for telecom practitioners. Where a standard defines a te
 
 **Location-based method.** A Scope 2 accounting method that uses the average emission intensity of the grid where electricity is consumed. `[GHGP-S2, §4.1.1, p. 25]`
 
-**Market-based method.** A Scope 2 accounting method that uses the emission attributes of contractual instruments chosen by the reporting company, or residual-mix factors where no instrument exists. `[GHGP-S2, §4.1.2, p. 26]`
+**Market-based method.** A Scope 2 accounting method that uses the emission attributes of contractual instruments chosen by the reporting company, or residual-mix factors where no instrument exists. `[GHGP-S2, §4.1.2, pp. 26-27]`
 
 **Minimum boundary.** The emissions a company must include for a given Scope 3 category, as defined in the Scope 3 Standard. Companies may include more, but not less, and must document exclusions. `[GHGP-S3, §5.4]`
 

@@ -599,7 +599,7 @@ Category 3 covers the upstream fuel chain and grid losses, not combustion:
 | Transmission and distribution (T&D) losses | Loss factor per kWh | Separate from the generation factor; DESNZ publishes both |
 | Electricity sold to tenants or customers | Upstream factor of the sold electricity | Report in Category 3 where the company resells electricity |
 
-`[GHGP-S2, ch. 6]` `[DESNZ-2026, "WTT- fuels" and "Transmission and distribution" worksheets]`
+`[GHGP-S2, Appendix B, p. 96]` `[DESNZ-2026, "WTT- fuels" and "Transmission and distribution" worksheets]`
 
 ## Converting between energy units
 
@@ -613,7 +613,7 @@ Unit identities are conversions, not measurements: one megawatt-hour is one thou
 4. **Applying a UK factor to another country.** Grid intensity varies by an order of magnitude.
 5. **Using a spend-based factor for capital goods without adjustment.** EEIO factors are sector averages and can misprice specialised equipment.
 6. **Forgetting refrigerants.** Refrigerant leakage is Scope 1 and can be material at data centres and cooling-heavy sites.
-7. **Treating renewable electricity as zero in the location-based result.** Market instruments affect the market-based result; the location-based result uses grid average. `[GHGP-S2, §7.4]`
+7. **Treating renewable electricity as zero in the location-based result.** Market instruments affect the market-based result; the location-based result uses grid average. `[GHGP-S2, §4.1, p. 25]`
 8. **Using a combustion factor for a life-cycle question.** Combustion factors exclude extraction and transport; add WTT where the question is life-cycle.
 
 ## Factor governance
@@ -1586,7 +1586,7 @@ Efficiency gains can be offset by growth in traffic, devices and services. This 
 - Define traffic: total bytes, busy-hour bytes, or downlink plus uplink.
 - Normalise weather and site mix when comparing years.
 - Reconcile energy invoices with meter data; bill variance is a common assurance finding.
-- Report Scope 2 both location-based and market-based. `[GHGP-S2, §7.4]`
+- Report Scope 2 both location-based and market-based. `[GHGP-S2, §1.5.1, p. 8]`
 
 ## Related documents
 
@@ -1623,7 +1623,7 @@ questions: ["How should renewable electricity be counted?", "What is the differe
 The GHG Protocol Scope 2 Guidance requires companies to report two results where contractual instruments exist:
 
 - **Location-based**: average emission intensity of the grid where the electricity is consumed.
-- **Market-based**: emissions attributed through contractual instruments chosen by the company, or a residual-mix factor where no instrument exists. `[GHGP-S2, §7.4]`
+- **Market-based**: emissions attributed through contractual instruments chosen by the company, or a residual-mix factor where no instrument exists. `[GHGP-S2, §4.1.2, pp. 26-27]`
 
 Both results are reported. Neither replaces the other. A company can have a market-based result near zero and a location-based result that reflects a coal-heavy grid; that is not a contradiction, it is the point of dual reporting.
 
@@ -2625,7 +2625,7 @@ market-based   = sum over instruments (kWh x instrument factor)
 Grid factor 0.13096 kgCO2e/kWh. `[DESNZ-2026, "UK electricity"]` Multiply the metered kilowatt-hours by this factor, then convert kilograms to tonnes with the mass identity.
 
 
-Report both methods where instruments exist. `[GHGP-S2, §7.4]`
+Report both methods where instruments exist. `[GHGP-S2, §1.5.1, p. 8]`
 
 ## Recipe 2: diesel generator (Scope 1 and Category 3)
 
@@ -2978,7 +2978,7 @@ The inventory boundary defaults to financial control under the GHG Protocol Corp
 
 The methodology requirements are specific. The inventory follows the GHG Protocol Corporate Standard; ISO 14064-1 may also be considered, but the ESRS requirements remain binding. The seven greenhouse gases are covered, using the most recent IPCC 100-year global warming potentials; older factors may be used where they are more suitable and the basis is explained. Removals, credits and allowances are not netted against the gross figures `[ESRS-2026-1563, ESRS E1-8, AR 20]`.
 
-Scope 2 is dual. The location-based figure uses the grid average; the market-based figure uses contractual instruments that meet the Scope 2 quality criteria, with residual mix where no instrument is held. Both are reported, and the undertaking explains the instruments and the basis `[ESRS-2026-1563, ESRS E1-8, AR 23]` `[GHGP-S2, §7.4-7.5]`. A market-based reduction is not a reduction in the location-based inventory, and the two should not be added.
+Scope 2 is dual. The location-based figure uses the grid average; the market-based figure uses contractual instruments that meet the Scope 2 quality criteria, with residual mix where no instrument is held. Both are reported, and the undertaking explains the instruments and the basis `[ESRS-2026-1563, ESRS E1-8, AR 23]` `[GHGP-S2, §1.5.1, p. 8; §7.5, pp. 63-65]`. A market-based reduction is not a reduction in the location-based inventory, and the two should not be added.
 
 Scope 3 starts with a screen of total emissions, either against the 15 GHG Protocol categories or against the categories in EN ISO 14064-1. The undertaking identifies the significant categories, reports gross emissions for each one, and explains the screening and the data sources `[ESRS-2026-1563, ESRS E1-8, para. 30(a)(iii); AR 24(b)-(d); ESRS 2 GDR-M, para. 49(a)]` `[GHGP-S3, ch. 5]`. Each significant category is updated annually; the full inventory is refreshed at least every three years, and earlier after a significant event such as an acquisition, a divestment or a major change in the business `[ESRS-2026-1563, ESRS E1-8, AR 24(e)]`.
 
@@ -3415,7 +3415,7 @@ Definitions are written for telecom practitioners. Where a standard defines a te
 
 **Location-based method.** A Scope 2 accounting method that uses the average emission intensity of the grid where electricity is consumed. `[GHGP-S2, §4.1.1, p. 25]`
 
-**Market-based method.** A Scope 2 accounting method that uses the emission attributes of contractual instruments chosen by the reporting company, or residual-mix factors where no instrument exists. `[GHGP-S2, §4.1.2, p. 26]`
+**Market-based method.** A Scope 2 accounting method that uses the emission attributes of contractual instruments chosen by the reporting company, or residual-mix factors where no instrument exists. `[GHGP-S2, §4.1.2, pp. 26-27]`
 
 **Minimum boundary.** The emissions a company must include for a given Scope 3 category, as defined in the Scope 3 Standard. Companies may include more, but not less, and must document exclusions. `[GHGP-S3, §5.4]`
 

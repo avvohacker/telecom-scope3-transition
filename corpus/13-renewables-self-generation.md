@@ -21,7 +21,7 @@ questions: ["How should renewable electricity be counted?", "What is the differe
 The GHG Protocol Scope 2 Guidance requires companies to report two results where contractual instruments exist:
 
 - **Location-based**: average emission intensity of the grid where the electricity is consumed.
-- **Market-based**: emissions attributed through contractual instruments chosen by the company, or a residual-mix factor where no instrument exists. `[GHGP-S2, §7.4]`
+- **Market-based**: emissions attributed through contractual instruments chosen by the company, or a residual-mix factor where no instrument exists. `[GHGP-S2, §4.1.2, pp. 26-27]`
 
 Both results are reported. Neither replaces the other. A company can have a market-based result near zero and a location-based result that reflects a coal-heavy grid; that is not a contradiction, it is the point of dual reporting.
 
