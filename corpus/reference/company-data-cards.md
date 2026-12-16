@@ -43,7 +43,7 @@ Perimeters also differ in ways that no percentage can remove: consolidation appr
 | Orange | 2025 | 4.055 MtCO2e | 0.852 MtCO2e (market) | 82.6% | [ORANGE-URD-2025, pp. 381-382] |
 | BT Group | FY25 | 2.854 MtCO2e | 0.650 MtCO2e (location) | 81.5% | [BT-AR-2025, p. 71] |
 | TIM | 2025 | 2.202 MtCO2e | 0.032 MtCO2e (market) | 98.6% | [TIM-AR-2025, p. 188] |
-| AT&T | 2025 | 7.832 MtCO2e | 3.835 MtCO2e (market) | 67.1% | [ATT-2025, p. 13] |
+| AT&T | 2025 | 7.832 MtCO2e | 3.835 MtCO2e (market) | 67.1% | [ATT-2025, p. 13; KPI table] |
 | Verizon | 2025 | 11.999 MtCO2e | 1.162 MtCO2e (market) | 91.2% | [VERIZON-2025, p. 1] |
 | T-Mobile US | 2025 | 4.991 MtCO2e | 0.094 MtCO2e (market) | 98.1% | [TMOBILE-2025, p. 3] |
 | Cellnex | 2025 | 0.603 MtCO2e | 0.005 MtCO2e (market) | 99.2% | [CELLNEX-2025, p. 101] |
@@ -61,7 +61,7 @@ The shares are not a ranking of climate performance. A high Scope 3 share can re
 | Orange | −45% Scopes 1–3 by 2030; −90% by 2040 | 2020 | 2030 / 2040 | 10 categories (1–7, 9, 11, 13) | 2025 Scope 3 4.055 MtCO2e; total −24.5%; Scope 3 −16.4% vs 2018 | [ORANGE-URD-2025, pp. 381-382] |
 | BT Group | −42% supply-chain Scope 3 by end FY31; net zero value chain by end FY41 | FY17 | FY31 / FY41 | Supply-chain categories 1–8; value-chain target covers 11 reported categories | FY25 Scope 3 2.854 MtCO2e; supply chain −25% and net Scope 3 −30% vs FY17 | [BT-AR-2025, pp. 33-34, 71] |
 | TIM | Net zero by 2050; −83% Scope 1+2 by 2030; −15% Scope 3 by 2030 and −55% by 2040 | 2024 | 2030 / 2040 / 2050 | 13 categories (8, 10 excluded); target covers total reported Scope 3 | 2025 Scope 3 2.193 MtCO2e (slightly up vs 2024) and total 2.224 MtCO2e; −3.4% total vs 2024 plan base (D) | [TIM-CTP-2026, pp. 5-6, 16] |
-| AT&T | −63% Scope 1+2 by 2030; carbon neutral Scope 1+2 by 2035 | 2015 | 2030 / 2035 | No Scope 3 target; 11 categories in the inventory (10 reported lines) | 2025 Scope 1+2 −57%; Scope 3 7.832 MtCO2e | [ATT-2025, p. 6] |
+| AT&T | −63% Scope 1+2 by 2030; carbon neutral Scope 1+2 by 2035 | 2015 | 2030 / 2035 | No Scope 3 target; 11 categories in the inventory (10 reported lines) | 2025 Scope 1+2 −57%; Scope 3 7.832 MtCO2e | [ATT-2025, p. 6; KPI table] |
 | Verizon | −40% Scope 3 by 2035; −53% Scope 1+2 by 2030; net zero operations by 2035 | 2019 | 2030 / 2035 | Categories 1–7, 9, 11, 12; Category 15 not calculated | 2025 Scope 3 11.999 MtCO2e; −34% vs 2019; Scope 1+2 −73% | [VERIZON-2025, p. 3]; [VERIZON-EMISSIONS, "Emissions reduction and sourcing targets and progress"] |
 | T-Mobile US | Net zero by 2040; −55% Scopes 1–3 by 2030; −90% by 2040 | 2020 | 2030 / 2040 | Reported categories 1–7, 9, 11, 12, 15; target covers total Scope 1–3 | 2025 total Scopes 1–3 −50% (excludes Category 11 indirect use-phase); Scope 3 4.991 MtCO2e | [TMOBILE-2025, p. 3, data-table footnote]; [TMOBILE-CRR-2025, p. 40] |
 | Cellnex | Net zero by 2050; −90% Scope 3 by 2050; −70% Scope 1+2 by 2030 | 2020 | 2030 / 2050 | 8 categories (1, 2, 3, 6, 7, 8, 13, 15) | 2025 Scope 3 0.603 MtCO2e; −51% vs 2020; procurement (3.1+3.2) −38% | [CELLNEX-2025, pp. 84-85, 88, 101] |
