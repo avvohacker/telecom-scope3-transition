@@ -231,15 +231,15 @@ TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalon
 | 2024 | 13,743,238 | 1,724,394 | 3,596,917 | 15,467,632 (D) | 88.85% | [VERIZON-2024, p. 18] |
 | 2025 | 11,999,234 | 1,162,229 | 3,335,994 | 13,161,463 (D) | 91.17% | [VERIZON-2025, p. 1] |
 
-**Perimeter.** Verizon Communications Inc., consolidated, on a calendar year. The 2025 inventory excludes Frontier Communications Parent, Inc., acquired in January 2026. Scope 3 covers Categories 1-7, 9, 11 and 12; Categories 8, 10, 13 and 14 are not applicable and Category 15 is not calculated. [VERIZON-2025, pp. 1, 3; VERIZON-2024, p. 18]
+**Perimeter.** Verizon Communications Inc., consolidated, on a calendar year. The 2025 inventory excludes Frontier Communications Parent, Inc., acquired in January 2026. Scope 3 covers Categories 1-7, 9, 11 and 12; Categories 8, 10, 13 and 14 are not applicable and Category 15 is not calculated. [VERIZON-2025, pp. 1, 3, 6; VERIZON-2024, p. 18]
 
-**Method.** GHG Protocol Corporate Standard, Scope 2 Guidance and Corporate Value Chain Standard. Scope 2 is market-based in the table; Scope 3 uses spend-based and supplier-specific data for purchased goods and capital goods, with activity data for the other categories. The 2025 schedule received limited assurance from Ernst & Young LLP. [VERIZON-2025, pp. 1-3; VERIZON-2024, p. 18]
+**Method.** GHG Protocol Corporate Standard, Scope 2 Guidance and Corporate Value Chain Standard. Scope 2 is market-based in the table; Scope 3 uses spend-based and supplier-specific data for purchased goods and capital goods, with activity data for the other categories. The 2025 schedule received limited assurance from Ernst & Young LLP. [VERIZON-2025, cover letter pp. 1-2, Appendix A pp. 1, 5, 7-10; VERIZON-2024, p. 18]
 
 **Source and page.** 2023 and 2024: [VERIZON-2024, p. 18]. 2025: [VERIZON-2025, p. 1]; location-based Scope 2 is 3,511,076 tCO2e for 2023 and 3,596,917 tCO2e for 2024 [VERIZON-2024, p. 18], and 3,335,994 tCO2e for 2025 [VERIZON-2025, p. 1]. The Scope 3 category schedule is [VERIZON-2025, p. 3]. The 2025 report recalculated the 2019 baseline to 18,189,022 tCO2e after emission-factor and boundary updates, but it does not restate 2023 or 2024. [VERIZON-2025, pp. 3-4]
 
 **GSMA comparison.** Scope 3 is 91.2% of the market-based footprint, against 73% for the GSMA aggregate [GSMA-MNZ-2026, p. 14]. Category 1 is 71.0% of Scope 3 and Category 2 is 4.3%, so Category 1+2 is 75.3%, against the GSMA's approximate 37%, 15% and 52% [GSMA-MNZ-2026, p. 33]. Category 11 is 18.6%; Category 15 is not calculated. The very high Category 1 share reflects network, device and services procurement.
 
-**Caveat.** The series mixes the 2024 report for 2023-2024 with the 2025 assurance schedule for 2025. Scope 1+2 fell from 2.465 MtCO2e in 2023 to 1.162 MtCO2e in 2025, so part of the rising Scope 3 share is a smaller denominator, not a rising Scope 3 total. Frontier is outside all three years. [VERIZON-2025, p. 1; VERIZON-2024, p. 18]
+**Caveat.** The series mixes the 2024 report for 2023-2024 with the 2025 assurance schedule for 2025. Scope 1+2 fell from 2.465 MtCO2e in 2023 to 1.162 MtCO2e in 2025, so part of the rising Scope 3 share is a smaller denominator, not a rising Scope 3 total. Frontier is outside all three years. [VERIZON-2025, pp. 1, 6; VERIZON-2024, p. 18]
 
 ## T-Mobile US
 
