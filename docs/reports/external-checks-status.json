@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "run_id": "50153027805",
+  "run_id": "50157995630",
   "workflow": "external-checks",
   "checks_run": 7,
   "checks": [
@@ -9,8 +9,8 @@
       "command": "python3 tools/check_pdf_fingerprints.py --check",
       "status": "fail",
       "exit_code": 1,
-      "duration_seconds": 25.2,
-      "detail": "missing row for source card: equinix-cdp-2026"
+      "duration_seconds": 22.0,
+      "detail": "missing row for source card: telia-climate-transition-plan-2026"
     },
     {
       "name": "check_web_fingerprints",
@@ -25,15 +25,15 @@
       "command": "python3 tools/verify_sources.py",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 655.8,
-      "detail": "Block: 257 of 257 cards reached a verdict in 655.7s; 0 cards are in other blocks and were not checked by this run."
+      "duration_seconds": 681.8,
+      "detail": "Block: 257 of 257 cards reached a verdict in 681.7s; 0 cards are in other blocks and were not checked by this run."
     },
     {
       "name": "verify_ledger_values",
       "command": "python3 tools/verify_ledger_values.py --text-dir .verify/text",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.8,
+      "duration_seconds": 0.9,
       "detail": "summary: /home/runner/work/telecom-scope3-transition/telecom-scope3-transition/docs/reports/ledger-values.md"
     },
     {
@@ -49,7 +49,7 @@
       "command": "python3 tools/check_quote_fidelity.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.5,
+      "duration_seconds": 0.4,
       "detail": "Quote fidelity: G1=52 G2=0 G3=0 G4=0 not_available=2 changed_sources=0"
     },
     {
@@ -57,7 +57,7 @@
       "command": "python3 tools/check_locator_plausibility.py --check",
       "status": "fail",
       "exit_code": 1,
-      "duration_seconds": 1.0,
+      "duration_seconds": 0.8,
       "detail": "corpus/04-emission-factors.md:39  DESNZ-2026  p.35 vs 6 pages"
     }
   ],
