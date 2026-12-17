@@ -259,6 +259,8 @@ row count and verdict counts from the file itself.
 
 | [bibliography-duplicates.md](bibliography-duplicates.md) | 2026-12-17 | Are there duplicate bibliography keys, sources cited under different names, or inconsistent years for the same source? | 89 entries: 0 duplicate keys, 0 shared URLs, 0 same-source aliases beyond legitimate editions, 0 inconsistent years, 0 near-miss citation keys; no normalisation proposed | corpus/reference/bibliography.md; sources/ |
 
+| [terminology-spelling.md](terminology-spelling.md) | 2026-12-17 | Which terms are used with more than one spelling in the corpus, and what is the proposed canonical form? | 8 findings: Net Zero has 4 forms (43 occurrences); Scope lowercase 8 (source quotes); Cat. 4 vs Category 518; CO2eq 1 (source quote); SBT standalone 2 (legitimate); location-based/market-based, GHG, well-below consistent; no corpus text changed | corpus/**/*.md |
+
 Coverage note: the guard test `tests/test_reports_index.py` fails when
 a file under `docs/reports/` (other than this index) is missing from
 this index, so a new report cannot stay unlisted.
