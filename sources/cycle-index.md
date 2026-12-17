@@ -169,3 +169,26 @@ Three families dominate the queue: the EU legal acts and the delegated regulatio
 2. Whether the derived per-site quotients (Cellnex 12.5, IHS 102.0, SBA 1.2, Vantage 3.4 MWh) should stay in the archive as declared arithmetic, or be dropped for the published values only.
 3. Whether the new tower keys added by Recipe 11 (`AMERICAN-TOWER-2025`, `IHS-2025`) should extend to the SBA and Vantage reports as well, which would add two bibliography entries and two citation sites.
 4. Whether the TowerXchange energy report and the BEREC/WIK study on tower and network companies should be imported as the market-level explanation of the meter boundary, or whether the two company disclosures now in the corpus are enough.
+## 6. Audit pass, 2026-12-17
+
+Reports added under `docs/reports/` (each with a line in `docs/reports/INDEX.md`):
+
+- `numeric-value-sample-check.md` — 40 sampled numeric values: 39 conformant, 0 non-conformant, 1 source not found (V-00153, GHGP-CS-P1-2025).
+- `corpus-link-citation-check.md` — 92 URLs (79 OK, 11 HTTP 403, 1 HTTP 404, 1 timeout) and 89 bibliography keys (0 unresolved).
+- `bibliography-duplicates.md` — 0 duplicate keys, 0 shared URLs, 0 same-source aliases, 0 inconsistent years.
+- `terminology-spelling.md` — 8 findings; main inconsistency is "Net Zero" (4 forms, 43 occurrences).
+- `table-prose-coherence.md` — 156 coinciding, 0 diverging, 229 not comparable.
+- `company-data-card-source-coverage.md` — 11 companies, 165 main-table data cells (157 with values, 6 n.d., 2 n.v., 0 empty); all 33 rows carry a Locator; 13 gaps in the GSMA comparison table.
+- `source-freshness.md` — 89 bibliography entries: 29 unambiguously older than 18 months, 28 published in 2025 with no month (age indeterminate), 29 company reports with undeclared fiscal/calendar year basis.
+
+Regression tests added in `tests/test_declared_prose_counts.py`: pinned company count (11) and company-card row count (33), with matching README prose fragments.
+
+Hygiene: trailing whitespace removed from 4 source/tool files (`investigate_mismatch.py`, `sources/iea/iea-2025.md`, `tools/verify_ledger_values.py`, `tools/archive/pre-reset-2026-12-08/check_pages.py`). Left untouched: `docs/reports/quote-decisions.md` (993 trailing spaces, table alignment), generated reports under `docs/reports/ledger-values/`, JSON key order in generated files, duplicate headings in generated corpus files, and long lines in embedded data.
+
+### Open items (owner decisions remain open)
+
+- Citation linter and its 7 tests are adequate; no code added.
+- `tools/check_proposal_quotes.py` still reports 26 not-found + 30 no-text (exit 1), pre-existing, out of scope.
+- `tools/check_claim_check_consistency.py` reports 5 pre-existing mismatches (proposal-sheet.md rows 69, 94, 123, 168, 264), not caused by these changes.
+- Owner decisions listed in section 5 above remain open and are not resolved here.
+- No source, corpus value or published text was changed in this pass.
