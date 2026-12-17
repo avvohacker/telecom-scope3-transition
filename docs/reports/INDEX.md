@@ -253,6 +253,8 @@ row count and verdict counts from the file itself.
 | [renewables.md](ledger-values/renewables.md) | 2026-12-10 | Do the renewables values stand near their anchors? | 1 row: 1 `ok` | `docs/numbers/renewables.json` |
 | [verification.md](ledger-values/verification.md) | 2026-12-10 | Do the verification-register values stand near their anchors? | Per-file verdict counts in the file’s summary block | `docs/numbers/verification.json` |
 
+| [numeric-value-sample-check.md](numeric-value-sample-check.md) | 2026-12-17 | Do 40 sampled values from reports/numbers-inventory.json match their cited sources? | 40 sampled: 39 conformant, 0 non-conformant, 1 source not found (V-00153, GHGP-CS-P1-2025, no local copy); no corpus value changed | reports/numbers-inventory.json; .verify/text/; .verify/text/ocr/; sources/ghgp/ghgp-cs-p1-2025.md |
+
 Coverage note: the guard test `tests/test_reports_index.py` fails when
 a file under `docs/reports/` (other than this index) is missing from
 this index, so a new report cannot stay unlisted.
