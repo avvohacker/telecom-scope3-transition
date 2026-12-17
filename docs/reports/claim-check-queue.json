@@ -1,5 +1,5 @@
 {
-  "queue_size": 296,
+  "queue_size": 301,
   "checks": [
     {
       "order": 1,
@@ -3924,26 +3924,6 @@
     {
       "order": 261,
       "file": "corpus/reference/glossary.md",
-      "line": 59,
-      "sentence": "The Kyoto Protocol basket covered by the GHG Protocol comprises carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), sulphur hexafluoride (SF6) and nitrogen trifluoride (NF3). `[GHGP-CORP, ch. 1]`",
-      "key": "GHGP-CORP",
-      "page": "",
-      "verdict": "overstated",
-      "quote": "ch. 1, printed p. 3: 'It covers the accounting and reporting of the six greenhouse gases covered by the Kyoto Protocol — carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), and sulphur hexafluoride (SF6).'; GHGP-S3 §1.5, printed p. 6: 'covers the six main greenhouse gases'; GHGP-S3 ch. 11, printed p. 120: 'Emissions of any GHGs other than CO2, CH4, N2O, HFCs, PFCs, and SF6 ... (e.g., CFCs, HCFCs, NF3, NOX, etc.)'",
-      "source_page": "GHGP-CORP, ch. 1, printed p. 3 (PDF p. 5); GHGP-S3 §1.5 printed p. 6 and ch. 11 printed p. 120",
-      "read_from": ".verify/sources/ghgp-corp.pdf",
-      "sha256": "cfcda4dd20a0b0936b30e5e5c7c635c26efdfa770d29c1004f549bf082c0fe3c",
-      "reason": "The cited page lists six gases and no NF3, and the Scope 3 Standard also names six main gases, placing NF3 among the other GHGs a company may report. No held page says the Protocol basket covered by the GHG Protocol has seven gases, so the seventh is overstated. Proposal 259 keeps the six and states NF3 as an additional gas; no number changes.",
-      "also_read": [
-        {
-          "path": ".verify/sources/ghgp-s3.pdf",
-          "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91"
-        }
-      ]
-    },
-    {
-      "order": 262,
-      "file": "corpus/reference/glossary.md",
       "line": 63,
       "sentence": "**Location-based method.** A Scope 2 accounting method that uses the average emission intensity of the grid where electricity is consumed. `[GHGP-S2, §4.1.1, p. 25]`",
       "key": "GHGP-S2",
@@ -3956,7 +3936,7 @@
       "reason": "§4.1.1 defines the method with the words the sentence uses. The section it carried, §7.4 (printed p. 62), is 'Dual reporting' and does not define either method, so the locator was wrong. Correction applied: the citation now reads §4.1.1, p. 25. Repair: old locator: GHGP-S2 section 7.4 (printed p. 62); new locator: GHGP-S2 section 4.1.1, printed p. 25 (PDF p. 27); found by section-number search for '4.1.1 location-based method' in the held text."
     },
     {
-      "order": 263,
+      "order": 262,
       "file": "corpus/reference/glossary.md",
       "line": 65,
       "sentence": "**Market-based method.** A Scope 2 accounting method that uses the emission attributes of contractual instruments chosen by the reporting company, or residual-mix factors where no instrument exists. `[GHGP-S2, §4.1.2, pp. 26-27]`",
@@ -3970,7 +3950,7 @@
       "reason": "§4.1.2 defines the method with the words the sentence uses, including the residual mix. The section it carried, §7.4 (printed p. 62), is 'Dual reporting', so the locator was wrong. Correction applied: the citation now reads §4.1.2, p. 26. Repair: old locator: GHGP-S2 section 7.4 (printed p. 62); new locator: GHGP-S2 section 4.1.2, printed p. 26 (PDF p. 28); found by section-number search for '4.1.2 market-based method' in the held text."
     },
     {
-      "order": 264,
+      "order": 263,
       "file": "corpus/reference/glossary.md",
       "line": 67,
       "sentence": "Companies may include more, but not less, and must document exclusions. `[GHGP-S3, §5.4]`",
@@ -3984,7 +3964,7 @@
       "reason": "The page allows an exclusion from the minimum boundary when it is disclosed and justified, so 'but not less' is stricter than the standard and contradicts the same page. The rule sits in §5.4, not in §5.5, which describes the categories. Proposal 262 states the exclusion rule and moves the citation; no number changes."
     },
     {
-      "order": 265,
+      "order": 264,
       "file": "corpus/reference/glossary.md",
       "line": 71,
       "sentence": "**Operational control.** A consolidation approach in which a company accounts for 100% of emissions from operations over which it has full authority to introduce and implement operating policies. `[GHGP-CORP, ch. 3-4]`",
@@ -3998,7 +3978,7 @@
       "reason": "The page prints both halves: the full authority to introduce and implement operating policies, and the 100% share. The 100% is the page's own figure. Chapter 4 in the cited range sets operational boundaries; the rule is in ch. 3, which the range names."
     },
     {
-      "order": 266,
+      "order": 265,
       "file": "corpus/reference/glossary.md",
       "line": 73,
       "sentence": "**Primary data.** Data from a specific supplier or activity in the reporting company's value chain, such as a product carbon footprint or metered fuel use. `[GHGP-S3, §7.3]`",
@@ -4012,7 +3992,7 @@
       "reason": "The definition is the page's: data from specific activities in the value chain, from suppliers or other partners. A product carbon footprint and metered fuel use are the two forms the page names (supplier-calculated data and primary activity data)."
     },
     {
-      "order": 267,
+      "order": 266,
       "file": "corpus/reference/glossary.md",
       "line": 81,
       "sentence": "**Scope 1.** Direct greenhouse gas emissions from sources owned or controlled by the reporting company. `[GHGP-CORP, ch. 4]`",
@@ -4026,7 +4006,7 @@
       "reason": "The page prints the definition word for word: direct emissions from sources owned or controlled by the company."
     },
     {
-      "order": 268,
+      "order": 267,
       "file": "corpus/reference/glossary.md",
       "line": 83,
       "sentence": "**Scope 2.** Indirect emissions from the generation of purchased electricity, heat, steam or cooling consumed by the reporting company. `[GHGP-S2, ch. 1, p. 5]`",
@@ -4040,7 +4020,7 @@
       "reason": "The definition is printed in §1.2 on p. 5. The section it carried, §7.4 (printed p. 62), is 'Dual reporting' and does not define scope 2, so the locator was wrong. Correction applied: the citation now reads ch. 1, p. 5. Repair: old locator: GHGP-S2 section 7.4 (printed p. 62); new locator: GHGP-S2 chapter 1, printed p. 5 (PDF p. 7), section 1.2; found by reading section 1.2 of the held text, where scope 2 is defined."
     },
     {
-      "order": 269,
+      "order": 268,
       "file": "corpus/reference/glossary.md",
       "line": 85,
       "sentence": "**Scope 3.** All other indirect emissions that occur in the value chain of the reporting company, divided into 15 categories. `[GHGP-S3, ch. 1, p. 5; §5.4, p. 31]`",
@@ -4054,7 +4034,7 @@
       "reason": "The definition is printed in ch. 1 on p. 28 and the count of 15 categories in §5.4 on p. 31. The section it carried, §5.5, describes the categories but prints neither the definition nor the count, so the locator was wrong. Correction applied: the citation now names both pages. Repair: old locator: GHGP-S3 section 5.5; new locator: GHGP-S3 chapter 1, printed p. 28 (PDF p. 30) and section 5.4, printed p. 31 (PDF p. 33); found by reading the scope 3 definition in chapter 1 and the 15-category statement in section 5.4 of the held text."
     },
     {
-      "order": 270,
+      "order": 269,
       "file": "corpus/reference/glossary.md",
       "line": 87,
       "sentence": "**Secondary data.** Data not specific to the reporting company's value chain, such as industry averages, spend-based factors or literature values. `[GHGP-S3, §7.3]`",
@@ -4068,7 +4048,7 @@
       "reason": "The page gives the definition and the examples: industry averages, financial data, proxy data and other generic data. Spend-based factors are financial data, and literature values are industry-average data."
     },
     {
-      "order": 271,
+      "order": 270,
       "file": "corpus/reference/glossary.md",
       "line": 97,
       "sentence": "**Transition plan.** An entity's time-bound plan for how it will adapt its strategy, operations and value chain to a low-carbon economy, including targets, actions, investment and governance. `[TPT, pp. 15-16, 21]`",
@@ -4082,7 +4062,7 @@
       "reason": "The framework prints the definition, the five elements (Foundations, Implementation Strategy, Engagement Strategy, Metrics & Targets, Governance) and the requirement to disclose the timeframe over which changes are expected to occur. Declared reading: 'time-bound' is our summary of that timeframe requirement, not an adjective the framework prints; the word does not occur in the document."
     },
     {
-      "order": 272,
+      "order": 271,
       "file": "corpus/reference/glossary.md",
       "line": 99,
       "sentence": "They are reported in Scope 3 Category 3, not in Scope 2. `[GHGP-S2, Appendix B, p. 96]`",
@@ -4096,7 +4076,7 @@
       "reason": "The page places transmission and distribution losses in category 3, which is what the sentence says. The chapter it carried, ch. 6 (printed p. 49), is 'Calculating Emissions' and does not place losses in a category, so the locator was wrong. Correction applied: the citation now reads Appendix B, p. 96. Repair: old locator: GHGP-S2 chapter 6 (printed p. 49); new locator: GHGP-S2 Appendix B, printed p. 96 (PDF p. 98); found by reading Appendix B of the held text, where transmission and distribution losses are placed in category 3."
     },
     {
-      "order": 273,
+      "order": 272,
       "file": "corpus/01-scopes-boundaries-consolidation.md",
       "line": 105,
       "sentence": "The consolidated Corporate Standard (version 3.0) will integrate the Corporate Standard, Scope 2 Guidance, Scope 3 Standard and the Actions and Market Instruments workstream with ISO 14064-1, in two parts: general requirements and the physical inventory, and actions and market instruments, with the part structure still subject to change. `[GHGP-ISO-2026, \"Standard Development Plan\", v2.0, §1; §6]`",
@@ -4110,7 +4090,7 @@
       "source_page": "p. 6"
     },
     {
-      "order": 274,
+      "order": 273,
       "file": "corpus/01-scopes-boundaries-consolidation.md",
       "line": 105,
       "sentence": "The plan estimates a consolidated draft for public consultation in the second quarter of 2027 and publication in the fourth quarter of 2028. `[GHGP-ISO-2026, \"Standard Development Plan\", v2.0, §9]`",
@@ -4124,7 +4104,7 @@
       "source_page": "p. 10"
     },
     {
-      "order": 275,
+      "order": 274,
       "file": "corpus/03-data-quality-uncertainty.md",
       "line": 51,
       "sentence": "A supplier-specific footprint with a truncated boundary can be worse than a well-matched industry average. `[GHGP-S3-GUIDE, \"Data quality\"]`",
@@ -4138,7 +4118,7 @@
       "source_page": "pp. 11-12"
     },
     {
-      "order": 276,
+      "order": 275,
       "file": "corpus/04-emission-factors.md",
       "line": 38,
       "sentence": "This mirrors the calculation-method hierarchy in the Scope 3 guidance: more specific methods generally produce higher-quality data but cost more to apply. `[GHGP-S3-GUIDE, \"Selecting calculation methods\"]`",
@@ -4152,7 +4132,7 @@
       "source_page": "p. 11"
     },
     {
-      "order": 277,
+      "order": 276,
       "file": "corpus/05-cat1-purchased-goods-services.md",
       "line": 80,
       "sentence": "Use them for screening and for small, heterogeneous spend. `[GHGP-S3-GUIDE, \"Spend-based method\"]`",
@@ -4166,7 +4146,7 @@
       "source_page": "p. 16"
     },
     {
-      "order": 278,
+      "order": 277,
       "file": "corpus/14-circular-economy.md",
       "line": 47,
       "sentence": "**100%** of devices collected through take-back schemes must be repaired, reused or transferred to controlled recycling organisations. `[GSMA-CIRC, \"Targets\"]`",
@@ -4180,7 +4160,7 @@
       "source_page": "p. 3"
     },
     {
-      "order": 279,
+      "order": 278,
       "file": "corpus/14-circular-economy.md",
       "line": 51,
       "sentence": "Deutsche Telekom reports 2,451,124 fixed-line devices refurbished and 224,077 mobile devices refurbished in 2025, and operates an internal marketplace, the Telekom Equipment Exchange, for reusable network technology across the group. `[DT-CR-2025, \"Circular economy\", p. 58]`",
@@ -4194,7 +4174,7 @@
       "source_page": "p. 58"
     },
     {
-      "order": 280,
+      "order": 279,
       "file": "corpus/16-target-setting-sbti.md",
       "line": 78,
       "sentence": "It provides decarbonisation pathways for the electricity and diesel used in ICT operations, and encourages companies to use the cross-sector absolute contraction approach for Scope 3, or, under V1.3.1, a supplier engagement target where appropriate; V2.0 replaces that option with supplier or customer alignment pathways. `[SBTI-ICT, \"Scope 3\"]` `[SBTI-CNZS-V2, §3.4, p. 37]`",
@@ -4208,7 +4188,7 @@
       "source_page": "SBTI-ICT section 3.2 (printed p. 14); SBTI-CNZS-V2 (June 2026) section 3.4, criterion C15.2, printed p. 43; Main Changes Document."
     },
     {
-      "order": 281,
+      "order": 280,
       "file": "corpus/17-transition-plan-frameworks.md",
       "line": 90,
       "sentence": "On 29 July 2026 GHG Protocol and ISO announced that they will consolidate ISO 14064-1 with the GHG Protocol Corporate Standard, Scope 2 Guidance, Scope 3 Standard and Actions and Market Instruments workstream into one co-branded corporate standard. `[GHGP-ISO-2026, \"Standard Development Plan\", v2.0, §1; §6]`",
@@ -4222,7 +4202,7 @@
       "source_page": "p. 6"
     },
     {
-      "order": 282,
+      "order": 281,
       "file": "corpus/17-transition-plan-frameworks.md",
       "line": 90,
       "sentence": "The plan estimates a consultation draft for the second quarter of 2027 and publication in the fourth quarter of 2028. `[GHGP-ISO-2026, \"Standard Development Plan\", v2.0, §9]`",
@@ -4236,7 +4216,7 @@
       "source_page": "p. 10"
     },
     {
-      "order": 283,
+      "order": 282,
       "file": "corpus/19-measurement-workflow.md",
       "line": 175,
       "sentence": "The consolidated standard is estimated for publication in the fourth quarter of 2028, after a consultation draft in the second quarter of 2027. `[GHGP-ISO-2026, \"Standard Development Plan\", v2.0, §9]`",
@@ -4250,7 +4230,7 @@
       "source_page": "p. 10"
     },
     {
-      "order": 284,
+      "order": 283,
       "file": "corpus/19-measurement-workflow.md",
       "line": 175,
       "sentence": "The three draft or announced changes in this corpus affect method, not the current inventory: the Corporate Standard phase 1 update, the Scope 3 phase 1 update and the planned consolidation with ISO 14064-1. `[GHGP-CS-P1-2025, §1]` `[GHGP-S3-P1-2026, §1.1]` `[GHGP-ISO-2026, \"Standard Development Plan\", v2.0, §1]`",
@@ -4264,7 +4244,7 @@
       "source_page": "p. 1"
     },
     {
-      "order": 285,
+      "order": 284,
       "file": "corpus/reference/glossary.md",
       "line": 89,
       "sentence": "**Spend-based method.** A Category 1 or 2 calculation method that multiplies expenditure by an emission factor per unit of currency, typically derived from environmentally extended input-output (EEIO) models. `[GHGP-S3-GUIDE, \"Spend-based method\"]`",
@@ -4278,7 +4258,7 @@
       "source_page": "p. 16"
     },
     {
-      "order": 286,
+      "order": 285,
       "file": "corpus/reference/glossary.md",
       "line": 91,
       "sentence": "**Supplier-specific method.** A calculation method that uses data provided by the supplier of a good or service, such as a verified product carbon footprint or supplier-level emissions allocated to the purchased quantity. `[GHGP-S3-GUIDE, \"Supplier-specific method\"]`",
@@ -4292,7 +4272,7 @@
       "source_page": "p. 16"
     },
     {
-      "order": 287,
+      "order": 286,
       "file": "corpus/13-renewables-self-generation.md",
       "line": 84,
       "sentence": "Requirements for market instruments are addressed in the implementation hierarchy, not by treating certificates as an unlimited reduction. `[SBTI-CNZS-V2, Main Changes Document, p. 8]`",
@@ -4307,7 +4287,7 @@
       "also_read": []
     },
     {
-      "order": 288,
+      "order": 287,
       "file": "corpus/13-renewables-self-generation.md",
       "line": 84,
       "sentence": "The SBTi Corporate Net-Zero Standard V2.0, in effect from 1 February 2027, bases Scope 2 targets on the location-based inventory. `[SBTI-CNZS-V2, Version history, p. 4; §3.1, p. 30]`",
@@ -4322,7 +4302,7 @@
       "also_read": []
     },
     {
-      "order": 289,
+      "order": 288,
       "file": "corpus/15-supplier-engagement.md",
       "line": 101,
       "sentence": "It also expands supplier engagement into broader supplier or customer alignment pathways, measured as the share of in-transition or net-zero-aligned suppliers or customers. `[SBTI-CNZS-V2, §3.4, p. 37]`",
@@ -4337,7 +4317,7 @@
       "also_read": []
     },
     {
-      "order": 290,
+      "order": 289,
       "file": "corpus/16-target-setting-sbti.md",
       "line": 30,
       "sentence": "Both dates, and the Q1 2027 to Q1 2028 transition, are stated in the Main Changes Document rather than in the standard. `[SBTI-CNZS-V2, Main Changes Document, p. 4]`",
@@ -4352,7 +4332,7 @@
       "also_read": []
     },
     {
-      "order": 291,
+      "order": 290,
       "file": "corpus/16-target-setting-sbti.md",
       "line": 72,
       "sentence": "The company must disclose which categories it excluded and justify each exclusion; a category that is material under the 5% test still has to be covered. `[SBTI-CNZS-V2, §3.4, pp. 36-37]`",
@@ -4367,7 +4347,7 @@
       "also_read": []
     },
     {
-      "order": 292,
+      "order": 291,
       "file": "corpus/16-target-setting-sbti.md",
       "line": 74,
       "sentence": "V2.0 as printed bases Scope 2 targets on the location-based inventory, so the certificate shortcut is closed on that basis. `[SBTI-CNZS-V2, §3.1, p. 30]`",
@@ -4382,7 +4362,7 @@
       "also_read": []
     },
     {
-      "order": 293,
+      "order": 292,
       "file": "corpus/16-target-setting-sbti.md",
       "line": 114,
       "sentence": "Treat renewable energy instruments carefully under V2.0; the standard as printed bases target accounting on the location-based inventory `[SBTI-CNZS-V2, §3.1, p. 30]`, and the SBTi now permits market-based inventory as a basis for scope 2 target setting, under interim approval until the public comment period ends on 15 January 2027. `[SBTI-CNZ-V2-CLAR-2026, \"What happens next\"]`",
@@ -4402,7 +4382,7 @@
       ]
     },
     {
-      "order": 294,
+      "order": 293,
       "file": "corpus/16-target-setting-sbti.md",
       "line": 119,
       "sentence": "**Using market-based Scope 2 to claim progress while the physical grid intensity is unchanged.** V2.0 as published bases Scope 2 targets on the location-based inventory, so the gap is closed on that basis. `[SBTI-CNZS-V2, §3.1, p. 30]`",
@@ -4417,7 +4397,7 @@
       "also_read": []
     },
     {
-      "order": 295,
+      "order": 294,
       "file": "corpus/23-esrs-e1-1-transition-plan.md",
       "line": 67,
       "sentence": "Under the SBTi Corporate Net-Zero Standard V2, a company must cover every Scope 3 category that represents at least 5% of its Categories 1-14 inventory, and it must disclose and justify any optional exclusion of a category `[SBTI-CNZS-V2, §3.4, pp. 36-37]`.",
@@ -4432,7 +4412,7 @@
       "also_read": []
     },
     {
-      "order": 296,
+      "order": 295,
       "file": "corpus/reference/company-data-cards.md",
       "line": 182,
       "sentence": "BT says Scope 3 is 81% of its end-to-end footprint. [BT-SCOPE3-2025, p. 2]",
@@ -4445,6 +4425,96 @@
       "sha256": "f8921e9ac02632c5c80e637271eeb323430bfe6700b39b0b211c0f3f07ab79fc",
       "reason": "The BT Scope 3 report (held at .verify/sources/bt-scope3-2025.pdf, SHA-256 matches the card) states on PDF p. 3, section 1.1: 'Our Scope 3 emissions constitute 81% of our end-to-end net carbon footprint.' The sentence is supported; the cited locator p. 2 matches the content page.",
       "also_read": []
+    },
+    {
+      "order": 296,
+      "file": "corpus/01-scopes-boundaries-consolidation.md",
+      "line": 43,
+      "sentence": "Equity-method investees, associates and joint ventures outside the financial consolidation would leave Scope 1 and 2 and be reported in Category 15 at the owned percentage. `[GHGP-CS-P1-2025, §4.2]`",
+      "key": "GHGP-CS-P1-2025",
+      "page": "",
+      "verdict": "supported",
+      "quote": "Section 4.2 (PDF p. 29): 'investees that are not wholly-owned but... such as equity method investments under U.S. GAAP or IFRS (e.g., unconsolidated investees, associates, joint ventures) shall be excluded from scope 1 and scope 2 emissions and accounted for under scope 3, category 15.'",
+      "source_page": "GHGP-CS-P1-2025, §4.2, PDF p. 29",
+      "read_from": ".verify/sources/ghgp-cs-p1-2025.pdf",
+      "sha256": "6e62af0dcddcd3fd9e6f6daee182dd691a0c6c012989eedd5dc0655481d5b834",
+      "reason": "The December 2025 progress update proposes to align financial control with financial consolidation, so equity-method investees, associates and joint ventures outside the consolidation leave Scope 1 and 2 and are reported in Category 15 at the owned percentage."
+    },
+    {
+      "order": 297,
+      "file": "corpus/01-scopes-boundaries-consolidation.md",
+      "line": 95,
+      "sentence": "Companies would have to quantify total emissions to justify an exclusion, and Scope 3 reporting would become a requirement of the Corporate Standard rather than an optional category. `[GHGP-CS-P1-2025, §5.1; §5.2]`",
+      "key": "GHGP-CS-P1-2025",
+      "page": "",
+      "verdict": "supported",
+      "quote": "Section 5.1 (PDF p. 34): 'This proposed revision would require scope 3 emissions accounting and reporting for Corporate Standard conformance.' Section 5.2 (PDF p. 39): 'This proposed revision would require companies to quantify total emissions to justify exclusions.'",
+      "source_page": "GHGP-CS-P1-2025, §5.1 PDF p. 34; §5.2 PDF p. 39",
+      "read_from": ".verify/sources/ghgp-cs-p1-2025.pdf",
+      "sha256": "6e62af0dcddcd3fd9e6f6daee182dd691a0c6c012989eedd5dc0655481d5b834",
+      "reason": "Section 5.1 makes Scope 3 a requirement of the Corporate Standard, and section 5.2 requires quantification of total emissions to justify exclusions."
+    },
+    {
+      "order": 298,
+      "file": "corpus/01-scopes-boundaries-consolidation.md",
+      "line": 95,
+      "sentence": "The December 2025 document records that the Scope 2 threshold is under review by the Scope 2 technical working group. `[GHGP-CS-P1-2025, §5.2, fn. 14]`",
+      "key": "GHGP-CS-P1-2025",
+      "page": "",
+      "verdict": "supported",
+      "quote": "Section 5.2, footnote 14 (PDF p. 39): 'The scope 2 exclusion threshold of 1% was recommended by the Corporate Standard TWG and is currently under review by the Scope 2 TWG.'",
+      "source_page": "GHGP-CS-P1-2025, §5.2 fn. 14, PDF p. 39",
+      "read_from": ".verify/sources/ghgp-cs-p1-2025.pdf",
+      "sha256": "6e62af0dcddcd3fd9e6f6daee182dd691a0c6c012989eedd5dc0655481d5b834",
+      "reason": "Footnote 14 of section 5.2 states that the 1% Scope 2 exclusion threshold is currently under review by the Scope 2 technical working group."
+    },
+    {
+      "order": 299,
+      "file": "corpus/03-data-quality-uncertainty.md",
+      "line": 106,
+      "sentence": "The March 2026 draft would make completeness quantitative: at least 95% of total required Scope 3 emissions, with exclusions capped at 5% and total required emissions quantified to demonstrate the cap. `[GHGP-S3-P1-2026, §3.2; Revisions B1-B2]` `[GHGP-CS-P1-2025, §5.1]`",
+      "key": "GHGP-CS-P1-2025",
+      "page": "",
+      "verdict": "supported",
+      "quote": "GHGP-CS-P1-2025 section 5.1 (PDF p. 34): 'companies would be required to report at least 95% of required scope 3 emissions.' GHGP-S3-P1-2026 source card (Revisions B1-B2): 'a 95% minimum coverage threshold for required Scope 3 emissions, with total required emissions quantified to justify exclusions.'",
+      "source_page": "GHGP-CS-P1-2025, §5.1 PDF p. 34; GHGP-S3-P1-2026, §3.2 Revisions B1-B2",
+      "read_from": ".verify/sources/ghgp-cs-p1-2025.pdf",
+      "sha256": "6e62af0dcddcd3fd9e6f6daee182dd691a0c6c012989eedd5dc0655481d5b834",
+      "reason": "Both the December 2025 and March 2026 progress updates describe a 95% minimum coverage threshold for required Scope 3 emissions with exclusions capped at 5% and total required emissions quantified."
+    },
+    {
+      "order": 300,
+      "file": "corpus/19-measurement-workflow.md",
+      "line": 36,
+      "sentence": "The Corporate Standard revision would make Scope 3 a requirement of the Corporate Standard and set quantitative exclusion thresholds of 1% for Scope 1, 1% for Scope 2 and 5% for required Scope 3. `[GHGP-CS-P1-2025, §5.1; §5.2]`",
+      "key": "GHGP-CS-P1-2025",
+      "page": "",
+      "verdict": "supported",
+      "quote": "Section 5.1 (PDF p. 34): 'Adopt a scope 3 requirement in the Corporate Standard.' Section 5.2 (PDF p. 39): 'The proposed quantitative exclusion thresholds (i.e., permitted exclusions) are 1% for scope 1 emissions, 1% for scope 2 emissions, and 5% for required scope 3 emissions.'",
+      "source_page": "GHGP-CS-P1-2025, §5.1 PDF p. 34; §5.2 PDF p. 39",
+      "read_from": ".verify/sources/ghgp-cs-p1-2025.pdf",
+      "sha256": "6e62af0dcddcd3fd9e6f6daee182dd691a0c6c012989eedd5dc0655481d5b834",
+      "reason": "The December 2025 progress update proposes to make Scope 3 a requirement of the Corporate Standard and to set quantitative exclusion thresholds of 1% for Scope 1, 1% for Scope 2 and 5% for required Scope 3."
+    },
+    {
+      "order": 301,
+      "file": "corpus/reference/glossary.md",
+      "line": 59,
+      "sentence": "The Kyoto Protocol basket covered by the GHG Protocol comprises carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), sulphur hexafluoride (SF6) and nitrogen trifluoride (NF3). `[GHGP-CORP, Introduction, p. 3]`",
+      "key": "GHGP-CORP",
+      "page": "p. 3",
+      "verdict": "overstated",
+      "quote": "ch. 1 (Introduction), printed p. 3: 'It covers the accounting and reporting of the six greenhouse gases covered by the Kyoto Protocol — carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), and sulphur hexafluoride (SF6).'; GHGP-S3 §1.5, printed p. 6: 'covers the six main greenhouse gases'; GHGP-S3 ch. 11, printed p. 120: 'Emissions of any GHGs other than CO2, CH4, N2O, HFCs, PFCs, and SF6 ... (e.g., CFCs, HCFCs, NF3, NOX, etc.)'",
+      "source_page": "GHGP-CORP, Introduction, printed p. 3 (PDF p. 5); GHGP-S3 §1.5 printed p. 6 and ch. 11 printed p. 120",
+      "read_from": ".verify/sources/ghgp-corp.pdf",
+      "sha256": "cfcda4dd20a0b0936b30e5e5c7c635c26efdfa770d29c1004f549bf082c0fe3c",
+      "reason": "The cited page lists six gases and no NF3, and the Scope 3 Standard also names six main gases, placing NF3 among the other GHGs a company may report. No held page says the Protocol basket covered by the GHG Protocol has seven gases, so the seventh is overstated. Proposal 259 keeps the six and states NF3 as an additional gas; no number changes.",
+      "also_read": [
+        {
+          "path": ".verify/sources/ghgp-s3.pdf",
+          "sha256": "c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91"
+        }
+      ]
     }
   ]
 }
