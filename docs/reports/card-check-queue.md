@@ -9,7 +9,7 @@
 - `checked` means a person read a file with the card's SHA-256 and recorded the page; `blocked` means no file with that hash was found; `open` means nobody has looked yet.
 - The `File at HEAD` column is the narrow test: a tracked file at HEAD carries the card's SHA-256. The object database and the checkout can hold the same bytes at another path, and the reason of a check names the copy that was read. A row with no such copy anywhere is `blocked` by the data, not by a person. A SHA-256 written between quotes in a card is compared without the quotes on this page; `held_files()` still returns the exact text to the other queues.
 
-## Queue (112)
+## Queue (124)
 
 | # | Card | Group | Cited | File at HEAD | Ledger rows | State | Note |
 |---:|---|---|---|---|---:|---|---|
@@ -72,68 +72,80 @@
 | 57 | `bt-ar-2025` | cited elsewhere | yes | yes | 1 | `checked` | confirmed, p. 71 |
 | 58 | `att-2025` | cited elsewhere | yes | yes | 0 | `checked` | confirmed, p. 13 |
 | 59 | `att-tcfd-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 60 | `bt-climate-transition-plan-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 22, p. 23 |
-| 61 | `bt-crp-2025` | cited elsewhere | yes | yes | 0 | `checked` | contradicted, pp. 1-12 |
-| 62 | `bt-scope3-2025` | cited elsewhere | yes | yes | 0 | `checked` | confirmed, p. 2, p. 3 |
-| 63 | `cellnex-cdp-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 64 | `cellnex-climate-transition-plan-2026` | cited elsewhere | no | yes | 0 | `checked` | confirmed, pp. 3, 10, 11, 12 |
-| 65 | `cellnex-integrated-annual-report-2024` | cited elsewhere | yes | yes | 0 | `checked` | confirmed, p. 186 |
-| 66 | `chunghwa-tcfd-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 67 | `cisco-8011-lca-2023` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 38 |
-| 68 | `cisco-8201-sys-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 20, p. 21, p. 36 |
-| 69 | `cisco-c8300-1n1s-6t-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 20, p. 21, p. 35 |
-| 70 | `cisco-c9300-48p-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 22 |
-| 71 | `cisco-c9500-48y4c-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 36 |
-| 72 | `cisco-ir1101-k9-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 38 |
-| 73 | `cisco-mds-9148v-pcf-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 2 |
-| 74 | `cisco-n9324c-se1u-lca-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 15 (PDF p. 22), p. 16 (PDF p. 23) |
-| 75 | `ckh-cdp-2022` | cited elsewhere | no | yes | 0 | `open` |  |
-| 76 | `ckh-sr-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 77 | `ckh-tcfd-2022` | cited elsewhere | no | yes | 0 | `open` |  |
-| 78 | `equinix-cdp-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 79 | `equinix-climate-risk-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 80 | `freitag-ict-climate-critique-2021` | cited elsewhere | no | yes | 0 | `checked` | confirmed, section "ICT's current carbon footprint" |
-| 81 | `ifrs-transition-guidance` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 2, p. 10, p. 15, p. 20, p. 55, p. 57, p. 58, p. 61 |
-| 82 | `kddi-tcfd-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 83 | `lunden-european-telecom-operators-2022` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 18, p. 24 |
-| 84 | `malmodin-lunden-ict-em-2018` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 28 |
-| 85 | `orange-climate-transition-plan-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 6, p. 7, p. 14 |
-| 86 | `sba-sustainability-report-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 90, p. 91, p. 114, p. 115 |
-| 87 | `tele2-tcfd-2023` | cited elsewhere | no | yes | 0 | `open` |  |
-| 88 | `telefonica-climate-action-plan-2026` | cited elsewhere | no | yes | 0 | `checked` | corrected, p. 7, p. 10, p. 11 |
-| 89 | `telenor-cdp-2020` | cited elsewhere | no | yes | 0 | `open` |  |
-| 90 | `telenor-climate-transition-plan-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 91 | `telia-climate-transition-plan-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 92 | `tim-brasil-cdp-climate-response-2026` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 15, p. 151, p. 189 |
-| 93 | `tim-climate-transition-plan-2026` | cited elsewhere | yes | yes | 0 | `checked` | contradicted, printed pp. 6, 12, 17, 20 (PDF pp. 9, 15, 20, 23) |
-| 94 | `tmobile-cdp-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 95 | `vantage-towers-sustainability-report-fy25` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 6, p. 8, p. 10, p. 46, p. 73 |
-| 96 | `verizon-tcfd-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 97 | `vodafone-climate-transition-plan-2025-2027` | cited elsewhere | no | yes | 0 | `checked` | corrected, p. 5, p. 6, p. 9 |
-| 98 | `att-crkpi-2025` | cited elsewhere | yes | no | 3 | `checked` | confirmed, named part: "Greenhouse Gas Emissions" table, columns 2022 to 2025 |
-| 99 | `tmobile-2025` | cited elsewhere | yes | no | 2 | `checked` | confirmed, p. 3, p. 4 |
-| 100 | `bt-esg-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 5 |
-| 101 | `bt-method-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 2, p. 3 |
-| 102 | `ghgp-s3-twg-2026-10-08` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 1, p. 11, p. 16, p. 17 |
-| 103 | `gsma-esg-metrics-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 1, p. 4 |
-| 104 | `gsmai-true-north-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 3 |
-| 105 | `itu-l1450-2025` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 14, p. 37 |
-| 106 | `mytton-network-energy-power-model-2024` | cited elsewhere | no | no | 0 | `checked` | contradicted, p. 1, pp. 13-14 |
-| 107 | `sbti-cnzs-criteria-2026` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 4, p. 5 |
-| 108 | `sbti-near-term-criteria-2026` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 9 |
-| 109 | `telefonica-ar-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 113 |
-| 110 | `tmobile-crr-2025` | cited elsewhere | yes | no | 0 | `checked` | corrected, p. 40 |
-| 111 | `vodafone-ar-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 7 |
-| 112 | `vodafone-esg-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 8 |
+| 60 | `bergmark-ict-effects-methodology-part2-2020` | cited elsewhere | no | yes | 0 | `open` |  |
+| 61 | `bt-climate-transition-plan-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 22, p. 23 |
+| 62 | `bt-crp-2025` | cited elsewhere | yes | yes | 0 | `checked` | contradicted, pp. 1-12 |
+| 63 | `bt-scope3-2025` | cited elsewhere | yes | yes | 0 | `checked` | confirmed, p. 2, p. 3 |
+| 64 | `cellnex-cdp-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 65 | `cellnex-climate-transition-plan-2026` | cited elsewhere | no | yes | 0 | `checked` | confirmed, pp. 3, 10, 11, 12 |
+| 66 | `cellnex-integrated-annual-report-2024` | cited elsewhere | yes | yes | 0 | `checked` | confirmed, p. 186 |
+| 67 | `chunghwa-tcfd-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 68 | `cisco-8011-lca-2023` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 38 |
+| 69 | `cisco-8201-sys-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 20, p. 21, p. 36 |
+| 70 | `cisco-c8300-1n1s-6t-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 20, p. 21, p. 35 |
+| 71 | `cisco-c9300-48p-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 22 |
+| 72 | `cisco-c9500-48y4c-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 36 |
+| 73 | `cisco-ir1101-k9-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 38 |
+| 74 | `cisco-mds-9148v-pcf-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 2 |
+| 75 | `cisco-n9324c-se1u-lca-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 15 (PDF p. 22), p. 16 (PDF p. 23) |
+| 76 | `ckh-cdp-2022` | cited elsewhere | no | yes | 0 | `open` |  |
+| 77 | `ckh-sr-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 78 | `ckh-tcfd-2022` | cited elsewhere | no | yes | 0 | `open` |  |
+| 79 | `coroama-ict-effects-methodology-part1-2020` | cited elsewhere | no | yes | 0 | `open` |  |
+| 80 | `edquist-mobile-broadband-co2-2024` | cited elsewhere | no | yes | 0 | `open` |  |
+| 81 | `equinix-cdp-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 82 | `equinix-climate-risk-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 83 | `ercan-smartphone-lca-2016` | cited elsewhere | no | yes | 0 | `open` |  |
+| 84 | `freitag-ict-climate-critique-2021` | cited elsewhere | no | yes | 0 | `checked` | confirmed, section "ICT's current carbon footprint" |
+| 85 | `furberg-ict-guidelines-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 86 | `ifrs-transition-guidance` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 2, p. 10, p. 15, p. 20, p. 55, p. 57, p. 58, p. 61 |
+| 87 | `kddi-tcfd-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 88 | `lunden-european-telecom-operators-2022` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 18, p. 24 |
+| 89 | `malmodin-future-carbon-footprint-2013` | cited elsewhere | no | yes | 0 | `open` |  |
+| 90 | `malmodin-ict-em-2010` | cited elsewhere | no | yes | 0 | `open` |  |
+| 91 | `malmodin-ict-network-operators-2018` | cited elsewhere | no | yes | 0 | `open` |  |
+| 92 | `malmodin-ict-solutions-2030-2015` | cited elsewhere | no | yes | 0 | `open` |  |
+| 93 | `malmodin-just-measure-it-2023` | cited elsewhere | no | yes | 0 | `open` |  |
+| 94 | `malmodin-lunden-ict-em-2018` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 28 |
+| 95 | `malmodin-sweden-ict-em-2016` | cited elsewhere | no | yes | 0 | `open` |  |
+| 96 | `orange-climate-transition-plan-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 6, p. 7, p. 14 |
+| 97 | `pasek-world-wide-web-carbon-2023` | cited elsewhere | no | yes | 0 | `open` |  |
+| 98 | `sba-sustainability-report-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 90, p. 91, p. 114, p. 115 |
+| 99 | `tele2-tcfd-2023` | cited elsewhere | no | yes | 0 | `open` |  |
+| 100 | `telefonica-climate-action-plan-2026` | cited elsewhere | no | yes | 0 | `checked` | corrected, p. 7, p. 10, p. 11 |
+| 101 | `telenor-cdp-2020` | cited elsewhere | no | yes | 0 | `open` |  |
+| 102 | `telenor-climate-transition-plan-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 103 | `telia-climate-transition-plan-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 104 | `tim-brasil-cdp-climate-response-2026` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 15, p. 151, p. 189 |
+| 105 | `tim-climate-transition-plan-2026` | cited elsewhere | yes | yes | 0 | `checked` | contradicted, printed pp. 6, 12, 17, 20 (PDF pp. 9, 15, 20, 23) |
+| 106 | `tmobile-cdp-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 107 | `vantage-towers-sustainability-report-fy25` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 6, p. 8, p. 10, p. 46, p. 73 |
+| 108 | `verizon-tcfd-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 109 | `vodafone-climate-transition-plan-2025-2027` | cited elsewhere | no | yes | 0 | `checked` | corrected, p. 5, p. 6, p. 9 |
+| 110 | `att-crkpi-2025` | cited elsewhere | yes | no | 3 | `checked` | confirmed, named part: "Greenhouse Gas Emissions" table, columns 2022 to 2025 |
+| 111 | `tmobile-2025` | cited elsewhere | yes | no | 2 | `checked` | confirmed, p. 3, p. 4 |
+| 112 | `bt-esg-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 5 |
+| 113 | `bt-method-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 2, p. 3 |
+| 114 | `ghgp-s3-twg-2026-10-08` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 1, p. 11, p. 16, p. 17 |
+| 115 | `gsma-esg-metrics-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 1, p. 4 |
+| 116 | `gsmai-true-north-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 3 |
+| 117 | `itu-l1450-2025` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 14, p. 37 |
+| 118 | `mytton-network-energy-power-model-2024` | cited elsewhere | no | no | 0 | `checked` | contradicted, p. 1, pp. 13-14 |
+| 119 | `sbti-cnzs-criteria-2026` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 4, p. 5 |
+| 120 | `sbti-near-term-criteria-2026` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 9 |
+| 121 | `telefonica-ar-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 113 |
+| 122 | `tmobile-crr-2025` | cited elsewhere | yes | no | 0 | `checked` | corrected, p. 40 |
+| 123 | `vodafone-ar-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 7 |
+| 124 | `vodafone-esg-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 8 |
 
 ## Count
 
 | State | Cards |
 |---|---:|
-| `open` | 15 |
+| `open` | 27 |
 | `checked` | 95 |
 | `blocked` | 2 |
-| **Total** | **112** |
+| **Total** | **124** |
 
 ## Checks recorded
 

@@ -1,0 +1,1301 @@
+
+=== PDF PAGE 1 ===
+A Methodology for Assessing the Environmental Effects Induced 
+by ICT Services 
+Part I: Single Services 
+Vlad C. Coroamă* 
+Department of Computer    
+Science 
+ETH Zurich 
+Switzerland  
+vlad.coroama@inf.ethz.ch 
+Pernilla Bergmark* 
+Ericsson Research 
+Ericsson 
+Stockholm, Sweden 
+pernilla.bergmark@ericsson.com 
+Mattias Höjer 
+Department of Sustainable   
+Development, Environmental 
+Science and Engineering 
+KTH Royal Institute of     
+Technology, Sweden 
+ hojer@kth.se 
+Jens Malmodin
+Ericsson Research 
+Ericsson 
+Stockholm, Sweden 
+jens.malmodin@ericsson.com 
+ABSTRACT 
+Information and communication technologies (ICT) are increasing-
+ly seen as key enablers for climate change mitigation measures. 
+They can make existing products and activities more efficient or 
+substitute them altogether. Consequently, different initiatives have 
+started to estimate the environmental effects of ICT services. Such 
+assessments, however, lack scientific rigor and often rely on crude 
+assumptions and methods, leading to inaccurate or even misleading 
+results. The few methodological attempts that exist do not address 
+several crucial aspects, and are thus insufficient to foster good as-
+sessment practice. Starting from such a high-level standard from 
+the European Telecommunication Standardisation Institute (ETSI) 
+and the International Telecommunication Union (ITU), this article 
+identifies the shortcomings of existing methodologies and proposes 
+solutions. It addresses several aspects for the assessment of single 
+ICT services: the goal and scope definition (analyzing differences 
+between ICT substitution and optimization, the time perspective of 
+the assessment, the challenge of a hypothetical baseline for the sit-
+uation without the ICT solution, and the differences between mod-
+elling and case studies) as well as the often-ignored influence of 
+rebound effects and the difficult extrapolation from case studies to 
+larger populations. 
+CCS CONCEPTS 
+• Applied computing → Environmental sciences • Social and
+professional topics → Sustainability • Hardware → Impact on
+the environment.
+KEYWORDS 
+Induced effect, enabling effect, enablement, abatement, avoided 
+emissions, digital services, digitization 
+ACM Reference format: 
+Vlad C Coroamă, Pernilla Bergmark, Mattias Höjer and Jens Malmodin. 
+2020. A Methodology for Assessing the Environmental Effects Induced by 
+ICT Services – Part I: Single Services. In 7th International Conference on 
+ICT for Sustainability (ICT4S2020), June 21–26, 2020, Bristol, United 
+Kingdom. ACM, New York, NY, USA, 10 pages. https://doi.org/10.1145/ 
+3401335.3401716 
+1 
+ INTRODUCTION 
+To limit global warming to 1.5-2 degrees above preindustrial lev-
+els, humanity needs to halve its greenhouse gas (GHG) emissions 
+every decade, with 2050 level to become only a small fraction of 
+today´s emissions [1]. Information and communication technolo-
+gies (ICT) are often envisioned as key enablers of such reductions 
+throughout society. They can achieve this by, for example, substi-
+tuting resource-intensive activities through ICT services – such as 
+replacing conference travel through virtual connections that can 
+entirely [2] or partially [3] virtualise conferences – or by making 
+existing processes more efficient, for example different manage-
+ment services [4].  
+Sector-level claims referring to this potential have been put 
+forward by the industry itself [5-11], but also by large international 
+bodies such as the European Commission [12], OECD [13], and 
+even the WWF [14-16]. Current methods and estimates, however, 
+lack scientific rigour and often have to rely on crude assumptions 
+and methods, as also acknowledged by these initiatives. Moreover, 
+such estimates typically focus on services with expected benefits, 
+ignoring those with possible negative effects. A new and accurate 
+methodology thus needs to be developed in order to establish a 
+more credible and consistent fact base. 
+The objective of this paper is thus to improve current assess-
+ment methods to provide for more rigorous assessments of the in-
+duced effects of ICT. Adding to established standards, this article 
+undertakes a first step towards a comprehensive methodology for 
+* Both authors contributed equally to this paper 
+Permission to make digital or hard copies of part or all of this work for personal or 
+classroom use is granted without fee provided that copies are not made or distributed 
+for profit or commercial advantage and that copies bear this notice and the full citation 
+on the first page. Copyrights for third-party components of this work must be honored. 
+For all other uses, contact the owner/author(s). 
+ICT4S2020, June 21–26, 2020, Bristol, United Kingdom 
+© 2020 Copyright is held by the owner/author(s). 
+ACM ISBN 978-1-4503-7595-5/20/06. 
+https://doi.org/10.1145/3401335.3401716 
+36
+
+=== PDF PAGE 2 ===
+ICT4S2020, June 21-26, 2020, Bristol, United Kingdom 
+V. C. Coroamă, P. Bergmark et al. 
+ 
+ 
+ 
+assessing the environmental effects induced by ICT services be-
+yond their direct footprint. As a first step, it presents and categoriz-
+es the assessment challenges and reveals common flaws in existing 
+industry claims. Based on this, the paper then proposes enhanced 
+assessment principles for single services. The connected article, A 
+Methodology for Assessing the Environmental Effects Induced by 
+ICT Services Part II: Multiple services and companies [17], does 
+the same for multiple services and companies. 
+The paper is structured as follows: Section 2 discusses the ter-
+minology and literature; Section 3 introduces the methodological 
+basis and the contributions of the article; Section 4 analyses the 
+challenges in assessing single ICT services, and proposes corre-
+sponding methodological enhancements. Section 5 discusses the 
+limitations of our work and suggests directions for further research. 
+2 
+ TERMINOLOGY 
+On the highest abstraction level, the literature distinguishes two 
+main categories of environmental impacts for ICT: 
+• 
+The impacts associated with the life cycle of ICT devices 
+that, according to the life cycle assessment (LCA) standard 
+[18], include raw materials acquisition, production, use, and 
+end-of-life treatment. These impacts are also known as the 
+direct (environmental) footprint. ICT’s footprint has been 
+addressed by numerous studies [19, 20]. 
+• 
+The other category contains a vast collection of subtler envi-
+ronmental effects induced by ICT infrastructure and devices. 
+These effects range from the possible impact induced by an 
+ICT service that provides virtual meetings (which might part-
+ly substitute physical meetings) to the long-term socio-
+economic consequences of ICT, such as economic growth or 
+general behavioural changes [21]. 
+ 
+While the direct footprint is always an environmental burden, ef-
+fects in the second category can be environmentally either benefi-
+cial or detrimental. For both the footprint and for the second cate-
+gory of effects, different classifications and terminologies have 
+been proposed: [22] considers all effects other than the footprint as 
+indirect effects, while [23, 24] distinguish between first order (i.e., 
+footprint), second order (effects induced by the use of ICT, such as 
+efficiency gains or substitutions), and other effects (i.e., macroeco-
+nomic and behavioural consequences). Finally, [21] refers to ICT’s 
+own footprint as ICT infrastructure and devices, and distinguishes 
+between three categories of further-reaching effects: applications, 
+effects on economic growth and consumption patterns, and system-
+ic effects on technology convergence and society. Without entering 
+this terminological debate, the scope of our analysis coincides with 
+the ‘application’ category from [21], as well as to ‘second order 
+effects’ from [23, 24], taken together with the direct rebound effect 
+from the ‘other’ category of the same standard, as discussed in 
+Section 4.2.2. In the remainder of this paper, we refer to these ef-
+fects as induced (environmental) effects, keeping in mind that this 
+definition does not cover all the long-term behavioural and struc-
+tural changes. 
+Concerns over ICT’s environmental footprint, and visions of 
+possible environmental benefits induced by ICT services, led to the 
+emergence of two complementary research fields. The former do-
+main is known as green ICT, while the latter under names such as 
+green through ICT or ICT for sustainability (ICT4S) [25]. As these 
+names show, much of the existing literature regarding the induced 
+effects has focused exclusively on the positive effects induced by 
+ICT, ignoring the possible negative outcomes. This is partly be-
+cause many of the existing quantifications stem from the ICT in-
+dustry itself. These positive assessments, too, used varying termi-
+nology. Several publications use the term abatement [6, 7, 9, 10]. 
+As abatement refers to a decrease, it could describe both a reduc-
+tion of ICT’s own footprint (green ICT) and a reduction induced by 
+ICT (green through ICT). To describe the latter, [26] put forward 
+the term enablement, while [27] uses the term avoided emissions. 
+In this paper, we adopt the more neutral term induced effect, indi-
+cating that such effect might be either positive or negative. When 
+referring specifically to positive induced effects, we use synony-
+mously the terms enablement or enabling effect, in line with the 
+literature. 
+Some literature categorizes the mechanisms behind the ena-
+blement effect, without hints towards their quantification: [28] 
+identified four such mechanisms through which ICT can induce 
+GHG reductions, and more generally increase energy and resource 
+efficiency: i) by substituting resource intensive activities through 
+ICT services, ii) by making existing activities more efficient, iii) 
+by intensifying the use of existing activities (slightly different than 
+the previous in that existing activities do not become more efficient 
+per usage, but can be used with increased frequency, such as ena-
+bling more trains per hour), and iv) by informing about existing 
+consumption choices. In this paper, we exclude the special catego-
+ry ‘iv) information’, which involves indirect enabling mechanisms 
+which are hard to quantify. We further group categories ‘ii) in-
+creased efficiency’ and ‘iii) intensification’ into one large category 
+called optimization. All subsequent reflections and equations in 
+this article refer to these two categories, substitution and optimiza-
+tion. 
+3 
+ METHODOLOGICAL BASIS AND CON-
+TRIBUTIONS 
+The main methodological reference for both the footprint and the 
+induced effects of individual ICT services, is a standard jointly de-
+veloped by ETSI [23] and ITU [24] – from now on referred to as 
+the ‘ETSI/ITU standard’. 
+This standard’s main aim is to meticulously describe the direct 
+life cycle footprint of ICT services, a topic outside our interests in 
+this work. For the subtler induced effects, it only offers general 
+guidance. 
+The standard abstractly defines the induced effects of one ser-
+vice through a comparative LCA between the footprint of an ICT 
+service and the footprint of a reference activity representing the 
+situation without ICT. This abstract guidance, however, ignores 
+several issues encountered in practice. The most obvious one is 
+that the comparison is inherently speculative, as both situations 
+cannot coexist – at least one of them is necessarily hypothetical 
+[29]. Moreover, most industry assessments refer to future poten-
+tials – in that case, not one but both LCAs are hypothetical. The 
+necessary enhancement of the standard needs to address such is-
+sues. In this paper, we identify several issues for which further 
+37
+
+=== PDF PAGE 3 ===
+A Methodology for Assessing the Environmental Effects Induced by 
+ICT Services – Part I: Single Services 
+ICT4S 2020, June 21-26, 2020, Bristol, UK 
+ 
+ 
+specification is needed. These are highlighted in Fig. 1, which re-
+flects the structure of Fig. 24 of the ETSI/ITU standard, together 
+with our proposed enhancements (in black). 
+ 
+ 
+Figure 1: This paper’s suggested enhancements of the 
+ETSI/ITU framework for the assessment of a single service are 
+represented with numbered black text and symbols; unnum-
+bered black text shows differences in terminology between this 
+paper and the ETSI/ITU framework. 
+Fig. 1 outlines the contributions of our work in relation to the 
+ETSI/ITU framework. The figure show that the proposals refer to 
+the initial goal and scoping phase as well as to the comparative 
+analysis. For the actual assessment of the ICT service and of the 
+reference activity no need for enhancing the standard was identi-
+fied. For the scoping, with regard to a single service, we introduce 
+the time perspective and the difference between substitution and 
+optimization and their assessment implications. Furthermore, we 
+address the complexity of defining a baseline for the reference ac-
+tivity, and, for the ICT service case, the use of case studies or 
+models. For the comparative analysis, the extrapolation from case 
+studies and the impact from direct rebound effects are discussed.  
+4 
+ ASSESSING THE EFFECTS INDUCED BY 
+ONE SERVICE 
+As defined by the ETSI/ITU standard and reflected in Fig. 1 above, 
+the environmental effect of an ICT service is derived through a 
+comparative LCA between the footprint of the reference activity 
+without the ICT service, and the footprint of the service itself. As 
+Fig. 1 shows, for this comparative LCA the following tasks need to 
+be performed: i) definition of goal and scope of the study; ii) an 
+LCA of the reference activity (including inventory analysis, impact 
+assessment, and interpretation); iii) similarly, an LCA of the ICT 
+service, and iv) a comparative analysis of the two. 
+As the comparative analysis is defined by subtracting the foot-
+print of the ICT service from the footprint of the reference activity, 
+the ETSI/ITU standard determines that a lower footprint of the 
+substitute corresponds to a positive effect, i.e., an enablement. The 
+individual LCAs from tasks ii) and iii) are well-defined through the 
+ISO 14044 standard [18], and the supplementing ETSI/ITU stand-
+ard. This paper focuses on tasks i) and iv), which are not sufficient-
+ly addressed by the standards.  
+4.1 
+ Goal and Scope Definition 
+4.1.1 Generalizing the ETSI/ITU basic principle: substitution 
+versus optimization. The joint ETSI/ITU standard proposes a sim-
+ple formula to reflect the fact that the induced effect is the differ-
+ence between the footprint of the reference activity and the foot-
+print of the ICT service; using our terminology, it reads: 
+ 
+E(Si|Ai) = FP(Ai) – FP(Si) 
+ 
+ 
+                        (1) 
+ 
+where E(Si|Ai) = the effect (in e.g. tonnes CO2e) induced by ICT 
+service Si for reference activity Ai; FP(Ai) = the footprint of the 
+reference activity Ai; and FP(Si) = the footprint of the ICT service 
+Si.  
+Eq. 1 implies that the standard focuses exclusively on substitu-
+tions, where a reference activity Ai is substituted by an ICT service 
+Si. Optimizations would require a different formula, in which the 
+reference activity Ai still exists but in an optimized form Ai’. 
+Moreover, for substitutions, the formula only applies to the subset 
+of instances of Ai that are substituted through instances of Si. 
+Smartphones, for instance, may reduce the purchase of standalone 
+devices such as cameras, GPSs, etc., but currently do not fully sub-
+stitute them. We thus define below an expanded equation that al-
+lows for partial substitutions (Eq. 2), by expanding the footprint 
+function (FP) with a second argument, the set of usages (S). FP(Ai, 
+S) is then the footprint of all usages comprised in a set S, which 
+equals FP(Ai) when S includes all usages of Ai. For our continued 
+discussion, we introduce two sets: M, which represents the usages 
+of the reference activity that are modified by the ICT service; and 
+N, which denotes the usages that are not affected.  
+Using these tools, we can now expand Eq. 1 to allow for partial 
+substitutions. Better reflecting reality, the induced effect E(Si|Ai) is 
+now computed as a difference between the footprint of the original 
+activity for all initial instances M+N, FP(Ai, M)+FP(Ai, N), and 
+the footprint of the reference activity for the non-modified instanc-
+es, FP(Ai, N), as well as the footprint of the ICT service for the 
+modified instances, FP(Si, M). As the footprint of the non-modified 
+activities factors out, this equals to the difference between the 
+footprint of the set M before modification, FP(Ai, M), and its foot-
+print after modification FP(Si, M): 
+ 
+E(Si|Ai) = (FP(Ai, M)+FP(Ai, N)) – (FP(Ai, N) + FP(Si, M))  
+       = FP(Ai, M) – FP(Si, M) 
+ 
+                        (2) 
+ 
+Eq. 2 cannot be directly applied to an ICT service that does not 
+substitute but optimizes a reference activity Ai. In such case, Eq. 2 
+needs to be expanded to also include the remaining footprint of the 
+optimized reference activity Ai’, FP(Ai’,M): 
+ 
+E(Si|Ai) = (FP(Ai, M)+FP(Ai, N)) – (FP(Ai, N) + FP(Ai’,M) + 
+FP(Si, M)) = FP(Ai, M) – (FP(Ai’, M) + FP(Si, M)) 
+       (3) 
+ 
+38
+
+=== PDF PAGE 4 ===
+ICT4S2020, June 21-26, 2020, Bristol, United Kingdom 
+V. C. Coroamă, P. Bergmark et al. 
+ 
+ 
+ 
+Eq. 3 represents the general case. For substitutions, there is no op-
+timized reference activity Ai’, so FP(Ai’, M) equals zero, and the 
+equation reduces to Eq. 2. From now on, we will thus use only Eq. 
+3 for services Si modifying (i.e., substituting or optimizing) refer-
+ence activity Ai. 
+4.1.2 Time perspective. Past studies on the environmental ef-
+fects of ICT services have not always clearly laid out whether they 
+refer to a hypothetical ICT service not yet deployed or to an exist-
+ing ICT service. They have also used (partly) inconsistent termi-
+nology. A future-oriented WWF study often uses the word poten-
+tial [14]. A later WWF study [15] introduces the term existing po-
+tentials: yet untapped potentials that under certain assumptions 
+can, in principle, be achieved today, with current technology and 
+policies. This paper refers to this as a (circumstantial) present po-
+tential, as opposed to the former that might be called future poten-
+tial, which would demand future changes such as further techno-
+logical development or policy changes. Additionally, there is the 
+present situation. To illustrate these concepts, the present effect 
+may refer to the current number of usages of a telepresence ser-
+vice, the present potential to the effect that could occur if many 
+more companies would start using the existing service, while the 
+future potential would consider not only the potential usages of the 
+future but also a development such as e.g. standardization of all 
+telepresence platforms increasing their attractiveness and uptake. 
+In this article, we clearly distinguish between present, present po-
+tential, and future potentials. Existing studies tend to postulate 
+such potentials as positive; in this paper, however, we 
+acknowledge that an ICT service might induce positive or negative 
+effects [30]. This is also in line with [27], which advocates the 
+avoidance of cherry-picking. 
+The effect of an ICT service substituting or optimizing a non-
+ICT reference activity is represented schematically in Fig. 2, where 
+the service usage increases along the x-axis. The total environmen-
+tal effect depends on both the number of usages, and the effect per 
+usage (not explicitly shown in Fig. 2), both of which can be either 
+measured or estimated. They are, in turn, functions of the parame-
+ters mentioned above. The service effect will vary over time de-
+pending on parameters such as technology development, and the 
+legal, political and economic framework. 
+In Fig. 2, the aggregated present effect of an ICT service, and 
+its dependence on the number of usages can be represented by a 
+point P (present). The P-area represents the uncertainties referring 
+to the number of usages and their aggregated effect, as well as to 
+possibly ignored indirect effects (addressed in Section 4.2.2). If the 
+service is not used at all, obviously it has no effect. As soon as the 
+service is used, there will be positive or negative effects, represent-
+ed by P. The present potential, PP, represents the aggregated effect 
+from the maximum number of service usages possible today. In our 
+example, it is a mildly positive one (as P as well); however, for 
+other services it might be negative. Fig. 2 also denotes potential 
+future usages and effects, the F-area. The future potential, F, de-
+pends on a variety of developments, and with an aggregated posi-
+tive or negative effect. On the x-axis, F could in principle even be 
+to the left of PP, if the usage of a service reduces over time. It 
+should be noted that, while we refer to P, PP and F as points, they 
+refer to a point in the graph of Fig. 2, not to a single point in time. 
+A point in Fig. 2 stands for the number of usages and their aggre-
+gated effect during a particular time interval, typically a day, a 
+month or a year. Finally, the CS-area in the figure represents ef-
+fects related to case studies, which will be discussed in Section 
+4.1.4 below. 
+ 
+Figure 2: Simple representation of an ICT service substituting 
+an existing reference activity, showing the usage levels and en-
+vironmental effects at present (‘P-area’), in case studies (‘CS-
+area’) and in the future (‘F-area’). PP represents the effect at 
+maximum present usage. The present usage and effects, and 
+those of case studies can, at least in principle, be measured, 
+while PP and the projection-based future potential F are hypo-
+thetical points, established on specific assumptions. 
+Studies should clearly state the object of their assessment, 
+whether it is the effect of a case study (CS), the present (P), the 
+present potential (PP), or some future potential (F). Thus, Eqs. 1-3 
+introduced earlier can be used to compute the induced effect for 
+any of these four cases, i.e. for any point X ∈ (CS, P, PP, F). To 
+reflect this, we qualify Eq. 3 with an index that indicates the time 
+perspective:  
+ 
+EX(Si|Ai) =  
+(FP(Ai,MX)+FP(Ai,NX)) – (FP(Ai,NX)+FP(Ai’,MX)+FP(Si,MX)) = 
+FP(Ai, MX) – (FP(Ai’, MX) + FP (Si, MX)) 
+                        (4) 
+ 
+If the object of assessment is the future, we concur with [30] that 
+an explicit distinction should be made between “data uncertainty 
+(incomplete data about facts that could be known in principle) and 
+future uncertainty (developments that are not determined and can 
+be influenced in principle)”. This distinction also shows that PP is 
+hypothetical and thus conceptually more closely related to F than 
+to P. Therefore, studies should make a clear distinction between 
+data gaps of today´s achievements and assumptions for present and 
+future potentials. 
+4.1.3. Choice of baseline for the reference activity. As soon as 
+an ICT service is introduced, it is impossible to know how the ref-
+erence activity would have developed without it. Still, its footprint 
+needs to be estimated for the comparison as defined by the 
+ETSI/ITU standard and reflected in Eqs. 1- 4. We call this hypo-
+thetical projection of the footprint of the reference activity the 
+39
+
+=== PDF PAGE 5 ===
+A Methodology for Assessing the Environmental Effects Induced by 
+ICT Services – Part I: Single Services 
+ICT4S 2020, June 21-26, 2020, Bristol, UK 
+ 
+ 
+baseline and use it as a reference for estimating the effect induced 
+by the ICT service.  
+The estimation of the induced environmental effect is highly 
+dependent on the definition of this baseline [29]. Fig. 3 shows sev-
+eral possibilities of defining the baseline, as discussed by [32]: it 
+can be fixed as a base value for the moment at which an ICT ser-
+vice was introduced (i), or the time of assessment (ii). It can, alter-
+natively, be defined based on projections on how the situation 
+without the ICT service would have evolved into the future (iii). In 
+Fig. 3, (iii) illustrates a characteristic situation where the overall 
+impact of the reference activity increases over time as the popula-
+tion and economy grow, i.e. more people can afford more activi-
+ties. However, the reference activity might also have become more 
+efficient over time, even without the ICT service. Uncertainties 
+about efficiency gains, population and economic growth and other 
+factors influence the shape of the projected baseline. 
+ 
+ 
+ 
+ 
+Figure 3: Illustration of different approaches to define a base-
+line (3a), and the induced effect resulting from a projection- 
+based baseline (3b). Fig. 3b shows the induced effect EX(Si|Ai) 
+of an ICT service Si already in use at the time of assessment. 
+The (real) situation that includes the service is compared to a 
+(hypothetical) situation without it represented by a projection-
+based baseline. Solid lines denote the actual situation measura-
+ble in principle; dotted lines indicate situations that did not 
+happen (either as they represent a hypothetical situation with-
+out the introduced ICT service, or because they lie in the fu-
+ture); they can only be estimated. In both 4a and 4b, the y-axis 
+devises the aggregated yearly effect of all instances of the ser-
+vice. 
+Activities such as business travel [33] typically change over time. 
+From the options introduced in Fig. 3a, we argue for the projec-
+tion-based baseline (iii) in spite of the uncertainty of future extrap-
+olation. This seems to best reflect reality, and is the option pre-
+ferred by most of the literature, e.g. [32, 34], and also the IPCC 
+[35]. Projection-based baselines should include efficiency gains 
+due to expected technological progress, including the progress of 
+ICT in general; the induced effect of a specific ICT service should 
+only reflect the supplemental effect it induces. Such baselines 
+should rely on relevant, recognized scenarios when they exist [36]. 
+Fig. 3b thus shows such a baseline. The cone around it illustrates 
+its uncertainties, and thus that different baseline scenarios might be 
+equally valid. 
+Fig. 3b shows the situation when the service existed for some 
+time already before the assessment of the present situation (P). As-
+suming that the service, from the moment of its introduction, did 
+indeed induce a reduction of the environmental impact compared 
+to the baseline, the total impact changes from the upper to the low-
+er path in Fig. 3b. For simplicity, this path is represented linearly. 
+Depending on the uptake of the service, possibly improved ver-
+sions of the service, and other uncertainties, the gap to the baseline 
+might widen faster, slower, or not at all into the future. This is rep-
+resented by the lower cone of uncertainty in Fig. 3b. 
+4.1.4 Case study versus models. Assessing the overall effect 
+EX(Si|Ai) of an ICT service Si that substitutes or optimizes a refer-
+ence activity is a bottom-up process which can either be modelled 
+theoretically or derived from case studies [27]. With a theoretical 
+approach, EX(Si|Ai) could either be modelled directly, or an aver-
+age per-usage effect ẽ could be estimated first, and subsequently 
+multiplied by the number of service usages over a time period 
+(day, month, year) as in Eq. 5. In this later case the average per-
+usage effect ẽmod(Si|Ai) is modelled, and the overall effect EX(Si|Ai) 
+equals ẽmod multiplied by the amount of usages in the time interval 
+under assessment. This number of usages equals by definition the 
+cardinality of the set of modified instances M in point X ∈ (P, PP, 
+F), i.e., |MX|: 
+ 
+EX(Si|Ai) = ẽmod(Si|Ai) * |MX|  
+ 
+ 
+         (5) 
+ 
+Alternatively, case studies based on a limited set of usages can be 
+deployed to understand the induced effect of ICT services. This 
+principle of estimating a service’s environmental effect based on 
+scaled-up experiences from a pilot project is typical for services 
+already in use, and deployed in both scientific [4] and industrial [9] 
+contexts. The typical case study assessment procedure is to esti-
+mate the average induced effect per usage of the case study, 
+ẽCS(Si|Ai), and to extrapolate this average effect beyond the case 
+study to all estimated usages in point X ∈ (P, PP, F): 
+ 
+EX(Si|Ai) = ẽCS(Si|Ai) * |MX|  
+ 
+ 
+         (6) 
+ 
+As this second path (i.e., case study and extrapolation) is usually 
+taken by industry assessments, we focus our paper on this method. 
+For case studies in general, covering both optimizations and substi-
+tutions, we introduce a function of the per-usage effect ej(Si|Ai), 
+which represents the effect of the modification of the jth instance 
+of reference activity i (Ai), and is expressed as the difference be-
+tween the footprint of the jth original reference activity, fpj(Ai), and 
+the footprint of the jth usage of the ICT service fpj(Si) together with 
+40
+
+=== PDF PAGE 6 ===
+ICT4S2020, June 21-26, 2020, Bristol, United Kingdom 
+V. C. Coroamă, P. Bergmark et al. 
+ 
+ 
+ 
+the remaining footprint of the jth optimized Ai´, fpj(Ai’), as shown 
+in Eq. 7: 
+ 
+ej(Si|Ai) = fpj(Ai) – ((fpj(Ai’)+fpj(Si))  
+ 
+         (7) 
+ 
+The sum of all per-usage effects yields the overall effect of the 
+case study, ECS(Si|Ai). Dividing this overall effect by the number 
+of usages yields the average effect of the case study, ẽCS(Si). These 
+are reflected in Eqs. 8 and 9, respectively; MCS is hereby the set of 
+modified activities within the case study. Unmodified activities 
+within case studies are less common, but if they do exist, similarly 
+to Eq. 4, they cancel out as they appear on both sides of the minus 
+sign. 
+ 
+ECS(Si|Ai) =  ∑
+𝑒𝑒𝑗𝑗(
+𝑗𝑗∈𝑀𝑀𝐶𝐶𝐶𝐶
+𝑆𝑆𝑖𝑖|𝐴𝐴𝑖𝑖) 
+= ∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈𝑀𝑀𝐶𝐶𝐶𝐶
+𝐴𝐴𝑖𝑖) −(𝑓𝑓𝑓𝑓𝑗𝑗൫𝐴𝐴𝑖𝑖
+′൯+ 𝑓𝑓𝑓𝑓𝑗𝑗(𝑆𝑆𝑖𝑖))) 
+ 
+         (8) 
+ 
+ẽCS(Si|Ai) = ECS(Si|Ai) / |MCS|  
+= (∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈𝑀𝑀𝐶𝐶𝐶𝐶
+𝐴𝐴𝑖𝑖) −(𝑓𝑓𝑓𝑓𝑗𝑗൫𝐴𝐴𝑖𝑖
+′൯+ 𝑓𝑓𝑓𝑓𝑗𝑗(𝑆𝑆𝑖𝑖)))) / |MCS| 
+         (9) 
+ 
+Eq. 9 shows how the average per-usage effect within a case study, 
+ẽCS(Si|Ai), is typically calculated. Combining it with the extrapola-
+tion to all usages in point X ∈ (P, PP, F), as presented in Eq. 6, 
+leads to:  
+ 
+EX(Si|Ai) = ẽCS(Si|Ai) * |MX| = ECS(Si|Ai) * |Mx|/|MCS| =  
+(∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈𝑀𝑀𝐶𝐶𝐶𝐶
+𝐴𝐴𝑖𝑖) −(𝑓𝑓𝑓𝑓𝑗𝑗൫𝐴𝐴𝑖𝑖
+′൯+ 𝑓𝑓𝑓𝑓𝑗𝑗(𝑆𝑆𝑖𝑖)))) * |Mx|/|MCS|        (10) 
+4.2 Comparative analysis 
+The previous section more clearly laid out the goal and scope defi-
+nition of the comparative analysis, insufficiently detailed in the 
+high-level ETSI/ITU standard. After these needed additions, the 
+current section addresses two challenges in performing the com-
+parative analysis: the extrapolation from case studies, and the in-
+fluence of rebound effects. Not acknowledging these two issues 
+has been a frequent source of flaws in existing assessments, as fur-
+ther described in 4.1.1 and 4.1.2, respectively. 
+These two topics semantically belong to the comparative anal-
+ysis (the lower box in Fig. 1), but both feed back into the assess-
+ment of the reference product system (in our terminology, refer-
+ence activity) and/or the ICT product system (in our terminology, 
+the ICT service). This shows that the very structure of Fig. 1 is in 
+fact an over-simplification: the two product systems cannot be as-
+sessed separately and subsequently compared. In reality, an itera-
+tive approach is needed that switches between the individual as-
+sessments of the two product systems and their comparative analy-
+sis. Hence, at the very least, Fig. 1 should be extended by two ar-
+rows leading back from the comparative analysis to the analyzes of 
+the two individual product systems. These are shown in Fig. 1 in 
+black. 
+4.2.1 Extrapolations from case studies. The straightforward ex-
+trapolation in Eq. 10 reflects the typical way of estimating the ef-
+fect of an ICT service via a case study. Although widely deployed, 
+this method is appropriate only if two conditions are met: i) the 
+assessment refers to the present effect, EP(Si|Ai), and ii) the case 
+study is based on a random sampling scheme. When these condi-
+tions apply, Eq. 10 can be used for assessing the present effect 
+EP(Si|Ai), and confidence intervals can be built using either classi-
+cal statistical asymptotic theory or bootstrapping. Even in this sim-
+ple case, however, the Hawthorne effect (of case study participants 
+behaving differently due to the knowledge of being observed) 
+might still skew the results. 
+For the present potential EPP(Si) and any future potential effect 
+EF(Si|Ai), there are two additional sources of uncertainty: 
+• 
+There is usually uncertainty regarding the potential adoption 
+rate of the ICT service, i.e., its number of present and future 
+potential usages, |MPP| and |MF|, respectively. This is not al-
+ways the case, however: for smart metering, for example, the 
+potential usage pool is given by all the households of the as-
+sessed region. 
+• 
+An additional uncertainty is the average effect per usage, 
+ẽX(Si|Ai). Many existing assessments implicitly set it on par 
+with the average effect of the case study, ẽCS(Si|Ai), but this 
+can only be assumed when conditions i) and ii) above are 
+met. We argue below why this assumption cannot be made 
+for the assessment of EPP(Si|Ai) or EF(Si|Ai), or even EP(Si|Ai) 
+if the case study sample was not randomly selected among all 
+present usages. 
+ 
+Regarding the second uncertainty, even if there is a good estimate 
+for today’s average service impact, the average impact per usage 
+may change over time or between user groups, or, as identified by 
+[36], due to contextual factors. As further groups of potential users 
+are involved, the question is whether the current ones can be re-
+garded as representative for all, as also discussed in [4]. Different 
+biases might render any extrapolation to additional groups chal-
+lenging, such as geography, income, etc. 
+For assessments of the present, a bias of particular importance 
+is whether today’s users participate in an early pilot on a voluntary 
+basis. If so, the overrepresentation of early adopters in the sample 
+might not be in line with a wider usage and an extrapolation would 
+suffer from ‘volunteer biased sampling’ [37]. The influence of the 
+volunteer bias on the result can be quite sizeable – in a meta-study 
+of smart meter reports, [38] found that small, volunteer-based case 
+studies report savings of up to 15-20%, while broader studies with 
+random sampling only report savings of around 2%. 
+The uncertainty regarding the number of usages is also multi-
+faceted. There are novelty effects like more intense usage of a ser-
+vice initially, or lower usage if the usefulness of the service de-
+pends on the number of users applying it. The frequency of usage 
+for services such as videoconferencing essentially depends on 
+market penetration. If many users have access to videoconferenc-
+ing rooms, it is likely that the use of the system will increase. As 
+technology progresses or individual users progressively become 
+more familiarized with an ICT service, the frequency or efficiency 
+of use might also increase. A traffic-aware navigation system, on 
+the other hand, when used by only a few users, might bring sub-
+stantial savings through suggesting alternative routes. Neverthe-
+less, with increasing uptake of the service, the clotting of alternate 
+routes might lead to decreasing per-usage savings. 
+As a pragmatic way to account for these uncertainties and bias-
+es, we propose a first, simplistic approach, in which extrapolations 
+from case studies are multiplied by a conservatively chosen ex-
+trapolation coefficient, which will bring the estimates more in line 
+41
+
+=== PDF PAGE 7 ===
+A Methodology for Assessing the Environmental Effects Induced by 
+ICT Services – Part I: Single Services 
+ICT4S 2020, June 21-26, 2020, Bristol, UK 
+ 
+ 
+with realistic expectations. With this extrapolation coefficient kX, 
+which models the extrapolation from ẽCS(Si|Ai) to ẽX(Si|Ai) for 
+X ∊ {P, PP, F}, the rudimentary Eq. 6 for extrapolation from case 
+studies becomes 
+ 
+EX(Si|Ai) = kX * ẽCS(Si|Ai) * |MX| 
+ 
+ 
+       (11) 
+ 
+Accordingly, Eq. 10 becomes 
+ 
+EX(Si|Ai) = kX * ECS(Si|Ai) * |Mx| / |MCS| = 
+kX*(∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈𝑀𝑀𝐶𝐶𝐶𝐶
+𝐴𝐴𝑖𝑖) −(𝑓𝑓𝑓𝑓𝑗𝑗൫𝐴𝐴𝑖𝑖
+′൯+ 𝑓𝑓𝑓𝑓𝑗𝑗(𝑆𝑆𝑖𝑖)))) *|MX|/|MCS|    (12) 
+ 
+If the case study is statistically relevant for an assessment of P, kX 
+is 1, and Eq. 12 reduces to Eq. 10, with EX(Si|Ai) expanded accord-
+ing to Eq. 8. In any other case, we recommend a conservative kX to 
+be used. If the users have been chosen on a volunteer basis, kX 
+could be chosen as low as 0.1-0.2, to rather err on the conservative 
+side. This initial approach, which copes in a pragmatic way with 
+the lack of data for more rigorous methods, represents a substantial 
+improvement over the often-encountered naïve extrapolations from 
+volunteer case studies to entire populations. Moving forward, more 
+rigorous approaches are needed, based on statistical methods, or on 
+the generalization of long-term empiric insights on how initial ef-
+fects evolved over time for different services. When statistical data 
+is lacking, we concur with [27, 36] that the use of alternative sce-
+narios and sensitivity analyses are important tools to make the un-
+certainty visible. 
+4.2.2 The influence of direct rebound. When efficiency gains 
+make a product or service more affordable, classical economic the-
+ory teaches that demand for it increases, all other things equal. The 
+per-unit efficiency gains may be partially or entirely offset, or even 
+overcompensated, by this increased demand. This seeming paradox 
+was coined rebound effect by [39]. Its approach relies on a single-
+service model; i.e., there are no repercussions from this one service 
+to the rest of the economy. Today, the narrow phenomenon de-
+scribed by Khazzoom is thus usually called direct rebound effect, 
+and there is an entire class of wider effects named indirect rebound 
+effects. Definitions of this broader understanding are given by e.g. 
+[22, 40-42], how rebound effects are related to digitization is dis-
+cussed in [43]. 
+Here, we only focus on the direct rebound, which is immedi-
+ately relevant to the environmental assessment of ICT services. We 
+show both how its existence affects the equations introduced thus 
+far, and discuss how ignoring the rebound effect can lead to serious 
+overestimates of the induced effect of the ICT service. 
+Fig. 4a illustrates the rebound effect and its theoretical influ-
+ence on the assessment in the substitution case. It presents how the 
+environmental effect resulting from the introduction of an ICT ser-
+vice Si (e.g., telepresence) that partly substitutes an original refer-
+ence activity Ai (e.g., travel) affects the systemic environmental 
+effect. As discussed earlier, the original instances of Ai are now 
+divided into a set of non-modified activities NX and a set of modi-
+fied activities MX. Before considering rebound, in accordance with 
+Eq. 2 the effect of substituting Si for Ai is FP(Ai, MX) – FP(Si, 
+MX); the dashed rectangle in the figure.  The availability of the 
+cheaper and easily accessible service can, however, lead to a re-
+bound effect represented by the light green bar in Fig. 4a. The set 
+R of rebound instances has no correspondent in the activities Ai 
+(e.g., the attendees of those videoconferences would not have held 
+a corresponding physical meeting), and their footprint is FP(Si, 
+RX). Expanding thus the basic Eq. 2 to include the rebound effect 
+of substitutions, leads to a modified equation, corresponding to 
+subtracting the light green rectangle from the dashed one in Fig. 
+4a: 
+ 
+EX(Si|Ai) = FP(Ai, MX) – FP(Si, MX + RX) 
+ 
+       (13) 
+ 
+ 
+ 
+Figure 4: Schematic illustration of the impact from rebound 
+activities (5a), and an often-encountered error in existing as-
+sessments (5b). In Fig. 4a, an ICT service Si (dark green) sub-
+stitutes a reference activity Ai, inducing – before subtracting 
+rebound – the enablement represented by the dashed rectangle. 
+The induced rebound effect (light green), however, reduces this 
+assumed enablement. Eq. 13 reflects the situation in Fig. 4a, 
+while Eq. 14 shows the general case of modifications (not 
+shown graphically). Fig. 4b shows the effect when all usages of 
+Si are considered to be modified activities although some are in 
+fact additional usages, due to rebound. This can lead to a large 
+overstatement of the positive effect of the ICT modification 
+(grey area, described by Eq. 15). 
+42
+
+=== PDF PAGE 8 ===
+ICT4S2020, June 21-26, 2020, Bristol, United Kingdom 
+V. C. Coroamă, P. Bergmark et al. 
+ 
+ 
+ 
+To not be overly cluttered, Fig. 4a presents only substitutions and 
+not the general case of optimizations. For an optimized service, a 
+further horizontal bar of the same length as FP(Si, MX + RX) would 
+represent the footprint of the modified reference activity FP(Ai’, 
+MX + RX), and the general Eq. 4 becomes: 
+ 
+EX(Si|Ai) = 
+FP(Ai, MX) – (FP(Ai’, MX + RX) + FP(Si, MX + RX)) 
+       (14) 
+ 
+The rebound effect thus counteracts the environmental benefits of 
+an ICT service. Although the number of rebound instances might 
+be large, however, the overall effect can still be beneficial as the 
+footprint of the rebound instances of the ICT substitute is often 
+small, or even negligible, compared to that of the substituted refer-
+ence activity (for example, of videoconferencing as compared to 
+flying). 
+The main rebound-related source of mistakes, however, is not 
+ignoring its footprint, but a different, subtler one. It stems from the 
+fact that once the service is in place, it is in most cases an ontologi-
+cal uncertainty to distinguish between modified activities and re-
+bound activities, i.e., between the sets M and R. The influence this 
+uncertainty can have on assessments is shown in Fig. 4b: existing 
+assessments often wrongly assume that all existing instances of 
+service Si modified previously existing instances of reference ac-
+tivity Ai, ignoring that many of them may in fact be rebound due to 
+the attractiveness of Si. Assuming this naïve view leads to an over-
+stated assessed effect of  
+ 
+EX(Si|Ai) = FP(Ai, MX + RX) – (FP(Ai’, MX + RX) +  
+ 
+FP(Si, MX + RX))  
+ 
+ 
+        
+       (15) 
+ 
+The overestimate from Eq. 15 equals the grey-coloured area in Fig. 
+4b, FP(Ai, RX). In particular if the rebound is extremely large (up 
+to orders of magnitude as compared to the original reference activi-
+ty), ignoring it can lead to substantial overestimates of the envi-
+ronmental effect of an ICT service. This is a subtle effect because 
+it does not directly relate to the size of the rebound itself, but to the 
+assumption that the modified activities would have been similarly-
+sized, had the modifying service not existed. As [44] puts it, the 
+estimated enabling effect “can always be increased by defining a 
+pessimistic baseline”. 
+To illustrate this error in practice, a telecom company comput-
+ed an enabling effect of 10 megatons (Mt) CO2e for its ICT ser-
+vices [45]. Among several services, the largest part of this reduc-
+tion came from cellphone conversations that replaced other means 
+of communication. The paper claims that 5.5% of the cellphone 
+calls in 2010 replaced physical meetings, resulting in considerable 
+GHG emission reductions. It is, however, impossible to exactly 
+determine whether any particular instance of the substitute re-
+placed the reference activity or not. Rebound effects might be re-
+sponsible for 1% or for 99.9% of the usage, as compared to the ref-
+erence activity. 
+It is even more important to consider rebound effects for future 
+assessments. The same [45] further asserts that the enablement al-
+most tripled from 10 Mt CO2e in 2010 to 29 Mt CO2e in 2013. For 
+2013, the study used the same 5.5% as percentage of calls replac-
+ing travel. As in 2013 the absolute number of calls over the cellular 
+network grew abruptly, the same percentage of 5.5% represents a 
+much higher absolute value. This seems a second fallacy related to 
+rebound effects and extrapolation. Even if this percentage was a 
+correct estimate for 2010, the later increased service usage is most 
+likely a consequence of the attractiveness of the service, i.e., a re-
+bound effect, as it does not seem plausible that the need for face-
+to-face meetings would increase drastically between 2010 and 
+2013. This example shows how the influence of rebound effects 
+may become more significant over time. 
+While helpful for conceptualizing rebound effects and their in-
+fluence on the result, the equations in this section do not help in 
+assessing their magnitude. The equations are merely a way of rais-
+ing awareness how the failure to account for rebound might lead to 
+a significant overstatement of the enablement. As rebound effects 
+might have a crucial influence on the result, well-founded and pos-
+sibly conservative assumptions seem key to a robust assessment. It 
+does not seem a solid scientific basis having users speculate among 
+rebound and original usage, as in [3, 45], which both use a survey 
+as the sole basis of information. When the usage intensity of an 
+ICT service is used as a basis for computing the environmental 
+benefits of the service, overstatements may occur, intentionally or 
+not. A possible solution could be to consider the usage intensity of 
+the service (i.e., M+N+R) as one variable among many. Other cri-
+teria should be used for validation. When assessing the effect of 
+high-quality videoconferencing on travel, for example, the usage 
+intensity should not be the only, neither the determinant, factor in 
+computing the induced effect. Other attributes should be consid-
+ered, such as past levels of travel for the particular company under 
+assessment, changes in travel costs and number of employees, rate 
+of travel by similar companies not deploying the service, specific 
+travel demand, broader societal trends, etc. Rebound effects tend to 
+become more relevant as time passes. Future assessments should 
+thus be even more cautious in avoiding ICT service’s usage inten-
+sity as a sole basis for the assessment. 
+4.2.3 Bringing extrapolations from case studies and rebound 
+together. To refine the comparative analysis of the high-level 
+ETSI/ITU framework for the induced environmental effect of ICT 
+services (see Fig. 1), we discussed here the extrapolation from case 
+studies as well as the direct rebound effect and its influence on the 
+assessment. Combining these insights to account for rebound with-
+in case studies, the calculation of the case study effect in Eq. 8 
+needs to be expanded by a second term that represents the footprint 
+of the rebound usages, corresponding to the set RCS, yielding Eq. 
+16: 
+ 
+ECS(Si|Ai) 
+=
+∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈𝑀𝑀𝐶𝐶𝐶𝐶
+𝐴𝐴𝑖𝑖) −(𝑓𝑓𝑓𝑓𝑗𝑗൫𝐴𝐴𝑖𝑖
+′൯+ 𝑓𝑓𝑓𝑓𝑗𝑗(𝑆𝑆𝑖𝑖))) −
+∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈𝑅𝑅𝐶𝐶𝐶𝐶
+𝑆𝑆𝑖𝑖) + 𝑓𝑓𝑓𝑓𝑗𝑗(𝐴𝐴𝑖𝑖
+′)) = 
+∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈𝑀𝑀𝐶𝐶𝐶𝐶
+𝐴𝐴𝑖𝑖)) −∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈(𝑀𝑀𝐶𝐶𝐶𝐶,𝑅𝑅𝐶𝐶𝐶𝐶)
+𝑆𝑆𝑖𝑖) + 𝑓𝑓𝑓𝑓𝑗𝑗(𝐴𝐴𝑖𝑖
+′))  
+       (16) 
+ 
+Accordingly, accounting for rebound effects in the computation of 
+the environmental effect of a service Si via a case study, changes 
+Eq. 12 to 
+ 
+EX(Si|Ai) = kX * ( ∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈𝑀𝑀𝐶𝐶𝐶𝐶
+𝐴𝐴𝑖𝑖)) −∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈(𝑀𝑀𝐶𝐶𝐶𝐶,𝑅𝑅𝐶𝐶𝐶𝐶)
+𝑆𝑆𝑖𝑖) +
+𝑓𝑓𝑓𝑓𝑗𝑗(𝐴𝐴𝑖𝑖
+′))) * |MX| / |MCS| 
+ 
+ 
+ 
+       (17) 
+ 
+43
+
+=== PDF PAGE 9 ===
+A Methodology for Assessing the Environmental Effects Induced by 
+ICT Services – Part I: Single Services 
+ICT4S 2020, June 21-26, 2020, Bristol, UK 
+ 
+ 
+5 
+ DISCUSSION AND FUTURE RESEARCH 
+Section 5.1 discusses the relevance of the methodology enhance-
+ments put forward in this paper. Section 5.2 addresses areas for 
+future research. For those aspects we identified the issue but, given 
+the breadth of the analysis and the complexity of the topics, we 
+only proposed a first solution, which is often simple and pragmatic. 
+Below, we discuss how these solutions could be further developed. 
+5.1 Is there a need for enhanced assessment meth-
+ods for the induced effects of ICT? 
+Through their capacity to optimize various activities or substitute 
+them altogether, ICT services could be important contributors to-
+wards reducing greenhouse gas emissions but could also have ad-
+verse effects. An increasing number of ICT companies, industry 
+associations, and even public initiatives have started to estimate 
+induced effects of ICT. As this paper describes, current estimations 
+use heterogeneous approaches, and often ignore the complexity of 
+the topic, neglect negative effects and often overlook rebound ef-
+fects, which leads to overstatements of the induced effect. 
+Still, the domain itself remains highly relevant, and an assess-
+ment methodology which reflects the complexity of the induced 
+effects of ICT services is needed. Enabling companies to rigorous-
+ly assess and report their positive contributions could, moreover, 
+provide more accurate knowledge and support green funding initia-
+tives and trading schemes to more accurately assess services, thus 
+helping to optimize the use of ICT services for the necessary de-
+carbonization of society. 
+5.2 Hypothetical baseline and uncertain extrapola-
+tion 
+The assessment guidelines presented here are based on the compar-
+ison between a situation with an ICT service and a reference activi-
+ty represented by the baseline. Such baseline, however, needs to be 
+conceptually meaningful – the situation without the service must 
+be a conceivable alternative. There is a point in time when a ser-
+vice becomes part of everyday life and mainstream technology. In 
+the vocabulary of transition management, it is the moment when a 
+“technological niche” has become part of the current “socio-
+technical regime” [46]. When such situation arrives, companies 
+should better avoid making further claims for the induced effect of 
+the service; how to assess its advent is subject of further, multidis-
+ciplinary research.  
+Eqs. 11-12 in Section 4.2 suggested the usage of a conserva-
+tively chosen extrapolation coefficient to avoid the overestimates 
+often encountered in literature when extrapolating from case stud-
+ies. This coefficient should reflect the quality of a case study, in 
+particular its sample size, user categories covered (e.g., early 
+adopters vs a broader range), whether the average effect is likely to 
+correlate positively, negatively, or behave indifferent to uptake, 
+and whether the enablement effect induced by the service might be 
+synergistically linked to the usage of other foreseeable ICT or non-
+ICT activities. This basic approach requires further study and re-
+finement, possibly using propensity scores or other statistical 
+methods. 
+6 CONCLUSION 
+Starting from the ETSI/ITU framework outlined in Fig. 1 and Eq. 
+1, this paper identified challenges for understanding the environ-
+mental effects induced by ICT services through substitution or op-
+timization of reference activities. Beyond identifying common 
+flaws in existing assessments, this article put forward solutions as a 
+step towards establishing a more rigorous and comprehensive 
+methodology for assessing the induced effects of one ICT service. 
+For the assessment of individual ICT services, areas identified 
+and addressed include substituting versus optimizing ICT services, 
+the time perspective (P, PP and F), choice of baseline for the refer-
+ence activity, assessment via the tricky extrapolation of case stud-
+ies, and the impact of direct rebound effects (in particular how they 
+could be misinterpreted as substitutions). In a next step, the as-
+sessment principles should cover a set of services and the alloca-
+tion to companies. We provide an attempt in that direction in A 
+Methodology for Assessing the Environmental Effects Induced by 
+ICT Services Part II: Multiple services and companies [17]. 
+In addition to a theoretical analysis, principles are proposed for 
+addressing most of these issues when performing assessments. 
+Thus, though not providing a cookbook recipe, our contribution 
+both addresses the complexities, but also offers guidance to practi-
+tioners. Future work should seek to further develop the parts of our 
+approach where we only offer high-level guidance or preliminary 
+workarounds. Moreover, the proposed methodology should be test-
+ed on several real cases – an exercise that in all its needed com-
+plexity would have gone far beyond the scope of the current paper. 
+Nevertheless, the approach established in this article should cer-
+tainly improve current practices and enable more accurate identifi-
+cation, classification and ranking of low-carbon ICT services. 
+ACKNOWLEDGEMENTS 
+The authors wish to thank Dr. Åsa Moberg for general feedback on 
+earlier versions of this article. This research was financed by the 
+organizations of the authors and with co-funding for the KTH-part 
+from Vinnova, Sweden's innovation agency.  
+REFERENCES 
+[1] Johan Rockström, Owen Gaffney, Joeri Rogelj, Malte Meinshausen, Nebusja 
+Nakicenovic, and Hans Joachim Schellnhuber. 2017. A roadmap for rapid decar-
+bonization. 
+Science, 
+vol. 
+355, 
+no. 
+6331, 
+pp. 
+1269-1271. 
+DOI:https://doi.org/10.1126/science.aah3443 
+[2] Roland Hischier and Lorenz M. Hilty. Environmental Impacts of an International 
+Conference, 2002. Environmental Impact Assessment Review, vol. 22, pp. 543-
+557. DOI:https://doi.org/10.1016/S0195-9255(02)00027-6 
+[3] Vlad C. Coroamă, Lorenz M. Hilty, and Martin Birtel. 2012. Effects of Internet-
+Based Multiple-Site Conferences on Greenhouse Gas Emissions. Telematics & 
+Informatics, 
+vol. 
+29, 
+no. 
+4, 
+pp. 
+362-374. 
+DOI:https://doi.org/10.1016/j.tele.2011.11.006 
+[4] Jens Malmodin, Pernilla Bergmark, Nina Lövehagen, Mine Ercan, and Anna 
+Bondesson. 2014. Considerations for macro-level studies of ICT´s enabling po-
+tential. In proceedings of the 2nd International Conference on ICT for Sustaina-
+bility (ICT4S 2014), August 24-27, 2014, Stockholm, Sweden. Atlantis Press. 
+DOI:https://dx.doi.org/10.2991/ict4s-14.2014.22  
+[5] Adrien Beton, Cécile Des Abbayes, Sanáee Iyama, Lutz Stobbe, Sebastian 
+Gallehr, and Lutz Günter Scheidt. 2008. Impacts of Information and Communi-
+cation Technologies on Energy Efficiency. BioIntelligence Service for European 
+Commission 
+DG 
+INFSO. 
+Retrieved 
+from 
+ftp://ftp.cordis.europa.eu/pub/fp7/ict/docs/sustainable-growth/ict4ee-final-
+report_en.pdf. 
+44
+
+=== PDF PAGE 10 ===
+ICT4S2020, June 21-26, 2020, Bristol, United Kingdom 
+V. C. Coroamă, P. Bergmark et al. 
+ 
+ 
+ 
+[6] GESI. 2008. SMART 2020: Enabling the Low Carbon Economy in the Infor-
+mation 
+Age. 
+Available: 
+www.theclimategroup.org/what-we-
+do/publications/smart2020-enabling-the-low-carbon-economy-in-the-
+information-age/ 
+[7] GESI. 2012. SMARTer2020: The Role of ICT in Driving a Sustainable Future. 
+Retrieved from http://gesi.org/SMARTer2020 
+[8] GESI and Accenture Strategy, 2015. #SMARTer2030 – ICT Solutions for 21st 
+Century Challenges. Retrieved from http://smarter2030.gesi.org/ 
+[9] British 
+Telecom. 
+2014. 
+Net 
+Good. 
+Retrieved 
+from 
+http://www.btplc.com/betterfuture/betterfuturereport/section/summaries/Net%20
+Good.pdf 
+[10] Telstra. 2014. Connecting with a Low-Carbon Future.  
+[11] AT&T. 2017. Measuring the Carbon Abatement Potential of AT&T’s Products 
+and Services – Methodology to Track Progress Toward AT&T’s 10X Goal.  Re-
+trieved 
+from 
+https://about.att.com/content/dam/csr/otherpdfs/ATT-10x-
+Methodology-2017.pdf. 
+[12] European Commission. 2008. Addressing the Challenge of Energy Efficiency 
+through Information and Communication Technologies. Communication from 
+the Commission to the European Parliament, the Council, the European Econom-
+ic and Social Committee and the Committee of the Regions. Retrieved from 
+https://ec.europa.eu/information_society/activities/sustainable_growth/docs/com
+_2008_241_all_lang/com_2008_241_1_en.pdf. 
+[13] Organisation for Economic Co-operation and Development (OECD). 2009. 
+Measuring the Relationship between ICT and the Environment. Retrieved from 
+http://www.oecd.org/sti/43539507.pdf 
+[14] Dennis Pamlin. 2002. Sustainability at the Speed of Light. WWF, Sweden. Re-
+trieved from http://assets.panda.org/downloads/wwf_ic_1.pdf. 
+[15] Dennis Pamlin and Katalin Szomolányi. 2006. Saving the Climate @ the Speed 
+of 
+Light. 
+WWF 
+Sweden 
+2006, 
+Retrieved 
+from 
+http://assets.panda.org/downloads/road_map_speed_of_light_wwf_etno.pdf. 
+[16] Dennis Pamlin and Suzanne Pahlman. 2008. Outline for the first global IT strat-
+egy 
+for 
+CO2 
+reductions. 
+Retrieved 
+from 
+http://assets.panda.org/downloads/global_strategy_for_the_1st__billion_tonnes_
+with_ict__by_wwf.pdf 
+[17] Pernilla Bergmark, Vlad C. Coroamă, Mattias Höjer, and Craig Donovan. A 
+Methodology for Assessing the Environmental Effects Induced by ICT Services, 
+Part II: Multiple Services and Companies. In Proceedings of 7th International 
+Conference on ICT for Sustainability (ICT4S 2020), Bristol, UK, 2020. ACM. 
+[18] ISO. 2006. Environmental management - Life cycle assessment - Principles and 
+framework. ISO 14040:2006. 
+[19] Vlad C. Coroamă and Lorenz M. Hilty. Assessing Internet energy intensity: A 
+review of methods and results. Environmental Impact Assessment Review, vol. 
+45, pp. 63-68, 2// 2014. DOI: https://doi.org/10.1016/j.eiar.2013.12.004 
+[20] Jens Malmodin, Dag Lundén, Åsa Moberg, Greger Andersson, and Mikael 
+Nilsson. 2014. Life Cycle Assesment of ICT - Carbon Footprint and Operational 
+Electricity use from the Operator, National, and Subscriber Perspective in Swe-
+den. Journal of Industrial Ecology, vol. 18, no. 6, pp. 829-845, 2014. 
+DOI:https://doi.org/10.1111/jiec.12145  
+[21] Eric Williams. 2011. Environmental effects of information and communications 
+technologies. 
+Nature, 
+vol. 
+479, 
+no. 
+7373, 
+pp. 
+354-358. 
+DOI:https://doi.org/10.1038/nature10682 
+[22] Miriam Börjesson Rivera, Cecilia Håkansson, Åsa Svenfelt, and Göran 
+Finnveden. 2014. Including second order effects in environmental assessments of 
+ICT. 
+Environmental 
+Modelling 
+& 
+Software, 
+vol. 
+56, 
+pp. 
+105-115. 
+DOI:https://doi.org/ 10.1016/j.envsoft.2014.02.005 
+[23] European Telecommunication Standards Institute Environmental Engineering 
+(ETSI EE). 2015. Life Cycle Assessment (LCA) of ICT equipment, networks and 
+services; General methodology and common requirements. ETSI ES 203 199 
+(02/2015): Version 1.3.1. 
+[24] International Telecommunication Union Standardization Sector (ITU-T). 2014. 
+Methodology for environmental life cycle assessments of information and com-
+munication technology goods, networks and services. ITU-T L.1410.  
+[25] Lorenz M. Hilty and Bernard Aebischer. 2014. ICT for Sustainability: An 
+Emerging Research Field. In ICT Innovations for Sustainability, L. M. Hilty and 
+B. Aebischer, Eds.: Springer International Publishing, 2014, pp. 1-34. 
+[26] GESI. 2010. Evaluating the carbon reducing impacts of ICT: An assessment 
+methodology. 
+Retrieved 
+from 
+http://gesi.org/files/Reports/Evaluating%20the%20carbon-
+reducing%20impacts%20of%20ICT_September2010.pdf 
+[27] Andie Stephens and Veronica Thieme. 2018. Framework for Assessing Avoided 
+Emissions. Accelerating innovation and disruptive low- and zero-carbon solu-
+tions. Part 2: Draft methodology for calculating avoided emissions. Mission 
+Innovation 
+Solution 
+Framework, 
+Retrieved 
+from 
+https://www.misolutionframework.net/downloads/MI_Solutions_Framework_pt2
+_Draft_methodology_for_calculating_avoided_emissions_v2018-1.pdf. 
+[28] Mattias Höjer, Åsa Moberg, and Greger Henriksson. 2015. Digitalisering och 
+hållbar konsumtion. Swedish Environmental Protection Agency, Stockholm, 
+Sweden. 
+Retrieved 
+from 
+https://www.naturvardsverket.se/Nerladdningssida/?fileType=pdf&downloadUrl
+=/Documents/publikationer6400/978-91-620-6675-8.pdf. 
+[29] Vlad C. Coroamă and Lorenz M. Hilty. Energy Consumed vs. Energy Saved by 
+ICT – A Closer Look. 2009. In EnviroInfo 2009: Environmental Informatics and 
+Industrial Environmental Protection: Concepts, Methods and Tools, 23rd Interna-
+tional Conference on Informatics for Environmental Protection, Berlin, Germa-
+ny, 2009, pp. 353-361: Shaker Verlag. ISBN: 978-3-8322-8397-1 
+[30] Lorenz. M. Hilty and Bernd Page. 2015. Information technology and renewable 
+energy — Modelling, simulation, decision support and environmental assess-
+ment. 
+Environmental 
+Impact 
+Assessment 
+Review, 
+vol. 
+52, 
+p. 
+1. 
+DOI:https://doi.org/10.1016/j.eiar.2014.10.005 
+[31] Lorenz Erdmann and Lorenz M. Hilty. 2010. Scenario Analysis: Exploring the 
+Macroeconomic Impacts of Information and Communication Technologies on 
+Greenhouse Gas Emissions. Journal of Industrial Ecology, vol. 14, no. 5, pp. 
+826-843, 2010. DOI:https://doi.org/10.1111/j.1530-9290.2010.00277.x 
+[32] Kirsten Halsnæs, John M. Callaway and Henrik Jacob Meyer. 1998. Economics 
+of Greenhouse Gas Limitations. Main Reports. Methodological Guidelines. Risø 
+National Laboratory. UNEP Collaborating Centre on Energy and Environment. 
+[33] Clara Borggren, Åsa Moberg, Minna Räsänenb, and Göran Finnveden. 2013. 
+Business meetings at a distance – decreasing greenhouse gas emissions and cu-
+mulative energy demand? Journal of Cleaner Production, vol. 41, pp. 126-139. 
+DOI:https://doi.org/10.1016/j.jclepro.2012.09.003  
+[34] Jayant A. Sathaye and N. H. Ravindranath. 1998. Climate Change Mitigation in 
+the Energy and Forestry Sectors of Developing Countries. Annual Review of En-
+ergy 
+and 
+the 
+Environment, 
+vol. 
+23, 
+no. 
+1, 
+pp. 
+387-437. 
+DOI:https://doi.org/10.1146/annurev.energy.23.1.387 
+[35] Volker Krey et al. 2014. Annex II: Metrics & Methodology. In Climate Change 
+2014: Mitigation of Climate Change. Contribution of Working Group III to the 
+Fifth Assessment Report of the Intergovernmental Panel on Climate Change, O. 
+Edenhofer et al., Eds. Cambridge, UK and New York, NY, USA: Cambridge 
+University Press, 2014. 
+ [36] Jan Bieser and Lorenz M. Hilty. 2018. Assessing Indirect Environmental Effects 
+of Information and Communication Technology (ICT): A Systematic Literature 
+Review. Sustainability, vol. 10, no. 8. DOI: https://doi.org/10.3390/su10082662 
+[37] David L. Sackett. 1979. Bias in analytic research. Journal of Chronic Diseases, 
+vol. 32, no. 1-2, pp. 51-63, 1979. DOI:https://doi.org/10.1016/0021-
+9681(79)90012-2 
+[38] Jens Malmodin and Vlad C. Coroamă. 2016. Assessing ICT’s enabling effect 
+through case study extrapolation – the example of smart metering. In The pro-
+ceedings of 2016 Electronics Goes Green 2016+ (EGG 2016), Berlin, Germany, 
+2016. IEEE. DOI:https://doi.org/10.1109/EGG.2016.7829814 
+[39] J. Daniel Khazzoom, 1980. Economic Implications of Mandated Efficiency in 
+Standards for Household Appliances. The Energy Journal, vol. 1, no. 4, pp. 21-
+40, 1980. DOI: https://doi.org/10.5547/ISSN0195-6574-EJ-Vol1-No4-2 
+[40] Peter H. G. Berkhout, Jos C. Muskens, and Jan W. Velthuijsen. 2000. Defining 
+the rebound effect. Energy Policy, vol. 28, no. 6–7, pp. 425-432, 2000. 
+DOI:https://doi.org/10.1016/S0301-4215(00)00022-7 
+[41] Mahtias Binswanger. 2001. Technological progress and sustainable develop-
+ment: what about the rebound effect? Ecological Economics, vol. 36, no. 1, pp. 
+119-132. DOI:https://doi.org/10.1016/S0921-8009(00)00214-7 
+[42] Steve Sorrell. 2009. Jevons’ Paradox revisited: The evidence for backfire from 
+improved energy efficiency. Energy Policy, vol. 37, no. 4, pp. 1456-1469. 
+DOI:https://doi.org/10.1016/j.enpol.2008.12.003 
+[43] Vlad C. Coroamă and Friedemann Mattern. 2019. Digital Rebound – Why Digi-
+talization Will Not Redeem Us Our Environmental Sins. In Proceedings of 6th 
+International Conference on ICT for Sustainability (ICT4S 2019). June 10-14 
+2019, Lappeenranta, Finland. CEUR Vol-2382 urn:nbn:de:0074-2382-7. Re-
+trieved from: http://ceur-ws.org/Vol-2382/ 
+[44] Lorenz M. Hilty, Bernard Aebischer, and Andrea-Emilio Rizzoli. Modeling and 
+evaluating the sustainability of smart solutions. Environmental Modelling & 
+Software, 
+vol. 
+56, 
+pp. 
+1-5, 
+2014. 
+DOI:https://doi.org/10.1016/j.envsoft.2014.04.001 
+[45] Tomomi Nagao, Yuichiro Takei, and Shinsuke Hannoe. 2015. Evaluation Meth-
+ods of the ‘By ICT’ Effect. NTT. Retrieved from https://www.ntt-
+review.jp/anqtest/archive/ntttechnical.php?contents=ntr201503fa2_s.html. 
+[46] Frank W. Geels. 2002. Technological transitions as evolutionary reconfiguration 
+processes: a multi-level perspective and a case-study. Research Policy, vol. 31, 
+no. 8–9, pp. 1257-1274, 12// 2002. DOI:https://doi.org/10.1016/S0048-
+7333(02)00062-8 
+ 
+45

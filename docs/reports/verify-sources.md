@@ -1,8 +1,8 @@
 # Source address check — 2026-12-12
 
-Checked: 139 of 155 register cards; not checked: 16. Wait per request: 15 seconds.
+Checked: 139 of 167 register cards; not checked: 28. Wait per request: 15 seconds.
 
-*The four blocks ran on 2026-12-12 and checked the 139 cards the register held that day. The card `ghgp-s3-twg-2026-10-08` was added on 2026-12-14, after the run: its file was taken from the publisher that day (HTTP 200, application/pdf, 840,018 bytes), and its address has no verdict in this report. Fifteen cards imported on 2026-12-17 were also added after the run and have no verdict in this report. The 19 cards
+*The four blocks ran on 2026-12-12 and checked the 139 cards the register held that day. The card `ghgp-s3-twg-2026-10-08` was added on 2026-12-14, after the run: its file was taken from the publisher that day (HTTP 200, application/pdf, 840,018 bytes), and its address has no verdict in this report. Twenty-seven cards imported on 2026-12-17 (fifteen operational, TCFD and CDP sources and twelve academic sources) were also added after the run and have no verdict in this report. The 19 cards
 below were then checked again on their own after 12:29Z, once with a scripted
 client and once with a browser session, and their rows here are from that
 second run: seven BT Group files were read in the browser session and matched

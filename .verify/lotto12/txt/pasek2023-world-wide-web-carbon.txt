@@ -1,0 +1,1606 @@
+
+=== PDF PAGE 1 ===
+The world wide web of carbon: Toward a
+relational footprinting of information and
+communications technology’s climate
+impacts
+Anne Pasek1
+, Hunter Vaughan2
+and Nicole Starosielski3
+Abstract
+The climate impacts of the information and communications technology sector—and Big Data especially—is a topic of
+growing public and industry concern, though attempts to quantify its carbon footprint have produced contradictory
+results. Some studies argue that information and communications technology’s global carbon footprint is set to rise
+dramatically in the coming years, requiring urgent regulation and sectoral degrowth. Others argue that information
+and communications technology’s growth is largely decoupled from its carbon emissions, and so provides valuable climate
+solutions and a model for other industries. This article assesses these debates, arguing that, due to data frictions and
+incommensurate study designs, the question is likely to remain irresolvable at the global scale. We present six methodo-
+logical factors that drive this impasse: fraught access to industry data, bottom-up vs. top-down assessments, system
+boundaries, geographic averaging, functional units, and energy efﬁciencies. In response, we propose an alternative
+approach that reframes the question in spatial and situated terms: A relational footprinting that demarcates particular
+relationships between elements—geographic, technical, and social—within broader information and communications
+technology infrastructures. Illustrating this model with one of the global Internet’s most overlooked components—subsea
+telecommunication cables—we propose that information and communications technology futures would be best charted
+not only in terms of quantiﬁed total energy use, but in specifying the geographical and technical parts of the network that
+are the least carbon-intensive, and which can therefore provide opportunities for both carbon reductions and a renewed
+infrastructural politics. In parallel to the politics of (de)growth, we must also consider different network forms.
+Keywords
+Information and communications technology, infrastructure, networks, carbon footprinting, energy
+Introduction
+The carbon footprints of the Internet and the wider informa-
+tion and communications technology (ICT) sector are
+growing sites of public concern. Whether through the
+“tsunami of data” predicted to consume 20% of global
+energy supplies by 2025 (Vidal, 2017) or viral videos
+with emissions seemingly on par with small nation states
+(Varghese, 2020), the climate impacts of digital networks
+have entered public discussion through a range of alarming
+ﬁgures. Whereas in previous years, scholars exerted consid-
+erable effort to rebut the supposed immateriality of the
+sector (Gabrys, 2011; Maxwell and Miller, 2012), a chal-
+lenge now lies in assessing and responding to the quantiﬁ-
+cation of digital networks’ environmental impacts. What
+should we make of these sectoral numbers, and in what
+ways should they be mobilized politically?
+Responses to these questions have, so far, ﬁt into two
+main groups. Some quantitative research offers an alarming
+vision of ever-expanding energy demand in a world still
+largely lacking renewable capacity, requiring urgent and
+drastic changes to digital networks and digital culture
+1Cultural Studies and School of the Environment, Trent University,
+Peterborough, Canada
+2Minderoo Centre for Technology and Democracy, Cambridge University,
+Cambridge, UK
+3Media Culture, and Communication, New York University, New York,
+NY, USA
+Corresponding author:
+Anne Pasek, Trent University, Cultural Studies and School of the
+Environment, Peterborough, ON, Canada,
+Email: annepasek@trentu.ca
+Creative Commons NonCommercial-NoDerivs CC BY-NC-ND: This article is distributed under the terms of the Creative Commons
+Attribution-NonCommercial-NoDerivs 4.0 License (https://creativecommons.org/licenses/by-nc-nd/4.0/) which permits non-commercial
+use, reproduction and distribution of the work as published without adaptation or alteration, without further permission provided the original work is
+attributed as speciﬁed on the SAGE and Open Access page (https://us.sagepub.com/en-us/nam/open-access-at-sage).
+Original Research Article
+Big Data & Society
+January–June: 1–14
+© The Author(s) 2023
+Article reuse guidelines:
+sagepub.com/journals-permissions
+DOI: 10.1177/20539517231158994
+journals.sagepub.com/home/bds
+
+=== PDF PAGE 2 ===
+predicated on a politics of global degrowth. In this view,
+current trends are so threatening to the climate that they
+demand a fundamental rethinking of the sector’s business
+models and legal liberties. Such unprecedented degrowth
+is imagined to take shape through a multiscalar advance
+of consumer actions, regulatory pressures, and public
+debates about the social value of different forms of digital
+content (Ferreboeuf, 2019). It poses a vision of the future
+where Internet use is fundamentally changed: no longer per-
+petually advancing in streaming speeds, ﬁle sizes, and
+storage, but mostly plateaued if not retreated in scale, espe-
+cially for uses deemed socially irrelevant (such as pornog-
+raphy, video games, or ultra-high deﬁnition streaming
+video (Efoui-Hess, 2019; Makonin et al., 2022)).
+On the other side of the divide, researchers argue that
+this crisis is overstated. Citing a combination of past and
+future technological efﬁciencies, the environmental and
+social beneﬁts of increased ICT access, and studies that
+point to the seeming decoupling of emissions from sectoral
+growth, these scholars and advocates argue that the impacts
+of digital systems are a net social and environmental good
+and, at most, an engineering problem that can be remedied
+by a combination of renewable energy build out and design
+solutions (Accenture Strategy, 2015; Cunliff, 2020). This
+presents a vision for the future where the sector continues
+to grow prodigiously, connecting ever more devices and
+data sources to a carbon-neutral cloud.
+These ﬁndings are contradictory and divisive; both
+cannot be true at the same time, and both present radically
+different futures for digital culture, capitalism, and innov-
+ation. Nevertheless, they share a common scope and
+logic: on the basis of its global footprint, ICT must be cur-
+tailed or expanded.
+This article does not resolve this debate. Instead, we
+argue that the question has been, to a subtle but important
+degree, wrongly posed. By analyzing the methodological
+roots of the impasse that has characterized footprinting
+studies over the past decade we explain how the quantita-
+tive study of ICT’s climate impacts continues to resist reso-
+lution because of perpetual data frictions and disparate
+study designs. As a result, an impasse between degrowth
+and decoupling approaches can be expected to continue
+as long as the question is globally—and thus generically
+—posed.
+Footprinting methodologies are a key site in which pol-
+itics are practiced. While critical environmental scholarship
+has examined the effects of carbon footprinting practices on
+questions of personal governance and social licensing in the
+general (Paterson and Stripple, 2010; Turner, 2014), we
+show how research designs themselves complicate larger
+debates about policy and behavior, even prior to the
+public circulation of ﬁndings. By assessing over 60 pub-
+lished sources in the past 10 years of this debate (including
+scientiﬁc papers, gray literature, corporate publications, and
+public comments by researchers) we explore how efforts to
+quantify immensely complex and globally distributed
+industries can fracture attempts at political articulation.
+The ICT sector is a particularly interesting industry in
+which to weigh such questions, given its considerable
+scale, transnational networks, and sheer infrastructural
+breadth. It crosses national, geographic, and sectoral bound-
+aries and is more obscurely monitored than most other eco-
+nomic sectors, creating roadblocks to easy regulation or
+assessment. In this article, we pay particular attention to
+the spatial nature of these networks, focusing on how
+regional boundaries, scalar effects, and the geographies of
+the energy transition are key and underexplored factors in
+the acquisition and analysis of data. Spatial relations and
+differences are missing, and essential, analytics within
+this wider debate.
+To this end, we pose a new approach: challenging the
+aspiration for a universal accounting, we argue that a differ-
+ent politics of environmental assessment is possible: instead
+of assessing the carbon emissions of the entire network,
+what we call relational footprinting proceeds from more
+geographically-grounded
+and
+partial
+perspectives
+of
+network nodes. We illustrate the potential payoffs of this
+approach using one of the global Internet’s most overlooked
+components and also one where the application of such an
+approach might be more easily facilitated and assessed: the
+subsea telecommunication cables that support almost all
+transoceanic Internet trafﬁc. Despite their central import-
+ance, they are one of global ICT’s least energy-intensive
+parts and, as a result, have been largely ignored in existing
+footprinting studies. Drawing on feminist science studies
+and infrastructure studies (Berlant, 2016; Haraway, 1991;
+Parks and Starosielski, 2015), we show how attention to
+relations illuminates new modes of infrastructural connec-
+tion and in turn opens new avenues for environmental coa-
+litions, politics, and action. In deconstructing the binary of
+global decoupling vs. degrowth we offer a third option: the
+reorganization of global infrastructures in order to leverage
+regional energy differences. In other words, we suggest that
+the constellation of data centers, cables, and internet
+exchanges that comprise internet infrastructure could be
+conﬁgured differently across global geographies in order
+to better mitigate the sector’s climate impacts.
+We seek to intervene in several key debates. To digital
+media scholars engaged in the ﬁeld’s infrastructural turn
+—and the environmental politics it poses—we aim to com-
+plicate the epistemological foundations through which we
+approach our objects of study. As we demonstrate, environ-
+mental politics here are very much plural, containing unre-
+solved contradictions and leading toward incompatible
+social and technical ends. For those engaged more directly
+in ICT climate policy, we offer an assessment of the key
+methodological and sociological factors at the root of this
+accounting impasse, as well as a way to negotiate new
+paths forward. To both audiences we offer an alternative
+to rigid commitments to global degrowth or decoupling,
+2
+Big Data & Society
+
+=== PDF PAGE 3 ===
+suggesting that generative and pragmatic environmental possi-
+bilities are legible through a spatially differentiated and tech-
+nically disaggregated approach to network infrastructures.
+Our article starts with a survey and analysis of ICT
+carbon footprint studies, focusing speciﬁcally on common
+limitations and departures in research designs as well as
+the wider political debates into which they lead. These
+include industry control over private data, trade-offs
+between top-down and bottom-up models of global net-
+works, difﬁculty in assessing system boundaries, hidden
+geographic differences, obsfucatory metrics, and wider
+ideological debates about energy efﬁciency on a warming
+planet. Departing from the norms of such studies, we then
+discuss the prospects and challenges of relational footprint-
+ing, especially in the context of vast regional asymmetries
+of power and technical capacity. We argue that embracing
+partial and spatial data could ground more effective and
+coalitional approaches to the problem.
+Current urgencies and difﬁculties in
+carbon footprinting the internet
+Global networks have grown prodigiously in reach, size,
+and activity. The amount of Internet trafﬁc tripled
+between 2015 and 2017, and is expected to double again
+by 2022 (IEA Digitalization and Energy Working Group,
+2017). In the midst of this acceleration, the Internet
+entered its ‘Zettabyte Era,’ as the amount of information
+passing through global networks each year reached 1021
+bytes. The scale of this system is fast outpacing easy com-
+prehension. By these estimates, it would take more than
+5000 years of continuous viewing to watch the amount of
+video trafﬁc presently passing through the Internet in one
+month alone (Cisco, 2016).
+This rapid growth in data exchange is supported by a
+commensurate growth in network infrastructure, with a par-
+ticular boom in data centers. In the last decade, the globally
+installed base of servers within data centers increased by
+30%, while trafﬁc to and from data centers went up by a
+factor of 11 (Masanet et al., 2020: 985). Throughout this
+period data center infrastructures have seen particularly
+massive growth and consolidation within factory-sized
+hyperscale installations, which now make up more than
+half of the industry (IEA, 2020).
+Capturing an accurate snapshot of a rapidly evolving
+global sector is a difﬁcult task; a great deal of “data friction”
+characterizes such efforts. This term, developed within Paul
+Edwards’ (2010) expansive study of climate modeling
+efforts, describes “the great difﬁculty, cost, and slow
+speed of gathering large numbers of records in one place
+in a form suitable for massive calculation” (80). Data fric-
+tions, nevertheless, can be surmounted. Within climate
+science and politics the problem has been ameliorated
+through a combination of improved interdisciplinary
+coordination, sensing, and computational power, won via
+decades of considerable diplomatic, activist, and public
+funding efforts (Edwards 2010: 436). The end result is
+not a frictionless data landscape, but rather one where fric-
+tions do not in themselves fundamentally compromise
+actors’ abilities to produce a general consensus. This is a
+social, as well as infrastructural, achievement.
+This has not been the case for the ICT climate assess-
+ments. There are ongoing difﬁculties in acquiring, analyz-
+ing, and sharing high-quality data about the sector and
+remarkably enduring dissensus about research methods
+and implications. According to different voices in this
+debate, the carbon and energy costs of the Internet are
+growing (Andrae, 2020; Belkhir and Elmeligi, 2018;
+Ferreboeuf,
+2019;
+Makonin
+et
+al.,
+2022),
+shrinking
+(Accenture Strategy, 2015; Aslan et al., 2018; Lange
+et al., 2020), holding ﬂat (Masanet et al., 2020; Shehabi
+et al., 2018), or even moving in all directions at once,
+depending on how you count (Bieser and Hilty, 2018;
+Coroama et al., 2014; Court and Sorrell, 2020; Lorincz
+et al., 2019; Malmodin et al., 2014; Sorrell et al., 2020).
+Even within peer-reviewed literature estimates regarding
+the carbon intensity1 of network transmission vary by up
+to ﬁve orders of magnitude (Aslan et al., 2018). These dif-
+ferences matter; they make consensus on empirical ques-
+tions impossible and polarize wider public debates.
+Footprinting methodologies are thus a primary and
+underdetermined way in which competing environmental-
+isms are brought to ICT. Environmental politics, in other
+words, are often also data politics. Data frictions and contro-
+versies abound across 6 key factors: access to industry data,
+bottom-up vs. top-down assessments, system boundaries,
+geographic averaging, functional units, and energy efﬁcien-
+cies. We discuss each factor below, before turning to a wider
+analysis of the debate and new avenues for its future.
+Access to industry data
+As with many debates about business impacts, there are
+acute concerns over industry capture, especially when
+industry funds much of the research. Yet, as the ICT foot-
+printing debates reveal, delineating structural bias is not a
+simple matter. This is evident in two critical and early
+sources of carbon footprinting research: the team of
+Anders Andrae and Thomas Elder on the one hand, and
+Jens Malmodin and Dag Lundén on the other.
+Andrae and Elder promote a degrowth approach. In 2015
+they published a highly-circulated study that assessed
+global ICT electrical usage in the past (2010) and future
+(2030). Modeling a range of future possibilities with best,
+expected, and worst case scenarios, the researchers con-
+cluded that communication technologies were currently
+using 1%–14% of global energy resources, and were on
+track to grow up to an astounding 51% by 2030, corre-
+sponding to 23% of global greenhouse gas emissions
+Pasek et al.
+3
+
+=== PDF PAGE 4 ===
+(Andrae and Edler, 2015). In this worst-case scenario, ICT
+energy draw would outpace global renewable energy pro-
+duction, essentially negating decades of energy transition
+(Andrae and Edler, 2015). This is a portrait of an industry
+running out of control. News reports (Vidal, 2017) and
+environmental groups (Ferreboeuf, 2019) quickly popular-
+ized the most extreme predictions.
+Three years later, Malmodin and Lundén offered two
+studies with a sharply contrasting perspective, arguing
+that the energy intensity of ICT was neither growing expo-
+nentially, nor even necessarily growing much at all. In these
+ﬁndings, not only had the carbon footprint of the sector
+largely ﬂattened, but its share of global energy consumption
+(3.6%) and greenhouse gas emissions (1.4%) was much
+smaller
+than
+previously
+estimated
+(Malmodin
+and
+Lundén, 2018b: 28). Contrary to Andrae and Elder’s
+fears, they argued that economies of scale and ever-growing
+rates of energy efﬁciency warded against environmental
+overreach (Malmodin and Lundén, 2018a). The industry,
+in other words, was in fact experiencing a kind of green
+growth, with economic activity and consumer services out-
+pacing the material impacts of the sector. As they conclude,
+“it seems that the age of dematerialization has ﬁnally
+arrived” (Malmodin and Lundén, 2018b: 29).
+How to account for this sharp difference in ﬁndings?
+One may be tempted to chalk up this departure to industry
+funding and inﬂuence. Malmodin, after all, is a Senior
+Specialist at Ericsson, a major multinational telecommu-
+nications company, while Lundén is the Environmental
+Manager at Telia, a Swedish mobile network operator.
+These institutional commitments present something of
+an obvious conﬂict of interest, especially given the circu-
+lation of their research within industry PR efforts.
+Ericsson, for example, drew extensively on the pair’s
+2018 Sustainability publication in their 2020 effort to
+rebut public concerns about the carbon footprint of the
+sector (many of which were sparked by Andrae and
+Elder’s work), stressing that ICT’s energy consumption
+and carbon emissions were relatively modest, largely
+under control, and produced net beneﬁts for the energy
+transition to come (Ericsson, 2020).
+However, a straightforward argument about industry
+capture would miss many of the nuances of the strategic
+trade-offs required in the pursuit of adequate data.
+Malmodin and Lundén’s studies are able to draw on
+much more grounded data (anonymized energy consump-
+tion ﬁgures from an operator questionnaire) precisely
+because of their proximity to sectoral operations; this
+data would otherwise not exist in a comparative form.
+Industry relationships are in this sense generative, rather
+than limiting. Andrae and Elder, conversely, sacriﬁced
+empirical granularity because of their data’s projective
+nature—data that were drawn from publicly available
+trafﬁc and sales predictions rather than actually existing
+build-out. Additionally, Andrae and Elder are both employed
+by Huawei Technologies Sweden, complicating any simple
+line that can be drawn between employer interest and
+research outputs.
+This demonstrates how, in ICT footprinting, industry
+entanglements are to some degree both unavoidable and
+non-determinative. Absent a mandate for public reporting,
+varying degrees of collaboration with industry very likely
+continue to be necessary to this line of research for the fore-
+seeable future. As a result, it is not possible to assess the
+trustworthiness of researchers based on their proximity to
+industry; a politics of purity (Shotwell, 2016) is not straight-
+forwardly useful in such conditions, complicating how one
+can make sense of contradictory ﬁndings.
+Bottom-Up vs. Top-Down Assessments
+A further impasse centers on methods for collecting and
+operationalizing data: a primary distinction is drawn
+between bottom-up and top-down approaches. Bottom-up
+studies, held in higher regard (Koomey and Masanet,
+2021; Lei et al., 2021), consist of an inventory of data col-
+lected directly from producers or statistical repositories,
+which can then be simply added and evaluated. This is the-
+oretically the most precise way to conduct a footprinting
+study, as data are grounded in direct and comprehensive
+measurements. Where gaps emerge—such as, for instance,
+unreported energy use or the number of terminals within the
+scope of a given provider—then a reasonable guess or
+weighted average can be deduced from data reported else-
+where, such as a direct competitor or a comparable actor
+in another country.
+The goal of the bottom-up analysis is simply to ﬁnd or
+create adequate data to compose the whole, yet its com-
+pletionist ambitions can be a source of weakness. Especially
+when assessing complex global industries, truly com-
+prehensive datasets often do not exist and cannot be
+straightforwardly reconstructed. Such efforts look more
+like patchwork mending than clean reporting: several
+sources are sewn together, and many more are typically
+developed through extrapolation. Data variance can con-
+sequently be magniﬁed across further extrapolations,
+resulting in a propagating margin of error. As one pair
+of researchers summarize, “data… especially for less-
+frequently researched components and processes, are par-
+ticularly vulnerable to undetected errors, and current
+reported results are of an unknown quality” (Teehan and
+Kandlikar, 2012: S191).
+The alternative is to conduct a top-down study: essen-
+tially a mathematical model that attempts to demonstrate
+relationships between variables in a system, such as equip-
+ment, data, energy, and greenhouse gas emissions. This
+approach requires only a single known measurement (e.g.,
+the annual sales of equipment, or the amount of total
+trafﬁc recorded within a network at a given time) to start.
+Reasonable numbers can be intuited or averaged for the
+4
+Big Data & Society
+
+=== PDF PAGE 5 ===
+remaining variables (e.g., how much electricity the equip-
+ment requires), resulting in a ﬂexible model of system out-
+comes. Consequently, top-down studies have the appeal of
+being better adapted to estimate future trajectories and
+outcomes.
+Yet, this by no means resolves problems of uncertainty
+within such models. Data can be incorrectly measured or
+relations between variables might be poorly expressed in
+a given equation. It is also the case that verifying
+top-down studies is difﬁcult: outside of critiquing methodo-
+logical minutia, or simply waiting for time to pass in order
+to see if future trends bear fruit (at which point the study
+will be of little utility), it is hard to know how much cer-
+tainty to give to a given model. Statistical analyses of
+error margins are not commonly used,2 resulting in the pro-
+liferation of disparate results from disparate methods.
+To add further to these tensions, a pure distinction
+between these two research designs is often impossible to
+make; because of the fraught and fragmented nature of
+network data, hybrid studies that combine aspects of
+top-down and bottom-up assessments are very much the
+norm. Reconciling ﬁndings from both top-down and
+bottom-up approaches could strike a constructive balance,
+though in practice one method is most often used to
+produce data for a given variable that eludes the other.
+The result is thus often more a give-and-take blend than a
+checks-and-balances
+approach.
+For
+instance,
+Masanet
+et al. 2020’s study, which endeavors to correct for a
+deﬁcit
+of
+bottom-up
+studies,
+nevertheless
+draws
+on
+Synergy Research Group’s Hyperscale Market Tracker
+and Cisco Global Cloud Index—data that is itself the mod-
+eling product of mixed top-down and bottom-up analysis
+(Dinsdale, 2021).
+As a consequence, new studies with differing results fail
+to win consensus because the validity of the research design
+seems to be forever in question. This schism is in part a
+result of asymmetrical access to industry data, but also
+represents clear disciplinary afﬁliations. Norms and prac-
+tices from industrial ecology and macroeconomics validate
+top-down approaches; those from the network research and
+corporate accounting ﬁelds tend toward bottom-up studies
+(Schien
+and
+Preist,
+2014).
+Paradigmatic
+differences
+(Kuhn, 1970) thus appear to be signiﬁcant barriers to
+wider methodological resolution.
+System boundaries
+A further and especially important problem in constructing
+the environmental footprint of the Internet is that there is no
+commonly held and wholly defensible deﬁnition for where
+it can be said to begin and end. The Internet is a diffuse
+sociotechnical assemblage—as Jennifer Gabrys argues,
+less a determinable number of objects and more a set of
+intersecting relationships (Gabrys, 2014: 9). Yet attempts
+to conduct a rigorous accounting of the sector’s impact
+nevertheless require that boundaries be drawn (Barad,
+2007: 140). Where to do so is a question the literature has
+taken up in many different ways, guided by both practical
+limitations in the data and disparate personal goals.
+Most legibly, researchers must deﬁne the scope—or
+system boundaries—of the infrastructures and devices
+under assessment. This is not a simple matter. In terms of
+core internet infrastructures, there are not just data
+centers, but internet exchange points, terrestrial ﬁber-optic
+lines and subsea cables to consider. But we need not neces-
+sarily stop there. Should consumer devices count within
+industry footprints? How can double-counting be avoided
+as data moves across multiple infrastructures? Should
+more socially marginal (but ever-more impactful) specia-
+lized applications like Bitcoin be included? Moreover, are
+the carbon emissions associated with the production, main-
+tenance, and disposal of a given device really necessary to
+assess overall patterns, or is a snapshot of the current elec-
+trical draw sufﬁcient? One comprehensive literature review
+published on the ﬁeld notes that the question of system
+boundaries is not only highly unstandardized, it also has
+the
+greatest
+effect
+on
+the
+resulting
+estimates.
+Recalculating past studies to a common system boundary
+reduces estimates by up to two orders of magnitude
+(Coroama and Hilty, 2014: 67).
+However, the pursuit of a common boundary may only
+complicate, rather than resolve, attempts to access suitable
+data. National-scale analyses may provide the most
+legible system boundary, given easy access to certain
+national inventories of equipment as well as the tendencies
+for network infrastructure to look more alike within the
+borders of a nation. Yet, this boundary omits the inter-
+national nature of digital networks, including infrastruc-
+tures that carry data across continents as well as the
+potential ‘offshoring’ of digital infrastructure to distant
+locales (Pasek, 2023: 31).
+Questions of system boundaries also inevitably bleed
+into questions of responsibility and attribution. This sur-
+faces most visibly in the relative weight put on individual
+consumers. For example, some studies estimate that 47%
+(Accenture
+Strategy,
+2015)
+or
+far
+more
+than
+half
+(Malmodin et al., 2014) of all ICT emissions can be attrib-
+uted to end-users. This has informed some industry efforts
+to redirect public concern about digital systems into indi-
+vidual behavior modiﬁcations (Ericsson, 2020), echoing
+previous strategies of de-escalation through green (neo)lib-
+eralism (Steinberg, 2010). Other efforts, notably those
+developed by civil society actors, suggest that consumer
+behavior only constitutes a mere 20% of the problem
+(Ferreboeuf, 2019: 20), furthering confusion.
+Method, as before, explains but does not resolve this
+divergence. Figures vary widely based on the incorporation
+or exclusion of a full life-cycle analysis of equipment;
+network operators and their equipment typically carry a
+larger share when evaluating use cases, while consumers,
+Pasek et al.
+5
+
+=== PDF PAGE 6 ===
+in the aggregate, outpace network equipment when pro-
+duction is included in calculations, though this is chan-
+ging (Andrae and Vaija, 2017). Conversely, consumer
+terminals take up a dwindling share of the sector in
+studies that predict the prodigious rise of data center
+energy impacts (Andrae and Edler, 2015; Belkhir and
+Elmeligi, 2018). Cloud computing, deﬁnitionally, further
+complicates this picture as it mixes personal data and corpor-
+ate equipment. The situation is unlikely to clarify itself in the
+future; boundaries will be enduringly contentious in research
+design.
+Geographic averaging
+A fourth and highly inﬂuential problem lies in the parallel
+issues raised by the use of broad global averages, lacking
+in regional granularity, and in the inappropriate extension
+of regional data to represent all parts of a global model.
+Both these tendencies limit the extent to which ecological
+and energy differences between geographies can be
+assessed. After all, building a data center in Brazil, where
+water tables are high and much of the electrical draw of
+the facility will likely come from legacy hydropower, is
+clearly a different proposition than building one in Qatar,
+a desert nation whose electrical grid runs almost entirely
+on fossil fuels. Yet, the vast majority of ICT footprinting
+studies do not distinguish between the two.
+In almost all sectoral studies, global averages are used at
+key points in the study design, most commonly when energy
+use ﬁgures are converted into equivalent carbon emissions.
+This is often the last step of the research process: after an
+extensive effort to determine the total energy consumption
+associated with ICT, researchers will simply convert
+between energy units and the global average carbon intensity
+of electricity—for instance, 0.623 megatons of carbon
+dioxide equivalents per TWh (Andrae and Edler, 2015).
+This choice dramatically simpliﬁes the conclusion of a
+very complicated accounting effort. Differentiating inter-
+national ﬁgures on the basis of distinct national (or even
+regional) average carbon intensity would create consider-
+able difﬁculty, both in the acquisition of geographically
+granular data on energy draw and in the ﬁnal calculation
+of ﬁgures. While the respective carbon intensities of
+national and regional grids are well known, nationally-
+speciﬁc ICT energy demand is often not public knowledge
+(nor necessarily known by any single actor within the
+industry). This challenge is in part speciﬁc to ICT and
+the global nature of the Internet: because of the proprietary
+and sensitive nature of networked data exchange, the rela-
+tive global ﬂows of trafﬁc across the state, private, and
+corporate channels are difﬁcult to quantify, let alone
+model. Yet this problem is also symptomatic of a
+broader trend in footprinting studies overall. Regional
+and temporal disparities are routinely ignored in the
+pursuit of more readily accessible accounting standards
+(Blakey, 2021; Lippert, 2015). The norms of the trade
+readily endorse such shortcuts.
+Despite the practical advantages of using simple average
+ﬁgures, this tendency diminishes certainty and accord
+within the ICT footprinting subﬁeld. For one, the speciﬁc
+global average carbon intensity of electricity is not stan-
+dardized across the literature and has shifted signiﬁcantly
+over the past decade as the grid has decarbonized (Cox
+et al., 2018). As such, differences in the given conversion
+rates or projected rates of future decarbonization can
+account for some of the variability between studies.
+Even more importantly, the use of broad average ﬁgures
+ignores regional differences, which is concerning given
+the disparities in renewable energy production and ICT
+build-out across different national contexts (Greenpeace
+East Asia, 2019).
+In other instances, partial data are used as if they were
+global averages. Most such cases stem from the patchwork
+nature of data inventory construction, which frequently
+draws on industry connections within researchers’ profes-
+sional networks. As these researchers are almost entirely
+from the Global North, this can risk universalizing data
+from non-universal corporate practices. For instance, envir-
+onmental performance data from Google might stand in for
+all data center infrastructures outside of North America and
+Europe (Masanet et al., 2020), or employee air travel data
+from Google and Facebook might be used to benchmark
+trends across the ICT sector as a whole (Malmodin and
+Lundén, 2018b). In other instances, national averages,
+instead of regional grid data, are used to assess the carbon
+intensity of network operations (Carbon Trust, 2021;
+Masanet et al., 2020). This is especially concerning in the
+case of the USA, where regional disparities in clean
+energy standards between states are a signiﬁcant factor
+shaping the carbon footprint of major network operations
+(Cook and Jardim, 2019; Pasek, 2019). Overall this trend
+disguises sharp differences in the climate impacts of local
+grids and energy regulators—differences that could signiﬁ-
+cantly affect the outcome of such studies and the policy
+measures they might inspire.
+Finally, though beyond the scope of this study, we
+note that the possibility of embedding environmental
+inequities within the results of carbon-centric research.
+A “carbon reductionism” (Moolna, 2012) that values
+only CO2e as a metric of harm risks ignoring regional dis-
+parities in digital access and climate (Starosielski, 2021),
+as well as disruption to culturally or ecologically signiﬁ-
+cant lands. More locally embedded social research could
+ameliorate
+this
+problem.
+Additionally,
+observations
+about regional electrical grids could also be extended to
+differences in local watersheds and land scarcity, as
+data centers have signiﬁcant land and water footprints
+(Ristic et al., 2015). Obringer et al. (2021) are an early
+team making such attempts, though not without criticism
+(Koomey and Masanet, 2021).
+6
+Big Data & Society
+
+=== PDF PAGE 7 ===
+Functional units
+Further differences in measurement and conclusions arise
+from the speciﬁc metrics used in these studies’ key ﬁndings.
+In contrast to other debates, there is at least some degree of
+standardization in the literature on this question. Most
+papers assess the energy impacts of digital networks
+through the relation of kilowatt hours of electricity (i.e., the
+number of kilowatts a system draws within an hour’s time)
+and gigabytes of data passing through the network. This is
+routinely expressed as a functional unit: the KWh/GB.3
+This unit has the advantage of being a relatively straight-
+forward calculation from the kinds of energy data collection
+that characterizes both top-down and bottom-up methods.
+The sum quantity of electricity required to power a
+system can be simply divided by the sum quantity of data
+circulating within it, resulting in an assessment of energy
+efﬁciency. This method can then be applied comparatively
+to assess the relative intensity of different infrastructural
+components within a network (Coroama et al., 2013) or
+changes over time (Andrae and Edler, 2015; Malmodin
+and Lundén, 2018a).
+Yet KWh/GB ignores a central feature of network opera-
+tions: The relation between energy draw and data exchange
+is not linear (Koomey and Masanet, 2021). This is because
+network operations have largely ﬁxed rates of energy draw,
+regardless of how much data is moving through network
+exchanges at any given moment. Unlike data centers,
+which are increasingly adapting to adjust the amount of
+infrastructure that is powered during peak vs. off-peak
+hours, network equipment is almost always on, requiring
+the same amount of energy to run.
+What’s more, network infrastructures are routinely
+installed with excess capacity. Because the regulatory and
+construction requirements of laying new ﬁber or transcei-
+vers are considerable, the industry overbuilds at the begin-
+ning of a system’s lifespan instead of regularly unearthing
+and upgrading it. A ﬁber optic line will therefore see
+improvements in energy efﬁciency over the course of its
+expected lifetime simply by virtue of the increased
+amount of data moving through the network. In this way,
+it appears to grow more sustainable year after year.
+It’s also the case that the KWh/GB effectively disadvan-
+tages the apparent performance of industry actors in certain
+parts of the world. Data centers in Singapore, for example,
+have a much higher energy draw due to the greater need for
+air-conditioning than data centers in Finland, and will thus
+appear to be inherently less environmentally friendly
+(Starosielski, 2021). This outcome is also evident in assess-
+ments of small regional contexts that lack the scalar cap-
+acity to achieve the energy efﬁciencies of hyperscale
+datacenters or network infrastructure running near capacity.
+Network providers in small island nations, for example, fre-
+quently have particularly acute gaps between maximum and
+actual use because of the scalar economies of the sector, and
+the ways in which islands frequently act as hops within
+systems that bridge much larger markets. As a result, this
+functional unit lends itself toward efﬁciency-based policy
+targets that may work to reinforce, rather than challenge,
+extant global inequalities in the distribution of digital
+resources. To the extent that this metric dominates research
+designs within the literature, the literature is poorly
+equipped to assess the nuances of network infrastructure
+lifecycles and regional digital divides.
+One alternative metric is the KWh/subscriber: a way of
+dividing the larger energy draw within a study’s system
+boundary by the number of subscriptions within the
+network (i.e., the number of unique Internet/mobile/tele-
+phone/cable connections). This metric has the potential to
+better capture global trends in the expansion of network
+access over time. As the number of people online increases,
+the energy demands of the Internet will also increase, so
+these relations are highly correlated—in many cases to a
+greater degree than KWh/GB (Malmodin and Lundén,
+2018b: 25).
+Accordingly, a subscription-based metric points to ques-
+tions of digital access and, consequently sociotechnical and
+socioecological problems of communication equity in the
+way it measures energy or carbon footprints. Yet it does
+not do so perfectly. The metric may also disguise asymmet-
+ries between users in the Global North and South, urban and
+rural
+contexts,
+and
+other
+enduring
+digital
+divides.
+Less-connected populations typically gain access to per-
+sonal
+network
+subscriptions
+through
+data-constrained
+mobile
+devices,
+while
+socioeconomically
+advantaged
+groups consume an increasingly sizeable share of data.
+Subscribers/KWh thus has the potential to disguise the out-
+sized draw of elite users through the expanding userbase
+overall. Disentangling different regional and classed pat-
+terns in subscriber data and energy use is possible, but
+like the question of regional carbon intensities of energy,
+would be a highly complicated endeavor.
+Energy efﬁciency
+A ﬁnal and signiﬁcant unresolved question in the literature
+concerns the future rate of energy efﬁciency gains within
+global networks, particularly at data centers. Like the rela-
+tive size of the sector’s footprints, there is no consensus
+on the rates of improved KWh/GB efﬁciencies in the
+future, nor the extent to which such efﬁciencies are an
+adequate way to frame and manage the climate impacts of
+the sector as a whole.
+One camp within the literature represents a techno-
+optimistic perspective, inﬂected by the exponential scaling
+of Moore’s Law.4 Jonathan Koomey, a long-contributing
+researcher in this ﬁeld, observed a decade ago that the efﬁ-
+ciency of peak-output performance computing doubled
+every 1.5 years (Koomey et al., 2011). Given the correlation
+between performance and electrical draw in data centers and
+Pasek et al.
+7
+
+=== PDF PAGE 8 ===
+consumer terminals, “Koomey’s Law” suggests that ICT’s
+total energy (and therefore carbon) footprint would
+improve as a natural extension of industry trends. Moore’s
+Law, in other words, was a law of green growth. Indeed,
+even absent a coordinated regulatory or industry framework,
+the energy intensity of data centers has shrunk by about
+20%/year since 2010, leading the International Energy
+Agency (IEA) to predict that the industry will both sig-
+niﬁcantly grow in size and shrink in energy demand
+within developing markets like India. These markets
+are, in the future, expected to follow the hyperscale
+trends set by the USA and thus are assumed to be
+already on track to reduce the KWh/GB of their opera-
+tions (IEA Digitalization and Energy Working Group,
+2017: 107). This is a portrait of infrastructural growth
+decoupled from environmental impacts—a rare occur-
+rence in contemporary economics.
+However, like Moore’s Law, the long-term viability of
+Koomey’s Law is highly questionable. Energy efﬁciency,
+like transistor size, is hostage to the physics of silicon semi-
+conductors: there is a limit to how small these basic units of
+computation can become before their functionality is com-
+promised. The improving energy efﬁciency of the sector,
+therefore, is to some degree meaningfully tied to its rate
+of chip densiﬁcation and therefore techno-optimistic predic-
+tions about the unknown. In the meantime, Koomey’s Law
+has already begun to show some cracks. Around 2000
+peak-output efﬁciency slowed, such that the metric now
+takes 2.7 years to double.
+Yet Koomey is not overly perturbed by this develop-
+ment. He has since revised his trend analysis to instead
+consider “typical-use efﬁciency,” which calculates energy
+performance throughout the course of a device’s use
+(inclusive of idle and underused periods). Under these
+altered conditions, the 1.5-year period still holds, driven
+by advances in data center and personal device energy-
+management trends (Koomey and Naffziger, 2015). In
+this way, design choices and algorithmic energy-saving
+routines have sustained rates of improved efﬁciencies
+even in the context of a wider sunsetting of Moore’s
+Law (Lorincz et al., 2019). This has led others to refer
+to future potential energy efﬁciencies as a “resource”
+that the sector can draw on to “absorb the next doubling”
+of data within digital networks “with a negligible increase
+in global data center energy use” (Masanet et al., 2020:
+985). Beyond this horizon, further efﬁciencies might
+also be found through a combination of regulatory incen-
+tives and reforms, including procurement standards,
+public R&D investment, and a wider state-sanctioned
+energy transition (Masanet et al., 2020: 985–986). This
+resource is to a large degree speculative, and thus promis-
+sory to its proponents.
+Other researchers forward a much more pessimistic por-
+trayal of energy efﬁciency’s role in the management of
+ICT’s climate impacts. Some simply believe that the
+growth rate of the sector will directly outpace energy
+savings in short order—that Koomey’s Law won’t be
+able to counterbalance a rapid spike in overall demand
+(Andrae and Edler, 2015; Ferreboeuf, 2019). Others
+come to a similar conclusion through a different path:
+attempts to integrate full life-cycle analysis into assess-
+ments of ICT’s overall impacts suggest that an innovation
+cycle characterized by the rapid replacement of older
+equipment with newer, slightly more efﬁcient devices dis-
+guises a much larger embodied carbon footprint in the
+servers headed to recyclers (or to landﬁll). Integrating
+these ﬁgures into system models has the potential to dramat-
+ically shift the balance of ﬁndings (Belkhir and Elmeligi,
+2018). Similarly, while frequently excluded from system
+boundaries, growing trends in resource-intensive operations
+such as AI development, blockchain, and IoT present add-
+itional and unpredictable sources of energy growth for the
+sector (Andrae, 2020).
+These cases also point to the possibility of efﬁciency
+rebound effects. The specter of Jevons Paradox guides
+these assessments, which attempt to construct system
+boundaries wide enough to monitor counterfactual or sup-
+plemental consumer behaviors in the face of more efﬁcient
+resources. This branch of the literature is much less empir-
+ically precise, though it does suggest that the increased
+aggregate use created by less expensive (and seemingly
+green) digital technologies is likely to cancel out, if not
+outpace, the efﬁciencies won through steady energy efﬁ-
+ciency improvements (Andrae, 2021; Coroama et al.,
+2014; Court and Sorrell, 2020; Freitag et al., 2021;
+Zeadally et al., 2012). A politics of degrowth follows.
+Toward relational footprinting
+As sociologists of quantiﬁcation explain, appeals to
+numeric authority and commensurate metrics often appear
+“at the borderlands between institutions” where uncertainty
+about values, methods, and overall political strategy fre-
+quently upend traditional assumptions and deliberative pro-
+cesses (Espeland and Stevens, 1998: 332). Cutting across
+national jurisdictions, public and private data, and vast
+global abstractions, the ICT sector is a borderland par
+excellence. As demonstrated above, data frictions, gaps,
+and generalizations make it incredibly difﬁcult to create
+a universal methodology for a global industry. We are left
+with incommensurate ﬁndings and political demands: A
+binary between techno-optimistic efﬁciencies or techno-
+pessimistic degrowth.
+This prompts us to ask: What if this debate will never be
+empirically resolved? What if the global footprint of the
+industry is something that we cannot ultimately know?
+The history of environmental struggle demonstrates the
+risks of relying on expert consensus to decide political
+claims (Murphy, 2006) or indeed the adequacy of any
+single assessment metric in making all claims legible
+8
+Big Data & Society
+
+=== PDF PAGE 9 ===
+(Blakey, 2021). How, then, might the environmental pol-
+itics of ICT be productively advanced without global
+certainty? What alternative strategies of enumeration
+can be pursued that are more partial—and thus perhaps
+also actionable?
+We ﬁnd one such alternative in an approach that we
+call relational footprinting: an empirical and strategic
+orientation toward demarcating particular relationships
+between elements—geographic, spatial, technical, and
+social—within a broad infrastructural network.5 This
+relies on the acquisition and comparison of data speciﬁc
+only to nodes of interest within a complex network of
+interconnected socio-technical components. Rather than
+seeking to evaluate sectoral performance as a whole,
+and thus overcome vast data frictions in assessments at
+a global scale, relational footprinting identiﬁes speciﬁc
+differences between discrete and measurable local ele-
+ments and suggests how these differences might be lever-
+aged for climate mitigation.6 Relational footprinting thus
+seeks to take the patchwork nature of ICT’s borderlands
+as an opportunity, rather than limitation, to the question
+of green ICT.
+One particularly evident factor to this end is the differ-
+ence in the carbon intensity of regional energy grids.
+Instead of calculating a global KWh/GB or subscriber, a
+relational approach would inventory the carbon footprints
+(as well as water and land footprints) of powering data
+centers in speciﬁc parts of the world. (So too might we con-
+sider comparative regulatory and market environments for
+directly
+provisioning
+such
+systems
+with
+renewable
+energy). Vast asymmetries will be readily evident: different
+locations are further along the course of decarbonizing their
+electrical grids, and different energy and cooling needs
+obtain in different regional climates. These differences
+could be generative. To return to a prior example, locating
+a data center in Brazil will likely be better than in Qatar.
+What’s more, evaluating this question only requires discrete
+local datapoints (energy load and regional electrical carbon
+intensity), which can be determined through common and
+uncontroversial datasets. Data frictions are thus signiﬁ-
+cantly easier to overcome.
+Relational footprinting can also be applied to relative
+energy use across different parts of the Internet’s technical
+infrastructure. Our approach to this question is grounded
+in our wider research team’s efforts to conduct a carbon
+footprint analysis of the subsea cables that are a small
+but essential part of the global Internet. These cables
+carry more than 95% of transoceanic data trafﬁc, making
+the world wide web true to its name (Starosielski, 2015).
+Nevertheless, cables’ energy and climate impacts are rela-
+tively insigniﬁcant: by the few estimates available, they
+compose only a fraction of a percent of the sector as a
+whole (Coroama et al., 2013; Malmodin et al., 2014). As
+a result, most studies omit cables altogether, viewing
+them as a negligible data point—something of a rounding
+error. In universalizing footprints, subsea cables are not
+signiﬁcant enough to merit serious inquiry.
+By contrast, in relational footprinting of ICT, subsea
+cables play an important role precisely because of their
+negligible impact. The promise of subsea cables is that
+the climate costs of moving data are slight. Resultantly,
+mitigation can be newly posed as a spatial problem: if
+the carbon intensity of data derives predominantly from
+its location, rather than its distance, then the ‘where’ of
+ICT becomes a modulating factor to its size. From this per-
+spective, networks might be re-conﬁgured to leverage more
+intense development in renewably-powered locations and
+degrowth in fossil-fuel-based locations (say, to connect
+more data centers in Brazil and less in Qatar). Emissions
+can thus be lowered, with certainty, and without ﬁrst
+winning global support for a dramatic endorsement or cur-
+tailment of industry business models or the value of par-
+ticular forms of digital content. Network shapes, rather
+than scales, offer new prospects for assessing the present
+and future Internet.7
+What’s more, the political gains of such a strategy might
+go beyond the carbon reductionism of a global footprint
+held in check, and touch more expressly and productively
+on a range of regional social concerns. The comparisons
+that
+relational
+footprinting
+highlights
+will
+invariably
+exceed carbon accounting metrics, and can be used to
+open up wider discussions of digital and economic
+divides between nations. To take one example, subsea
+cables require long-term coastal investments where inter-
+national data is territorialized (typically 25-years). Unlike
+the ﬂexible, often impermanent deployment of data
+centers (Pasek, 2019; Velkova, 2019), placing cable
+landing stations is a highly consequential, durational invest-
+ment. They are places where multinational corporations
+must meet local regulatory requirements, as well as places
+where geographical and ﬁnancial affordances can be
+mapped and routed in the development of new infrastruc-
+tures (Starosielski, 2015). In this way, unexpected loca-
+tions—small island nation states, rural counties, and
+megacity ports alike—can form the backbone of inter-
+national industries and hold critical importance in the
+routing and management of data.
+Relational footprinting thus helps to shift perspectives to
+local scales and challenges. A geographic turn in network
+analysis shows how cables’ coastal footprints (and potential
+pathways for climate change mitigation) are already
+entangled with Native Hawai’ians struggling for energy
+and national sovereignty on the coasts of Oahu; Bermuda
+or Puerto Rico as post-colonial vestiges of transatlantic
+and trans-American circulations; rural Irelanders’ experi-
+ences of energy price hikes while new data centers are
+vying to be built on their landscapes; and the 2Africa
+cable plan to build a ring around the “untapped” digital
+markets of Africa. It also highlights the disproportionate
+vulnerability to sea-level rise and extreme weather events
+Pasek et al.
+9
+
+=== PDF PAGE 10 ===
+faced by communities in such coastal and island locales.
+Wherever cables come ashore, they enter into eco-political
+conjunctures.
+ICT can be a force or a resource in determining such
+questions in any number of ways. While, within universal
+accounting models, these sites remain on the margins, a
+few small nodes among many larger ones in a global
+system, from a relational perspective they are key points
+of inﬂuence and potential investment. By heightening
+the importance of space in network development, local
+concerns take on global import. Actors and movements
+that mobilize the strategic value of local nodes within
+greener network formations will be better able to
+advance
+both
+equitable
+development
+and
+coastal
+resiliency.8
+A relational approach, however, is not without com-
+plications. It does not offer a linear path for the aggregate
+monitoring and management of the sector, as might be
+contemplated by United Nations initiatives or the
+International Telecommunication Union. In prioritizing
+renewable energy, it risks marginalizing countries with
+dirty grids for reasons of colonial underinvestment, as
+well as ignoring the grid and land use conﬂicts that
+often occur around renewables in areas of rapid regional
+expansion, where ICT plays an ever-greater guiding role
+(Bresnihan and Brodie, 2020; Libertson et al., 2021).
+There are also further issues of privacy and control:
+While it may make more sense from an environmental
+perspective to route one’s data internationally through
+Brazil, this comes with a cost to data sovereignty and
+latency. Accordingly, we urge scholars and stakeholders
+to pursue relational footprinting’s emphasis on local con-
+ditions expansively, looking for coalitional concerns that
+can shape the climate trajectories of the ICT sector
+through questions of equity, access, and regional devel-
+opment and determination, rather than focusing on the
+carbon alone (Baker, 2021).
+This is to say that relational footprinting does not so
+much avoid the political conﬂicts raised by degrowth vs.
+decoupling debates, but situates them in more contingent
+and productively delimited scales. ICT growth may be a
+means for some communities to win more economic and
+infrastructural investments and accelerate the pace of
+local energy transitions. Elsewhere, it will doubtlessly
+ﬁnd opposition, prompting concessions from big tech in
+some cases, and in others, retreat. Through its emphasis
+on partial perspectives, relational footprinting situates
+climate politics in place, where solutions and contestations
+need not be managed from above, but can instead be nego-
+tiated on the ground, opening up many thousands of terrains
+in which climate coalitions might be forged, and in which
+direct steps can be taken. It does so by insisting on the
+value of local, relational, and commonly known data, as
+well as the importance of using data to open, rather than
+determine, political debate.
+Conclusion
+Digital media and critical data studies are currently well into
+an infrastructural turn—one in which environmental polit-
+ics are ever-more urgent sites of analysis. Our paper
+shows that these environmental politics are multiple, and
+deeply embedded in unsettled questions of measurement
+and scale.
+Throughout this study, we are reminded of Ted Porter’s
+famous observation that the credibility of numbers is a pro-
+foundly social problem, created and sustained by groups
+that often lack the public legitimacy and internal unity
+necessary to democratically resolve conﬂicts within and
+between institutions (Porter, 2020: 220). The politics of
+quantiﬁcation, as media and STS scholars demonstrate,
+present
+opportunities
+to
+open
+or
+foreclose
+potential
+futures (Shapiro et al., 2017). It should therefore come as
+no surprise that assessments of the climate impacts of ICT
+are so intertwined with disparate visions for the sector
+and its technologies—the future of which has yet to be
+decided.
+Yet it would be crude to suggest that data is wholly
+socially malleable, and that all actors in this wider empirical
+and political debate make equal and easy use of numbers to
+their own ends. The task of acquiring and assessing ﬁgures
+about globally dispersed digital networks is hindered by
+ongoing data frictions, both in the compilation of data
+inventories and rapid shifts in the dynamics they seek to
+represent. Scholars overlook these complexities when
+they uncritically draw on the charismatic numbers of a
+single study. The wider degrowth vs. decoupling debate,
+and the methodological terms on which it is failing to pro-
+gress, are also important sites of social analysis.
+While the question of the carbon footprint of the global
+ICT sector is ongoing, and without dismissing the value of
+continuing to grapple toward more precise empirical
+answers or the social goods offered by contested visions
+of economic growth, our contribution has been to both
+moderate hopes for quick resolution and to provide an alter-
+native approach to environmental action predicated on the
+partial data known to us today. By examining regional
+and relational differences, industry and activists alike can
+develop strategies toward networks that are differently con-
+nected across spatial and energy divides, with direct and
+meaningful mitigation beneﬁts. Relational footprinting is
+thus suited for a different kind of politics: one that is coali-
+tional, emplaced, and that sticks with rather than reduces the
+diverse and rapidly shifting relationships between the social
+demand, resource use, and operational acuity of global
+networks.
+Highlights
+• The global carbon footprint of the ICT sector is a topic of
+enduring debate.
+10
+Big Data & Society
+
+=== PDF PAGE 11 ===
+• This debate is unlikely to be resolved soon due to
+ongoing data frictions and incommensurate methodolo-
+gies at the global scale.
+• Instead of a complete accounting of ICT’s climate
+impacts, relational footprinting offers new avenues for
+action.
+• Relational footprinting aims to identify differences
+between system elements that can be leveraged with
+only partial knowledge.
+• Subsea telecommunication cables, in particular, could be
+leveraged to reduce the climate impacts and regional
+inequities of global ICT.
+Acknowledgments:
+The authors would like to thank Anjali Sugadev and Meg
+Congram for additional research support and conversation.
+Declaration of conﬂicting interests
+The authors declared no potential conﬂicts of interest with respect
+to the research, authorship, and/or publication of this article.
+Funding
+The authors disclosed receipt of the following ﬁnancial support for
+the research, authorship, and/or publication of this article: This
+work was supported by the Canada Research Chairs Program
+and Internet Society Foundation (grant number 950-233016, n/a)
+ORCID iDs
+Anne Pasek
+https://orcid.org/0000-0001-8770-418X
+Hunter Vaughan
+https://orcid.org/0000-0002-8166-1446
+Nicole Starosielski
+https://orcid.org/0000-0003-4793-3513
+Notes
+1. Carbon intensity refers to the amount of greenhouse gases asso-
+ciated with a measured activity. It is commonly expressed in
+kilograms of carbon dioxide equivalents.
+2. See Schien and Preist, 2014 for a rare exception.
+3. This can be scaled down to J/B or up to TWh/GB.
+4. Moore’s Law describes a joint economic and material trend in the
+semiconductor industry, and thus ICT as a whole. It holds that the
+number of transistors on a microchip will double every two years,
+while the cost of the components will be halved.
+5. A brief note here on fellow travelers in this semantic ﬁeld:
+there are now several parallel efforts to conceptualize more
+relational approaches to accounting, accountability, and sus-
+tainability. In economics, relational accounting describes an
+approach to assessing the often moral, familial, and gendered
+character of ﬁnancial dynamics (Zelizer, 2012). A similar but
+distinct approach is evident within Indigenous and post-
+colonial
+theorizations
+of
+reciprocal
+responsibilities
+to
+human (and often non-human or ancestral) kin, moving at
+timescales and through social exchanges that are necessarily
+resistant to mainstream academic project management goals
+and, at times, the abstractions and equivalences germane to
+quantitative metrics (Moncrieffe, 2011; TallBear, 2019).
+Sustainability studies and its allied interlocutors in the
+ﬁelds of management and modeling have also grappled
+with the need to prioritize contextual relations and responsi-
+bilities (McElroy et al., 2008), and in one case have offered a
+preliminary vision of ‘relational footprinting’ as a potential
+means for quantifying the sustainability of an organization’s
+natural, social, and ﬁnancial ﬂows within wider interrelated
+systems (Hadders, 2015: 12). Our mobilization of relational
+footprinting is thus part of a wider shift in social critiques
+and remobilizations of insular, data-oriented metrics. While
+we mean something quite speciﬁc in our development of rela-
+tional footprinting within this paper (an emphasis on the gen-
+erative differences between discrete nodes within a wider
+system which need not be wholly modeled), we wish to high-
+light this shared movement against and within processes of
+quantiﬁcation. Across these differing approaches it is clear
+that relative difference is itself an insufﬁcient goal of
+inquiry, and that the turn to the relational tends to imply
+greater, if still underdetermined, moral entanglements and
+epistemological horizons which complicate the sufﬁciency
+of quantitative metrics alone. What matters is not necessarily
+what we measure, but how measurement opens or forecloses
+forms of responsibility and reciprocity within interrelated
+systems.
+6. Relational footprinting thus borrows from and modiﬁes the
+methods and metrics of previous sustainability assessment
+tools. Like ecological footprinting and the energy-water
+nexus, it situates resource use in the context of a relational
+system with competing pressures and potential trade-offs. It
+resists, however, the need to fully model these dynamics
+within a universal accounting of natural capital stocks.
+Instead, it deals in discrete units of measurement (such as
+carbon or water footprints), while also insisting that these
+data inventories ultimately be brought to comparative use.
+Like complexity science and its cybernetic antecedents, rela-
+tional footprinting can aid in the study of interacting systems
+with emergent behaviours, though its aims are much more
+modest: not to model the direction of the whole, but to illumin-
+ate discrete and quantiﬁable points of intervention. Our aim
+here is not to replace these tools (indeed they are highly valu-
+able) but to suggest that there are often epistemological trade-
+offs between depth and breadth in contexts like ICT, and so
+new political possibilities might be opened through a reconﬁg-
+uration of their aims.
+7. Early examples of this logic are evident in the development
+of energy-responsive load shifting protocols in both big tech
+(Google, 2020) and small (Brain et al., 2022). As these
+examples suggest, time is also a modulating factor, given
+the circadian and seasonal rhythms of renewable energy
+production.
+8. Moreover, a relational footprinting would also be poised to
+assess the relative differences between the sectors of core
+internet infrastructure—data centers, IXPs, and cables—
+and to move forward in ways appropriate to each’s
+unique technical and political landscape. For example,
+IXPs are relatively immobile nodes located where data
+trafﬁc cables are localized, and which often have regional
+signiﬁcance. For this reason, clustering together IXPs as
+one might cluster data centers may not make sense technic-
+ally or politically, even if it were to offer positive climate
+impacts.
+Pasek et al.
+11
+
+=== PDF PAGE 12 ===
+References
+Accenture Strategy (2015) #SMARTer2030: ICT Solutions for 21st
+Century Challenges. Brussels, Belgium: Global e-Sustainability
+Initiative. Available at: https://smarter2030.gesi.org/downloads/
+Full_report.pdf.
+Andrae A (2021) Internet’s handprint. Engineering and Applied
+Science Letters 4(1): 80–97.
+Andrae A and Vaija M (2017) The life cycle assessments of an
+optical network terminal and a tablet: Experiences of the
+product environmental footprint methodology. In: Daniels J
+(ed.) Advances in Environmental Research. Hauppauge, NY:
+Nova Science Publishers, 31–46.
+Andrae ASG (2020) New perspectives on internet electricity use in
+2030. Engineering and Applied Science Letter 3(2): 19–31.
+Andrae ASG and Edler T (2015) On global electricity usage of
+communication technology: Trends to 2030. Challenges 6(1):
+. 1. Multidisciplinary Digital Publishing Institute117–157.
+Aslan J, Mayers K, Koomey JG, et al. (2018) Electricity intensity
+of internet data transmission: Untangling the estimates. Journal
+of Industrial Ecology 22(4): 785–798
+Baker S (2021) Revolutionary Power: An Activist’s Guide to the
+Energy Transition. Washington: Island Press.
+Barad K (2007) Meeting the Universe Halfway: Quantum Physics
+and the Entanglement of Matter and Meaning. Durham: Duke
+University Press.
+Belkhir L and Elmeligi A (2018) Assessing ICT global emissions
+footprint: Trends to 2040 & recommendations. Journal of
+Cleaner Production 177: 448–463.
+Berlant L (2016) The commons: Infrastructures for troubling
+times. Environment and Planning D: Society and Space
+34(3): 393–419.
+Bieser JCT and Hilty LM (2018) Assessing indirect environ-
+mental effects of information and communication technology
+(ICT): A systematic literature review. Sustainability 10(8). 8.
+Multidisciplinary Digital Publishing Institute: 2662.
+Blakey J (2021) Accounting for elephants: The (post)politics of
+carbon omissions. Geoforum; Journal of Physical, Human,
+and Regional Geosciences 121: 1–11.
+Brain T, Nathanson A and Piantella B (2022) Solar protocol:
+Exploring energy-centered design. In: Eighth Workshop on
+Computing Within Limits 2022, 7. 21 June 2022. Available
+at: https://computingwithinlimits.org/2022/papers/limits22-ﬁnal-
+Brain.pdf.
+Bresnihan P and Brodie P (2020) New extractive frontiers in
+Ireland and the moebius strip of wind/data. In Environment
+and Planning E: Nature and Space. SAGE Publications Ltd
+STM: 2514848620970121.1645–1664.
+Carbon Trust (2021) Carbon Impact of Video Streaming. London:
+The Carbon Trust Available at: https://prod-drupal-ﬁles.
+storage.googleapis.com/documents/resource/public/Carbon-
+impact-of-video-streaming.pdf.
+Cisco (2016) The Zettabyte Era: Trends and Analysis. San Jose,
+CA: Cisco Systems, Inc.
+Cook G and Jardim E (2019) Clicking Clean Virginia: The Dirty
+Energy Powering Data Center Alley. Washington, D.C:
+Greenpeace.
+Available
+at.https://www.greenpeace.org/usa/
+reports/click-clean-virginia/ (accessed 2 March 2019).
+Coroama V, Moberg Å and Hilty L (2014) Dematerialization
+through electronic media? In: Advances in Intelligent Systems
+and Computing405–421.
+Coroama VC and Hilty LM (2014) Assessing internet energy
+intensity: A review of methods and results. Environmental
+Impact Assessment Review 45: 63–68.
+Coroama VC, Hilty LM, Heiri E, et al. (2013) The direct energy
+demand of internet data ﬂows. Journal of Industrial Ecology
+17(5): 680–688
+Court V and Sorrell S (2020) Digitalisation of goods: A systematic
+review of the determinants and magnitude of the impacts on
+energy consumption. Environmental Research Letters 15(4).
+IOP Publishing: 043001.
+Cox B, Mutel CL, Bauer C, et al. (2018) Uncertain environmental
+footprint of current and future battery electric vehicles.
+Environmental
+Science
+&
+Technology
+52(8)American
+Chemical Society: 4989–4995.
+Cunliff C (2020) Beyond the Energy Techlash: The Real Climate
+Impacts of Information Technology. 6 July. Information
+Technology and Innovation Foundation. Available at: https://
+itif.org/publications/2020/07/06/beyond-energy-techlash-real-
+climate-impacts-information-technology (accessed 28 April
+2021).
+Dinsdale J (2021) Request for methodological information.
+Edwards PN (2010) A Vast Machine: Computer Models, Climate
+Data, and the Politics of Global Warming. Cambridge, Mass.:
+MIT Press.
+Efoui-Hess M (2019) Climate Crisis: The Unsustainable Use of
+Online Video. July. Paris: The Shift project. Available at:
+https://theshiftproject.org/wp-content/uploads/2019/07/2019-
+02.pdf.
+Ericsson (2020) A Quick Guide to Your Digital Carbon Footprint:
+Deconstructing Information and Communication Technology’s
+Carbon Emissions. Stockholm, Sweden: Ericsson. Available at:
+https://www.ericsson.com/en/reports-and-papers/industrylab/
+reports/a-quick-guide-to-your-digital-carbon-footprint (accessed
+28 April 2021).
+Espeland WN and Stevens ML (1998) Commensuration as a social
+process. Annual Review of Sociology 24(1): 313–343.
+Ferreboeuf H (2019) Lean ICT: Towards Digital Sobriety.
+Paris, France: The Shift Project. Available at: https://
+theshiftproject.org/wp-content/uploads/2019/03/Lean-ICT-
+Report_The-Shift-Project_2019.pdf
+(accessed
+9
+June
+2021).
+Freitag C, Berners-Lee M, Widdicks K, et al. (2021) The climate
+impact of ICT: A review of estimates, trends and regulations.
+arXiv:2102.02622 [physics]. Available at: http://arxiv.org/
+abs/2102.02622 (accessed 29 April 2021).
+Gabrys J (2011) Digital Rubbish: A Natural History of Electronics.
+Ann Arbor: University of Michigan Press.
+Gabrys J (2014) Powering the digital: From energy ecologies to
+electronic environmentalism. In: Maxwell R, Raundalen J
+and Lager Vestberg N (eds) Media and the Ecological
+Crisis. New York: Taylor and Francis, 3–18.
+Google (2020) 24/7 by 2030: Realizing a Carbon-free Future.
+September. Mountain View, California: Google. Available at:
+https://www.gstatic.com/gumdrop/sustainability/247-carbon-
+free-energy.pdf (accessed 20 May 2021).
+Greenpeace East Asia (2019) Powering the Cloud: How China’s
+Internet Industry Can Shift to Renewable Energy. Beijing:
+Greenpeace. Available at: https://www.greenpeace.org/static/
+planet4-eastasia-stateless/2019/11/7bfe9069-7bfe9069-powering-
+the-cloud-_-english-brieﬁng.pdf.
+12
+Big Data & Society
+
+=== PDF PAGE 13 ===
+Hadders H (2015) Relational sustainability measuring and reporting
+organizational Sustainability performance with relational foot-
+printing. International Academic Symposium on Relational
+Thinking. St Catherine’s, Cambridge, UK. 16 September 2015.
+https://www.researchgate.net/publication/314096921.
+Haraway DJ (1991) Situated knowledges: The science question in
+feminism and the privilege of partial perspective. In: Simians,
+Cyborgs, and Women: The Reinvention of Nature. New York:
+Routledge, 183–201.
+IEA (2020) Data Centres and Data Transmission Networks. Paris:
+International Energy Agency. Available at: https://www.iea.
+org/reports/data-centres-and-data-transmission-networks
+(accessed 29 April 2021).
+IEA Digitalization and Energy Working Group (2017) Digitalization
+and Energy. Paris: International Energy Agency. Available at:
+https://www.iea.org/reports/digitalisation-and-energy (accessed
+29 April 2021).
+Koomey J, Berard S, Sanchez M, et al. (2011) Implications of his-
+torical trends in the electrical efﬁciency of computing. IEEE
+Annals of the History of Computing 33(3): 46–54.
+Koomey J and Masanet E (2021) Does not compute: Avoiding pit-
+falls assessing the internet’s energy and carbon impacts. Joule
+5(7). Elsevier: 1625–1628.
+Koomey JG and Naffziger S (2015) Moore’s law might be slowing
+down, but not energy efﬁciency. IEEE Spectrum. Available at:
+https://spectrum.ieee.org/computing/hardware/moores-law-
+might-be-slowing-down-but-not-energy-efﬁciency (accessed 4
+May 2021).
+Kuhn TS (1970) The Structure of Scientiﬁc Revolutions. Chicago:
+University of Chicago Press.
+Lange S, Pohl J and Santarius T (2020) Digitalization and energy
+consumption: Does ICT reduce energy demand? Ecological
+Economics 176: 106760.
+Lei N, Masanet E and Koomey J (2021) Best practices for analyzing
+the direct energy use of blockchain technology systems: Review
+and policy recommendations. Energy Policy 156: 112422.
+Libertson F, Velkova J and Palm J (2021) Data-center infrastruc-
+ture and energy gentriﬁcation: Perspectives from Sweden.
+Sustainability: Science, Practice and Policy 17(1). Taylor &
+Francis: 152–161.
+Lippert I (2015) Environment as datascape: Enacting emission
+realities in corporate carbon accounting. Geoforum; Journal
+of Physical, Human, and Regional Geosciences 66: 126–135.
+Lorincz J, Capone A and Wu J (2019) Greener, energy-efﬁcient
+and sustainable networks: State-of-the-art and new trends.
+Sensors 19(22). 22. Multidisciplinary Digital Publishing
+Institute: 4864.
+Makonin S, Marks LU, Przedpełski R, et al. (2022) Calculating the
+carbon footprint of streaming media: Beyond the myth of efﬁ-
+ciency. In: Eighth Workshop on Computing within Limits 2022,
+Online, 21 June 2022. Available at: https://computing
+withinlimits.org/2022/papers/limits22-ﬁnal-Makonin.pdf.
+Malmodin J and Lundén D (2018a) The electricity consumption
+and operational carbon emissions of ICT network operators
+2010–2015. Stockholm, Sweden: Centre for Sustainable
+Communications. Available at: http://urn.kb.se/resolve?urn=
+urn:nbn:se:kth:diva-221740 (accessed 22 June 2021).
+Malmodin J and Lundén D (2018b) The energy and carbon footprint
+of the global ICT and E&M sectors 2010–2015. Sustainability
+10(9). 9. Multidisciplinary Digital Publishing Institute: 3027.
+Malmodin J, Lundén D, Moberg Å, et al. (2014) Life cycle assess-
+ment of ICT. Journal of Industrial Ecology 18(6): 829–845
+Masanet E, Shehabi A, Lei N, et al. (2020) Recalibrating global
+data center energy-use estimates. Science (New York, N.Y.)
+367(6481). American Association for the Advancement of
+Science: 984–986.
+Maxwell R and Miller T (2012) Greening the Media. New York:
+Oxford University Press.
+McElroy MW, Jorna RJ and van Engelen J (2008) Sustainability quo-
+tients and the social footprint. Corporate Social Responsibility
+and Environmental Management 15(4): 223–234.
+Moncrieffe J (2011) Relational Accountability: Complexities of
+Structural Injustice. London: Zed Books.
+Moolna A (2012) Making sense of CO2: Putting carbon in context.
+Global Environmental Politics 12(1): 1–7.
+Murphy M (2006) Sick Building Syndrome and the Problem of
+Uncertainty: Environmental Politics, Technoscience, and
+Women Workers. Durham: Duke University Press.
+Obringer, R., Rachunok, B., Maia-Silva, D., Arbabzadeh, M.,
+Nateghi, R., & Madani, K. (2021). The overlooked environ-
+mental
+footprint
+of
+increasing
+Internet
+use.
+Resources,
+Conservation and Recycling 167, 105389.
+Parks L and Starosielski N (2015) Signal Trafﬁc: Critical Studies
+of Media Infrastructures. Available at: http://site.ebrary.com/
+id/11055527 (accessed 20 January 2019).
+Pasek A (2019) Managing carbon and data ﬂows: Fungible forms
+of mediation in the cloud. Culture Machine 18. Available at:
+http://culturemachine.net/vol-18-the-nature-of-data-centers/
+managing-carbon/.
+Pasek A (2023) From atoms to electrons: An energy history and
+future of computing. In: Digital Energetics. Minneapolis:
+University Of Minnesota Press, 15–42.
+Paterson M and Stripple J (2010) My space: Governing indivi-
+duals’ carbon emissions. Environment and Planning D:
+Society and Space 28(2): 341–362.
+Porter TM (2020) Trust in Numbers: The Pursuit of Objectivity in
+Science and Public Life. Princeton, N.J.: Princeton University
+Press.
+Ristic B, Madani K and Makuch Z (2015) The water footprint of
+data centers. Sustainability 7(8). 8. Multidisciplinary Digital
+Publishing Institute: 11260–11284.
+Schien D and Preist C (2014) Approaches to energy intensity of the
+internet. IEEE Communications Magazine 52(11): 130–137.
+Shapiro N, Zakariya N and Roberts J (2017) A wary alliance:
+From enumerating the environment to inviting apprehension.
+Engaging Science, Technology, and Society 3: 575–602.
+Shehabi A, Smith SJ, Masanet E, et al. (2018) Data center growth
+in the United States: Decoupling the demand for services from
+electricity use. Environmental Research Letters 13(12). IOP
+Publishing: 124030.
+Shotwell A (2016) Against Purity: Living Ethically in Compromised
+Times. Minneapolis: University of Minneapolis Press.
+Sorrell S, Gatersleben B and Druckman A (2020) The limits of
+energy sufﬁciency: A review of the evidence for rebound
+effects and negative spillovers from behavioural change.
+Energy Research & Social Science 64: 101439.
+Starosielski N (2015) The Undersea Network. Durham: Duke
+University Press.
+Starosielski N (2021) Media Hot and Cold. Durham, NC: Duke
+University Press.
+Pasek et al.
+13
+
+=== PDF PAGE 14 ===
+Steinberg T (2010) Can capitalism save the planet? On the
+origins
+of
+green
+liberalism.
+Radical
+History
+Review
+2010(107): 7–24.
+TallBear K (2019) Caretaking relations, not American dreaming.
+Kalfou 6(1): 24–41.
+Teehan P and Kandlikar M (2012) Sources of variation in life
+cycle
+assessments
+of
+desktop
+computers.
+Journal
+of
+Industrial Ecology 16(s1): S182–S194.
+Turner JM (2014) Counting carbon: The politics of carbon foot-
+prints and climate governance from the individual to the
+global.
+Global
+Environmental
+Politics
+14(1):
+59–78.
+Available at: https://muse.jhu.edu/article/537046 (accessed
+7 January 2018).
+Varghese S (2020) Is streaming music growing your carbon foot-
+print? Al Jazeera English, 28 February. Available at: https://
+www.aljazeera.com/economy/2020/2/28/emissions-possible-
+streaming-music-swells-carbon-footprints (accessed 21 June
+2021).
+Velkova J (2019) Data centers as impermanent infrastructures.
+Culture Machine 18. Available at: https://culturemachine.net/
+vol-18-the-nature-of-data-centers/data-centers-as-
+impermanent/ (accessed 8 July 2022).
+Vidal J (2017) ‘Tsunami of data’ could consume one-ﬁfth of global
+electricity by 2025. Available at: http://www.theguardian.com/
+environment/2017/dec/11/tsunami-of-data-could-consume-
+ﬁfth-global-electricity-by-2025 (accessed 10 June 2021).
+Zeadally S, Khan SU and Chilamkurti N (2012) Energy-efﬁcient
+networking:
+Past,
+present,
+and
+future.
+The
+Journal
+of
+Supercomputing 62(3): 1093–1118.
+Zelizer VA (2012) How I became a relational economic sociolo-
+gist and what does that mean? Politics & Society 40(2).
+SAGE Publications Inc: 145–174.
+14
+Big Data & Society

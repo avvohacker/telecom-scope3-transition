@@ -1,0 +1,1537 @@
+
+=== PDF PAGE 1 ===
+A Methodology for Assessing the Environmental Effects Induced 
+by ICT Services 
+Part II: Multiple Services and Companies 
+Pernilla Bergmark* 
+Ericsson Research 
+Ericsson 
+Stockholm, Sweden
+pernilla.bergmark@ericsson.com
+Vlad C. Coroamă* 
+Department of Computer    
+Science 
+ETH Zurich 
+Switzerland  
+vlad.coroama@inf.ethz.ch 
+Mattias Höjer 
+Department of Sustainable   
+Development, Environmental 
+Science and Engineering 
+KTH Royal Institute of     
+Technology, Sweden 
+ hojer@kth.se 
+Craig Donovan
+Ericsson Research 
+Ericsson 
+Stockholm, Sweden 
+donovan.craig@gmail.com 
+ABSTRACT 
+Information and communication technologies (ICT) can make ex-
+isting products and activities more efficient or substitute them alto-
+gether and could thus become crucial for the mitigation of climate 
+change. In this context, individual ICT companies, industry organi-
+zations and international initiatives have started to estimate the en-
+vironmental effects of ICT services. Often such assessments rely 
+on crude assumptions and methods, yielding inaccurate or even 
+misleading results. The few existing methodological attempts are 
+too general to provide guidance to practitioners. The starting points 
+of this paper are i) a high-level standard from the European Tele-
+communication Standardisation Institute (ETSI) and the Interna-
+tional Telecommunication Union (ITU), and ii) its suggested en-
+hancements for single service assessment outlined in A Methodol-
+ogy for Assessing the Environmental Effects Induced by ICT Ser-
+vices Part I: Single services (Part I in short).  Building on the as-
+sessment of single services, the current article identifies and ad-
+dresses shortcomings of existing methodologies and industry prac-
+tices with regard to multiple services assessment. For a collection 
+of services, it addresses the goal and scope definition, the so-far 
+ignored aggregation of effects among several services, and the al-
+location between several companies contributing to one or more 
+services. The article finally brings these considerations together 
+with those of Part I into a workflow for performing such assess-
+ments in practice. 
+CCS CONCEPTS 
+• Applied computing → Environmental sciences • Social and
+professional topics → Sustainability • Hardware → Impact on
+the environment.
+KEYWORDS 
+Induced effect, enabling effect, enablement, abatement, avoided 
+emissions, digital services, digitization 
+ACM Reference format: 
+Pernilla Bergmark, Vlad C Coroamă, Mattias Höjer and Jens Malmodin. 
+2020. A Methodology for Assessing the Environmental Effects Induced by 
+ICT Services – Part II: Multiple Services and Companies. In 7th Interna-
+tional Conference on ICT for Sustainability (ICT4S2020), June 21–26, 
+2020, Bristol, United Kingdom. ACM, New York, NY, USA, 10 pages. 
+https://doi.org/10.1145/3401335.3401711  
+1 
+ INTRODUCTION 
+As outlined in A Methodology for Assessing the Environmental 
+Effects Induced by ICT Services Part I: Single services (Part I in 
+short [1]), to limit global warming to 1.5-2 degrees above prein-
+dustrial levels, humanity needs to drastically reduce its greenhouse 
+gas (GHG) emissions every decade [2]. Information and communi-
+cation technologies (ICT) are often envisioned as key enablers of 
+such reductions. They can achieve this by, for example, substitut-
+ing resource-intensive activities through ICT services – such as 
+replacing conference travel through virtual connections that can 
+entirely [3] or partially [4] virtualise conferences – or by making 
+existing processes more efficient, for example different manage-
+ment services [5].  
+Part I [1] further described how sector-level claims referring to 
+this potential have been put forward by industry associations [6-8], 
+and also by large international bodies such as the European Com-
+mission [9, 10], OECD [11], and even the WWF [12-14]. In the 
+wake of these initiatives, individual ICT companies such as British 
+Telecom [15], Telstra [16] and AT&T [17] made efforts to evalu-
+ate their own contribution as well. More recently, Mission Innova-
+tion, an initiative to promote global clean energy innovation that 
+connects 23 countries plus the EU, presented a framework for 
+avoided emissions which includes ICT solutions within its scope 
+and is intended to help decision makers and investors to support 
+and accelerate innovation of low carbon solutions [18]. In particu-
+lar, it suggests that investors seeking to change their portfolio pro-
+files must be able to identify products and services which can con-
+* Both authors contributed equally to this paper 
+Permission to make digital or hard copies of part or all of this work for personal or 
+classroom use is granted without fee provided that copies are not made or distributed 
+for profit or commercial advantage and that copies bear this notice and the full citation 
+on the first page. Copyrights for third-party components of this work must be honored. 
+For all other uses, contact the owner/author(s). 
+ICT4S2020, June 21–26, 2020, Bristol, United Kingdom 
+© 2020 Copyright is held by the owner/author(s). 
+ACM ISBN 978-1-4503-7595-5/20/06. 
+https://doi.org/10.1145/3401335.3401711 
+46
+
+=== PDF PAGE 2 ===
+ICT4S2020, June 21-26, 2020, Bristol, United Kingdom 
+P. Bergmark, V. C. Coroamă et al. 
+ 
+ 
+ 
+tribute positively to the decarbonization of society, not only those 
+with high footprints. The framework argues that induced effects 
+should thus in the long run be included in company accounting. 
+Current methods and estimates, however, often rely on crude 
+assumptions and methods, as also acknowledged by some of these 
+initiatives. Moreover, these estimates typically focus exclusively 
+on the potential benefits, ignoring possible negative effects (other 
+than the footprint of ICT itself). A new and accurate methodology 
+thus needs to be developed in order to establish a more credible 
+and consistent fact base. Beyond supporting the scientific dis-
+course, such methodology is needed if such estimates are to be 
+used for business and investment decisions.  
+To provide for more rigorous assessments, this article proposes 
+methodological guidelines for the assessment of the induced effect 
+of multiple ICT services. It thereby expands Part I, which ad-
+dressed the assessment of single ICT services. Adding to estab-
+lished standards, the article thus undertakes a first step towards a 
+more comprehensive methodology for assessing the environmental 
+effects induced by multiple ICT services and companies beyond 
+their direct footprint. The article presents and categorizes the as-
+sessment challenges and reveals common flaws with regard to as-
+sessment of multiple services in existing industry claims. Subse-
+quently, it then proposes enhanced assessment principles for multi-
+ple services and for allocating their effects to the company-level.  
+The article is structured as follows: Section 2 summarizes the 
+terminology, which was introduced in more detail in Part I [1]. 
+Section 3 introduces the methodological basis and the contribu-
+tions of the article. Section 4 analyses the assessment challenges 
+from a multi-service perspective and proposes suitable solutions. 
+Section 5 brings Part I [1] and Part II (this paper) of the method-
+ology together, summarizing our proposed assessments guidelines 
+for both single and multiple services, and introducing a corre-
+sponding assessment workflow for company assessments; Section 
+6 discusses the limitations of our work and suggests directions for 
+further research. 
+2 
+ TERMINOLOGY 
+Part I [1] described the two main categories of environmental im-
+pacts associated with ICT: 
+A. The impacts associated with the direct (environmental) 
+footprint, which include raw materials acquisition, pro-
+duction, use, and end-of-life treatment.  
+B. 
+A vast collection of subtler environmental effects in-
+duced by the usage of ICT infrastructure and devices, 
+ranging from the short-term impacts of an ICT service to 
+the long-term socio-economic consequences of ICT de-
+ployment in general. 
+ 
+As argued in Part I [1], the direct footprint is always an environ-
+mental burden, while effects in the second category can be envi-
+ronmentally either positive or negative. Part I of the paper presents 
+in detail the terminology from the literature, and places our work in 
+its context. As stated there, the scope of our analysis coincides with 
+the ‘second-order effects’ from [19, 20] (as well as the ‘applica-
+tion’ category from [21]), taken together with the direct rebound 
+effect from the ‘other’ category of [19, 20]. In the remainder of this 
+paper – as in Part I – we refer to these effects as induced (envi-
+ronmental) effects, keeping in mind that this definition does not 
+cover all the long-term behavioural and structural changes. While 
+the induced effects can be both positive and negative, when refer-
+ring specifically to positive induced effects, we use synonymously 
+the terms enablement or enabling effect, in line with the literature. 
+We further refer to two mechanisms behind induced effects, substi-
+tutions and optimizations. 
+3 
+ METHODOLOGICAL BASIS AND CON-
+TRIBUTIONS 
+Our methodology discussion around the assessment of the induced 
+effect of multiple ICT services starts from a standard jointly devel-
+oped by ETSI [19] and ITU [20] – from now on referred to as the 
+‘ETSI/ITU standard’ – and our methodological developments for 
+single-service assessment, as introduced in Part I [1]. Together, 
+they yield the picture depicted in Fig. 1, which combines the stand-
+ard’s general guidelines and our enhancements for single-service 
+assessment: substitution and optimization, time perspective, base-
+line setting, case studies versus models, extrapolation from case 
+studies, and the influence of direct rebound. 
+ 
+ 
+Figure 1: Single service assessment framework according to 
+the ETS/ITU standard modified in accordance with Part I. Part 
+I enhancements are represented with numbered black text and 
+symbols; unnumbered black text shows differences in termi-
+nology between this paper and the ETSI/ITU framework. 
+The ETSI/ITU standard only considers the assessment of a single 
+service. On a multi-service level – the focus of this paper – there is 
+no standard for measuring the effects of ICT. The ITU L.1420 
+standard [22], which is aligned with the ISO [23] and the GHG 
+protocol [24] standards, focuses on the direct and value-chain envi-
+ronmental impacts of ICT companies. Although it briefly mentions 
+the possibility for companies to, on a voluntary basis, list “organi-
+zational activities to reduce GHG emissions”, it provides no guid-
+ance for this. Nevertheless, this standard will be relevant to our 
+work in defining a company’s boundaries, as shown in Section 4.1.  
+ 
+47
+
+=== PDF PAGE 3 ===
+A Methodology for Assessing the Environmental Effects Induced by 
+ICT Services – Part II: Multiple Services and Companies 
+ICT4S2020, June 21-26, 2020, Bristol, United Kingdom 
+ 
+ 
+ 
+Figure 2: This paper’s suggested extension of the ETSI/ITU 
+framework towards multiple services. The left part shows the 
+assessment procedure for multiple services, the right part addi-
+tionally includes the activities needed to assess multiple ICT 
+services for a company. 
+Fig. 2 outlines the contributions of our work in relation to the 
+ETSI/ITU framework and the Part I [1] enhancements for single 
+service assessments. On a multi-service level, the identification of 
+services, the allocation of the environmental effects between them, 
+and their aggregation are covered. The paper also discusses two 
+aspects important for assessing the overall effect induced by a 
+company’s ICT services: the identification of company boundaries, 
+and the allocation between several actors, contributing to each ser-
+vice. 
+4 
+ THE MULTI-SERVICE AND COMPANY 
+PERSPECTIVES 
+The single-service assessment (described in Part I [1]) had its 
+starting point in the ETSI/ITU standard. For the multi-service case, 
+there is no established correspondent. However, on top of the com-
+plex assessment of individual ICT services outlined in Part I, sev-
+eral challenges are specific to estimating the effects induced by a 
+bundle of services. Some of these challenges are relevant to any 
+multi-service assessment, for instance when assessing the potential 
+effect of ICT services for smart sustainable cities [25], or for socie-
+ty-wide assessments such as those attempted by the GeSI studies 
+[6-8]. For the special case of a company that wants to estimate the 
+effects induced by its own ICT services, additional considerations 
+apply. 
+This section starts by discussing the identification of relevant 
+ICT services (Section 4.1). It further describes two possible 
+sources for double counting: between several services addressing 
+the same emissions (Section 4.2), and – specifically for companies 
+devising the effects induced by their ICT services – between sever-
+al companies contributing to the same service, and thus claiming 
+the same reductions (Section 4.3). Finally, 4.D addresses the ag-
+gregation across services at company level. 
+4.1 
+ Identification of ICT services 
+To be accurate, the choice of relevant ICT services must be specif-
+ic (only consider relevant services) and complete (i.e., consider all 
+relevant services) within the declared assessment boundaries (e.g. a 
+company). Regarding completeness, the mechanisms leading to the 
+induced effect of an ICT service were discussed in Part I [1]. With-
+in the assessment boundaries, ICT services must be analysed 
+whether they substitute or optimize other societal activities and 
+might thus lead to an induced environmental effect. For companies, 
+specifically, it is necessary to consider the company boundaries to 
+identify the ICT services that belong to the company. For this, we 
+refer fully to the principles outlined in [22]. 
+Enabling ICT services must not necessarily have been designed 
+with an explicit environmental goal. The environmental impact 
+may appear as a side-effect, as the Kenyan “M-PESA” mobile 
+money service [26] shows. Developed as a business solution, it 
+also reduces bank-related travel and thus emissions. 
+As for specificity, only services having ICT as a key enabler 
+[27] should be considered as ICT services. In particular, we agree 
+with [5] that embedded microprocessor systems (e.g., motor opti-
+mization systems) and systems where ICT is mainly used as a tool 
+for administration, design, or control (e.g., building design, large-
+scale renewables) should not be considered as ICT services. As an 
+example, induced effects from the introduction of large-scale wind 
+turbines are not due to ICT – although a particular ICT service that 
+increases their efficiency may be. Section 6 addresses alternatives 
+that might allocate only part of the induced effect to ICT, for ser-
+vices where ICT is one of many technologies involved. The choice 
+of services for future assessments is more challenging as new (un-
+predictable) services might appear. 
+4.2 Aggregation of services, in particular those ad-
+dressing the same reference activity 
+When aggregating the induced effect of ICT services that ‘com-
+pete’ for reducing the same GHG emissions, there is a risk that ef-
+fects are inadvertently double counted. This happens, for example, 
+if several of the services considered target behavioural changes of 
+the same group of users, thereby impacting the same emissions 
+through different mechanisms. This type of double counting is one 
+of the criticisms of the overall ICT enablement potential from the 
+much cited “SMARTer 2020” study [7], as analysed in [5]. The 
+ITU study on the enablement potential of ICT in Korea 2011 and 
+2020 [28] illustrates the risk. The study identifies 14 potentially 
+enabling ICT services. Next to the real-time navigation (RTN), one 
+of the other services is the GPS-based real-time bus information 
+48
+
+=== PDF PAGE 4 ===
+ICT4S2020, June 21-26, 2020, Bristol, United Kingdom 
+P. Bergmark, V. C. Coroamă et al. 
+ 
+ 
+ 
+system (BIS) that optimizes bus traffic convenience. RTN’s poten-
+tial is to reduce the time (and fuel) spent in traffic jams among car 
+commuters and thus fuel consumption, while the BIS is expected to 
+convince more commuters to change to public transports. The two 
+ICT services compete to reduce the emissions from car commuting 
+by modifying the same reference activity i.e. the car commuting, 
+illustrating how double counting could occur unless considerations 
+are taken to make sure that the baseline of the second service con-
+siders the reduction in overall emissions that would already be 
+made through the first service.  
+When two or more services interact by competing to reduce the 
+emissions of the same reference activity, their individual effects 
+cannot simply be added. Once one modification has been applied, 
+the next one has only a smaller footprint left to modify, the third 
+one an even smaller one, and so on. The aggregated effect of n ser-
+vices S1..Sn modifying the same reference activity Ak must then be 
+computed via the residual footprint of the original reference activi-
+ty Ak after applying each modification in turn, as shown in Eq. 181. 
+This sequential approach leads to a smaller, more accurate, overall 
+effect than if simply adding the individual effects: 
+ 
+𝐸𝐸𝑋𝑋(𝑆𝑆1 ∪… ∪𝑆𝑆 𝑛𝑛|𝐴𝐴𝑘𝑘) = 𝐹𝐹𝐹𝐹(𝐴𝐴𝑘𝑘) ∗ቀ1 −∏
+ቀ1 −
+𝐸𝐸𝑋𝑋(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+𝐹𝐹𝐹𝐹(𝐴𝐴𝑘𝑘) ቁ
+𝑛𝑛
+𝑖𝑖=1
+ቁ  (18) 
+ 
+If Eq. 18 includes services that do not modify reference activity Ak, 
+𝐸𝐸𝑋𝑋(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) of these services becomes zero and the term inside the 
+product will equal 1; the service will thus not impact the multipli-
+cation result. This observation will be relevant for Eq. 20 below. If 
+only one service Si modifies reference activity Ak, Eq. 18 reduces 
+as expected to 𝐸𝐸𝑋𝑋(𝑆𝑆1 ∪… ∪𝑆𝑆 𝑛𝑛|𝐴𝐴𝑘𝑘) = 𝐸𝐸𝑋𝑋(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘). 
+Thus, when more services modify a reference activity, their 
+joint effect is typically smaller than the sum of the individual ef-
+fects would be. Sometimes, estimating their overall effect as shown 
+in Eq. 18 suffices. Often, however, it is also relevant to derive the 
+contribution from each individual service to the overall induced 
+effect. For this purpose, we introduce 𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘), the individual 
+service’s share of the joint effect, which we propose to be propor-
+tional to its individual contribution: 
+ 
+𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) =
+𝐸𝐸𝑋𝑋(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+∑
+𝐸𝐸𝑋𝑋(𝑆𝑆𝑙𝑙|𝐴𝐴𝑘𝑘)
+𝑛𝑛
+𝑙𝑙=1
+∗𝐸𝐸𝑋𝑋(𝑆𝑆1 ∪… ∪𝑆𝑆 𝑛𝑛|𝐴𝐴𝑘𝑘) 
+=
+𝐸𝐸𝑋𝑋(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+∑
+𝐸𝐸𝑋𝑋(𝑆𝑆𝑙𝑙|𝐴𝐴𝑘𝑘)
+𝑛𝑛
+𝑙𝑙=1
+∗𝐹𝐹𝐹𝐹(𝐴𝐴𝑘𝑘) ∗ቀ1 −∏
+ቀ1 −
+𝐸𝐸𝑋𝑋(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+𝐹𝐹𝐹𝐹(𝐴𝐴𝑘𝑘) ቁ
+𝑛𝑛
+𝑖𝑖=1
+ቁ (19) 
+ 
+As for Eq. 18, any services S1..Sn that do not modify Ak, will not 
+impact the result. Moreover, when only one Si modifies a certain 
+reference activity Ak, it receives as expected the entire induced ef-
+fect, as Eq. (19) reduces to 𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) = 𝐸𝐸𝑋𝑋(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘).   
+From the definition of 𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) follows that the summation of all 
+𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) equals the total effect of services impacting reference 
+activity Ak, 𝐸𝐸𝑋𝑋(𝑆𝑆1 ∪… ∪𝑆𝑆 𝑛𝑛|𝐴𝐴𝑘𝑘):  
+ 
+𝐸𝐸𝑋𝑋(𝑆𝑆1 ∪… ∪𝑆𝑆 𝑛𝑛|𝐴𝐴𝑘𝑘) = ∑
+𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+𝑛𝑛
+𝑖𝑖=1
+ 
+ 
+       (20) 
+ 
+                                                                
+1 The Equations are continuing the number series from Part I to 
+enable them being brought together in Section V. 
+Until Eq. 17, the equations have assumed a bijection between mod-
+ified activities and modifying services, while Eq. 18 introduces the 
+case of several ICT services modifying the same reference activity. 
+In the most general case, the induced effect emerging from a com-
+bination of different ICT services Si ∊ {S1..Sn} modifying several 
+activities Ak ∊ {A1..Am} can be assessed according to  Eq. 21. As 
+discussed above, in the calculation all services can be considered 
+for each reference activity; for the activities they do not modify, 
+their effect Ex(Si|Ak) equals zero. 
+ 
+𝐸𝐸𝑋𝑋(𝑆𝑆1. . 𝑆𝑆 𝑛𝑛| 𝐴𝐴1. . 𝐴𝐴𝑚𝑚) = ∑
+(
+𝑚𝑚
+𝑘𝑘=1 𝐹𝐹𝐹𝐹(𝐴𝐴𝑘𝑘) ∗  
+ቀ1 −∏
+ቀ1 −
+𝐸𝐸𝑋𝑋(𝑆𝑆𝑖𝑖,𝐴𝐴𝑘𝑘)
+𝐹𝐹𝐹𝐹(𝐴𝐴𝑘𝑘) ቁ
+𝑛𝑛
+𝑖𝑖=1
+ቁ)        (21) 
+ 
+Of course, Eq. 21 is more of a theoretical construct. In practice, we 
+expect Eq. 18 to be used for each reference activity Ak ∊ {A1..Am} 
+separately, followed by an allocation to the related modifying ser-
+vices according to Eq. 19. Once these steps have been taken, the 
+joint effect can be computed directly according to Eq. 22, which 
+expands Eq. 20 to multiple activities. 
+ 
+𝐸𝐸𝑋𝑋(𝑆𝑆1. . 𝑆𝑆 𝑛𝑛| 𝐴𝐴1. . 𝐴𝐴𝑚𝑚 ) = ∑
+∑
+𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+𝑚𝑚
+𝑘𝑘=1
+𝑛𝑛
+𝑖𝑖=1
+ 
+ 
+       (22) 
+4.3 Allocation between companies contributing to 
+an ICT service 
+In theory, a company’s induced environmental effect is the sum of 
+the individual effects of the ICT services it offers, computed ac-
+cording to either Eq. 21 or Eq. 22. Typically, however, reality is far 
+more complex. Rarely does a company contribute alone to a ser-
+vice; several companies and further stakeholders are usually in-
+volved in its development, installation, maintenance, and uptake. 
+As more companies start to make emission reduction claims, this 
+complex web of actors needs to be studied to see who could make a 
+claim and to what extent. For assessing a company’s overall in-
+duced effects, we thus revert to the assessment of single services as 
+reflected in Eq. 19, analyse how these can be distributed among the 
+various actors contributing to each service, and only after that ag-
+gregate across the different services of the company. 
+Although the induced effect of services should be assessed on a 
+factual basis, a choice of allocation principles is also a matter of 
+values. Without further analysis, [18] lists the following possible 
+attribution approaches: i) equal allocation between ‘all different 
+elements’ (i.e., actors), ii) financial cost attribution, iii) financial 
+value attribution, iv) stakeholder consensus. When discussing dif-
+ferent options below, we disregard the small conceptual difference 
+between ii) and iii), omit iv) as we believe that stakeholder consen-
+sus is not a viable option in most practical cases, and add another 
+principle in which only the main actor claims the entire effect: 
+ 
+• 
+The winner takes it all: The induced effect can be claimed only 
+by the company developing the ICT service used by the end-
+user. The service developer is indeed closest to the application 
+and its effects; this company exercises the greatest influence 
+and is arguably the least exchangeable player and is here 
+acknowledged with a larger portion of the enabling effects in 
+comparison with other principles. Besides its simplicity, this 
+principle has the advantage that double counting among actors 
+49
+
+=== PDF PAGE 5 ===
+A Methodology for Assessing the Environmental Effects Induced by 
+ICT Services – Part II: Multiple Services and Companies 
+ICT4S2020, June 21-26, 2020, Bristol, United Kingdom 
+ 
+ 
+cannot occur, so sector-wide or country-wide aggregation of 
+the effects of all services are, at least theoretically, straightfor-
+ward. On the other hand, all the other actors contributing to the 
+service, at the same or different levels, are not acknowledged. 
+• 
+Touch it and it’s yours is a quite generous approach that allows 
+all companies that contributed to an ICT service to claim its 
+full effect, including its downstream effects. Because numer-
+ous companies already report their value-chain footprint [22], 
+it can be argued that it is only fair for them to also claim the 
+downstream positive effects [18]. However, while value-chain 
+reporting is about conservatively expanding responsibilities, in 
+the enablement case the conservative approach is to restrain 
+claims. Moreover, this principle seems a bit of a Pandora’s 
+box: how far behind in the supply chain of a service should the 
+claim expire? Can it go as far down as the extraction of raw 
+materials? It seems hard to link influence, effort and the in-
+duced effect. Such a principle might simply lead to credibility 
+losses. Finally, it leads to double counting and does not allow 
+for sector-wide aggregation. This paradigm is perhaps the most 
+commonly adopted one due to the lack of well-founded alter-
+natives. 
+• 
+Show me your money tries to emulate the economic allocation 
+frequently used in life cycle assessments. Here, credit should 
+also go to all companies along the value chain proportionally to 
+each company’s costs or value added to the final product. Un-
+der this principle, double-counting is avoided, and aggrega-
+tions seem possible, but complex. While appealing because it 
+gives credit to all contributors, this principle also faces the 
+question regarding how far back in the value chain it should 
+reach. A further pragmatic issue is that product costs and bene-
+fits are often confidential. A third and more fundamental issue 
+is that value added is not necessarily correlated to the im-
+portance of the contribution to the service. Someone’s costless 
+moment of inspiration, for example, might have been by far the 
+most important contribution. 
+ 
+None of these principles satisfies the wish to include all involved 
+actors while giving more credit to those with a more direct impact, 
+and the lack of a consistent allocation approach is emphasized by 
+companies such as AT&T [17]. The applicability of allocation 
+principles applied by LCA studies was also evaluated as an option. 
+However, such allocations were not helpful as our aim here is to 
+allocate within a value-chain (between roles), whereas LCA alloca-
+tions are primarily dealing with allocation of processes (between 
+products) or between life cycles. We thus believe a new principle 
+is needed.  
+The definition of a new allocation paradigm needs to deal with 
+a complex reality where each ICT service relies on a large variety 
+of equipment and supporting services. Unlike “touch it and it’s 
+yours”, it must discern between the importance of the individual 
+contributions, creating different levels of claims for the different 
+qualities of contributions. We see three main contribution levels: 
+C. 
+The main ICT service itself, which directly leads to an 
+induced effect.  
+D. Dedicated building blocks (equipment or software), de-
+veloped specifically for the A-level service. 
+E. 
+General-purpose building blocks (equipment or software) 
+required by the A-level service. 
+ 
+Starting from the least specific level, typical C-level ICT building 
+blocks are telecom and computer networks (equipment and proto-
+cols), frontend devices such as smartphones or computers, and 
+backend devices such as servers in data centers. The attribute best 
+describing this level is necessary commonalities. Considering low-
+er-level commonalities such as components or raw materials does 
+not seem meaningful. 
+On B-level, the equipment or software must have been specifi-
+cally built for the A-level ICT service. For a smart metering ser-
+vice, for example, the smart meter itself is such a B-level device. 
+Likewise, a tablet application providing users with real-time in-
+formation on their energy consumption is a B-level software com-
+ponent for smart metering. B-level equipment and sub-services 
+typically use one or more C-level ICT building blocks. In addition 
+to necessary, B-level components are specific. 
+Level A contains the overall ICT service that brings together 
+all the B-level building blocks into one integrating service. Such a 
+service typically makes use of several building blocks from both 
+B- and C-level. Smart metering, for example, is a service that uses 
+smart meter devices (B), backend data centers (C), a user feedback 
+app (B), a network transmission protocol (C), a billing app (B), and 
+several more such components. Level A is the integrating level. 
+It is clear from looking at the ICT service value chain that any 
+proposed allocation principle must take these complexities into 
+account. Considering the influence on the final usage, the A-level 
+is closest to the induced effect, followed by B-level and a distant 
+C-level; although all levels are necessary for the service. Further-
+more, A- and B-level contributions can be more accurately allocat-
+ed to particular actors.  For these essential contributions, we con-
+sider that a “100% rule” must hold per level, which means that the 
+sum of all enabling claims at that level should equal 100% of the 
+total estimated induced effect. Double counting between actors is 
+thus avoided. On C-level such principle does not seem practically 
+feasible – for such generic building blocks it would be too chal-
+lenging to identify all ICT services supported as well as the many 
+individual actors contributing to those. For C-level, we propose the 
+“touch it and it’s yours” principle, while noting that an enablement 
+statement on C-level is less specific and perhaps less useful than an 
+enablement statement on A- or B-levels.  Theoretically, an alloca-
+tion could also be made between A- and B-levels to allow for ag-
+gregation of the two without double counting. This is further dis-
+cussed in Section 4.4. 
+To apply the 100% rule, the allocation principle needs to con-
+sider both the different building blocks associated with each level – 
+for B-level, its specific equipment and software blocks, for A only 
+the ICT service itself – as well as the various stakeholders contrib-
+uting to them. The first allocation step, only needed for the B-level, 
+is to allocate between the specific building blocks needed for the 
+service. As first approach, assuming all building blocks to be nec-
+essary for the service to function as intended, we propose that each 
+block gets an equal share. 
+In a next step, the various stakeholders contributing to the ICT 
+service at A-level, and to each building block at B-level, are con-
+sidered. For each of them, these stakeholders can be: 
+50
+
+=== PDF PAGE 6 ===
+ICT4S2020, June 21-26, 2020, Bristol, United Kingdom 
+P. Bergmark, V. C. Coroamă et al. 
+ 
+ 
+ 
+I. 
+The innovator (IN) 
+II. 
+The developer (DE) 
+III. 
+The service owner (OW) 
+IV. 
+The operator (OP) 
+ 
+All of these actors are essential to the existence of the ICT service 
+and thus to its environmental benefits: on the creative part, the in-
+novating company, whose brainchild the service is, has arguably an 
+outstanding role. So does the developer, who may or may not coin-
+cide with the innovator. In many cases, it might not be possible to 
+pinpoint one innovator – e.g., for a standardized product relying on 
+numerous patents. In such a case, the innovator role would be at-
+tributed to the developer. Finally, the company that bought the ser-
+vice and the one operating it are also essential for its existence.  
+The user is also an essential actor here – the one ultimately in-
+fluencing the service usage. The user, however, whether an indi-
+vidual or a private or public organisation, is different from the 
+stakeholders contributing to the service. Private users are not ex-
+pected to make public environmental claims, while company users 
+will take advantage of the reduction through the reduced footprint 
+enabled by the service. The user is thus not part of the allocation of 
+reductions induced by ICT, a view also held by [18]. 
+For actors I-IV, an allocation that complies with the 100% rule 
+must be established. Seeing all these actors as essential for the ser-
+vice, as a first approach we suggest sharing the benefits equally, as 
+shown in Fig. 3. Depending on the service, some of these roles 
+may coincide and the corresponding shares aggregated. A utility 
+company (the owner), for example, could have bought a smart me-
+tering service from an ICT integrator (the developer). The service 
+might be operated by the utility company (roles III and IV) or by 
+the developer (roles II and IV). Obviously, roles are not fixed for a 
+company, but different roles may apply for different services. 
+ 
+ 
+Figure 3: The role-based allocation principle. 
+Based on these observations, we define the following rules for al-
+locating the induced environmental effect among actors I-IV:  
+1. 
+The default allocation between roles I-IV is 25% each. 
+2. 
+If no distinct innovator can be identified, that role is at-
+tributed to the developer. 
+3. 
+If a stakeholder plays several roles for an ICT service, it 
+can claim the cumulated percentages of its roles. 
+ 
+The argument for using equal shares between the stakeholders 
+is not very elaborated, but more of pragmatic nature – all the roles 
+are needed for the service to take off. The important message here 
+is not to state an optimal allocation coefficient, but to identify the 
+stakeholders, and to agree that the aggregated effect should be 
+100%. Section 6 shortly addresses econometric analysis as a possi-
+ble alternative for determining the shares. 
+The effect induced by an ICT service Si modifying reference 
+activity Ak, possibly jointly with other services, 𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘), is 
+computed according to Eq. 19. The induced A-level effect per role 
+Ro is derived from splitting this effect equally between the four 
+roles: 
+ 
+𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) =
+1
+4 ∗𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) for Ro∊{IN,DE,OW,OP}        (23) 
+ 
+As a next step, the induced effects of the A-level roles held by the 
+assessed company (typically not all of them) are added together to 
+calculate the total A-level contribution of the company for service 
+Si, 𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘). 
+ 
+𝐸𝐸𝐸𝐸𝑋𝑋,𝐶𝐶𝐶𝐶
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) = ∑
+𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+𝑅𝑅𝑅𝑅
+  
+ 
+       (24) 
+ 
+for all roles Ro ∊ {IN,DE,OW,OP} taken by company Co for the 
+service Si. 
+Similarly, the effect on B-level needs to be split among its 
+building blocks, 𝐵𝐵𝐵𝐵𝑗𝑗, and then among the four roles of each build-
+ing block. For each B-level building block BBj, the induced effect 
+per role, 𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅,𝐵𝐵𝐵𝐵𝑗𝑗
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘), becomes: 
+ 
+𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅,𝐵𝐵𝐵𝐵𝑗𝑗
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) =
+1
+|𝐵𝐵𝐵𝐵| ∗
+1
+4 ∗𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘),  
+ 
+ 
+for Ro ∊ {IN,DE,OW,OP} 
+(25) 
+ 
+where |BB| represents the number of B-level building blocks.  
+To aggregate a company´s total B-level effect for a service Si, 
+first the induced effects of the roles the company holds are added 
+together for each building block, and then aggregated across all 
+building blocks (if the company contributed to more than one): 
+ 
+𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) = ∑
+∑𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅,𝐵𝐵𝐵𝐵𝑗𝑗
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+R
+BBj
+ 
+ 
+      (26) 
+ 
+for the company-relevant roles Ro ∊ {IN,DE,OW,OP}. 
+Finally, according to the “touch it and it´s yours approach”, 
+each C-level contributor may make the less specific claim of con-
+tributing to the entire induced effect: 
+ 
+𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) = 𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)  
+ 
+ 
+(27) 
+ 
+Eqs. 23-27 start from the induced effect of an individual service as 
+represented by the service´s share of the joint effect according to 
+Eq. 19, which reflects a generalized situation in which several ser-
+vices might modify the same reference activity. If each reference 
+activity is modified by one service only, 𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) = 𝐸𝐸𝑋𝑋(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘), 
+as discussed in Section 4.2, and 𝐸𝐸𝑋𝑋(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) can replace 𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) 
+in Eqs. 23, 25, and 27. 
+ 
+ 
+51
+
+=== PDF PAGE 7 ===
+A Methodology for Assessing the Environmental Effects Induced by 
+ICT Services – Part II: Multiple Services and Companies 
+ICT4S2020, June 21-26, 2020, Bristol, United Kingdom 
+ 
+ 
+4.4 Estimating a company’s overall induced effect  
+As Eqs. 23, 25 and 27 are based on 𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) and thus avoid dou-
+ble counting, the final aggregation of the assessed ICT services is a 
+straightforward addition, whether these services modify the same 
+reference activity or not. The A-, B- and C-level effects induced by 
+company 
+Co 
+in 
+point 
+X,
+ 𝐸𝐸𝐸𝐸𝑋𝑋,𝐶𝐶𝑜𝑜(𝑆𝑆1. . 𝑆𝑆 𝑛𝑛| 𝐴𝐴1. . 𝐴𝐴𝑚𝑚)
+, 
+𝐸𝐸𝐸𝐸𝑋𝑋,𝐶𝐶𝐶𝐶(𝑆𝑆1. . 𝑆𝑆 𝑛𝑛| 𝐴𝐴1. . 𝐴𝐴𝑚𝑚) , and 𝐸𝐸𝐸𝐸𝑋𝑋,𝐶𝐶𝐶𝐶(𝑆𝑆1. . 𝑆𝑆 𝑛𝑛| 𝐴𝐴1. . 𝐴𝐴𝑚𝑚) , respec-
+tively, are derived by simply adding the company’s contributions 
+across all its services and the activities they modify, in line with 
+Eq. 22: 
+ 
+𝐸𝐸𝐸𝐸𝑋𝑋,𝐶𝐶𝐶𝐶(𝑆𝑆1. . 𝑆𝑆 𝑛𝑛| 𝐴𝐴1. . 𝐴𝐴𝑚𝑚) = ∑
+∑
+𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+𝑚𝑚
+𝑘𝑘=1
+𝑛𝑛
+𝑖𝑖=1
+  
+     (28)  
+ 
+𝐸𝐸𝐸𝐸𝑋𝑋,𝐶𝐶𝐶𝐶(𝑆𝑆1. . 𝑆𝑆 𝑛𝑛| 𝐴𝐴1. . 𝐴𝐴𝑚𝑚) = ∑
+∑
+𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+𝑚𝑚
+𝑘𝑘=1
+𝑛𝑛
+𝑖𝑖=1
+             (29) 
+ 
+𝐸𝐸𝐸𝐸𝑋𝑋,𝐶𝐶𝐶𝐶(𝑆𝑆1. . 𝑆𝑆 𝑛𝑛| 𝐴𝐴1. . 𝐴𝐴𝑚𝑚) = ∑
+∑
+𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+𝑚𝑚
+𝑘𝑘=1
+𝑛𝑛
+𝑖𝑖=1
+              (30) 
+ 
+It is important to keep in mind that A-, B- and C-levels are ad-
+dressing different layers of the same systems and thereby of the 
+same effect and cannot be added together without double counting.  
+A further step along our paradigm would be to avoid double 
+counting entirely, by allocating the effect between the different 
+levels. Such paradigm would not be a difficult conceptual step, but 
+would need an allocation key between the levels A and B, and pos-
+sibly the elimination of any C-level claims entirely.  
+The authors are unsure about the latter, and even more so 
+whether an allocation between the A- and the B-level exists that 
+can be reasonable for the variety of existing services. In the context 
+of increasing and undifferentiated claims (many of them on C-
+level), the focus of our paper was rather to conceptualize the exist-
+ence of different contribution levels and to distinguish between 
+them in a reasonable way. We leave further refinement to the 
+community. At his stage we only note that current claims tend to 
+mix contributions at different levels, and follow a touch it and it´s 
+yours paradigm. Without the establishment of common and widely 
+adopted allocation practices based on principles such as the ones 
+described in this section, we do not agree with [18] that the aggre-
+gation to an investment portfolio is a relatively simple, or even fea-
+sible, task. 
+Furthermore, the sector-level aggregation is outside the scope 
+of our article but its relevance depends on whether the allocation 
+principle respects the 100% rule or not. For the role-based alloca-
+tion, A- and B-levels can each be aggregated to a sector level but 
+not added together unless an allocation is made between them; and 
+in any case C-level cannot. 
+5 
+ SUGGESTED WORKFLOW FOR DERIV-
+ING THE INDUCED EFFECT OF A COMPA-
+NY´S ICT SERVICES 
+As making company-level enablement claims is a common prac-
+tice, we propose a methodological workflow which supports com-
+panies to apply the methodology proposed in Part I (Bullets 1, 3) 
+and in this paper (Bullets 2, 4, 5) in assessing the induced effect of 
+their services.  
+ 
+ 
+Figure 4: Workflow for assessing the induced effect of ICT companies. 
+52
+
+=== PDF PAGE 8 ===
+ICT4S2020, June 21-26, 2020, Bristol, United Kingdom 
+P. Bergmark, V. C. Coroamă et al. 
+ 
+ 
+ 
+A. The first step defines the time perspective – does the study 
+assess the present situation (P), the circumstantial potential 
+of the present (PP), or a future potential (F)?  
+B. 
+The second step describes the choice of relevant ICT ser-
+vices: which services can be claimed by an ICT company? 
+C. 
+The third methodological step assesses the induced effect of 
+each relevant service. After defining the baseline for the ref-
+erence activity and taking direct rebound effects into consid-
+eration, the induced effect is computed by conservatively ex-
+trapolating from case studies (Eq. 17), and its individual ef-
+fect among other ICT services is derived (Eq. 19). 
+D. The fourth step allocates the induced effect of each service to 
+the actors contributing to it. Per service, this means identify-
+ing the level(s) of contribution of the company (A, B, and/or 
+C), and allocating, on each level, role-specific contributions 
+according to Eqs. 23-27. 
+E. 
+Finally, the last step aggregates all induced effects of one 
+company. The aggregation is done per A-, B-, and C-level in 
+a straightforward way (Eqs. 28-30). 
+ 
+The overall workflow, based on the use of case studies, is outlined 
+in Fig. 4.   
+6. DISCUSSION AND FUTURE RESEARCH 
+The discussion in Part I addressed whether there is a need for en-
+hanced assessment methods for the induced effects of ICT, as well 
+as considerations around the hypothetical baseline and uncertain 
+extrapolations. Here, we discuss allocation principles (Section 6.1) 
+and the extrapolation of our method to other types of impacts (Sec-
+tion 6.2). For these aspects, we identified the issue but, given the 
+breadth of the analysis and the complexity of the topics, we only 
+proposed a first solution, which is often simple and pragmatic. 
+More generally, as stressed in Part I, the proposed methodology 
+should also be more thoroughly tested to confirm its usability for 
+complex services and scenarios. 
+6.1 Allocation principles 
+Section 4.1 argued to only consider services that include ICT at the 
+very core of their solution and ignore systems using ICT merely as 
+a tool for administration, design or control. This basic and con-
+servative principle protects against gross overestimates due to ex-
+aggerated allocation to the ICT sector. It could be improved, how-
+ever, by a more refined allocation principle between the ICT sector 
+and other sectors. Likewise, the intra-sectorial allocation of 25% to 
+each essential actor suggested in Section 4.3 could also be further 
+developed. Devising a more refined allocation principle for these 
+two instances is beyond the scope of this paper. A good starting 
+point, however, might be Solow’s growth accounting [29], which 
+addresses a similar problem by decomposing economic growth 
+down to its different influencing factors and has been econometri-
+cally modelled as a linear regression model [30]. 
+The usage of ICT services is evolving over time. This dy-
+namicity is implicitly reflected in the equations through the intro-
+duction of present, present potential and future. The allocation be-
+tween the different roles (particularly OW and OP) may also 
+change over time, as may the average per-usage effect. Strictly 
+spoken, these dynamic perspectives should be included more ex-
+plicitly in the equations, even when considering the yearly emis-
+sions and not the full life time. However, as the equations are in-
+tended to outline the principles, rather than giving exact calculation 
+instructions, such modifications would bring too much complexity 
+at this stage. 
+A fundamental difficulty in assessing the environmental effect 
+of ICT stems from the uncertain development of policy, other 
+technology, and user behavior, e.g. related to the social embedment 
+and the exceptional dynamics of innovation and diffusion as men-
+tioned in [27]. These will impact the baseline for the reference ac-
+tivity, the future use of ICT, and rebound. Specifically, for base-
+lines, the potential impact from policy and other technology is per-
+haps most evident for a projection-based baseline (case iii) in Fig. 
+3a of Part I. In principle, a strong development of technology 
+could lead to point iii) being placed far below point i) – a baseline 
+fixed according to the conditions at the introduction of the ICT 
+service. This would have been the case e.g. if looking at NOx-
+emission projections at the time of the introduction of catalytic 
+converters in cars. Similarly, the baseline can also be affected by 
+policy changes - a baseline can look quite differently with or with-
+out accounting for the introduction of various environmental taxes 
+or regulations. The importance of policy for a study of the future 
+impact of an ICT service is thus crucial. Policy can directly support 
+or counteract a specific service and that policy can entirely change 
+the context in which a service is expected to function. As challeng-
+ing as it appears to consider such factors, the first step is to trans-
+parently list any assumptions made in this direction. 
+6.2 Extrapolating the principles to other impact 
+types 
+The article focused on GHG emissions. This measure was taken for 
+simplicity, but many of the topics addressed seem equally relevant 
+to other environmental impact categories. Applying the assessment 
+principles postulated here to any other type of environmental im-
+pact would be straightforward. Furthermore, the entire frame of 
+thoughts could provide input for assessing the socially enabling 
+effects of ICT services, and could show how companies contribute 
+to the Sustainable Development Goals [31] for which ICT is ex-
+pected to play a major role [32]. Further research is needed to in-
+vestigate such an extended use of the principles defined here. 
+7 CONCLUSION 
+Starting from the ETSI/ITU framework with suggested enhance-
+ments in line with Part I, this article identified challenges for un-
+derstanding the environmental effects induced by multiple ICT 
+services through substitution or optimization of reference activi-
+ties. Beyond identifying common flaws in existing assessments, 
+the article put forward solutions to help establish a more rigorous 
+and comprehensive methodology for assessing the induced effects 
+of several ICT services, in particular by companies wanting to un-
+derstand the effects induced by their services. 
+On this multi-service level, the focus was on the identification 
+of ICT services and aggregation of services addressing the same 
+emissions. For the special case of company claims, the main chal-
+lenge addressed was the allocation between all actors contributing 
+to a service. A novel allocation solution was proposed which con-
+53
+
+=== PDF PAGE 9 ===
+A Methodology for Assessing the Environmental Effects Induced by 
+ICT Services – Part II: Multiple Services and Companies 
+ICT4S2020, June 21-26, 2020, Bristol, United Kingdom 
+ 
+ 
+siders layers of contributors with different roles. Solutions are also 
+proposed for the subsequent aggregation of services in order to es-
+timate a company´s overall induced effect. Our contribution offers 
+guidance to practitioners, making them aware of the common pit-
+falls, and of principles to avoid them. This guidance is summarized 
+into a workflow for company-level assessments. Although our 
+methodology does not provide a cookbook recipe for all steps 
+along the way, the conceptualization should increase awareness 
+regarding the complexities of assessing induced effects of multiple 
+ICT services. 
+ACKNOWLEDGEMENTS 
+The authors wish to thank Dr. Åsa Moberg for general feedback on 
+earlier versions of this article. The authors are also thankful for the 
+support from Prof. Radu Craiu regarding statistical methods for 
+volunteer biases, and Dr. Dragoș Radu regarding econometric 
+models for discriminating among influencing factors. This research 
+was financed by the organizations of the authors and with co-
+funding for the KTH-part from Vinnova, Sweden's innovation 
+agency.  
+ 
+REFERENCES 
+[1] Vlad C. Coroamă, Pernilla Bergmark, Mattias Höjer, and Jens Malmodin. 2020. 
+A Methodology for Assessing the Environmental Effects Induced by ICT Ser-
+vices, Part I: Single Services. In the proceedings of 7th International Conference 
+on ICT for Sustainability (ICT4S 2020), Bristol, UK, 2020. ACM. 
+[2] Johan Rockström, Owen Gaffney, Joeri Rogelj, Malte Meinshausen, Nebusja 
+Nakicenovic, and Hans Joachim Schellnhuber. 2017. A roadmap for rapid decar-
+bonization. 
+Science, 
+vol. 
+355, 
+no. 
+6331, 
+pp. 
+1269-1271. 
+DOI:https://doi.org/10.1126/science.aah3443 
+[3] Roland Hischier and Lorenz M. Hilty. Environmental Impacts of an International 
+Conference, 2002. Environmental Impact Assessment Review, vol. 22, pp. 543-
+557. DOI:https://doi.org/10.1016/S0195-9255(02)00027-6 
+[4] Vlad C. Coroamă, Lorenz M. Hilty, and Martin Birtel. 2012. Effects of Internet-
+Based Multiple-Site Conferences on Greenhouse Gas Emissions. Telematics & 
+Informatics, vol. 29, no. 4, pp. 362-374. 
+[5] Jens Malmodin, Pernilla Bergmark, Nina Lövehagen, Mine Ercan, and Anna 
+Bondesson. 2014. Considerations for macro-level studies of ICT´s enabling po-
+tential. In proceedings of the 2nd International Conference on ICT for Sustaina-
+bility (ICT4S 2014), August 24-27, 2014, Stockholm, Sweden. Atlantis Press. 
+DOI:https://dx.doi.org/10.2991/ict4s-14.2014.22  
+[6] GESI. 2008. SMART 2020: Enabling the Low Carbon Economy in the Infor-
+mation 
+Age. 
+Available: 
+www.theclimategroup.org/what-we-
+do/publications/smart2020-enabling-the-low-carbon-economy-in-the-
+information-age/ 
+[7] GESI. 2012. SMARTer2020: The Role of ICT in Driving a Sustainable Future. 
+Retrieved from http://gesi.org/SMARTer2020 
+[8] GESI and Accenture Strategy, 2015. #SMARTer2030 – ICT Solutions for 21st 
+Century Challenges. Retrieved from http://smarter2030.gesi.org/ 
+[9] European Commission. 2008. Addressing the Challenge of Energy Efficiency 
+through Information and Communication Technologies. Communication from 
+the Commission to the European Parliament, the Council, the European Econom-
+ic and Social Committee and the Committee of the Regions. Retrieved from 
+https://ec.europa.eu/information_society/activities/sustainable_growth/docs/com
+_2008_241_all_lang/com_2008_241_1_en.pdf. 
+[10] Adrien Beton, Cécile Des Abbayes, Sanáee Iyama, Lutz Stobbe, Sebastian 
+Gallehr, and Lutz Günter Scheidt. 2008. Impacts of Information and Communi-
+cation Technologies on Energy Efficiency. BioIntelligence Service for European 
+Commission 
+DG 
+INFSO. 
+Retrieved 
+from 
+ftp://ftp.cordis.europa.eu/pub/fp7/ict/docs/sustainable-growth/ict4ee-final-
+report_en.pdf. 
+[11] Organisation for Economic Co-operation and Development (OECD). 2009. 
+Measuring the Relationship between ICT and the Environment. Retrieved from 
+http://www.oecd.org/sti/43539507.pdf 
+[12] Dennis Pamlin. 2002. Sustainability at the Speed of Light. WWF, Sweden. Re-
+trieved from http://assets.panda.org/downloads/wwf_ic_1.pdf. 
+[13] Dennis Pamlin and Katalin Szomolányi. 2006. Saving the Climate @ the Speed 
+of 
+Light. 
+WWF 
+Sweden 
+2006, 
+Retrieved 
+from 
+http://assets.panda.org/downloads/road_map_speed_of_light_wwf_etno.pdf. 
+[14] Dennis Pamlin and Suzanne Pahlman. 2008. Outline for the first global IT strat-
+egy 
+for 
+CO2 
+reductions. 
+Retrieved 
+from 
+http://assets.panda.org/downloads/global_strategy_for_the_1st__billion_tonnes_
+with_ict__by_wwf.pdf 
+[15] British 
+Telecom. 
+2014. 
+Net 
+Good. 
+Retrieved 
+from 
+http://www.btplc.com/betterfuture/betterfuturereport/section/summaries/Net%20
+Good.pdf 
+[16] Telstra. 2014. Connecting with a Low-Carbon Future. 
+[17] AT&T. 2017. Measuring the Carbon Abatement Potential of AT&T’s Products 
+and Services – Methodology to Track Progress Toward AT&T’s 10X Goal.  Re-
+trieved 
+from 
+https://about.att.com/content/dam/csr/otherpdfs/ATT-10x-
+Methodology-2017.pdf. 
+[18] Andie Stephens and Veronica Thieme. 2018. Framework for Assessing Avoided 
+Emissions. Accelerating innovation and disruptive low- and zero-carbon solu-
+tions. Part 2: Draft methodology for calculating avoided emissions. Mission In-
+novation 
+Solution 
+Framework, 
+Retrieved 
+from 
+https://www.misolutionframework.net/downloads/MI_Solutions_Framework_pt2
+_Draft_methodology_for_calculating_avoided_emissions_v2018-1.pdf. 
+[19] European Telecommunication Standards Institute Environmental Engineering 
+(ETSI EE). 2015. Life Cycle Assessment (LCA) of ICT equipment, networks and 
+services; General methodology and common requirements. ETSI ES 203 199 
+(02/2015): Version 1.3.1. 
+[20] International Telecommunication Union Standardization Sector (ITU-T). 2014. 
+Methodology for environmental life cycle assessments of information and com-
+munication technology goods, networks and services. ITU-T L.1410. 
+[21] Eric Williams. 2011. Environmental effects of information and communications 
+technologies. 
+Nature, 
+vol. 
+479, 
+no. 
+7373, 
+pp. 
+354-358. 
+DOI:https://doi.org/10.1038/nature10682 
+[22] International Telecommunication Union Standardization Sector (ITU-T). 2012. 
+Methodology for energy consumption and greenhouse gas emissions impact as-
+sessment of information and communication technologies in organizations. ITU-
+T L.1420. 
+[23] International Organisation for Standardization (ISO). 2006. Greenhouse gases – 
+Part 1: Specification with guidance at the organization level for quantification 
+and reporting of greenhouse gas emissions and removals. ISO 14064-1:2006 
+[24] GHG Protocol. 2011. Corporate Value Chain (Scope 3) Accounting and Report-
+ing Standard. Supplement to the GHG Protocol Corporate Accounting and Re-
+porting Standard. 
+[25] International Telecommunication Union Standardization Sector (ITU-T). 2015. 
+Methodology for environmental impact assessment of information and commu-
+nication technologies at city level. ITU-T L.1440. 
+[26] The Economist. 2010. Out of thin air. The behind-the-scenes logistics of Kenya’s 
+mobile-money 
+miracle. 
+The 
+Economist. 
+Available: 
+http://www.economist.com/node/16319635 
+[27] Jan Bieser and Lorenz M. Hilty. 2018. Assessing Indirect Environmental Effects 
+of Information and Communication Technology (ICT): A Systematic Literature 
+Review. Sustainability, vol. 10, no. 8. DOI: https://doi.org/10.3390/su10082662 
+[28] International Telecommunication Union (ITU). 2013. The case of Korea: the 
+quantification of GHG reduction effects achieved by ICTs. International Tele-
+communication 
+Union. 
+Retrieved 
+from 
+http://www.itu.int/dms_pub/itu-
+t/oth/0b/11/T0B110000243301PDFE.pdf. 
+[29] Robert. M. Solow. 1957. Technical Change and the Aggregate Production Func-
+tion. The Review of Economics and Statistics, vol. 39, no. 3, pp. 312-320, 1957. 
+[30] R. J. Barro, "Economic Growth in a Cross Section of Countries," The Quarterly 
+Journal of Economics, vol. 106, no. 2, pp. 407-443, 1991. DOI: 
+https://doi.org/10.2307/1926047 
+[31] United Nations. 2015. Sustainable Development Goals. Retrieved from 
+https://sustainabledevelopment.un.org/topics 
+[32] Earth Institute. 2015. ICT and SDGs. How Information and Communications 
+Technology can Achieve the Sustainable Development Goals. Retrieved from 
+http://www.ericsson.com/res/docs/2015/ict-and-sdg-interim-report.pdf. 
+ 
+ 
+54
+
+=== PDF PAGE 10 ===
+ICT4S2020, June 21-26, 2020, Bristol, United Kingdom 
+P. Bergmark, V. C. Coroamă et al. 
+ 
+ 
+ 
+ APPENDIX: EQUATION OVERVIEW 
+ 
+This appendix collects the different equations from Part I [1] and 
+Part II (this paper) of the article. 
+ 
+Table 1. Equation overview 
+(1) 
+E(Si|Ai) = FP(Ai) – FP(Si) 
+Basic 
+ETSI/ITU 
+equation 
+(2) 
+E(Si|Ai) = (FP(Ai, M)+FP(Ai, N)) – 
+(FP(Ai, N) + FP(Si, M)) = FP(Ai, M) – 
+FP(Si, M) 
+Introduction of par-
+tial substitution 
+(3) 
+E(Si|Ai) = (FP(Ai, M)+FP(Ai, N)) – 
+(FP(Ai, N) + FP(Ai’,M) + FP(Si, M)) = 
+FP(Ai, M) – (FP(Ai’, M)  
+  + FP(Si, M)) 
+Introduction of opti-
+mization 
+(4) 
+EX(Si|Ai) =  (FP(Ai,MX)+FP(Ai,NX))–
+(FP(Ai,NX)+FP(Ai’,MX)+FP(Si,MX)) = 
+FP(Ai, MX) – (FP(Ai’, MX)+ FP (Si,MX))   
+Introduction of time 
+perspective 
+(5) 
+EX(Si|Ai) = ẽmod(Si|Ai) * |MX| 
+ 
+Introduction of mod-
+elling approach 
+(6) 
+EX(Si|Ai) = ẽCS(Si|Ai) * |MX| 
+Introduction of case 
+study approach 
+(7) 
+ej(Si|Ai) = fpj(Ai) – ((fpj(Ai’)+fpj(Si)) 
+Introduction of per-
+usage effect 
+(8) 
+ECS(Si|Ai) =  ∑
+𝑒𝑒𝑗𝑗(
+𝑗𝑗∈𝑀𝑀𝐶𝐶𝐶𝐶
+𝑆𝑆𝑖𝑖|𝐴𝐴𝑖𝑖) 
+= ∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈𝑀𝑀𝐶𝐶𝐶𝐶
+𝐴𝐴𝑖𝑖) −(𝑓𝑓𝑓𝑓𝑗𝑗(𝐴𝐴𝑖𝑖
+′) + 𝑓𝑓𝑓𝑓𝑗𝑗(𝑆𝑆𝑖𝑖)))  
+Summing 
+up 
+per-
+usage effects to a 
+case study effect 
+(9) 
+ẽCS(Si|Ai) = ECS(Si|Ai) / |MCS| = 
+(∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈𝑀𝑀𝐶𝐶𝐶𝐶
+𝐴𝐴𝑖𝑖) −(𝑓𝑓𝑓𝑓𝑗𝑗(𝐴𝐴𝑖𝑖
+′) + 𝑓𝑓𝑓𝑓𝑗𝑗(𝑆𝑆𝑖𝑖)))) / 
+|MCS| 
+Calculating average 
+per-usage case study 
+effect 
+(10) 
+EX(Si|Ai) = ẽCS(Si|Ai) * |MX| =  
+ECS(Si|Ai) * |Mx|/|MCS| =  
+(∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈𝑀𝑀𝐶𝐶𝐶𝐶
+𝐴𝐴𝑖𝑖) −(𝑓𝑓𝑓𝑓𝑗𝑗(𝐴𝐴𝑖𝑖
+′) + 𝑓𝑓𝑓𝑓𝑗𝑗(𝑆𝑆𝑖𝑖)))) * 
+|Mx|/|MCS| 
+Extrapolation of a 
+case study to a ser-
+vice level 
+(11) 
+EX(Si|Ai) = kX * ẽCS(Si|Ai) * |MX| 
+Expanding (6), the 
+introduction of the 
+case study approach 
+(also reflected in the 
+first part of (10)), 
+with case study qual-
+ity coefficient 
+(12) 
+EX(Si|Ai) = kX * ECS(Si|Ai) * |Mx| / |MCS| 
+= kX*(∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈𝑀𝑀𝐶𝐶𝐶𝐶
+𝐴𝐴𝑖𝑖) −(𝑓𝑓𝑓𝑓𝑗𝑗(𝐴𝐴𝑖𝑖
+′) +
+𝑓𝑓𝑓𝑓𝑗𝑗(𝑆𝑆𝑖𝑖)))) *|MX|/|MCS| 
+Expanding 
+second 
+and third part of (10) 
+with case study coef-
+ficient 
+(13) 
+EX(Si|Ai) =  
+FP(Ai, MX) – FP(Si, MX + RX) 
+Introducing rebound 
+for substitution 
+(14)  
+EX(Si|Ai) = 
+FP(Ai, MX) – (FP(Ai’, MX + RX) + 
+FP(Si, MX + RX)) 
+Introducing rebound 
+for optimization 
+(15) 
+EX(Si|Ai) =  
+FP(Ai, MX + RX) – (FP(Ai’, MX + RX) +  
+FP(Si, MX + RX)) 
+Illustration 
+of 
+the 
+(non-correct) 
+over-
+stated effect 
+(16) 
+ECS(Si|Ai) =∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈𝑀𝑀𝐶𝐶𝐶𝐶
+𝐴𝐴𝑖𝑖) −
+(𝑓𝑓𝑓𝑓𝑗𝑗(𝐴𝐴𝑖𝑖
+′) + 𝑓𝑓𝑓𝑓𝑗𝑗(𝑆𝑆𝑖𝑖))) −
+∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈𝑅𝑅𝐶𝐶𝐶𝐶
+𝑆𝑆𝑖𝑖) + 𝑓𝑓𝑓𝑓𝑗𝑗(𝐴𝐴𝑖𝑖
+′)) = 
+∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈𝑀𝑀𝐶𝐶𝐶𝐶
+𝐴𝐴𝑖𝑖)) −
+ ∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈(𝑀𝑀𝐶𝐶𝐶𝐶,𝑅𝑅𝐶𝐶𝐶𝐶)
+𝑆𝑆𝑖𝑖) + 𝑓𝑓𝑓𝑓𝑗𝑗(𝐴𝐴𝑖𝑖
+′))  
+Expanding 
+case 
+study effect (8) with 
+direct rebound 
+(17) 
+EX(Si|Ai) =  
+kX * ( ∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈𝑀𝑀𝐶𝐶𝐶𝐶
+𝐴𝐴𝑖𝑖)) −
+∑
+(𝑓𝑓𝑓𝑓𝑗𝑗(
+𝑗𝑗∈(𝑀𝑀𝐶𝐶𝐶𝐶,𝑅𝑅𝐶𝐶𝐶𝐶)
+𝑆𝑆𝑖𝑖) + 𝑓𝑓𝑓𝑓𝑗𝑗(𝐴𝐴𝑖𝑖
+′)) ) * 
+|MX| / |MCS| 
+Expanding 
+calcula-
+tion of the induced 
+effect at a service 
+level (12) derived 
+from a case study 
+with direct rebound 
+(18) 
+𝐸𝐸𝑋𝑋(𝑆𝑆1 ∪… ∪𝑆𝑆 𝑛𝑛|𝐴𝐴𝑘𝑘) = 
+𝐹𝐹𝐹𝐹(𝐴𝐴𝑘𝑘) ∗ቀ1 −∏
+ቀ1 −
+𝐸𝐸𝑋𝑋(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+𝐹𝐹𝐹𝐹(𝐴𝐴𝑘𝑘) ቁ
+𝑛𝑛
+𝑖𝑖=1
+ቁ  
+Gradual aggregation 
+for several services 
+modifying the same 
+activity 
+(19) 
+𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) =
+𝐸𝐸𝑋𝑋൫𝑆𝑆𝑖𝑖ห𝐴𝐴𝑘𝑘൯
+∑
+𝐸𝐸𝑋𝑋൫𝑆𝑆𝑙𝑙ห𝐴𝐴𝑘𝑘൯
+𝑛𝑛
+𝑙𝑙=1
+∗
+𝐸𝐸𝑋𝑋(𝑆𝑆1 ∪… ∪𝑆𝑆 𝑛𝑛|𝐴𝐴𝑘𝑘)  
+=
+𝐸𝐸𝑋𝑋(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+∑
+𝐸𝐸𝑋𝑋(𝑆𝑆𝑙𝑙|𝐴𝐴𝑘𝑘)
+𝑛𝑛
+𝑙𝑙=1
+∗𝐹𝐹𝐹𝐹(𝐴𝐴𝑘𝑘) ∗
+ቀ1 −∏
+ቀ1 −
+𝐸𝐸𝑋𝑋(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+𝐹𝐹𝐹𝐹(𝐴𝐴𝑘𝑘) ቁ
+𝑛𝑛
+𝑖𝑖=1
+ቁ  
+Deriving the individ-
+ual service´s share of 
+the joint effect on 
+one activity 
+(20) 
+𝐸𝐸𝑋𝑋(𝑆𝑆1 ∪… ∪𝑆𝑆 𝑛𝑛|𝐴𝐴𝑘𝑘) = ∑
+𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+𝑛𝑛
+𝑖𝑖=1
+  
+Deriving the overall 
+effect on one activity 
+through adding indi-
+vidual contributions 
+of each service to get 
+the joint effect 
+(21) 
+𝐸𝐸𝑋𝑋(𝑆𝑆1. . 𝑆𝑆 𝑛𝑛| 𝐴𝐴1. . 𝐴𝐴𝑚𝑚) = ∑
+(
+𝑚𝑚
+𝑘𝑘=1 𝐹𝐹𝐹𝐹(𝐴𝐴𝑘𝑘) ∗  
+ቀ1 −∏
+ቀ1 −
+𝐸𝐸𝑋𝑋(𝑆𝑆𝑖𝑖,𝐴𝐴𝑘𝑘)
+𝐹𝐹𝐹𝐹(𝐴𝐴𝑘𝑘) ቁ
+𝑛𝑛
+𝑖𝑖=1
+ቁ)  
+Gradual aggregation 
+for several services 
+modifying a set of 
+activities 
+(22) 
+𝐸𝐸𝑋𝑋(𝑆𝑆1. . 𝑆𝑆 𝑛𝑛| 𝐴𝐴1. . 𝐴𝐴𝑚𝑚 ) =
+∑
+∑
+𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+𝑚𝑚
+𝑘𝑘=1
+𝑛𝑛
+𝑖𝑖=1
+  
+Deriving the overall 
+effect on a set of 
+activities 
+through 
+adding the individual 
+contributions of each 
+service to calculate 
+the joint effect 
+(23) 
+𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) =
+1
+4 ∗𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)  
+ 
+Per-service 
+alloca-
+tion to A-level 
+(24) 
+𝐸𝐸𝐸𝐸𝑋𝑋,𝐶𝐶𝐶𝐶
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) = ∑
+𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+𝑅𝑅𝑅𝑅
+  
+A-level role aggrega-
+tion to service level 
+(25) 
+𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅,𝐵𝐵𝐵𝐵𝑗𝑗
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) =
+1
+|𝐵𝐵𝐵𝐵| ∗
+1
+4 ∗𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)  
+Per-service 
+alloca-
+tion to B-level 
+(26) 
+𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) =
+∑
+∑𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅,𝐵𝐵𝐵𝐵𝑗𝑗
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+R
+BBj
+  
+B-level role aggrega-
+tion to service level 
+(27) 
+𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘) = 𝐸𝐸𝑋𝑋
+∗(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)  
+C-level role aggrega-
+tion to service level 
+(28) 
+𝐸𝐸𝐸𝐸𝑋𝑋,𝐶𝐶𝐶𝐶(𝑆𝑆1. . 𝑆𝑆 𝑛𝑛| 𝐴𝐴1. . 𝐴𝐴𝑚𝑚) =
+∑
+∑
+𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+𝑚𝑚
+𝑘𝑘=1
+𝑛𝑛
+𝑖𝑖=1
+  
+Aggregation of A-
+level contributions to 
+a company level  
+(29) 
+𝐸𝐸𝐸𝐸𝑋𝑋,𝐶𝐶𝐶𝐶(𝑆𝑆1.. 𝑆𝑆 𝑛𝑛| 𝐴𝐴1. . 𝐴𝐴𝑚𝑚) =
+∑
+∑
+𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+𝑚𝑚
+𝑘𝑘=1
+𝑛𝑛
+𝑖𝑖=1
+  
+Aggregation of B-
+level contributions to 
+a company level 
+(30) 
+𝐸𝐸𝐸𝐸𝑋𝑋,𝐶𝐶𝐶𝐶(𝑆𝑆1. . 𝑆𝑆 𝑛𝑛| 𝐴𝐴1. . 𝐴𝐴𝑚𝑚) =
+∑
+∑
+𝐸𝐸𝐸𝐸𝑋𝑋,𝑅𝑅𝑅𝑅
+∗
+(𝑆𝑆𝑖𝑖|𝐴𝐴𝑘𝑘)
+𝑚𝑚
+𝑘𝑘=1
+𝑛𝑛
+𝑖𝑖=1
+  
+ 
+Aggregation of C-
+level contributions to 
+a company level 
+ 
+55

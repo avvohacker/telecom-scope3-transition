@@ -1,0 +1,1939 @@
+
+=== PDF PAGE 1 ===
+R E S E A R C H A N D A N A LYS I S
+Greenhouse Gas Emissions
+and Operational Electricity
+Use in the ICT and
+Entertainment & Media
+Sectors
+Jens Malmodin, Åsa Moberg, Dag Lund´en, G¨oran Finnveden,
+and Nina L¨ovehagen
+Keywords:
+climate change
+industrial ecology
+information and communication
+technology (ICT)
+life cycle assessment (LCA)
+technology and environment
+telecommunications
+Supporting information is available
+on the JIE Web site
+Address correspondence to:
+Åsa Moberg
+Division of Environmental Strategies
+Research–fms
+Department of Urban Planning and
+Environment
+KTH, Royal Institute of Technology
+Stockholm, 100 44
+Sweden
+asa.moberg@abe.kth.se
+c⃝2010 by Yale University
+DOI: 10.1111/j.1530-9290.2010.00278.x
+Volume 14, Number 5
+Summary
+The positive and negative environmental impacts of informa-
+tion and communication technology (ICT) are widely debated.
+This study assesses the electricity use and greenhouse gas
+(GHG) emissions related to the ICT and entertainment &
+media (E&M) sectors at sector level, including end users, and
+thus complements information on the product level. GHGs
+are studied in a life cycle perspective, but for electricity use,
+only the operational use is considered. The study also consid-
+ers which product groups or processes are major contributors.
+Using available data and extrapolating existing ﬁgures to the
+global scale for 2007 reveals that the ICT sector produced
+1.3% of global GHG emissions in 2007 and the E&M sec-
+tor 1.7%. The corresponding ﬁgures for global electricity use
+were 3.9% and 3.2%, respectively. The results indicate that
+for the ICT sector, operation leads to more GHG emissions
+than manufacture, although impacts from the manufacture of
+some products are signiﬁcant. For the E&M sector, operation
+of TVs and production of printed media are the main reasons
+for overall GHG emissions. TVs as well as printed media, with
+the estimations made here, led to more GHG emissions on
+a global level in 2007 than PCs (manufacture and operation).
+A sector study of this type provides information on a macro
+scale, a perspective easily lost when considering, for exam-
+ple, the product-related results of life cycle assessments. The
+macro scale is essential to capture changes in total consump-
+tion and use. However, the potential of the ICT sector to help
+decrease environmental impacts from other sectors was not
+included in the assessment.
+770
+Journal of Industrial Ecology
+www.wileyonlinelibrary.com/journal/jie
+
+=== PDF PAGE 2 ===
+R E S E A R C H A N D A N A LYS I S
+Introduction
+The concentration of carbon dioxide (CO2)
+in the atmosphere is increasing and the climate is
+changing (IPCC 2007). In order to reach the two-
+degree target (i.e., limit the temperature increase
+to 2 degrees Celsius), considerable and fairly dis-
+tributed reductions are needed on a global level.
+For a country like Sweden, reductions on the or-
+der of 85% or more may be necessary by the year
+2050 (Åkerman et al. 2007). These are drastic re-
+ductions, truly challenging, and will involve all
+sectors in society. In order to provide a basis for
+suggestions for improvement and to monitor con-
+sequences of actions and everyday practices, mea-
+surements and estimates of emissions from differ-
+ent sources need to be made. On a global level,
+ﬁgures on greenhouse gas (GHG) emissions are
+often aggregated; large and/or energy-intensive
+industry sectors such as production of different
+metals, pulp and paper, and food are speciﬁcally
+reported on (IPCC 2007).
+The information and communication tech-
+nology (ICT) sector is currently growing and de-
+veloping fast. This sector is of interest because
+it is growing and because it makes it possible to
+achieve reductions in GHG emissions in other
+sectors by providing solutions that may substi-
+tute travel, transport, physical products, and so
+forth (e.g., Berkhout and Hertin 2004; Hilty et al.
+2006). However, it is not always clear if substi-
+tution actually takes place or if new products are
+added on. Environmental assessments on a prod-
+uct level indicate that user practices may inﬂu-
+ence the possibility for ICT solutions to achieve
+environmental improvements (for examples re-
+lated to media, see, e.g., Moberg 2010). In order
+to learn more about the environmental impact re-
+lated to the ICT sector globally, product-related
+studies should therefore be complemented with
+macroscale studies considering global environ-
+mental impact related to the sector. In this way
+the environmental impacts of the whole sector
+can be monitored.
+In order to reduce emissions of gases contribut-
+ing to climate change, it is important to know in
+which parts of society and connected to what
+activities the emissions occur. For strategic de-
+cision making, it is important for the sector to
+recognize the contributions from different prod-
+uct groups and from different life cycle phases. A
+sector analysis can provide information on the to-
+tal emissions from the sector compared with the
+total global emissions. It can also be used to iden-
+tify which product groups and which life cycle
+phases are most important from an environmen-
+tal perspective. Policy makers and managers can
+use this information in order to focus their efforts
+on the most important sectors, products, and life
+cycle phases. If the analysis is repeated, the sector
+analyses can also be used to monitor the devel-
+opment over time. Other forms of analysis could
+provide further learning, complementing product
+and sector studies.
+There are a number of estimations of the
+CO2 emissions and energy use of the ICT sec-
+tor globally (Gartner 2007; Global eSustain-
+ability Initiative [GeSI] 2008; Buttazzoni 2008).
+However, these are often based on rough, un-
+speciﬁed, obsolete data and on extrapolations,
+without taking into account increasing function-
+ality and efﬁciency in new technology. The trans-
+parency of these reports is also low in some cases
+(e.g., Gartner 2007). The manufacturing phase
+of ICT-related products is generally not included
+or is included in a rough way. There are several
+studies regarding environmental impacts of ICT-
+related goods and services speciﬁcally (see, e.g.,
+Scharnhorst 2008 for a review of life cycle assess-
+ments [LCAs], LCAs in the ﬁeld of telecommu-
+nication). There are also several product-focused
+studies on electronic and printed media (e.g.,
+Gard and Keoleian 2003; Reichart and Hischier
+2003; Toffel and Horvath 2004; Enroth 2009;
+Moberg et al. 2010). In the scientiﬁc literature
+we know of few studies on the sector level and
+none that cover the entire sector in detail. There
+is thus a need for a comprehensive and updated
+study with greater transparency.
+When assessing the environmental impact of
+a sector, a ﬁrst important step is to deﬁne the sec-
+tor. Different and incomplete deﬁnitions have
+previously been used for the ICT sector. There
+is an increasing overlap between the ICT and
+the entertainment and media (E&M) sectors.
+The media sector has become a pioneer regard-
+ing use of ICT (Lindqvist et al. 2003), and me-
+dia is indeed a means of communication. Me-
+dia can be described as content, that is, some
+kind of message, that is created, distributed, and
+Malmodin et al., GHGs and Electricity Use in ICT and E&M Sectors
+771
+
+=== PDF PAGE 3 ===
+R E S E A R C H A N D A N A LYS I S
+accessed. To a large extent, access was previously
+enabled by platforms such as TV, radio, and pa-
+per. These platforms are now complemented by
+personal computers (PCs), mobile phones, and
+other devices, and distribution is to an increasing
+degree performed using the Internet. It can be
+argued that a large proportion of the active use of
+PCs and the Internet (e.g., gaming, videos, etc.)
+would be more accurately labeled E&M rather
+than ICT. The use of the Internet for video and
+ﬁlm distribution as well as E&M purposes is in-
+creasing rapidly and will increase further. The
+same trend is noticed for mobile phones and other
+mobile applications (Anonymous 2009a, 2009b).
+Conversely, some areas of E&M could be labeled
+ICT. Still, although there is a clear overlap, there
+are also distinctive features. There are ICT solu-
+tions that are used in other sectors, and there
+are media platforms that are not primarily based
+on ICT. It can therefore be useful to study both
+sectors in parallel.
+The aim of this study is to assess global op-
+erational electricity use and GHG emissions in
+the ICT and E&M sectors and compare these
+with the corresponding total global data. The
+aim is also to identify the main product groups
+or processes, as well as life cycle phases, giving
+rise to major operational electricity use and GHG
+emissions.
+Methodology
+General
+Different approaches can be chosen for assess-
+ing the environmental impact of a sector in a life
+cycle perspective. A distinction can be made be-
+tween top-down and bottom-up approaches. In
+top-down approaches, the starting point is gen-
+erally data from ofﬁcial statistics and the system
+of environmental and economic accounts, which
+are allocated to different sectors through the use
+of input-output (I-O) analysis (Engstr¨om et al.
+2007). Bottom-up approaches typically start with
+products and services of the sector, and informa-
+tion from LCAs is aggregated to the sector as a
+whole (cf. Sepp¨al¨a et al. 2002). Top-down ap-
+proaches require statistical data that typically are
+available nationally. For global assessments, such
+data are typically not available, and bottom-up
+studies may be more feasible. Depending on the
+level of aggregation, top-down studies may also
+have a drawback in that different product groups
+are not identiﬁable. In this study, a bottom-up
+perspective was mainly used. The starting point
+was the products and services that are in oper-
+ation in the sectors. Data were gathered from
+available studies on parts of the ICT and E&M
+sectors, including LCAs, reports from companies
+and organizations, and other studies based on cur-
+rent practices.
+Another aspect of sector deﬁnition is whether
+only impact within the sector is considered, or
+whether a life cycle perspective is used. In the
+latter case, impact from production and use of
+products within the sector should be consid-
+ered, as well as impacts from extraction of raw
+materials, production of energy carriers, waste
+management, and so forth. In this study, GHG
+emissions in the life cycle phases raw mate-
+rial acquisition, manufacturing, distribution, and
+use were considered. Emissions relating to ﬁnal
+disposal of products were not covered. For the
+ICT sector, business activities (ofﬁces, stores),
+research and development (R&D), employee
+travel, and so forth were included in the results,
+but this was not possible for the whole E&M sec-
+tor. We have not included potential reduction
+of heating requirements in buildings as a result of
+the heat generated by computers and other equip-
+ment. GHG emissions were covered as far as pos-
+sible, although in some cases only CO2 emissions
+were available and therefore used. The emissions
+from electricity generation, which constitutes a
+major part of total emissions, include all GHGs.
+For estimations of operational electricity, only
+operation of equipment, including networks, was
+included. Thus, any electricity use associated
+with manufacturing and network operator activ-
+ities was not considered.
+This study presents estimations for the year
+2007. Since data were not always available for
+2007, extrapolations have been made. Most of
+the data used were from 2005. By choosing 2005
+as a baseline year, it was possible to get published
+data from the same year for the majority of the
+subsectors investigated, making extrapolations to
+2007 more consistent.
+We deﬁne standby as all modes that are not
+active (including off mode).
+772
+Journal of Industrial Ecology
+
+=== PDF PAGE 4 ===
+R E S E A R C H A N D A N A LYS I S
+Table 1 Key Parameters for Products Manufactured in 2007 and Total Products in Use Mid-2007
+Mobile telecom
+Mobile subscriptions
+and mobile phones in
+use
+2.7 billion subscriptions in use end of 2006, 3.2 billion subscriptions in use
+end of 2007.
+In this study we assumed 2.95 billion subscriptions (assumed equal to mobile
+phones in use) in mid-2007 (Eskilsen et al. 2009).
+Mobile phones shipped
+1.15 billion shipped in 2007 (Eskilsen et al. 2009) (assumed to be equal to
+number produced).
+Fixed telecom
+Fixed lines
+1.3 billion subscriptions (Eskilsen et al. 2009).
+Broadband lines and
+broadband modems
+250 million subscriptions end of 2006, 350 million subscriptions end of 2007
+(Point-topic 2008) Also includes cable-TV broadband.
+In the study, we assumed 300 million subscriptions and the same number of
+broadband modems in use in mid-2007.
+Broadband customer
+premises equipment
+(CPE) shipped
+(modems/routers)
+150 million units (Research and Markets 2008),
+100 million modems assumed, based on broadband subscription growth, gives
+50 million home routers.
+Cordless phones shipped
+and in use
+180 million shipped in 2007 (assumed to be equal to number produced) (MZA
+Consultants 2008).
+800 million assumed in use based on 179 million in use in United States in
+2005 (Roth and McKenney 2007), scaled up with U.S./global PC ratio and
+extrapolated to 2007.
+PBXs, faxes, and various
+business systems in
+use
+No new market research has been carried out. U.S. ﬁgures for equipment in
+use in 2002 (Roth et al. 2002) have been scaled up using U.S./global PC
+ratio in 2002, no increase assumed.
+PCs
+PCs shipped
+270 million in 2007, of which:
+150 million were desktops,
+120 million were laptops, 60% commercial (IDC 2008).
+PC monitors shipped
+180 million in 2007, of which:
+160 million were LCD, 20 million were CRT (Display Search 2008).
+PCs in use
+1.05 billion in 2007 assumed in this study based on data from CIA (2009) and
+Gartner (2005).
+60% assumed to be used in homes, based on 58% in U.S. homes in 2005
+(Roth and McKenney 2007).
+Data centers, enterprise networks, and transport networks
+Servers shipped
+10 million in 2007 (IBM 2007).
+Servers in use
+35 million units in 2007 (IBM 2007).
+TVs
+TVs in use
+1.7 billion (Eskilsen et al. 2009)
+About 10% LCD/PDP TVs, based on LCD/PDP TVs shipped in 2007 (Display
+Search 2008).
+TVs shipped
+200 million divided into:
+110 million CRT, 80 million LCD, 10 million PDP (Display Search 2008).
+TV peripherals shipped
+140 million STBs (set-top-boxes) (Research in China 2009).
+$10 billion market value assumed, based on ﬁgures for 2006 from Britton and
+McGonegal (2006).
+120 million DVD players, $13 billion market value (Herbert 2009).
+Game consoles, $13 billion market value (IFA 2008).
+Home theater market value $7 billion.
+A total of 300 million units, about $50 billion total market value assumed in
+the study.
+Continued
+Malmodin et al., GHGs and Electricity Use in ICT and E&M Sectors
+773
+
+=== PDF PAGE 5 ===
+R E S E A R C H A N D A N A LYS I S
+Table 1 Continued
+Cable-TV subscriptions
+410 million end 2007 (Eskilsen et al. 2009). In this study we assumed 375
+million in mid-2007.
+TV services market
+value
+$375 billion, assumption based on $354 billion in 2006 (PWC 2006).
+Printed media
+Paper production and
+printing
+157 million tonnes of graphic and newsprint paper in 2007 (Cr`evecoeur 2009;
+CEPI 2008).
+Home printers shipped
+100 million (IDC 2008).
+Other entertainment and media (E&M) hardware (HW)
+Other E&M HW
+shipped
+Consumer electronic data 2007 based on IFA (2008):
+Digital cameras & camcorders: 150 million, $37 billion audio devices: $14
+billion (excluding home theater systems included as TV peripherals above)
+Data storage (ﬂash): 650 million, $16 billion
+Media/mp3 players: 200 million, $15 billion
+Portable game devices: $10 billion
+GPSs: $10 billion
+Other consumer electronics (not identiﬁed but assumed to be mainly PC
+peripherals): $50 billion
+Data from other sources:
+Car infotainment: $16 billion (Research in China 2009)
+Other computer HW: $150 billion ($420 billion for total computer HW
+minus $270 billion for PCs and servers, based on Eskilsen et al. (2009). The
+total other E&M HW is estimated to be $260 billion based on all the data
+above, PC peripherals with the largest uncertainty.
+Optical discs shipped
+30 billion discs produced in 2007 (with blank CDs) including about 5 billion
+DVDs (A faltering format 2009). Assumption based on 30 billion CDs in
+2004 (BBC 2007), but music CDs declined since then.
+Not included in the study
+IT services, software,
+and Internet
+services/content
+Not included in study due to its general nature (can belong to any sector).
+Concerts, cinemas, radio
+broadcasting, and
+events (sports,
+theater, etc.)
+Not included. Radio devices are included as audio devices in other E&M HW
+above.
+TV broadcasting and
+satellites
+Not included in study, assumed to be small.
+Note: In this table and throughout this article, $ = US dollars. PCs = personal computers; LCD = liquid crystal display;
+CRT = cathode-ray tube; PDP = plasma display panel; GPSs = global positioning systems.
+Key parameters for the two sectors are pre-
+sented in table 1. More details are given in the
+next section. Total operational electricity and
+GHG emissions during use were based on aver-
+age energy use and emissions per device and year,
+and number of devices used mid-year 2007 (in-
+stalled base). For manufacturing, emissions per
+device produced and total number of devices sold
+in 2007 were taken into account. The emissions
+from manufacturing of cables and other equip-
+ment with a long lifetime were related to that
+lifetime. For printed media, the total amount of
+graphic paper produced globally in 2007 was used
+as a basis for calculations. It was assumed that
+no electricity was needed in the use of printed
+media.
+A global electricity mix was applied for the
+use phase, but also in the manufacturing and
+distribution phases where possible and relevant
+(tables 2 and 3). In secondary data sets (data not
+collected for this study speciﬁcally) the original
+electricity mix was kept. The GHG emissions of
+774
+Journal of Industrial Ecology
+
+=== PDF PAGE 6 ===
+R E S E A R C H A N D A N A LYS I S
+Table 2 Calculation Overview, Information and Communication Technology (ICT) Sector
+Mobile networks,
+operation
+16 kWh/subscriber, see appendix S2 in the supporting information on the Journal’s
+Web site.
+2.95 billion subscribers in mid-2007.
+= 50 TWh * 0.6 kg CO2-eq/kWh = 30 Mt CO2-eq
++ 20% CO2-eq from operator activities (ofﬁces, vehicles, stores etc.), see appendix
+S2 in the supporting information on the Journal’s Web site.
++ 14.5 Mt CO2-eq from diesel consumption, and
+−4.5 Mt from reduced use of grid electricity when using diesel, based on Ericsson
+internal information.
+= 46 Mt CO2-eq
+Mobile networks,
+manufacturing
+3 kg CO2-eq/subscriber.
+Based on Ericsson mobile network LCAs, summarized in Malmodin (2007).
+Includes (besides network equipment): Steel antenna towers and shelters, concrete
+foundations, batteries, cooling and power systems, etc.
+Mobile phones,
+operation
+3 kWh/average phone, appendix S3 in the supporting information on the Journal’s
+Web site.
+(40% of battery capacity charged/day + standby scenario: 50% of time).
+2.95 billion phones in active use in mid-2007.
+= 9 TWh ∗0.6 kg CO2-eq/kWh = 5 Mt CO2-eq
+Mobile phones,
+manufacturing
+18 kg CO2-eq/phone, see appendix S3 in the supporting information on the
+Journal’s Web site.
+Includes the whole delivered package.
+1.15 billion new phones in 2007.
+= 21 Mt CO2-eq
+Fixed networks,
+operation
+45 kWh/subscriber, see appendix S2 in the supporting information on the Journal’s
+Web site.
+1.3 billion PSTN lines/subscribers in mid-2007.
+300 million broadband lines/subscribers in mid 2007 (cable-TV broadband also
+included).
+= 72 TWh ∗0.6 kg CO2-eq/kWh = 43 Mt CO2-eq
+Transport network excluded.
++ 25% CO2-eq per subscriber from operator activities (ofﬁces, vehicles, stores,
+etc.), see appendix S2 in the supporting information on the Journal’s Web site.
+= 54 Mt CO2-eq
+Fixed networks,
+manufacturing
+6 kg CO2-eq/subscriber.
+Based on Ericsson and TeliaSonera internal LCA studies summarized in Malmodin
+(2007), results in:
+5 Mt CO2-eq from cable production and deployment
+(20% of all cables, the rest are allocated to data centers, enterprise networks, and
+transport networks),
+5 Mt CO2-eq from sites and equipment manufacturing.
+Cordless phones,
+operation
+27 kWh/average phone.
+800 million in use in mid-2007.
+= 22 TWh ∗0.6 kg CO2-eq/kWh = 13 Mt CO2-eq
+Broadband modems
+& routers,
+operation
+80 kWh/modem/router, see appendix S5 in the supporting information on the
+Journal’s Web site.
+300 million modems (assumed equal to broadband lines) and 150 million routers
+in use 2007.
+Routers in use assumption based on 200 million in use at end of 2008 (Research in
+China 2008).
+= 35 TWh ∗0.6 kg CO2-eq/kWh = 21 Mt CO2-eq
+Continued
+Malmodin et al., GHGs and Electricity Use in ICT and E&M Sectors
+775
+
+=== PDF PAGE 7 ===
+R E S E A R C H A N D A N A LYS I S
+Table 2 Continued
+PBXs, faxes, and
+various business
+systems,
+operation
+See appendix S6 in the supporting information on the Journal’s Web site.
+35 TWh * 0.6 kg CO2-eq/kWh = 20 Mt CO2-eq
+End-user telecom
+equipment,
+manufacturing
+180 million cordless phones * 10 kg CO2-eq and 150 million modems and
+routers * 15 kg CO2-eq, see appendix S3 in the supporting information on the
+Journal’s Web site.
++ 10% CO2-eq from manufacturing assumed for PBXs, faxes and business systems,
+based on Malmodin (2007).
+= 6 Mt CO2-eq
+PCs, operation
+250 kWh/average PC, see appendix S5 in the supporting information on the
+Journal’s Web site.
+1.05 billion in use mid-2007.
+35% laptops, 60% in homes.
+Operation of extra PC monitors and docking stations/AC-DC adapters standby
+included.
+260 TWh∗0.6 kg CO2-eq/kWh = 158 Mt CO2-eq
+PCs, manufacturing
+360 kg CO2-eq/PC, see appendix S4 in the supporting information on the
+Journal’s Web site.
+270 million new PCs in 2007, of which 120 million laptops, also including
+160 million LCD monitors and 20 million CRTs.
+The commercial sector buys 60% of new PCs.
+= 97 Mt CO2-eq
+Data centers,
+operation
+180 TWh, based on Koomey (2007a, 2007b) and U.S. EPA (2007).
+180 TWh ∗0.6 kg CO2-eq/kWh = 108 Mt CO2-eq
+Enterprise
+networks,
+operation
+70 kWh per ofﬁce PC, appendix S6 in the supporting information on the Journal’s
+Web site.
+420 million ofﬁce PCs,
+includes all LAN and WAN equipment (hubs, switches, routers).
+= 29 TWh ∗0.6 kg CO2-eq/kWh = 18 Mt CO2-eq
+Transport
+networks,
+operation
+17 TWh, see appendix S2 in the supporting information on the Journal’s Web site.
+Includes all transport networks.
+17 TWh ∗0.6 kg CO2-eq/kWh = 11 Mt CO2-eq
+Data hardware,
+manufacturing
+Estimations based on Ericsson and TeliaSonera internal LCA studies for which a
+summary is given in Malmodin (2007).
+10 Mt from data center equipment and buildings manufacturing.
+20 Mt from cable manufacturing and deployment including submarine optical
+cables (also maintenance). 80% of all cables are accounted for here, the rest are
+allocated to telecom.
+The manufacturing of data network equipment (cables are included though) is
+assumed to be small compared to operation and has not been included.
+Note: Based on key parameters in table 1 and data in the supporting information on the Journal’s Web site. Global
+electricity emission factor is 0.6 kg CO2-eq/kWh; see appendix S1 in the supporting information. PSTN = public
+switched telephone network; LAN = local area network; WAN = wide area network.
+the global mix were estimated at 0.6 kilograms
+carbon dioxide equivalent per kilowatt-hour (kg
+CO2-eq/kWh) (see appendix S1 in the support-
+ing information on the Journal’s Web site).1 This
+ﬁgure was based on 0.5 kg CO2-eq/kWh arising
+directly from the production of electricity (Inter-
+national Energy Agency [IEA] 2008). The addi-
+tional 0.1 kg CO2-eq/kWh comes from the fuel
+supply chain (Herzog 2009), construction work
+and land use for energy distribution, losses in dis-
+tribution, and waste management (Frischknecht
+et al. 1996; Vattenfall 2005).
+776
+Journal of Industrial Ecology
+
+=== PDF PAGE 8 ===
+R E S E A R C H A N D A N A LYS I S
+Table 3 Calculation Overview, Entertainment and Media (E&M) Sector
+TVs, operation
+200 kWh per TV, see appendix S7 in the supporting information on the Journal’s
+Web site.
+1.7 billion TVs in use per mid 2007.
+Majority still CRT (90%), sales of LCD/PDP overtook CRTs globally in later half
+of 2007.
+= 340 TWh * 0.6 kg CO2-eq/kWh = 204 Mt CO2-eq
+TVs,
+manufacturing
+300 kg CO2-eq/TV, see appendix S6 in the supporting information on the
+Journal’s Web site
+200 million new TVs in 2007
+(110 million CRT, 90 million LCD/PDP).
+= 60 Mt CO2-eq
+TV peripherals,
+operation
+80 kWh per TV, see appendix S7 in the supporting information on the Journal’s
+Web site.
+Includes set top boxes, DVDs, game consoles, home theater systems and VCRs.
+Slightly more than one peripheral/TV.
+U.S. installed base would scale up to about 3.5 billion devices but this approach is
+not used. Sales ratio TV/devices indicates 2.5 billion devices, but 2 billion
+devices are assumed in use in 2007.
+= 82 Mt CO2-eq
+TV peripherals,
+manufacturing
+$50 billion, 0.45 kg CO2-eq/$, same emission factor as the average PC assumed.
+Approx. 300 million devices.
+= 22 Mt CO2-eq
+TV networks,
+operation
+Telecom network results scaled with market value down to $375 billion market
+value for TV services.
+= 22 Mt CO2-eq (equals 30 TWh in operation)
+Pulp and paper
+production
+0.97 tonne CO2-eq/tonne paper (CEPI 2008) and average 1.2 tonne CO2-eq/tonne
+paper (Hischier 2007). In this study we assumed 1.1 tonne CO2-eq/tonne paper.
+1.1 tonne CO2-eq/tonne paper ∗157 Mt paper
+= 170 Mt CO2-eq
+Transportation to regional storage, 0.12 tonne CO2-eq/tonne paper (Hischier
+2007).
+0.12 tonne CO2-eq/tonne paper ∗157 Mt paper
+= 19 Mt CO2-eq
+Printing
+0.74 MWh/tonne paper, including compensation for waste paper 1.17 tonne
+paper/tonne printed product (Enroth 2006; Larsen et al. 2006).
+0.74 MWh/tonne paper ∗0.6 tonne CO2-eq/MWh ∗157 Mt paper
+= 69 Mt CO2-eq
+Distribution
+printed media
+We used an estimation of 10% of total emissions of CO2-eq based on previous
+studies (Hischier and Reichart 2001; Kozak 2003; Yagita et al. 2003; Toffel and
+Horvarth 2004; Moberg et al. 2010).
+0.19 tonne CO2-eq/tonne paper ∗157 Mt paper
+= 30 Mt CO2-eq
+Home and ofﬁce
+printers,
+manufacturing
+Based on the ﬁgure for home and ofﬁce printers from Ecoinvent, 68 kg
+CO2-eq/printer (Hischier et al. 2007), and the shipped numbers we estimated:
+10 Mt CO2-eq
+Other E&M
+devices,
+operation
+Includes audio products, cameras, mp3/media players, portable gaming devices,
+GPS, etc.
+Based on U.S. consumer electronics (Roth et al. 2007) scaled by number of global
+PCs/U.S. PCs; see appendix S7 in the supporting information on the Journal’s
+Web site.
+= 70 TWh ∗0.6 kg CO2-eq/kWh = 42 Mt CO2-eq
+Continued
+Malmodin et al., GHGs and Electricity Use in ICT and E&M Sectors
+777
+
+=== PDF PAGE 9 ===
+R E S E A R C H A N D A N A LYS I S
+Table 3 Continued
+Other E&M
+devices,
+manufacturing
+$260 billion, 0.25 kg CO2-eq/$, average emission factor of mobile phones and
+laptops assumed.
+= 65 Mt CO2-eq
+Optical disc
+manufacturing
+20 billion packed * 0.8 kg CO2-eq and 10 billion blank * 0.25 kg CO2-eq, emission
+factors based on Weber et al. (2009), stores and logistics not fully included.
+= 18.5 Mt CO2-eq
+Note: Based on key parameters in table 1 and data in appendix. The electricity emission factor is 0.6 kg CO2-eq/kWh; see
+appendix S1 in the supporting information on the Journal’s Web site. CO2-eq: Carbon dioxide equivalent is a measure
+for describing the climate-forcing strength of a quantity of greenhouse gases using the functionally equivalent amount
+of carbon dioxide (CO2) as the reference.
+Finally, the operational electricity and emis-
+sions of the sectors were related to total global
+electricity use, CO2 emissions, and CO2-eq emis-
+sions to illustrate the respective contribution of
+these sectors. The global ﬁgures used for elec-
+tricity consumption were 2006 ﬁgures from the
+IEA (2008), extrapolated to approximate 2007
+ﬁgures. The total global CO2 emissions and CO2-
+eq emissions were extrapolated to 2007, based on
+2005 ﬁgures from work by Herzog (2009).
+ICT
+There is no standard deﬁnition for what is
+included in the ICT sector. In this article, ICT
+is deﬁned as mobile and ﬁxed telecommunica-
+tion networks (including broadband), data cen-
+ters, enterprise networks, transport networks, and
+end user equipment such as phones, PCs, and
+modems. This corresponds to what is covered
+by GeSI (2008) and Gartner (2007), with the
+exception that they included printers, which in
+this article are included within the E&M sector.
+What is generally considered to be ICT is in-
+cluded either in the ICT or the E&M sector as
+deﬁned here. Equipment integrated within other
+products (e.g., smart grid meters) or used in indus-
+trial processes and military equipment, however,
+is not covered here. Roughly 20% of processors
+were used for such purposes in 2007. Technolog-
+ical development is fast and ICT is integrated in
+new products and processes continuously.
+The ICT sector as assessed here is divided into
+four subsectors: ﬁxed telecom, mobile telecom,
+PCs, and ﬁnally data centers, enterprise networks,
+and transport networks. The division could have
+been done differently, but based on available data
+and knowledge we chose a split based on usage by
+an end user for the ﬁrst three groups. The fourth,
+data centers, enterprise networks, and transport
+networks, was used to gather services that are
+not easily divided by consumer usage but facili-
+tate the other three groups.
+Mobile and Fixed Telecom
+Network
+Telecom network operation has been con-
+sidered as a difﬁcult “black box” by previous
+studies (GeSI 2008). It is difﬁcult to use a
+bottom-up approach due to the number of dif-
+ferent product types and conﬁgurations, differ-
+ent trafﬁc loads, cooling and power systems, and
+so forth. A telecom operator investigation was
+carried out for the purpose of this study (see
+appendix S2 in the supporting information on
+the Journal’s Web site). This investigation in-
+cluded operators in North and South America,
+Europe, and Asia, corresponding to nearly 45%
+of telecom services revenue globally, 40% of mo-
+bile subscribers, and nearly 30% of ﬁxed sub-
+scribers, including broadband. The results were
+then scaled up to global number of subscribers
+(Eskilsen et al. 2009). The telecom operator in-
+vestigation covered the electricity used to run
+the network as well as the operator’s overall
+energy use for buildings (ofﬁces, stores, service
+sites, etc.), their vehicle ﬂeet, and several other
+activities.
+Diesel generators are important, especially for
+mobile networks, at off-grid sites and as back-up
+power. The telecom operator investigation un-
+derestimated the usage of diesel generators since
+it is much higher in developing countries. An-
+other estimate based on economic data (Ericsson,
+778
+Journal of Industrial Ecology
+
+=== PDF PAGE 10 ===
+R E S E A R C H A N D A N A LYS I S
+internal economic analysis data 2008) was there-
+fore used to complement the investigation.
+It should be noted that part of the ﬁxed net-
+work also carries a mobile trafﬁc, but it was not
+possible to specify the amount.
+The manufacturing and deployment data for
+telecom network equipment were based on Er-
+icsson’s and TeliaSonera’s long experience with
+LCA in the telecom sector. The LCA data for
+ﬁxed and mobile networks included, for instance,
+concrete foundations for antenna towers, optical
+ﬁber installation and dismantling, and cooling
+and power systems, as well as production and
+operation of the equipment itself. Figures were
+scaled up to total global emissions based on the
+total numbers of subscribers (Eskilsen et al. 2009).
+Most cable manufacturing and deployment is in-
+cluded in data transport related to enterprise net-
+works and transport networks (see table 2).
+End User Equipment
+Annual operational electricity use of tele-
+com end user equipment includes “always on” or
+standby energy use. An average mobile phone re-
+quires 3 kWh/year for charging (Bergelin 2008)
+and a cordless phone 27 kWh/year (Roth and
+McKenney 2007). The number of mobile phone
+subscribers globally (Eskilsen et al. 2009) and the
+number of cordless phones in use in the United
+States (Roth and McKenney 2007), extrapolated
+to global level via the PC ratio U.S./world (Roth
+and McKenney 2007; Britton and McGonegal
+2006), were used to estimate global operational
+electricity use for phones.
+End user modems and routers represent a small
+but important part of the electricity use of tele-
+com end user equipment, partly due to rather high
+standby consumption (e.g., Zimmermann 2009).
+The ﬁgures for modems and routers used in this
+study were based on our own measurements of
+devices, scaled up to global ﬁgures using data on
+shipments (see table 1).
+The estimates of electricity used for opera-
+tion of PBXs (private exchanges), faxes, and var-
+ious business systems were based on U.S. values
+from Roth and colleagues (2002) (see appendix
+S8 in the supporting information on the Journal’s
+Web site), scaled up to global level based on the
+U.S./world PC ratio (Roth et al. 2002; Britton
+and McGonegal 2006).
+The manufacture of end user equipment was
+also covered. A review of mobile phone LCAs
+has been carried out by Ericsson/Sony Ericsson
+(see appendix S3 in the supporting information
+on the Journal’s Web site). In the current study,
+emissions of 18 kg CO2-eq for manufacturing of
+a mobile phone were assumed (Bergelin 2008).
+This ﬁgure includes all transport, R&D, and other
+business overhead activities. The manufacture of
+cordless phones and modems/routers with a short
+lifetime are based on the same mobile phone
+manufacturing model, resulting in emissions of
+10–15 kg CO2-eq per device. The numbers of mo-
+bile and cordless phone devices sold during 2007
+were derived from Eskilsen and colleagues (2009)
+and MZA Consultants (2008), respectively (see
+table 1).
+For faxes and various business systems, CO2-
+eq emissions for manufacturing were assumed to
+be 10% of emissions for operation, based on LCAs
+of similar energy-intensive products with a longer
+lifetime (Malmodin 2007), as no speciﬁc informa-
+tion was available.
+PCs
+PCs represent the largest share of product
+value and weight or volume within the ICT
+sector. A number of studies, both process and
+I-O LCAs on PCs, were reviewed for this study
+(see appendix S4 in the supporting information
+on the Journal’s Web site). The review gave in-
+formation on manufacturing of an average PC
+in 2005 (an average PC with respect to the ra-
+tios stationary/laptop 70/30, CRT/LCD monitor
+30/70 and use of extra monitors) (Britton and
+McGonegal 2006). Projections for 2007 were
+made, taking into account production improve-
+ments (−5%/year) and revised ratios for sta-
+tionary/laptop (55/45) and CRT/LCD monitors
+(10/90) (Display Search 2008).
+Estimates for PC operation were based on
+a number of studies (see appendix S5 in the
+supporting information on the Journal’s Web
+site), primarily ﬁeld studies and measurements
+of PCs in operation at ofﬁces and in homes
+(IVF 2007; Roth and McKenney 2007; Zimmer-
+mann 2009). Special consideration was given
+to the relative proportions of stationary/laptop
+PCs, ofﬁce/home use, LCD/CRT monitors, op-
+erating system power management settings, and
+Malmodin et al., GHGs and Electricity Use in ICT and E&M Sectors
+779
+
+=== PDF PAGE 11 ===
+R E S E A R C H A N D A N A LYS I S
+use as primary/secondary PC (see table 1 and
+appendix S5 in the supporting information on
+the Journal’s Web site). PCs operated by ICT
+equipment manufacturers and telecom operators
+are counted twice, as they are included both in
+business overhead activities in the manufacturing
+phase of ICT products and in network operation
+by operators. However, this error is judged to be
+small.
+Data Centers, Enterprise Networks, and
+Transport Networks
+Data centers are large energy users that have
+seen rapid growth in numbers and size in recent
+years. Servers are located together with other data
+network equipment (data storage, routers, and
+transmission equipment) in data centers, data
+rooms, or data closets, depending on application
+and enterprise/organization size. The term data
+center is used hereafter for all different deploy-
+ments of servers and data network components;
+that is, all servers are covered within this subsec-
+tor. U.S. data on energy use (Koomey 2007a; U.S.
+Environmental Protection Agency [EPA] 2007)
+were scaled up to global level based on volume of
+servers (Koomey 2007b). The United States has
+nearly 40% of all servers in the world.
+Hubs, switches, and routers used in ofﬁce local
+area networks (LANs), which provide the net-
+work connection for all commercial PCs, were
+not included in the estimates for data centers de-
+scribed above. An estimated average power con-
+sumption of 8 W per connected PC, including
+cooling and power systems and standby consump-
+tion of unconnected ports, was used for enterprise
+networks.2 Wide area network (WAN) equip-
+ment was also included in the estimate for en-
+terprise networks (Roth et al. 2002), although it
+represents a small share of the total.
+Transport network data for transport over
+longer distances was based on estimated data
+transport within the United States (Roth et al.
+2002). These ﬁgures were extrapolated to global
+level based on number of PCs (Britton and Mc-
+Gonegal 2006; Eskilsen et al. 2009). All data
+transport, except in access networks, is included
+here.
+The manufacturing of servers, disk storage,
+routers, other network equipment, required in-
+frastructure such as cooling, power, and back-
+up systems, and the building itself was estimated
+based on information collected from central ofﬁce
+sites, transport equipment, and cables included in
+different LCA studies of telecom networks. How-
+ever, the estimate is crude, and data center infras-
+tructure is an area that needs further investiga-
+tion. All network cable manufacture (including
+deployment) was based on U.S. ﬁgures on cable
+per PC scaled up using U.S./global PC-ratio in
+2007.
+Entertainment and Media
+In this paper, the E&M sector is deﬁned as
+consisting of the subsectors TV (including TV
+peripherals), printed media, and a range of con-
+sumer electronic products (hereafter called other
+E&M hardware). TV peripherals include set-top
+boxes, DVD players, game consoles, VCRs, and
+home theater systems. Other E&M hardware in-
+cludes audio devices, mp3/media players, digital
+cameras and camcorders, portable gaming de-
+vices, and various computer hardware periph-
+erals. This is comparable with other deﬁnitions
+of media for statistics in Sweden (Nordicom-
+Sverige 2009) with some exceptions. In the
+Swedish statistics, the Internet, and in some cases
+PC and mobile phones, are included as media
+technology, but in this article they are included
+in the ICT sector. Cinema, which is also included
+in the Nordicom statistics, is not covered here.
+In general, different deﬁnitions are used for E&M
+depending on the question and purpose of study;
+there is no single standard deﬁnition available.
+The E&M sector was not fully studied since
+it is so wide and covers many distribution solu-
+tions. Content production and business overhead
+for music, theater, and sports were excluded, de-
+spite the fact that today such events are accessed
+using TV or PC solutions. In contrast, software
+production and business overhead activities in-
+cluding logistics, warehouses, and stores were in-
+cluded for the PC and TV industries, based on
+I-O LCA data.
+TV
+A review of LCAs for TV was made in or-
+der to estimate electricity use and emissions for
+manufacturing and operation of TVs (see ap-
+pendix S6 in the supporting information on the
+780
+Journal of Industrial Ecology
+
+=== PDF PAGE 12 ===
+R E S E A R C H A N D A N A LYS I S
+Journal’s Web site). Emissions from manufactur-
+ing of TV peripherals were calculated based on
+market value of peripherals (see table 1) and
+emissions per monetary value for PCs.
+Electricity use for TV operation, as for PC
+operation, was estimated based on previous ﬁeld
+studies and measurements of TVs in use (Roth
+and McKenney 2007; Zimmermann 2009). New
+larger ﬂat-screen TVs have a higher active power
+consumption but lower standby consumption.
+However, their impact was still small in mid-
+2007. The TV peripherals covered here include
+primarily set-top boxes, for which about two
+thirds of the total electricity use is standby, but
+also game consoles, VCRs, DVD players, and
+home theater systems (see tables 1 and 3).
+Paper and Printed Media
+Calculations regarding printed media in-
+cluded paper production, transport, printing, and
+distribution. Based on different sources (Hischier
+2007; Confederation of European Paper Indus-
+tries [CEPI] 2008), global emissions of CO2-eq
+from production of graphic paper were estimated
+(see tables 1 and 3 and appendix S9 in the sup-
+porting information on the Journal’s Web site).
+The emissions of CO2-eq from graphic paper pro-
+duction can vary substantially depending on the
+energy source used and the electricity mix of the
+producing country. The ﬁgures used here mainly
+reﬂect European conditions and the period 2000–
+2002. Energy use for printing was roughly esti-
+mated based on previous studies regarding offset
+and gravure printing (Enroth 2006; Larsen et al.
+2006) (see tables 1 and 3 and appendix S9 in
+the supporting information on the Journal’s Web
+site). The average energy use in industrial print-
+ing was used for the total amount of graphic paper
+produced during 2007 since there were no easily
+available data on the proportions of graphic pa-
+per printed with different techniques industrially,
+in homes and ofﬁces, or not printed at all. The
+energy use of small home and ofﬁce printers is
+generally lower (Hischier et al. 2007). To cal-
+culate the GHG emissions, the total energy use
+for printing was assumed to be electricity and the
+global electricity mix was used.
+The manufacture of industrial printing ma-
+chinery was not covered in the study. The life-
+time of printing presses is long, and the impact
+was assumed to be comparatively small. The man-
+ufacturing of ofﬁce and home printers was in-
+cluded based on available data in Ecoinvent 2.0
+(Hischier et al. 2007). Since the manufacturing
+ﬁgures represented smaller printers, ﬁgures were
+scaled up a little in the ﬁnal estimation (see
+table 3).
+A number of studies on printed media (His-
+chier and Reichart 2001; Kozak 2003; Yagita et al.
+2003; Toffel and Horvarth 2004; Larsen et al.
+2006; Moberg et al. 2010) indicate that produc-
+tion and transportation of paper and printing
+make up more than 60% of the total environmen-
+tal impact (in some studies up to almost 100%).
+However, the scope of these studies differs. We
+estimate that roughly 10% of the total CO2-eq
+emissions related to printed media resulted from
+distribution.
+Other E&M Hardware
+A large number of other items of E&M hard-
+ware, mainly small portable devices, were consid-
+ered (examples given above). Roth and McKen-
+ney (2007) estimated the operational electricity
+use of many of these electronic devices in the
+United States. To scale their ﬁgures up to global
+operational electricity, the ratio of number of PCs
+in the United States to that in the world was
+used, as there was no information available on
+total amount of “other E&M hardware.”
+The global manufacturing data concerning
+these products were estimated based on results
+from generic I-O LCAs on laptops and mobile
+phones, giving an average of 0.25 kg CO2-eq/$,
+and the total market value of $260 billion for
+“other electronic products” in 2007 (see tables 1
+and 3). In addition, the global production of
+about 30 billion optical discs (estimation based
+on British Broadcasting Company [BBC] 2007)
+was included based on emissions data provided
+by Weber and colleagues (2009).
+Results
+An overview of calculations is given for the
+ICT sector in table 2 and for the E&M sector
+in table 3. Additional comments are presented
+in the text below. The results of the assessment
+of operational electricity and total GHG emis-
+sions (CO2-eq) for the ICT and E&M sectors are
+presented in tables 4 and 5.
+Malmodin et al., GHGs and Electricity Use in ICT and E&M Sectors
+781
+
+=== PDF PAGE 13 ===
+R E S E A R C H A N D A N A LYS I S
+Table 4 Operational Electricity (TWh) and Total CO2-eq Emissions (Mt) Relating to Information and
+Communication Technology (ICT) and Its Subsectors in 2007
+Operational
+Total CO2-eq
+ICT
+electricity [TWh]
+emissions [Mt]
+Mobile telecom
+60
+80
+Mobile networks, operation
+50
+46
+Mobile networks, manufacturing (incl. also sites, etc.)
+n.a.
+9
+Mobile phones, operation
+9
+5
+Mobile phones, manufacturing
+n.a.
+21
+Fixed telecom
+160
+120
+Fixed networks, operation
+72
+54
+Fixed networks, manufacturing (incl. also sites, etc.)
+n.a.
+10
+Cordless phones, operation
+22
+13
+BB modems and routers, operation
+35
+21
+PBXs, faxes and various business systems, operation
+35
+20
+End-user telecom equipment, manufacturing
+n.a.
+6
+PCs
+260
+250
+PCs, operation
+258
+155
+PCs, manufacturing
+n.a.
+97
+Data centers, enterprise networks and transport networks
+226
+170
+Data centers, operation
+180
+108
+Enterprise networks, operation
+29
+17
+Transport networks, operation
+17
+10
+Data hardware, manufacturing
+n.a.
+30
+Total
+710
+620
+Note: n.a. = not applicable. Operational electricity for manufacturing not assessed. BB = broadband; PBX = private
+branch exchange.
+ICT
+Mobile and Fixed Telecom
+The global 2007 ﬁgures for electricity used for
+the operation of mobile and ﬁxed networks are
+calculated to be 50 TWh and 72 TWh, respec-
+tively, and those for the emissions are calculated
+to be 46 megatons carbon dioxide equivalent
+(Mt CO2-eq) and 54 Mt CO2-eq, respectively
+(table 4).3
+The manufacture of mobile phones, opera-
+tion of broadband modems and routers, as well
+as operation of faxes, PBXs, and various business
+systems give rise to emissions of roughly 20 Mt
+CO2-eq each. In total, end-user equipment is es-
+timated to give rise to emissions of GHG of 59 Mt
+for operation and 27 Mt for manufacturing (see
+table 4).
+The total global CO2-eq emissions related to
+mobile and ﬁxed telecom during 2007 are esti-
+mated at 80 and 120 Mt/year, respectively, and
+operational electricity use for mobile and ﬁxed
+telecom is estimated at 60 and 160 terrawatt
+hours (TWh), respectively (see table 4).4
+PCs
+Global CO2-eq emissions related to PCs dur-
+ing 2007 are estimated to be 250 Mt, and those
+for operational electricity are estimated to be 260
+TWh (see table 4).
+Data Centers, Enterprise Networks, and
+Transport Networks
+Electricity for running data centers is esti-
+mated to be 180 TWh, and emissions are esti-
+mated to be 108 Mt CO2-eq in 2007 (see table 4).
+Operation of enterprise networks is estimated to
+use 29 TWh of electricity and to give rise to
+17 Mt CO2-eq emissions during 2007. Opera-
+tion of transport networks were estimated to use
+17 TWh and give rise to 10 Mt CO2-eq emissions
+782
+Journal of Industrial Ecology
+
+=== PDF PAGE 14 ===
+R E S E A R C H A N D A N A LYS I S
+Table 5 Total Operational Electricity Use and CO2-eq Emissions for the Entertainment and Media (E&M)
+Sector
+Operational
+Total CO2 –eq
+E&M
+electricitya
+emissions [Mt]
+TV
+510
+390
+TVs, operation
+340
+204
+TVs, manufacturing
+n.a.
+60
+TV peripherals,b operation
+136
+82
+TV peripherals,b manufacturing
+n.a.
+22
+TV networks, operation
+30
+22
+Printed Media
+300
+Pulp and paper production
+n.a.
+190
+Printing and distribution
+n.a.
+70 (+ 30 for
+distribution)
+Home and ofﬁce printers, manufacturing
+n.a.
+10
+Other E&M Hardwarec
+70
+130
+Other E&M devices,c operation
+70
+42
+Other E&M devicesc and optical discs, manufacturing
+n.a.
+85
+Total
+580
+820
+Note: n.a. = not applicable. Operational electricity is not assessed for manufacturing.
+aOperational electricity only includes the operation of equipment and excludes operator activities or any electricity
+consumption associated with manufacturing.
+bTV peripherals are set-top boxes, DVD players, game consoles, VCRs, and home theater systems.
+cOther E&M HW includes audio devices, mp3/media players, digital cameras & camcorders, portable gaming devices,
+and also various computer HW peripherals.
+(see tables 2 and 4). Altogether, the electric-
+ity used for operating data centers and enterprise
+and transport networks in 2007 is estimated to
+be 230 TWh, and global CO2-eq emissions are
+estimated to be 170 Mt (see table 4).
+Entertainment and Media
+TV
+Global electricity use for TVs and peripherals
+is here calculated to be 510 TWh and CO2-eq
+emissions related to TVs, 390 Mt during 2007
+(table 5).
+Printed Media
+Overall, global CO2-eq emissions related to
+printed media during 2007 are estimated to be
+300 Mt (see table 5).
+Other E&M Hardware
+The global electricity use for operation of
+“other E&M hardware” is estimated to be
+70 TWh, and the GHG emissions are esti-
+mated to be 130 Mt globally in 2007 (see
+table 5).
+Comparing the Subsectors
+In order to get an indication on the main
+sources of GHG emissions related to the ICT and
+E&M sectors, the different subsectors are com-
+pared. As illustrated in ﬁgure 1, the PC subsec-
+tor contributes most to the CO2-eq emissions of
+the ICT sector, followed by telecom, with ﬁxed
+telecom giving rise to more emissions than mo-
+bile telecom. It can be noted that this corre-
+sponds to about 1 billion PCs in use and about 3
+billion mobile phone subscriptions. Altogether,
+network operation gave rise to more GHG emis-
+sions (235 Mt) than end user operation (210 Mt)
+and manufacturing (170 Mt). Total emissions re-
+lated to end user equipment (340 Mt) are slightly
+higher than emissions related to other equipment
+(280 Mt). Operation of equipment (end user and
+network) is responsible for a larger part of the ICT
+CO2-eq emissions than manufacture (see ﬁgure 1
+and table 4).
+Malmodin et al., GHGs and Electricity Use in ICT and E&M Sectors
+783
+
+=== PDF PAGE 15 ===
+R E S E A R C H A N D A N A LYS I S
+Figure 1 CO2-eq emissions for
+information and communication
+technology (ICT) subsectors in 2007.
+Data centers also include enterprise
+networks and transport networks.
+Within the E&M sector, the TV subsec-
+tor gave rise to somewhat more CO2-eq emis-
+sions than printed media (ﬁgure 2). Other E&M
+hardware also contributed to the total CO2-eq
+emissions of the sector.
+In the case of TV, the majority of the CO2-
+eq emissions arise during end user operation,
+whereas for other E&M hardware, manufactur-
+ing is responsible for more emissions than use
+of the hardware, according to the calculations
+and estimations made. For printed media, all
+emissions calculated are from manufacturing and
+distribution.
+Further, it is interesting to note that both TV
+and printed media lead to more CO2-eq emissions
+on a global level than PCs (manufacturing and
+operation).
+Global Share
+This study indicates that the ICT and E&M
+sectors were responsible for about 1.3% and 1.7%,
+respectively, of global GHG emissions in 2007
+(table 6). Furthermore, about 3.9% and 3.2% of
+total global electricity during 2007 was used for
+operating equipment and networks in the ICT
+and E&M sectors, respectively.
+Discussion
+Results in Perspective
+This is the ﬁrst study, to our knowledge, that
+presents operational electricity use for the ICT
+sector and the E&M sector and GHG emissions
+with a life cycle perspective for the E&M sector.
+As noted in the introduction, there are some ear-
+lier studies for GHG emissions for the ICT sec-
+tor. However, this study is much more detailed
+and transparent. Nevertheless, the results are on
+the same order of magnitude as those of previous
+studies on emissions from the ICT sector. Gart-
+ner (2007) estimated ICT’s own carbon footprint
+to be 2% of direct CO2-emissions (equal to about
+1.5% of total CO2-eq). GeSI (2008) and But-
+tazzoni (2008) estimated ICT’s own global GHG
+emissions to be 2% of total emissions.
+The global anthropogenic GHG emissions
+in 2004, according to IPCC (2007), were
+caused by energy supply (26%), industry (19%),
+Figure 2 CO2-eq emissions for
+entertainment and media (E&M)
+subsectors in 2007.
+784
+Journal of Industrial Ecology
+
+=== PDF PAGE 16 ===
+R E S E A R C H A N D A N A LYS I S
+Table 6 CO2 Emissions, CO2-eq Emissions, and Operational Electricity Use of the Information and
+Communication Technology (ICT) and Entertainment and Media (E&M) Sectors in Relation to World
+Figures, 2007
+ICT
+E&M
+World 2007
+CO2 emissions
+2.0%
+2.6%
+31 Gt (Herzog 2009)
+CO2-eq emissions
+1.3%
+1.7%a
+47 Gt (Herzog 2009)
+Electricity consumption (use phase only)
+3.9%b
+3.2%c
+18 PWh (IEA 2008)
+Note: One gigaton (Gt) = 109 tonnes (t) = one petagram (Pg, SI) ≈1.102 × 109 short tons. One petawatt-hour
+(PWh) = 1012 kilowatt-hours (kWh) ≈3.6 × 109 gigajoules (GJ).
+aLand use for paper production and associated indirect CO2-eq emissions were not included due to high uncertainty.
+bWhereof 17% end-user standby-related, 50% network-related and 32% active use (end-user).
+cWhereof 36% end-user standby-related, 5% network-related and 59% active use (end-user).
+forestry (17%), agriculture (13%), transport
+(13%), buildings (8%), and waste and wastewater
+(3%). However, comparing results from different
+studies is difﬁcult and should be done with care.
+The comparison between the ICT sector and the
+aviation sector made recently (Gartner 2007) is
+an example of a distorted comparison. The ICT
+ﬁgure (in that study 640 Mt CO2-eq) included the
+whole life cycle, including all air transport and
+travel by the ICT industry. The aviation ﬁgure,
+on the other hand, only included jet fuel com-
+bustion, no manufacturing or infrastructure, and
+no other emissions besides direct CO2 (a more
+correct ﬁgure would be 750 Mt for 2007, extrapo-
+lated from 733 Mt in 2005 [G¨ossling and Upham
+2009, 30]). Other issues are NOx and high alti-
+tude emissions from airplanes; often a factor of
+2–5 is used to multiply the CO2-emissions from
+aviation (G¨ossling and Upham 2009, 5).
+Although the GHG emissions from the ICT
+and E&M sectors are small compared with total
+global emissions, climate change work in these
+sectors is important for several reasons:
+• Given the seriousness of the climate change
+threat and the reductions required, all sec-
+tors need to contribute.
+• Since these sectors have a tendency for
+rapid growth, there is a risk that the en-
+vironmental impacts of the sectors will also
+grow rapidly.
+• The ICT sector may contribute signiﬁcantly
+to reductions in other sectors (GeSI 2008;
+Network Operators’ Association and World
+Wildlife Fund 2006).
+Limitations of the Study
+The focus of this study is global impact of the
+ICT and E&M sectors. Since global data are not
+always available, extrapolations have been neces-
+sary. For example, data from different studies with
+different scope were used, and these mainly con-
+cerned industrial countries such as the United
+States, Sweden, and other European countries,
+and thus extrapolations to global data had to be
+used. Furthermore, product-speciﬁc studies were
+used as approximations of whole product groups.
+Data were extrapolated to reﬂect operational
+electricity and GHG emissions globally, and re-
+sults of earlier studies were adjusted to correspond
+to 2007 values. Furthermore, the deﬁnitions of
+the ICT and E&M sectors are not clear-cut, and
+differences in delineation can make comparisons
+with other studies difﬁcult. Thus, the uncertainty
+is considerable. The quantitative data used in this
+study do, however, give an indication of the or-
+der of magnitude that could be expected in a
+macro scale study. It can also be noted that some
+of the data that have a high uncertainty have
+a limited contribution to the overall result, thus
+adding only a limited uncertainty to the total re-
+sult. One such example is where extrapolations
+are made from U.S. numbers to global data, based
+on the ratio of PCs in the United States and in
+the world that is used for calculating the num-
+ber of cordless phones, PBXs, faxes, and various
+business systems, data transport in transport net-
+works, and electricity used for operation of E&M
+hardware. The results are in these cases highly un-
+certain but have only a limited inﬂuence on the
+Malmodin et al., GHGs and Electricity Use in ICT and E&M Sectors
+785
+
+=== PDF PAGE 17 ===
+R E S E A R C H A N D A N A LYS I S
+total results since the contribution to the total is
+limited.
+GHG emissions from land use related to
+forestry and paper production were not included
+in the study due to high uncertainties.
+The disposal of electronic and printed prod-
+ucts was not handled. Disposal may result in en-
+vironmental beneﬁts through material recycling
+and energy recovery, but the disposal process will
+also lead to negative environmental impacts, and
+by no means are all products disposed of recycled.
+Generally, the handling of e-waste is an issue of
+great concern for both sectors studied. However,
+in terms of GHG emissions, the disposal phase is
+a smaller part of the total life cycle (e.g., Choi
+et al. 2006) and may have a positive effect (de-
+creasing the emissions), for example, if metals are
+recycled and energy recovered.
+GHG emissions are just one environmental
+impact, and other impacts, environmental as well
+as social, need further study on a globalscale to get
+a better understanding of the sectors. Examples
+of environmental impacts that would be of great
+interest include impacts from the use of hazardous
+chemicals, from mining of minerals, and from
+forestry.
+Future Trends in the ICT and E&M Sectors
+There is rapid development and continuous
+change in the ICT and E&M sectors. In many
+cases these developments are crossing the bound-
+aries between the two sectors.
+End-user equipment is undergoing continuous
+development, leading to changing environmen-
+tal performance per unit. The GHG emissions per
+TV produced are likely to increase as the equip-
+ment becomes more advanced and screens be-
+come wider. On the other hand, modems, routers,
+and wireless local area network (WLAN) equip-
+ment are becoming more integrated and energy
+efﬁcient. GHG emissions due to PC manufactur-
+ing are decreasing as laptops are replacing desk-
+top PCs and screens are becoming less energy
+demanding. New TVs tend to have LCD screens
+with lower energy use than older screen types,
+although people tend to buy larger TVs, which
+increases energy use.
+Data trafﬁc has grown rapidly in the past cou-
+ple of years and is expected to continue to grow.
+Nearly all of the trafﬁc is associated with PCs
+with broadband or LAN connections, but mobile
+broadband data trafﬁc is also increasing.
+Previously shared items, for example one TV,
+telephone, and newspaper per household, are be-
+ing replaced by personal devices, such as mobile
+phones and laptops. This trend is counteracting
+the possible reduced environmental impact per
+device. In the future, paper media may become
+a more exclusive and high-status media (Teljas
+et al. 2007).
+The effects of increasing use of ICT for differ-
+ent purposes are impossible to predict, but con-
+scious practices and purposeful use are required to
+bring about reductions in global energy use and
+GHG emissions as well as other environmental
+impacts. The direct impacts can be minimized by
+using the equipment wisely. In addition, the in-
+dustry needs to make this wise, energy-efﬁcient
+behavior easy and the default option. Using sec-
+tor studies, the environmental impacts of the de-
+velopment can be estimated and monitored.
+Improvement Potential in Other Sectors
+The ICT sector may be able to contribute sig-
+niﬁcantly to reductions in GHG emissions from
+other sectors. Examples of applications that may
+help reduce the environmental impacts of other
+sectors include virtual presence, e-commerce, de-
+materialization, e-health, e-learning, e-banking,
+smart manufacturing and transport systems, smart
+buildings, smart electric grid, and so forth. ICT
+may also be applied to itself through server vir-
+tualization, thin clients, one laptop/one phone
+concepts, hardware convergence, and so forth (cf.
+Erdmann et al. 2004; GeSI 2008). On the other
+hand, the use of ICT applications may lead to
+rebound effects, and the environmental beneﬁts
+may not be straightforward. Berkhout and Hertin
+(2004, 916) conclude that “ICTs do not necessar-
+ily lead to a more environmentally-sound future,
+but they offer new opportunities to develop more
+sustainable solutions.” However, this study is ac-
+counting and we have not considered the poten-
+tial for reduction of emissions in other sectors.
+Conclusions
+This study estimates global electricity during
+use and GHG emissions in the ICT and E&M
+786
+Journal of Industrial Ecology
+
+=== PDF PAGE 18 ===
+R E S E A R C H A N D A N A LYS I S
+sectors. GHGs are calculated using a life cycle
+perspective, although the disposal phase is ex-
+cluded. For electricity use, only operation is con-
+sidered. Use of available data and extrapolation
+of existing ﬁgures to global scale for 2007 indi-
+cated that the ICT sector gave rise to 1.3% of
+2007 global GHG emissions and the E&M sec-
+tor 1.7%, while their contribution to global elec-
+tricity use was estimated to be 3.9% and 3.2%,
+respectively. The results indicate that consider-
+ing all operation (end user and network), this is
+clearly a major part of the ICT GHG emissions, as
+compared with the manufacturing part, although
+impacts from manufacturing of some products are
+signiﬁcant. For the E&M sector, operation of TVs
+and printed media are the main reasons for the
+overall GHG emissions. TVs as well as printed
+media, with the estimations made here, led to
+more CO2-eq emissions on a global level in 2007
+than PCs (manufacturing and operation).
+A sector study such as this provides informa-
+tion on a macro scale, a perspective that is easily
+lost when considering product-related results of
+LCAs. The macro scale is essential to capture
+any increase in total consumption and the risk of
+nonsubstitution in practice.
+Acknowledgements
+This article is a further elaboration of a paper
+presented at the Electronics Goes Green confer-
+ence 7–10 September, 2008 (Malmodin 2008).
+Financial support from Vinnova and other part-
+ners to the Centre for Sustainable Communica-
+tions at KTH—Royal Institute of Technology is
+gratefully acknowledged. Relevant and valuable
+comments from anonymous reviewers are greatly
+appreciated.
+Notes
+1. One kilogram (kg, SI) ≈2.204 pounds (lb). One
+kilowatt-hour (kWh) ≈3.6 × 106 joules (J, SI) ≈
+3.412 × 103 British Thermal Units (BTU).
+2. One watt (W, SI) ≈3.412 British Thermal Units
+(BTU)/hour ≈1.341 × 10−3 horsepower (HP).
+3. One megaton (Mt) = 106 tonnes (t) = one teragram
+(Tg, SI) ≈1.102 × 106 short tons.
+4. One terawatt-hour (TWh) ≈4.184 × 1012 joules
+(J, SI) ≈3.97 × 109 British Thermal Units (BTU).
+References
+Åkerman, J., K. Isaksson, J. Johansson, and L. Hedberg.
+2007. Tv˚agradersm˚alet i sikte? Scenarier f¨or det sven-
+ska energi- och transportsystemet till ˚ar 2050. Report
+5754. Stockholm: Swedish EPA.
+Anonymous. 2009a. Cisco White Paper: Visual Net-
+working Index, Forecast and Methodology, 2008–
+2013 San Jose, CA: Cisco.
+Anonymous. 2009b. Cisco White Paper: Approach-
+ing the Zettabyte Era. C11-481374-01 09/08. San
+Jose, CA: Cisco.
+British Broadcasting Company. 2007. Compact disc
+hits 25th birthday, Friday, 17 August 2007.
+http://news.bbc.co.uk/2/hi/technology/6950845.
+stm. Accessed September 2009.
+Bergelin, F. 2008. Life cycle assessment of a mobile
+phone—A model on manufacturing, using and
+recycling. MSc thesis, Ericsson Research and Up-
+psala University, Uppsala, Sweden. ISSN: 14-
+5773, UPTEC Q08014.
+Berkhout, F. and J. Hertin. 2004. De-materialising and
+re-materialising: Digital technologies and the en-
+vironment. Futures 36: 903–920.
+Britton, D. B. and S. McGonegal. 2006. The digital
+economy fact book. Ninth edition. Washington,
+DC: Progress and Freedom Foundation.
+Buttazzoni, M. 2008. Identifying and assessing the op-
+portunities to reduce the ﬁrst billion tonnes of CO2.
+The potential global CO2 reductions from ICT use.
+Solna: World Wide Fund for nature.
+Choi, B-C., H-S. Shin, S-Y. Lee, and T. Hur. 2006.
+Life cycle assessment of a personal computer and
+its effective recycling rate. International Journal of
+LCA 11(2): 122–128.
+CIA (Computer Industry Almanac Inc.). 2009. PCs
+in-use reached nearly 1.2B in 2008 USA ac-
+counts for over 22% of PCs in-use www.c-i-a.
+com/pr0109.htm. Accessed September 2009.
+Confederation of European Paper Industries. 2008. Key
+statistics 2008. European pulp and paper industry.
+Brussels: Confederation of European Paper Indus-
+tries.
+Cr`evecoeur, A. 2009. Personal communication with A.
+Cr`evecoeur, Statistics & Competitiveness Assis-
+tant, Confederation of European Paper Industries,
+Brussels, Belgium, 9 and 18 June 2009.
+Display Search. 2008. Quarterly desktop monitor
+shipment and forecast report Q2 2008. www.
+displaysearch.com/cps/rde/xchg/displaysearch/hs.
+xsl/quarterly desktop monitor shipment and
+forecast report.asp. Accessed September 2009.
+A faltering format. 2009. The Economist July, 21–10.
+www.Economist.com. Accessed September 2009.
+Malmodin et al., GHGs and Electricity Use in ICT and E&M Sectors
+787
+
+=== PDF PAGE 19 ===
+R E S E A R C H A N D A N A LYS I S
+Engstr¨om, R., A. Wadeskog, and G. Finnveden. 2007:
+Environmental assessment of Swedish agriculture.
+Ecological Economics 60: 550–563.
+Enroth, M. 2006. Developing tools for sustainabil-
+ity management in the graphic arts industry.
+PhD thesis, KTH Royal Institute of Technology,
+Stockholm, Sweden.
+Enroth, M. 2009. Environmental impact of printed and
+electronic teaching aids, a screening study focus-
+ing on fossil carbon dioxide emission. In Advances
+in printing science and technology, Proceedings of the
+36th International Research Conference of iarigai,
+Vol. 36. Darmstadt: IARIGAI.
+Erdmann, L., L. Hilty, J. Goodman, and P. Arnfalk.
+2004. The future impact of ICTs on environmental
+sustainability. Technical Report EUR 21384 EN.
+Seville, Spain: European Commission, Joint Re-
+search Centre, Institute for Prospective Techno-
+logical Studies.
+Eskilsen, G., A. Marcus, and W.K. Feeree. 2009
+The
+digital
+economy
+fact
+book.
+Tenth
+edi-
+tion. Washington, DC: Progress and Freedom
+Foundation.
+Frischknecht, R., U. Bollens, S. Bosshart, M. Ciot,
+L. Ciseri, G. Doka, R. Dones, U. Gantner, R.
+Hischier, and A. Martin. 1996. ¨Okoinventare von
+Energiesystemen. Grundlagen f¨ur den ¨okologischen
+Vergleich von Energiesystemen und den Einbezug
+von Energiesystemen in ¨Okobilanzen f¨ur die Schweiz.
+Auﬂage No. 3, Gruppe Energie–Stoffe–Umwelt
+(ESU), Eidgen¨ossische Technische Hochschule
+Z¨urich und Sektion Ganzheitliche Systemanaly-
+sen, Paul Scherrer Institut, Villigen, Bundesamt
+f¨ur Energie (Hrsg.), Bern.
+Gard, D. L. and G. A. Keoleian. 2003. Digital versus
+print. Energy performance in the selection and use
+of scholarly journals. Journal of Industrial Ecology
+6(2): 115–132.
+Gartner. 2005. Gartner Data Quest. www.gartner.
+com/it/products/research/dataquest.jsp. Accessed
+September 2009.
+Gartner. 2007. Green IT: The new industry shock-
+wave. Paper presented at the Symposium/ITXPO
+Conference, April 2007, San Diego, CA.
+Global eSustainability Initiative. 2008. Smart 2020:
+Enabling the low carbon economy in the
+information age. A report by The Climate
+Group on behalf of the Global eSustainability
+Initiative.
+Available
+at
+www.smart2020.org/
+publications/. Accessed 17 September 2010.
+G¨ossling, S. and P. Upham. 2009. Climate change and
+aviation, issues, challenges and solutions. London:
+Earthscan.
+Herbert, T. 2009. 2009 Consumer Electronics Sales To
+Exceed $700 Billion, 2.5 Billion Products(video).
+http://Techpulse360.com/2009/01/12. Accessed
+September 2009.
+Herzog, T. 2009. World greenhouse gas emissions in
+2005. World Resource Institute Working Paper.
+www.wri.org/publication/navigating-the-numbers.
+Accessed September 2009.
+Hilty, L. M., Arnfalk, P., Erdmann, L., Goodman,
+J., Lehmann, M., and P. A. W¨ager. 2006. The
+relevance of information and communication
+technologies for environmental sustainability A
+prospective simulation study. Environmental Mod-
+elling and Software 21: 1618–1629.
+Hischier, R. 2007. Life cycle inventories of packagings &
+graphical papers. Ecoinvent Report No. 11. Data
+as implemented in SimaPro 7.1.8. D¨ubendorf,
+Switzerland: Swiss Centre for Life Cycle Invento-
+ries.
+Hischier, R., M. Classen, M. Lehmann, and W. Scharn-
+horst. 2007. Life cycle inventories of electric and
+electronic equipment: Production, use and disposal.
+Ecoinvent Report No. 18. D¨ubendorf, Switzer-
+land: Empa/Technology & Society Lab, Swiss
+Centre for Life Cycle Inventories.
+Hischier, R. and I. Reichart. 2001. Environmen-
+tal impact: A comparison between print and
+electronic media. Paper presented at the 3rd
+Ecopapertech Conference, 4–8 June, Helsinki,
+Finland.
+IBM. 2007. IBM investor brieﬁng. Original source:
+IDC, Virtualization 2.0: The next phase in cus-
+tomer adoption. Doc #204904, December 2006,
+New York, USA.
+IDC (International Data Corporation). 2008. World-
+wide quarterly hardcopy peripherals tracker Q2
+2008.
+www.idc.com/getdoc.jsp?containerId=
+IDC P4437. Accessed September 2009.
+IFA (Consumer Electronics Unlimited exhibition in
+Berlin). 2008. Information presented at IFA In-
+ternational Press Conference, September 2008,
+Berlin.
+International Energy Agency. 2008. Key world en-
+ergy statistics 2008. Paris: International Energy
+Agency.
+IPCC (Intergovernmental Panel on Climate Change).
+2007. Mitigation of climate change. IPCC Fourth
+Assessment Report. Working Group III, Geneva,
+Switzerland.
+IVF (IVF Industrial Research and Development Corpo-
+ration). 2007. Lot 3. Personal computers (desktops
+and laptops) and computer monitors. Final Report
+(Task 1–8). IVF Report 07004. ISSN 1404-191X.
+M¨olndal: IVF Industrial Research and Develop-
+ment Corporation.
+788
+Journal of Industrial Ecology
+
+=== PDF PAGE 20 ===
+R E S E A R C H A N D A N A LYS I S
+Koomey, J. G. 2007a. Estimating total power consump-
+tion by servers in the U.S. and the world. Stanford,
+CA: Lawrence Berkeley National Laboratory and
+Stanford University.
+Koomey, J. G. 2007b. Estimating regional power con-
+sumption by servers: A technical note. Stanford,
+CA: Lawrence Berkeley National Laboratory and
+Stanford University.
+Kozak, G. 2003. Printed scholarly books and e-book read-
+ing devices: A comparative life cycle assessment of two
+book options. Report No. CSS03-04. Ann Arbor,
+MI: Center for Sustainable Systems, University of
+Michigan.
+Larsen, H. F., M. Hauschild, and M. S. Hansen. 2006.
+Ecolabelling of printed matter part II—Life cycle
+assessment of model sheet fed offset printed mat-
+ter. Working Report No. 24. Copenhagen: Dan-
+ish Ministry of the Environment, Environmental
+Protection Agency.
+Lindqvist, U., T. Siivonen, and H. Juhola. 2003. Media
+technology outlook. In Advances in Printing Sci-
+ence and Technology, Proceedings of the 30th Inter-
+national Research Conference of iariagi, Dubrovnik-
+Cavtat, Croatia, Vol. 30, pp. 11–24.
+Malmodin, J. 2007. The importance of energy in LCA
+for the ICT sector. Paper presented at the SETAC
+Europe 14th LCA Case Study Symposium, 3–4
+December, Gothenburg.
+Malmodin, J. 2008. Carbon footprint of mobile com-
+munications and ICT. In Proceedings of Joint
+International Congress and Exhibition Electronics
+Goes Green 2008+, Merging Technology and Sus-
+tainable Development, Stuttgart: Fraunhofer IRB
+Verlag.
+Moberg, Å. 2010. Assessment of media and communi-
+cation from a sustainability perspective. PhD the-
+sis, KTH Royal Institute of Technology, Stock-
+holm.
+Moberg, Å., M. Johansson, G. Finnveden, and A.
+Jonsson. 2010. Printed and tablet e-paper news-
+paper from an environmental perspective—A
+screening life cycle assessment. Environmental
+Impact Assessment Review 30(3): 177–191. doi:
+10.1016/j.eiar.2009.07.001.
+MZA
+Consultants.
+2008.
+Cordless
+Phone
+Ana-
+lysis
+and
+Insight.
+www.mzaconsultants.com/
+cordlesstelephones.htm.
+Accessed
+September
+2009.
+Network Operators’ Association and World Wildlife
+Fund. 2006. Saving the climate @ the speed of light.
+Solna, Sweden: World Wildlife Fund. Network
+Operators’ Association and World Wildlife Fund.
+Available at www.etno.be/.
+Nordicom-Sverige.
+2009.
+Nordicom-Sveriges
+Me-
+diebarometer
+2008.
+Gothenburg,
+Sweden:
+Nordicom-Sverige, Gothenburg University.
+Point-topic. 2008. Global broadband subscribers. http://
+point-topic.com. Accessed September 2009.
+PWC (PriceWaterhouseCoopers). 2006. PriceWater-
+houseCoopers Global Entertainment and Media Out-
+look (annual market report). New York: Price-
+WaterhouseCoopers.
+Reichart I., and R. Hischier. 2003. The environmental
+impact of getting the news. A comparison of on-
+line, television, and newspaper information deliv-
+ery. Journal of Industrial Ecology 6(3–4): 185–200.
+Research and Markets. 2008. Global home network-
+ing and broadband CPE outlooks through 2012.
+www.researchandmarkets.com/reports/649511.
+Accessed September 2009.
+Research
+in
+China.
+2009.
+www.researchinchina.
+com/Htmls/Report/2009/5722.html.
+Accessed
+September 2009.
+Roth, K.W., F. Goldstein, and J. Kleinman. 2002. En-
+ergy consumption by ofﬁce and telecommunications
+equipment in commercial buildings—Volume I: En-
+ergy consumption baseline. Boston, MA: Arthur D.
+Little, Inc.
+Roth, K.W. and K. McKenney. 2007. Energy consump-
+tion by consumer electronics in U.S. residences. Lex-
+ington, SC: TIAX LLC.
+Scharnhorst, W. 2008. Life cycle assessment in the
+telecommunication industry: A review. Interna-
+tional Journal of Life Cycle Assessment 13(1): 75–
+86.
+Sepp¨al¨a, J., S. Koskela, M. Melanen, and M. Palperi.
+2002. The Finnish metals industry and the en-
+vironment. Resources, Conservation and Recycling
+35: 61–76.
+Teljas, C., A. Jonsson, and N. Enlund. 2007. Drivers of
+change in media channels. Ifra report no. 10.2007.
+Darmstadt, Germany: Ifra.
+Toffel, M. W. and A. Horvath. 2004. Environmental
+implications of wireless technologies: News deliv-
+ery and business meetings. Policy Analysis 38(11):
+2961–2970.
+U.S. Environmental Protection Agency. 2007. Re-
+port to Congress on server and data center energy
+efﬁciency. Public Law 109–431. EPA ENERGY
+STAR Program. www.energystar.gov. Accessed
+September 2009.
+Vattenfall. 2005. Life-cycle assessment, Vattenfall’s elec-
+tricity in Sweden. Stockholm: Vattenfall.
+Weber, C. L., J. G. Koomey, and H. S. Matthews. 2009.
+The energy and climate change impacts of different
+music delivery methods. Stanford, CA: Carnegie
+Mellon University, Lawrence Berkeley National
+Laboratory and Stanford University.
+Malmodin et al., GHGs and Electricity Use in ICT and E&M Sectors
+789
+
+=== PDF PAGE 21 ===
+R E S E A R C H A N D A N A LYS I S
+Yagita, H., K. Tahara, Y. Genchi, M. Sagisaka, A. In-
+aba, and Y. Matsuno. 2003. The evaluation of the
+amount of CO2 emission concerned with infor-
+mation delivery—Case studies for net-delivered
+type news paper. Paper presented at the SE-
+TAC/ISIE/Swiss Discussion Forum, 3–4 Decem-
+ber, Lausanne, Switzerland.
+Zimmermann, J.P. 2009. End-use metering campaign in
+400 households in Sweden. Assessment of the po-
+tential of electricity savings. Enertech. Eskilstuna:
+Swedish Energy Agency.
+About the Authors
+Jens Malmodin is a senior research engineer
+at Ericsson Research in Stockholm, Sweden.
+Åsa Moberg is a PhD working as a researcher
+in the Division of Environmental Strategies
+Research–fms at the Royal Institute of Technol-
+ogy (KTH) in Stockholm, Sweden. Dag Lund´en
+is environmental manager of BA Broadband Ser-
+vices, Networks at TeleSonaria AB in Stock-
+holm, Sweden. G¨oran Finnveden is a profes-
+sor in the Division of Environmental Strategies
+Research–fms at the Royal Institute of Tech-
+nology (KTH) in Stockholm, Sweden. Nina
+L¨ovehagen is a senior research engineer at Erics-
+son Research in Stockholm, Sweden. All authors
+are involved in Centre for Sustainable Commu-
+nications (CESC) at the Royal Institute of Tech-
+nology (KTH) in Stockholm, Sweden.
+Supporting Information
+Additional supporting information may be found in the online version of this article:
+Supporting Information S1. This supporting information contains additional information re-
+garding a global electricity study summary (appendix S1), telecom network operation (appendix
+S2), mobile phone manufacturing and operation (appendix S3), PC manufacturing (appendix
+S4), PC monitor and modem/router operation (appendix S5), TV and PC monitor manufac-
+turing (appendix S6), TV and other entertainment and media (E&M) operation (appendix
+S7), ofﬁce equipment operation (appendix S8), paper and printed media (appendix S9), LCA
+indicators (appendix S10), and additional references.
+Please note: Wiley-Blackwell is not responsible for the content or functionality of any supporting
+information supplied by the authors. Any queries (other than missing material) should be
+directed to the corresponding author for the article.
+790
+Journal of Industrial Ecology
