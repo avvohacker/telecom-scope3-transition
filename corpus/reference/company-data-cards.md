@@ -135,7 +135,7 @@ The matrix has to be read with the perimeters in the company sections. `R` for C
 
 | Year | Scope 3 (tCO2e) | Scope 1+2 market (tCO2e) | Scope 2 location (tCO2e) | Total market (tCO2e) | Scope 3 share | Locator |
 |---|---:|---:|---:|---:|---:|---|
-| 2023 | 1,970,583 | 337,119 | 1,036,537 | 2,307,702 | 85.4% | [TELEFONICA-AR-2023, p. 113] |
+| 2023 | 1,970,583 | 337,119 | 1,036,537 | 2,307,702 | 85.4% | [TELEFONICA-AR-2023, pp. 112-113] |
 | 2024 | 2,775,774 | 150,500 | 721,983 | 2,926,275 | 94.9% | [TELEFONICA-AR-2025, p. 103] |
 | 2025 | 2,800,109 | 129,432 | 705,207 | 2,929,541 | 95.6% | [TELEFONICA-AR-2025, p. 103] |
 

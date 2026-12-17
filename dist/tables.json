@@ -7,7 +7,7 @@
   },
   "company_data_cards": {
     "path": "corpus/reference/company-data-cards.md",
-    "sha256": "f448c2bd74c8309c06d8527e70bc47685121196e057f6c75469b0d46ec3db429"
+    "sha256": "d285cb862e6acd289f282355498350cca3dd6eaa7f92efddb3451bd8d670348c"
   },
   "bibliography": {
     "path": "corpus/reference/bibliography.md",
@@ -15,7 +15,7 @@
   },
   "csv": {
     "path": "dist/tables.csv",
-    "sha256": "7c326e3a9baa39a2e2119883f461e99df886955b8d856bd83ca9943c96facaaa",
+    "sha256": "15bb583f82d0ecdbaece193bebb02f67431ddb322fa60a2064cb8517de67953f",
     "row_count": 153
   },
   "table_count": 12,
@@ -4785,12 +4785,12 @@
           "perimeter": "The 2023 inventory uses operational control and five material categories: 1, 2, 3, 6 and 11. Category 15 is calculated separately and is outside the 2023 headline. The 2024 column was restated in the 2025 report after a new 15-category screening and divestments; it uses the same operational-control approach as 2023 but a wider significant-category set. The 2025 inventory uses financial control and nine significant categories: 1, 2, 3, 4, 6, 7, 11, 13 and 15. Categories 5, 12 and 14 are reported separately but excluded from the 2025 headline.",
           "method": "GHG Protocol Corporate Standard and Corporate Value Chain Standard, with ITU/GeSI/GSMA telecom guidance. Category 1 and 2 use a hybrid of supplier-specific data and spend-based factors; Category 11 and 13 use device counts, energy use and country grid factors. Scope 2 is dual-reported; the table uses the market-based result. The 2025 report says 62% of Scope 3 was calculated with primary data (38% estimated or modelled).",
           "source": "TELEFONICA-AR-2023",
-          "page": "113",
+          "page": "112-113",
           "status": "V",
           "source_year": "2024",
           "source_title": "Telefónica. *Consolidated Annual Report 2023: Management and Sustainability Report*, 2024. Operational-control boundary; the Scope 3 table and category footnotes are on p. 113.",
           "source_url": "https://www.telefonica.com/en/wp-content/uploads/sites/5/2024/03/management-sustainability-report-2023.pdf",
-          "locator": "TELEFONICA-AR-2023, p. 113",
+          "locator": "TELEFONICA-AR-2023, pp. 112-113",
           "note": "2023 uses operational control and five categories; 2025 uses financial control and nine categories; the series is not like-for-like. Scope 3 share is arithmetic on the reported values.",
           "cells": {
             "Year": "2023",
@@ -4799,7 +4799,7 @@
             "Scope 2 location (tCO2e)": "1,036,537",
             "Total market (tCO2e)": "2,307,702",
             "Scope 3 share": "85.4%",
-            "Locator": "[TELEFONICA-AR-2023, p. 113]"
+            "Locator": "[TELEFONICA-AR-2023, pp. 112-113]"
           }
         },
         {
