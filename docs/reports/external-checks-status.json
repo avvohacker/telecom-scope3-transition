@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "run_id": "50123264462",
+  "run_id": "50133226263",
   "workflow": "external-checks",
   "checks_run": 7,
   "checks": [
@@ -9,8 +9,8 @@
       "command": "python3 tools/check_pdf_fingerprints.py --check",
       "status": "fail",
       "exit_code": 1,
-      "duration_seconds": 21.9,
-      "detail": "missing row for source card: malmodin-future-carbon-footprint-2013"
+      "duration_seconds": 19.3,
+      "detail": "missing row for source card: xiaomi-annual-report-2025"
     },
     {
       "name": "check_web_fingerprints",
@@ -25,15 +25,15 @@
       "command": "python3 tools/verify_sources.py",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 519.6,
-      "detail": "Block: 250 of 250 cards reached a verdict in 519.5s; 0 cards are in other blocks and were not checked by this run."
+      "duration_seconds": 775.6,
+      "detail": "Block: 257 of 257 cards reached a verdict in 775.5s; 0 cards are in other blocks and were not checked by this run."
     },
     {
       "name": "verify_ledger_values",
       "command": "python3 tools/verify_ledger_values.py --text-dir .verify/text",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.9,
+      "duration_seconds": 0.6,
       "detail": "summary: /home/runner/work/telecom-scope3-transition/telecom-scope3-transition/docs/reports/ledger-values.md"
     },
     {
@@ -41,7 +41,7 @@
       "command": "python3 tools/verify_values.py --text-dir .verify/text",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.2,
+      "duration_seconds": 0.1,
       "detail": "declared arithmetic applied: 0"
     },
     {
@@ -57,7 +57,7 @@
       "command": "python3 tools/check_locator_plausibility.py --check",
       "status": "fail",
       "exit_code": 1,
-      "duration_seconds": 0.8,
+      "duration_seconds": 0.7,
       "detail": "corpus/04-emission-factors.md:39  DESNZ-2026  p.35 vs 6 pages"
     }
   ],
