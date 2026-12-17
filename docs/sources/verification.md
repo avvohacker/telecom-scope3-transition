@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 149 |
+| card state | complete | 162 |
 | card state | incomplete | 5 |
 | card state | metadata-only | 13 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 28 |
+| verdict     | never-verified | 41 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 41 |
-| **Total** | **167** |
+| evidence    | none | 54 |
+| **Total** | **180** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -142,13 +142,25 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | cisco-c8300-1n1s-6t-lca-2024 | complete | ok-external | hash+bytes | cisco/cisco-c8300-1n1s-6t-lca-2024.md |
 | cisco-c9300-48p-lca-2024 | complete | ok-external | hash+bytes | cisco/cisco-c9300-48p-lca-2024.md |
 | cisco-c9500-48y4c-lca-2024 | complete | ok-external | hash+bytes | cisco/cisco-c9500-48y4c-lca-2024.md |
+| cisco-cw9166i-lca-2025 | complete | never-verified | none | cisco/cisco-cw9166i-lca-2025.md |
+| cisco-cw9171i-lca-2026 | complete | never-verified | none | cisco/cisco-cw9171i-lca-2026.md |
+| cisco-cw9178i-lca-2026 | complete | never-verified | none | cisco/cisco-cw9178i-lca-2026.md |
+| cisco-ie-3105-8t2c-e-lca-2026 | complete | never-verified | none | cisco/cisco-ie-3105-8t2c-e-lca-2026.md |
+| cisco-ie-3505-8p3s-e-lca-2026 | complete | never-verified | none | cisco/cisco-ie-3505-8p3s-e-lca-2026.md |
+| cisco-ie-9310-16p8s4xe-lca-2026 | complete | never-verified | none | cisco/cisco-ie-9310-16p8s4xe-lca-2026.md |
 | cisco-ir1101-k9-lca-2024 | complete | ok-external | hash+bytes | cisco/cisco-ir1101-k9-lca-2024.md |
+| cisco-iw9167e-lca-2026 | complete | never-verified | none | cisco/cisco-iw9167e-lca-2026.md |
 | cisco-mds-9148v-pcf-2025 | complete | ok-external | hash+bytes | cisco/cisco-mds-9148v-pcf-2025.md |
+| cisco-mx67-lca-2025 | complete | never-verified | none | cisco/cisco-mx67-lca-2025.md |
 | cisco-n9324c-se1u-lca-2025 | complete | ok-external | hash+bytes | cisco/cisco-n9324c-se1u-lca-2025.md |
 | ckh-cdp-2022 | complete | never-verified | none | ckh/ckh-cdp-2022.md |
 | ckh-ghg | complete | ok | archive only | ckh/ckh-ghg.md |
 | ckh-sr-2025 | complete | never-verified | none | ckh/ckh-sr-2025.md |
 | ckh-tcfd-2022 | complete | never-verified | none | ckh/ckh-tcfd-2022.md |
+| commscope-equipment-racks-epd-2026 | complete | never-verified | none | commscope/commscope-equipment-racks-epd-2026.md |
+| commscope-hca-emea-epd-2026 | complete | never-verified | none | commscope/commscope-hca-emea-epd-2026.md |
+| commscope-propel-modules-epd-2026 | complete | never-verified | none | commscope/commscope-propel-modules-epd-2026.md |
+| commscope-tenio-closure-epd-2026 | complete | never-verified | none | commscope/commscope-tenio-closure-epd-2026.md |
 | connect-europe-2026 | complete | ok | archive only | connect/connect-europe-2026.md |
 | cordella-2021 | complete | unreachable | none | cordella-2021.md |
 | coroama-ict-effects-methodology-part1-2020 | complete | never-verified | none | coroama/coroama-ict-effects-methodology-part1-2020.md |
@@ -194,6 +206,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | gsmai-going-green-2e-2023 | metadata-only | ok-page | page | gsma/gsmai-going-green-2e-2023.md |
 | gsmai-going-green-4e-2025 | metadata-only | ok-page | page | gsma/gsmai-going-green-4e-2025.md |
 | gsmai-true-north-2024 | complete | ok | archive only | gsma/gsmai-true-north-2024.md |
+| hpe-aruba-networking-pcf-2026 | complete | never-verified | none | hpe/hpe-aruba-networking-pcf-2026.md |
 | iea-2025 | metadata-only | unreachable | none | iea/iea-2025.md |
 | iea-energy-ai | complete | ok | value | iea/iea-energy-ai.md |
 | iea-key-ai-2026 | complete | ok-external | hash+bytes | iea/iea-key-ai-2026.md |
@@ -283,7 +296,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (63, computed on 2026-12-17)
+## Cards the corpus never names (76, computed on 2026-12-17)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -301,12 +314,24 @@ Removal is the owner's decision; this tool only computes the list.
 - **cisco/cisco-c8300-1n1s-6t-lca-2024.md** — file held
 - **cisco/cisco-c9300-48p-lca-2024.md** — file held
 - **cisco/cisco-c9500-48y4c-lca-2024.md** — file held
+- **cisco/cisco-cw9166i-lca-2025.md** — file held
+- **cisco/cisco-cw9171i-lca-2026.md** — file held
+- **cisco/cisco-cw9178i-lca-2026.md** — file held
+- **cisco/cisco-ie-3105-8t2c-e-lca-2026.md** — file held
+- **cisco/cisco-ie-3505-8p3s-e-lca-2026.md** — file held
+- **cisco/cisco-ie-9310-16p8s4xe-lca-2026.md** — file held
 - **cisco/cisco-ir1101-k9-lca-2024.md** — file held
+- **cisco/cisco-iw9167e-lca-2026.md** — file held
 - **cisco/cisco-mds-9148v-pcf-2025.md** — file held
+- **cisco/cisco-mx67-lca-2025.md** — file held
 - **cisco/cisco-n9324c-se1u-lca-2025.md** — file held
 - **ckh/ckh-cdp-2022.md** — file held
 - **ckh/ckh-sr-2025.md** — file held
 - **ckh/ckh-tcfd-2022.md** — file held
+- **commscope/commscope-equipment-racks-epd-2026.md** — file held
+- **commscope/commscope-hca-emea-epd-2026.md** — file held
+- **commscope/commscope-propel-modules-epd-2026.md** — file held
+- **commscope/commscope-tenio-closure-epd-2026.md** — file held
 - **coroama/coroama-ict-effects-methodology-part1-2020.md** — file held
 - **edquist/edquist-mobile-broadband-co2-2024.md** — file held
 - **equinix/equinix-cdp-2026.md** — file held
@@ -319,6 +344,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **gsma/gsma-esg-metrics-2024.md** — file held
 - **gsma/gsmai-5g-energy-2020.md** — no file
 - **gsma/gsmai-true-north-2024.md** — file held
+- **hpe/hpe-aruba-networking-pcf-2026.md** — file held
 - **eu/ifrs-transition-guidance.md** — file held
 - **itu/itu-l1450-2025.md** — file held
 - **kddi/kddi-tcfd-2026.md** — file held

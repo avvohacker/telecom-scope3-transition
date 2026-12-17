@@ -1,0 +1,264 @@
+
+=== PDF PAGE 1 ===
+ 
+ 
+ 
+* Product configuration and appearance may vary 
+Hewlett Packard Enterprise recognizes the imperative to help minimize our environmental footprint and it is a core 
+part of our strategy. This product carbon footprint (PCF) is a metric that sums up the total greenhouse gas (GHG) 
+emissions generated over these product’s lifecycles. 
+ 
+The product lifecycle impact covered in this study includes the evaluation of raw material extraction, 
+manufacturing and assembly, transportation, use, and end of life treatment.  
+Table 1. Use phase calculation for average lifetime energy consumption 
+Product name 
+AP type 
+Weight 
+Average power (W) 
+Lifetime energy 
+consumption (kWh) 
+AP-503 
+Indoor 
+270g 
+5.2 
+227.8 
+AP-503H 
+Indoor 
+290g 
+5.1 
+223.4 
+AP-503R 
+Indoor 
+270g 
+5.0 
+219.0 
+AP-505 
+Indoor 
+645g 
+6.3 
+275.9 
+AP-505H 
+Indoor 
+360g 
+6.7 
+293.5 
+AP-515 
+Indoor 
+810g  
+12.7 
+556.3 
+AP-518 
+Outdoor 
+1500g 
+14.5 
+635.1 
+AP-535 
+Indoor 
+1270g 
+14.0 
+613.2 
+AP-555 
+Indoor 
+1570g 
+16.9 
+740.2 
+AP-565 
+Outdoor 
+1030g 
+5.4 
+236.5 
+AP-575 
+Outdoor 
+2500g 
+16.8 
+735.8 
+AP-585 
+Outdoor 
+5240g 
+13.9 
+608.8 
+ 
+Data sheet 
+HPE Aruba Networking 
+product carbon footprint 
+Wireless access points 
+
+=== PDF PAGE 2 ===
+ 
+HPE Aruba Networking product carbon footprint  
+2 
+ 
+Table 1. Use phase calculation for average lifetime energy consumption (continued) 
+Product name 
+AP type 
+Weight 
+Average power (W) 
+Lifetime energy 
+consumption (kWh) 
+AP-605R 
+Indoor 
+900g 
+6.7 
+293.5 
+AP-615 
+Indoor 
+520g 
+7.4 
+324.1 
+AP-635 
+Indoor 
+1300g 
+12.4 
+543.1 
+ 
+Assumptions: 
+− Use phase emissions are calculated based on typical average power consumption estimates in watts.   
+− Calculations based on a lifetime duration of 5 years for all access points. 
+− All indoor access points modeled contained indoor antennas. Slight variations between internal and external 
+models within a product family are perceived to have a negligible impact on PCF calculations. 
+− External antennas not included with outdoor access point evaluation. 
+− Country of origin for all access points assumed to be China. 
+− Use phase calculations do not assume the use of dynamic power save mode for consumption optimization. 
+A global average electricity grid mix from ecovent 3.10, value .000724 kg/kWh, was applied to estimate the use 
+phase emissions using this formula:  
+(Use phase GHG emissions) = (Grid emissions Intensity) x (AP power) x (power duration) 
+Table 2. Product carbon footprints 
+Product name 
+Manufacturing 
+Transport 
+Use 
+EOL 
+Total (kgCO2eq) 
+AP-503 
+42.27 
+0.07 
+164.8 
+0.05 
+207.2 
+AP-503H 
+67.08 
+0.12 
+161.6 
+0.13 
+229.0 
+AP-503R 
+41.34 
+0.06 
+158.5 
+0.08 
+199.9 
+AP-505 
+65.28 
+0.08 
+199.7 
+0.06 
+265.1 
+AP-505H 
+83.01 
+0.06 
+212.3 
+0.08 
+295.5 
+AP-515 
+125.83 
+0.13 
+402.5 
+0.09 
+528.5 
+AP-518 
+144.73 
+0.30 
+459.5 
+0.17 
+604.7 
+AP-535 
+51.56 
+0.20 
+443.7 
+0.11 
+495.6 
+AP-555 
+109.87 
+0.25 
+535.6 
+0.15 
+645.9 
+AP-565 
+42.95 
+0.16 
+171.1 
+0.09 
+214.3 
+AP-575 
+151.25 
+0.40 
+532.4 
+0.23 
+684.3 
+AP-585 
+150.14 
+0.82 
+440.5 
+0.37 
+591.9 
+AP-605R 
+88.82 
+0.17 
+212.3 
+0.15 
+301.5 
+AP-615 
+50.36 
+0.09 
+234.5 
+0.07 
+285.0 
+AP-635 
+83.93 
+0.20 
+393.0 
+0.12 
+477.2 
+AP-655 
+144.70 
+0.28 
+592.7 
+0.15 
+737.8 
+ 
+Impact values are in kgCO2eq. 
+ 
+ 
+ 
+
+=== PDF PAGE 3 ===
+ 
+ 
+Chat now 
+© Copyright 2026 Hewlett Packard Enterprise Development LP. The information contained herein is subject 
+to change without notice. The only warranties Hewlett Packard Enterprise products and services are set 
+forth in the express warranty statements accompanying such products and services. Nothing herein should 
+be construed as constituting an additional warranty. Hewlett Packard Enterprise shall not be liable for 
+technical or editorial errors or omissions contained herein.  
+a00141989ENW, Rev. 1 
+HEWLETT PACKARD ENTERPRISE 
+hpe.com 
+ 
+Assumptions: 
+− Downstream transportation distance is estimated to be 1000 kms 
+− Use-phase emissions are calculated based on global average grid mix with a 5-year lifespan 
+How to customize use phase emissions 
+If you know the carbon intensity of your energy provider or clean energy system, you can customize the use 
+phase GHG emissions by multiplying system-specific grid emissions intensity, access point power value,  
+and duration.  
+− Use a Grid emissions intensity (grams of CO2e per kWh) value from a credible source such as your electric 
+provider, epa.gov/egrid, eea.europa.eu, or an aggregation service such as ember-climate.org just to  
+name a few.  
+− Average access point power (kW) is provided in Table 1.  
+HPE Aruba Networking Central customers can use actual power consumption data provided in the 
+Sustainability Insight Center on GreenLake. 
+− Power duration (hours) is the multiplication of the product lifetime (years), 365 days, 24 hours. The days and 
+hours can be customized to match the specific usage.  
+− Calculate the emissions using the formula referenced in the Use Phase Calculations section above. 
+For more information about how to use this data or analysis, contact HPE sustainability and IT efficiency 
+technologists at lpsalessupport@hpe.com.  
