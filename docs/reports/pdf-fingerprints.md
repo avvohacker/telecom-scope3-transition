@@ -27,13 +27,21 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | source id | pdf sha256 | fingerprint (sha256 of extracted text) | status |
 |---|---|---|---|
 | `adem-arcep` | `b8e8030ec509596a856924654389497432fe368a70ba6e6b1a60b36efad629b4` | `—` | no PDF held with this SHA-256 |
+| `airtel-brsr-fy2025-26` | `d6696754f3da3d179c4d8a0e4d337b5c716e991516accac7e8108ad30439b3f5` | `—` | no PDF held with this SHA-256 |
+| `alphabet-environmental-report-2026` | `1ed48de75e39955734a50c63599ca6c5f5a9bdf21465425b3ea85fde7f54320c` | `—` | no PDF held with this SHA-256 |
+| `amazon-sustainability-report-2025` | `f6aef75289d7ca61af1d74155ff5dbfd2c6c219f03373233926fef82fc879e83` | `—` | no PDF held with this SHA-256 |
 | `american-tower-energy-ghg-data-supplement-2025` | `686ebc9ee091a613580e52d837e40dba5e9781a3d09f00fbc37eca6ad76bf922` | `be11790feab91407cbd134672445ae636dc42a5f767d14d657e5f9d44b54ec61` | held PDF |
 | `american-tower-sustainability-report-2025` | `f2bc63521badb6a8f876dd1bc481de0aaec2a2d40331c9f3ae728f2e9487f9cb` | `0d35e491f920e21781a8d19782d99d188d2ef3b742bbaead213098972561c1d8` | held PDF |
+| `apple-environmental-progress-report-2026` | `294587a989beb1bd2c1688e0bf67d18c601b55dcf582343ca87e917dc2aec38a` | `—` | no PDF held with this SHA-256 |
+| `apple-iphone-17-per-2025` | `e6fa4bcf544d45d7812929340ea2ec7c77a96f4d6f2f9ab980b4dc641f028346` | `—` | no PDF held with this SHA-256 |
+| `asus-zenbook-s16-ux5606s-pcf-2025` | `088977a9cc74ef91c8ac38b7d322716f79c4569da1d519d3ffcc7443b8d8c34f` | `—` | no PDF held with this SHA-256 |
 | `att-2025` | `12d7782269f6c69433f5cbb1a34ef1f2a0c8878a71a7e663b8ec9c32eaed5862` | `7f6cd3d2b32ea5d54264c3e40bb36bcf8181c097a2e1d8a6dab3180ed88e4037` | held PDF |
 | `att-crkpi-2025` | `7f821cd33c1dcd88d485824ea94020b1b08f7e21306a77175935c397cbc2707b` | `—` | no PDF held with this SHA-256 |
 | `att-ghg-2025` | `eabc39f970de6cfcf911d1291e4f12a309b4dd1ac44b12861635f8344198b460` | `e49b836a9f05e5e39a3f14a433de488c7f1ab99d893fdc7528ddc27c9a334242` | held PDF |
+| `att-tcfd-2026` | `10d6366278d3ce1094727b307e7c58e39baf24e9d31a031584e0188e01024e01` | `—` | no PDF held with this SHA-256 |
 | `belkhir-elmeligi-ict-footprint-2018` | `—` | `—` | metadata-only card (no file held) |
-| `bieser-2024` | `5c193ea37b183ca6d1cb9049bf6dada26e7ad8157f6af3a02ca3771a45e91b00` | `244012ea2bb42b391f04aefc3cbc78c2c226eac1b58cee56cb41f8e8cec400d3` | held PDF |
+| `bergmark-ict-effects-methodology-part2-2020` | `d154b755d6bfd1b4032dcd2d440e8b97eda624e4839618009719e32e866eadc3` | `8038ec0f6686995dc368f95ff62c7881bd0424ccc830d7430133d03ff2068cfd` | held PDF |
+| `bieser-2024` | `5c193ea37b183ca6d1cb9049bf6dada26e7ad8157f6af3a02ca3771a45e91b00` | `—` | no PDF held with this SHA-256 |
 | `bt-ar-2025` | `e1e998ed07023eb6e148ef9a39eb0e45365d7b84b8ccbdbc19066cef7bc4b1cc` | `22d4994ca5bba696c48761f16755b81d2b6a035fdbb9f826c326aac7a8caaa8f` | held PDF |
 | `bt-ar-2026` | `42f0f92b9d245108422ef4946954871559823958b8449f4e0f18d92b0b9d565c` | `d1e521950508e2be9532ebb5e6d4ea7c49c7f674d50e68f228b66e4782698c33` | held PDF |
 | `bt-cdp-climate-response-2025` | `cc17ab3c05a5764a3b62becbe6b2c0b2cc9118ef07063422431f793ff7cf0b0a` | `e3368ea17f47ffc66c5612b1329a6a22861b72e9c8b9cd1e21c140aa64d50143` | held PDF |
@@ -41,67 +49,120 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `bt-crp-2025` | `e3d744e7aea0e8dd37368d13b24ec496e28d60b8bba16bac1ee344e23e50ae58` | `efdc4eb657fcd215ac3593944a0ea52201a1bba03f495004036ca1cccc8e1853` | held PDF |
 | `bt-esg-2025` | `7e0f1bf756c8aba8769d5a2b2243e075f933a30eb1d79b3d350344288f0fec01` | `—` | no PDF held with this SHA-256 |
 | `bt-method-2025` | `1c8d4ad1f6eabfc08bd1066a8ae46d0cceb4e050edf1ae0c1f36678a67295bd4` | `—` | no PDF held with this SHA-256 |
-| `bt-scope3-2025` | `f8921e9ac02632c5c80e637271eeb323430bfe6700b39b0b211c0f3f07ab79fc` | `—` | no PDF held with this SHA-256 |
+| `bt-scope3-2025` | `f8921e9ac02632c5c80e637271eeb323430bfe6700b39b0b211c0f3f07ab79fc` | `2394f9115eae571b878024317f78b5575d23d598d501713f0e2ca390acb2ee1b` | held PDF |
 | `cellnex-2024` | `34f0e67e141d562095f368a7373d0948c2a4f731195b5303a7d09701fe2aede8` | `8528d518c8ce3957ba04d2cd80fd96f80049acb63c1ce2bb3ef0187c8ef2aa96` | held PDF |
 | `cellnex-2025` | `cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d` | `4e871c1ac4854e8e67d5a4664072d39831a023306c2c43c9d2943edb227d2e73` | held PDF |
+| `cellnex-cdp-2025` | `98f44b63443d3ff2cb9d0d92a2be457869df4039c900f7038d6fa9720b075c77` | `363105e3c1ebcccd5374aba0fa59e0d2ff2dca1cadfe79e11b2df31c1d0aa783` | held PDF |
 | `cellnex-climate-transition-plan-2026` | `45756675c0febecb24a035a017c62c2560c9a06c7004de25d51ffe367295df99` | `df81d55698b1739ee8453f1f178518c45dd3d38e77efbe89f2eb13134f4ffc39` | held PDF |
 | `cellnex-integrated-annual-report-2024` | `34f0e67e141d562095f368a7373d0948c2a4f731195b5303a7d09701fe2aede8` | `8528d518c8ce3957ba04d2cd80fd96f80049acb63c1ce2bb3ef0187c8ef2aa96` | held PDF |
 | `cellnex-integrated-annual-report-2025` | `cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d` | `4e871c1ac4854e8e67d5a4664072d39831a023306c2c43c9d2943edb227d2e73` | held PDF |
 | `chunghwa-2025` | `796c6b8d9a59165c6c71c01c0db4416c501758732065de78e7286dc248b50640` | `—` | no PDF held with this SHA-256 |
+| `chunghwa-tcfd-2026` | `287afd3c38fb1810455a3472633fcbfd0beddf825546aaa42006d0d6bf62075d` | `e9b384cdaf8617a65dc6829f1ae14b271d7cdc7fafb4f277f2537f7de5154778` | held PDF |
 | `cisco-8011-lca-2023` | `658408cf5eb86c5215b145fef2df4036d26801bdc2c21274daf20adb49176d20` | `19bb6c7c49158377e2199da466f6edb1a841b64588d0fa3dff524c3ef99d4248` | held PDF |
 | `cisco-8201-sys-lca-2024` | `447cbb80803f2b1a6661ef54a5f64ceb3dc36daf9b25f4841dd1899dc2db42cd` | `2378e43b3cec86800df913096c9d7befb37770125c85f95c927412cf4664a073` | held PDF |
 | `cisco-c8300-1n1s-6t-lca-2024` | `4047e830b8e64e1101ff0001a117b24563b6ba054d29e77a9237817313ad2ada` | `d657e79234aecff05a765e549e4daf7c3f464b3475f5137c493c7452a7e7c170` | held PDF |
 | `cisco-c9300-48p-lca-2024` | `249590b71851bacebbb2986d2d504bb96e001b75ee6032ebd1dc21220bf4ba27` | `87a4a07041a5331319176e5cd81b908171a98879aa3d441ac6b29c903a2d0ad5` | held PDF |
 | `cisco-c9500-48y4c-lca-2024` | `3b250483d468cde596868409f50ff86989b5bb05258cdf5dc5a91f279a22143f` | `29c7a1e74c30f82b06fc43bf112c7882a2751e80be3462f41cb5ee426094753a` | held PDF |
+| `cisco-cw9166i-lca-2025` | `1b1ec2dba98f2146a47ba650843c510d8bcc114ae2d950ccc3fa5d6945ea4c8c` | `2b23523a5a3a0f77bf16cb4f5e4caf760e47e1fd40ec59a87a67486a53a36a9e` | held PDF |
+| `cisco-cw9171i-lca-2026` | `d562913bd7bede0d6f25fc5f011fae8712ddb34eb0ce669e7e3407699ad46079` | `b804455de3ec3a85d62e16e790060082dea7a9c058a1b1a5255d10890ca966e5` | held PDF |
+| `cisco-cw9178i-lca-2026` | `1bdcca0b9d10dd6e8156cf8635f946e2feed13c6f3bb8e73e032507a97b8f0be` | `50d6d780020a120d8c0a88b85d1f2d3dbd0b7b5237246eca14f3e252f28d085b` | held PDF |
+| `cisco-fy25-purpose-report` | `072783f808255436015cfa65006930bd57de0b4b4a385612b88ba021e1cc378e` | `—` | no PDF held with this SHA-256 |
+| `cisco-ie-3105-8t2c-e-lca-2026` | `43578a510de7c51a201430ae0897895c859f70b7fba40d3d2f66766891803c11` | `2b22928b3d93dd255e4573b3bb866a16e6a73d72fe0c38d742b838e4335ec0c1` | held PDF |
+| `cisco-ie-3505-8p3s-e-lca-2026` | `b65af831d0adf55c84e92e807b1463469a8a9a9e2ddd8f3430ec51f84d13e11a` | `56150e3ff5894b541cba8678525be96b466d9f16f7d7d816f333adcd50d5b39b` | held PDF |
+| `cisco-ie-9310-16p8s4xe-lca-2026` | `357139d1907fd10deda415b2c20d13d02b9fb89bf9d80dc1fe01bd226028fe91` | `75013bedec1901d2ad1177a37c59ad15ae3831b11638935056ade5afb24f64f4` | held PDF |
 | `cisco-ir1101-k9-lca-2024` | `03b1ee1f08d5d2055a1ac4707e2329be296c58909dd7f01cfc7ed5d938fc64bc` | `aa0009acb4bf41808ec47cbbc1aba4ce9f5b800c19dd85df8b0f36f1e443af24` | held PDF |
+| `cisco-iw9167e-lca-2026` | `cbc5b00266b5e6be8dbd02b2a8297682367a5844bb429fad1961296cb1949b9a` | `a6ae4c1fbbde3ecf96b851b9aac4846daebb34711418ce52364d33134f9517aa` | held PDF |
 | `cisco-mds-9148v-pcf-2025` | `d5d1ee29f1d6c7c694679180f8503aa18a09ab1ea41a4a850baf2cfeea48b3b6` | `dcc18cfc33d52232e896cfa8d640a771a3482d99f4b6411f4fe8cfb1f114109e` | held PDF |
+| `cisco-mx67-lca-2025` | `f297be1e278e50c449cbd6fd14b536a5acc4efe195d7f5f1b64096f7888b53d3` | `154596c6f7ea30e94e58b63f4134f27aebbb666fbcbc993c76aa09a4f044ee02` | held PDF |
 | `cisco-n9324c-se1u-lca-2025` | `2f101fdd55fbddfcd1a11e58fd4b2b32bc0d1bc689aa2928b4c76422608c38ac` | `58838498970b83b0343fa80aef8a650c32c073ccf0db656592481dced3adc34b` | held PDF |
+| `ckh-cdp-2022` | `030cb7a68721b4a22345f709e67788e3879913efa3f50ac48cf125d1b8cc1ba3` | `329904eead6107a7343215b39c3a49f88019b725b70a7e58cadeb0f2531a5ed1` | held PDF |
 | `ckh-ghg` | `2d915722f859e1bf413315c0857db20c268ff52d8800b910b13973a055bd535f` | `f36d229e57b3a74be4f867871f22f05b6f9c2fba9126514708cc600f49600672` | held PDF |
+| `ckh-sr-2025` | `dedbd88cd0f74786e99764e7344c233487d29eabf5ddce59d5ad95aafd463b46` | `99c2bd40e96ad9967786a1314768f0c3104b221df486db33fabfd56d59437db8` | held PDF |
+| `ckh-tcfd-2022` | `31afd3229f32ffd7712dbb7da62f6aecfa20e3fe30c754bcfb4df03817433c31` | `01fa97a87ed66e4625736ae3b23ebe2e9a15a0f3f543a00c68813b9313954bd8` | held PDF |
+| `commscope-equipment-racks-epd-2026` | `cd75a020946eb0df498c7e66467a191057c306ae78093ada61abfcbf476d2313` | `329ef4a1b72e33abd4592ac83d7711cbcc4e79b4f9c0123ecccee0038e97faed` | held PDF |
+| `commscope-hca-emea-epd-2026` | `66126e5fb83bcaab8da8b8865b433f54b90e27f8ead2e2761e999b841e373f34` | `7e1656671c65cbbe0562df4f78d5f7329f0d7da845310723fddf1f0d352a6d18` | held PDF |
+| `commscope-propel-modules-epd-2026` | `47435e4dc47d639c950759a915a0e9e3b38c16fa89d2928a88b2e4ecb2495210` | `1e38dd4d2e4ad9eac71a9d72b064efdef5a2eb6523fd46269b201b989a643888` | held PDF |
+| `commscope-tenio-closure-epd-2026` | `2b4189b5cb11964dea485d5dc3401948513d994a4490981c32b3c54c3ce78bb9` | `ee16824c809b5b0e3af2dd28d3c543ba6d7da747fc7f54880507455adb3bb979` | held PDF |
 | `connect-europe-2026` | `85dcbb91d5d3eec8cf47aa5dd790808d749e7e2354327449e1cd8cc24658f308` | `9fda01c208066a92b21d5925db94d4fb2ba1e97e34f070b49dc10b0ba946588c` | held PDF |
-| `cordella-2021` | `a6cb960104c974a0043e39008e27753ff5bf832fb17e3ea542e26d76a29d21ca` | `c7c879449c3ac5b268b393ac4215f1291831ac8b27856bcfb5e64848838e63a2` | held PDF |
+| `cordella-2021` | `a6cb960104c974a0043e39008e27753ff5bf832fb17e3ea542e26d76a29d21ca` | `—` | no PDF held with this SHA-256 |
+| `coresite-sustainability-report-2021` | `209234703f874fd8af5edadff7aff20eef64279e8bebb3d8bebe34f2efdb6fc2` | `—` | no PDF held with this SHA-256 |
+| `coroama-ict-effects-methodology-part1-2020` | `17d8b5d20146e1e80116693d992369d3f91f06c7b3963c53f42b5bd8865a3712` | `b89cc42eab64d4ee5c2231b9f45fdf8a342f44de58c14341c931437b11784455` | held PDF |
+| `crown-castle-environmental-data-tables-2025` | `344bf8c05483b5bebfdd0e549992fc5ef58515f0d7c7eaf92aebfc21de408ace` | `e538f7649f885ac793fecdce5a6cc3e7dc14761475f400dc40862b9a9a813286` | held PDF |
+| `crown-castle-sustainability-report-2025` | `33cc1a8232c95b73b85cf0ae4c82f9564d9ba2a498867d185d74648bb977ea96` | `73970df64d9faa0f659dd99fb6484b591ef264c4e25e526bd3b43a35ea77c8d7` | held PDF |
+| `crown-castle-tcfd-index-2025` | `4e8d91b39c6db07ad87f3838851111a3bfd364b3c661efd087fb0544171e1a0b` | `f4502e00d12481f33fece71ec86a1c8be990af9915dd2a785fd1c917c4aa51db` | held PDF |
 | `csrd-2022-2464` | `—` | `—` | no SHA-256 declared |
 | `csrd-2026-470` | `be724496b7f1d8775578689026636e2c4e4d643b67caafa62cacba3df31c575f` | `2b7e910c0e70e0dde7e84afffd82a39294367fa45a1c59e7160e61b5687cfca7` | held PDF |
+| `cyrusone-sustainability-report-2026` | `32ad711060e5cf7a61454d7a9c012e40656870709171b81f071348552f78cf23` | `—` | no PDF held with this SHA-256 |
+| `dell-fy26-impact-by-the-numbers` | `aca228f6e661826e54fa5cc4843954cfe049c229b61ec4fa7e020e7d728f5b7a` | `—` | no PDF held with this SHA-256 |
 | `desnz-2026` | `b5c4f2f86cdc74707337b2fb013b44ded189a1b528f5e29ea99856ba65ae0205` | `—` | no PDF held with this SHA-256 |
 | `desnz-2026-methodology` | `e15e575e3d54c75a723e32b7aebcbd4e294abe39267d585d6daa231fc5cbd7d7` | `3cf37b0d68b1dfe583a63e73b2c20004907cf61e0b576b728ef1e81f47b686c9` | held PDF |
+| `digital-realty-impact-report-2025` | `3bb3a3b841848384fd8c643054ad902fafb8db2045a730e0aba9c216e6828bb6` | `—` | no PDF held with this SHA-256 |
+| `digitalbridge-esg-report-2023` | `49948baccfcf07df1dbecd1d378eac2e23d77eface15db42e36debee62110f98` | `—` | no PDF held with this SHA-256 |
+| `docomo-sustainability-report-2025` | `a4f84108f7e54303e2823754ffffb3c4d39387dbab504607197e85dbc6d1dade` | `—` | no PDF held with this SHA-256 |
 | `dt-ar-2024` | `4062b3a48b145ff91077d99f99e17e0e1f968d493f2b807bb66336340e62fa66` | `53e130ec70197bb08ca21e6085730878cdb2650b4501e5b5f334cb36d3af7e6e` | held PDF |
 | `dt-ar-2025` | `de5d9b0705793c4bf0b994b52ecc242800d79ee18736958dbff32aade7b79a5c` | `155ed21fa7306313f1b3cc325adc06521001e86144155554251846f7c9063413` | held PDF |
-| `dt-cr-2025` | `e3abed95e3d717a62ac554834ed949e1b8df175be927dc96cbdcd66250397d30` | `—` | no PDF held with this SHA-256 |
+| `dt-cr-2025` | `e3abed95e3d717a62ac554834ed949e1b8df175be927dc96cbdcd66250397d30` | `48b3bec69295d0d45dec6a0c5eae945581b8649897b44dade4fe794f1a00037f` | held PDF |
 | `ecorating-methodology` | `d7fd6e9aead77207ee50a68d41da0df6ec9c91bcb2bfe7a993115de6878655af` | `—` | no PDF held with this SHA-256 |
+| `edotco-sustainability-report-2025` | `966be91b946aaa7a159f34f3f345762d989986f8f54556db6b839ec54e0b6257` | `4b1510167bd9009761788341685ce42137c4717657c2d54d3660c7480d7dc396` | held PDF |
+| `edquist-mobile-broadband-co2-2024` | `09d6542e4eb8cb556bd0c3743dcffcf94a13444500bab3387b5bcc436edbbccb` | `070087bd1a427430701a3288e3000e21525694e41bd3c5b43aed901c5630e4a4` | held PDF |
 | `equinix-2025` | `671918e33325970f031d4e610446ca245d28b0e4f00d9e417a74155a2e95e049` | `20eca7f4474fc5966ac7abf8b82e72ffb0fca2559cd68d1cca172c20499a10c9` | held PDF |
-| `equinix-report-2025` | `65220ceaf02f0bbd5b4a443495d4dc9ac6eaff8b96d123ddae0af230a8934dca` | `39687ae3bf6be207c0261faa81c6fd7d79972c1e7d3968884803c6c17e401f98` | held PDF |
+| `equinix-cdp-2026` | `5c172bac4b2341ee1e772f533db15fdc0ef9dca52ee38845519adaf8066dc6c9` | `9764a210785fd6eec174dd9a918a3986e2b991d8e542514a819379bcfc14d936` | held PDF |
+| `equinix-climate-risk-2025` | `bad3bee7d0bd16eb718ad32daa80702cf55887112d5f506225796693c98d05a9` | `4a311a08648672df7698a182f582ecab5af45b46eb40736241eaf4960a0d73c3` | held PDF |
+| `equinix-report-2025` | `65220ceaf02f0bbd5b4a443495d4dc9ac6eaff8b96d123ddae0af230a8934dca` | `—` | no PDF held with this SHA-256 |
+| `ercan-smartphone-lca-2016` | `3fa67005447f0e12235b33c7104e0349e73115fb1477124c7b99ff8d3419d0cc` | `a86527408ef0e0bee17b7cc66ac0af1754644f7da298866ad87db53777158efb` | held PDF |
 | `ericsson-no-public-product-pcf` | `—` | `—` | metadata-only card (no file held) |
 | `ericsson-ran` | `—` | `—` | no SHA-256 declared |
 | `esrs-2023-2772` | `6ec2d176f65db389a9ff0f29c3dadd92dd9e40903a7e6126d234f3da3cdb37d6` | `—` | no PDF held with this SHA-256 |
 | `esrs-2026-1563` | `cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5` | `10e569f7791e6a329bd994e477afc91445165b318cfdf16fdb761ef5e0a31058` | held PDF |
 | `esrs-vc-2026-1560` | `—` | `—` | no SHA-256 declared |
 | `eu-dc-2024` | `8d14e946f76d9c7c41116dd0228addba16053e7221cbf96d103863f349599f34` | `7f8f190fe3d42857ffd3b32e732b8b5939e425a30daab1c6e88112f416e56663` | held PDF |
+| `everpure-flashblade-family-pcf-2026` | `2eaff3d37a72e40b130558643cc4e3e6333956701a9d3e343d8ac82ca1034e81` | `—` | no PDF held with this SHA-256 |
+| `fairphone-gen6-lca-2026` | `e02002bdb5e9c2670f4ba380e96b34c4aed566a2411e9160898d3c5f36c3faca` | `—` | no PDF held with this SHA-256 |
+| `fibercop-sustainability-statement-2025` | `a3a0a6590ee0278a3fc0afd9b77b418460fe812619cb434d942f43c3e0d11238` | `—` | no PDF held with this SHA-256 |
+| `flexential-esg-report-fy2025` | `4a5a76cf64bdb69c5dc5d07b2b9867dc1dd1f974db52af0a0d6611e77271278c` | `—` | no PDF held with this SHA-256 |
+| `fortinet-fortigate-50g-40f-epd-2025` | `1b1a4c102fc02343bcb995095558b7533ff375e78a375efdebf0da4d91974208` | `—` | no PDF held with this SHA-256 |
+| `framework-laptop-2022-lca-2023` | `4c52efbd8be1aafdac738d55eba79368b2cfa4f2b751412cf9bef1c21ef546ae` | `—` | no PDF held with this SHA-256 |
 | `freitag-ict-climate-critique-2021` | `7218b8fa65c3c401c0d913d174f019ffd29cd6a60a649a9056480e356bd73b64` | `—` | no PDF held with this SHA-256 |
+| `frontier-sustainability-report-2023` | `cc30ee32959f2d2660227070488b04c8d874233bbb0982da255a0e560cb33e87` | `—` | no PDF held with this SHA-256 |
+| `furberg-ict-guidelines-2026` | `77085f6f0ac24da8302367e4e6f773cfbb250ab172ad31c25ac875ad0abf80ae` | `b9ee3c155be47df711e95ca879b2673a9baba65f88e60227d5c1ba08b8e03474` | held PDF |
 | `ghgp-corp-2004` | `cfcda4dd20a0b0936b30e5e5c7c635c26efdfa770d29c1004f549bf082c0fe3c` | `24a0759ca0a8cafd4adf137e6fe174c3816e683e9bf70826c547c55eb55d9822` | held PDF |
-| `ghgp-cs-p1-2025` | `6e62af0dcddcd3fd9e6f6daee182dd691a0c6c012989eedd5dc0655481d5b834` | `—` | no PDF held with this SHA-256 |
+| `ghgp-cs-p1-2025` | `6e62af0dcddcd3fd9e6f6daee182dd691a0c6c012989eedd5dc0655481d5b834` | `d4886bf69e1eae7ce3c690302fb46b3b22788ada686dd2bf38b12c0a036d80aa` | held PDF |
 | `ghgp-faq` | `474031895097f7d374fc0e28c95c09455035b395fb84b6bb89219c2408d49cd0` | `462c2e6943f0b840c57e95d5fb50498cd8403c83d07da476bf8f4b80b360d05e` | held PDF |
 | `ghgp-ict-sector-guidance-2017` | `cf972e5a5f8717f444a34f9aff275e99e38a72d3da27f07e6f7f06f9e8d3b246` | `579408391518154c02d3aacebd4a593a00aabb0b30c12eb1fe4edb3697abb7e0` | held PDF |
-| `ghgp-iso-2026` | `46c27c7dab0980c831de7f7175034d975278e1081b0ea4519362ffb2f31d5184` | `—` | no PDF held with this SHA-256 |
+| `ghgp-iso-2026` | `46c27c7dab0980c831de7f7175034d975278e1081b0ea4519362ffb2f31d5184` | `cab2dc6df280137f89e695f06a46392b9ef3806a3908d146e2bde59c5ae039b3` | held PDF |
 | `ghgp-product-standard-2011` | `fdc21b798b9c8908f6e55e8caca22e5d8b281ede3601f6950649244d418d3c0c` | `—` | no PDF held with this SHA-256 |
 | `ghgp-s3-p1-2026` | `d336006713137d2088ac377a3ce6b562ab03bed8c9a818f347670a47ffc146b9` | `—` | no PDF held with this SHA-256 |
 | `ghgp-s3-twg-2026-10-08` | `544b8e6f26a26435f65514d4f61a9c5fb0c9c78791bea054bed95828200d91c8` | `—` | no PDF held with this SHA-256 |
 | `ghgp-scope2-guidance-2015` | `b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a` | `24787d2521a07b2262566dafe49fe8c0fea4f9d97f363d60757283c72016884f` | held PDF |
-| `ghgp-scope3-calculation-guidance-2013` | `d231248e0d64a9b500164ca45bba1509020e54de813a9fb97439d5ee02265432` | `—` | no PDF held with this SHA-256 |
+| `ghgp-scope3-calculation-guidance-2013` | `d231248e0d64a9b500164ca45bba1509020e54de813a9fb97439d5ee02265432` | `a1ccdf381cc0c0908da5948c310b42dc69bfe57dc0d1d7d7b070ca96d747ad31` | held PDF |
 | `ghgp-scope3-standard-2011` | `c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91` | `779ac98f1fb775adcaf3fbb337fb00699ef3649d62992b99610761efe2de1f45` | held PDF |
-| `gsma-circ` | `378e1857e25fabd9d5db7651d18cc143d626533b168f23ed2ac28d9d0b8f24eb` | `—` | no PDF held with this SHA-256 |
+| `google-pixel-11-per-2026` | `cfe5b8de1cd351f86436477e8e435f65723a1ebeccc4d26034b1b6e7482ffa73` | `—` | no PDF held with this SHA-256 |
+| `gsma-circ` | `378e1857e25fabd9d5db7651d18cc143d626533b168f23ed2ac28d9d0b8f24eb` | `22780e41bf4460ef66dd440358fa99a90e7732e87c49b3c34a3cd7af299ac567` | held PDF |
 | `gsma-esg-metrics-2024` | `5b80120e7ee290574af305c0070565068cea4a9b6757f213b72fbdb853bab74f` | `—` | no PDF held with this SHA-256 |
-| `gsma-mnz-2024` | `551f39b05e5743545e87796920aaf3ec25c0d3913d848776b7cec5032f7d55f4` | `—` | no PDF held with this SHA-256 |
+| `gsma-mnz-2024` | `551f39b05e5743545e87796920aaf3ec25c0d3913d848776b7cec5032f7d55f4` | `c4821892bce52baae4b4d5089955439e42b5dfd65709c1054b7f688550bb0b79` | held PDF |
 | `gsma-mnz-2025` | `4dc1fa012ed6169c029f1bd8056f1324a970f5a01c1c90a1024c9cb820bd766b` | `d84514da38ab24a7bcc62a597363602399c1ef9accd141aa96db73a4cad0cecf` | held PDF |
 | `gsma-mnz-2026` | `e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30` | `5c7d8c9d74c844d78de6debf58a5090bb513028ed7cd8aaa66dfc2fa1f1f58f2` | held PDF |
 | `gsmai-5g-energy-2020` | `—` | `—` | metadata-only card (no file held) |
 | `gsmai-going-green-2e-2023` | `—` | `—` | metadata-only card (no file held) |
 | `gsmai-going-green-4e-2025` | `—` | `—` | metadata-only card (no file held) |
 | `gsmai-true-north-2024` | `8d84fe68bc87fbb550df80187e93e819ab12f2ec00e0f987a58b797651911970` | `—` | no PDF held with this SHA-256 |
+| `helios-towers-annual-report-2025` | `636834cbee518e57301aa9ad87619b1a3161e00af268a270f61f2a5308052d7a` | `f5f1277ab2b9e72dfdd7cf424f87b5ed46814f8f5f1f03b24cea00eb5935256d` | held PDF |
+| `helios-towers-sustainable-business-addendum-2025` | `4c82baf6ca4d9b7ef51d8afe3e69d97aff98ba68796de4c5851deed5fc00e311` | `1bf68b1777e651de666913a01b8224804db964af3a60be5821f98b4b953abae2` | held PDF |
+| `hp-probook-4-g1i-16-pcf-2026` | `1eb54d9f338c8316134df49c8ca449eea4cb880d65528f0a9c838938c6e7bc6f` | `—` | no PDF held with this SHA-256 |
+| `hp-sustainability-progress-report-2025` | `00968bc20a007ed37717e81e7655ddfd1ed3c09263ae29f1dfb24710540e9cd1` | `—` | no PDF held with this SHA-256 |
+| `hpe-aruba-networking-pcf-2026` | `5cd35eb0f03c47d4904b75be7c70c3c9a561fc9185c0cffe03b728231bde3daf` | `dccb06dd80fc6122dbca2f6696c7f3707120ae2c4b3ef4d2de55797aa3ebf7c1` | held PDF |
+| `huawei-p40-pro-plus-environmental-information-2020` | `d7c147ca838162b2dc2e95bc758b8a76205c81f02cdd921459db71e92c981f38` | `—` | no PDF held with this SHA-256 |
+| `huawei-sustainability-addendum-2025` | `a6f4d71a04346374d1ac8ed4370124f482b747daeaa05b8cbcadca7a8be7f002` | `—` | no PDF held with this SHA-256 |
+| `ibm-impact-data-summary-2024` | `ae4c8f9ce521a1918330ddf2606738687d59ee4feb71ad97fe51b86a0fed5cfe` | `—` | no PDF held with this SHA-256 |
+| `ibm-z16-multiframe-pcf-2023` | `517c9d9b13f2e532c61f17bdf61daa1a0ab6f560f8968a2a387a943377e6664e` | `—` | no PDF held with this SHA-256 |
 | `iea-2025` | `—` | `—` | metadata-only card (no file held) |
 | `iea-energy-ai` | `3956b80152d4aac6b659a09d0cd7671a4bd53efeeb067e4d50df4230701b33e4` | `—` | no PDF held with this SHA-256 |
 | `iea-key-ai-2026` | `a3a47f07b35420e74b243878f631192b04788110db3c75275feb0fbdee7f4858` | `—` | no PDF held with this SHA-256 |
 | `ifrs-s2` | `a9b07bef9e2d899615d3a093b1e86deff625567ce6274bc73117d1c2b67d15a4` | `—` | no PDF held with this SHA-256 |
 | `ifrs-transition-guidance` | `c90027041817e2e9bbaa7510843c29649e5e454cfce891718512e03bc2a39e8c` | `9a371d949b04cf3752d1a4718cc313b995fa44181bc46cd99ad0c1225ddf9ddd` | held PDF |
 | `ihs-towers-sustainability-report-2025` | `82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75` | `dff4947a02942b12534a26e45d11ea568a3426268d3acc48c7d761486df806c1` | held PDF |
+| `intel-corporate-responsibility-report-2025-26` | `4ed2bb3935ae6552bd6582e1586c20343c3377b6634a9eeaeda75f2a250607ac` | `—` | no PDF held with this SHA-256 |
+| `iron-mountain-sustainability-report-2025` | `fb48471edfa35964ffef571bc43910058713656a5d0abbd20d0f8e3b67509b72` | `—` | no PDF held with this SHA-256 |
 | `iso-30134-2` | `—` | `—` | metadata-only card (no file held) |
 | `itu-e-2025` | `f664cae65a8646a723bf76a56e9a6c435c405190b1f2478cf5629982395ffedd` | `15ccf5caf3846f49251b07651ddacb3c327d00c31cef389e0125bb9b30e97d76` | held PDF |
 | `itu-l1024` | `de3599df7749c845f63ef25421f3835725457f236e9ef7b56ecfae2fbee8ec54` | `254ea0a10e5649ee9882416d549ffb551b63de8b0ea5efe49767b8c8170224f6` | held PDF |
@@ -117,54 +178,110 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `itu-sup64` | `431e6ca18251c9a4c27e824dc9b14a23bdcad8585292e856c22308fbd452a4c8` | `—` | no PDF held with this SHA-256 |
 | `jrc-2020` | `d1c26c6d5d2862a123e3a65f1c9f578a9c7d408472d6c8bde035a1fea4966f56` | `—` | no PDF held with this SHA-256 |
 | `kddi-2025` | `788306562217894eddf12ade728eff6f77b58c89df2cbc093469f9308560b384` | `—` | no PDF held with this SHA-256 |
+| `kddi-tcfd-2026` | `e9ca6674266a90b471924a593a4d77f2fdb2f90598fb8dc55d82c70b1bd65eac` | `—` | no PDF held with this SHA-256 |
+| `kpn-climate-transition-plan-2025` | `8526eb0589f8e5cd3cdbc119d3cbfa128f2ea5670078b8323e32c6d5ee5eb7c4` | `—` | no PDF held with this SHA-256 |
+| `kpn-integrated-annual-report-2025` | `682edc6e35361449e2ff117dbce93026980a0ced0e5d235c6737fc0debdfe6c2` | `—` | no PDF held with this SHA-256 |
+| `lenovo-esg-report-2025-26` | `c66a6a0f436b0c6fd52de214e3574df514c5902efab7d1ecefcc0c5711b648b8` | `—` | no PDF held with this SHA-256 |
+| `lenovo-thinkpad-e14-gen4-pcf-2022` | `63b968638213b4258b051754e53b8e294dddf7aba16807b8a4779464512d0901` | `—` | no PDF held with this SHA-256 |
+| `lenovo-thinksystem-sr665-v3-pcf-2022` | `1096f69e53a7685481ff7232ae3dda0c0133f264864e6265fe85f4116f3eee60` | `—` | no PDF held with this SHA-256 |
+| `lg-electronics-sustainability-report-2025-2026` | `add796b13769b25543eea1b272823b8b7d7e3071342190150ae43a1df6c434b2` | `—` | no PDF held with this SHA-256 |
 | `lovehagen-user-devices-embodied-2023` | `—` | `—` | metadata-only card (no file held) |
 | `lunden-european-telecom-operators-2022` | `a448c95901a8fd772582bbfa39524f5bfde7f4d8e77a1035be04e4a6bb46b6e3` | `063325feb7b6c92240a0878b8e797b3702e284cb7974964b8f2611a9ba1e30f0` | held PDF |
+| `malmodin-future-carbon-footprint-2013` | `9f3e8693a13a95009d5198bba0bd29725f62958e1ea1a480ea13b9176b672907` | `8bacdba0c979930df8bcd5425eb87dc3bc85eb8dba645b81cb2fe22faaeaa33c` | held PDF |
+| `malmodin-ict-em-2010` | `1e53a18befde0a74bfb3aefa637080d71d30790f7e2fdca25057d1bf9d838fae` | `385af425778b91217b80698e58982a3135ad88d6224c38dd56771a2a10a0896d` | held PDF |
+| `malmodin-ict-network-operators-2018` | `55c8a7a4aaa283a3bedac013bc7d2e391af8ca1d5caae224d03c62fa53908fd5` | `e95aaf7d1479cd63babae54a86fbf0dff1b8c9aa39a77f78187b9d5dae2e7149` | held PDF |
 | `malmodin-ict-sector-2020-outcome` | `—` | `—` | metadata-only card (no file held) |
+| `malmodin-ict-solutions-2030-2015` | `8e79499788356ed7f56a56cd0dedaa4ae8a52b3a59a7428d9bf7cd299f98af69` | `e9ed7dfba09b5f101ceb01d148a0ee50d0a23276bc9f23393f8091d63ec428ad` | held PDF |
+| `malmodin-just-measure-it-2023` | `281bbdad3bc709f7ccfadd504cbcdd10433c5b5962b847646c7c9cdbcc2dcb86` | `700f80aa5132665bc26e6db9c016d034b8dd0540ec5869d34f3993a8cc39d532` | held PDF |
 | `malmodin-lunden-ict-em-2018` | `3e6bd8df548a456832b7b7ffce98781c6667a5c984cc8ef557c2666d06b29e2e` | `affb17de7605a8820f7a2e6a47e221d889da61ad3b898edef7d71c4f7b76507b` | held PDF |
-| `mytton-network-energy-power-model-2024` | `b1364d0f2780ce974420758f34ec7d890aec09b73d278928a9b4403010fa18fb` | `b479089b3cb8d4a26aa1126d49b3d539785fb5cda333e9dcae2e8975abc92207` | held PDF |
+| `malmodin-sweden-ict-em-2016` | `1ab86c4aed8515bb07ba9524f9ea8842c5c79baead6d08315d263afe08c5f87e` | `24a3d45fde9a6c6d6c8d3d860e518880e6930f99362eae08dda0a2221dc209f5` | held PDF |
+| `meta-sustainability-report-2026` | `c107b2b29841533e97f1633d80e7588776a714266aa97974f6ed42ea4b80107a` | `—` | no PDF held with this SHA-256 |
+| `microsoft-environmental-sustainability-report-2026` | `20918e9fc4a02241f55d12f1f5b6228a832b706499f9963a1a3f91e3d3e693ba` | `—` | no PDF held with this SHA-256 |
+| `microsoft-surface-laptop-business-15-8th-ecoprofile-2026` | `ee12e2d22eb722d055fd616a0085812635f7d4a00f458ad3be651f0dfbfbd490` | `—` | no PDF held with this SHA-256 |
+| `mtn-fy25-climate-report` | `7f498f41a3e56af2b6cb2acd79da75c4464bf45eaae5754d17435aa329845e15` | `—` | no PDF held with this SHA-256 |
+| `mtn-fy25-sustainability-report` | `50e988eef76216e9fd31a78a3bac1c118ac6b6ba50a097a89503c4a9074261ef` | `—` | no PDF held with this SHA-256 |
+| `mytton-network-energy-power-model-2024` | `b1364d0f2780ce974420758f34ec7d890aec09b73d278928a9b4403010fa18fb` | `—` | no PDF held with this SHA-256 |
 | `ngmn-esr` | `acccba65fc21e87b6d334400c80abfce227cb89a51c2285137fb8014fa026487` | `f489c4eff7a5ef306108b6ee2abb2e3d21715a46508f8aded72d160825f1e758` | held PDF |
+| `nokia-2025-sustainability-statement` | `52b766ab1576ff6d4a3bb81f2436597ad4e17c3789bc83fc46f269bb258e49e0` | `—` | no PDF held with this SHA-256 |
 | `nokia-epd-no-public-declaration` | `—` | `—` | metadata-only card (no file held) |
+| `nothing-phone-3-sustainability-report-2025` | `f5a70d15a53ed8f24d3e64814a5de0bdff2ffa25eb257f23db5614731bc8cfe5` | `—` | no PDF held with this SHA-256 |
+| `ntt-global-data-centers-sustainability-report-2026` | `a8d3929cb3d5ff62d2bc72f43f4e4c2b7eb7f58635030b1306821415ec4765c2` | `—` | no PDF held with this SHA-256 |
+| `nvidia-hgx-b200-pcf-2025` | `e689cb9a859cb52267fd2896837830d81ce606dad036e2b5f4324f2b60842084` | `—` | no PDF held with this SHA-256 |
 | `oecd-networks` | `97382ec57f0a610ba20d05ac9ea25ceffd28f5bb5c2d056fd7e978e481209338` | `64004663bb16eef57bb7643b27da9aab49a3d592fcbd476d4560c051b2f564fe` | held PDF |
+| `oracle-environmental-social-impact-datasheet-fy26` | `0daa40e1485e8bb6ff4b353864dfcb59c03471b9ab6ecfaf2bfaacb4caeb4413` | `—` | no PDF held with this SHA-256 |
 | `orange-cdp-climate-response-2026` | `—` | `—` | metadata-only card (no file held) |
 | `orange-climate-transition-plan-2025` | `96fcfa92120d5785c392310a16ba83ab3058b9a9200cd9ffa9954339c7412c23` | `36e3fe03ec7a3c334e41a5c503d3a9fe6a01a5e5eb2db5e9c9eadcd24dcf482c` | held PDF |
 | `orange-urd-2025` | `844c7fdf8bfd21bed694b02a80a67448c1b659d84991c47731875c472ce0f370` | `789b7f9001baf257678b0a77a67d460a6a8fea7238a7d9223d6ed1ccf8c168e3` | held PDF |
+| `pasek-world-wide-web-carbon-2023` | `00d460422e78b4e07b966a8539e637464cdf7e2ab90ea05edd6682d04f966117` | `2d1a44e8bfc14a38d9ab777da488a18e471e8746fdda8a71afd4004f04502e4b` | held PDF |
 | `pcaf-2025` | `7c2b6b9725df9723e2837a42faf96cb5af8d821a7936b401d6ca58fbcc394a2c` | `56e4b18520d985581979fdb816edc1d686f1a213304a72294d68a489a3113d83` | held PDF |
+| `phoenix-tower-sustainability-report-2025` | `bee4bf48cee924aa7c1e2a7b7ef3387a5bb2ebb0cad376b27a9622b1a50f640d` | `354b84c45bfa7bf2067106262474eef42ddf8d60052c60937d0f60492a703a22` | held PDF |
+| `proximus-integrated-annual-report-2025` | `9d26017969abf7ec5688899b4182f7e9940da29916c8cd334b6295fab78ea11d` | `—` | no PDF held with this SHA-256 |
+| `proximus-societal-impact-report-2025` | `e80b06c9d566a24ba04d7b995dd38709a41fbd93e5aa4cedb0e4c8e5f00587af` | `—` | no PDF held with this SHA-256 |
+| `qts-sustainability-report-2025` | `a168a2f1dfded3c2cde66533a2f4c547ee781f8a1def933484fad70810e75729` | `—` | no PDF held with this SHA-256 |
+| `qualcomm-corporate-responsibility-report-2025` | `ca5e4bc1599b887ba041b7475146f48774eeb0adff3ee6379bd408c1a561cbec` | `—` | no PDF held with this SHA-256 |
 | `radonjic-tompa-telecom-scope3-2018` | `—` | `—` | metadata-only card (no file held) |
+| `rittal-vx25-basic-enclosure-pcf-2025` | `6884f9b5ef16603e55c0a5d1527afeb4f61bae5f119dd7a6f6c2e37bd53a4b88` | `—` | no PDF held with this SHA-256 |
+| `samsung-electronics-sustainability-report-2026` | `0ad3601baab2d6f4a0268d7c3f74217759b00052efdb58bcfbc6a332d53f0524` | `—` | no PDF held with this SHA-256 |
+| `samsung-galaxy-s26-environmental-report-2026` | `efd7323a4419d5e1f743ec43d9f9915b79502a24cd92be7bc5417538250330c7` | `—` | no PDF held with this SHA-256 |
 | `sba-sustainability-report-2025` | `aa590894b6a2ab538c084494c96724cfc7c30bda069c3ec09109189de7314380` | `2e50d2af7ec70cf8a6193c7a55214ada777e2a49a89bdd1d02086533842d754c` | held PDF |
 | `sbti-cnz-v2-clar-2026` | `4ff53a29838c0bc8126c60619f60ae0ba43e018d0dca92b9967e64af7fd59002` | `—` | no PDF held with this SHA-256 |
 | `sbti-cnzs-2026` | `883b048989ff8e738d4b40f4595652c9e02a0bfff7df6fd5f6e9343e417533fd` | `a7fdaace21c319e9fe1719b94a6f91093865bbf58cf029a23b73cef17e193071` | held PDF |
 | `sbti-cnzs-criteria-2026` | `a809cbd84ea01e4ab02cad9e4fbf65c1fe1420b9157d072948a2a5ca313c54e9` | `—` | no PDF held with this SHA-256 |
-| `sbti-cnzs-v2-2026` | `3f61766aa5c0411de8b09106aecfd549dcf075bf59bec3e47fdb59db64af0a1d` | `—` | no PDF held with this SHA-256 |
-| `sbti-ict-2020` | `ac4b76e94bdae2536183f19b2a3e2ae639286531b714c92de14e79ce5da10a44` | `—` | no PDF held with this SHA-256 |
+| `sbti-cnzs-v2-2026` | `3f61766aa5c0411de8b09106aecfd549dcf075bf59bec3e47fdb59db64af0a1d` | `59791a94af6ca74c450866120ce19461be221e04e53710274f0de005d7ea5e6e` | held PDF |
+| `sbti-ict-2020` | `ac4b76e94bdae2536183f19b2a3e2ae639286531b714c92de14e79ce5da10a44` | `546c9df6dcb363f1de23da2ad27ec94df00068800269099fcb3f6713d81d380a` | held PDF |
 | `sbti-near-term-criteria-2026` | `5224b460bdd5a179676525f3fc6f8fb2a65dc21e86e03d7f672f1dd6b6624724` | `—` | no PDF held with this SHA-256 |
+| `schneider-electric-sustainability-report-2025` | `b44a3c3b4045b564f1be28a99f502fe8347d77af1760996bf9416e7cc2e463a9` | `—` | no PDF held with this SHA-256 |
+| `seagate-exos-24tb-sustainability-report-2026` | `bd9c116fe9ad00830f8f32b968a3751865a18a3b9ed53322a4ae538ddd23f1d7` | `—` | no PDF held with this SHA-256 |
+| `siemens-sustainability-statement-2026` | `96e9b469f6622f7b55e071e6a73259527eb2685c6717ffe6284eec85a7747f87` | `—` | no PDF held with this SHA-256 |
+| `skt-climate-report-2025-2026` | `c165f3b0c2c37a6a8ded439ec297e045878d98cfa75733fb9e00d01a04a6b945` | `—` | no PDF held with this SHA-256 |
+| `skt-sustainability-report-2025` | `3fb2bae8fa780adbda5eb71e5d7c130632c6f464b657deb49ce0173d67e41ac6` | `—` | no PDF held with this SHA-256 |
+| `supermicro-bigtwin-sys-621bt-dnc8r-pcf-2026` | `830051a8f116c843a4bb796c94e87f6d18d04110f690f648a5331464c152e6b0` | `—` | no PDF held with this SHA-256 |
+| `swisscom-annual-report-2025` | `7182b25492391ede1611e7b6a795ee28ae096c1fe3f8488a343702ad606bc1e1` | `—` | no PDF held with this SHA-256 |
+| `synology-rackstation-rs3626xs-cfr-2026` | `437e20069fa633d223d98c4b986a8bcf931ff59e9bfc382999db7952c3ba9465` | `—` | no PDF held with this SHA-256 |
 | `tele2-2025` | `7deb6b3b1a520e4211f9997389b184747adf91085b277ae174043747e51ca0c1` | `—` | no PDF held with this SHA-256 |
+| `tele2-tcfd-2023` | `825c435c44781fd37cbea1b2c0b62340b2773f4addef48620bbb9c864a384fb8` | `14e62095aa3a75846340d0decee3b364c7cb0c7f3556153f29a8ae3b148598fa` | held PDF |
 | `telefonica-aenor-2025` | `—` | `—` | no SHA-256 declared |
 | `telefonica-ar-2023` | `b5f8cc583e41898211de2a23d712d0ec1b266be271573095f9fc39b81df15837` | `7b70e5c860854dbfc540e457cf843469ae50495e200c7e9b8a77755e6c7b99a9` | held PDF |
 | `telefonica-ar-2024` | `b6c56d0a447abeab9026a293b238f55ce6c5b3f4b22f2ae5b99785a1603ba02d` | `—` | no PDF held with this SHA-256 |
-| `telefonica-ar-2025` | `b68e120db966bca8030fa59c7ea556a00edd089683e30cb753006e752a774450` | `81387ab22588e9c8a291bc411a2fb698020ad43524c302f3c93c951ef365988b` | held PDF |
+| `telefonica-ar-2025` | `b68e120db966bca8030fa59c7ea556a00edd089683e30cb753006e752a774450` | `—` | no PDF held with this SHA-256 |
 | `telefonica-cdp-climate-response-2026` | `cd1532fe3e013927f2ff3e2b55ad6ceffcb5d0b559504f8c144cfcd43095c82e` | `5182a162c090e89f836b4425e172990542be9df4d285a00f8945d2e5b8c062fa` | held PDF |
 | `telefonica-climate-action-plan-2026` | `2ccc3f5d8a7fa18e30d575d0aed32689d618ce6d176043f2ff8000894e9ee962` | `66e571a85b2350684ac55473acaca8ac180182307e9bff658272fbe4f36afa43` | held PDF |
 | `telekom-cdp-climate-response-2025` | `25107d72c4e6095820a438d7a17416f140de01819df3955882bfbc174807d464` | `a3f7ecb4d12e5e2a1e32bd1876b31f98f5b764c9ac23d43a56a887273efa2c3e` | held PDF |
 | `telekom-climate-transition-plan-2025` | `a8bcdd156d3a2075cbd256461afd7bb31cba6f5afc4e77a50e80da4a75404980` | `5f291a28c71decf55527c79498ca9fb5391a055e7c954c58f42c576dc16477a3` | held PDF |
 | `telenor-2025` | `308f8724d892dfb85582b8278c3a9852b8771f5cd2297fde020916ccecb2d701` | `—` | no PDF held with this SHA-256 |
+| `telenor-cdp-2020` | `bbe5f0a31436efc6f103f828e7cfb52c6ff6c54a9e843c4170ab87117425a8e6` | `165f1d2254f0c427578b1dc7c82a58b006668eb071d6ee65d20b16bfd8b3e995` | held PDF |
+| `telenor-climate-transition-plan-2026` | `92a123d0e5c29ff3b33ec68af8a2217f4844ca98809609651f0267f204ae69a2` | `422ac775cb56e74e965ec4af3e7918648e9ed4b8ffce0fb714670904d0bd88e3` | held PDF |
 | `telia-ar-2025` | `572c00695eca26b8bea90e2c9d0cdaaeaddf845f2851969c4f9c9d2cba85ecf7` | `—` | no PDF held with this SHA-256 |
+| `telia-climate-transition-plan-2026` | `9df6c6791df60c9b3359a5dac22dee17aadc4228f6f0868ea4a7d1566d99aba2` | `6b5a18460c00a35f518644d4ff0b82cacff8ffb61bb72271ceaef628f6d441eb` | held PDF |
+| `telstra-bigger-picture-report-2026` | `607906fd58e78badfb9da5e546aa21d0987aae42a850812fc1a08c071fe8aaad` | `—` | no PDF held with this SHA-256 |
+| `telstra-cdp-response-2025` | `8bc70f38ed9f315fb40302862ad94d56f36bd1f9b11fc2fbb3480dab852550d8` | `—` | no PDF held with this SHA-256 |
 | `tim-ar-2024` | `8a69612df181918d0412794da41b87f61a30483e663564d0049f66a4781cb38f` | `eb4c6030760a8a45aeec629d094ffb2bb7e6caa20aaceeced862e83bf31c8326` | held PDF |
 | `tim-ar-2025` | `45e328ae6253ce5ee00b4399ca557272443f5685f7bfa046430686479aa335ee` | `d123e5be1842a899ace62f6eb0c95d877b18f0b5de401ae0010cedcf3d59bf45` | held PDF |
 | `tim-brasil-cdp-climate-response-2026` | `ba150aa88155d659436ac964e4ea8ec22b6b48a61824c58dc1fc3fcb0b2c2f29` | `67c13662a260fd146063a203734c36614393c5fdf38b9d904e0040032eba664c` | held PDF |
 | `tim-climate-transition-plan-2026` | `17da66f71d290660ec3709243669993d1da2b78276b7ec290ab6250fc0e8c804` | `1d7edd22f0b2391315fc5787dad54890d7f5bce0edc8fbfad54bb59401828185` | held PDF |
 | `tim-sr-2023` | `d4f68a7ac6186577df23af40314726ecbfb1815ae93884861440ec3da858422c` | `ffbf42bd5fe247c4b7ad563d42232b90846471570d6a3624c650fb1f2f1d3eea` | held PDF |
-| `tmobile-2025` | `9dc3380bcf904ad9973ef8bd586c212f906712a0a94126fc3e840ef52d6144a5` | `1122faa5e9f73e406bba82f9b1e080ceb652cbf901dac0eaeebb94bdc05da86d` | held PDF |
+| `tmobile-2025` | `9dc3380bcf904ad9973ef8bd586c212f906712a0a94126fc3e840ef52d6144a5` | `—` | no PDF held with this SHA-256 |
+| `tmobile-cdp-2025` | `a6682b97bc586284a17354cb22aeeb5d29a4cfb45b8210deeff0d7f9f9c32491` | `f72bb747138296ba8f084e7fc9daff9f6d77840b2f58c4ba043db7dd90c4a17b` | held PDF |
 | `tmobile-crr-2025` | `0e4b2553171449078831c47c2f13a55f34843ea80200ba8a9f4da1904f194fb1` | `—` | no PDF held with this SHA-256 |
 | `tpt-disclosure-framework-2023` | `8749b172c99037e1b192b1f3f508327f631126831b931a7df4dfd910342981da` | `52d7e922366049b2ab79411f8c484dcf024c5bb259c97c6b37964e479fa823e3` | held PDF |
+| `tsmc-form-20-f-2025` | `4e7d9761ac1b1a2e061cd81349a18c0123d0e73fcfed64ae29e8091b282ef847` | `—` | no PDF held with this SHA-256 |
 | `unctad-der-2024` | `122eba07e8727dc1f973a71a6601a08acd51936f271aeb055bac5f44b42f9fe4` | `—` | no PDF held with this SHA-256 |
+| `vantage-data-centers-sustainability-report-2024-2025` | `188d1b0035fb4c6923b0ffd78ef109f2c3aa7b1673118a7ce06655b5388bc034` | `—` | no PDF held with this SHA-256 |
 | `vantage-towers-sustainability-report-fy25` | `d9ae281f2c0ff7b2e43973ed3b5c4d936746501694ded8e561da6f6607379adb` | `0614a2b77a1d7b5382be768d33ff6a249a577631c010d1a896de5b74411fc06a` | held PDF |
 | `verizon-2024` | `2c915f3c7b19ea0ed488d52cbaa901289b040ee490a82c4733c5f0901c59a3bd` | `4268d250c8e125142eee22bd68600c438c5e0499f5ec03a0d13217fc667e9843` | held PDF |
 | `verizon-2025` | `8ddb98911eec4c358628b7798472098dcc9290089fd3e68e586d16de898365bf` | `—` | no PDF held with this SHA-256 |
 | `verizon-emissions` | `—` | `—` | metadata-only card (no file held) |
+| `verizon-tcfd-2025` | `963e0c1164d6451036dd0095f3fc7a2c6be0ab8e5395520f420997b62f584d14` | `98e17d6334697718d0b3f18a9ae28de0b3b0c3b5688b590051224ffb6471c5fa` | held PDF |
+| `vertiv-responsible-business-report-2025` | `f3b439a31c88599ecbaf852381765285d3141db8149cab221c54874220bfa051` | `—` | no PDF held with this SHA-256 |
 | `vodafone-ar-2025` | `4bcd1269fd96f56bf8080387869f3650c7c8f5e0ce0d9d069795fe127e9a11bb` | `—` | no PDF held with this SHA-256 |
 | `vodafone-cdp-climate-response-2025` | `71efd8d8eac43b433fce18b56c4c865df118dcc67c67456516c53a6ea4ce3b2d` | `3af5747318dc39d747384887c47044fdff2cab9462794876b83eee790d1fb516` | held PDF |
 | `vodafone-climate-transition-plan-2025-2027` | `d527c2d94f602ef0f6c718e6694c893738fabb0ce2378a97d70473fc5263265c` | `aeb41f1c4380f11a51b61993ce6a287c75e72d8ff1a79489e66b512a0443acde` | held PDF |
 | `vodafone-esg-2025` | `7f1812cf849078fbc315ab80e795ec21cfbb8eadc0be953d7c297d4c5b3953bc` | `—` | no PDF held with this SHA-256 |
+| `western-digital-ultrastar-dc-hc555-pcf-2026` | `0318953c8d529886cda8fa8a7209525ea30150bd5226395fd93f59b070270c0b` | `—` | no PDF held with this SHA-256 |
 | `world-bank-greentel` | `4cbac1bc4e55e5a57935516e8eec052554b3d5bf02a36c5ae2e1f1df3ef7026b` | `2af24e5c4fe27ccb7ee8e5d7a8165cb0bed6d4bb7a836261b23a00e7273d881c` | held PDF |
+| `xiaomi-15-series-per-2025` | `1a8f72ca89254cdf636b8555d5dbd08f5e197564acf674095e807d0af36bcbb3` | `—` | no PDF held with this SHA-256 |
+| `xiaomi-annual-report-2025` | `b787f0290513e48a95078ed2a68dc1e240da68d204e5dd9aedc59b66a7c75ec2` | `—` | no PDF held with this SHA-256 |
+| `zte-sustainability-report-2025` | `92834286642977d465078051b0ea81baf79046fca50d85095d79ea5c12102481` | `—` | no PDF held with this SHA-256 |
+| `zte-tim-hub-zxhn-h2740-epd-2025` | `02189a249e4af7a9abd845269bda0de43e74dc6474ec0d3cb951a9ee40ffb44d` | `—` | no PDF held with this SHA-256 |
 
-Totals: 140 source cards, 76 with a held PDF and a fingerprint, 64 without a held PDF.
+Totals: 257 source cards, 124 with a held PDF and a fingerprint, 133 without a held PDF.
