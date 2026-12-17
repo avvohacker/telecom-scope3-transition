@@ -2,10 +2,10 @@
  "schema": 2,
  "counts": {
   "pages": 36,
-  "numbers": 1767,
-  "excluded": 4478,
-  "register": 765,
-  "text": 835,
+  "numbers": 1769,
+  "excluded": 4515,
+  "register": 766,
+  "text": 836,
   "declared_structural": 0,
   "shapes": 167,
   "orphans": 0
@@ -5604,6 +5604,14 @@
    "sentence": "s3-23 0.15282 kgCO2e per passenger-kilometre desnz-2026 Workbook 'Business travel- air', row 27, Long-haul, Average passenger, column E (with radiative forcing) ok",
    "block": "s3-23 0.15282 kgCO2e per passenger-kilometre desnz-2026 Workbook 'Business travel- air', row 27, Long-haul, Average passenger, column E (with radiative forcing) ok",
    "key": "desnz-2026-cr-45-e27"
+  },
+  {
+   "page": "sources.html",
+   "number": "130",
+   "unit": "",
+   "sentence": "Domain Any domain 5g (2) energy-efficiency (2) estimates (31) methodology (16) net-zero (130) products (23) standards (21)",
+   "block": "Domain Any domain 5g (2) energy-efficiency (2) estimates (31) methodology (16) net-zero (130) products (23) standards (21)",
+   "key": "ef-10"
   },
   {
    "page": "sources.html",
@@ -11353,10 +11361,10 @@
   },
   {
    "page": "sources.html",
-   "number": "112",
+   "number": "101",
    "unit": "",
-   "sentence": "Domain Any domain 5g (2) energy-efficiency (2) estimates (31) methodology (16) net-zero (112) products (23) standards (21)",
-   "block": "Domain Any domain 5g (2) energy-efficiency (2) estimates (31) methodology (16) net-zero (112) products (23) standards (21)",
+   "sentence": "Year Any year 2026 (101) 2025 (59) 2024 (21) 2023 (12) 2022 (6) 2021 (3) 2020 (7) 2018 (4) 2017 (1) 2016 (2) 2015 (2) 2013 (2) 2012 (1) 2011 (2) 2010 (1) 2004 (1)",
+   "block": "Year Any year 2026 (101) 2025 (59) 2024 (21) 2023 (12) 2022 (6) 2021 (3) 2020 (7) 2018 (4) 2017 (1) 2016 (2) 2015 (2) 2013 (2) 2012 (1) 2011 (2) 2010 (1) 2004 (1)",
    "reason": "a figure or section that names its source"
   },
   {
@@ -11365,6 +11373,14 @@
    "unit": "",
    "sentence": "Business Responsibility and Sustainability Reporting FY 2025-26 Bharti Airtel Limited nsearchives.nseindia.com net-zero 2026 Downloaded d6696754f3da official page",
    "block": "Business Responsibility and Sustainability Reporting FY 2025-26 Bharti Airtel Limited nsearchives.nseindia.com net-zero 2026 Downloaded d6696754f3da official page",
+   "reason": "a figure or section that names its source"
+  },
+  {
+   "page": "sources.html",
+   "number": "26",
+   "unit": "",
+   "sentence": "Corporate Responsibility Report 2025-26 Intel Corporation intel.com net-zero 2026 Downloaded 4ed2bb3935ae official page",
+   "block": "Corporate Responsibility Report 2025-26 Intel Corporation intel.com net-zero 2026 Downloaded 4ed2bb3935ae official page",
    "reason": "a figure or section that names its source"
   },
   {
@@ -13412,10 +13428,10 @@
   },
   {
    "page": "method.html",
-   "number": "207",
+   "number": "225",
    "unit": "",
-   "sentence": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 207 source cards with verdicts, hash status, and verification reasons.",
-   "block": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 207 source cards with verdicts, hash status, and verification reasons.",
+   "sentence": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 225 source cards with verdicts, hash status, and verification reasons.",
+   "block": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 225 source cards with verdicts, hash status, and verification reasons.",
    "shape": "build count"
   },
   {

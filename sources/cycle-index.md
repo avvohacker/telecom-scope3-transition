@@ -6,20 +6,20 @@ Access date of the URL link check in section 2: **2026-12-07**; the offline regi
 
 ## 1. What the cycle imported
 
-<!-- archive-counts:start -->**207 cards**, of which **194 carry a downloaded and hashed file** and **13 are metadata-only** (the publisher serves the document only through an account, a form or a paywall, and the card records the reason instead of a hash). The register has **7 domains** and one card per source.<!-- archive-counts:end -->
+<!-- archive-counts:start -->**225 cards**, of which **212 carry a downloaded and hashed file** and **13 are metadata-only** (the publisher serves the document only through an account, a form or a paywall, and the card records the reason instead of a hash). The register has **7 domains** and one card per source.<!-- archive-counts:end -->
 
 ### By domain
 
 | Domain | Cards |
 |---|---:|
-| net-zero | 112 |
+| net-zero | 130 |
 | products | 23 |
 | standards | 21 |
 | estimates | 31 |
 | methodology | 16 |
 | energy-efficiency | 2 |
 | 5g | 2 |
-| **Total** | **207** |
+| **Total** | **225** |
 
 ### By year
 
@@ -41,13 +41,13 @@ The register's `year` field is the **publication year** of the document or its p
 | 2022 | 6 |
 | 2023 | 12 |
 | 2024 | 21 |
-| 2025 | 58 |
-| 2026 | 84 |
-| **Total** | **207** |
+| 2025 | 59 |
+| 2026 | 101 |
+| **Total** | **225** |
 
 ### By type
 
-Type is not a register field; it is read from each card and recorded here for the cards typed so far, so that the next session can recount it without re-reading files. The table classifies **70** of the 207 cards; the other 137 are not typed here.
+Type is not a register field; it is read from each card and recorded here for the cards typed so far, so that the next session can recount it without re-reading files. The table classifies **70** of the 225 cards; the other 155 are not typed here.
 
 | Type | Cards | Sources |
 |---|---:|---|
@@ -142,7 +142,8 @@ Three families dominate the queue: the EU legal acts and the delegated regulatio
 
 ### Done in this cycle
 
-- Import lots through 2026-12-17, 187 cards, the register, the site page that renders it and the README section that explains each group.
+- Import lots through 2026-12-17, 225 cards, the register, the site page that renders it and the README section that explains each group.
+- Technology-company lot: eighteen cards added for Cisco, Nokia, Intel, Qualcomm, Dell, HP, IBM, Oracle, Siemens, Schneider Electric, Vertiv, Digital Realty, Iron Mountain, Lenovo, Xiaomi, LG Electronics, ZTE and TSMC. Ericsson was skipped because its annual-report PDF and landing page returned HTTP 403 and its SEC Form 20-F carries no environmental data; TSMC was added from its SEC Form 20-F 2025 HTML filing because esg.tsmc.com and investor.tsmc.com returned HTTP 403, and the filing has no fixed page numbers (`pages: N/A`).
 - The tower-company lot, with the two warnings that matter more than its numbers: the span from 0.5 to 102 MWh per site is set by the power source, and the rows cannot be compared or summed because the meter boundaries differ.
 - The Cellnex restatement is in the company data card with both values and both publication dates (297,577.28 tCO2e published in 2025, 803,745 tCO2e published in 2026).
 - Recipe 11 no longer rests on a made-up 12,000 kWh per site: the placeholder is kept and marked superseded, the published per-site values are next to it with their own citations, and the recipe says which of the two to use.
