@@ -261,6 +261,8 @@ row count and verdict counts from the file itself.
 
 | [terminology-spelling.md](terminology-spelling.md) | 2026-12-17 | Which terms are used with more than one spelling in the corpus, and what is the proposed canonical form? | 8 findings: Net Zero has 4 forms (43 occurrences); Scope lowercase 8 (source quotes); Cat. 4 vs Category 518; CO2eq 1 (source quote); SBT standalone 2 (legitimate); location-based/market-based, GHG, well-below consistent; no corpus text changed | corpus/**/*.md |
 
+| [company-data-card-source-coverage.md](company-data-card-source-coverage.md) | 2026-12-17 | For each company data card, how many cells rest on a source and how many are n.d. or empty, with gaps by company and data type? | 11 companies, 165 main-table data cells (157 with values, 6 n.d., 2 n.v., 0 empty; all 33 rows carry a Locator); 13 gaps in the GSMA comparison table (8 n.d., 4 n.v., 1 n.c.); category completeness matrix R from 0 (Equinix) to 13 (TIM); no cell filled or estimated | corpus/reference/company-data-cards.md |
+
 Coverage note: the guard test `tests/test_reports_index.py` fails when
 a file under `docs/reports/` (other than this index) is missing from
 this index, so a new report cannot stay unlisted.
