@@ -1,0 +1,555 @@
+
+=== PDF PAGE 1 ===
+1 
+The Task Force on Climate-related Financial Disclosures (TCFD) recommendations are structured around four thematic areas—governance, 
+strategy, risk management, and metrics and targets—to help investors and others understand how reporting organizations think about and 
+assess climate-related risks and opportunities. 
+2025 TCFD INDEX 
+GOVERNANCE 
+a. Describe the board’s oversight of climate-related risks and opportunities. 
+Crown Castle’s board, including through its committees, oversees climate-related risks as part of its broader annual enterprise risk assessment. 
+The risk assessment process takes place throughout the year at regularly scheduled meetings of the board and its committees. The Nominating 
+and Governance Committee assists the board in overseeing our sustainability strategies, goals and initiatives and receives quarterly updates 
+from senior management regarding related risks, opportunities, priorities, initiatives and progress toward our goals. The Nominating and 
+Governance Committee engages in a question-and-answer session regarding the information relayed during the quarterly sustainability update 
+and provides feedback to our Executive Management Team (“EMT”)  and other senior management as they deem necessary or appropriate. Our 
+sustainability materials, including our Sustainability Report, the content on our sustainability webpage and our Materiality Assessment Map, are 
+presented at least annually to the Nominating and Governance Committee. 
+Our EMT, which reports on sustainability matters to the board, leads the management and execution of our sustainability priorities within the 
+company. Our Executive Vice President (“EVP”) & Chief Financial Ofﬁcer (“CFO”) and the EVP & General Counsel monitor and are responsible for 
+overseeing environmental matters. During 2025, the CFO oversaw Crown Castle’s credit facility, including its sustainability-linked key 
+performance indicators. Our EVP & Chief Human Resources Ofﬁcer is responsible for overseeing Crown Castle’s human capital management 
+strategy and related programs, including talent acquisition, employee development, compensation and beneﬁts, workforce engagement, 
+retention, succession planning and culture. These ofﬁcers are appointed by the board and report to our President & Chief Executive Ofﬁcer and 
+the board. Other senior-level management within Crown Castle are also charged with managing speciﬁc sustainability matters. 
+b. Describe management’s role in assessing and managing climate-related risks and opportunities. 
+Senior management proactively assesses and manages climate-related risks and opportunities. Crown Castle’s Vice President—Sustainability & 
+Supply Chain works with a dedicated Sustainability Manager to coordinate company-wide sustainability priorities and to keep senior 
+management apprised of potential climate-related initiatives and opportunities, which are identiﬁed through engagement with internal 
+business teams, discussions with stakeholders and the investment community, and benchmarking analysis. Additionally, senior management 
+identiﬁes and evaluates risks, including climate-related risks, based on their potential materiality, the probability and magnitude of the risk and 
+the risk mitigation measures adopted by Crown Castle. Senior management assesses renewable energy investment and energy efﬁciency 
+opportunities that (1) align with Crown Castle’s overall business strategy and business model and (2) support Crown Castle’s climate-related 
+priorities and goals. At least annually, Crown Castle’s senior management provides feedback to the Vice President—Audit and Security regarding 
+key risks, including climate-related risks, where relevant, faced by their respective business unit and Crown Castle as a whole. 
+
+=== PDF PAGE 2 ===
+STRATEGY 
+a. Describe the climate-related risks and opportunities the organization has identiﬁed over the short, medium and long term. 
+2 
+b. Describe the impact of climate-related risks and opportunities on the organization’s businesses, strategy and ﬁnancial plannng. 
+For the purposes of this analysis, we have deﬁned short-term (“S”) as 0–3 years, medium-term (“M”) as 4–10 years and long-term (“L”) as 11–30 years. 
+In the following table, we have summarized the most relevant climate-related risks and opportunities that could impact our business, strategy 
+and ﬁnancial planning. Our assessment demonstrates that transitional and physical risks are generally immaterial to our business, strategy and 
+ﬁnancial planning, in large part due to our passive, geographically diversiﬁed assets. 
+CLIMATE-RELATED RISKS 
+Physical Risks 
+Extreme 
+Weather 
+Our infrastructure 
+assets could sustain 
+damage from the 
+increased severity 
+and frequency of 
+certain types of 
+extreme weather 
+events or natural 
+disasters. 
+• Increased 
+operating costs 
+• Interrupted or 
+delayed service for 
+our customers 
+• Legal claims or 
+penalties 
+• Damaged or 
+delayed 
+deployment of 
+our 
+communications 
+infrastructure 
+• Disruption in 
+operations 
+• Reputational 
+damage 
+M, L 
+• We design our infrastructure to withstand extreme weather events, participate in 
+governmental disaster management programs and conduct weather and disaster 
+simulation tests every six months. 
+• Our network resiliency initiatives are led by our Network Operations Center (NOC) 
+teams, which operate 24/7/365 and monitor and project the impact of extreme 
+weather events. Once assets in harm’s way are identiﬁed, the NOC teams drive 
+awareness and coordinate communication among the relevant internal groups, 
+while our ﬁeld operations teams assess vulnerabilities and devise a plan of action to 
+protect our assets. We strategically mobilize essential supplies and technical teams 
+in advance to equip us for an organized and swift response to the disaster. During 
+and after the event, the NOC manages ﬁeld operations, helping to ensure that our 
+Field Operations employees are safe and have access to food, fuel, safety gear and 
+lodging. The NOC dispatches technical teams to address damaged infrastructure 
+and communicates with customers and utilities to share information and 
+coordinate repair activities. 
+• We beneﬁt from the geographically dispersed nature of our assets, which are spread 
+out across the US. 
+• Compared to the value of our asset base, the cost of mitigating damage from 
+extreme weather events is minimal. For the three-year period ended December 31, 
+2025, Crown Castle spent an amount equal to approximately 0.04% annually of its 
+$14B1 in property and equipment on repairs and maintenance stemming from 
+extreme weather events. 
+RISK TYPE 
+DESCRIPTION 
+POTENTIAL KEY 
+IMPACT(S) 
+TIME 
+HORIZON 
+MANAGEMENT APPROACH 
+
+=== PDF PAGE 3 ===
+3 
+Physical Risks 
+Wildﬁres 
+Effects of climate 
+change have 
+increased risks and 
+extent of wildﬁres 
+stemming from “hot 
+work” (including 
+cutting, welding and 
+grinding) conducted 
+on certain of Crown 
+Castle’s sites. 
+• Increased 
+operating costs 
+• Damaged or 
+delayed 
+deployment of our 
+communications 
+infrastructure 
+• Legal claims or 
+penalties 
+• Disruption in 
+operations 
+S, M, L 
+• We take proactive steps to address and raise awareness of wildﬁre risks, including 
+additional rigorous risk management protocols for “hot work” at sites in areas 
+prone to wildﬁres and mandatory training sessions for our teammates and certain 
+general contractors. 
+• Our dedicated teams monitor daily weather conditions and determine which sites 
+require elevated safety protocols throughout the project. 
+• Additionally, we created a no-weld structural modiﬁcation solution that helps 
+mitigate risk from on-site hot work. 
+• 100% of contractors performing hot work on sites with an elevated wildﬁre risk 
+completed a pre-construction check-in where ﬁre prevention procedures were 
+reviewed and observed live. 
+Transition Risks 
+Electricity 
+and fuel 
+costs 
+The transition to a 
+lower-carbon 
+economy could 
+increase electricity 
+and fuel prices and 
+costs of investment 
+in energy-efﬁcient 
+technology and 
+renewable energy. 
+• Increased 
+operating 
+costs 
+L 
+• Our electricity and fuel costs are relatively limited compared to the size of the 
+business. This is inherent to our business model of providing access to our shared 
+communications infrastructure. For the year ended December 31, 2025, Crown 
+Castle’s electricity and fuel costs accounted for approximately 3.9% of our total cost 
+of operations. 
+• We sourced around 114,000 MWh of renewable energy across 13 states through 
+retail agreements in 2025, allowing us to both reduce our carbon footprint and 
+receive contracted renewable energy rates for the contract periods, reducing our 
+exposure to energy price volatility. In addition to the retail agreements, we sourced 
+and retired an additional approximately 41,000 MWh of renewable energy in 2025, 
+bringing our total renewable energy purchases and retirements to approximately 
+155,000 MWh and matching 100%2 of our annual electricity consumption. 
+Current 
+and 
+emerging 
+regulations 
+Existing and future 
+laws and 
+regulations, 
+including those 
+governing climate 
+and environmental 
+matters, could 
+adversely affect  
+our business. 
+• Increased 
+operating costs 
+• Delays in 
+deployment of 
+our 
+communications 
+infrastructure 
+• Increased 
+regulatory 
+compliance costs 
+S,M,L 
+• We monitor applicable policy and legislative and regulatory developments related 
+to climate change and the environment at the local, state and federal levels and 
+create a course of action speciﬁc to the area(s) affected, as appropriate. 
+• Recognizing the impact that climate change could have on current and emerging 
+regulations and the market, we are working to reduce our environmental footprint. 
+
+=== PDF PAGE 4 ===
+4 
+Climate-Related Opportunities 
+Resource 
+efﬁciency 
+Upgrade traditional 
+tower lighting 
+systems with LED 
+lighting systems 
+• Energy and 
+carbon savings 
+• Reduced number 
+of site visits and 
+associated fuel 
+consumed by our 
+vehicle ﬂeet 
+S, M 
+• Across our portfolio of lit towers where lighting beacons are mandated by law, 
+we have transitioned 7,772 lit towers or approximately 64%, to efﬁcient LED 
+lighting to reduce energy consumption. 
+• LED lighting is 90%3 more efﬁcient as compared to traditional lighting and has a 
+ﬁve-times-longer life expectancy, resulting in fewer truck rolls for repairs and 
+replacements. 
+Energy 
+Source 
+Increase use of 
+renewable energy 
+• Energy and carbon 
+savings 
+S, M 
+• In 2025, we fulﬁlled our previous commitment to match 100%2 of our annual 
+electricity consumption with renewable energy using a portfolio of sources across 
+the US, including renewable retail agreements, community solar agreements and 
+unbundled REC purchases. See our Environmental Data Tables for additional details 
+on our electricity use and renewable energy procurement. 
+• Looking ahead, we plan to continue pursuing operational emissions efﬁciencies 
+while targeting to match 100% of our annual electricity consumption with 
+renewable energy procurement through 2027. 
+Increase in number 
+of fuel-efﬁcient and 
+hybrid vehicles 
+within our ﬂeet 
+• Increased fuel 
+efﬁciency 
+• Carbon savings 
+• Energy and 
+carbon savings 
+S, M, L 
+• In the ordinary course of business, we work to improve the fuel efﬁciency of our 
+ﬂeet. This includes replacing older vehicles, switching to more fuel-efﬁcient engines 
+and utilizing telematics and other technologies to reduce idling and improve routing 
+for more efﬁcient operations. 
+Invest in building 
+efﬁciency upgrades 
+at our owned ofﬁce 
+locations and new 
+leased locations 
+• Energy and carbon 
+savings 
+S, M, L 
+• We seek energy efﬁciency in our owned and leased ofﬁces, with 5 ENERGY STAR– 
+certiﬁed and 8 LEED–certiﬁed ofﬁces. For new ofﬁce spaces, we make efﬁciency 
+improvements a standard practice by installing LED lighting and water-efﬁcient 
+faucets and commodes. 
+• Our water consumption and waste generation primarily result from our 
+ofﬁce-related operations. We are taking steps to conserve water and reduce the 
+amount of waste that ends up in landﬁlls. Our current waste reduction initiatives 
+across ofﬁces include using recyclable materials, digitizing operations and donating 
+old materials to reduce life-cycle impacts. Our current water efﬁciency initiatives 
+include selecting drought-tolerant native species for landscaping, using zoned and 
+timed sensors to reduce water use, using reclaimed water for landscape irrigation 
+and installing energy-efﬁcient appliances and ﬁxtures in our facilities. 
+
+=== PDF PAGE 5 ===
+5 
+STRATEGY 
+c. Describe the resilience of the organization’s strategy, taking into consideration different climate-related scenarios, 
+including a 2°C or lower scenario 
+In 2024, we enhanced our internal climate risk management processes by integrating quantitative climate scenario modeling conducted by 
+S&P Global using their Climanomics® software platform, which is aligned with the Task Force on Climate-Related Financial Disclosures 
+(“TCFD”) framework. The analysis considered the unique geographical location, type, ownership model and value of our assets. The resilience of 
+our individual assets was assessed against nine physical hazards under four different climate scenarios4: 
+• Low Emissions (SSP1-RCP2.6): Aggressive mitigation scenario in which total greenhouse gas emission reduce to net zero by 2050, resulting in 
+global average temperatures rising by 1.3–2.4°C by 2100, consistent with the goals of the Paris Agreement. 
+• Medium Emissions (SSP2-RCP4.5): Strong mitigation scenario in which total greenhouse gas emissions stabilize at current levels until 2050 and 
+then decline to 2100. This scenario is expected to result in global average temperatures rising by 2.1–3.5°C by 2100. 
+• Medium-High Emissions (SSP3-RCP7.0): Limited mitigation scenario in which total greenhouse gas emissions double by 2100 and global 
+average temperatures rise by 2.8–4.6°C by 2100. 
+• High Emissions (SSP5-RCP8.5): Low mitigation scenario in which total greenhouse gas emissions triple by 2075 and global average 
+temperatures rise by 3.3–5.7°C by 2100. 
+Average annual loss for these scenarios was modeled over decadal intervals from the 2020s to the 2090s. Physical hazards assessed include wildﬁres, 
+tropical cyclones, coastal ﬂooding, pluvial (rainfall) ﬂooding, ﬂuvial (river) ﬂooding, drought, temperature extremes, water stress and landslides. 
+According to S&P Global’s analysis, our tower portfolio is resilient under the assessed emission scenarios and is not expected to face material 
+physical climate risks in the short-, medium-, or long-term. The estimation of increased ﬁnancial impact was projected to be minor—an 
+incremental $5M annually through the 2030s, rising to $7M in the 2040s–2050s, and $10M annually from the 2060s through the 2090s—
+equating to just 0.04%–0.07% of our $14B1 net property and equipment value as of year-end 2025. These projections align with the historically 
+immaterial losses incurred to date. Based on this analysis, the increased modeled average annual losses are not expected to have a material 
+impact on our business strategy, results of operations or ﬁnancial condition. 
+
+=== PDF PAGE 6 ===
+6 
+Physical Climate 
+Hazards5 
+Hazard 
+High Emissions Scenario 
+(SSP5-RCP8.5) 
+Medium-High Emissions 
+Scenario (SSP3-RCP7.0) 
+Medium Emissions Scenario 
+(SSP2-RCP4.5) 
+Low Emissions Scenario 
+(SSP1-RCP2.6) 
+2020s– 
+2030s 
+2040s– 
+2050s 
+2060s– 
+2090s 
+2020s– 
+2030s 
+2040s– 
+2050s 
+2060s– 
+2090s 
+2020s– 
+2030s 
+2040s– 
+2050s 
+2060s– 
+2090s 
+2020s– 
+2030s 
+2040s– 
+2050s 
+2060s– 
+2090s 
+Wildﬁre 
+Chronic 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Tropical cyclone 
+Acute 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Coastal ﬂooding 
+Acute 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Pluvial ﬂooding 
+Acute 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Fluvial ﬂooding 
+Acute 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Drought 
+Chronic 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Temperature extremes 
+Chronic 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Water stress 
+Chronic 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Landslides 
+Acute 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Low 
+Type 
+While the ﬁndings indicate no material ﬁnancial impact, they have been analyzed and considered within our growth strategies and risk 
+management practices, positioning us to mitigate potential climate impacts in future decades and continue reliably serving our customers. We 
+remain committed to prudent risk oversight and long-term infrastructure resilience in the context of evolving climate-related considerations. 
+As detailed above, we have also assessed transition risks, including potential changes in electricity and fuel costs, as well as current and emerging 
+climate-related regulations. Given our shared infrastructure business model, these costs are relatively limited—accounting for approximately 3.9% 
+of our total cost of operations in 2025—and are not expected to materially impact our ﬁnancial performance. We mitigate exposure through 
+longterm renewable energy agreements and actively monitor regulatory developments to ensure timely, location-speciﬁc responses. 
+RISK MANAGEMENT 
+a. Describe the organization’s processes for identifying and assessing climate-related risks. 
+We identify and assess climate-related risks in connection with our broader enterprise risk assessment. When evaluating the potential materiality 
+of climate-related risks in relation to other risks, the board and senior management consider (in no order of priority): (1) with respect to both 
+transition and physical risks, (a) the ﬁnancial impact (considering insurance coverage and availability of capital, as applicable) and (b) input from 
+key stakeholders, and (2) with respect to physical risks, the extent of (a) potential damage and necessary repair activities resulting therefrom and 
+(b) any disruption to operations and the ability to support our customers. 
+In the case of extreme weather events, Crown Castle’s NOC teams, which monitor extreme weather events, keep senior management apprised of 
+the projected impact of impending extreme weather events, and the actual impact once Crown Castle’s technical teams have had an opportunity 
+to assess the resulting damage. Additionally, other business teams keep senior management informed of the short- and long-term ﬁnancial 
+implications of such events, and the ﬁnancial implications of any regulatory compliance or signiﬁcant shift in sentiment from key stakeholders 
+stemming from transition risks. 
+
+=== PDF PAGE 7 ===
+7 
+b. Describe the organization’s processes for managing climate-related risks. 
+MANAGEMENT OF PHYSICAL RISKS 
+Crown Castle’s resiliency efforts play a key role in managing physical risks. Through disaster preparedness protocols and training, periodic 
+assessments of Crown Castle’s infrastructure, design and deployment considerations and network resiliency initiatives, we are able to reduce the 
+extent of our exposure to such risks. 
+Company-wide engineering practices contribute signiﬁcantly to the resilience of Crown Castle’s assets to extreme weather events, regardless of 
+the geographic location of such assets. For example, while design standards vary based on location, Crown Castle’s tower portfolio is generally 
+designed to withstand a 700-year wind event with customer equipment additions. Extreme weather events typically have relatively limited 
+ﬁnancial impact across Crown Castle’s total asset base. In addition, the geographically dispersed nature of Crown Castle’s assets helps mitigate the 
+impact from any single extreme weather event or extreme weather events concentrated in one geographic region, even if such events were to 
+increase in frequency or severity. 
+Where the measures discussed above are not adequate to protect Crown Castle’s assets, we maintain insurance coverage to offset a portion of the 
+cost of any resulting damage and subsequent repair costs. Where existing resiliency efforts, the geographically dispersed nature of our assets, and 
+insurance coverage are insufﬁcient to address existing or projected physical risks, Crown Castle evaluates additional measures or the expansion of 
+existing measures and adjusts its operations and protocols accordingly. 
+MANAGEMENT OF TRANSITION RISKS 
+While electricity and fuel costs have had limited ﬁnancial impact on our cost structure, Crown Castle has implemented or explored various 
+measures to manage transition risks. This includes investing in energy–efﬁcient technology used in operations, exploring opportunities to improve 
+the fuel efﬁciency of our ﬂeet, pursuing renewable energy procurement opportunities and evaluating other investments in renewable energy. 
+Additionally, Crown Castle’s US-based portfolio beneﬁts from the availability and general reliability of the US electric grids and contributes to 
+transition risk mitigation. Generators are primarily used to provide backup power and only account for approximately 3% of our Scope 1 and 
+location-based Scope 2 emissions. 
+c. Describe how processes for identifying, assessing and managing climate-related risks are integrated into the 
+organization’s overall risk management. 
+The identiﬁcation, assessment and management of climate-related risks are fully integrated into our established enterprise risk management 
+framework. Speciﬁcally, we have incorporated sustainability-related questions within our annual risk assessment survey that are designed to 
+prompt respondents, which include senior- and executive-level leaders, in an effort to ensure that they are contemplating sustainability-related 
+risks to our assets, operations and ﬁnancial performance. 
+
+=== PDF PAGE 8 ===
+8 
+METRICS AND TARGETS 
+a. Disclose the metrics used by the organization to assess climate-related risks and opportunities in line with its strategy 
+and risk management process. 
+b. Disclose Scope 1, Scope 2 and, if appropriate, Scope 3 greenhouse gas (GHG) emissions and the related risks. 
+Crown Castle measures, reports and tracks its energy and fuel consumption, together with associated emissions (namely, Scope 1 and Scope 2 
+emissions), to aid in the assessment of climate-related risks and opportunities. In 2025, we continued to advance our Scope 3 emissions disclosure, 
+building on an established inventory and reporting on categories relevant to our business. To support transparency during our transition to a 
+pure-play, US-focused tower company, we present 2025 emissions on both a consolidated and continuing operations basis. Consolidated results 
+include all assets under our operational control during 2025, including the small cell and ﬁber assets sold in May of 2026, while continuing 
+operations exclude those assets and reﬂect the business as if the sale, which occurred on May 1, 2026, occurred on December 31, 2024 prior to the 
+2025 reporting period. Refer to the Environmental Data Tables for our comprehensive emissions inventory. 
+c. Describe the targets used by the organization to manage climate-related risks and opportunities and 
+performance against targets. 
+In 2025, we achieved our previously announced Scope 1 and 2 carbon neutral goal for our consolidated business through a combination of 
+operational emissions reductions6, renewable energy procurement and retirement of carbon offsets in accordance with our methodology and 
+reporting boundary. In achieving this goal, we also fulﬁlled our previous commitment to match 100%2 of our annual electricity consumption with 
+renewable energy using a portfolio of sources across the US, including renewable retail agreements, community solar agreements and unbundled 
+REC purchases. 
+Looking ahead, we plan to continue pursuing operational emissions efﬁciencies while targeting to maintain full coverage of our Scope 1 and 2 
+emissions through renewable energy procurement and carbon offsets through 2027. Beyond this period, we plan to reassess future targets based 
+on a representative emissions baseline for our ongoing operations. 
+We are working with our customers and suppliers to formulate strategies in an effort to reduce Scope 3 emissions across our entire value chain. 
+The emissions stemming from our customers’ energy consumption on our infrastructure assets represent nearly 80% of our Scope 3 footprint. We 
+collaborate with our biggest customers to ensure alignment on sustainability priorities, and as they advance efforts to decrease their Scope 1 and 2 
+emissions through operational changes and sourcing of renewable energy, our market-based Scope 3 emissions are also expected to decrease. 
+FOOTNOTES 
+1 Represents net investment in property and equipment as of December 31, 2025, reﬂecting productive tower assets within our continuing operations footprint and excluding construction in process and non-productive tower assets. 
+2 2025 percentage calculated based on ~155k MWh of renewable energy contracted and retired relative to total annual consumption of ~155k MWh. See Environmental Data Tables for details. 
+3 According to internal estimates and consistent with data available from ENERGY STAR. 
+4 These scenarios follow internationally recognized standards, including those of the Intergovernmental Panel on Climate Change (“IPCC”). The wording is per Climanomics® but reﬂects global climate models, including the Shared 
+Socioeconomic Pathways (“SSPs”) and Representative Concentration Pathways (“RCPs”). 
+5 Physical hazards assessed include wildﬁres, tropical cyclones, coastal ﬂooding, pluvial (rainfall) ﬂooding, ﬂuvial (river) ﬂooding, drought, temperature extremes, water stress and landslides. Physical hazard data is based on a variety of 
+resolutions, baseline periods, variables, and sources, as deﬁned by the S&P Global Climanomics® Methodology. Source data includes CMIP6, NEX-GDDP, the World Resources Institute, Kopp et al. (2014), Muis et al. (2016), World Wildlife Fund 
+(“WWF”), HydroBASINS, North Atlantic Stochastic Hurricane Model (“NASHM”), Hall et al. (2021), and Kirschbaum et al. (2008). 6 “Low” risk indicates that modeled annual average loss (“MAAL”), expressed as a percentage of asset value, 
+remains below 1% relative to the historical baseline for each hazard. Risk exposure classiﬁcation thresholds are deﬁned as: High > 5%, Moderate = 1%–5%, and Low < 1% of asset value. This relative risk metric reﬂects both exposure and 
+vulnerability, independent of asset valuation. All values are derived from Climanomics® outputs and represent the expected change in ﬁnancial risk due to climate change. 
+6 Operational emissions reductions were achieved through targeted efﬁciency initiatives, including LED upgrades to tower lighting, improved ﬂeet efﬁciency and operational changes such as reducing our ofﬁce footprint. Includes the 
+retirement of carbon offsets aligned with our methodology and reporting boundary. See CA VDCMA Compliance document for additional detail. 

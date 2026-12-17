@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 162 |
+| card state | complete | 169 |
 | card state | incomplete | 5 |
 | card state | metadata-only | 13 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 41 |
+| verdict     | never-verified | 48 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 54 |
-| **Total** | **180** |
+| evidence    | none | 61 |
+| **Total** | **187** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -164,6 +164,9 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | connect-europe-2026 | complete | ok | archive only | connect/connect-europe-2026.md |
 | cordella-2021 | complete | unreachable | none | cordella-2021.md |
 | coroama-ict-effects-methodology-part1-2020 | complete | never-verified | none | coroama/coroama-ict-effects-methodology-part1-2020.md |
+| crown-castle-environmental-data-tables-2025 | complete | never-verified | none | crowncastle/crown-castle-environmental-data-tables-2025.md |
+| crown-castle-sustainability-report-2025 | complete | never-verified | none | crowncastle/crown-castle-sustainability-report-2025.md |
+| crown-castle-tcfd-index-2025 | complete | never-verified | none | crowncastle/crown-castle-tcfd-index-2025.md |
 | csrd-2022-2464 | complete | ok-external | hash+bytes | eu/csrd-2022-2464.md |
 | csrd-2026-470 | complete | ok-external | hash+bytes | eu/csrd-2026-470.md |
 | desnz-2026 | complete | ok | value | desnz/desnz-2026.md |
@@ -172,6 +175,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | dt-ar-2025 | complete | ok | value | dt/dt-ar-2025.md |
 | dt-cr-2025 | complete | ok | archive only | dt/dt-cr-2025.md |
 | ecorating-methodology | complete | ok | archive only | ecorating/ecorating-methodology.md |
+| edotco-sustainability-report-2025 | complete | never-verified | none | edotco/edotco-sustainability-report-2025.md |
 | edquist-mobile-broadband-co2-2024 | complete | never-verified | none | edquist/edquist-mobile-broadband-co2-2024.md |
 | equinix-2025 | complete | ok | value | equinix/equinix-2025.md |
 | equinix-cdp-2026 | complete | never-verified | none | equinix/equinix-cdp-2026.md |
@@ -206,6 +210,8 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | gsmai-going-green-2e-2023 | metadata-only | ok-page | page | gsma/gsmai-going-green-2e-2023.md |
 | gsmai-going-green-4e-2025 | metadata-only | ok-page | page | gsma/gsmai-going-green-4e-2025.md |
 | gsmai-true-north-2024 | complete | ok | archive only | gsma/gsmai-true-north-2024.md |
+| helios-towers-annual-report-2025 | complete | never-verified | none | helios/helios-towers-annual-report-2025.md |
+| helios-towers-sustainable-business-addendum-2025 | complete | never-verified | none | helios/helios-towers-sustainable-business-addendum-2025.md |
 | hpe-aruba-networking-pcf-2026 | complete | never-verified | none | hpe/hpe-aruba-networking-pcf-2026.md |
 | iea-2025 | metadata-only | unreachable | none | iea/iea-2025.md |
 | iea-energy-ai | complete | ok | value | iea/iea-energy-ai.md |
@@ -248,6 +254,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | orange-urd-2025 | complete | ok | ocr | orange/orange-urd-2025.md |
 | pasek-world-wide-web-carbon-2023 | complete | never-verified | none | pasek/pasek-world-wide-web-carbon-2023.md |
 | pcaf-2025 | complete | ok | archive only | pcaf/pcaf-2025.md |
+| phoenix-tower-sustainability-report-2025 | complete | never-verified | none | phoenix/phoenix-tower-sustainability-report-2025.md |
 | radonjic-tompa-telecom-scope3-2018 | metadata-only | unreachable | none | radonjic/radonjic-tompa-telecom-scope3-2018.md |
 | sba-sustainability-report-2025 | complete | ok | archive only | sba/sba-sustainability-report-2025.md |
 | sbti-cnz-v2-clar-2026 | incomplete | ok | archive only | sbti/sbti-cnz-v2-clar-2026.md |
@@ -296,7 +303,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (76, computed on 2026-12-17)
+## Cards the corpus never names (83, computed on 2026-12-17)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -333,6 +340,10 @@ Removal is the owner's decision; this tool only computes the list.
 - **commscope/commscope-propel-modules-epd-2026.md** — file held
 - **commscope/commscope-tenio-closure-epd-2026.md** — file held
 - **coroama/coroama-ict-effects-methodology-part1-2020.md** — file held
+- **crowncastle/crown-castle-environmental-data-tables-2025.md** — file held
+- **crowncastle/crown-castle-sustainability-report-2025.md** — file held
+- **crowncastle/crown-castle-tcfd-index-2025.md** — file held
+- **edotco/edotco-sustainability-report-2025.md** — file held
 - **edquist/edquist-mobile-broadband-co2-2024.md** — file held
 - **equinix/equinix-cdp-2026.md** — file held
 - **equinix/equinix-climate-risk-2025.md** — file held
@@ -344,6 +355,8 @@ Removal is the owner's decision; this tool only computes the list.
 - **gsma/gsma-esg-metrics-2024.md** — file held
 - **gsma/gsmai-5g-energy-2020.md** — no file
 - **gsma/gsmai-true-north-2024.md** — file held
+- **helios/helios-towers-annual-report-2025.md** — file held
+- **helios/helios-towers-sustainable-business-addendum-2025.md** — file held
 - **hpe/hpe-aruba-networking-pcf-2026.md** — file held
 - **eu/ifrs-transition-guidance.md** — file held
 - **itu/itu-l1450-2025.md** — file held
@@ -363,6 +376,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **orange/orange-cdp-climate-response-2026.md** — no file
 - **orange/orange-climate-transition-plan-2025.md** — file held
 - **pasek/pasek-world-wide-web-carbon-2023.md** — file held
+- **phoenix/phoenix-tower-sustainability-report-2025.md** — file held
 - **radonjic/radonjic-tompa-telecom-scope3-2018.md** — no file
 - **sba/sba-sustainability-report-2025.md** — file held
 - **sbti/sbti-cnzs-criteria-2026.md** — file held
