@@ -15,12 +15,12 @@ Structural numbers are excluded from every list: years, page and section locator
 | List | Numbers |
 |---|---:|
 | in the register | 764 |
-| declared text | 823 |
+| declared text | 824 |
 | declared structural | 0 |
 | excluded by shape | 167 |
 | orphans | 0 |
-| structural, excluded | 4355 |
-| number tokens read | 1754 |
+| structural, excluded | 4383 |
+| number tokens read | 1755 |
 
 Pages read: 36.
 
@@ -130,7 +130,7 @@ Every rule lives in `tools/check_site_numbers.py` (`shape_of`, `BUILD_SUMMARY`, 
 | `index.html` | 28 |   | build count | The corpus contains 28 indexed documents and 339 retrieval chunks; all 89 bibliography entries are cited in the text. |
 | `index.html` | 339 |   | build count | The corpus contains 28 indexed documents and 339 retrieval chunks; all 89 bibliography entries are cited in the text. |
 | `index.html` | 89 |   | build count | The corpus contains 28 indexed documents and 339 retrieval chunks; all 89 bibliography entries are cited in the text. |
-| `method.html` | 140 |   | build count | The sources verification register is documented at docs/sources/verification.md, which contains a table of 140 source cards with verdicts, hash status, and verification reasons. |
+| `method.html` | 155 |   | build count | The sources verification register is documented at docs/sources/verification.md, which contains a table of 155 source cards with verdicts, hash status, and verification reasons. |
 | `numbers-bib.html` | 0 |   | build summary | 2 rows: 0 match the source, 0 differ, 2 cannot be verified. |
 | `numbers-bib.html` | 0 |   | build summary | 2 rows: 0 match the source, 0 differ, 2 cannot be verified. |
 | `numbers-cat11.html` | 1 |   | build summary | 1 rows: 1 match the source, 0 differ, 0 cannot be verified. |
@@ -289,6 +289,6 @@ None.
 | `numbers-verification.html` | 88 | 41 | 0 | 0 |
 | `numbers.html` | 41 | 28 | 1 | 0 |
 | `rows.html` | 120 | 26 | 2 | 0 |
-| `sources.html` | 3 | 32 | 0 | 0 |
+| `sources.html` | 3 | 33 | 0 | 0 |
 | `substitutions.html` | 18 | 5 | 2 | 0 |
 | `verification.html` | 44 | 134 | 3 | 0 |

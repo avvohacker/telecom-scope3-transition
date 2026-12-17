@@ -1,6 +1,6 @@
 # Register of source card verification
 
-*Generated automatically by `tools/build_verification.py` on 2026-12-16*
+*Generated automatically by `tools/build_verification.py` on 2026-12-17*
 
 Column `card` legend (state from the front matter):
 
@@ -48,12 +48,12 @@ Column `evidence` legend (what the verdict rests on):
 
   none             — no evidence of a file or of a value
 
-## Summary (2026-12-16)
+## Summary (2026-12-17)
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 124 |
-| card state | incomplete | 3 |
+| card state | complete | 137 |
+| card state | incomplete | 5 |
 | card state | metadata-only | 13 |
 | card state | no-url | 0 |
 | verdict     | ok | 96 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 1 |
+| verdict     | never-verified | 16 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 14 |
-| **Total** | **140** |
+| evidence    | none | 29 |
+| **Total** | **155** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -117,6 +117,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | att-2025 | complete | ok | archive only | att/att-2025.md |
 | att-crkpi-2025 | incomplete | mismatch | none | att/att-crkpi-2025.md |
 | att-ghg-2025 | complete | ok | value | att/att-ghg-2025.md |
+| att-tcfd-2026 | incomplete | never-verified | none | att/att-tcfd-2026.md |
 | belkhir-elmeligi-ict-footprint-2018 | metadata-only | unreachable | none | belkhir/belkhir-elmeligi-ict-footprint-2018.md |
 | bieser-2024 | complete | unreachable | none | bieser/bieser-2024.md |
 | bt-ar-2025 | complete | ok-external | hash+bytes | bt/bt-ar-2025.md |
@@ -129,10 +130,12 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | bt-scope3-2025 | complete | ok-external | hash+bytes | bt/bt-scope3-2025.md |
 | cellnex-2024 | complete | ok | ocr | cellnex/cellnex-2024.md |
 | cellnex-2025 | complete | ok | value | cellnex/cellnex-2025.md |
+| cellnex-cdp-2025 | complete | never-verified | none | cellnex/cellnex-cdp-2025.md |
 | cellnex-climate-transition-plan-2026 | complete | ok | archive only | cellnex/cellnex-climate-transition-plan-2026.md |
 | cellnex-integrated-annual-report-2024 | complete | ok | archive only | cellnex/cellnex-integrated-annual-report-2024.md |
 | cellnex-integrated-annual-report-2025 | complete | ok | archive only | cellnex/cellnex-integrated-annual-report-2025.md |
 | chunghwa-2025 | complete | ok | value | chunghwa/chunghwa-2025.md |
+| chunghwa-tcfd-2026 | complete | never-verified | none | chunghwa/chunghwa-tcfd-2026.md |
 | cisco-8011-lca-2023 | complete | ok-external | hash+bytes | cisco/cisco-8011-lca-2023.md |
 | cisco-8201-sys-lca-2024 | complete | ok-external | hash+bytes | cisco/cisco-8201-sys-lca-2024.md |
 | cisco-c8300-1n1s-6t-lca-2024 | complete | ok-external | hash+bytes | cisco/cisco-c8300-1n1s-6t-lca-2024.md |
@@ -141,7 +144,10 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | cisco-ir1101-k9-lca-2024 | complete | ok-external | hash+bytes | cisco/cisco-ir1101-k9-lca-2024.md |
 | cisco-mds-9148v-pcf-2025 | complete | ok-external | hash+bytes | cisco/cisco-mds-9148v-pcf-2025.md |
 | cisco-n9324c-se1u-lca-2025 | complete | ok-external | hash+bytes | cisco/cisco-n9324c-se1u-lca-2025.md |
+| ckh-cdp-2022 | complete | never-verified | none | ckh/ckh-cdp-2022.md |
 | ckh-ghg | complete | ok | archive only | ckh/ckh-ghg.md |
+| ckh-sr-2025 | complete | never-verified | none | ckh/ckh-sr-2025.md |
+| ckh-tcfd-2022 | complete | never-verified | none | ckh/ckh-tcfd-2022.md |
 | connect-europe-2026 | complete | ok | archive only | connect/connect-europe-2026.md |
 | cordella-2021 | complete | unreachable | none | cordella-2021.md |
 | csrd-2022-2464 | complete | ok-external | hash+bytes | eu/csrd-2022-2464.md |
@@ -153,6 +159,8 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | dt-cr-2025 | complete | ok | archive only | dt/dt-cr-2025.md |
 | ecorating-methodology | complete | ok | archive only | ecorating/ecorating-methodology.md |
 | equinix-2025 | complete | ok | value | equinix/equinix-2025.md |
+| equinix-cdp-2026 | complete | never-verified | none | equinix/equinix-cdp-2026.md |
+| equinix-climate-risk-2025 | complete | never-verified | none | equinix/equinix-climate-risk-2025.md |
 | equinix-report-2025 | complete | ok | value | equinix/equinix-report-2025.md |
 | ericsson-no-public-product-pcf | metadata-only | unreachable | none | ericsson/ericsson-no-public-product-pcf.md |
 | ericsson-ran | complete | ok-external | hash+bytes | ericsson/ericsson-ran.md |
@@ -202,6 +210,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | itu-sup64 | complete | ok | archive only | itu/itu-sup64.md |
 | jrc-2020 | complete | ok | archive only | jrc/jrc-2020.md |
 | kddi-2025 | complete | ok | value | kddi/kddi-2025.md |
+| kddi-tcfd-2026 | incomplete | never-verified | none | kddi/kddi-tcfd-2026.md |
 | lovehagen-user-devices-embodied-2023 | metadata-only | unreachable | none | lovehagen/lovehagen-user-devices-embodied-2023.md |
 | lunden-european-telecom-operators-2022 | complete | ok | archive only | lunden/lunden-european-telecom-operators-2022.md |
 | malmodin-ict-sector-2020-outcome | metadata-only | unreachable | none | malmodin/malmodin-ict-sector-2020-outcome.md |
@@ -223,6 +232,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | sbti-ict-2020 | complete | ok | archive only | sbti/sbti-ict-2020.md |
 | sbti-near-term-criteria-2026 | complete | ok | archive only | sbti/sbti-near-term-criteria-2026.md |
 | tele2-2025 | complete | ok | value | tele2/tele2-2025.md |
+| tele2-tcfd-2023 | complete | never-verified | none | tele2/tele2-tcfd-2023.md |
 | telefonica-aenor-2025 | complete | ok-external | hash+bytes | telefonica/telefonica-aenor-2025.md |
 | telefonica-ar-2023 | complete | ok | value | telefonica/telefonica-ar-2023.md |
 | telefonica-ar-2024 | complete | ok | archive only | telefonica/telefonica-ar-2024.md |
@@ -232,13 +242,17 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | telekom-cdp-climate-response-2025 | complete | ok | value | telekom/telekom-cdp-climate-response-2025.md |
 | telekom-climate-transition-plan-2025 | complete | ok | value | telekom/telekom-climate-transition-plan-2025.md |
 | telenor-2025 | complete | ok | value | telenor/telenor-2025.md |
+| telenor-cdp-2020 | complete | never-verified | none | telenor/telenor-cdp-2020.md |
+| telenor-climate-transition-plan-2026 | complete | never-verified | none | telenor/telenor-climate-transition-plan-2026.md |
 | telia-ar-2025 | complete | ok | value | telia/telia-ar-2025.md |
+| telia-climate-transition-plan-2026 | complete | never-verified | none | telia/telia-climate-transition-plan-2026.md |
 | tim-ar-2024 | complete | ok | value | tim/tim-ar-2024.md |
 | tim-ar-2025 | complete | ok | value | tim/tim-ar-2025.md |
 | tim-brasil-cdp-climate-response-2026 | complete | ok | archive only | tim/tim-brasil-cdp-climate-response-2026.md |
 | tim-climate-transition-plan-2026 | complete | ok | archive only | tim/tim-climate-transition-plan-2026.md |
 | tim-sr-2023 | complete | ok | value | tim/tim-sr-2023.md |
 | tmobile-2025 | complete | ok-external | hash+bytes | tmobile/tmobile-2025.md |
+| tmobile-cdp-2025 | complete | never-verified | none | tmobile/tmobile-cdp-2025.md |
 | tmobile-crr-2025 | complete | ok-external | hash+bytes | tmobile/tmobile-crr-2025.md |
 | tpt-disclosure-framework-2023 | complete | ok | archive only | tpt/tpt-disclosure-framework-2023.md |
 | unctad-der-2024 | complete | ok | archive only | unctad/unctad-der-2024.md |
@@ -246,6 +260,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | verizon-2024 | complete | ok | value | verizon/verizon-2024.md |
 | verizon-2025 | complete | ok | value | verizon/verizon-2025.md |
 | verizon-emissions | metadata-only | ok-page | page | verizon/verizon-emissions.md |
+| verizon-tcfd-2025 | complete | never-verified | none | verizon/verizon-tcfd-2025.md |
 | vodafone-ar-2025 | complete | ok | archive only | vodafone/vodafone-ar-2025.md |
 | vodafone-cdp-climate-response-2025 | complete | ok | value | vodafone/vodafone-cdp-climate-response-2025.md |
 | vodafone-climate-transition-plan-2025-2027 | complete | ok | archive only | vodafone/vodafone-climate-transition-plan-2025-2027.md |
@@ -256,15 +271,18 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (36, computed on 2026-12-16)
+## Cards the corpus never names (51, computed on 2026-12-17)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
 Removal is the owner's decision; this tool only computes the list.
 
+- **att/att-tcfd-2026.md** — file held
 - **belkhir/belkhir-elmeligi-ict-footprint-2018.md** — no file
 - **bt/bt-climate-transition-plan-2025.md** — file held
+- **cellnex/cellnex-cdp-2025.md** — file held
 - **cellnex/cellnex-climate-transition-plan-2026.md** — file held
+- **chunghwa/chunghwa-tcfd-2026.md** — file held
 - **cisco/cisco-8011-lca-2023.md** — file held
 - **cisco/cisco-8201-sys-lca-2024.md** — file held
 - **cisco/cisco-c8300-1n1s-6t-lca-2024.md** — file held
@@ -273,6 +291,11 @@ Removal is the owner's decision; this tool only computes the list.
 - **cisco/cisco-ir1101-k9-lca-2024.md** — file held
 - **cisco/cisco-mds-9148v-pcf-2025.md** — file held
 - **cisco/cisco-n9324c-se1u-lca-2025.md** — file held
+- **ckh/ckh-cdp-2022.md** — file held
+- **ckh/ckh-sr-2025.md** — file held
+- **ckh/ckh-tcfd-2022.md** — file held
+- **equinix/equinix-cdp-2026.md** — file held
+- **equinix/equinix-climate-risk-2025.md** — file held
 - **ericsson/ericsson-no-public-product-pcf.md** — no file
 - **freitag/freitag-ict-climate-critique-2021.md** — file held
 - **ghgp/ghgp-s3-twg-2026-10-08.md** — file held
@@ -281,6 +304,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **gsma/gsmai-true-north-2024.md** — file held
 - **eu/ifrs-transition-guidance.md** — file held
 - **itu/itu-l1450-2025.md** — file held
+- **kddi/kddi-tcfd-2026.md** — file held
 - **lovehagen/lovehagen-user-devices-embodied-2023.md** — no file
 - **lunden/lunden-european-telecom-operators-2022.md** — file held
 - **malmodin/malmodin-ict-sector-2020-outcome.md** — no file
@@ -293,10 +317,16 @@ Removal is the owner's decision; this tool only computes the list.
 - **sba/sba-sustainability-report-2025.md** — file held
 - **sbti/sbti-cnzs-criteria-2026.md** — file held
 - **sbti/sbti-near-term-criteria-2026.md** — file held
+- **tele2/tele2-tcfd-2023.md** — file held
 - **telefonica/telefonica-ar-2024.md** — file held
 - **telefonica/telefonica-climate-action-plan-2026.md** — file held
+- **telenor/telenor-cdp-2020.md** — file held
+- **telenor/telenor-climate-transition-plan-2026.md** — file held
+- **telia/telia-climate-transition-plan-2026.md** — file held
 - **tim/tim-brasil-cdp-climate-response-2026.md** — file held
+- **tmobile/tmobile-cdp-2025.md** — file held
 - **vantage/vantage-towers-sustainability-report-fy25.md** — file held
+- **verizon/verizon-tcfd-2025.md** — file held
 - **vodafone/vodafone-climate-transition-plan-2025-2027.md** — file held
 
 *Recorded judgement: none. `docs/sources/retirement-decisions.json` was read against these verdicts on 2026-12-12 and holds no entry. The file is kept by the repository owner; an entry there is a judgement, not a computation.*

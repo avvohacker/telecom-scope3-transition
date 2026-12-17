@@ -1,0 +1,2146 @@
+
+=== PDF PAGE 1 ===
+
+=== PDF PAGE 2 ===
+Chunghwa Telecom 2025 TCFD Report
+2
+Appendix 1
+Contents
+Appendix 2
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+CONTENTS
+32
+TCFD Recommendations 
+Index
+Appendix 1.
+33
+Major Climate-related 
+Risks and Opportunities 
+Identiﬁed by Consolidated 
+Entities (by Industry Sector)
+Appendix 2.
+03
+Report Overview and 
+Scope of Disclosure
+04
+Climate Action 
+Milestones
+1.1
+06
+Governance Structure
+1 Climate Governance
+1.2
+09
+Climate Governance 
+Mechanisms
+2.1
+12
+Risk Management Process
+2.3
+2.2
+2.4
+13
+12
+17
+Key Climate-related Issues
+Identiﬁcation of Climate-
+related Risks and Opportunities
+Scenario Analysis
+2 Climate Risk Management
+3.1
+22
+Low-carbon Transition 
+and Mitigation Strategy
+3.2
+24
+Climate Resilience and 
+Adaptation Strategy
+3 Climate Strategy
+4.1
+30
+Carbon Reduction Performance 
+and Net Zero Pathway
+4.2
+31
+Climate-related Metrics and 
+Targets
+4 Net Zero Commitment and Performance
+
+=== PDF PAGE 3 ===
+Appendix 1
+Contents
+Appendix 2
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+In recent years, the increasing frequency of extreme weather events has underscored the 
+far-reaching impacts of climate change on global industrial supply chains, the energy 
+mix, and social stability. Per the World Economic Forum's Global Risks Report 2025, extreme 
+weather and transition risks have consistently ranked among the most signiﬁcant global 
+risks. As Taiwan's largest telecommunications and digital infrastructure provider, the 
+Chunghwa Telecom Group (hereinafter "the Group") recognizes that communications 
+networks are a critical backbone for societal functioning and public safety, and is 
+committed to strengthening operational resilience while advancing its sustainable 
+transformation in the face of escalating climate risks.
+The Group has integrated climate action into its core corporate strategy. This report 
+discloses climate-related information covering Chunghwa Telecom Co., Ltd. (hereinafter 
+the “Chunghwa Telecom,” or “we/our”) and the legal entities directly or indirectly controlled 
+by Chunghwa Telecom, demonstrating our actions in response to the global transition 
+toward net-zero emissions. Following Science Based Targets initiative (SBTi) validation of its 
+net-zero target in 2024, the Group has committed to achieving net-zero emissions by 2045, 
+ahead of the prevailing global timeline, and has established an internal carbon pricing 
+mechanism at NT$1,600 per metric ton of CO2e, creating an internal carbon fee fund to 
+accelerate progress toward this objective.
+Given the telecommunications sector's high energy reliance, the Group has adopted two 
+core strategies—"technology-driven carbon reduction" and "renewable energy usage"—
+advancing initiatives: deployment of energy-efficient 5G architecture; optimization of 
+power usage effectiveness (PUE) across our Internet Data Center (IDC) facilities; promotion 
+of all-optical network technology; installation of solar photovoltaic systems and green 
+base stations; a commitment to 100% renewable energy by 2040; and electrification of 
+official vehicles by 2030. The Group also leverages its integrated Sea, Land, Satellite and 
+Sky Network—comprising submarine cables, fiber-optic and mobile networks, satellite, 
+and microwave systems—to build a climate-resilient, smart, and sustainable digital 
+infrastructure.
+Note 1 : For information regarding the Group's consolidated entities, please refer to Chunghwa Telecom’s 
+2025 Annual Report (link).
+Report Overview and Scope of Disclosure
+The Group has long placed signiﬁcant emphasis on climate change management. Since 
+2008, the Group has conducted annual greenhouse gas (GHG) inventories with third-party 
+veriﬁcation, continuously advancing emissions reduction and information disclosure. Since 
+becoming a Task Force on Climate-related Financial Disclosures (TCFD) supporter in 2018, 
+the Group has aligned with TCFD's four pillars—Governance, Strategy, Risk Management, 
+and Metrics and Targets—establishing a structured climate risk management framework 
+to identify and assess climate-related risks and opportunities, and has published its 
+TCFD report annually since 2020. The 2025 report further references the International 
+Sustainability Standards Board (ISSB)'s IFRS S2: Climate-related Disclosures.
+The scope of disclosure encompasses the Group and its subsidiaries included in the 
+Group’s consolidated financial statements (hereinafter the “subsidiaries”).¹ A science-
+based approach identifies and manages climate-related risks and opportunities, 
+ensuring completeness of disclosed information. The analysis and disclosure of material 
+climate-related risks and opportunities cover both the parent company and subsidiaries, 
+reﬂecting climate impacts across major operating locations and business activities. The 
+reporting period is January 1 to December 31, 2025, and the report is issued annually. The 
+Group will align with international standards, regulatory requirements, and operational 
+developments, adjusting the disclosure scope as appropriate and further strengthening 
+climate risk management to ensure the accuracy and decision-usefulness of disclosed 
+information.
+3
+Chunghwa Telecom 2025 TCFD Report
+
+=== PDF PAGE 4 ===
+Chunghwa Telecom 2025 TCFD Report
+4
+Appendix 1
+Contents
+Appendix 2
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+Climate Action Milestones
+• Achieved an MSCI ESG AAA rating.
+• Recognized in the S&P Global Sustainability Yearbook as an ESG Top 5% 
+performer.
+• Ranked No. 1 among Taiwan’s telecommunications companies in the 
+Financial Times Asia-Paciﬁc Climate Leaders list.
+• Awarded a CDP Climate Change “A” for three consecutive years.
+• Named to the Global Views ESG Corporate Sustainability Awards Honor Roll.
+Sustainable Governance
+• Joined RE100, committing to 100% renewable energy by 
+2040. 
+• Passed the SBTi near-term target validation. 
+• Participated in the inaugural international carbon credit 
+trading on the Taiwan Carbon Solution Exchange (TCX).
+Net-Zero Initiatives
+• Established the Sustainable Development 
+Committee.
+Sustainable Governance
+• Included in the DJSI World Index and Emerging Markets Index for the 13th 
+consecutive year.
+• Achieved CDP Climate Change 'A' and Supplier Engagement Assessment 'A'.
+Sustainable Governance
+• Established climate mitigation targets.
+• Implemented an internal carbon pricing 
+mechanism.
+Net-Zero Initiatives
+• Validated net-zero targets under SBTi and committed to net-zero 
+emissions by 2045.
+• Joined EV100, committing to full electriﬁcation of vehicles by 2030. 
+• Completed carbon footprint assessments for 443 directly operated stores. 
+• Achieved Level 4 (highest) maturity under the BS 8001 Circular Economy 
+Framework.
+Net-Zero Initiatives
+• Secured net-zero commitments by 2050 
+from 35 key suppliers.
+Green Supply Chain Advancement
+• Honored with First Prize in the Resilient 
+Supply Chain Transformation Category, 
+Large Enterprise Group by the Harvard 
+Business Review. 
+• Suppliers must obtain FSC
+ 3) or PEFC
+ 4) 
+certiﬁcation from 2027. 
+• Established a sustainable supply chain 
+management mechanism 
+5 ).
+Green Supply Chain Advancement
+• Promoted Car-Free Day, reducing average daily commuting carbon 
+emissions per participant by approximately 15% during the campaign period.
+Net-Zero Initiatives
+• Achieved CDP Climate Change 'A' and Supplier 
+Engagement Assessment 'A'.
+Sustainable Governance
+• Set a 2050 net-zero emissions target. 
+• Committed to Science Based Targets (SBT).
+• Joined the Taiwan Alliance for Net-Zero 
+Emissions. 
+• Launched the BS 8001 Circular Economy 
+Project and completed external veriﬁcation.
+Net-Zero Initiatives
+• Strengthened sustainable supply chain resilience. 
+2) 
+• Procurement projects exceeding NT$30 million are required to provide 
+carbon footprint certiﬁcation starting in 2027.
+• Continued the Sustainable Partner Certiﬁcation Program, reaching a 
+cumulative total of 126 Gold-tier suppliers.
+Green Supply Chain Advancement
+• Signed a Biodiversity and No Deforestation Commitment 
+with 8 key suppliers. 
+• Required large-scale procurement projects to obtain 
+Bronze-level or above Sustainable Partner Certiﬁcation 
+from 2027. 
+• Honored with the SGS ESG Awards - Supply Chain 
+Management Award.
+Green Supply Chain Advancement
+• Continued the Sustainable Partner 
+Certiﬁcation Program.
+Green Supply Chain Advancement
+2025
+2024
+2022
+2023
+2021
+Note 2 : Strengthening sustainable supply chain resilience includes: (1) organizing the "Sustainable Environmental Education" visits for suppliers for ten consecutive years; (2) encouraging suppliers to engage in CDP 
+disclosure and commit to Science Based Targets (SBT); and (3) continuously promoting green procurement and collaborative emissions reduction.
+Note 3 : The Forest Stewardship Council (FSC) certiﬁcation ensures raw materials originate from responsibly managed forests through internationally recognized standards, with full chain-of-custody traceability.
+Note 4 : The Programme for the Endorsement of Forest Certiﬁcation (PEFC).
+Note 5 : Establishing a sustainable supply chain mechanism, which includes: (1) launching a Supplier Net Zero Sustainability Academy; (2) organizing environmental education visits and providing a digital learning 
+platform; and (3) incorporating carbon management requirements into procurement contracts and inviting suppliers to respond to CDP disclosures for procurement projects exceeding NT$50 million.
+
+=== PDF PAGE 5 ===
+Chunghwa Telecom 2025 TCFD Report
+5
+Appendix 1
+Contents
+Appendix 2
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+1
+Climate Governance
+1.1
+1.2
+Governance Structure
+Climate Governance Mechanisms
+
+=== PDF PAGE 6 ===
+Appendix 1
+Contents
+Appendix 2
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+Chunghwa Telecom 2025 TCFD Report
+6
+The Group's Board of Directors serves as the highest governing body for climate change-related issues, accountable for the governance, supervision, and review of climate-related policies. 
+To strengthen governance effectiveness and ensure the advancement of climate initiatives, action plans, and performance management, the Group has established a comprehensive 
+climate governance framework. At the Board level, three functional committees have been established: the Sustainable Development and Strategy Committee, the Risk Management 
+Committee, and the Compensation Committee. These committees collaborate with senior management, internal working groups, and subsidiary representatives to ensure climate-related 
+issues are integrated into decision-making and effectively executed. 
+To operationalize its climate governance strategy and strengthen execution effectiveness, senior management has established two executive-level committees: the Sustainable 
+Development Promotion Committee and the Risk Management Promotion Committee. These committees advance climate initiatives, facilitate coordination, and ensure targets are met 
+through regular meetings and cross-functional task groups. For subsidiaries, the Group has instituted an ESG coordination mechanism whereby each subsidiary designates a representative 
+to coordinate with the parent company's Environmental Sustainability Subgroup, establishing channels for information exchange, coordination, and performance review, ensuring Group-
+wide alignment and coordinated advancement of sustainability objectives.
+1.1 Governance Structure
+Climate Governance and Management Framework
+Formulates the Group's sustainability vision, 
+long-term strategies, and medium- to long-
+term objectives, including climate-related 
+considerations; establishes relevant policies and 
+management guidelines; oversees and reviews 
+implementation performance.
+Sustainability and Strategy Committee 
+Drives environmental sustainability functions, 
+including climate-related issues.
+Chaired by the President. Implements risk 
+identification, assessment, response, and 
+monitoring activities, and plans related 
+frameworks and training programs.
+Under the framework established by the 
+Promotion Committee, each department 
+executes climate-related and operational 
+risk management measures and reports 
+implementation results to track performance.
+Reviews compensation policies and performance 
+evaluation mechanisms for directors and 
+senior executives. ESG and climate-related 
+performance metrics are incorporated into 
+the remuneration framework to strengthen 
+sustainable management incentives.
+Provides strategic direction and oversight for climate risk management and sustainability governance, 
+reinforcing the foundations and long-term value of sustainable growth.
+Board of Directors / Chairman
+Senior 
+ Management
+Board
+Sustainability Promotion Committee
+The Environmental Group (E)
+Risk Management Committee
+Compensation Committee
+Risk Management Promotion Committee
+Risk Management Executing Units
+Under the Board of Directors. Reviews overall 
+risk management policies and ensures 
+the Group's risk management framework 
+effectively addresses identiﬁed risks.
+Chaired by the Chairman. Establishes annual 
+sustainability plans and strategic priorities, 
+including climate-related initiatives; develops 
+sustainability-related projects and activity 
+plans; supervises and tracks implementation 
+performance to ensure sustainability strategies 
+are effectively implemented in business 
+operations.
+
+=== PDF PAGE 7 ===
+Appendix 1
+Contents
+Appendix 2
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+Chunghwa Telecom 2025 TCFD Report
+7
+I. Sustainability and Strategy Committee
+Since 2006, the Group has actively promoted CSR through a dedicated committee overseeing sustainability affairs, demonstrating its commitment to sustainable 
+development leadership. In response to the growing global emphasis on ESG issues, the Committee was reorganized in 2021 as the Sustainable Development Committee to 
+strengthen corporate governance and align with international trends. In 2023, it was integrated with the Corporate Strategy Committee to form the Sustainable Development 
+and Strategy Committee, elevated to a functional committee under the Board of Directors and composed of Board members, underscoring the Group's strong commitment 
+to sustainability. Convened at the direction of the Board, the Committee reviews medium- to long-term development strategies (including ESG), sustainability policies and 
+management guidelines, and annual operating plans and budgets. Where required, issues are submitted to the Board for resolution, with implementation carried out by 
+senior management to ensure effective advancement of strategies and initiatives. At the executive level, the Group has established a Sustainable Development Promotion 
+Committee, chaired by the Chairman, with the President serving as Vice Chairperson and concurrently as Chief Sustainability Officer (CSO). On behalf of the Board, the 
+Committee advances and reviews sustainability strategies, policies, and targets, and oversees climate change and sustainability performance. The Committee coordinates 
+ESG initiatives across the Group. The Environmental Group (E) serves as the key unit responsible for TCFD implementation, including climate risk identiﬁcation, target setting, 
+and progress monitoring. Dedicated task forces advance key initiatives such as GHG inventories, TCFD disclosures, and RE100 commitments.
+Organizational Structure of the Sustainable Development Committee
+Sustainable Development and Strategy Committee
+Convener  
+Members
+Nominated and elected among Committee members
+5 to 9 directors
+Sustainable Development Promotion Committee
+Chairperson
+Vice 
+Chairperson
+Committee 
+Members
+Chairman
+President (Chief Sustainability Ofﬁcer)
+Head Ofﬁce Executive SEVP (Group Leader), President of Business Group, 
+Chunghwa Telecom Foundation CEO
+Secretariat of 
+Committee
+Secretariat of 
+Committee
+E
+Environmental 
+Group
+S1
+Social 
+Group 1
+S2
+Social 
+Group 2
+G
+Governance 
+Group
+
+=== PDF PAGE 8 ===
+Appendix 1
+Contents
+Appendix 2
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+Chunghwa Telecom 2025 TCFD Report
+8
+II. Risk Management Committee
+III. Compensation Committee
+The Committee is chaired by an independent director, with a majority of members also being independent directors, ensuring operational independence and effective 
+oversight. The Committee reviews and approves risk management policies, procedures, and frameworks; deﬁnes risk appetite and guides resource allocation; and ensures 
+risk management mechanisms are effectively integrated into operational processes. It manages, prioritizes, and determines risk ratings for signiﬁcant risks, conducts periodic 
+reviews of implementation progress, provides recommendations for improvement, and reports to the Board to ensure risk management decisions are properly implemented. On 
+climate change, the Group conducts annual identiﬁcation and assessment of climate-related risks and opportunities. Key elements—including renewable energy procurement, 
+GHG inventories, and progress toward carbon reduction targets—are incorporated into the Group's risk management and response mechanisms. At the executive level, a Risk 
+Management Promotion Committee has been established, chaired by the President and composed of representatives from various departments. The Committee formulates 
+relevant policies and procedures, and advances risk management training programs to strengthen risk awareness and management culture across the organization.
+The Compensation Committee comprises three independent directors appointed by the Board, with one elected by all members to serve as convener and Chairperson. The 
+Committee periodically reviews performance evaluation frameworks and compensation policies, systems, and standards for directors and senior executives to ensure the 
+reasonableness and consistency of the Group's governance and management. In response to climate change and sustainability trends, it incorporates key performance 
+indicators—including electricity consumption, renewable energy usage, digital empowerment of SMEs, corporate governance performance, and international sustainability 
+ratings—into the design of executive incentive compensation. It conducts annual reviews of sustainability target achievement to ensure the incentive mechanism remains 
+forward-looking and effective.
+• Under the "Regulations Governing the Performance Evaluation of the Board of Directors," sustainable development is one of the six key 
+dimensions of director performance evaluation. Since 2019, an external evaluation mechanism has been introduced, engaging an independent 
+institution or academic experts every three years.
+• The external evaluation ensures directors understand industry sustainability and ESG issues, and enables effective oversight of implementation. 
+• Under its charter, the Compensation Committee integrates sustainability objectives into compensation evaluation, linking variable 
+remuneration to sustainability performance to strengthen governance effectiveness and accountability.
+• The Group's sustainability strategy adopts an ESG-centered management framework, advancing social inclusion, digital inclusion, green ICT 
+products and services, green brand management, and energy conservation and carbon reduction.
+• Sustainability performance is linked to executive compensation, with the weighting rising from 10% in 2022 to 30% in 2025 and maintained 
+thereafter.
+• Sustainability performance indicators include electricity consumption, renewable energy, digital empowerment of SMEs, corporate governance 
+performance, and international sustainability ratings.
+Senior 
+Management
+Board of 
+Directors
+Sustainability-Linked Compensation for the Board and Senior Management
+
+=== PDF PAGE 9 ===
+Appendix 1
+Contents
+Appendix 2
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+Chunghwa Telecom 2025 TCFD Report
+9
+1.2 Climate Governance Mechanisms
+I. Board Diversity, Expertise, and Climate Oversight
+The Board of Directors provides oversight and strategic guidance for Chunghwa Telecom. Board members possess diverse professional backgrounds, including sustainability, 
+risk management, ICT, accounting, and law. Directors participate annually in continuing education covering climate change, carbon management, energy transition, and 
+biodiversity. In 2025, the training theme was "From Risk to Opportunity: Sustainable Finance and TNFD in Advancing Corporate Green Transition." The Board oversees climate 
+management performance through regular meetings. The Sustainable Development and Strategy Committee and the Risk Management Committee review material climate-
+related issues and action plans, with resolutions incorporated into the annual operational plan. Implementation units execute approved strategies and KPIs, reporting progress 
+and outcomes to the Board, forming a continuous and iterative decision-making mechanism.
+Level
+Governance Body
+Chair
+Meeting 
+Frequency
+Key 2025 Activities
+Board of Directors 
+Chairman
+Quarterly
+• Approved annual material risk issues and the overall risk management direction 
+• Reviewed material risk issues reported by the Risk Management Committee and 
+provided guidance 
+• Reviewed signiﬁcant sustainability, climate, and ESG issues reported by the Sustainable 
+Development and Strategy Committee 
+• Oversaw the operational impacts of climate-related risks and opportunities from climate 
+change and the energy transition.
+• Maintained oversight of material risk incidents, irregularities, and response measures
+Sustainable 
+Development and 
+Strategy Committee
+Chairman
+At least twice 
+per year
+• Approved medium- and long-term renewable energy procurement strategies 
+• Approved the IFRS implementation roadmap 
+• Formulated sustainability policies and management guidelines
+Risk Management 
+Committee
+Independent 
+Director
+At least twice 
+per year
+• Reviewed risk management policies, procedures, and frameworks for appropriateness 
+and effectiveness
+• Approved risk appetite and guided resource allocation 
+• Ensured risk management mechanisms addressed identiﬁed risks and were integrated 
+into daily operations
+• Determined risk control priorities and risk ratings
+• Executed Board-resolved risk management decisions
+• Reviewed implementation status and proposed improvement measures
+Board 
+Level 
+
+=== PDF PAGE 10 ===
+Appendix 1
+Contents
+Appendix 2
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+Chunghwa Telecom 2025 TCFD Report
+10
+II. Senior Management Oversight and Control
+Senior management advances climate governance, regularly reviewing progress on climate-related matters, including TCFD risk assessment results, implementation 
+status of climate strategy initiatives, and related performance outcomes. Management has established a Sustainable Development Promotion Committee, chaired by 
+the Chairman, with the President serving as Vice Chair and concurrently as CSO. The Committee coordinates climate strategies and actions centered on "Sustainable 
+Transformation to Low-carbon and Net Zero" objectives. Under the Committee, the Environmental Group (E), led by the Executive Vice President of Technology, coordinates 
+climate mitigation and adaptation strategies, executing related initiatives through dedicated project task forces. A clear climate decision-making and feedback mechanism 
+has also been established. Through cross-functional integration and bottom-up collaboration, all departments and subgroups advance climate governance efforts.
+Per Committee resolutions and directives, project task forces develop climate risk analyses and action roadmaps, covering targets such as the 2045 net-zero commitment, 
+RE100 participation, and GHG inventories. Implementation progress is regularly reported to the Sustainable Development Promotion Committee and to the Board quarterly. 
+Relevant units report climate-related risks and opportunities within their respective responsibilities. These inputs are consolidated by the management-level Sustainable 
+Development Promotion Committee and Risk Management Promotion Committee, and submitted annually to the Board-level Sustainable Development and Strategy 
+Committee and Risk Management Committee for review and decision-making. Resolutions and action items are communicated back to implementation units through 
+regular meetings and ESG-focused brieﬁngs, forming an adaptive governance cycle.
+Level
+Governance Body
+Chair
+Meeting Frequency
+Key 2025 Activities
+Risk Management 
+Promotion 
+Committee
+President
+At least twice per year
+• Planned risk management training to enhance risk awareness and culture 
+• Developed risk management policies, procedures, and frameworks
+Risk Management 
+Executing Units
+Heads of 
+Responsible 
+Units
+Monthly
+• Conducted comprehensive risk incident identiﬁcation 
+• Consolidated and reported risk management results of subordinate units
+Sustainable 
+Development 
+Promotion 
+Committee
+Chairman
+Twice per year 
+• Tracked sustainability strategies, policies, and targets, and annual ESG performance 
+• Oversaw key sustainability initiatives
+Sustainable 
+Development 
+Promotion 
+Committee 
+Implementation Unit 
+- 
+Environmental Group
+President 
+Quarterly
+(Cross-functional 
+groups)
+• Tracked domestic and international sustainability trends 
+• Drove ESG sustainability planning, stakeholder engagement, and action plan 
+outcomes across all ESG dimensions 
+• Coordinated cross-functional collaboration and discussions on key issues
+Executive 
+Vice 
+President
+Monthly
+(Environmental Group)
+• Promoted environmental sustainability initiatives, including technology-driven 
+carbon reduction, renewable energy procurement, water conservation, waste 
+reduction, and circular economy practices.
+Management 
+Level
+
+=== PDF PAGE 11 ===
+Appendix 1
+Contents
+Appendix 2
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+11
+Chunghwa Telecom 2025 TCFD Report
+2 Climate Risk Management
+2.1
+2.2
+2.3
+2.4
+Risk Management Process
+Identiﬁcation of Climate-related Risks and Opportunities
+Key Climate-related Issues
+Scenario Analysis
+
+=== PDF PAGE 12 ===
+12
+Appendix 1
+Contents
+Appendix 2
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+Chunghwa Telecom 2025 TCFD Report
+The Group recognizes that, in a rapidly evolving industry environment, risk management is a cornerstone of resilient and sustainable business performance. The Group continuously identiﬁes 
+and manages risks, promoting sustainable development through ongoing monitoring and improvement. Under its Regulations Governing Risk Management, an eight-step risk management 
+process has been implemented across the organization, integrating risk awareness into decision-making and routine activities, thereby strengthening risk governance. At the operational 
+level, comprehensive risk identiﬁcation is conducted annually, while risk reviews, assessments, and tracking are carried out monthly. Through a rolling review mechanism, emerging risks are 
+continuously identiﬁed and incorporated to ensure that all material risks are effectively managed.
+The Group strengthens risk management across multiple dimensions. Regular training covers case studies on information security, environmental issues, and natural disasters, enhancing risk 
+identiﬁcation and prevention awareness. Risk management standards are integrated into product and service development. Furthermore, ﬁnancial incentive mechanisms incorporating risk 
+management indicators have been established across operational management, occupational health and safety, information security, personal data protection, and business development, 
+reinforcing a risk management culture throughout the organization.
+2.1 Risk Management Process
+2.2 Identiﬁcation of Climate-related Risks and Opportunities
+Under the TCFD framework, the Group classiﬁes transition risks, physical risks, and climate-related opportunities, and conducts annual identiﬁcation. Transition risks encompass regulatory 
+and policy risks, market risks, technological risks, and reputational risks. Physical risks are classiﬁed by time horizon into acute and chronic types. Climate-related opportunities focus on 
+the transition to a low-carbon economy, improvements in energy efficiency, and the development of green products and services. Dedicated assessment frameworks are applied for 
+each category. Climate-related risk assessments emphasize impacts on business strategy, operations and services, value chain, and corporate image. Climate-related opportunities are 
+evaluated on operational impact and cost effectiveness, market growth and competitiveness, and innovation and technological development.
+Given the Group's diversiﬁed business portfolio, global operational footprint, and cross-regional, cross-industry, and supply chain interdependencies associated with climate change, the 
+Group may face impacts on energy access, asset allocation, and operational resilience. To comprehensively assess climate change impacts on operations and respond to IFRS Sustainability 
+Disclosure Standards, the Group expanded its risk and opportunity identiﬁcation to the Group level beginning in 2025. Material climate-related risks and opportunities and response measures 
+have been consolidated through systematic identiﬁcation, assessment, risk matrix development, and ongoing monitoring, strengthening integrated management.
+Risk Management Process 
+Climate-related Risk and Opportunity Identiﬁcation Process
+Develop a Climate Risk and 
+Opportunity Matrix
+Review and Track 
+Implementation Progress
+Awareness Establishment 
+Objective Setting 
+Event Identiﬁcation 
+Risk Assessment 
+Control Activities 
+Risk Monitoring 
+Information and 
+Communication 
+Identify Climate-related Risks and 
+Opportunities
+1
+Assess Climate-related Risks and 
+Opportunities
+2
+3
+4
+Risk Response 
+Reviews operational activities, business models, 
+and product and service characteristics, 
+referencing the Global Risks Report, international 
+standards, and industry peer practices. Following 
+internal workshops and senior management 
+review, establishes a Group climate risk and 
+opportunity list.
+Collects input from internal and external 
+stakeholders through questionnaires 
+and interviews. Under the principle 
+of double materiality, evaluates from 
+operational and financial perspectives, 
+identifying material climate-related risks 
+and opportunities.
+Develops a climate risk and 
+opportunity matrix based on 
+impact severity, financial impact, 
+and time horizon. Focuses on high-
+impact, ﬁnancially signiﬁcant, and 
+near-term material climate issues.
+Following senior management 
+review, consolidates response 
+strategies. Continuously manages 
+material climate-related risks 
+and opportunities, periodically 
+reviewing progress and outcomes.
+
+=== PDF PAGE 13 ===
+13
+Appendix 1
+Contents
+Appendix 2
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+Chunghwa Telecom 2025 TCFD Report
+The Group applies the principle of double materiality to identify material issues. Climate-related risks and opportunities are evaluated from both operational and ﬁnancial perspectives, and 
+a climate risk and opportunity matrix is developed accordingly. For issues with signiﬁcant operational impact, the Group quantiﬁes ﬁnancial impact and establishes disclosure thresholds to 
+determine material climate issues. Issues reaching the threshold are incorporated into the Group's material climate risks and opportunities, ensuring focus and consistency in Group-level 
+identiﬁcation.
+During the reporting year, ﬁve climate risks and three climate opportunities were identiﬁed as having medium to high operational impact. Based on the combined assessment of ﬁnancial 
+materiality and operational impact, the material climate risk for the year was "Increased compliance costs associated with 2050 Net Zero Policy," while the material climate opportunity was 
+"Provision of climate resilience enhancement services to customers." Although the ﬁnancial impact of "Damage to telecommunications infrastructure caused by extreme weather events" 
+did not reach the disclosure threshold during the reporting year, the Group included this issue as a material climate risk. This decision reﬂects several factors: telecommunications services 
+constitute critical infrastructure; the Group has long prioritized digital resilience and uninterrupted communication services; and extreme climate events are increasingly unpredictable and 
+severe, closely linked to service stability and business continuity.
+2.3 Key Climate-related Issues
+Climate Risk and Opportunity Matrix
+Expected Impact Period
+Low
+Medium
+High
+Green bond issuance to support 
+sustainable development projects
+Adoption of green building practices 
+to enhance energy efﬁciency and 
+operational resilience
+Provision of climate 
+resilience enhancement 
+services to customers
+Investment in renewable energy 
+projects to enhance stability of 
+energy supply
+Development of energy-efﬁcient 
+telecommunications infrastructure 
+and green data centers
+Increased supply chain operating 
+costs due to climate change
+Increased electricity 
+consumption due to 
+rising temperatures
+Damage to telecommunications 
+infrastructure caused by extreme 
+weather events
+Increased compliance costs 
+associated with 2050 Net Zero policy
+Deployment of energy storage 
+systems to stabilize renewable 
+energy supply
+Impacts of climate change on 
+operational water resource stability
+Impacts of sea level rise on coastal telecommunications 
+infrastructure and operational sites
+Service interruptions and customer 
+compensation caused by climate 
+disasters
+Physical 
+ Risk
+Transition 
+Risk
+Climate  
+Opportunity
+ <1%
+>3%
+1%-3%
+Financial impact
+Impact Level
+Long- 
+term
+Medium-
+term
+Short- 
+term
+
+=== PDF PAGE 14 ===
+14
+Appendix 1
+Contents
+Appendix 2
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+Chunghwa Telecom 2025 TCFD Report
+Climate Risk
+Risk Description
+Expected 
+Impact Period 
+6)
+Financial Impact of Implemented Measures
+7)
+As global climate governance evolves and countries pursue 2050 net-zero 
+pathways, the telecommunications industry, as a critical infrastructure provider, 
+faces heightened regulatory and carbon pricing risks if it fails to respond 
+promptly and advance low-carbon transition strategies, undermining long-term 
+market competitiveness.
+Short-term
+Investments in renewable energy procurement, carbon 
+credits, replacement of energy-intensive equipment, 
+and energy management systems have accounted for 
+more than 3% of financial impact. These measures are 
+expected to increase capital expenditures and operating 
+costs in the short term, while reducing carbon fees and 
+improving energy efﬁciency over the long term.
+Rising average temperatures driven by global warming constitute a chronic 
+physical risk. This trend is expected to increase cooling and air-conditioning 
+loads for telecommunications data centers and core network equipment, 
+leading to higher energy consumption, PUE deterioration, and increased 
+electricity costs. Prolonged high-temperature exposure may accelerate 
+hardware degradation, increasing equipment failure rates and operating costs.
+Short-term
+Higher temperatures have increased cooling demand 
+and energy consumption in equipment rooms, raising 
+electricity, maintenance, and overall operating costs. 
+If sustained, profit margins may be affected. Financial 
+impact: approximately 1–3%.
+Extreme weather events—such as high-intensity typhoons, extreme precipitation, 
+flooding, and landslides—constitute acute physical risks. These events can 
+damage critical telecommunications infrastructure—including mobile base 
+stations, ﬁber-optic backbone networks, and microwave transmission nodes—
+causing large-scale service disruptions. Such disruptions increase asset 
+replacement costs and pose substantial risks to network continuity and service 
+resilience.
+Short-term
+Facility damage and emergency repairs have led to 
+higher disaster losses, maintenance, and protection 
+costs. Additional capital expenditures to strengthen 
+infrastructure resilience have accounted for less than 1% 
+of ﬁnancial impact.
+To achieve carbon neutrality, telecommunications operators must increase 
+their renewable energy share. However, renewable energy's intermittent nature 
+requires substantial investment in microgrids and energy storage systems 
+to maintain network availability and power reliability. Inadequate upfront 
+assessment and asset allocation may expose companies to technology-related 
+transition risks.
+Medium-term
+Energy storage and backup system deployment has 
+increased procurement and maintenance costs while 
+improving energy resilience and reducing outage risks. 
+Investment has accounted for less than 1% of financial 
+impact.
+Climate disasters causing service outages or degraded connectivity adversely 
+affect customer experience and erode brand trust. Without robust crisis 
+communication and post-disaster plans, disruptions may trigger customer 
+complaints, negative public sentiment, and churn, ultimately translating into 
+hard-to-quantify reputational risks and tangible ﬁnancial losses.
+Short-term
+Service interruptions or quality degradation have 
+resulted in customer compensation, ﬁnes, and increased 
+reputation recovery and retention costs. Costs have 
+represented less than 1% of ﬁnancial impact.
+Note 6 : Expected impact period — Short term: within 1 year; Medium term: 1–5 years; Long term: over 5 years.
+Note 7 : The ﬁnancial impact of implemented measures is calculated based on the Group’s consolidated proﬁt before tax for 
+2025 and represents the proportion of impact attributable to each climate risk and opportunity.
+Increased compliance 
+costs associated with 
+2050 Net Zero Policy
+Increased electricity 
+consumption due to 
+rising temperatures
+Damage to 
+telecommunications 
+infrastructure caused 
+by extreme weather 
+events
+Deployment of energy 
+storage systems to 
+stabilize renewable 
+energy supply
+Service interruptions 
+and customer 
+compensation caused 
+by climate disasters
+Climate Risk Financial Impact Analysis
+
+=== PDF PAGE 15 ===
+Appendix 1
+Contents
+Appendix 2
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+15
+Chunghwa Telecom 2025 TCFD Report
+Climate Opportunity
+Opportunity Description
+Expected 
+Impact Period 
+8)
+Financial Impacts of Implemented Measures 
+9)
+Developing digital, telecommunications, and smart solutions—including 
+cloud computing, data processing, data-driven carbon reduction solutions, 
+and low-carbon digital services—helps enterprise customers strengthen 
+climate resilience and operational stability. It also provides individual users 
+with stable, uninterrupted telecommunications services, reducing climate 
+risk exposure and supporting sustainable business opportunities as well as 
+revenue growth.
+Short-term
+As demand for climate resilience and low-carbon 
+transition grows, revenue from cloud computing, data 
+processing, and carbon reduction services grows steadily. 
+This has increased the proportion of sustainable revenue 
+and strengthened the Group's long-term proﬁtability and 
+operational resilience. These revenues have accounted 
+for more than 3% of ﬁnancial impact.
+Deploying energy-efficient telecommunications equipment and green 
+data centers reduces energy consumption and carbon emissions, 
+enhances energy efficiency and corporate reputation, and delivers 
+operational cost savings and sustainability beneﬁts. 
+Short-term
+Following deployment of energy-efﬁcient equipment and 
+high-efﬁciency cooling systems, electricity consumption 
+has decreased, reducing electricity and energy costs 
+while improving energy efﬁciency and ﬁnancial beneﬁts. 
+Cost savings have accounted for less than 1% of ﬁnancial 
+impact.
+Investing in renewable energy projects enhances renewable energy 
+access stability, strengthens energy transition resilience, and reduces 
+future carbon emission risks and compliance costs.
+Short-term
+Increased renewable electricity supply has reduced 
+electricity procurement costs and energy price volatility 
+exposure, while lowering future carbon-related and 
+compliance costs. Revenue has accounted for less than 1% 
+of ﬁnancial impact.
+Note 8 : Expected impact period — Short term: within 1 year; Medium term: 1–5 years; Long term: over 5 years.
+Note 9 : The ﬁnancial impact of implemented measures is calculated based on the Group’s consolidated proﬁt before 
+tax for 2025 and represents the proportion of impact attributable to each climate risk and opportunity.
+Development of 
+energy-efﬁcient 
+telecommunications 
+infrastructure and green 
+data centers
+Provision of climate 
+resilience enhancement 
+services to customers
+Investment in renewable 
+energy projects to enhance 
+stability of energy supply
+Climate Opportunity Financial Impact Analysis
+Taichung Anmashan Microwave Station
+
+=== PDF PAGE 16 ===
+16
+Appendix 1
+Contents
+Appendix 2
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+Chunghwa Telecom 2025 TCFD Report
+The Group’s subsidiaries operate across diverse business models. In this reporting year, climate risk and opportunity identiﬁcation referenced the SASB industry classiﬁcation framework, 
+categorizing subsidiaries into nine industry sectors. This page summarizes the climate issues commonly identiﬁed across subsidiaries in this year’s climate risk and opportunity assessment, 
+highlighting shared concerns. 
+Most frequently identiﬁed issues include the transition risk of “investor and consumer expectations for low-carbon transition,” the physical risks of “increased electricity consumption due to 
+rising temperatures” and “operational or supply chain disruptions caused by extreme weather events,” and the climate opportunity of “revenue growth and business expansion driven by 
+sustainability initiatives.” For detailed results by industry sector, please refer to Appendix 2.
+Long- 
+term
+Medium-
+term
+Short- 
+term
+Attraction of green 
+supply chain orders 
+and partnership 
+opportunities
+Process improvements and enhanced energy 
+utilization to reduce carbon emissions
+Adoption of energy-efﬁcient equipment to improve 
+energy efﬁciency and reduce carbon emissions
+Revenue growth and new business 
+opportunities driven by sustainability initiatives
+Development of low-carbon products 
+and services
+Increased compliance costs 
+associated with 2050 Net Zero Policy
+Investor and consumer 
+expectations for low-carbon 
+transition
+Service interruptions and 
+customer compensation 
+caused by climate disasters
+Increased investor concerns due 
+to declining ESG ratings
+Increased regulatory compliance 
+costs associated with domestic 
+and international ESG policies
+Operational or supply chain disruptions 
+caused by extreme weather events
+Increased electricity consumption 
+due to rising temperatures
+1~5
+6~10
+11~15
+16-20
+21+
+Number of 
+subsidiaries focusing 
+on this issue
+Note 10: The size of each circle represents the level of attention given to the issue by the subsidiaries.
+Climate-related Risks and Opportunities Commonly Identiﬁed Across Subsidiaries 
+Physical 
+ Risk
+Transition 
+Risk
+Climate  
+Opportunity
+Expected Impact Period
+Impact Level
+Low
+Medium
+High
+
+=== PDF PAGE 17 ===
+Appendix 1
+Contents
+Appendix 2
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+17
+Chunghwa Telecom 2025 TCFD Report
+Following climate risk identiﬁcation, the Group conducted scenario analysis to better understand the intensity and impacts of risks under different policy and climate scenarios. Two scenarios 
+were selected for each of transition risks and physical risks to assess potential operational impacts. For transition risks, the Group referenced two widely recognized International Energy 
+Agency (IEA) policy scenarios. The Stated Policies Scenario (STEPS) reﬂects projected emissions trajectories based on existing national and international energy policies and GHG regulatory 
+measures, assessing the effectiveness of current policies in driving decarbonization. The Net Zero Emissions Scenario (NZE) represents a pathway in which countries strengthen regulations 
+and policies to meet Paris Agreement goals, respond to COP29 commitments, and achieve net-zero emissions by 2050. It evaluates transition pressures and challenges under more stringent 
+policy conditions. 
+For physical risks, the analysis referenced the Representative Concentration Pathways (RCPs) and Shared Socioeconomic Pathways (SSP) developed by the Intergovernmental Panel on 
+Climate Change (IPCC). Two warming scenarios were selected: SSP1-2.6 (Sustainability) and SSP5-8.5 (Fossil-fueled Development). Comparing the likelihood and impacts of extreme climate 
+events under different warming pathways enables a comprehensive understanding of the Group's physical climate risk.
+2.4 Scenario Analysis
+Based on existing regulations and policies currently implemented by 
+governments, this scenario reﬂects expected carbon pricing under current 
+policy frameworks. Transition pressure is expected to remain moderate, 
+with carbon prices increasing at a stable pace.
+STEPS
+SSP1-2.6 represents a controlled GHG emissions pathway in which 
+atmospheric GHG concentrations stabilize and gradually decline through 
+coordinated global mitigation efforts.
+12)
+SSP1-2.6
+This represents the most challenging transition risk scenario, assuming 
+governments worldwide implement highly stringent carbon pricing 
+measures to achieve net-zero emissions by 2050.
+NZE
+SSP5-8.5 represents a high GHG emissions pathway in which atmospheric 
+GHG concentrations are expected to continue increasing over time.
+12)
+SSP5-8.5
+Risk Type
+Selected 
+Scenario
+Description
+Note 11 : Physical risk analysis factors were determined based on the results of the material risk identiﬁcation process. The analysis focuses on risks such 
+as “damage to telecommunications infrastructure caused by extreme weather events,” and “increased electricity consumption due to rising 
+temperatures.” With reference to Climate Change in Taiwan: National Scientiﬁc Report 2024, scenarios such as sea level rise, ﬂooding, and global 
+warming were selected for analysis.
+Note 12 : SSP1-2.6 represents a strong mitigation scenario, in which radiative forcing shows a declining trend toward 2100. In contrast, SSP5-8.5 represents 
+a high-emissions pathway under which radiative forcing continues to increase through 2100.
+Physical Risk
+11)
+Transition Risk
+Description of Selected Scenarios
+
+=== PDF PAGE 18 ===
+18
+Appendix 1
+Contents
+Appendix 2
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+Chunghwa Telecom 2025 TCFD Report
+1. Transition Risk Analysis
+Based on its Scope 1 and Scope 2 GHG emissions profile, the Group assessed the financial impacts of potential carbon pricing on its operations under two transition 
+scenarios—STEPS and NZE.
+13) The STEPS assumes that existing policies and current decarbonization trends continue to evolve, while the NZE assumes increased renewable 
+energy adoption combined with relevant technological measures to achieve net-zero targets. In addition, the analysis referenced the emissions allowance allocation 
+mechanism under the EU Emissions Trading System (EU ETS) and compared two scenarios: a Business as Usual (BAU) scenario with no further mitigation measures, and 
+the most ambitious mitigation scenario aligned with the SSP1-1.9 pathway, under which global GHG emissions reach net zero around 2050. The most ambitious mitigation 
+scenario was modeled based on the Group's SBTi commitments.
+14) Under these targets, Scope 1 and 2 emissions are projected to decline 95% by 2040 compared with 2020 
+levels, and Scope 3 emissions by 90% by 2045 compared with 2021 levels.
+Under the STEPS, carbon prices remain relatively stable across both time horizons under the BAU scenario. Carbon fees as a percentage of revenue remain unchanged in 
+2030 and 2050. Under the most ambitious mitigation scenario, declining emissions reduce the operational impact of carbon fees. Under the NZE, where carbon prices are 
+higher and rise progressively, the BAU results in a higher carbon fee burden. In contrast, continued implementation of the most ambitious mitigation actions signiﬁcantly 
+reduces medium- to long-term carbon cost exposure. These ﬁndings indicate that sustained energy transition and decarbonization actions will help mitigate future carbon 
+cost impacts. Conversely, without mitigation measures, carbon prices under the NZE may exceed levels currently identiﬁed in the literature.
+STEPS Carbon Price
+NZE Carbon Price
+2030
+2050
+2030
+2050
+BAU scenario
+0.33~0.49%
+0.33~0.49%
+1.57%
+2.17%
+The most ambitious mitigation 
+scenario
+0.21~0.31%
+0.02~0.03%
+1.37%
+0.14%
+Scenario  
+Assumption
+15)
+Emissions 
+Reduction 
+Pathway
+  Unit: Calculated based on the revenue (%)
+Financial Impact Analysis Results – Transition Risks
+Note 13 : The potential carbon fee was estimated by multiplying annual GHG emissions by the applicable carbon fee rate. This analysis does not incorporate any preferential rate assumptions and 
+reﬂects the estimated carbon fee without such adjustments.
+Note 14 : According to the Group’s targets under the SBTi, Scope 1 and Scope 2 GHG emissions are targeted to be reduced by 50% by 2030 compared with the 2020 base year. 
+Note 15 : The carbon fee rate assumption under the STEPS is based on estimates of post-2030 carbon fee levels discussed at the 5th Carbon Fee Rate Review Meeting in 2024, with an assumed range 
+of NTD1,200–1,800 per metric ton. The carbon price assumption under the NZE references the net-zero pathway scenario in the World Energy Outlook 2025 published by the International 
+Energy Agency. Under this assumption, the carbon price for 2030 is extrapolated from the projected carbon price of USD 180 per metric ton for advanced economies in 2035, while the 2050 
+carbon price is assumed to reach USD 250 per metric ton.
+
+=== PDF PAGE 19 ===
+19
+Appendix 1
+Contents
+Appendix 2
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+Chunghwa Telecom 2025 TCFD Report
+2. Physical Risk Analysis
+Physical risk assessment factors were determined based on material risk identification results. The analysis focused on "damage to telecommunications infrastructure 
+caused by extreme weather events" and "increased electricity consumption due to rising temperatures." Referencing the Climate Change in Taiwan: National Scientiﬁc Report 
+2024, scenarios including sea level rise, ﬂooding, inundation, and global temperature increase were selected, serving as a basis for subsequent scenario analysis and risk 
+management. The assessment results indicate that the three physical risk scenarios above are not expected to have noticeable impacts. However, potential sea level rise 
+after 2080 and electricity cost increases after 2060 require continued monitoring.
+The following analysis is conducted under SSP1-2.6 and SSP5-8.5. For disclosure purposes, a more conservative approach is adopted by focusing on the high-emissions 
+SSP5-8.5 scenario.
+Identify Climate 
+Hazards  
+• Flooding risks associated 
+with sea level rise  
+• Global warming 
+• Inundation risks
+Reference Climate 
+Models  
+• Hazard deﬁnitions 
+• Academic research 
+ﬁndings 
+• Scenario analysis tools
+Deﬁne Scenarios 
+and Scope  
+• Scenarios: SSP1-2.6 
+and SSP5-8.5
+• Scope: The Group as 
+a whole
+Generate Analysis 
+Results 
+• Risk exposure across 
+different time horizons 
+• Potential impacts following 
+risk occurrence 
+• Assessment of affected 
+geographic areas
+According to relevant studies, disasters caused 
+by sea level rise are expected to occur after 
+2080. The current impact on the Group is not 
+considered signiﬁcant.
+Rising global temperatures do not pose a signiﬁcant risk to the Group. The 
+primary impact may arise from higher electricity costs due to additional 
+cooling requirements at ofﬁce facilities or operational sites.
+16)
+Flooding 
+Risk
+Global 
+Warming
+Climate risks are factored in when selecting 
+locations or establishing base station sites, 
+keeping potential impacts limited.
+Under the integrated water stress analysis.
+17), physical risks were assessed 
+for key suppliers with annual transactions exceeding NTD50 million in 2025. 
+Over 98% were assessed at medium-to-low or below risk levels, indicating 
+limited impact on the Group's overall operations.
+Inundation 
+Risk
+Integrated 
+Water Stress 
+Analysis
+Climate Scenario Analysis Process
+Climate Scenario Analysis Results
+Note 16 : This analysis assumes that future climate conditions will follow the projections presented in the Climate Change in Taiwan: National Scientific Report 2024. It is further assumed that 
+temperature increases resulting from climate change will follow similar trends across Taiwan.
+Note 17 : The Group applied a tool developed by the World Resources Institute (WRI) to conduct an integrated water stress analysis for key suppliers. The assessment selected 2030 and 2050 as 
+evaluation years and analyzed integrated water stress risks based on the high-emissions SSP5-8.5 scenario.
+
+=== PDF PAGE 20 ===
+Contents
+Climate 
+Strategy
+3
+Climate 
+Governance
+1
+Net Zero Commitment 
+and Performance 
+4
+Climate Risk 
+Management
+2
+Appendix 1
+Appendix 2
+Chunghwa Telecom 2025 TCFD Report
+20
+3 Climate Strategy
+3.1
+3.2
+Low-carbon Transition and Mitigation Strategy
+Climate Resilience and Adaptation Strategy
+
+=== PDF PAGE 21 ===
+Contents
+Climate 
+Strategy
+3
+Climate 
+Governance
+1
+Net Zero Commitment 
+and Performance 
+4
+Climate Risk 
+Management
+2
+Appendix 1
+Appendix 2
+Chunghwa Telecom 2025 TCFD Report
+21
+The Group conducts scenario analysis to assess the potential impacts of different climate scenarios on operations and ﬁnancial performance, informing overall climate strategy planning 
+and resilience evaluation. The Group's climate strategy follows a dual approach of "mitigation" and "adaptation." In response to transition risks, the Group continues to advance its low-
+carbon transition through technology-driven carbon reduction, renewable energy adoption, and sustainable supply chain management, gradually reducing GHG emissions and addressing 
+compliance cost pressures from future net-zero policies. In addressing physical risks, the Group strengthens resilience through disaster prevention management and operational protocols, 
+design speciﬁcations and site selection standards, and infrastructure protection and resilience enhancement, maintaining the stability and resilience of its operating model and critical 
+services under varying climate conditions. The Group will continue monitoring the impacts of policy developments and carbon price ﬂuctuations on operating costs, while strengthening 
+telecommunications service stability under extreme climate conditions to ensure uninterrupted core services.
+Low-Carbon Transition and Mitigation Strategy
+Climate Resilience and Adaptation Strategy
+Disaster Risk 
+Management 
+and Operational 
+Frameworks
+Resilient Design 
+and Infrastructure 
+Protection
+Monitoring Systems 
+and Emergency 
+Response 
+Mechanisms
+Digital Technology-
+enabled 
+Telecommunications 
+Resilience
+Sea, Land, Satellite  
+and Sky Network
+Technology-driven 
+Carbon Reduction
+Renewable Energy 
+Adoption
+Sustainable Supply 
+Chain Management
+
+=== PDF PAGE 22 ===
+Contents
+Climate 
+Strategy
+3
+Climate 
+Governance
+1
+Net Zero Commitment 
+and Performance 
+4
+Climate Risk 
+Management
+2
+Appendix 1
+Appendix 2
+Chunghwa Telecom 2025 TCFD Report
+22
+3.1 Low-Carbon Transition and Mitigation Strategy
+The Group has long advanced its low-carbon transition, obtained SBTi validation, committed to net zero by 2045, and established a concrete implementation roadmap to support its 
+transition strategy. Based on transition risk scenario analysis, achieving net-zero emissions will lead to higher carbon fees. Without proactive decarbonization measures, emissions costs 
+will rise. Conversely, by continuing to invest in energy efﬁciency and carbon reduction technologies, expanding renewable energy use, and strengthening supply chain decarbonization 
+management, the Group can mitigate medium- to long-term impacts from net-zero policies and carbon price ﬂuctuations, strengthening ﬁnancial stability and enhancing overall strategic 
+resilience under different transition scenarios.
+1. Technology-Driven Carbon Reduction
+To reduce energy consumption and advance environmental sustainability, we have introduced innovative energy-saving technologies for base stations and data centers. 
+In 5G pilot testing by our Laboratories, 5G energy-saving technologies and next-generation hardware were introduced and validated. Various equipment sleep modes 
+have been designed for different operational scenarios, alongside energy-saving performance analyses. In 2025, AI-enabled energy-saving solutions were fully deployed 
+at base stations, with 4G/5G multi-carrier cell power-saving functions implemented. These solutions enable telecommunications equipment to automatically reduce load 
+during low-trafﬁc periods, saving approximately 2.93 million kWh annually.
+• Smarter energy-saving approaches for greener base stations and data centers
+In optical transmission networks, we promote the IOWN Open All-Photonics Network architecture by introducing open optical transmission equipment in data centers 
+and developing proprietary all-photonics transmission technologies, significantly improving energy efficiency. By disaggregating a conventional dedicated system 
+architecture into three independent modules, we enable ﬂexible equipment procurement and replacement as needed, reducing data center space by approximately 50% 
+and electricity consumption by approximately 80%. The all-photonics network reduces optical–electrical conversions during transmission, lowering energy consumption. 
+Bandwidth has increased by approximately 125 times, transmission latency has decreased by approximately 200 times, and overall energy efﬁciency has improved by 
+approximately 100 times.
+• All-photonics network for faster and more energy-efﬁcient transmission 
+We independently developed an intelligent energy management system, the Energy Operation Center (EOC), which automatically collects and analyzes electricity 
+consumption data from data centers and network equipment to better track energy-saving performance. By integrating AI and big data analytics, the system dynamically 
+adjusts power consumption across equipment based on real-time network trafﬁc and operational conditions, enabling more efﬁcient energy management and savings 
+without compromising service quality.
+• In-house development of intelligent systems for real-time and precise energy management
+We are committed to comprehensively enhancing energy efﬁciency, implementing targeted optimization and equipment retroﬁt measures based on actual electricity 
+consumption. Key initiatives include optimizing the conﬁguration of Uninterruptible Power Supply (UPS) systems and Switch Mode Rectiﬁer (SMR) equipment to improve 
+power efﬁciency. For cooling efﬁciency, energy consumption is reduced by increasing the supply and return temperatures of chilled water systems. In addition, we continue 
+to phase out aging, energy-intensive equipment and deploy SMR systems with efﬁciency exceeding 90%, high sensible heat air conditioning systems, and modular chillers, 
+continuously improving PUE and effectively reducing energy consumption and operational costs. 
+We have also adopted advanced energy-efﬁcient technologies, including replacing conventional chillers with high-efﬁciency magnetic-bearing variable-speed chillers 
+and upgrading legacy pumps to ultra-high-efﬁciency pumps rated IE3 or higher, demonstrating our commitment to technological innovation in decarbonization.
+• Replacement of legacy equipment
+
+=== PDF PAGE 23 ===
+Contents
+Climate 
+Strategy
+3
+Climate 
+Governance
+1
+Net Zero Commitment 
+and Performance 
+4
+Climate Risk 
+Management
+2
+Appendix 1
+Appendix 2
+Chunghwa Telecom 2025 TCFD Report
+23
+Solar photovoltaic system installed at the Hetianshan 
+data center in Hualien
+2. Renewable Energy Adoption
+3. Sustainable Supply Chain Management
+We have long focused on advancing sustainability across our supply chain. Since 2008, we have led supplier CSR management, becoming one of the earliest 
+telecommunications operators in Taiwan to introduce ESG management across the supply chain. Each year, we organize three Supplier ESG Training Sessions and one 
+ESG Supplier Conference, providing ESG planning and implementation guidance. We have also established a Supplier Net Zero Sustainability Academy, integrating ESG 
+training programs, industry benchmarks, and case studies. Through initiatives such as the "CDP Supply Chain Program," "Supplier Sustainable Environmental Visits," and 
+"Signiﬁcant Supplier Decarbonization Pathway Workshop," we strengthen suppliers' understanding and implementation of sustainability, enhancing overall supply chain 
+resilience.
+• Establishing a transparent and resilient supply chain sustainability management framework
+We maintain 100% annual ESG assessment coverage of Tier 1 suppliers to ensure compliance with the "Chunghwa Telecom Company, Ltd. Supplier Code of Conduct" 
+and conduct ongoing management and evaluations under the "Chunghwa Telecom Guidelines for Supplier Management." In procurement practices, we progressively 
+incorporate carbon management requirements into contractual terms. These include requiring all bidding suppliers to complete a "Self-Assessment Form of Supplier 
+ESG Performance," with corrective action plans required for any violations. For procurement projects exceeding NTD 50 million, suppliers are invited to disclose through 
+CDP. From 2027, suppliers on projects exceeding NTD 30 million will be required to provide carbon footprint certiﬁcation. We will continue deepening green procurement 
+mechanisms and work with suppliers to reduce GHG emissions across the value chain.
+• Driving supply chain decarbonization through institutionalized mechanisms
+Solar photovoltaic systems are installed on company-owned land, ofﬁce facilities, and 
+building rooftops, with Taiwan Renewable Energy Certiﬁcates (T-RECs) obtained from 
+the National Renewable Energy Certiﬁcation Center.
+On-site generation and self-consumption
+In 2025, we signed a Corporate Power Purchase Agreement (CPPA). Green electricity will 
+be supplied through wheeling over a 20-year period from 2027 to 2047, progressively 
+increasing renewable energy use. This supports key targets including 50% emissions 
+reduction by 2030, 100% renewable energy use for IDC facilities by 2030, RE100 by 2040, 
+and net-zero emissions by 2045.
+Power Purchase Agreements (PPAs)
+
+=== PDF PAGE 24 ===
+Contents
+Climate 
+Strategy
+3
+Climate 
+Governance
+1
+Net Zero Commitment 
+and Performance 
+4
+Climate Risk 
+Management
+2
+Appendix 1
+Appendix 2
+Chunghwa Telecom 2025 TCFD Report
+24
+3.2 Climate Resilience and Adaptation Strategy 
+We emphasize the stability of telecommunications services. Each year, we allocate dedicated budgets and personnel to continuously enhance the design of telecommunications 
+infrastructure, establish redundant architectures, maintain real-time monitoring systems, and conduct regular drills and emergency response procedures, ensuring that critical 
+telecommunications services remain fully operational under varying climate conditions. In addition, physical risk scenario analysis is conducted to assess the potential impacts of different 
+climate scenarios. Based on the results, we strengthen the stability and redundancy of our telecommunications systems across ﬁve key areas: resilient design and infrastructure protection; 
+monitoring systems and emergency response mechanisms; digital technology-enabled telecommunications resilience; disaster risk management and operational frameworks; and 
+telecommunications backup strategies, including the Sea, Land, Satellite and Sky Network.
+Sea, Land, Satellite  
+and Sky Network
+• Multi-layered 
+telecommunications 
+architecture
+• Redundancy 
+mechanisms for 
+telecommunication 
+systems
+Digital Technology-enabled 
+Telecommunications Resilience
+• Integration of digital technologies into 
+telecommunications management 
+• Intelligent data integration and application 
+Disaster Risk Management and 
+Operational Frameworks
+• Regular drills and implementation of 
+disaster prevention operations
+• Institutionalized operational processes 
+and execution mechanisms
+Monitoring Systems and Emergency 
+Response Mechanisms
+• Telecommunications operations 
+management under extreme weather 
+conditions 
+• Service stability and recovery measures 
+for telecommunications services
+Resilient Design and Infrastructure 
+Protection
+• Resilience planning for infrastructure 
+design and site selection 
+• Enhancement of protection for critical 
+infrastructure and telecommunication 
+systems
+
+=== PDF PAGE 25 ===
+Contents
+Climate 
+Strategy
+3
+Climate 
+Governance
+1
+Net Zero Commitment 
+and Performance 
+4
+Climate Risk 
+Management
+2
+Appendix 1
+Appendix 2
+Chunghwa Telecom 2025 TCFD Report
+25
+1. Disaster Risk Management and Operational Frameworks
+In response to extreme weather events and natural disasters, we adopt a "preparedness-first" approach, continuously conducting disaster preparedness drills. Each 
+year, we carry out resilience drills and equipment inspections in high-risk areas, including offshore islands, the Suhua Highway, the South-Link Highway, and Alishan, and 
+other mountainous areas with vulnerable telecommunications infrastructure, ensuring telecommunications services remain stable during typhoons, heavy rainfall, and 
+earthquakes.
+Key transportation corridors are also prioritized in disaster preparedness telecommunications drills. These drills cover both mobile and ﬁxed-line telecommunications and 
+are coordinated by ﬁxed-line operations teams, collaborating closely with mobile communications, microwave, and satellite transmission teams. This ensures that, in the 
+event of an incident, trafﬁc can be rapidly rerouted without disrupting public telecommunications access.
+• Minimizing disaster risks through regular drills
+Landslides, typhoons, and earthquakes are key climate change risks. Centered on "network and telecommunications resilience," we incorporate climate risks into our overall 
+disaster management framework and establish clear SOPs for disaster prevention and emergency response, enabling personnel to respond immediately and decisively at 
+the onset of an incident.
+In terms of data center safety management, management has been fully standardized. Each unit conducts annual self-assessments and evaluations under operational 
+guidelines, with all assessment criteria focused on enhancing system resilience. We also comply with external evaluation mechanisms, such as base station and data 
+center assessments conducted by the Ministry of Digital Affairs, to continuously review and strengthen disaster preparedness capabilities across our telecommunications 
+network.
+• Strengthening network resilience from frameworks to on-site operations
+2. Resilient Design and Infrastructure Protection
+Specialized engineering teams design microwave towers and transmission equipment, incorporating wind resistance levels and sea level rise into design speciﬁcations 
+prior to construction, ensuring the safety and reliable operation of microwave systems.
+• Design standards, site selection criteria, and long-term resilience considerations
+Data centers undergo annual disaster protection reviews, including ﬂood prevention measures such as leakage detection and waterprooﬁng.
+• Data center protection and ﬂood control management
+1. Network redundancy follows a "ﬁber-ﬁrst, microwave-supported" approach. Over the past two years, microwave infrastructure investment has been strengthened in 
+offshore islands and mountainous areas as a key resilience measure.
+2. More than 50 microwave stations have been deployed at high-altitude and offshore locations across Taiwan, enhancing overall network resilience and reducing risks 
+from extreme weather events and earthquakes.
+3. The Ministry of Digital Affairs and the National Communications Commission (NCC) provide subsidies from time to time for transmission line and power redundancy, with 
+power systems in mountainous areas required to maintain operations for at least 48 hours.
+• Redundant systems and telecommunications resilience enhancement
+
+=== PDF PAGE 26 ===
+Contents
+Climate 
+Strategy
+3
+Climate 
+Governance
+1
+Net Zero Commitment 
+and Performance 
+4
+Climate Risk 
+Management
+2
+Appendix 1
+Appendix 2
+Chunghwa Telecom 2025 TCFD Report
+26
+3. Monitoring Systems and Emergency Response Mechanisms
+To ensure rapid deployment of support during critical situations, we continuously strengthen disaster prevention and response resource readiness and testing. Based on 
+network infrastructure distribution and actual operating conditions, personnel and equipment are allocated to ensure immediate deployment when disasters occur.
+When a disaster occurs, emergency response mechanisms are activated in parallel. Critical telecommunications infrastructure protection is reinforced, network 
+management system monitoring is intensiﬁed to maintain real-time network visibility, and redundancy system functionality is veriﬁed. At the same time, repair equipment 
+and materials are inventoried and prepared, enabling seamless restoration.
+In disaster-affected areas with severely damaged telecommunications infrastructure, 
+priority is given to backup methods such as satellite communications and microwave 
+transmission to rapidly restore basic telecommunications services, ensuring efficient 
+allocation and utilization of disaster response resources.
+• Preparedness ensures timely response during disasters
+When natural disasters or incidents occur that may impact telecommunications services, we establish an emergency response task force under regulatory directives. 
+Simultaneously, the ARGUS system and the Next-generation Mobile Network Operation Support System (NMOSS) are activated, placing the network into full emergency 
+response mode, with the Global Network Operations Center (GNOC) providing real-time reporting to regulatory authorities.
+The response task force consolidates disaster information reported from various locations, regularly updating damage assessments and restoration progress. If service 
+disruptions have not been fully resolved, the GNOC continues to provide status updates per reporting requirements until all services are fully restored.
+Throughout the response process, activation and deactivation of emergency measures are notified in real time, and on-site disaster conditions are reported within 
+required timeframes. Where the scope of impact expands, regional emergency response mechanisms are activated based on actual conditions to coordinate damage 
+assessment and repair operations, restoring telecommunications services in affected areas in the shortest possible time. Once a disaster occurs, all reporting and 
+repair processes are managed through systemized mechanisms and carried out under established fault management procedures. At the same time, relevant units are 
+coordinated to reroute and optimize network trafﬁc, ensuring uninterrupted network services.
+• Rapid activation of emergency response mechanisms during disasters
+Following typhoons and other disaster events, cross-regional emergency coordination 
+mechanisms are activated to deploy resources—including OneWeb mobile base station 
+vehicles, engineering personnel, and related equipment—to support affected areas.
+Supply warehouse resources across Taiwan are reallocated to ensure sufﬁcient utility poles 
+for immediate repairs. Repair engineers and operational equipment are deployed to fully 
+support network restoration and repairs in disaster-affected areas.
+Telecommunications facilities are made accessible to the public where safety conditions 
+permit, providing free charging services for nearby residents. Meanwhile, mobile service 
+vehicles are dispatched to designated locations for on-site support.
+• Full commitment to post-disaster recovery and community support
+Activated the emergency response center and deployed mobile 
+base station vehicles to support disaster-affected areas
+
+=== PDF PAGE 27 ===
+Contents
+Climate 
+Strategy
+3
+Climate 
+Governance
+1
+Net Zero Commitment 
+and Performance 
+4
+Climate Risk 
+Management
+2
+Appendix 1
+Appendix 2
+Chunghwa Telecom 2025 TCFD Report
+27
+4. Digital Technology-enabled Telecommunications Resilience
+1. As extreme weather events increase in frequency and intensity, climate disasters are recognized as a key physical risk. We continue to invest in telecommunications and 
+digital technologies to strengthen disaster early warning, response, and recovery capabilities, mitigating the impacts of extreme climate events on telecommunications 
+services and societal operations.
+2. By integrating key technologies including 5G, AI, big data, satellite, cloud computing, and cybersecurity, we develop disaster prevention and response solutions with high 
+operational continuity and mobility, serving as a long-term strategy to address climate-related physical risks and enhance overall societal disaster resilience.
+• Leveraging digital technologies to address climate-related disasters
+1. During the disaster early warning and response phases, we support integrated disaster 
+information service platform development, enabling real-time information dissemination 
+and alert delivery across multiple disaster types, enhancing disaster information coverage 
+and delivery efﬁciency.
+2. By integrating multiple notification channels, we ensure that disaster information is 
+delivered to the public and relevant stakeholders in the shortest possible time, reducing 
+risks from information delays.
+• Integration of multi-channel disaster notiﬁcation mechanisms
+1. During disaster response operations, we deploy generative AI and retrieval-augmented 
+technologies to enhance disaster information integration, analysis, and decision support, 
+improving resource allocation efﬁciency and reducing operational workload.
+2. Through AI-assisted analysis of key information—such as disaster risk potential, evacuation 
+routes, and shelter allocation—we shorten decision-making time and enhance real-time 
+response to climate-related disasters.
+• Adoption of AI-enabled decision support
+Leveraging 5G private networks and VR, we develop a "Smart Disaster Preparedness Training Integration System." Through disaster response training programs and 
+experiential modules, eight training programs have been digitalized, including fire engine and ambulance driving simulation training and cross-domain scenario 
+simulation exercises with integrated visualization platforms, providing a highly realistic, multi-user collaborative immersive training environment, enhancing pre-disaster 
+preparedness and in-disaster response, and enabling intelligent and modular disaster preparedness training.
+• Promoting smart disaster preparedness training
+Building the Sea, Land, Satellite and Sky Network with multi-
+layered redundancy mechanisms
+
+=== PDF PAGE 28 ===
+Contents
+Climate 
+Strategy
+3
+Climate 
+Governance
+1
+Net Zero Commitment 
+and Performance 
+4
+Climate Risk 
+Management
+2
+Appendix 1
+Appendix 2
+Chunghwa Telecom 2025 TCFD Report
+28
+5. Sea, Land, Satellite and Sky Network
+1. We integrate multiple transmission media—including fiber optics, 
+mobile communications, submarine cables, satellite, and microwave—
+into a unified Sea, Land, Satellite and Sky Network. When submarine 
+cables are disrupted or damaged by external factors, satellite and 
+microwave links serve as backup transmission paths, enhancing 
+overall telecommunications system resilience.
+2. Through multi-orbit satellites connectivity services, we provide 
+geographically diverse and technologically heterogeneous 
+redundancy for operating sites and data centers.
+• Multi-route and multi-medium redundancy architecture
+1. To address risks of submarine cable disruption and damage, we have 
+invested in multiple submarine cable systems, such as the trans-
+Paciﬁc East Asia to North America Submarine Cable System (E2A).
+2. In addition to investment, we deploy patrol vessels and vessel 
+detection alert systems near submarine cables to mitigate damage 
+risks.
+•  Strengthening submarine cable and international transmission 
+links
+1. To ensure telecommunications services are not disrupted by natural disasters, 
+we have established comprehensive backbone networks in offshore islands and 
+remote areas. In response to climate change risks and extreme events such as 
+typhoons, earthquakes, and tsunamis, we have implemented diversiﬁed redundancy 
+mechanisms, ensuring continuous network operations under emergency conditions.
+2. When terrestrial networks are damaged due to disasters, satellite communications 
+can be activated immediately as a critical emergency backup channel, ensuring 
+uninterrupted command and coordination, rescue efforts, and essential 
+telecommunications services post-disaster.
+3. For offshore islands and remote regions more vulnerable to climate and geological 
+hazards, we further enhance network coverage density and redundancy levels, 
+enabling residents to maintain stable connectivity during critical situations and 
+strengthening overall telecommunications system resilience.
+4. For international connectivity, we diversify deployment across multiple international 
+submarine cables and backbone networks, significantly reducing the risk of 
+communication disruptions from single geographic or environmental points of 
+failure. Even when submarine cables are damaged by typhoons, shipwrecks, 
+or earthquakes, domestic network stability is effectively maintained, ensuring 
+uninterrupted international connectivity.
+• An additional layer of redundancy to ensure uninterrupted communications 
+across all locations
+We work with multiple satellite providers to deploy transmission 
+networks across Low Earth Orbit (LEO), Medium Earth Orbit (MEO), 
+and Geostationary Earth Orbit (GEO). For example, we have entered 
+into an exclusive MEO partnership with SES, a Luxembourg-based 
+satellite provider, for Taiwan, and have signed an exclusive distribution 
+agreement with OneWeb.
+• Satellite communications deployment
+The resilience and redundancy of digital infrastructure are essential in the 
+climate change era. We introduce the Sea, Land, Satellite and Sky Network, 
+designed to enhance telecommunications infrastructure resilience, 
+strengthen redundancy, and support future digital transformation. At the 
+network level, this strategy strengthens our response to climate change, 
+disasters, and geopolitical risks.
+Strengthening telecommunications resilience and risk response 
+capabilities through the Sea, Land, Satellite and Sky Network
+Geostationary Earth 
+Orbit (GEO)
+submarine cables
+Low Earth Orbit (LEO), 
+Medium Earth Orbit (MEO)
+ﬁxed-line broadband,
+mobile broadband,
+microwave 
+communications
+
+=== PDF PAGE 29 ===
+Net Zero Commitment 
+and Performance 
+4
+Contents
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Appendix 1
+Appendix 2
+Chunghwa Telecom 2025 TCFD Report
+29
+4 Net Zero Commitment and Performance
+4.1
+4.2
+Carbon Reduction Performance and Net Zero Pathway 
+Climate-related Metrics and Targets 
+
+=== PDF PAGE 30 ===
+Net Zero Commitment 
+and Performance 
+4
+Contents
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Appendix 1
+Appendix 2
+Chunghwa Telecom 2025 TCFD Report
+30
+4.1 Carbon Reduction Performance and Net Zero Pathway
+Since 2008, the Group has conducted GHG inventories under the operational control approach, progressively expanding coverage to the parent company and subsidiaries, comprehensively 
+accounting for Scope 1, 2, and 3 emissions. Having obtained SBTi validation, the Group has committed to reducing Scope 1 and 2 emissions by 50% by 2030 from the 2020 baseline, and by 95% 
+by 2040. Through low-carbon technology adoption, increased renewable energy use, and supply chain decarbonization promotion, the Group continues progressing toward these targets.
+Under the "Roadmap for Taiwan to Align with IFRS Sustainability Disclosure Standards" issued by the Financial Supervisory Commission in 2023, the Group falls within the "companies with paid-
+in capital of NT$10 billion or more" category and will disclose Group-level GHG emissions under IFRS S2 from 2026. Guided by its core commitment to be "Always Ahead," the Group completed 
+GHG inventories for all consolidated entities ahead of schedule in 2024.
+The Group discloses GHG emissions annually, with third-party veriﬁcation under the GHG Protocol and ISO 14064-1 standards, ensuring accuracy and reliability of disclosed data. In 2025, 
+total GHG emissions across Scope 1, Scope 2, and Scope 3 amounted to 2,303,470.7484 tCO2e. Scope 1 (direct emissions) accounted for 0.79%, Scope 2 (indirect emissions from purchased 
+electricity) for 25.12%, and Scope 3 (value chain emissions) for 74.09%. Combined Scope 1 and 2 emissions decreased approximately 24.49% from the 2020 baseline.
+Year
+2024
+2025
+Item (Unit)
+Emissions (tCO2e)
+Emissions (tCO2e)
+Parent Company
+Scope 1 Emissions
+20,315.1166
+18,253.1898
+Scope 2 Emissions
+20)
+604,979.4866
+578,527.4177
+Scope 3 Emissions
+ 1,765,032.1202
+1,706,690.1409
+Subsidiaries included in 
+the consolidated ﬁnancial 
+statements
+Scope 1 Emissions
+7,888.3066
+8,613.3438
+Scope 2 Emissions
+20)
+60,977.0897
+68,703.3183
+Scope 3 Emissions
+80,012.8736
+95,624.1943
+Note 18 : The scope of GHG disclosures covers Chunghwa Telecom Co., Ltd. and its subsidiaries included in the consolidated ﬁnancial statements.
+Note 19 : All GHG emissions data and carbon reduction data have been subject to internal audits and external veriﬁcation annually since 2008, in accordance with the GHG Protocol and ISO 14064-1, to ensure data 
+accuracy and transparency.
+Note 20 : Scope 2 emissions are reported on a market-based basis. Total emissions represent the sum of Scope 1 and Scope 2 emissions (market-based).
+The Group’s GHG Emissions in 2025
+
+=== PDF PAGE 31 ===
+Net Zero Commitment 
+and Performance 
+4
+Contents
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Appendix 1
+Appendix 2
+Chunghwa Telecom 2025 TCFD Report
+31
+4.2 Climate-related Metrics and Targets
+In response to material climate-related risks and opportunities, the Group has established relevant metrics and targets, which are subject to regular monitoring and management. For 
+net-zero emissions, renewable energy adoption, and Internet data center PUE, the Group continues to advance existing initiatives. For sustainable supply chain management and climate 
+resilience–related strategies, the current focus is on principle-based management and the implementation of institutional frameworks. Although the impact of extreme weather events 
+causing damage to telecommunications infrastructure did not meet the financial disclosure threshold for material topics in the current reporting year, it is considered operationally 
+signiﬁcant. Accordingly, appropriate metrics and targets have been established as a basis for ongoing management and periodic review.
+Key Climate Risk and 
+Opportunity
+Actions
+Metrics
+Targets
+Achievement Status of 2025
+Increased compliance 
+costs associated with 
+2050 Net Zero Policy
+Implementation of SBTi 
+decarbonization pathway 
+toward net zero by 2045
+Scope 1 and 
+Scope 2 GHG 
+emissions
+• 50% reduction by 2030 and 95% by 
+2040 (vs. 2020 baseline).
+• Combined Scope 1 and Scope 2 emissions reduced by 24.49% 
+compared to 2020 baseline.
+Reduction of Internet data 
+center PUE through carbon 
+reduction technology
+PUE value of 
+Internet Data 
+Centers
+• Achieve PUE ≤ 1.5 by 2030.
+•  PUE reached 1.587 in 2025, decreasing by approximately 0.6%–1% 
+annually. 
+Procurement and self-
+generation of renewable 
+energy, with an EV100 target 
+to promote electric vehicle 
+adoption
+Share of 
+renewable 
+energy usage
+•  100% renewable energy consumption 
+in IDC data centers by 2030; 100% 
+renewable energy consumption 
+across all operational sites by 2040.
+• A total of 171 renewable energy sites have been developed 
+across Taiwan, with an installed capacity of 13.1 MWp.
+•  Renewable energy consumption reached approximately 
+90,912,000 kWh, accounting for 6.93% of total electricity 
+consumption. 
+• A cumulative total of 91,067 T-RECs has been obtained.
+EV usage ratio
+• Achieve 100% electriﬁcation of 
+engineering and ofﬁcial transport 
+vehicles by 2030.
+• As of 2025, a total of 386 engineering and ofﬁcial vehicles have 
+been replaced with electric vehicles.
+• From 2024 to 2026, 30%–50% of engineering and ofﬁcial vehicles 
+will be gradually replaced with electric vehicles in phases.
+Damage to 
+telecommunications 
+infrastructure caused 
+by extreme weather 
+events
+Establish SOPs for equipment 
+maintenance and conduct 
+regular inspections to 
+mitigate damage caused by 
+strong winds
+Number of 
+inspections per 
+year
+• At least one telecommunications 
+infrastructure inspection is 
+conducted annually.
+• Achieved.
+Number of drills 
+conducted
+• At least one emergency response 
+drill for natural disasters is conducted 
+annually.
+• Achieved.
+Provision of 
+climate resilience 
+enhancement services 
+to customers
+Develop climate-related 
+products and services 
+to support customers in 
+addressing climate risks
+Share of revenue 
+from climate-
+related products 
+and services
+• Maintain or increase the share 
+of revenue from climate-related 
+products and services on an annual 
+basis.
+• Climate-related products and services account for 6–8% of 
+total revenue.
+Metrics and Targets
+
+=== PDF PAGE 32 ===
+Contents
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+Appendix 1
+Appendix 2
+Chunghwa Telecom 2025 TCFD Report
+32
+Appendix 1. TCFD Recommendations Index
+Four Pillars
+TCFD Recommended Disclosure Items
+Chapter
+Page
+Governance
+Describe the board’s oversight of climate-related risks and opportunities.
+1.2 Climate Governance Mechanisms
+09
+Describe management’s role in assessing and managing climate-related risks and opportunities.
+1.1 Governance Structure
+06
+Strategy
+Describe the climate-related risks and opportunities the organization has identiﬁed over the short, 
+medium, and long term
+2.3 Key Climate-related Issues
+13
+Describe the impact of climate related risks and opportunities on the organization’s businesses, 
+strategy, and ﬁnancial planning.
+2.3 Key Climate-related Issues Chapter 
+3. Climate Strategy
+13
+20
+Describe the resilience of the organization’s strategy, taking into consideration different climate-
+related scenarios, including a 2°C or lower scenario.
+2.4 Scenario Analysis
+17
+Risk 
+ Management
+Describe the organization’s processes for identifying and assessing climate-related risks.
+2.2 Identification of Climate-related Risks 
+and Opportunities
+12
+Describe the organization’s processes for managing climate-related risks.
+1.2 Climate Governance Mechanisms
+2.1 Risk Management Process
+09
+12
+Describe how processes for identifying, assessing, and managing climate-related risks are 
+integrated into the organization’s overall risk management.
+1.2 Climate Governance Mechanisms
+09
+Metrics and 
+Targets
+Disclose the metrics used by the organization to assess climate-related risks and opportunities in 
+line with its strategy and risk management process.
+4.2 Climate-related Metrics and Targets 
+31
+Disclose Scope 1, Scope 2 and, if appropriate, Scope 3 GHG emissions and the related risks.
+4.1 Carbon Reduction Performance and Net 
+Zero Pathway
+30
+Describe the targets used by the organization to manage climate-related risks and opportunities 
+and performance against targets.
+4.2 Climate-related Metrics and Targets 
+31
+
+=== PDF PAGE 33 ===
+Contents
+Climate 
+Governance
+1
+Climate Risk 
+Management
+2
+Climate 
+Strategy
+3
+Net Zero Commitment 
+and Performance 
+4
+Appendix 1
+Appendix 2
+Chunghwa Telecom 2025 TCFD Report
+33
+Appendix 2. Major Climate-related Risks and Opportunities Identiﬁed by Consolidated Entities (by Industry Sector)
+Material Climate-related Risks
+ and Opportunities
+Semiconductors
+Real 
+Estate
+Telecommunication 
+Services
+Advertising 
+& 
+Marketing
+Internet 
+Media & 
+Services
+Asset 
+Management 
+& Custody 
+Activities
+Software 
+& IT 
+Services
+Multiline and 
+Specialty 
+Retailers & 
+Distributors
+Electronic 
+Manufacturing 
+Services & Original 
+Design Manufacturing
+Increased electricity consumption 
+due to rising temperatures
+Operational or supply chain 
+disruptions caused by extreme 
+weather events
+Damage to assets and infrastructure 
+from extreme weather events
+Investor and consumer expectations 
+for low-carbon transition 
+Increased compliance costs 
+associated with 2050 Net Zero Policy
+Service interruptions and customer 
+compensation caused by climate 
+disasters
+Increased regulatory compliance 
+costs associated with domestic and 
+international ESG policies
+Revenue growth and business 
+expansion driven by sustainability 
+initiatives
+Deployment of energy-efﬁcient 
+equipment to enhance energy 
+efﬁciency and reduce carbon 
+emissions
+Optimization of processes and 
+energy utilization to reduce carbon 
+emissions
+Attracting green supply chain orders 
+and collaboration opportunities
+Physical Risk
+Transition Risk
+Climate Opportunity
+Note 21 : This table presents the results of risk and opportunity identiﬁcation conducted at the industry level, following the 
+classiﬁcation of subsidiaries into distinct industry sectors. Accordingly, the outcomes may differ slightly from the 
+climate-related issues identiﬁed across subsidiaries.
+
+=== PDF PAGE 34 ===
