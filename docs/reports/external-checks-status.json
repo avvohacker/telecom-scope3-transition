@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "run_id": "50070039919",
+  "run_id": "50088022337",
   "workflow": "external-checks",
   "checks_run": 7,
   "checks": [
@@ -9,8 +9,8 @@
       "command": "python3 tools/check_pdf_fingerprints.py --check",
       "status": "fail",
       "exit_code": 1,
-      "duration_seconds": 27.1,
-      "detail": "missing row for source card: proximus-societal-impact-report-2025"
+      "duration_seconds": 21.9,
+      "detail": "missing row for source card: cellnex-cdp-2025"
     },
     {
       "name": "check_web_fingerprints",
@@ -25,15 +25,15 @@
       "command": "python3 tools/verify_sources.py",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 453.3,
-      "detail": "Block: 207 of 207 cards reached a verdict in 453.3s; 0 cards are in other blocks and were not checked by this run."
+      "duration_seconds": 538.9,
+      "detail": "Block: 225 of 225 cards reached a verdict in 538.8s; 0 cards are in other blocks and were not checked by this run."
     },
     {
       "name": "verify_ledger_values",
       "command": "python3 tools/verify_ledger_values.py --text-dir .verify/text",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 1.0,
+      "duration_seconds": 0.8,
       "detail": "summary: /home/runner/work/telecom-scope3-transition/telecom-scope3-transition/docs/reports/ledger-values.md"
     },
     {
@@ -49,7 +49,7 @@
       "command": "python3 tools/check_quote_fidelity.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.5,
+      "duration_seconds": 0.4,
       "detail": "Quote fidelity: G1=52 G2=0 G3=0 G4=0 not_available=2 changed_sources=0"
     },
     {
@@ -57,7 +57,7 @@
       "command": "python3 tools/check_locator_plausibility.py --check",
       "status": "fail",
       "exit_code": 1,
-      "duration_seconds": 1.1,
+      "duration_seconds": 0.9,
       "detail": "corpus/04-emission-factors.md:39  DESNZ-2026  p.35 vs 6 pages"
     }
   ],
