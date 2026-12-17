@@ -55,7 +55,7 @@ The shares are not a ranking of climate performance. A high Scope 3 share can re
 
 | Company | Target | Base year | Target year | Scope 3 coverage | Latest data | Source and page |
 |---|---|---|---|---|---|---|
-| Deutsche Telekom | Net zero by 2040; −55% Scopes 1–3 by 2030 and −90% by 2040 | 2020 | 2030 / 2040 | 12 categories; target covers total reported Scope 3 | 2025 Scope 3 8.507 MtCO2e; −26.6% vs 2020 | [DT-AR-2025, pp. 125, 135] |
+| Deutsche Telekom | Net zero by 2040; −55% Scopes 1–3 by 2030 and −90% by 2040 | 2020 | 2030 / 2040 | 12 categories; target covers total reported Scope 3 | 2025 Scope 3 8.507 MtCO2e; −26.6% vs 2020 | [DT-AR-2025, pp. 109, 125, 135] |
 | Vodafone | Halve Scope 3 by 2030; −90% Scopes 1–3 and net zero by 2040 | FY20 | FY30 / FY40 | All 15 categories assessed; no full category table | FY25 Scope 3 6.61 MtCO2e; −8% vs FY20 | [VODAFONE-AR-2025, pp. 40-41] |
 | Telefónica | Net zero by 2040; −90% Scopes 1–3 | 2015 (Scopes 1+2); 2016 (Scope 3) | 2040 | 9 significant categories (1, 2, 3, 4, 6, 7, 11, 13, 15) | 2025 Scope 3 2.800 MtCO2e; −91% Scope 1+2 and −34% significant Scope 3 vs base | [TELEFONICA-AR-2025, pp. 92, 98-99, 103] |
 | Orange | −45% Scopes 1–3 by 2030; −90% by 2040 | 2020 | 2030 / 2040 | 10 categories (1–7, 9, 11, 13) | 2025 Scope 3 4.055 MtCO2e; total −24.5%; Scope 3 −16.4% vs 2018 | [ORANGE-URD-2025, pp. 381-382] |
