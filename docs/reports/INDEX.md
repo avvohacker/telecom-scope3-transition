@@ -255,6 +255,8 @@ row count and verdict counts from the file itself.
 
 | [numeric-value-sample-check.md](numeric-value-sample-check.md) | 2026-12-17 | Do 40 sampled values from reports/numbers-inventory.json match their cited sources? | 40 sampled: 39 conformant, 0 non-conformant, 1 source not found (V-00153, GHGP-CS-P1-2025, no local copy); no corpus value changed | reports/numbers-inventory.json; .verify/text/; .verify/text/ocr/; sources/ghgp/ghgp-cs-p1-2025.md |
 
+| [corpus-link-citation-check.md](corpus-link-citation-check.md) | 2026-12-17 | Do every URL and bibliography key cited in the corpus resolve? | 92 URLs: 79 HTTP 200, 11 HTTP 403 (bot-blocked), 1 HTTP 404 (GSMA mobile-net-zero-2025), 1 network timeout (UNCTAD); 89 bibliography keys: 0 unresolved (lint_citations OK, check_bibliography_access OK) | corpus/**/*.md; tools/lint_citations.py; tools/check_bibliography_access.py |
+
 Coverage note: the guard test `tests/test_reports_index.py` fails when
 a file under `docs/reports/` (other than this index) is missing from
 this index, so a new report cannot stay unlisted.
