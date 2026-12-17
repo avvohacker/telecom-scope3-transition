@@ -301,7 +301,7 @@ def main():
         "",
         "The 17 ledgers hold " + str(len(all_results)) + " rows for the 24",
         "non-value cards. The earlier note said 73 rows; the ledgers hold",
-        str(len(all_results)) + ".", 
+        str(len(all_results)) + ".",
         "",
         "## Summary",
         "",

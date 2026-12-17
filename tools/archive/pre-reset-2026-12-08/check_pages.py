@@ -38,7 +38,7 @@ def count_pdf_pages(url: str) -> int | None:
         # Count /Type /Page within Kids
         kids_pages = re.findall(r"/Type\s+/Page", kids_text)
         print(f"  Pattern /Kids /Type /Page: {len(kids_pages)} matches")
-    
+
     # Pattern 6: Just count /Page occurrences
     pattern6 = text.count("/Page")
     print(f"  Pattern /Page total count: {pattern6}")

@@ -84,33 +84,33 @@ def extract_pdf_first_page_text(pdf_data):
     Uses simple heuristic: looks for text between /Title or document start."""
     if not pdf_data or len(pdf_data) < 10:
         return None, None, None
-    
+
     # Check if it's a valid PDF
     if not pdf_data.startswith(b'%PDF'):
         return None, None, None
-    
+
     # Try to find /Title in the PDF
     text = pdf_data.decode('latin-1', errors='replace')
-    
+
     # Look for /Title pattern
     title_match = re.search(r'/Title\s*\(([^)]*)\)', text)
     title = title_match.group(1).strip() if title_match else None
-    
+
     # Look for /Author pattern
     author_match = re.search(r'/Author\s*\(([^)]*)\)', text)
     author = author_match.group(1).strip() if author_match else None
-    
+
     # Look for /Subject pattern
     subject_match = re.search(r'/Subject\s*\(([^)]*)\)', text)
     subject = subject_match.group(1).strip() if subject_match else None
-    
+
     # Try to find the startxref or page boundaries
     # Simple approach: look for the document information dictionary
     info_match = re.search(r'/DOCINFO\s*(\d+)?', text)
-    
+
     # Extract a simple snippet from the beginning to check PDF info
     snippet = text[:500]
-    
+
     return title, author, snippet
 
 
@@ -121,15 +121,15 @@ def investigate_card(card):
     declared_bytes = card["declared_bytes"]
     expected_title = card["expected_title"]
     url = card["url"]
-    
+
     print(f"\n{'='*60}")
     print(f"Investigating: {key}")
     print(f"{'='*60}")
-    
+
     # Download the PDF
     print(f"\nDownloading from: {url}")
     pdf_data, headers = download_with_headers(url)
-    
+
     if pdf_data is None:
         print("  ERROR: Failed to download PDF")
         return {
@@ -144,40 +144,40 @@ def investigate_card(card):
             "etag": "N/A",
             "edition_read": "N/A (download failed)",
         }
-    
+
     # Capture headers
     content_length = headers.get('Content-Length', 'N/A')
     last_modified = headers.get('Last-Modified', 'N/A')
     content_type = headers.get('Content-Type', 'N/A')
     etag = headers.get('ETag', 'N/A')
-    
+
     actual_bytes = len(pdf_data)
-    
+
     print(f"  Content-Length header: {content_length}")
     print(f"  Last-Modified header: {last_modified}")
     print(f"  Content-Type header: {content_type}")
     print(f"  ETag header: {etag}")
     print(f"  Actual bytes downloaded: {actual_bytes}")
     print(f"  Declared bytes (from card): {declared_bytes}")
-    
+
     # Compare sizes
     size_match = actual_bytes == declared_bytes
     size_diff = actual_bytes - declared_bytes
     size_diff_pct = (abs(size_diff) / declared_bytes * 100) if declared_bytes > 0 else 0
-    
+
     print(f"  Size difference: {size_diff} bytes ({size_diff_pct:.1f}%)")
     print(f"  Size match: {size_match}")
-    
+
     # Try to extract first page text
     title, author, snippet = extract_pdf_first_page_text(pdf_data)
-    
+
     print(f"  PDF Title (from metadata): {title}")
     print(f"  PDF Author (from metadata): {author}")
-    
+
     # Determine verdict
     verdict = None
     edition_read = "N/A"
-    
+
     if not size_match:
         # Size differs significantly - likely the document was updated
         if size_diff_pct > 10:
@@ -193,7 +193,7 @@ def investigate_card(card):
             title_lower = title.lower()
             expected_lower = expected_title.lower()
             if expected_lower in title_lower or title_lower in expected_lower:
-                verdict = "hash-recorded-wrong"  # Hash doesn't match even though size does? 
+                verdict = "hash-recorded-wrong"  # Hash doesn't match even though size does?
                 # Actually, if size matches and hash was checked separately...
                 # Wait, we need to also check the hash
                 edition_read = f"Title matches: '{title[:80]}'"
@@ -207,7 +207,7 @@ def investigate_card(card):
             import hashlib
             computed_sha = hashlib.sha256(pdf_data).hexdigest()
             hash_match = computed_sha == declared_sha
-            
+
             if hash_match:
                 # Hash matches, size matches, but no title found
                 # This could mean the PDF is structured differently or the title is deeper
@@ -222,10 +222,10 @@ def investigate_card(card):
             else:
                 verdict = "hash-recorded-wrong"
                 edition_read = f"Hash mismatch: computed={computed_sha[:16]}... declared={declared_sha[:16]}..."
-    
+
     # Also compute the actual hash for the report
     computed_sha = hashlib.sha256(pdf_data).hexdigest()
-    
+
     result = {
         "key": key,
         "verdict": verdict,
@@ -238,12 +238,12 @@ def investigate_card(card):
         "etag": etag,
         "edition_read": edition_read,
     }
-    
+
     print(f"  Computed SHA-256: {computed_sha}")
     print(f"  Hash match: {computed_sha == declared_sha}")
     print(f"  Verdict: {verdict}")
     print(f"  Edition read: {edition_read}")
-    
+
     return result
 
 
@@ -252,7 +252,7 @@ if __name__ == "__main__":
     for card in cards:
         result = investigate_card(card)
         results.append(result)
-    
+
     # Print summary
     print("\n\n" + "="*60)
     print("INVESTIGATION SUMMARY")
@@ -268,9 +268,9 @@ if __name__ == "__main__":
         print(f"  Content-Type: {r['content_type']}")
         print(f"  ETag: {r['etag']}")
         print(f"  Edition read: {r['edition_read']}")
-    
+
     # Save results as JSON for later use
     with open("investigation_results.json", "w") as f:
         json.dump(results, f, indent=2)
-    
+
     print("\n\nResults saved to investigation_results.json")
