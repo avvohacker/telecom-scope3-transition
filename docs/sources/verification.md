@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 231 |
+| card state | complete | 238 |
 | card state | incomplete | 6 |
 | card state | metadata-only | 13 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 111 |
+| verdict     | never-verified | 118 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 124 |
-| **Total** | **250** |
+| evidence    | none | 131 |
+| **Total** | **257** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -170,16 +170,19 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | commscope-tenio-closure-epd-2026 | complete | never-verified | none | commscope/commscope-tenio-closure-epd-2026.md |
 | connect-europe-2026 | complete | ok | archive only | connect/connect-europe-2026.md |
 | cordella-2021 | complete | unreachable | none | cordella-2021.md |
+| coresite-sustainability-report-2021 | complete | never-verified | none | coresite/coresite-sustainability-report-2021.md |
 | coroama-ict-effects-methodology-part1-2020 | complete | never-verified | none | coroama/coroama-ict-effects-methodology-part1-2020.md |
 | crown-castle-environmental-data-tables-2025 | complete | never-verified | none | crowncastle/crown-castle-environmental-data-tables-2025.md |
 | crown-castle-sustainability-report-2025 | complete | never-verified | none | crowncastle/crown-castle-sustainability-report-2025.md |
 | crown-castle-tcfd-index-2025 | complete | never-verified | none | crowncastle/crown-castle-tcfd-index-2025.md |
 | csrd-2022-2464 | complete | ok-external | hash+bytes | eu/csrd-2022-2464.md |
 | csrd-2026-470 | complete | ok-external | hash+bytes | eu/csrd-2026-470.md |
+| cyrusone-sustainability-report-2026 | complete | never-verified | none | cyrusone/cyrusone-sustainability-report-2026.md |
 | dell-fy26-impact-by-the-numbers | complete | never-verified | none | dell/dell-fy26-impact-by-the-numbers.md |
 | desnz-2026 | complete | ok | value | desnz/desnz-2026.md |
 | desnz-2026-methodology | complete | ok | value | desnz/desnz-2026-methodology.md |
 | digital-realty-impact-report-2025 | complete | never-verified | none | digitalrealty/digital-realty-impact-report-2025.md |
+| digitalbridge-esg-report-2023 | complete | never-verified | none | digitalbridge/digitalbridge-esg-report-2023.md |
 | docomo-sustainability-report-2025 | complete | never-verified | none | docomo/docomo-sustainability-report-2025.md |
 | dt-ar-2024 | complete | ok | value | telekom/dt-ar-2024.md |
 | dt-ar-2025 | complete | ok | value | dt/dt-ar-2025.md |
@@ -201,6 +204,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | everpure-flashblade-family-pcf-2026 | complete | never-verified | none | everpure/everpure-flashblade-family-pcf-2026.md |
 | fairphone-gen6-lca-2026 | complete | never-verified | none | fairphone/fairphone-gen6-lca-2026.md |
 | fibercop-sustainability-statement-2025 | complete | never-verified | none | fibercop/fibercop-sustainability-statement-2025.md |
+| flexential-esg-report-fy2025 | complete | never-verified | none | flexential/flexential-esg-report-fy2025.md |
 | fortinet-fortigate-50g-40f-epd-2025 | complete | never-verified | none | fortinet/fortinet-fortigate-50g-40f-epd-2025.md |
 | framework-laptop-2022-lca-2023 | complete | never-verified | none | framework/framework-laptop-2022-lca-2023.md |
 | freitag-ict-climate-critique-2021 | incomplete | ok | archive only | freitag/freitag-ict-climate-critique-2021.md |
@@ -286,6 +290,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | nokia-2025-sustainability-statement | complete | never-verified | none | nokia/nokia-2025-sustainability-statement.md |
 | nokia-epd-no-public-declaration | metadata-only | no-file | none | nokia/nokia-epd-no-public-declaration.md |
 | nothing-phone-3-sustainability-report-2025 | complete | never-verified | none | nothing/nothing-phone-3-sustainability-report-2025.md |
+| ntt-global-data-centers-sustainability-report-2026 | complete | never-verified | none | nttdata/ntt-global-data-centers-sustainability-report-2026.md |
 | nvidia-hgx-b200-pcf-2025 | complete | never-verified | none | nvidia/nvidia-hgx-b200-pcf-2025.md |
 | oecd-networks | complete | ok | archive only | oecd/oecd-networks.md |
 | oracle-environmental-social-impact-datasheet-fy26 | complete | never-verified | none | oracle/oracle-environmental-social-impact-datasheet-fy26.md |
@@ -297,6 +302,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | phoenix-tower-sustainability-report-2025 | complete | never-verified | none | phoenix/phoenix-tower-sustainability-report-2025.md |
 | proximus-integrated-annual-report-2025 | complete | never-verified | none | proximus/proximus-integrated-annual-report-2025.md |
 | proximus-societal-impact-report-2025 | complete | never-verified | none | proximus/proximus-societal-impact-report-2025.md |
+| qts-sustainability-report-2025 | complete | never-verified | none | qts/qts-sustainability-report-2025.md |
 | qualcomm-corporate-responsibility-report-2025 | complete | never-verified | none | qualcomm/qualcomm-corporate-responsibility-report-2025.md |
 | radonjic-tompa-telecom-scope3-2018 | metadata-only | unreachable | none | radonjic/radonjic-tompa-telecom-scope3-2018.md |
 | rittal-vx25-basic-enclosure-pcf-2025 | complete | never-verified | none | rittal/rittal-vx25-basic-enclosure-pcf-2025.md |
@@ -345,6 +351,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | tpt-disclosure-framework-2023 | complete | ok | archive only | tpt/tpt-disclosure-framework-2023.md |
 | tsmc-form-20-f-2025 | incomplete | never-verified | none | tsmc/tsmc-form-20-f-2025.md |
 | unctad-der-2024 | complete | ok | archive only | unctad/unctad-der-2024.md |
+| vantage-data-centers-sustainability-report-2024-2025 | complete | never-verified | none | vantage/vantage-data-centers-sustainability-report-2024-2025.md |
 | vantage-towers-sustainability-report-fy25 | complete | ok | archive only | vantage/vantage-towers-sustainability-report-fy25.md |
 | verizon-2024 | complete | ok | value | verizon/verizon-2024.md |
 | verizon-2025 | complete | ok | value | verizon/verizon-2025.md |
@@ -366,7 +373,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (146, computed on 2026-12-17)
+## Cards the corpus never names (153, computed on 2026-12-17)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -409,12 +416,15 @@ Removal is the owner's decision; this tool only computes the list.
 - **commscope/commscope-hca-emea-epd-2026.md** — file held
 - **commscope/commscope-propel-modules-epd-2026.md** — file held
 - **commscope/commscope-tenio-closure-epd-2026.md** — file held
+- **coresite/coresite-sustainability-report-2021.md** — file held
 - **coroama/coroama-ict-effects-methodology-part1-2020.md** — file held
 - **crowncastle/crown-castle-environmental-data-tables-2025.md** — file held
 - **crowncastle/crown-castle-sustainability-report-2025.md** — file held
 - **crowncastle/crown-castle-tcfd-index-2025.md** — file held
+- **cyrusone/cyrusone-sustainability-report-2026.md** — file held
 - **dell/dell-fy26-impact-by-the-numbers.md** — file held
 - **digitalrealty/digital-realty-impact-report-2025.md** — file held
+- **digitalbridge/digitalbridge-esg-report-2023.md** — file held
 - **docomo/docomo-sustainability-report-2025.md** — file held
 - **edotco/edotco-sustainability-report-2025.md** — file held
 - **edquist/edquist-mobile-broadband-co2-2024.md** — file held
@@ -425,6 +435,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **everpure/everpure-flashblade-family-pcf-2026.md** — file held
 - **fairphone/fairphone-gen6-lca-2026.md** — file held
 - **fibercop/fibercop-sustainability-statement-2025.md** — file held
+- **flexential/flexential-esg-report-fy2025.md** — file held
 - **fortinet/fortinet-fortigate-50g-40f-epd-2025.md** — file held
 - **framework/framework-laptop-2022-lca-2023.md** — file held
 - **freitag/freitag-ict-climate-critique-2021.md** — file held
@@ -474,6 +485,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **nokia/nokia-2025-sustainability-statement.md** — file held
 - **nokia/nokia-epd-no-public-declaration.md** — no file
 - **nothing/nothing-phone-3-sustainability-report-2025.md** — file held
+- **nttdata/ntt-global-data-centers-sustainability-report-2026.md** — file held
 - **nvidia/nvidia-hgx-b200-pcf-2025.md** — file held
 - **oracle/oracle-environmental-social-impact-datasheet-fy26.md** — file held
 - **orange/orange-cdp-climate-response-2026.md** — no file
@@ -482,6 +494,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **phoenix/phoenix-tower-sustainability-report-2025.md** — file held
 - **proximus/proximus-integrated-annual-report-2025.md** — file held
 - **proximus/proximus-societal-impact-report-2025.md** — file held
+- **qts/qts-sustainability-report-2025.md** — file held
 - **qualcomm/qualcomm-corporate-responsibility-report-2025.md** — file held
 - **radonjic/radonjic-tompa-telecom-scope3-2018.md** — no file
 - **rittal/rittal-vx25-basic-enclosure-pcf-2025.md** — file held
@@ -509,6 +522,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **tim/tim-brasil-cdp-climate-response-2026.md** — file held
 - **tmobile/tmobile-cdp-2025.md** — file held
 - **tsmc/tsmc-form-20-f-2025.md** — file held
+- **vantage/vantage-data-centers-sustainability-report-2024-2025.md** — file held
 - **vantage/vantage-towers-sustainability-report-fy25.md** — file held
 - **verizon/verizon-tcfd-2025.md** — file held
 - **vertiv/vertiv-responsible-business-report-2025.md** — file held
