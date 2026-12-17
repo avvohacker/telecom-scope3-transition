@@ -56,7 +56,7 @@ Definitions are written for telecom practitioners. Where a standard defines a te
 
 **Global warming potential (GWP).** A factor that expresses the warming effect of a greenhouse gas relative to carbon dioxide over a chosen horizon, usually 100 years.
 
-**Greenhouse gas (GHG).** A gas that traps heat in the atmosphere. The Kyoto Protocol basket covered by the GHG Protocol comprises carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), sulphur hexafluoride (SF6) and nitrogen trifluoride (NF3). `[GHGP-CORP, ch. 1]`
+**Greenhouse gas (GHG).** A gas that traps heat in the atmosphere. The Kyoto Protocol basket covered by the GHG Protocol comprises carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), sulphur hexafluoride (SF6) and nitrogen trifluoride (NF3). `[GHGP-CORP, Introduction, p. 3]`
 
 ## I-O
 

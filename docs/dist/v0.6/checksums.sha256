@@ -1,11 +1,10 @@
-533e9001a22a5b87f0b421615ce848ca1c7c67239994dbb9520a1eb657a51e87  docs/dist/v0.6/bibliography.json
-1c5982f39324716c0197c8ebf81088491cf78cabd356d83e451277ae08a9ce54  docs/dist/v0.6/corpus.jsonl
-41f6254625e1ad23a1a2e23e078100d0c0c13e1ea6cd692f42266fd603eba77e  docs/dist/v0.6/corpus.md
+1eb1424f5a30d651a0deb58bf1395e39b4bbe2e644ac044a1189aa5bc1429949  docs/dist/v0.6/bibliography.json
+54e552991d7b7df669167103ac26f2786c097f9a8c90ea5b30b65d85f4f4fa03  docs/dist/v0.6/corpus.jsonl
+5c302b51a69a2bbf2d2fb36d3961980290ab94e2a61900c3cbd6fde7a47ec88e  docs/dist/v0.6/corpus.md
 689fa8090891f3f6f8f4036cfcf4468e127cbb222a28db168e10ce836cd8575b  docs/dist/v0.6/corpus.schema.json
 7033be1cec68d4216ac75512f68ed4d7c6601146cefe1b3c8bde225aecd17700  docs/dist/v0.6/corrections.json
-874432cedb5bcc63387ae85b8abd561d69195446bbbbd34a621c919d3f34f919  docs/dist/v0.6/manifest.json
-ded3af3c000cfcaedfc2fe31b2311fe8a3dcc95b5779be353af2cf1eb7712865  docs/dist/v0.6/routing.json
+a06dc8c962a7bec94bb5ade8d40a799ccdea76987f8558d8349d00e5ca7d90d0  docs/dist/v0.6/manifest.json
+4bf1482b4153d41a48247d8a73e068d21a6b20dfe76a4abcbf8dbbf72199f355  docs/dist/v0.6/routing.json
 76f95179e693be1602186391c0932475c6f2056df740f0ef1e7f812789078743  docs/dist/v0.6/tables.csv
 9cfd000702d28c9897e83efd5ae75698714bae29579c7ca3c299028cb335f2f7  docs/dist/v0.6/tables.json
 6969d3c53788dcee55e10fb22597ee5d2a779551af4e896b09771a887a276dca  docs/dist/v0.6/tables.schema.json
-3bdfc41d7a17b0889918d68c25e433d7701993f079b98f0aee64e71dba95f933  docs/dist/v0.6/tables.sha256
