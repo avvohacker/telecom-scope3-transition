@@ -191,7 +191,7 @@ TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalon
 
 | Year | Scope 3 (tCO2e) | Scope 1+2 market (tCO2e) | Scope 2 location (tCO2e) | Total market (tCO2e) | Scope 3 share | Locator |
 |---|---:|---:|---:|---:|---:|---|
-| 2023 | 1,928,756 | 336,687 | 408,431 | 2,265,443 | 85.1% | [TIM-SR-2023, p. 141] |
+| 2023 | 1,928,756 | 336,687 | 408,431 | 2,265,443 | 85.1% | [TIM-SR-2023, pp. 14, 140] |
 | 2024 | 2,170,925 | 152,944 | 350,081 | 2,323,869 | 93.4% | [TIM-AR-2025, p. 188] |
 | 2025 | 2,202,376 | 31,853 | 302,249 | 2,234,229 | 98.6% | [TIM-AR-2025, p. 188] |
 
