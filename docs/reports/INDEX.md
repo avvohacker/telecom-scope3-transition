@@ -257,6 +257,8 @@ row count and verdict counts from the file itself.
 
 | [corpus-link-citation-check.md](corpus-link-citation-check.md) | 2026-12-17 | Do every URL and bibliography key cited in the corpus resolve? | 92 URLs: 79 HTTP 200, 11 HTTP 403 (bot-blocked), 1 HTTP 404 (GSMA mobile-net-zero-2025), 1 network timeout (UNCTAD); 89 bibliography keys: 0 unresolved (lint_citations OK, check_bibliography_access OK) | corpus/**/*.md; tools/lint_citations.py; tools/check_bibliography_access.py |
 
+| [bibliography-duplicates.md](bibliography-duplicates.md) | 2026-12-17 | Are there duplicate bibliography keys, sources cited under different names, or inconsistent years for the same source? | 89 entries: 0 duplicate keys, 0 shared URLs, 0 same-source aliases beyond legitimate editions, 0 inconsistent years, 0 near-miss citation keys; no normalisation proposed | corpus/reference/bibliography.md; sources/ |
+
 Coverage note: the guard test `tests/test_reports_index.py` fails when
 a file under `docs/reports/` (other than this index) is missing from
 this index, so a new report cannot stay unlisted.
