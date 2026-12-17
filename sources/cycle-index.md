@@ -173,8 +173,8 @@ Three families dominate the queue: the EU legal acts and the delegated regulatio
 
 Reports added under `docs/reports/` (each with a line in `docs/reports/INDEX.md`):
 
-- `numeric-value-sample-check.md` — 40 sampled numeric values: 39 conformant, 0 non-conformant, 1 source not found (V-00153, GHGP-CS-P1-2025).
-- `corpus-link-citation-check.md` — 92 URLs (79 OK, 11 HTTP 403, 1 HTTP 404, 1 timeout) and 89 bibliography keys (0 unresolved).
+- `numeric-value-sample-check.md` — 40 sampled numeric values: 40 conformant, 0 non-conformant, 0 source not found (V-00153 verified against PDF p. 40 after recovering GHGP-CS-P1-2025).
+- `corpus-link-citation-check.md` — 92 URLs (79 OK, 12 HTTP 403, 0 HTTP 404, 1 timeout) and 89 bibliography keys (0 unresolved). The single dead URL (GSMA mobile-net-zero-2025) was replaced by its PDF URL.
 - `bibliography-duplicates.md` — 0 duplicate keys, 0 shared URLs, 0 same-source aliases, 0 inconsistent years.
 - `terminology-spelling.md` — 8 findings; main inconsistency is "Net Zero" (4 forms, 43 occurrences).
 - `table-prose-coherence.md` — 156 coinciding, 0 diverging, 229 not comparable.
@@ -191,4 +191,6 @@ Hygiene: trailing whitespace removed from 4 source/tool files (`investigate_mism
 - `tools/check_proposal_quotes.py` still reports 26 not-found + 30 no-text (exit 1), pre-existing, out of scope.
 - `tools/check_claim_check_consistency.py` reports 5 pre-existing mismatches (proposal-sheet.md rows 69, 94, 123, 168, 264), not caused by these changes.
 - Owner decisions listed in section 5 above remain open and are not resolved here.
-- No source, corpus value or published text was changed in this pass.
+- GHGP-CS-P1-2025 was recovered from the publisher and archived (`.verify/sources/ghgp-cs-p1-2025.pdf`, SHA-256 6e62af0dcddcd3fd9e6f6daee182dd691a0c6c012989eedd5dc0655481d5b834), completing the sample check (40/40 conformant).
+- The dead GSMA mobile-net-zero-2025 URL in the bibliography was replaced with the archived PDF URL (same document, hash verified).
+- No corpus value or published text was changed in this pass.
