@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 206 |
+| card state | complete | 211 |
 | card state | incomplete | 6 |
 | card state | metadata-only | 13 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 86 |
+| verdict     | never-verified | 91 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 99 |
-| **Total** | **225** |
+| evidence    | none | 104 |
+| **Total** | **230** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -196,7 +196,9 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | esrs-2026-1563 | complete | ok-external | hash+bytes | eu/esrs-2026-1563.md |
 | esrs-vc-2026-1560 | complete | ok-external | hash+bytes | esrs/esrs-vc-2026-1560.md |
 | eu-dc-2024 | complete | ok | archive only | eu/eu-dc-2024.md |
+| fibercop-sustainability-statement-2025 | complete | never-verified | none | fibercop/fibercop-sustainability-statement-2025.md |
 | freitag-ict-climate-critique-2021 | incomplete | ok | archive only | freitag/freitag-ict-climate-critique-2021.md |
+| frontier-sustainability-report-2023 | complete | never-verified | none | frontier/frontier-sustainability-report-2023.md |
 | furberg-ict-guidelines-2026 | complete | never-verified | none | furberg/furberg-ict-guidelines-2026.md |
 | ghgp-corp-2004 | complete | ok | archive only | ghgp/ghgp-corp-2004.md |
 | ghgp-cs-p1-2025 | complete | ok | archive only | ghgp/ghgp-cs-p1-2025.md |
@@ -222,6 +224,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | helios-towers-sustainable-business-addendum-2025 | complete | never-verified | none | helios/helios-towers-sustainable-business-addendum-2025.md |
 | hp-sustainability-progress-report-2025 | complete | never-verified | none | hp/hp-sustainability-progress-report-2025.md |
 | hpe-aruba-networking-pcf-2026 | complete | never-verified | none | hpe/hpe-aruba-networking-pcf-2026.md |
+| huawei-p40-pro-plus-environmental-information-2020 | complete | never-verified | none | huawei/huawei-p40-pro-plus-environmental-information-2020.md |
 | huawei-sustainability-addendum-2025 | complete | never-verified | none | huawei/huawei-sustainability-addendum-2025.md |
 | ibm-impact-data-summary-2024 | complete | never-verified | none | ibm/ibm-impact-data-summary-2024.md |
 | iea-2025 | metadata-only | unreachable | none | iea/iea-2025.md |
@@ -251,6 +254,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | kpn-climate-transition-plan-2025 | complete | never-verified | none | kpn/kpn-climate-transition-plan-2025.md |
 | kpn-integrated-annual-report-2025 | complete | never-verified | none | kpn/kpn-integrated-annual-report-2025.md |
 | lenovo-esg-report-2025-26 | complete | never-verified | none | lenovo/lenovo-esg-report-2025-26.md |
+| lenovo-thinkpad-e14-gen4-pcf-2022 | complete | never-verified | none | lenovo/lenovo-thinkpad-e14-gen4-pcf-2022.md |
 | lg-electronics-sustainability-report-2025-2026 | complete | never-verified | none | lg/lg-electronics-sustainability-report-2025-2026.md |
 | lovehagen-user-devices-embodied-2023 | metadata-only | unreachable | none | lovehagen/lovehagen-user-devices-embodied-2023.md |
 | lunden-european-telecom-operators-2022 | complete | ok | archive only | lunden/lunden-european-telecom-operators-2022.md |
@@ -283,6 +287,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | qualcomm-corporate-responsibility-report-2025 | complete | never-verified | none | qualcomm/qualcomm-corporate-responsibility-report-2025.md |
 | radonjic-tompa-telecom-scope3-2018 | metadata-only | unreachable | none | radonjic/radonjic-tompa-telecom-scope3-2018.md |
 | samsung-electronics-sustainability-report-2026 | complete | never-verified | none | samsung/samsung-electronics-sustainability-report-2026.md |
+| samsung-galaxy-s26-environmental-report-2026 | complete | never-verified | none | samsung/samsung-galaxy-s26-environmental-report-2026.md |
 | sba-sustainability-report-2025 | complete | ok | archive only | sba/sba-sustainability-report-2025.md |
 | sbti-cnz-v2-clar-2026 | incomplete | ok | archive only | sbti/sbti-cnz-v2-clar-2026.md |
 | sbti-cnzs-2026 | complete | ok | archive only | sbti/sbti-cnzs-2026.md |
@@ -341,7 +346,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (121, computed on 2026-12-17)
+## Cards the corpus never names (126, computed on 2026-12-17)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -395,7 +400,9 @@ Removal is the owner's decision; this tool only computes the list.
 - **equinix/equinix-climate-risk-2025.md** — file held
 - **ercan/ercan-smartphone-lca-2016.md** — file held
 - **ericsson/ericsson-no-public-product-pcf.md** — no file
+- **fibercop/fibercop-sustainability-statement-2025.md** — file held
 - **freitag/freitag-ict-climate-critique-2021.md** — file held
+- **frontier/frontier-sustainability-report-2023.md** — file held
 - **furberg/furberg-ict-guidelines-2026.md** — file held
 - **ghgp/ghgp-s3-twg-2026-10-08.md** — file held
 - **gsma/gsma-esg-metrics-2024.md** — file held
@@ -405,6 +412,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **helios/helios-towers-sustainable-business-addendum-2025.md** — file held
 - **hp/hp-sustainability-progress-report-2025.md** — file held
 - **hpe/hpe-aruba-networking-pcf-2026.md** — file held
+- **huawei/huawei-p40-pro-plus-environmental-information-2020.md** — file held
 - **huawei/huawei-sustainability-addendum-2025.md** — file held
 - **ibm/ibm-impact-data-summary-2024.md** — file held
 - **eu/ifrs-transition-guidance.md** — file held
@@ -415,6 +423,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **kpn/kpn-climate-transition-plan-2025.md** — file held
 - **kpn/kpn-integrated-annual-report-2025.md** — file held
 - **lenovo/lenovo-esg-report-2025-26.md** — file held
+- **lenovo/lenovo-thinkpad-e14-gen4-pcf-2022.md** — file held
 - **lg/lg-electronics-sustainability-report-2025-2026.md** — file held
 - **lovehagen/lovehagen-user-devices-embodied-2023.md** — no file
 - **lunden/lunden-european-telecom-operators-2022.md** — file held
@@ -443,6 +452,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **qualcomm/qualcomm-corporate-responsibility-report-2025.md** — file held
 - **radonjic/radonjic-tompa-telecom-scope3-2018.md** — no file
 - **samsung/samsung-electronics-sustainability-report-2026.md** — file held
+- **samsung/samsung-galaxy-s26-environmental-report-2026.md** — file held
 - **sba/sba-sustainability-report-2025.md** — file held
 - **sbti/sbti-cnzs-criteria-2026.md** — file held
 - **sbti/sbti-near-term-criteria-2026.md** — file held
