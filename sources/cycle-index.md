@@ -6,20 +6,20 @@ Access date of the URL link check in section 2: **2026-12-07**; the offline regi
 
 ## 1. What the cycle imported
 
-<!-- archive-counts:start -->**236 cards**, of which **223 carry a downloaded and hashed file** and **13 are metadata-only** (the publisher serves the document only through an account, a form or a paywall, and the card records the reason instead of a hash). The register has **7 domains** and one card per source.<!-- archive-counts:end -->
+<!-- archive-counts:start -->**241 cards**, of which **228 carry a downloaded and hashed file** and **13 are metadata-only** (the publisher serves the document only through an account, a form or a paywall, and the card records the reason instead of a hash). The register has **7 domains** and one card per source.<!-- archive-counts:end -->
 
 ### By domain
 
 | Domain | Cards |
 |---|---:|
 | net-zero | 132 |
-| products | 32 |
+| products | 37 |
 | standards | 21 |
 | estimates | 31 |
 | methodology | 16 |
 | energy-efficiency | 2 |
 | 5g | 2 |
-| **Total** | **236** |
+| **Total** | **241** |
 
 ### By year
 
@@ -39,27 +39,27 @@ The register's `year` field is the **publication year** of the document or its p
 | 2020 | 8 |
 | 2021 | 3 |
 | 2022 | 7 |
-| 2023 | 12 |
+| 2023 | 13 |
 | 2024 | 22 |
-| 2025 | 61 |
+| 2025 | 64 |
 | 2026 | 107 |
-| **Total** | **236** |
+| **Total** | **241** |
 
 ### By type
 
-Type is not a register field; it is read from each card and recorded here for the cards typed so far, so that the next session can recount it without re-reading files. The table classifies **79** of the 236 cards; the other 157 are not typed here.
+Type is not a register field; it is read from each card and recorded here for the cards typed so far, so that the next session can recount it without re-reading files. The table classifies **84** of the 241 cards; the other 157 are not typed here.
 
 | Type | Cards | Sources |
 |---|---:|---|
 | Transition plan | 7 | Cellnex, Telefónica, TIM, BT, Orange, Deutsche Telekom, Vodafone |
 | CDP climate response | 6 | Orange, Telefónica, TIM Brasil, BT, Deutsche Telekom, Vodafone |
-| Product carbon footprint or life-cycle declaration | 19 | Cisco (8 products), Huawei (1 product), Samsung (1 product), Lenovo (1 product), Apple (1 product), HP (1 product), Xiaomi (1 product), Fairphone (1 product), Google (1 product), Microsoft (1 product), Nokia (no public declaration), Ericsson (no public declaration) |
+| Product carbon footprint or life-cycle declaration | 24 | Cisco (8 products), Huawei (1 product), Samsung (1 product), Lenovo (1 product), Apple (1 product), HP (1 product), Xiaomi (1 product), Fairphone (1 product), Google (1 product), Microsoft (1 product), IBM (1 product), Fortinet (1 product), ASUS (1 product), Nothing (1 product), Framework (1 product), Nokia (no public declaration), Ericsson (no public declaration) |
 | Tower-company disclosure | 18 | American Tower (2), Cellnex (6), Crown Castle (3), EDOTCO (1), Helios Towers (2), IHS Towers (1), Phoenix Tower International (1), SBA Communications (1), Vantage Towers (1) |
 | Academic article | 8 | Belkhir and Elmeligi, Freitag et al., Lunden et al., Lovehagen et al., Malmodin and Lunden, Malmodin et al., Mytton and Aslan, Radonjic and Tompa |
 | Standard or methodology guidance | 14 | GHG Protocol (4), SBTi (5), ITU-T (4), GSMA ESG metrics |
 | Industry report | 3 | GSMA Mobile Net Zero 2024, 2025, 2026 |
 | Industry analysis | 4 | GSMA Intelligence: Going green 2nd and 4th editions, True north, 5G energy efficiencies |
-| **Total** | **79** |
+| **Total** | **84** |
 
 ## 2. Link check on every URL in the register
 
@@ -142,10 +142,11 @@ Three families dominate the queue: the EU legal acts and the delegated regulatio
 
 ### Done in this cycle
 
-- Import lots through 2026-12-17, 236 cards, the register, the site page that renders it and the README section that explains each group.
+- Import lots through 2026-12-17, 241 cards, the register, the site page that renders it and the README section that explains each group.
 - Technology-company lot: eighteen cards added for Cisco, Nokia, Intel, Qualcomm, Dell, HP, IBM, Oracle, Siemens, Schneider Electric, Vertiv, Digital Realty, Iron Mountain, Lenovo, Xiaomi, LG Electronics, ZTE and TSMC. Ericsson was skipped because its annual-report PDF and landing page returned HTTP 403 and its SEC Form 20-F carries no environmental data; TSMC was added from its SEC Form 20-F 2025 HTML filing because esg.tsmc.com and investor.tsmc.com returned HTTP 403, and the filing has no fixed page numbers (`pages: N/A`).
 - Company and product lot: two company cards added (FiberCop Sustainability Statement 2025; Frontier 2023 Sustainability Report read from a Wayback copy because the official newsroom redirects to Verizon) and three product carbon footprint cards (Huawei P40 Pro+, Samsung Galaxy S26, Lenovo ThinkPad E14 Gen 4). Ericsson was retried from two different official pages and both returned HTTP 403, so it was skipped; Sparkle publishes no standalone report and contributes to TIM Group reporting; Dell product carbon footprint PDFs returned HTTP 403 and were skipped.
 - Device-manufacturer product carbon footprint lot: six cards added for Apple iPhone 17 (55 kg CO2e, 256 GB), HP ProBook 4 G1i 16 inch (202 / 185 / 204 kg CO2e for North America / Europe / Asia Pacific), Xiaomi 15 Series (56.44 / 69.50 / 73.02 kg CO2e for Xiaomi 15 / 15 Pro / 15 Ultra), Fairphone (Gen. 6) (41.8 kg CO2e Footprint (RM); 29.3 kg CO2e Footprint (RM + RE)), Google Pixel 11 (79 kg CO2e) and Microsoft Surface Laptop for Business 15-inch 8th Edition (173 kg CO2eq). The HP host's TLS certificate chain did not validate against the local CA store; the PDF was retrieved with certificate verification disabled and hashed locally. No candidate URL returned HTTP 403 or 404, so no candidate was skipped.
+- Mixed network, data-centre and consumer product carbon footprint lot: five cards added for IBM z16 multi frame (CPC drawer 86,000 ± 47,000 kg CO2e; PCIe+ I/O drawer 18,000 ± 20,000; Support Element 3,000 ± 2,000; 24-port Ethernet Switch 3,000 ± 2,000), Fortinet FortiGate 40F and 50G Series (270 kg CO2 eq GWP-GHG for the representative 40F), ASUS Zenbook S16 UX5606S (250 ± 34 kg CO2e), Nothing Phone (3) (53.2 kg CO2e) and Framework Laptop 2022 (200 kg CO2e). Candidate failures recorded and skipped: the Dell Networking S5248F switch PDF URL returned HTTP 403; the Panasonic Toughbook 56 PDF URL returned HTTP 404; the Motorola edge 60 pro PDF URL returned HTTP 401; the Dynabook G83 URL returned an HTML page, not a PDF. No card was created for those four candidates.
 - The tower-company lot, with the two warnings that matter more than its numbers: the span from 0.5 to 102 MWh per site is set by the power source, and the rows cannot be compared or summed because the meter boundaries differ.
 - The Cellnex restatement is in the company data card with both values and both publication dates (297,577.28 tCO2e published in 2025, 803,745 tCO2e published in 2026).
 - Recipe 11 no longer rests on a made-up 12,000 kWh per site: the placeholder is kept and marked superseded, the published per-site values are next to it with their own citations, and the recipe says which of the two to use.
