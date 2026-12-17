@@ -448,7 +448,7 @@ GSMA. *Mobile Net Zero 2026: State of the Industry on Climate Action*, July 2026
 Published: 2025.
 
 GSMA. *Mobile Net Zero 2025: State of the Industry on Climate Action*, June 2025.
-<https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/climate-action/mobile-net-zero-2025>
+<https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2025/07/The_GSMA-Mobile-Net-Zero-2025-State-of-the-Industry-on-Climate-Action.pdf>
 
 ### GSMA-MNZ-2024
 
