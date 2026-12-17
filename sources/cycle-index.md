@@ -2,7 +2,7 @@
 
 This file closes the import cycle that ran over sessions 1 to 8 of December 2026 (2026-12-05 to 2026-12-07) and leaves the next session the state it needs without repeating any research. It is the readable companion to `sources/index.json`, which remains the machine-readable register; the numbers below are counted from that register, from the cards under `sources/` and from `dist/bibliography.json`, not from memory.
 
-Access date of every link check in this file: **2026-12-07**.
+Access date of the URL link check in section 2: **2026-12-07**; the offline register, link and anchor check in section 6 is dated **2026-12-17**.
 
 ## 1. What the cycle imported
 
@@ -12,14 +12,14 @@ Access date of every link check in this file: **2026-12-07**.
 
 | Domain | Cards |
 |---|---:|
-| net-zero | 68 |
-| products | 10 |
-| standards | 18 |
-| estimates | 20 |
-| methodology | 14 |
+| net-zero | 92 |
+| products | 23 |
+| standards | 21 |
+| estimates | 31 |
+| methodology | 16 |
 | energy-efficiency | 2 |
 | 5g | 2 |
-| **Total** | **136** |
+| **Total** | **187** |
 
 ### By year
 
@@ -28,37 +28,38 @@ The register's `year` field is the **publication year** of the document or its p
 | Publication year | Cards |
 |---|---:|
 | 2004 | 1 |
+| 2010 | 1 |
 | 2011 | 2 |
 | 2012 | 1 |
-| 2013 | 1 |
-| 2014 | 1 |
-| 2015 | 1 |
+| 2013 | 2 |
+| 2015 | 2 |
+| 2016 | 2 |
 | 2017 | 1 |
-| 2018 | 3 |
-| 2020 | 4 |
+| 2018 | 4 |
+| 2020 | 7 |
 | 2021 | 3 |
-| 2022 | 4 |
-| 2023 | 9 |
-| 2024 | 20 |
-| 2025 | 41 |
-| 2026 | 44 |
-| **Total** | **136** |
+| 2022 | 6 |
+| 2023 | 12 |
+| 2024 | 21 |
+| 2025 | 56 |
+| 2026 | 66 |
+| **Total** | **187** |
 
 ### By type
 
-Type is not a register field; it is read from each card and recorded here once, so that the next session can recount it without re-reading files. The table classifies **59** of the 136 cards; the other 77 are not typed here.
+Type is not a register field; it is read from each card and recorded here for the cards typed so far, so that the next session can recount it without re-reading files. The table classifies **70** of the 187 cards; the other 117 are not typed here.
 
 | Type | Cards | Sources |
 |---|---:|---|
 | Transition plan | 7 | Cellnex, Telefónica, TIM, BT, Orange, Deutsche Telekom, Vodafone |
 | CDP climate response | 6 | Orange, Telefónica, TIM Brasil, BT, Deutsche Telekom, Vodafone |
 | Product carbon footprint or life-cycle declaration | 10 | Cisco (8 products), Nokia (no public declaration), Ericsson (no public declaration) |
-| Tower-company disclosure | 7 | American Tower (2), Cellnex (2), IHS Towers, SBA, Vantage Towers |
+| Tower-company disclosure | 18 | American Tower (2), Cellnex (6), Crown Castle (3), EDOTCO (1), Helios Towers (2), IHS Towers (1), Phoenix Tower International (1), SBA Communications (1), Vantage Towers (1) |
 | Academic article | 8 | Belkhir and Elmeligi, Freitag et al., Lunden et al., Lovehagen et al., Malmodin and Lunden, Malmodin et al., Mytton and Aslan, Radonjic and Tompa |
 | Standard or methodology guidance | 14 | GHG Protocol (4), SBTi (5), ITU-T (4), GSMA ESG metrics |
 | Industry report | 3 | GSMA Mobile Net Zero 2024, 2025, 2026 |
 | Industry analysis | 4 | GSMA Intelligence: Going green 2nd and 4th editions, True north, 5G energy efficiencies |
-| **Total** | **59** |
+| **Total** | **70** |
 
 ## 2. Link check on every URL in the register
 
@@ -141,7 +142,7 @@ Three families dominate the queue: the EU legal acts and the delegated regulatio
 
 ### Done in this cycle
 
-- Eight import lots, 136 cards, the register, the site page that renders it and the README section that explains each group.
+- Import lots through 2026-12-17, 187 cards, the register, the site page that renders it and the README section that explains each group.
 - The tower-company lot, with the two warnings that matter more than its numbers: the span from 0.5 to 102 MWh per site is set by the power source, and the rows cannot be compared or summed because the meter boundaries differ.
 - The Cellnex restatement is in the company data card with both values and both publication dates (297,577.28 tCO2e published in 2025, 803,745 tCO2e published in 2026).
 - Recipe 11 no longer rests on a made-up 12,000 kWh per site: the placeholder is kept and marked superseded, the published per-site values are next to it with their own citations, and the recipe says which of the two to use.
@@ -174,7 +175,7 @@ Three families dominate the queue: the EU legal acts and the delegated regulatio
 Reports added under `docs/reports/` (each with a line in `docs/reports/INDEX.md`):
 
 - `numeric-value-sample-check.md` — 40 sampled numeric values: 40 conformant, 0 non-conformant, 0 source not found (V-00153 verified against PDF p. 40 after recovering GHGP-CS-P1-2025).
-- `corpus-link-citation-check.md` — 92 URLs (79 OK, 12 HTTP 403, 0 HTTP 404, 1 timeout) and 89 bibliography keys (0 unresolved). The single dead URL (GSMA mobile-net-zero-2025) was replaced by its PDF URL.
+- `corpus-link-citation-check.md` — online corpus pass: 92 URLs (79 OK, 12 HTTP 403, 0 HTTP 404, 1 timeout) and 89 bibliography keys (0 unresolved); the single dead URL (GSMA mobile-net-zero-2025) was replaced by its PDF URL. Offline archive pass: 187 cards (174 downloaded, 13 metadata-only) in every per-card register; 1,088 local and asset links, 78 anchors and 27 repo-rooted paths in cards checked with 0 broken; stale count entries in this file and the report-index row were repaired.
 - `bibliography-duplicates.md` — 0 duplicate keys, 0 shared URLs, 0 same-source aliases, 0 inconsistent years.
 - `terminology-spelling.md` — 8 findings; main inconsistency is "Net Zero" (4 forms, 43 occurrences).
 - `table-prose-coherence.md` — 156 coinciding, 0 diverging, 229 not comparable.
