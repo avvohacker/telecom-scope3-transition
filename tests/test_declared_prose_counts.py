@@ -65,11 +65,26 @@ EXPECTED = {
     "corrections": 33,
     "declared_cases": 12,
     "workflow_jobs": 6,
+    "company_count": 11,
+    "company_card_rows": 33,
 }
 
 
 def read(relative):
     return (ROOT / relative).read_text(encoding="utf-8")
+
+
+def company_count():
+    lines = read("corpus/reference/company-data-cards.md").splitlines()
+    return sum(1 for line in lines if "Locator" in line and "|" in line)
+
+
+def company_card_rows():
+    tables = json.loads(read("dist/tables.json"))["tables"]
+    for table in tables:
+        if table.get("table_id") == "COMP-1":
+            return len(table.get("rows", []))
+    return 0
 
 
 def workflow_jobs():
@@ -157,6 +172,8 @@ def declared_counts():
         "corrections": (len(correction_log["corrections"]), "dist/corrections.json"),
         "declared_cases": (len(arithmetic["cases"]), "docs/numbers/declared-arith.json"),
         "workflow_jobs": (workflow_jobs(), ".github/workflows/pages.yml"),
+        "company_count": (company_count(), "corpus/reference/company-data-cards.md"),
+        "company_card_rows": (company_card_rows(), "dist/tables.json"),
     }
 
 
@@ -188,6 +205,8 @@ def prose_problems(fragments, reader=read):
 README_FRAGMENTS = [
     ("README.md", "source cards", "138 source cards with card state, verdict and file"),
     ("README.md", "table count", "The table exporter covers the 11 quantitative tables"),
+    ("README.md", "company data cards", "the eleven company data cards"),
+    ("README.md", "company card rows", "one 33-row table"),
     ("README.md", "table sections", "sections 3.1-3.8 and 4.1-4.3"),
     ("README.md", "export rows", "The export contains 149 rows across 12 tables."),
     ("README.md", "emission factor rows", "covers S3-TEL-04: 11 rows, 11 matches, 0 differ, 0 not verifiable."),
