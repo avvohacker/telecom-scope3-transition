@@ -253,7 +253,7 @@ row count and verdict counts from the file itself.
 | [renewables.md](ledger-values/renewables.md) | 2026-12-10 | Do the renewables values stand near their anchors? | 1 row: 1 `ok` | `docs/numbers/renewables.json` |
 | [verification.md](ledger-values/verification.md) | 2026-12-10 | Do the verification-register values stand near their anchors? | Per-file verdict counts in the file’s summary block | `docs/numbers/verification.json` |
 
-| [numeric-value-sample-check.md](numeric-value-sample-check.md) | 2026-12-17 | Do 40 sampled values from reports/numbers-inventory.json match their cited sources? | 40 sampled: 39 conformant, 0 non-conformant, 1 source not found (V-00153, GHGP-CS-P1-2025, no local copy); no corpus value changed | reports/numbers-inventory.json; .verify/text/; .verify/text/ocr/; sources/ghgp/ghgp-cs-p1-2025.md |
+| [numeric-value-sample-check.md](numeric-value-sample-check.md) | 2026-12-17 | Do 40 sampled values from reports/numbers-inventory.json match their cited sources? | 40 sampled: 40 conformant, 0 non-conformant, 0 source not found (V-00153 now verified against PDF p. 40); no corpus value changed | reports/numbers-inventory.json; .verify/text/; .verify/text/ocr/; .verify/sources/ghgp-cs-p1-2025.pdf |
 
 | [corpus-link-citation-check.md](corpus-link-citation-check.md) | 2026-12-17 | Do every URL and bibliography key cited in the corpus resolve? | 92 URLs: 79 HTTP 200, 11 HTTP 403 (bot-blocked), 1 HTTP 404 (GSMA mobile-net-zero-2025), 1 network timeout (UNCTAD); 89 bibliography keys: 0 unresolved (lint_citations OK, check_bibliography_access OK) | corpus/**/*.md; tools/lint_citations.py; tools/check_bibliography_access.py |
 

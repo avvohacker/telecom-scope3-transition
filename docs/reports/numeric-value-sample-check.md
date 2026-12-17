@@ -14,7 +14,7 @@ was noted, and the cited source was opened in the local archive
 (`.verify/text/`, `.verify/text/ocr/`, or a source card under
 `sources/`). Web lookups were used only where no local copy existed
 (one case: `GHGP-CS-P1-2025`, whose card claims a download but whose
-file is absent from the archive). Outcomes:
+file was absent from the archive; it was retrieved on 2026-12-17). Outcomes:
 
 - **conformant** — the value as printed in the corpus matches the cited
   source at the cited page/section (or is an identifier such as a
@@ -29,7 +29,7 @@ file is absent from the archive). Outcomes:
 | # | Value id | File:line | Value | Cited source | Outcome | Where seen |
 |---|---|---|---|---|---|---|
 | 1 | V-00058 | corpus/00-telecom-value-chain.md:66 | 1 | GSMA-MNZ-2026, pp. 14, 33 | conformant | category 1 identifier in the text; GSMA p. 33 |
-| 2 | V-00153 | corpus/01-scopes-boundaries-consolidation.md:95 | 99 | GHGP-CS-P1-2025, §5.1-5.2 | source not found | no local copy of GHGP-CS-P1-2025 (card claims download, file absent) |
+| 2 | V-00153 | corpus/01-scopes-boundaries-consolidation.md:95 | 99 | GHGP-CS-P1-2025, §5.1-5.2 | conformant | ghgp-cs-p1-2025.txt: PDF p. 40, §5.2: "at least 99% of scope 1 emissions, 99% of scope 2 emissions" |
 | 3 | V-00243 | corpus/02-scope3-categories.md:60 | 3 | ITU-SUP57, §6, p. 8; GSMA p. 33 | conformant | category 3 identifier; ITU p. 8 |
 | 4 | V-00312 | corpus/03-data-quality-uncertainty.md:63 | 2026 | (none) | conformant | section heading |
 | 5 | V-00345 | corpus/04-emission-factors.md:56 | 3 | DESNZ-2026, WTT worksheets | conformant | category 3 identifier |
@@ -72,12 +72,13 @@ file is absent from the archive). Outcomes:
 ## Summary
 
 - Sample size: 40
-- Conformant: 39
+- Conformant: 40
 - Non-conformant: 0
-- Source not found: 1 (V-00153, GHGP-CS-P1-2025, no local copy in the archive)
+- Source not found: 0
 
-The single "source not found" case is a citation whose declared source
-(`GHGP-CS-P1-2025`) has no local file in `.verify/` even though its
-source card records `status: downloaded`; the value itself (99% of Scope 1
-and Scope 2 emissions) is printed in the corpus at the cited locator and
-could not be re-checked against the PDF. No corpus value was changed.
+V-00153 was re-checked on 2026-12-17 after the PDF was retrieved from
+the publisher (SHA-256 6e62af0dcddcd3fd9e6f6daee182dd691a0c6c012989eedd5dc0655481d5b834,
+55 pages, 569,089 bytes) and archived as `.verify/sources/ghgp-cs-p1-2025.pdf`
+with text at `.verify/text/ghgp-cs-p1-2025.txt`. The value (99% of Scope 1
+and Scope 2 emissions) matches the cited section (PDF p. 40). No corpus
+value was changed.
