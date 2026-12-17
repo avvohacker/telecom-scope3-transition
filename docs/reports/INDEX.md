@@ -263,6 +263,8 @@ row count and verdict counts from the file itself.
 
 | [company-data-card-source-coverage.md](company-data-card-source-coverage.md) | 2026-12-17 | For each company data card, how many cells rest on a source and how many are n.d. or empty, with gaps by company and data type? | 11 companies, 165 main-table data cells (157 with values, 6 n.d., 2 n.v., 0 empty; all 33 rows carry a Locator); 13 gaps in the GSMA comparison table (8 n.d., 4 n.v., 1 n.c.); category completeness matrix R from 0 (Equinix) to 13 (TIM); no cell filled or estimated | corpus/reference/company-data-cards.md |
 
+| [source-freshness.md](source-freshness.md) | 2026-12-17 | Which bibliography sources are older than 18 months, and which have an ambiguous or undeclared fiscal year? | 89 bibliography entries: 29 unambiguously older than 18 months (published 2024 or earlier), 28 published in 2025 with no month (age indeterminate), 29 company reports with undeclared fiscal/calendar year basis; no source changed | corpus/reference/bibliography.md |
+
 Coverage note: the guard test `tests/test_reports_index.py` fails when
 a file under `docs/reports/` (other than this index) is missing from
 this index, so a new report cannot stay unlisted.
