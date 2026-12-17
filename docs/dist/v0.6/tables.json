@@ -7,15 +7,15 @@
   },
   "company_data_cards": {
     "path": "corpus/reference/company-data-cards.md",
-    "sha256": "7e6393d4685c81800fb88b84292714ddc40f7b36167b971a96f62b6477ac41c0"
+    "sha256": "0d9f52a1ad8446ff815a9729043f7dd52d7f59d689fee8058941e4240a5842e2"
   },
   "bibliography": {
     "path": "corpus/reference/bibliography.md",
-    "sha256": "8ee4edd88d010c5bce309cda7b14c300c05b870ed5433a4112aa0f85daebd392"
+    "sha256": "3b2689583ab10244024706539d71ef52a4fdd849350ce59f8a3b9c6dffb48126"
   },
   "csv": {
     "path": "dist/tables.csv",
-    "sha256": "76f95179e693be1602186391c0932475c6f2056df740f0ef1e7f812789078743",
+    "sha256": "7c326e3a9baa39a2e2119883f461e99df886955b8d856bd83ca9943c96facaaa",
     "row_count": 153
   },
   "table_count": 12,
@@ -856,7 +856,7 @@
           "status": "V",
           "source_year": "2025",
           "source_title": "GSMA. *Mobile Net Zero 2025: State of the Industry on Climate Action*, June 2025.",
-          "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/climate-action/mobile-net-zero-2025",
+          "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2025/07/The_GSMA-Mobile-Net-Zero-2025-State-of-the-Industry-on-Climate-Action.pdf",
           "locator": "Executive summary",
           "note": "",
           "cells": {
@@ -891,7 +891,7 @@
           "status": "V",
           "source_year": "2025",
           "source_title": "GSMA. *Mobile Net Zero 2025: State of the Industry on Climate Action*, June 2025.",
-          "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/climate-action/mobile-net-zero-2025",
+          "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2025/07/The_GSMA-Mobile-Net-Zero-2025-State-of-the-Industry-on-Climate-Action.pdf",
           "locator": "Executive summary",
           "note": "",
           "cells": {
@@ -926,7 +926,7 @@
           "status": "V",
           "source_year": "2025",
           "source_title": "GSMA. *Mobile Net Zero 2025: State of the Industry on Climate Action*, June 2025.",
-          "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/climate-action/mobile-net-zero-2025",
+          "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2025/07/The_GSMA-Mobile-Net-Zero-2025-State-of-the-Industry-on-Climate-Action.pdf",
           "locator": "Executive summary",
           "note": "",
           "cells": {
@@ -961,7 +961,7 @@
           "status": "V",
           "source_year": "2025",
           "source_title": "GSMA. *Mobile Net Zero 2025: State of the Industry on Climate Action*, June 2025.",
-          "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/climate-action/mobile-net-zero-2025",
+          "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2025/07/The_GSMA-Mobile-Net-Zero-2025-State-of-the-Industry-on-Climate-Action.pdf",
           "locator": "Executive summary",
           "note": "",
           "cells": {
@@ -996,7 +996,7 @@
           "status": "V",
           "source_year": "2025",
           "source_title": "GSMA. *Mobile Net Zero 2025: State of the Industry on Climate Action*, June 2025.",
-          "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/climate-action/mobile-net-zero-2025",
+          "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2025/07/The_GSMA-Mobile-Net-Zero-2025-State-of-the-Industry-on-Climate-Action.pdf",
           "locator": "Executive summary",
           "note": "",
           "cells": {
@@ -3820,7 +3820,7 @@
           "status": "M",
           "source_year": "2025",
           "source_title": "GSMA. *Mobile Net Zero 2025: State of the Industry on Climate Action*, June 2025.",
-          "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/climate-action/mobile-net-zero-2025",
+          "source_url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2025/07/The_GSMA-Mobile-Net-Zero-2025-State-of-the-Industry-on-Climate-Action.pdf",
           "locator": "GSMA-MNZ-2025, Executive summary",
           "note": "GSMA 2025 estimate from CDP disclosures. The 16 MtCO2e is a counterfactual: it is what emissions would have been without the purchases, not an observed reduction.",
           "cells": {

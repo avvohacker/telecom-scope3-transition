@@ -2,10 +2,10 @@
  "schema": 2,
  "counts": {
   "pages": 36,
-  "numbers": 1780,
-  "excluded": 4559,
+  "numbers": 1779,
+  "excluded": 4562,
   "register": 766,
-  "text": 847,
+  "text": 846,
   "declared_structural": 0,
   "shapes": 167,
   "orphans": 0
@@ -7997,14 +7997,6 @@
    "unit": "",
    "sentence": "5]",
    "block": "Financed emissions. Emissions associated with loans and investments, reported in Scope 3 Category 15. [PCAF, Part A, ch. 5]",
-   "reason": "a page, section or table locator in the block"
-  },
-  {
-   "page": "glossary.html",
-   "number": "1",
-   "unit": "",
-   "sentence": "1]",
-   "block": "Greenhouse gas (GHG). A gas that traps heat in the atmosphere. The Kyoto Protocol basket covered by the GHG Protocol comprises carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), sulphur hexafluoride (SF6) and nitrogen trifluoride (NF3). [GHGP-CORP, ch. 1]",
    "reason": "a page, section or table locator in the block"
   },
   {
