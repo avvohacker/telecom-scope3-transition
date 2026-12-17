@@ -6,20 +6,20 @@ Access date of the URL link check in section 2: **2026-12-07**; the offline regi
 
 ## 1. What the cycle imported
 
-<!-- archive-counts:start -->**200 cards**, of which **187 carry a downloaded and hashed file** and **13 are metadata-only** (the publisher serves the document only through an account, a form or a paywall, and the card records the reason instead of a hash). The register has **7 domains** and one card per source.<!-- archive-counts:end -->
+<!-- archive-counts:start -->**207 cards**, of which **194 carry a downloaded and hashed file** and **13 are metadata-only** (the publisher serves the document only through an account, a form or a paywall, and the card records the reason instead of a hash). The register has **7 domains** and one card per source.<!-- archive-counts:end -->
 
 ### By domain
 
 | Domain | Cards |
 |---|---:|
-| net-zero | 105 |
+| net-zero | 112 |
 | products | 23 |
 | standards | 21 |
 | estimates | 31 |
 | methodology | 16 |
 | energy-efficiency | 2 |
 | 5g | 2 |
-| **Total** | **200** |
+| **Total** | **207** |
 
 ### By year
 
@@ -42,12 +42,12 @@ The register's `year` field is the **publication year** of the document or its p
 | 2023 | 12 |
 | 2024 | 21 |
 | 2025 | 58 |
-| 2026 | 77 |
-| **Total** | **200** |
+| 2026 | 84 |
+| **Total** | **207** |
 
 ### By type
 
-Type is not a register field; it is read from each card and recorded here for the cards typed so far, so that the next session can recount it without re-reading files. The table classifies **70** of the 187 cards; the other 117 are not typed here.
+Type is not a register field; it is read from each card and recorded here for the cards typed so far, so that the next session can recount it without re-reading files. The table classifies **70** of the 207 cards; the other 137 are not typed here.
 
 | Type | Cards | Sources |
 |---|---:|---|

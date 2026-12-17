@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 182 |
+| card state | complete | 189 |
 | card state | incomplete | 5 |
 | card state | metadata-only | 13 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 61 |
+| verdict     | never-verified | 68 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 74 |
-| **Total** | **200** |
+| evidence    | none | 81 |
+| **Total** | **207** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -113,8 +113,11 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 |--------|------|---------|----------|------|
 | adem-arcep | complete | ok | archive only | adem/adem-arcep.md |
 | airtel-brsr-fy2025-26 | complete | never-verified | none | airtel/airtel-brsr-fy2025-26.md |
+| alphabet-environmental-report-2026 | complete | never-verified | none | alphabet/alphabet-environmental-report-2026.md |
+| amazon-sustainability-report-2025 | complete | never-verified | none | amazon/amazon-sustainability-report-2025.md |
 | american-tower-energy-ghg-data-supplement-2025 | complete | ok | value | americantower/american-tower-energy-ghg-data-supplement-2025.md |
 | american-tower-sustainability-report-2025 | complete | ok | archive only | americantower/american-tower-sustainability-report-2025.md |
+| apple-environmental-progress-report-2026 | complete | never-verified | none | apple/apple-environmental-progress-report-2026.md |
 | att-2025 | complete | ok | archive only | att/att-2025.md |
 | att-crkpi-2025 | incomplete | mismatch | none | att/att-crkpi-2025.md |
 | att-ghg-2025 | complete | ok | value | att/att-ghg-2025.md |
@@ -215,6 +218,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | helios-towers-annual-report-2025 | complete | never-verified | none | helios/helios-towers-annual-report-2025.md |
 | helios-towers-sustainable-business-addendum-2025 | complete | never-verified | none | helios/helios-towers-sustainable-business-addendum-2025.md |
 | hpe-aruba-networking-pcf-2026 | complete | never-verified | none | hpe/hpe-aruba-networking-pcf-2026.md |
+| huawei-sustainability-addendum-2025 | complete | never-verified | none | huawei/huawei-sustainability-addendum-2025.md |
 | iea-2025 | metadata-only | unreachable | none | iea/iea-2025.md |
 | iea-energy-ai | complete | ok | value | iea/iea-energy-ai.md |
 | iea-key-ai-2026 | complete | ok-external | hash+bytes | iea/iea-key-ai-2026.md |
@@ -249,6 +253,8 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | malmodin-just-measure-it-2023 | complete | never-verified | none | malmodin/malmodin-just-measure-it-2023.md |
 | malmodin-lunden-ict-em-2018 | complete | ok | archive only | malmodin/malmodin-lunden-ict-em-2018.md |
 | malmodin-sweden-ict-em-2016 | complete | never-verified | none | malmodin/malmodin-sweden-ict-em-2016.md |
+| meta-sustainability-report-2026 | complete | never-verified | none | meta/meta-sustainability-report-2026.md |
+| microsoft-environmental-sustainability-report-2026 | complete | never-verified | none | microsoft/microsoft-environmental-sustainability-report-2026.md |
 | mtn-fy25-climate-report | complete | never-verified | none | mtn/mtn-fy25-climate-report.md |
 | mtn-fy25-sustainability-report | complete | never-verified | none | mtn/mtn-fy25-sustainability-report.md |
 | mytton-network-energy-power-model-2024 | complete | unreachable | none | mytton/mytton-network-energy-power-model-2024.md |
@@ -264,6 +270,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | proximus-integrated-annual-report-2025 | complete | never-verified | none | proximus/proximus-integrated-annual-report-2025.md |
 | proximus-societal-impact-report-2025 | complete | never-verified | none | proximus/proximus-societal-impact-report-2025.md |
 | radonjic-tompa-telecom-scope3-2018 | metadata-only | unreachable | none | radonjic/radonjic-tompa-telecom-scope3-2018.md |
+| samsung-electronics-sustainability-report-2026 | complete | never-verified | none | samsung/samsung-electronics-sustainability-report-2026.md |
 | sba-sustainability-report-2025 | complete | ok | archive only | sba/sba-sustainability-report-2025.md |
 | sbti-cnz-v2-clar-2026 | incomplete | ok | archive only | sbti/sbti-cnz-v2-clar-2026.md |
 | sbti-cnzs-2026 | complete | ok | archive only | sbti/sbti-cnzs-2026.md |
@@ -316,13 +323,16 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (96, computed on 2026-12-17)
+## Cards the corpus never names (103, computed on 2026-12-17)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
 Removal is the owner's decision; this tool only computes the list.
 
 - **airtel/airtel-brsr-fy2025-26.md** — file held
+- **alphabet/alphabet-environmental-report-2026.md** — file held
+- **amazon/amazon-sustainability-report-2025.md** — file held
+- **apple/apple-environmental-progress-report-2026.md** — file held
 - **att/att-tcfd-2026.md** — file held
 - **belkhir/belkhir-elmeligi-ict-footprint-2018.md** — no file
 - **bergmark/bergmark-ict-effects-methodology-part2-2020.md** — file held
@@ -373,6 +383,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **helios/helios-towers-annual-report-2025.md** — file held
 - **helios/helios-towers-sustainable-business-addendum-2025.md** — file held
 - **hpe/hpe-aruba-networking-pcf-2026.md** — file held
+- **huawei/huawei-sustainability-addendum-2025.md** — file held
 - **eu/ifrs-transition-guidance.md** — file held
 - **itu/itu-l1450-2025.md** — file held
 - **kddi/kddi-tcfd-2026.md** — file held
@@ -388,6 +399,8 @@ Removal is the owner's decision; this tool only computes the list.
 - **malmodin/malmodin-just-measure-it-2023.md** — file held
 - **malmodin/malmodin-lunden-ict-em-2018.md** — file held
 - **malmodin/malmodin-sweden-ict-em-2016.md** — file held
+- **meta/meta-sustainability-report-2026.md** — file held
+- **microsoft/microsoft-environmental-sustainability-report-2026.md** — file held
 - **mtn/mtn-fy25-climate-report.md** — file held
 - **mtn/mtn-fy25-sustainability-report.md** — file held
 - **mytton/mytton-network-energy-power-model-2024.md** — file held
@@ -399,6 +412,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **proximus/proximus-integrated-annual-report-2025.md** — file held
 - **proximus/proximus-societal-impact-report-2025.md** — file held
 - **radonjic/radonjic-tompa-telecom-scope3-2018.md** — no file
+- **samsung/samsung-electronics-sustainability-report-2026.md** — file held
 - **sba/sba-sustainability-report-2025.md** — file held
 - **sbti/sbti-cnzs-criteria-2026.md** — file held
 - **sbti/sbti-near-term-criteria-2026.md** — file held
