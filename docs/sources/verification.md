@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 211 |
+| card state | complete | 217 |
 | card state | incomplete | 6 |
 | card state | metadata-only | 13 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 91 |
+| verdict     | never-verified | 97 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 104 |
-| **Total** | **230** |
+| evidence    | none | 110 |
+| **Total** | **236** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -118,6 +118,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | american-tower-energy-ghg-data-supplement-2025 | complete | ok | value | americantower/american-tower-energy-ghg-data-supplement-2025.md |
 | american-tower-sustainability-report-2025 | complete | ok | archive only | americantower/american-tower-sustainability-report-2025.md |
 | apple-environmental-progress-report-2026 | complete | never-verified | none | apple/apple-environmental-progress-report-2026.md |
+| apple-iphone-17-per-2025 | complete | never-verified | none | apple/apple-iphone-17-per-2025.md |
 | att-2025 | complete | ok | archive only | att/att-2025.md |
 | att-crkpi-2025 | incomplete | mismatch | none | att/att-crkpi-2025.md |
 | att-ghg-2025 | complete | ok | value | att/att-ghg-2025.md |
@@ -196,6 +197,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | esrs-2026-1563 | complete | ok-external | hash+bytes | eu/esrs-2026-1563.md |
 | esrs-vc-2026-1560 | complete | ok-external | hash+bytes | esrs/esrs-vc-2026-1560.md |
 | eu-dc-2024 | complete | ok | archive only | eu/eu-dc-2024.md |
+| fairphone-gen6-lca-2026 | complete | never-verified | none | fairphone/fairphone-gen6-lca-2026.md |
 | fibercop-sustainability-statement-2025 | complete | never-verified | none | fibercop/fibercop-sustainability-statement-2025.md |
 | freitag-ict-climate-critique-2021 | incomplete | ok | archive only | freitag/freitag-ict-climate-critique-2021.md |
 | frontier-sustainability-report-2023 | complete | never-verified | none | frontier/frontier-sustainability-report-2023.md |
@@ -211,6 +213,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | ghgp-scope2-guidance-2015 | complete | ok | archive only | ghgp/ghgp-scope2-guidance-2015.md |
 | ghgp-scope3-calculation-guidance-2013 | complete | ok | archive only | ghgp/ghgp-scope3-calculation-guidance-2013.md |
 | ghgp-scope3-standard-2011 | complete | ok | archive only | ghgp/ghgp-scope3-standard-2011.md |
+| google-pixel-11-per-2026 | complete | never-verified | none | google/google-pixel-11-per-2026.md |
 | gsma-circ | complete | ok | archive only | gsma/gsma-circ.md |
 | gsma-esg-metrics-2024 | complete | ok | archive only | gsma/gsma-esg-metrics-2024.md |
 | gsma-mnz-2024 | complete | ok | archive only | gsma/gsma-mnz-2024.md |
@@ -222,6 +225,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | gsmai-true-north-2024 | complete | ok | archive only | gsma/gsmai-true-north-2024.md |
 | helios-towers-annual-report-2025 | complete | never-verified | none | helios/helios-towers-annual-report-2025.md |
 | helios-towers-sustainable-business-addendum-2025 | complete | never-verified | none | helios/helios-towers-sustainable-business-addendum-2025.md |
+| hp-probook-4-g1i-16-pcf-2026 | complete | never-verified | none | hp/hp-probook-4-g1i-16-pcf-2026.md |
 | hp-sustainability-progress-report-2025 | complete | never-verified | none | hp/hp-sustainability-progress-report-2025.md |
 | hpe-aruba-networking-pcf-2026 | complete | never-verified | none | hpe/hpe-aruba-networking-pcf-2026.md |
 | huawei-p40-pro-plus-environmental-information-2020 | complete | never-verified | none | huawei/huawei-p40-pro-plus-environmental-information-2020.md |
@@ -268,6 +272,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | malmodin-sweden-ict-em-2016 | complete | never-verified | none | malmodin/malmodin-sweden-ict-em-2016.md |
 | meta-sustainability-report-2026 | complete | never-verified | none | meta/meta-sustainability-report-2026.md |
 | microsoft-environmental-sustainability-report-2026 | complete | never-verified | none | microsoft/microsoft-environmental-sustainability-report-2026.md |
+| microsoft-surface-laptop-business-15-8th-ecoprofile-2026 | complete | never-verified | none | microsoft/microsoft-surface-laptop-business-15-8th-ecoprofile-2026.md |
 | mtn-fy25-climate-report | complete | never-verified | none | mtn/mtn-fy25-climate-report.md |
 | mtn-fy25-sustainability-report | complete | never-verified | none | mtn/mtn-fy25-sustainability-report.md |
 | mytton-network-energy-power-model-2024 | complete | unreachable | none | mytton/mytton-network-energy-power-model-2024.md |
@@ -339,6 +344,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | vodafone-climate-transition-plan-2025-2027 | complete | ok | archive only | vodafone/vodafone-climate-transition-plan-2025-2027.md |
 | vodafone-esg-2025 | complete | ok | archive only | vodafone/vodafone-esg-2025.md |
 | world-bank-greentel | complete | ok | archive only | worldbank/world-bank-greentel.md |
+| xiaomi-15-series-per-2025 | complete | never-verified | none | xiaomi/xiaomi-15-series-per-2025.md |
 | xiaomi-annual-report-2025 | complete | never-verified | none | xiaomi/xiaomi-annual-report-2025.md |
 | zte-sustainability-report-2025 | complete | never-verified | none | zte/zte-sustainability-report-2025.md |
 
@@ -346,7 +352,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (126, computed on 2026-12-17)
+## Cards the corpus never names (132, computed on 2026-12-17)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -356,6 +362,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **alphabet/alphabet-environmental-report-2026.md** — file held
 - **amazon/amazon-sustainability-report-2025.md** — file held
 - **apple/apple-environmental-progress-report-2026.md** — file held
+- **apple/apple-iphone-17-per-2025.md** — file held
 - **att/att-tcfd-2026.md** — file held
 - **belkhir/belkhir-elmeligi-ict-footprint-2018.md** — no file
 - **bergmark/bergmark-ict-effects-methodology-part2-2020.md** — file held
@@ -400,16 +407,19 @@ Removal is the owner's decision; this tool only computes the list.
 - **equinix/equinix-climate-risk-2025.md** — file held
 - **ercan/ercan-smartphone-lca-2016.md** — file held
 - **ericsson/ericsson-no-public-product-pcf.md** — no file
+- **fairphone/fairphone-gen6-lca-2026.md** — file held
 - **fibercop/fibercop-sustainability-statement-2025.md** — file held
 - **freitag/freitag-ict-climate-critique-2021.md** — file held
 - **frontier/frontier-sustainability-report-2023.md** — file held
 - **furberg/furberg-ict-guidelines-2026.md** — file held
 - **ghgp/ghgp-s3-twg-2026-10-08.md** — file held
+- **google/google-pixel-11-per-2026.md** — file held
 - **gsma/gsma-esg-metrics-2024.md** — file held
 - **gsma/gsmai-5g-energy-2020.md** — no file
 - **gsma/gsmai-true-north-2024.md** — file held
 - **helios/helios-towers-annual-report-2025.md** — file held
 - **helios/helios-towers-sustainable-business-addendum-2025.md** — file held
+- **hp/hp-probook-4-g1i-16-pcf-2026.md** — file held
 - **hp/hp-sustainability-progress-report-2025.md** — file held
 - **hpe/hpe-aruba-networking-pcf-2026.md** — file held
 - **huawei/huawei-p40-pro-plus-environmental-information-2020.md** — file held
@@ -437,6 +447,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **malmodin/malmodin-sweden-ict-em-2016.md** — file held
 - **meta/meta-sustainability-report-2026.md** — file held
 - **microsoft/microsoft-environmental-sustainability-report-2026.md** — file held
+- **microsoft/microsoft-surface-laptop-business-15-8th-ecoprofile-2026.md** — file held
 - **mtn/mtn-fy25-climate-report.md** — file held
 - **mtn/mtn-fy25-sustainability-report.md** — file held
 - **mytton/mytton-network-energy-power-model-2024.md** — file held
@@ -476,6 +487,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **verizon/verizon-tcfd-2025.md** — file held
 - **vertiv/vertiv-responsible-business-report-2025.md** — file held
 - **vodafone/vodafone-climate-transition-plan-2025-2027.md** — file held
+- **xiaomi/xiaomi-15-series-per-2025.md** — file held
 - **xiaomi/xiaomi-annual-report-2025.md** — file held
 - **zte/zte-sustainability-report-2025.md** — file held
 

@@ -2,10 +2,10 @@
  "schema": 2,
  "counts": {
   "pages": 36,
-  "numbers": 1771,
-  "excluded": 4522,
-  "register": 765,
-  "text": 839,
+  "numbers": 1778,
+  "excluded": 4528,
+  "register": 766,
+  "text": 845,
   "declared_structural": 0,
   "shapes": 167,
   "orphans": 0
@@ -5615,6 +5615,14 @@
   },
   {
    "page": "sources.html",
+   "number": "11",
+   "unit": "",
+   "sentence": "Pixel 11 Product Environmental Report Google LLC storage.googleapis.com products 2026 Downloaded cfe5b8de1cd3 official page",
+   "block": "Pixel 11 Product Environmental Report Google LLC storage.googleapis.com products 2026 Downloaded cfe5b8de1cd3 official page",
+   "key": "cr-58"
+  },
+  {
+   "page": "sources.html",
    "number": "2",
    "unit": "",
    "sentence": "Scope 3 Technical Working Group Meeting, Full TWG Phase 3, Meeting 2: presentation World Resources Institute (WRI) and World Business Council for Sustainable Development (WBCSD) ghgprotocol.org methodology 2026 Downloaded 544b8e6f26a2 official page",
@@ -5634,7 +5642,7 @@
    "number": "2,",
    "unit": "",
    "sentence": "The three no-file cards, nokia-epd-no-public-declaration, orange-cdp-climate-response-2026 and iso-30134-2, declare that no public document exists and are not listed here.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 230 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety cards imported on 2026-12-17 also have no verdict yet. The register records 91 never-verified cards. The 19 cards that did not answer ok were",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 236 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety-six cards imported on 2026-12-17 also have no verdict yet. The register records 97 never-verified cards. The 19 cards that did not answer ok ",
    "key": "cr-59"
   },
   {
@@ -11355,16 +11363,16 @@
    "page": "sources.html",
    "number": "132",
    "unit": "",
-   "sentence": "Domain Any domain 5g (2) energy-efficiency (2) estimates (31) methodology (16) net-zero (132) products (26) standards (21)",
-   "block": "Domain Any domain 5g (2) energy-efficiency (2) estimates (31) methodology (16) net-zero (132) products (26) standards (21)",
+   "sentence": "Domain Any domain 5g (2) energy-efficiency (2) estimates (31) methodology (16) net-zero (132) products (32) standards (21)",
+   "block": "Domain Any domain 5g (2) energy-efficiency (2) estimates (31) methodology (16) net-zero (132) products (32) standards (21)",
    "reason": "a figure or section that names its source"
   },
   {
    "page": "sources.html",
-   "number": "103",
+   "number": "107",
    "unit": "",
-   "sentence": "Year Any year 2026 (103) 2025 (59) 2024 (22) 2023 (12) 2022 (7) 2021 (3) 2020 (8) 2018 (4) 2017 (1) 2016 (2) 2015 (2) 2013 (2) 2012 (1) 2011 (2) 2010 (1) 2004 (1)",
-   "block": "Year Any year 2026 (103) 2025 (59) 2024 (22) 2023 (12) 2022 (7) 2021 (3) 2020 (8) 2018 (4) 2017 (1) 2016 (2) 2015 (2) 2013 (2) 2012 (1) 2011 (2) 2010 (1) 2004 (1)",
+   "sentence": "Year Any year 2026 (107) 2025 (61) 2024 (22) 2023 (12) 2022 (7) 2021 (3) 2020 (8) 2018 (4) 2017 (1) 2016 (2) 2015 (2) 2013 (2) 2012 (1) 2011 (2) 2010 (1) 2004 (1)",
+   "block": "Year Any year 2026 (107) 2025 (61) 2024 (22) 2023 (12) 2022 (7) 2021 (3) 2020 (8) 2018 (4) 2017 (1) 2016 (2) 2015 (2) 2013 (2) 2012 (1) 2011 (2) 2010 (1) 2004 (1)",
    "reason": "a figure or section that names its source"
   },
   {
@@ -11501,6 +11509,54 @@
    "unit": "",
    "sentence": "CommScope Propel Modules: Environmental Product Declaration (EPD 1262) CommScope Technologies LLC, an Amphenol company webresources.commscope.com products 2026 Downloaded 47435e4dc47d official page",
    "block": "CommScope Propel Modules: Environmental Product Declaration (EPD 1262) CommScope Technologies LLC, an Amphenol company webresources.commscope.com products 2026 Downloaded 47435e4dc47d official page",
+   "reason": "a figure or section that names its source"
+  },
+  {
+   "page": "sources.html",
+   "number": "6",
+   "unit": "",
+   "sentence": "6) Fraunhofer IZM and Fairphone B.V.",
+   "block": "Life Cycle Assessment of The Fairphone (Gen. 6) Fraunhofer IZM and Fairphone B.V. fairphone.com products 2026 Downloaded e02002bdb5e9 official page",
+   "reason": "a figure or section that names its source"
+  },
+  {
+   "page": "sources.html",
+   "number": "4",
+   "unit": "",
+   "sentence": "Product carbon footprint: HP ProBook 4 G1i 16 inch (Notebook) HP Development Company, L.P.",
+   "block": "Product carbon footprint: HP ProBook 4 G1i 16 inch (Notebook) HP Development Company, L.P. h20195.www2.hp.com products 2026 Downloaded 1eb54d9f338c official page",
+   "reason": "a figure or section that names its source"
+  },
+  {
+   "page": "sources.html",
+   "number": "16",
+   "unit": "",
+   "sentence": "Product carbon footprint: HP ProBook 4 G1i 16 inch (Notebook) HP Development Company, L.P.",
+   "block": "Product carbon footprint: HP ProBook 4 G1i 16 inch (Notebook) HP Development Company, L.P. h20195.www2.hp.com products 2026 Downloaded 1eb54d9f338c official page",
+   "reason": "a figure or section that names its source"
+  },
+  {
+   "page": "sources.html",
+   "number": "15",
+   "unit": "",
+   "sentence": "ECOPROFILE Surface Laptop for Business, 15-inch 8th Edition Microsoft Corporation download.microsoft.com products 2026 Downloaded ee12e2d22eb7 official page",
+   "block": "ECOPROFILE Surface Laptop for Business, 15-inch 8th Edition Microsoft Corporation download.microsoft.com products 2026 Downloaded ee12e2d22eb7 official page",
+   "reason": "a figure or section that names its source"
+  },
+  {
+   "page": "sources.html",
+   "number": "17",
+   "unit": "",
+   "sentence": "iPhone 17 Product Environmental Report Apple Inc.",
+   "block": "iPhone 17 Product Environmental Report Apple Inc. apple.com products 2025 Downloaded e6fa4bcf544d official page",
+   "reason": "a figure or section that names its source"
+  },
+  {
+   "page": "sources.html",
+   "number": "15",
+   "unit": "",
+   "sentence": "Product Environmental Report: Xiaomi 15 Series Xiaomi Corporation cdn.cnbj1.fds.api.mi-img.com products 2025 Downloaded 1a8f72ca8925 official page",
+   "block": "Product Environmental Report: Xiaomi 15 Series Xiaomi Corporation cdn.cnbj1.fds.api.mi-img.com products 2025 Downloaded 1a8f72ca8925 official page",
    "reason": "a figure or section that names its source"
   },
   {
@@ -11659,40 +11715,40 @@
    "page": "sources.html",
    "number": "35",
    "unit": "",
-   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 230 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 230 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety cards imported on 2026-12-17 also have no verdict yet. The register records 91 never-verified cards. The 19 cards that did not answer ok were",
+   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 236 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 236 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety-six cards imported on 2026-12-17 also have no verdict yet. The register records 97 never-verified cards. The 19 cards that did not answer ok ",
    "reason": "a source-card or workbook key in the block"
   },
   {
    "page": "sources.html",
    "number": "15",
    "unit": "",
-   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 230 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 230 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety cards imported on 2026-12-17 also have no verdict yet. The register records 91 never-verified cards. The 19 cards that did not answer ok were",
+   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 236 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 236 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety-six cards imported on 2026-12-17 also have no verdict yet. The register records 97 never-verified cards. The 19 cards that did not answer ok ",
    "reason": "a source-card or workbook key in the block"
   },
   {
    "page": "sources.html",
    "number": "139",
    "unit": "",
-   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 230 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 230 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety cards imported on 2026-12-17 also have no verdict yet. The register records 91 never-verified cards. The 19 cards that did not answer ok were",
+   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 236 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 236 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety-six cards imported on 2026-12-17 also have no verdict yet. The register records 97 never-verified cards. The 19 cards that did not answer ok ",
    "reason": "a source-card or workbook key in the block"
   },
   {
    "page": "sources.html",
-   "number": "230",
+   "number": "236",
    "unit": "",
-   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 230 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 230 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety cards imported on 2026-12-17 also have no verdict yet. The register records 91 never-verified cards. The 19 cards that did not answer ok were",
+   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 236 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 236 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety-six cards imported on 2026-12-17 also have no verdict yet. The register records 97 never-verified cards. The 19 cards that did not answer ok ",
    "reason": "a source-card or workbook key in the block"
   },
   {
    "page": "sources.html",
-   "number": "91",
+   "number": "97",
    "unit": "",
-   "sentence": "The register records 91 never-verified cards.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 230 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety cards imported on 2026-12-17 also have no verdict yet. The register records 91 never-verified cards. The 19 cards that did not answer ok were",
+   "sentence": "The register records 97 never-verified cards.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 236 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety-six cards imported on 2026-12-17 also have no verdict yet. The register records 97 never-verified cards. The 19 cards that did not answer ok ",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11700,7 +11756,7 @@
    "number": "19",
    "unit": "",
    "sentence": "The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT Group files were read in the browser session and matched their cards, so those rows left this list and now read ok-external.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 230 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety cards imported on 2026-12-17 also have no verdict yet. The register records 91 never-verified cards. The 19 cards that did not answer ok were",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 236 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety-six cards imported on 2026-12-17 also have no verdict yet. The register records 97 never-verified cards. The 19 cards that did not answer ok ",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11708,7 +11764,7 @@
    "number": "10",
    "unit": "",
    "sentence": "10 cards remain: 9 unreachable and 1 mismatch.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 230 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety cards imported on 2026-12-17 also have no verdict yet. The register records 91 never-verified cards. The 19 cards that did not answer ok were",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 236 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety-six cards imported on 2026-12-17 also have no verdict yet. The register records 97 never-verified cards. The 19 cards that did not answer ok ",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11716,7 +11772,7 @@
    "number": "9",
    "unit": "",
    "sentence": "10 cards remain: 9 unreachable and 1 mismatch.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 230 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety cards imported on 2026-12-17 also have no verdict yet. The register records 91 never-verified cards. The 19 cards that did not answer ok were",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 236 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety-six cards imported on 2026-12-17 also have no verdict yet. The register records 97 never-verified cards. The 19 cards that did not answer ok ",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11724,7 +11780,7 @@
    "number": "1",
    "unit": "",
    "sentence": "10 cards remain: 9 unreachable and 1 mismatch.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 230 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety cards imported on 2026-12-17 also have no verdict yet. The register records 91 never-verified cards. The 19 cards that did not answer ok were",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 236 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety-six cards imported on 2026-12-17 also have no verdict yet. The register records 97 never-verified cards. The 19 cards that did not answer ok ",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11732,7 +11788,7 @@
    "number": "30134",
    "unit": "",
    "sentence": "The three no-file cards, nokia-epd-no-public-declaration, orange-cdp-climate-response-2026 and iso-30134-2, declare that no public document exists and are not listed here.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 230 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety cards imported on 2026-12-17 also have no verdict yet. The register records 91 never-verified cards. The 19 cards that did not answer ok were",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 236 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; ninety-six cards imported on 2026-12-17 also have no verdict yet. The register records 97 never-verified cards. The 19 cards that did not answer ok ",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -13444,10 +13500,10 @@
   },
   {
    "page": "method.html",
-   "number": "230",
+   "number": "236",
    "unit": "",
-   "sentence": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 230 source cards with verdicts, hash status, and verification reasons.",
-   "block": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 230 source cards with verdicts, hash status, and verification reasons.",
+   "sentence": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 236 source cards with verdicts, hash status, and verification reasons.",
+   "block": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 236 source cards with verdicts, hash status, and verification reasons.",
    "shape": "build count"
   },
   {
