@@ -48,7 +48,7 @@ The rubric below is a working aid, not a replacement for the standard. Score eac
 
 **Secondary data** is not specific: industry averages, spend-based factors from environmentally extended input-output (EEIO) models, literature values.
 
-The GHG Protocol notes that more specific data is not automatically more accurate. A supplier-specific footprint with a truncated boundary can be worse than a well-matched industry average. `[GHGP-S3-GUIDE, "Data quality"]` Judge specificity and accuracy separately.
+The GHG Protocol notes that more specific data is not automatically more accurate. A supplier-specific footprint with a truncated boundary can be worse than a well-matched industry average. `[GHGP-S3-GUIDE, "Box [1.1]"]` Judge specificity and accuracy separately.
 
 A useful hierarchy for telecom procurement:
 
