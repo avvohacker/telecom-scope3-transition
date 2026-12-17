@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 227 |
+| card state | complete | 231 |
 | card state | incomplete | 6 |
 | card state | metadata-only | 13 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 107 |
+| verdict     | never-verified | 111 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 120 |
-| **Total** | **246** |
+| evidence    | none | 124 |
+| **Total** | **250** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -198,6 +198,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | esrs-2026-1563 | complete | ok-external | hash+bytes | eu/esrs-2026-1563.md |
 | esrs-vc-2026-1560 | complete | ok-external | hash+bytes | esrs/esrs-vc-2026-1560.md |
 | eu-dc-2024 | complete | ok | archive only | eu/eu-dc-2024.md |
+| everpure-flashblade-family-pcf-2026 | complete | never-verified | none | everpure/everpure-flashblade-family-pcf-2026.md |
 | fairphone-gen6-lca-2026 | complete | never-verified | none | fairphone/fairphone-gen6-lca-2026.md |
 | fibercop-sustainability-statement-2025 | complete | never-verified | none | fibercop/fibercop-sustainability-statement-2025.md |
 | fortinet-fortigate-50g-40f-epd-2025 | complete | never-verified | none | fortinet/fortinet-fortigate-50g-40f-epd-2025.md |
@@ -263,6 +264,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | kpn-integrated-annual-report-2025 | complete | never-verified | none | kpn/kpn-integrated-annual-report-2025.md |
 | lenovo-esg-report-2025-26 | complete | never-verified | none | lenovo/lenovo-esg-report-2025-26.md |
 | lenovo-thinkpad-e14-gen4-pcf-2022 | complete | never-verified | none | lenovo/lenovo-thinkpad-e14-gen4-pcf-2022.md |
+| lenovo-thinksystem-sr665-v3-pcf-2022 | complete | never-verified | none | lenovo/lenovo-thinksystem-sr665-v3-pcf-2022.md |
 | lg-electronics-sustainability-report-2025-2026 | complete | never-verified | none | lg/lg-electronics-sustainability-report-2025-2026.md |
 | lovehagen-user-devices-embodied-2023 | metadata-only | unreachable | none | lovehagen/lovehagen-user-devices-embodied-2023.md |
 | lunden-european-telecom-operators-2022 | complete | ok | archive only | lunden/lunden-european-telecom-operators-2022.md |
@@ -308,6 +310,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | sbti-ict-2020 | complete | ok | archive only | sbti/sbti-ict-2020.md |
 | sbti-near-term-criteria-2026 | complete | ok | archive only | sbti/sbti-near-term-criteria-2026.md |
 | schneider-electric-sustainability-report-2025 | complete | never-verified | none | schneider/schneider-electric-sustainability-report-2025.md |
+| seagate-exos-24tb-sustainability-report-2026 | complete | never-verified | none | seagate/seagate-exos-24tb-sustainability-report-2026.md |
 | siemens-sustainability-statement-2026 | complete | never-verified | none | siemens/siemens-sustainability-statement-2026.md |
 | skt-climate-report-2025-2026 | complete | never-verified | none | skt/skt-climate-report-2025-2026.md |
 | skt-sustainability-report-2025 | complete | never-verified | none | skt/skt-sustainability-report-2025.md |
@@ -357,12 +360,13 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | xiaomi-15-series-per-2025 | complete | never-verified | none | xiaomi/xiaomi-15-series-per-2025.md |
 | xiaomi-annual-report-2025 | complete | never-verified | none | xiaomi/xiaomi-annual-report-2025.md |
 | zte-sustainability-report-2025 | complete | never-verified | none | zte/zte-sustainability-report-2025.md |
+| zte-tim-hub-zxhn-h2740-epd-2025 | complete | never-verified | none | zte/zte-tim-hub-zxhn-h2740-epd-2025.md |
 
 *Note: a duplicate key appears as one row in the table; the full paths are listed here.*
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (142, computed on 2026-12-17)
+## Cards the corpus never names (146, computed on 2026-12-17)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -418,6 +422,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **equinix/equinix-climate-risk-2025.md** — file held
 - **ercan/ercan-smartphone-lca-2016.md** — file held
 - **ericsson/ericsson-no-public-product-pcf.md** — no file
+- **everpure/everpure-flashblade-family-pcf-2026.md** — file held
 - **fairphone/fairphone-gen6-lca-2026.md** — file held
 - **fibercop/fibercop-sustainability-statement-2025.md** — file held
 - **fortinet/fortinet-fortigate-50g-40f-epd-2025.md** — file held
@@ -448,6 +453,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **kpn/kpn-integrated-annual-report-2025.md** — file held
 - **lenovo/lenovo-esg-report-2025-26.md** — file held
 - **lenovo/lenovo-thinkpad-e14-gen4-pcf-2022.md** — file held
+- **lenovo/lenovo-thinksystem-sr665-v3-pcf-2022.md** — file held
 - **lg/lg-electronics-sustainability-report-2025-2026.md** — file held
 - **lovehagen/lovehagen-user-devices-embodied-2023.md** — no file
 - **lunden/lunden-european-telecom-operators-2022.md** — file held
@@ -485,6 +491,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **sbti/sbti-cnzs-criteria-2026.md** — file held
 - **sbti/sbti-near-term-criteria-2026.md** — file held
 - **schneider/schneider-electric-sustainability-report-2025.md** — file held
+- **seagate/seagate-exos-24tb-sustainability-report-2026.md** — file held
 - **siemens/siemens-sustainability-statement-2026.md** — file held
 - **skt/skt-climate-report-2025-2026.md** — file held
 - **skt/skt-sustainability-report-2025.md** — file held
@@ -510,6 +517,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **xiaomi/xiaomi-15-series-per-2025.md** — file held
 - **xiaomi/xiaomi-annual-report-2025.md** — file held
 - **zte/zte-sustainability-report-2025.md** — file held
+- **zte/zte-tim-hub-zxhn-h2740-epd-2025.md** — file held
 
 *Recorded judgement: none. `docs/sources/retirement-decisions.json` was read against these verdicts on 2026-12-12 and holds no entry. The file is kept by the repository owner; an entry there is a judgement, not a computation.*
 
