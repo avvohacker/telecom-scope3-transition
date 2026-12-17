@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 169 |
+| card state | complete | 182 |
 | card state | incomplete | 5 |
 | card state | metadata-only | 13 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 48 |
+| verdict     | never-verified | 61 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 61 |
-| **Total** | **187** |
+| evidence    | none | 74 |
+| **Total** | **200** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -112,6 +112,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | Key | card | verdict | evidence | file |
 |--------|------|---------|----------|------|
 | adem-arcep | complete | ok | archive only | adem/adem-arcep.md |
+| airtel-brsr-fy2025-26 | complete | never-verified | none | airtel/airtel-brsr-fy2025-26.md |
 | american-tower-energy-ghg-data-supplement-2025 | complete | ok | value | americantower/american-tower-energy-ghg-data-supplement-2025.md |
 | american-tower-sustainability-report-2025 | complete | ok | archive only | americantower/american-tower-sustainability-report-2025.md |
 | att-2025 | complete | ok | archive only | att/att-2025.md |
@@ -171,6 +172,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | csrd-2026-470 | complete | ok-external | hash+bytes | eu/csrd-2026-470.md |
 | desnz-2026 | complete | ok | value | desnz/desnz-2026.md |
 | desnz-2026-methodology | complete | ok | value | desnz/desnz-2026-methodology.md |
+| docomo-sustainability-report-2025 | complete | never-verified | none | docomo/docomo-sustainability-report-2025.md |
 | dt-ar-2024 | complete | ok | value | telekom/dt-ar-2024.md |
 | dt-ar-2025 | complete | ok | value | dt/dt-ar-2025.md |
 | dt-cr-2025 | complete | ok | archive only | dt/dt-cr-2025.md |
@@ -235,6 +237,8 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | jrc-2020 | complete | ok | archive only | jrc/jrc-2020.md |
 | kddi-2025 | complete | ok | value | kddi/kddi-2025.md |
 | kddi-tcfd-2026 | incomplete | never-verified | none | kddi/kddi-tcfd-2026.md |
+| kpn-climate-transition-plan-2025 | complete | never-verified | none | kpn/kpn-climate-transition-plan-2025.md |
+| kpn-integrated-annual-report-2025 | complete | never-verified | none | kpn/kpn-integrated-annual-report-2025.md |
 | lovehagen-user-devices-embodied-2023 | metadata-only | unreachable | none | lovehagen/lovehagen-user-devices-embodied-2023.md |
 | lunden-european-telecom-operators-2022 | complete | ok | archive only | lunden/lunden-european-telecom-operators-2022.md |
 | malmodin-future-carbon-footprint-2013 | complete | never-verified | none | malmodin/malmodin-future-carbon-footprint-2013.md |
@@ -245,6 +249,8 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | malmodin-just-measure-it-2023 | complete | never-verified | none | malmodin/malmodin-just-measure-it-2023.md |
 | malmodin-lunden-ict-em-2018 | complete | ok | archive only | malmodin/malmodin-lunden-ict-em-2018.md |
 | malmodin-sweden-ict-em-2016 | complete | never-verified | none | malmodin/malmodin-sweden-ict-em-2016.md |
+| mtn-fy25-climate-report | complete | never-verified | none | mtn/mtn-fy25-climate-report.md |
+| mtn-fy25-sustainability-report | complete | never-verified | none | mtn/mtn-fy25-sustainability-report.md |
 | mytton-network-energy-power-model-2024 | complete | unreachable | none | mytton/mytton-network-energy-power-model-2024.md |
 | ngmn-esr | complete | ok | archive only | ngmn/ngmn-esr.md |
 | nokia-epd-no-public-declaration | metadata-only | no-file | none | nokia/nokia-epd-no-public-declaration.md |
@@ -255,6 +261,8 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | pasek-world-wide-web-carbon-2023 | complete | never-verified | none | pasek/pasek-world-wide-web-carbon-2023.md |
 | pcaf-2025 | complete | ok | archive only | pcaf/pcaf-2025.md |
 | phoenix-tower-sustainability-report-2025 | complete | never-verified | none | phoenix/phoenix-tower-sustainability-report-2025.md |
+| proximus-integrated-annual-report-2025 | complete | never-verified | none | proximus/proximus-integrated-annual-report-2025.md |
+| proximus-societal-impact-report-2025 | complete | never-verified | none | proximus/proximus-societal-impact-report-2025.md |
 | radonjic-tompa-telecom-scope3-2018 | metadata-only | unreachable | none | radonjic/radonjic-tompa-telecom-scope3-2018.md |
 | sba-sustainability-report-2025 | complete | ok | archive only | sba/sba-sustainability-report-2025.md |
 | sbti-cnz-v2-clar-2026 | incomplete | ok | archive only | sbti/sbti-cnz-v2-clar-2026.md |
@@ -263,6 +271,9 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | sbti-cnzs-v2-2026 | complete | ok | archive only | sbti/sbti-cnzs-v2-2026.md |
 | sbti-ict-2020 | complete | ok | archive only | sbti/sbti-ict-2020.md |
 | sbti-near-term-criteria-2026 | complete | ok | archive only | sbti/sbti-near-term-criteria-2026.md |
+| skt-climate-report-2025-2026 | complete | never-verified | none | skt/skt-climate-report-2025-2026.md |
+| skt-sustainability-report-2025 | complete | never-verified | none | skt/skt-sustainability-report-2025.md |
+| swisscom-annual-report-2025 | complete | never-verified | none | swisscom/swisscom-annual-report-2025.md |
 | tele2-2025 | complete | ok | value | tele2/tele2-2025.md |
 | tele2-tcfd-2023 | complete | never-verified | none | tele2/tele2-tcfd-2023.md |
 | telefonica-aenor-2025 | complete | ok-external | hash+bytes | telefonica/telefonica-aenor-2025.md |
@@ -278,6 +289,8 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | telenor-climate-transition-plan-2026 | complete | never-verified | none | telenor/telenor-climate-transition-plan-2026.md |
 | telia-ar-2025 | complete | ok | value | telia/telia-ar-2025.md |
 | telia-climate-transition-plan-2026 | complete | never-verified | none | telia/telia-climate-transition-plan-2026.md |
+| telstra-bigger-picture-report-2026 | complete | never-verified | none | telstra/telstra-bigger-picture-report-2026.md |
+| telstra-cdp-response-2025 | complete | never-verified | none | telstra/telstra-cdp-response-2025.md |
 | tim-ar-2024 | complete | ok | value | tim/tim-ar-2024.md |
 | tim-ar-2025 | complete | ok | value | tim/tim-ar-2025.md |
 | tim-brasil-cdp-climate-response-2026 | complete | ok | archive only | tim/tim-brasil-cdp-climate-response-2026.md |
@@ -303,12 +316,13 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (83, computed on 2026-12-17)
+## Cards the corpus never names (96, computed on 2026-12-17)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
 Removal is the owner's decision; this tool only computes the list.
 
+- **airtel/airtel-brsr-fy2025-26.md** — file held
 - **att/att-tcfd-2026.md** — file held
 - **belkhir/belkhir-elmeligi-ict-footprint-2018.md** — no file
 - **bergmark/bergmark-ict-effects-methodology-part2-2020.md** — file held
@@ -343,6 +357,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **crowncastle/crown-castle-environmental-data-tables-2025.md** — file held
 - **crowncastle/crown-castle-sustainability-report-2025.md** — file held
 - **crowncastle/crown-castle-tcfd-index-2025.md** — file held
+- **docomo/docomo-sustainability-report-2025.md** — file held
 - **edotco/edotco-sustainability-report-2025.md** — file held
 - **edquist/edquist-mobile-broadband-co2-2024.md** — file held
 - **equinix/equinix-cdp-2026.md** — file held
@@ -361,6 +376,8 @@ Removal is the owner's decision; this tool only computes the list.
 - **eu/ifrs-transition-guidance.md** — file held
 - **itu/itu-l1450-2025.md** — file held
 - **kddi/kddi-tcfd-2026.md** — file held
+- **kpn/kpn-climate-transition-plan-2025.md** — file held
+- **kpn/kpn-integrated-annual-report-2025.md** — file held
 - **lovehagen/lovehagen-user-devices-embodied-2023.md** — no file
 - **lunden/lunden-european-telecom-operators-2022.md** — file held
 - **malmodin/malmodin-future-carbon-footprint-2013.md** — file held
@@ -371,22 +388,31 @@ Removal is the owner's decision; this tool only computes the list.
 - **malmodin/malmodin-just-measure-it-2023.md** — file held
 - **malmodin/malmodin-lunden-ict-em-2018.md** — file held
 - **malmodin/malmodin-sweden-ict-em-2016.md** — file held
+- **mtn/mtn-fy25-climate-report.md** — file held
+- **mtn/mtn-fy25-sustainability-report.md** — file held
 - **mytton/mytton-network-energy-power-model-2024.md** — file held
 - **nokia/nokia-epd-no-public-declaration.md** — no file
 - **orange/orange-cdp-climate-response-2026.md** — no file
 - **orange/orange-climate-transition-plan-2025.md** — file held
 - **pasek/pasek-world-wide-web-carbon-2023.md** — file held
 - **phoenix/phoenix-tower-sustainability-report-2025.md** — file held
+- **proximus/proximus-integrated-annual-report-2025.md** — file held
+- **proximus/proximus-societal-impact-report-2025.md** — file held
 - **radonjic/radonjic-tompa-telecom-scope3-2018.md** — no file
 - **sba/sba-sustainability-report-2025.md** — file held
 - **sbti/sbti-cnzs-criteria-2026.md** — file held
 - **sbti/sbti-near-term-criteria-2026.md** — file held
+- **skt/skt-climate-report-2025-2026.md** — file held
+- **skt/skt-sustainability-report-2025.md** — file held
+- **swisscom/swisscom-annual-report-2025.md** — file held
 - **tele2/tele2-tcfd-2023.md** — file held
 - **telefonica/telefonica-ar-2024.md** — file held
 - **telefonica/telefonica-climate-action-plan-2026.md** — file held
 - **telenor/telenor-cdp-2020.md** — file held
 - **telenor/telenor-climate-transition-plan-2026.md** — file held
 - **telia/telia-climate-transition-plan-2026.md** — file held
+- **telstra/telstra-bigger-picture-report-2026.md** — file held
+- **telstra/telstra-cdp-response-2025.md** — file held
 - **tim/tim-brasil-cdp-climate-response-2026.md** — file held
 - **tmobile/tmobile-cdp-2025.md** — file held
 - **vantage/vantage-towers-sustainability-report-fy25.md** — file held

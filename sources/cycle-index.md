@@ -6,20 +6,20 @@ Access date of the URL link check in section 2: **2026-12-07**; the offline regi
 
 ## 1. What the cycle imported
 
-<!-- archive-counts:start -->**187 cards**, of which **174 carry a downloaded and hashed file** and **13 are metadata-only** (the publisher serves the document only through an account, a form or a paywall, and the card records the reason instead of a hash). The register has **7 domains** and one card per source.<!-- archive-counts:end -->
+<!-- archive-counts:start -->**200 cards**, of which **187 carry a downloaded and hashed file** and **13 are metadata-only** (the publisher serves the document only through an account, a form or a paywall, and the card records the reason instead of a hash). The register has **7 domains** and one card per source.<!-- archive-counts:end -->
 
 ### By domain
 
 | Domain | Cards |
 |---|---:|
-| net-zero | 92 |
+| net-zero | 105 |
 | products | 23 |
 | standards | 21 |
 | estimates | 31 |
 | methodology | 16 |
 | energy-efficiency | 2 |
 | 5g | 2 |
-| **Total** | **187** |
+| **Total** | **200** |
 
 ### By year
 
@@ -41,9 +41,9 @@ The register's `year` field is the **publication year** of the document or its p
 | 2022 | 6 |
 | 2023 | 12 |
 | 2024 | 21 |
-| 2025 | 56 |
-| 2026 | 66 |
-| **Total** | **187** |
+| 2025 | 58 |
+| 2026 | 77 |
+| **Total** | **200** |
 
 ### By type
 
