@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 264 |
+| card state | complete | 271 |
 | card state | incomplete | 6 |
 | card state | metadata-only | 12 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 143 |
+| verdict     | never-verified | 150 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 156 |
-| **Total** | **282** |
+| evidence    | none | 163 |
+| **Total** | **289** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -136,6 +136,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | bt-esg-2025 | complete | ok-external | hash+bytes | bt/bt-esg-2025.md |
 | bt-method-2025 | complete | ok-external | hash+bytes | bt/bt-method-2025.md |
 | bt-scope3-2025 | complete | ok-external | hash+bytes | bt/bt-scope3-2025.md |
+| cdp-accounting-scope-2-emissions-2026 | complete | never-verified | none | cdp/cdp-accounting-scope-2-emissions-2026.md |
 | cdp-full-corporate-questionnaire-2026 | complete | never-verified | none | cdp/cdp-full-corporate-questionnaire-2026.md |
 | cdp-full-corporate-scoring-methodology-2025 | complete | never-verified | none | cdp/cdp-full-corporate-scoring-methodology-2025.md |
 | cellnex-2024 | complete | ok | ocr | cellnex/cellnex-2024.md |
@@ -208,6 +209,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | esrs-2026-1563 | complete | ok-external | hash+bytes | eu/esrs-2026-1563.md |
 | esrs-vc-2026-1560 | complete | ok-external | hash+bytes | esrs/esrs-vc-2026-1560.md |
 | eu-dc-2024 | complete | ok | archive only | eu/eu-dc-2024.md |
+| eu-taxonomy-regulation-2020-852 | complete | never-verified | none | eu/eu-taxonomy-regulation-2020-852.md |
 | eurostat-nace-rev2-2008 | complete | never-verified | none | eurostat/eurostat-nace-rev2-2008.md |
 | everpure-flashblade-family-pcf-2026 | complete | never-verified | none | everpure/everpure-flashblade-family-pcf-2026.md |
 | fairphone-gen6-lca-2026 | complete | never-verified | none | fairphone/fairphone-gen6-lca-2026.md |
@@ -233,11 +235,13 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | google-pixel-11-per-2026 | complete | never-verified | none | google/google-pixel-11-per-2026.md |
 | gri-305-emissions-2016 | complete | never-verified | none | gri/gri-305-emissions-2016.md |
 | gsma-circ | complete | ok | archive only | gsma/gsma-circ.md |
+| gsma-climate-transition-planning-guidance-2025 | complete | never-verified | none | gsma/gsma-climate-transition-planning-guidance-2025.md |
 | gsma-esg-metrics-2024 | complete | ok | archive only | gsma/gsma-esg-metrics-2024.md |
 | gsma-mnz-2024 | complete | ok | archive only | gsma/gsma-mnz-2024.md |
 | gsma-mnz-2025 | complete | ok | value | gsma/gsma-mnz-2025.md |
 | gsma-mnz-2026 | complete | ok | value | gsma/gsma-mnz-2026.md |
 | gsma-mobile-economy-2026 | complete | never-verified | none | gsma/gsma-mobile-economy-2026.md |
+| gsma-mobile-economy-europe-2026 | complete | never-verified | none | gsma/gsma-mobile-economy-europe-2026.md |
 | gsmai-5g-energy-2020 | metadata-only | ok-page | page | gsma/gsmai-5g-energy-2020.md |
 | gsmai-going-green-2e-2023 | complete | ok-page | page | gsma/gsmai-going-green-2e-2023.md |
 | gsmai-going-green-4e-2025 | metadata-only | ok-page | page | gsma/gsmai-going-green-4e-2025.md |
@@ -302,7 +306,9 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | mtn-fy25-climate-report | complete | never-verified | none | mtn/mtn-fy25-climate-report.md |
 | mtn-fy25-sustainability-report | complete | never-verified | none | mtn/mtn-fy25-sustainability-report.md |
 | mytton-network-energy-power-model-2024 | complete | unreachable | none | mytton/mytton-network-energy-power-model-2024.md |
+| ngmn-energy-management-flexibility-2025 | complete | never-verified | none | ngmn/ngmn-energy-management-flexibility-2025.md |
 | ngmn-esr | complete | ok | archive only | ngmn/ngmn-esr.md |
+| ngmn-metering-ran-transport-2025 | complete | never-verified | none | ngmn/ngmn-metering-ran-transport-2025.md |
 | nokia-2025-sustainability-statement | complete | never-verified | none | nokia/nokia-2025-sustainability-statement.md |
 | nokia-epd-no-public-declaration | metadata-only | no-file | none | nokia/nokia-epd-no-public-declaration.md |
 | nothing-phone-3-sustainability-report-2025 | complete | never-verified | none | nothing/nothing-phone-3-sustainability-report-2025.md |
@@ -371,6 +377,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | tpt-disclosure-framework-2023 | complete | ok | archive only | tpt/tpt-disclosure-framework-2023.md |
 | tpt-explore-disclosure-recommendations-2024 | complete | never-verified | none | tpt/tpt-explore-disclosure-recommendations-2024.md |
 | tpt-sector-summary-2024 | complete | never-verified | none | tpt/tpt-sector-summary-2024.md |
+| tpt-transition-planning-cycle-2024 | complete | never-verified | none | tpt/tpt-transition-planning-cycle-2024.md |
 | tsmc-form-20-f-2025 | incomplete | never-verified | none | tsmc/tsmc-form-20-f-2025.md |
 | tuv-rheinland-cellnex-2025 | complete | never-verified | none | tuvrheinland/tuv-rheinland-cellnex-2025.md |
 | unctad-der-2024 | complete | ok | archive only | unctad/unctad-der-2024.md |
@@ -398,7 +405,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (176, computed on 2026-12-18)
+## Cards the corpus never names (183, computed on 2026-12-18)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -415,6 +422,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **belkhir/belkhir-elmeligi-ict-footprint-2018.md** — no file
 - **bergmark/bergmark-ict-effects-methodology-part2-2020.md** — file held
 - **bt/bt-climate-transition-plan-2025.md** — file held
+- **cdp/cdp-accounting-scope-2-emissions-2026.md** — file held
 - **cdp/cdp-full-corporate-questionnaire-2026.md** — file held
 - **cdp/cdp-full-corporate-scoring-methodology-2025.md** — file held
 - **cellnex/cellnex-cdp-2025.md** — file held
@@ -463,6 +471,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **equinix/equinix-climate-risk-2025.md** — file held
 - **ercan/ercan-smartphone-lca-2016.md** — file held
 - **ericsson/ericsson-no-public-product-pcf.md** — no file
+- **eu/eu-taxonomy-regulation-2020-852.md** — file held
 - **eurostat/eurostat-nace-rev2-2008.md** — file held
 - **everpure/everpure-flashblade-family-pcf-2026.md** — file held
 - **fairphone/fairphone-gen6-lca-2026.md** — file held
@@ -477,8 +486,10 @@ Removal is the owner's decision; this tool only computes the list.
 - **ghgp/ghgp-s3-twg-2026-10-08.md** — file held
 - **google/google-pixel-11-per-2026.md** — file held
 - **gri/gri-305-emissions-2016.md** — file held
+- **gsma/gsma-climate-transition-planning-guidance-2025.md** — file held
 - **gsma/gsma-esg-metrics-2024.md** — file held
 - **gsma/gsma-mobile-economy-2026.md** — file held
+- **gsma/gsma-mobile-economy-europe-2026.md** — file held
 - **gsma/gsmai-5g-energy-2020.md** — no file
 - **gsma/gsmai-true-north-2024.md** — file held
 - **helios/helios-towers-annual-report-2025.md** — file held
@@ -522,6 +533,8 @@ Removal is the owner's decision; this tool only computes the list.
 - **mtn/mtn-fy25-climate-report.md** — file held
 - **mtn/mtn-fy25-sustainability-report.md** — file held
 - **mytton/mytton-network-energy-power-model-2024.md** — file held
+- **ngmn/ngmn-energy-management-flexibility-2025.md** — file held
+- **ngmn/ngmn-metering-ran-transport-2025.md** — file held
 - **nokia/nokia-2025-sustainability-statement.md** — file held
 - **nokia/nokia-epd-no-public-declaration.md** — no file
 - **nothing/nothing-phone-3-sustainability-report-2025.md** — file held
@@ -566,6 +579,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **tmobile/tmobile-cdp-2025.md** — file held
 - **tpt/tpt-explore-disclosure-recommendations-2024.md** — file held
 - **tpt/tpt-sector-summary-2024.md** — file held
+- **tpt/tpt-transition-planning-cycle-2024.md** — file held
 - **tsmc/tsmc-form-20-f-2025.md** — file held
 - **tuvrheinland/tuv-rheinland-cellnex-2025.md** — file held
 - **unfccc/unfccc-kyoto-protocol-1998.md** — file held

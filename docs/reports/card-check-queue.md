@@ -9,7 +9,7 @@
 - `checked` means a person read a file with the card's SHA-256 and recorded the page; `blocked` means no file with that hash was found; `open` means nobody has looked yet.
 - The `File at HEAD` column is the narrow test: a tracked file at HEAD carries the card's SHA-256. The object database and the checkout can hold the same bytes at another path, and the reason of a check names the copy that was read. A row with no such copy anywhere is `blocked` by the data, not by a person. A SHA-256 written between quotes in a card is compared without the quotes on this page; `held_files()` still returns the exact text to the other queues.
 
-## Queue (240)
+## Queue (247)
 
 | # | Card | Group | Cited | File at HEAD | Ledger rows | State | Note |
 |---:|---|---|---|---|---:|---|---|
@@ -80,188 +80,195 @@
 | 65 | `bt-climate-transition-plan-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 22, p. 23 |
 | 66 | `bt-crp-2025` | cited elsewhere | yes | yes | 0 | `checked` | contradicted, pp. 1-12 |
 | 67 | `bt-scope3-2025` | cited elsewhere | yes | yes | 0 | `checked` | confirmed, p. 2, p. 3 |
-| 68 | `cdp-full-corporate-questionnaire-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 69 | `cellnex-cdp-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 70 | `cellnex-climate-transition-plan-2026` | cited elsewhere | no | yes | 0 | `checked` | confirmed, pp. 3, 10, 11, 12 |
-| 71 | `cellnex-integrated-annual-report-2024` | cited elsewhere | yes | yes | 0 | `checked` | confirmed, p. 186 |
-| 72 | `chunghwa-tcfd-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 73 | `cisco-8011-lca-2023` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 38 |
-| 74 | `cisco-8201-sys-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 20, p. 21, p. 36 |
-| 75 | `cisco-c8300-1n1s-6t-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 20, p. 21, p. 35 |
-| 76 | `cisco-c9300-48p-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 22 |
-| 77 | `cisco-c9500-48y4c-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 36 |
-| 78 | `cisco-cw9166i-lca-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 79 | `cisco-cw9171i-lca-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 80 | `cisco-cw9178i-lca-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 81 | `cisco-ie-3105-8t2c-e-lca-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 82 | `cisco-ie-3505-8p3s-e-lca-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 83 | `cisco-ie-9310-16p8s4xe-lca-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 84 | `cisco-ir1101-k9-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 38 |
-| 85 | `cisco-iw9167e-lca-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 86 | `cisco-mds-9148v-pcf-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 2 |
-| 87 | `cisco-mx67-lca-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 88 | `cisco-n9324c-se1u-lca-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 15 (PDF p. 22), p. 16 (PDF p. 23) |
-| 89 | `ckh-cdp-2022` | cited elsewhere | no | yes | 0 | `open` |  |
-| 90 | `ckh-sr-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 91 | `ckh-tcfd-2022` | cited elsewhere | no | yes | 0 | `open` |  |
-| 92 | `commscope-equipment-racks-epd-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 93 | `commscope-hca-emea-epd-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 94 | `commscope-propel-modules-epd-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 95 | `commscope-tenio-closure-epd-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 96 | `coroama-ict-effects-methodology-part1-2020` | cited elsewhere | no | yes | 0 | `open` |  |
-| 97 | `crown-castle-environmental-data-tables-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 98 | `crown-castle-sustainability-report-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 99 | `crown-castle-tcfd-index-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 100 | `ecoinvent-3-data-quality-guideline-2013` | cited elsewhere | no | yes | 0 | `open` |  |
-| 101 | `edotco-sustainability-report-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 102 | `edquist-mobile-broadband-co2-2024` | cited elsewhere | no | yes | 0 | `open` |  |
-| 103 | `epa-egrid2023-summary-tables` | cited elsewhere | no | yes | 0 | `open` |  |
-| 104 | `epa-egrid2023-technical-guide` | cited elsewhere | no | yes | 0 | `open` |  |
-| 105 | `equinix-cdp-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 106 | `equinix-climate-risk-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 107 | `ercan-smartphone-lca-2016` | cited elsewhere | no | yes | 0 | `open` |  |
-| 108 | `eurostat-nace-rev2-2008` | cited elsewhere | no | yes | 0 | `open` |  |
-| 109 | `freitag-ict-climate-critique-2021` | cited elsewhere | no | yes | 0 | `checked` | confirmed, section "ICT's current carbon footprint" |
-| 110 | `furberg-ict-guidelines-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 111 | `gesi-digital-infrastructure-ai-2024` | cited elsewhere | no | yes | 0 | `open` |  |
-| 112 | `gri-305-emissions-2016` | cited elsewhere | no | yes | 0 | `open` |  |
-| 113 | `helios-towers-annual-report-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 114 | `helios-towers-sustainable-business-addendum-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 115 | `hpe-aruba-networking-pcf-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 116 | `ifrs-transition-guidance` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 2, p. 10, p. 15, p. 20, p. 55, p. 57, p. 58, p. 61 |
-| 117 | `ipcc-ar5-wg1-ch8-2013` | cited elsewhere | no | yes | 0 | `open` |  |
-| 118 | `ipcc-ar6-synthesis-report-2023` | cited elsewhere | no | yes | 0 | `open` |  |
-| 119 | `ipcc-ar6-wg1-ch7-2021` | cited elsewhere | no | yes | 0 | `open` |  |
-| 120 | `ipcc-sr15-spm-2018` | cited elsewhere | no | yes | 0 | `open` |  |
-| 121 | `itu-l1450-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 14, p. 37 |
-| 122 | `kddi-tcfd-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 123 | `lunden-european-telecom-operators-2022` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 18, p. 24 |
-| 124 | `malmodin-future-carbon-footprint-2013` | cited elsewhere | no | yes | 0 | `open` |  |
-| 125 | `malmodin-ict-em-2010` | cited elsewhere | no | yes | 0 | `open` |  |
-| 126 | `malmodin-ict-network-operators-2018` | cited elsewhere | no | yes | 0 | `open` |  |
-| 127 | `malmodin-ict-solutions-2030-2015` | cited elsewhere | no | yes | 0 | `open` |  |
-| 128 | `malmodin-just-measure-it-2023` | cited elsewhere | no | yes | 0 | `open` |  |
-| 129 | `malmodin-lunden-ict-em-2018` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 28 |
-| 130 | `malmodin-sweden-ict-em-2016` | cited elsewhere | no | yes | 0 | `open` |  |
-| 131 | `orange-climate-transition-plan-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 6, p. 7, p. 14 |
-| 132 | `pasek-world-wide-web-carbon-2023` | cited elsewhere | no | yes | 0 | `open` |  |
-| 133 | `phoenix-tower-sustainability-report-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 134 | `sba-sustainability-report-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 90, p. 91, p. 114, p. 115 |
-| 135 | `tds-esg-report-2023` | cited elsewhere | no | yes | 0 | `open` |  |
-| 136 | `tele2-tcfd-2023` | cited elsewhere | no | yes | 0 | `open` |  |
-| 137 | `telefonica-climate-action-plan-2026` | cited elsewhere | no | yes | 0 | `checked` | corrected, p. 7, p. 10, p. 11 |
-| 138 | `telenor-cdp-2020` | cited elsewhere | no | yes | 0 | `open` |  |
-| 139 | `telenor-climate-transition-plan-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 140 | `telia-climate-transition-plan-2026` | cited elsewhere | no | yes | 0 | `open` |  |
-| 141 | `tim-brasil-cdp-climate-response-2026` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 15, p. 151, p. 189 |
-| 142 | `tim-climate-transition-plan-2026` | cited elsewhere | yes | yes | 0 | `checked` | contradicted, printed pp. 6, 12, 17, 20 (PDF pp. 9, 15, 20, 23) |
-| 143 | `tmobile-cdp-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 144 | `tpt-sector-summary-2024` | cited elsewhere | no | yes | 0 | `open` |  |
-| 145 | `tuv-rheinland-cellnex-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 146 | `unfccc-kyoto-protocol-1998` | cited elsewhere | no | yes | 0 | `open` |  |
-| 147 | `unfccc-paris-agreement-2015` | cited elsewhere | no | yes | 0 | `open` |  |
-| 148 | `vantage-towers-sustainability-report-fy25` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 6, p. 8, p. 10, p. 46, p. 73 |
-| 149 | `verizon-tcfd-2025` | cited elsewhere | no | yes | 0 | `open` |  |
-| 150 | `vodafone-climate-transition-plan-2025-2027` | cited elsewhere | no | yes | 0 | `checked` | corrected, p. 5, p. 6, p. 9 |
-| 151 | `att-crkpi-2025` | cited elsewhere | yes | no | 3 | `checked` | confirmed, named part: "Greenhouse Gas Emissions" table, columns 2022 to 2025 |
-| 152 | `tmobile-2025` | cited elsewhere | yes | no | 2 | `checked` | confirmed, p. 3, p. 4 |
-| 153 | `airtel-brsr-fy2025-26` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 154 | `alphabet-environmental-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 155 | `amazon-sustainability-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 156 | `apple-environmental-progress-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 157 | `apple-iphone-17-per-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 158 | `asus-zenbook-s16-ux5606s-pcf-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 159 | `bt-esg-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 5 |
-| 160 | `bt-method-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 2, p. 3 |
-| 161 | `cdp-full-corporate-scoring-methodology-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 162 | `cisco-fy25-purpose-report` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 163 | `coresite-sustainability-report-2021` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 164 | `cyrusone-sustainability-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 165 | `dell-fy26-impact-by-the-numbers` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 166 | `digital-realty-impact-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 167 | `digitalbridge-esg-report-2023` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 168 | `docomo-sustainability-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 169 | `everpure-flashblade-family-pcf-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 170 | `fairphone-gen6-lca-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 171 | `fibercop-sustainability-statement-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 172 | `flexential-esg-report-fy2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 173 | `fortinet-fortigate-50g-40f-epd-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 174 | `framework-laptop-2022-lca-2023` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 175 | `frontier-sustainability-report-2023` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 176 | `ghgp-s3-twg-2026-10-08` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 1, p. 11, p. 16, p. 17 |
-| 177 | `google-pixel-11-per-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 178 | `gsma-esg-metrics-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 1, p. 4 |
-| 179 | `gsma-mobile-economy-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 180 | `gsmai-true-north-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 3 |
-| 181 | `hp-probook-4-g1i-16-pcf-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 182 | `hp-sustainability-progress-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 183 | `huawei-p40-pro-plus-environmental-information-2020` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 184 | `huawei-sustainability-addendum-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 185 | `ibm-impact-data-summary-2024` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 186 | `ibm-z16-multiframe-pcf-2023` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 187 | `intel-corporate-responsibility-report-2025-26` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 188 | `ipcc-ar6-wg3-spm-2022` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 189 | `iron-mountain-sustainability-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 190 | `kpn-climate-transition-plan-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 191 | `kpn-integrated-annual-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 192 | `lenovo-esg-report-2025-26` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 193 | `lenovo-thinkpad-e14-gen4-pcf-2022` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 194 | `lenovo-thinksystem-sr665-v3-pcf-2022` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 195 | `lg-electronics-sustainability-report-2025-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 196 | `meta-sustainability-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 197 | `microsoft-environmental-sustainability-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 198 | `microsoft-surface-laptop-business-15-8th-ecoprofile-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 199 | `mtn-fy25-climate-report` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 200 | `mtn-fy25-sustainability-report` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 201 | `mytton-network-energy-power-model-2024` | cited elsewhere | no | no | 0 | `checked` | contradicted, p. 1, pp. 13-14 |
-| 202 | `nokia-2025-sustainability-statement` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 203 | `nothing-phone-3-sustainability-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 204 | `ntt-global-data-centers-sustainability-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 205 | `nvidia-hgx-b200-pcf-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 206 | `oracle-environmental-social-impact-datasheet-fy26` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 207 | `proximus-integrated-annual-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 208 | `proximus-societal-impact-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 209 | `qts-sustainability-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 210 | `qualcomm-corporate-responsibility-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 211 | `rittal-vx25-basic-enclosure-pcf-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 212 | `samsung-electronics-sustainability-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 213 | `samsung-galaxy-s26-environmental-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 214 | `sbti-cnzs-criteria-2026` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 4, p. 5 |
-| 215 | `sbti-cnzs-v2-transition-guide-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 216 | `sbti-near-term-criteria-2026` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 9 |
-| 217 | `sbti-sop-target-validation-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 218 | `schneider-electric-sustainability-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 219 | `seagate-exos-24tb-sustainability-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 220 | `siemens-sustainability-statement-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 221 | `skt-climate-report-2025-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 222 | `skt-sustainability-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 223 | `supermicro-bigtwin-sys-621bt-dnc8r-pcf-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 224 | `swisscom-annual-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 225 | `synology-rackstation-rs3626xs-cfr-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 226 | `telefonica-ar-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 113 |
-| 227 | `telstra-bigger-picture-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 228 | `telstra-cdp-response-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 229 | `tmobile-crr-2025` | cited elsewhere | yes | no | 0 | `checked` | corrected, p. 40 |
-| 230 | `tpt-explore-disclosure-recommendations-2024` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 231 | `tsmc-form-20-f-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 232 | `vantage-data-centers-sustainability-report-2024-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 233 | `vertiv-responsible-business-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 234 | `vodafone-ar-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 7 |
-| 235 | `vodafone-esg-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 8 |
-| 236 | `western-digital-ultrastar-dc-hc555-pcf-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 237 | `xiaomi-15-series-per-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 238 | `xiaomi-annual-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 239 | `zte-sustainability-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
-| 240 | `zte-tim-hub-zxhn-h2740-epd-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 68 | `cdp-accounting-scope-2-emissions-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 69 | `cdp-full-corporate-questionnaire-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 70 | `cdp-full-corporate-scoring-methodology-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 71 | `cellnex-cdp-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 72 | `cellnex-climate-transition-plan-2026` | cited elsewhere | no | yes | 0 | `checked` | confirmed, pp. 3, 10, 11, 12 |
+| 73 | `cellnex-integrated-annual-report-2024` | cited elsewhere | yes | yes | 0 | `checked` | confirmed, p. 186 |
+| 74 | `chunghwa-tcfd-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 75 | `cisco-8011-lca-2023` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 38 |
+| 76 | `cisco-8201-sys-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 20, p. 21, p. 36 |
+| 77 | `cisco-c8300-1n1s-6t-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 20, p. 21, p. 35 |
+| 78 | `cisco-c9300-48p-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 22 |
+| 79 | `cisco-c9500-48y4c-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 36 |
+| 80 | `cisco-cw9166i-lca-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 81 | `cisco-cw9171i-lca-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 82 | `cisco-cw9178i-lca-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 83 | `cisco-ie-3105-8t2c-e-lca-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 84 | `cisco-ie-3505-8p3s-e-lca-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 85 | `cisco-ie-9310-16p8s4xe-lca-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 86 | `cisco-ir1101-k9-lca-2024` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 21, p. 22, p. 38 |
+| 87 | `cisco-iw9167e-lca-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 88 | `cisco-mds-9148v-pcf-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 2 |
+| 89 | `cisco-mx67-lca-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 90 | `cisco-n9324c-se1u-lca-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 15 (PDF p. 22), p. 16 (PDF p. 23) |
+| 91 | `ckh-cdp-2022` | cited elsewhere | no | yes | 0 | `open` |  |
+| 92 | `ckh-sr-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 93 | `ckh-tcfd-2022` | cited elsewhere | no | yes | 0 | `open` |  |
+| 94 | `commscope-equipment-racks-epd-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 95 | `commscope-hca-emea-epd-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 96 | `commscope-propel-modules-epd-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 97 | `commscope-tenio-closure-epd-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 98 | `coroama-ict-effects-methodology-part1-2020` | cited elsewhere | no | yes | 0 | `open` |  |
+| 99 | `crown-castle-environmental-data-tables-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 100 | `crown-castle-sustainability-report-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 101 | `crown-castle-tcfd-index-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 102 | `ecoinvent-3-data-quality-guideline-2013` | cited elsewhere | no | yes | 0 | `open` |  |
+| 103 | `edotco-sustainability-report-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 104 | `edquist-mobile-broadband-co2-2024` | cited elsewhere | no | yes | 0 | `open` |  |
+| 105 | `epa-egrid2023-summary-tables` | cited elsewhere | no | yes | 0 | `open` |  |
+| 106 | `epa-egrid2023-technical-guide` | cited elsewhere | no | yes | 0 | `open` |  |
+| 107 | `equinix-cdp-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 108 | `equinix-climate-risk-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 109 | `ercan-smartphone-lca-2016` | cited elsewhere | no | yes | 0 | `open` |  |
+| 110 | `eu-taxonomy-regulation-2020-852` | cited elsewhere | no | yes | 0 | `open` |  |
+| 111 | `eurostat-nace-rev2-2008` | cited elsewhere | no | yes | 0 | `open` |  |
+| 112 | `freitag-ict-climate-critique-2021` | cited elsewhere | no | yes | 0 | `checked` | confirmed, section "ICT's current carbon footprint" |
+| 113 | `furberg-ict-guidelines-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 114 | `gesi-digital-infrastructure-ai-2024` | cited elsewhere | no | yes | 0 | `open` |  |
+| 115 | `gri-305-emissions-2016` | cited elsewhere | no | yes | 0 | `open` |  |
+| 116 | `gsma-climate-transition-planning-guidance-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 117 | `gsma-mobile-economy-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 118 | `gsma-mobile-economy-europe-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 119 | `helios-towers-annual-report-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 120 | `helios-towers-sustainable-business-addendum-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 121 | `hpe-aruba-networking-pcf-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 122 | `ifrs-transition-guidance` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 2, p. 10, p. 15, p. 20, p. 55, p. 57, p. 58, p. 61 |
+| 123 | `ipcc-ar5-wg1-ch8-2013` | cited elsewhere | no | yes | 0 | `open` |  |
+| 124 | `ipcc-ar6-synthesis-report-2023` | cited elsewhere | no | yes | 0 | `open` |  |
+| 125 | `ipcc-ar6-wg1-ch7-2021` | cited elsewhere | no | yes | 0 | `open` |  |
+| 126 | `ipcc-ar6-wg3-spm-2022` | cited elsewhere | no | yes | 0 | `open` |  |
+| 127 | `ipcc-sr15-spm-2018` | cited elsewhere | no | yes | 0 | `open` |  |
+| 128 | `itu-l1450-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 14, p. 37 |
+| 129 | `kddi-tcfd-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 130 | `lunden-european-telecom-operators-2022` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 18, p. 24 |
+| 131 | `malmodin-future-carbon-footprint-2013` | cited elsewhere | no | yes | 0 | `open` |  |
+| 132 | `malmodin-ict-em-2010` | cited elsewhere | no | yes | 0 | `open` |  |
+| 133 | `malmodin-ict-network-operators-2018` | cited elsewhere | no | yes | 0 | `open` |  |
+| 134 | `malmodin-ict-solutions-2030-2015` | cited elsewhere | no | yes | 0 | `open` |  |
+| 135 | `malmodin-just-measure-it-2023` | cited elsewhere | no | yes | 0 | `open` |  |
+| 136 | `malmodin-lunden-ict-em-2018` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 1, p. 28 |
+| 137 | `malmodin-sweden-ict-em-2016` | cited elsewhere | no | yes | 0 | `open` |  |
+| 138 | `ngmn-energy-management-flexibility-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 139 | `ngmn-metering-ran-transport-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 140 | `orange-climate-transition-plan-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 6, p. 7, p. 14 |
+| 141 | `pasek-world-wide-web-carbon-2023` | cited elsewhere | no | yes | 0 | `open` |  |
+| 142 | `phoenix-tower-sustainability-report-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 143 | `sba-sustainability-report-2025` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 90, p. 91, p. 114, p. 115 |
+| 144 | `sbti-cnzs-v2-transition-guide-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 145 | `sbti-sop-target-validation-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 146 | `tds-esg-report-2023` | cited elsewhere | no | yes | 0 | `open` |  |
+| 147 | `tele2-tcfd-2023` | cited elsewhere | no | yes | 0 | `open` |  |
+| 148 | `telefonica-climate-action-plan-2026` | cited elsewhere | no | yes | 0 | `checked` | corrected, p. 7, p. 10, p. 11 |
+| 149 | `telenor-cdp-2020` | cited elsewhere | no | yes | 0 | `open` |  |
+| 150 | `telenor-climate-transition-plan-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 151 | `telia-climate-transition-plan-2026` | cited elsewhere | no | yes | 0 | `open` |  |
+| 152 | `tim-brasil-cdp-climate-response-2026` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 15, p. 151, p. 189 |
+| 153 | `tim-climate-transition-plan-2026` | cited elsewhere | yes | yes | 0 | `checked` | contradicted, printed pp. 6, 12, 17, 20 (PDF pp. 9, 15, 20, 23) |
+| 154 | `tmobile-cdp-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 155 | `tpt-explore-disclosure-recommendations-2024` | cited elsewhere | no | yes | 0 | `open` |  |
+| 156 | `tpt-sector-summary-2024` | cited elsewhere | no | yes | 0 | `open` |  |
+| 157 | `tpt-transition-planning-cycle-2024` | cited elsewhere | no | yes | 0 | `open` |  |
+| 158 | `tuv-rheinland-cellnex-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 159 | `unfccc-kyoto-protocol-1998` | cited elsewhere | no | yes | 0 | `open` |  |
+| 160 | `unfccc-paris-agreement-2015` | cited elsewhere | no | yes | 0 | `open` |  |
+| 161 | `vantage-towers-sustainability-report-fy25` | cited elsewhere | no | yes | 0 | `checked` | confirmed, p. 6, p. 8, p. 10, p. 46, p. 73 |
+| 162 | `verizon-tcfd-2025` | cited elsewhere | no | yes | 0 | `open` |  |
+| 163 | `vodafone-climate-transition-plan-2025-2027` | cited elsewhere | no | yes | 0 | `checked` | corrected, p. 5, p. 6, p. 9 |
+| 164 | `att-crkpi-2025` | cited elsewhere | yes | no | 3 | `checked` | confirmed, named part: "Greenhouse Gas Emissions" table, columns 2022 to 2025 |
+| 165 | `tmobile-2025` | cited elsewhere | yes | no | 2 | `checked` | confirmed, p. 3, p. 4 |
+| 166 | `airtel-brsr-fy2025-26` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 167 | `alphabet-environmental-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 168 | `amazon-sustainability-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 169 | `apple-environmental-progress-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 170 | `apple-iphone-17-per-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 171 | `asus-zenbook-s16-ux5606s-pcf-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 172 | `bt-esg-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 5 |
+| 173 | `bt-method-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 2, p. 3 |
+| 174 | `cisco-fy25-purpose-report` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 175 | `coresite-sustainability-report-2021` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 176 | `cyrusone-sustainability-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 177 | `dell-fy26-impact-by-the-numbers` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 178 | `digital-realty-impact-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 179 | `digitalbridge-esg-report-2023` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 180 | `docomo-sustainability-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 181 | `everpure-flashblade-family-pcf-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 182 | `fairphone-gen6-lca-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 183 | `fibercop-sustainability-statement-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 184 | `flexential-esg-report-fy2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 185 | `fortinet-fortigate-50g-40f-epd-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 186 | `framework-laptop-2022-lca-2023` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 187 | `frontier-sustainability-report-2023` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 188 | `ghgp-s3-twg-2026-10-08` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 1, p. 11, p. 16, p. 17 |
+| 189 | `google-pixel-11-per-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 190 | `gsma-esg-metrics-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 1, p. 4 |
+| 191 | `gsmai-true-north-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 3 |
+| 192 | `hp-probook-4-g1i-16-pcf-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 193 | `hp-sustainability-progress-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 194 | `huawei-p40-pro-plus-environmental-information-2020` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 195 | `huawei-sustainability-addendum-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 196 | `ibm-impact-data-summary-2024` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 197 | `ibm-z16-multiframe-pcf-2023` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 198 | `intel-corporate-responsibility-report-2025-26` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 199 | `iron-mountain-sustainability-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 200 | `kpn-climate-transition-plan-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 201 | `kpn-integrated-annual-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 202 | `lenovo-esg-report-2025-26` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 203 | `lenovo-thinkpad-e14-gen4-pcf-2022` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 204 | `lenovo-thinksystem-sr665-v3-pcf-2022` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 205 | `lg-electronics-sustainability-report-2025-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 206 | `meta-sustainability-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 207 | `microsoft-environmental-sustainability-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 208 | `microsoft-surface-laptop-business-15-8th-ecoprofile-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 209 | `mtn-fy25-climate-report` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 210 | `mtn-fy25-sustainability-report` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 211 | `mytton-network-energy-power-model-2024` | cited elsewhere | no | no | 0 | `checked` | contradicted, p. 1, pp. 13-14 |
+| 212 | `nokia-2025-sustainability-statement` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 213 | `nothing-phone-3-sustainability-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 214 | `ntt-global-data-centers-sustainability-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 215 | `nvidia-hgx-b200-pcf-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 216 | `oracle-environmental-social-impact-datasheet-fy26` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 217 | `proximus-integrated-annual-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 218 | `proximus-societal-impact-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 219 | `qts-sustainability-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 220 | `qualcomm-corporate-responsibility-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 221 | `rittal-vx25-basic-enclosure-pcf-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 222 | `samsung-electronics-sustainability-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 223 | `samsung-galaxy-s26-environmental-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 224 | `sbti-cnzs-criteria-2026` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 4, p. 5 |
+| 225 | `sbti-near-term-criteria-2026` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 9 |
+| 226 | `schneider-electric-sustainability-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 227 | `seagate-exos-24tb-sustainability-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 228 | `siemens-sustainability-statement-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 229 | `skt-climate-report-2025-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 230 | `skt-sustainability-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 231 | `supermicro-bigtwin-sys-621bt-dnc8r-pcf-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 232 | `swisscom-annual-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 233 | `synology-rackstation-rs3626xs-cfr-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 234 | `telefonica-ar-2024` | cited elsewhere | no | no | 0 | `checked` | confirmed, p. 113 |
+| 235 | `telstra-bigger-picture-report-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 236 | `telstra-cdp-response-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 237 | `tmobile-crr-2025` | cited elsewhere | yes | no | 0 | `checked` | corrected, p. 40 |
+| 238 | `tsmc-form-20-f-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 239 | `vantage-data-centers-sustainability-report-2024-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 240 | `vertiv-responsible-business-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 241 | `vodafone-ar-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 7 |
+| 242 | `vodafone-esg-2025` | cited elsewhere | yes | no | 0 | `checked` | confirmed, p. 8 |
+| 243 | `western-digital-ultrastar-dc-hc555-pcf-2026` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 244 | `xiaomi-15-series-per-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 245 | `xiaomi-annual-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 246 | `zte-sustainability-report-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
+| 247 | `zte-tim-hub-zxhn-h2740-epd-2025` | cited elsewhere | no | no | 0 | `blocked` | no tracked file under `.verify/` has the card's SHA-256 |
 
 ## Count
 
 | State | Cards |
 |---|---:|
-| `open` | 68 |
+| `open` | 81 |
 | `checked` | 95 |
-| `blocked` | 77 |
-| **Total** | **240** |
+| `blocked` | 71 |
+| **Total** | **247** |
 
 ## Checks recorded
 
@@ -370,7 +377,6 @@
 - **`apple-environmental-progress-report-2026`** — no tracked file under `.verify/` has the card's SHA-256
 - **`apple-iphone-17-per-2025`** — no tracked file under `.verify/` has the card's SHA-256
 - **`asus-zenbook-s16-ux5606s-pcf-2025`** — no tracked file under `.verify/` has the card's SHA-256
-- **`cdp-full-corporate-scoring-methodology-2025`** — no tracked file under `.verify/` has the card's SHA-256
 - **`cisco-fy25-purpose-report`** — no tracked file under `.verify/` has the card's SHA-256
 - **`coresite-sustainability-report-2021`** — no tracked file under `.verify/` has the card's SHA-256
 - **`cyrusone-sustainability-report-2026`** — no tracked file under `.verify/` has the card's SHA-256
@@ -386,7 +392,6 @@
 - **`framework-laptop-2022-lca-2023`** — no tracked file under `.verify/` has the card's SHA-256
 - **`frontier-sustainability-report-2023`** — no tracked file under `.verify/` has the card's SHA-256
 - **`google-pixel-11-per-2026`** — no tracked file under `.verify/` has the card's SHA-256
-- **`gsma-mobile-economy-2026`** — no tracked file under `.verify/` has the card's SHA-256
 - **`hp-probook-4-g1i-16-pcf-2026`** — no tracked file under `.verify/` has the card's SHA-256
 - **`hp-sustainability-progress-report-2025`** — no tracked file under `.verify/` has the card's SHA-256
 - **`huawei-p40-pro-plus-environmental-information-2020`** — no tracked file under `.verify/` has the card's SHA-256
@@ -394,7 +399,6 @@
 - **`ibm-impact-data-summary-2024`** — no tracked file under `.verify/` has the card's SHA-256
 - **`ibm-z16-multiframe-pcf-2023`** — no tracked file under `.verify/` has the card's SHA-256
 - **`intel-corporate-responsibility-report-2025-26`** — no tracked file under `.verify/` has the card's SHA-256
-- **`ipcc-ar6-wg3-spm-2022`** — no tracked file under `.verify/` has the card's SHA-256
 - **`iron-mountain-sustainability-report-2025`** — no tracked file under `.verify/` has the card's SHA-256
 - **`kpn-climate-transition-plan-2025`** — no tracked file under `.verify/` has the card's SHA-256
 - **`kpn-integrated-annual-report-2025`** — no tracked file under `.verify/` has the card's SHA-256
@@ -419,8 +423,6 @@
 - **`rittal-vx25-basic-enclosure-pcf-2025`** — no tracked file under `.verify/` has the card's SHA-256
 - **`samsung-electronics-sustainability-report-2026`** — no tracked file under `.verify/` has the card's SHA-256
 - **`samsung-galaxy-s26-environmental-report-2026`** — no tracked file under `.verify/` has the card's SHA-256
-- **`sbti-cnzs-v2-transition-guide-2026`** — no tracked file under `.verify/` has the card's SHA-256
-- **`sbti-sop-target-validation-2026`** — no tracked file under `.verify/` has the card's SHA-256
 - **`schneider-electric-sustainability-report-2025`** — no tracked file under `.verify/` has the card's SHA-256
 - **`seagate-exos-24tb-sustainability-report-2026`** — no tracked file under `.verify/` has the card's SHA-256
 - **`siemens-sustainability-statement-2026`** — no tracked file under `.verify/` has the card's SHA-256
@@ -431,7 +433,6 @@
 - **`synology-rackstation-rs3626xs-cfr-2026`** — no tracked file under `.verify/` has the card's SHA-256
 - **`telstra-bigger-picture-report-2026`** — no tracked file under `.verify/` has the card's SHA-256
 - **`telstra-cdp-response-2025`** — no tracked file under `.verify/` has the card's SHA-256
-- **`tpt-explore-disclosure-recommendations-2024`** — no tracked file under `.verify/` has the card's SHA-256
 - **`tsmc-form-20-f-2025`** — no tracked file under `.verify/` has the card's SHA-256
 - **`vantage-data-centers-sustainability-report-2024-2025`** — no tracked file under `.verify/` has the card's SHA-256
 - **`vertiv-responsible-business-report-2025`** — no tracked file under `.verify/` has the card's SHA-256

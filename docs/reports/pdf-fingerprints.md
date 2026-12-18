@@ -51,6 +51,7 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `bt-esg-2025` | `7e0f1bf756c8aba8769d5a2b2243e075f933a30eb1d79b3d350344288f0fec01` | `—` | no PDF held with this SHA-256 |
 | `bt-method-2025` | `1c8d4ad1f6eabfc08bd1066a8ae46d0cceb4e050edf1ae0c1f36678a67295bd4` | `—` | no PDF held with this SHA-256 |
 | `bt-scope3-2025` | `f8921e9ac02632c5c80e637271eeb323430bfe6700b39b0b211c0f3f07ab79fc` | `2394f9115eae571b878024317f78b5575d23d598d501713f0e2ca390acb2ee1b` | held PDF |
+| `cdp-accounting-scope-2-emissions-2026` | `5fa4720594d24d6c9d23c499a76fab30ee87dbb28e8f51d3dac79dc01f424b57` | `f6609aebb481d7b3bc7c1c48ed7ba116415dd32eedc33bc65730ba34e3924069` | held PDF |
 | `cdp-full-corporate-questionnaire-2026` | `134b0032079ef7d0aec7cb114774f1614219783f7d1cf7edf836c8ba2df79265` | `87618c9e9e559b9f5143299cfb03b18936858fee1b9c3de8973481d3ba01b5b9` | held PDF |
 | `cdp-full-corporate-scoring-methodology-2025` | `2be0934195a61dda1519bcd3b669f1c20376ba9f57e95e4d57c076828a8d8dc1` | `d03aa686d54bc841e4df6e0242bd06306a5c540dc9c62ea14996fc6aa1c29fa2` | held PDF |
 | `cellnex-2024` | `34f0e67e141d562095f368a7373d0948c2a4f731195b5303a7d09701fe2aede8` | `8528d518c8ce3957ba04d2cd80fd96f80049acb63c1ce2bb3ef0187c8ef2aa96` | held PDF |
@@ -123,6 +124,7 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `esrs-2026-1563` | `cff2ff88c4afc0e9120bfcacc078ddee1b16a99521ab964869d0e62dd31cd3d5` | `10e569f7791e6a329bd994e477afc91445165b318cfdf16fdb761ef5e0a31058` | held PDF |
 | `esrs-vc-2026-1560` | `—` | `—` | no SHA-256 declared |
 | `eu-dc-2024` | `8d14e946f76d9c7c41116dd0228addba16053e7221cbf96d103863f349599f34` | `7f8f190fe3d42857ffd3b32e732b8b5939e425a30daab1c6e88112f416e56663` | held PDF |
+| `eu-taxonomy-regulation-2020-852` | `06afd11332ef1f019d83d56aa446c66b4ccff760c7ac58107d295ddf5e384d95` | `3cd959f9fb1b5427bba5dcd79b73eef2a4a7ea9483373e4a8af9d475815b1079` | held PDF |
 | `eurostat-nace-rev2-2008` | `452982566cfcb4ee4f0e20d19395cb9c81726828b3bce48fdf4a0c7efc3a2302` | `aa7fc06571d91932ee2e763aa74f4d81f7142bd733481ea0fa38fa26a89cddd1` | held PDF |
 | `everpure-flashblade-family-pcf-2026` | `2eaff3d37a72e40b130558643cc4e3e6333956701a9d3e343d8ac82ca1034e81` | `—` | no PDF held with this SHA-256 |
 | `fairphone-gen6-lca-2026` | `e02002bdb5e9c2670f4ba380e96b34c4aed566a2411e9160898d3c5f36c3faca` | `—` | no PDF held with this SHA-256 |
@@ -148,11 +150,13 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `google-pixel-11-per-2026` | `cfe5b8de1cd351f86436477e8e435f65723a1ebeccc4d26034b1b6e7482ffa73` | `—` | no PDF held with this SHA-256 |
 | `gri-305-emissions-2016` | `fd6c10b99940e4ab96ba810658cebf182e7c0389af71f7444fa9ecf2038c3a1c` | `dd16a82bb50e5d15b0ae6ca9bb9062256188df1739cc1574131ba86f5c5297d1` | held PDF |
 | `gsma-circ` | `378e1857e25fabd9d5db7651d18cc143d626533b168f23ed2ac28d9d0b8f24eb` | `22780e41bf4460ef66dd440358fa99a90e7732e87c49b3c34a3cd7af299ac567` | held PDF |
+| `gsma-climate-transition-planning-guidance-2025` | `dcfdc2e2fc2807233bb12f42c07516b6d2623363ccfe2a6ac8544c8995404b3b` | `869dec3eb53f00b750eeae2e0559d8bb0ce9041334302b175de8c1dc84427078` | held PDF |
 | `gsma-esg-metrics-2024` | `5b80120e7ee290574af305c0070565068cea4a9b6757f213b72fbdb853bab74f` | `—` | no PDF held with this SHA-256 |
 | `gsma-mnz-2024` | `551f39b05e5743545e87796920aaf3ec25c0d3913d848776b7cec5032f7d55f4` | `c4821892bce52baae4b4d5089955439e42b5dfd65709c1054b7f688550bb0b79` | held PDF |
 | `gsma-mnz-2025` | `4dc1fa012ed6169c029f1bd8056f1324a970f5a01c1c90a1024c9cb820bd766b` | `d84514da38ab24a7bcc62a597363602399c1ef9accd141aa96db73a4cad0cecf` | held PDF |
 | `gsma-mnz-2026` | `e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30` | `5c7d8c9d74c844d78de6debf58a5090bb513028ed7cd8aaa66dfc2fa1f1f58f2` | held PDF |
 | `gsma-mobile-economy-2026` | `e569ef7afe8725747faf7211fa5ce36f3c6eec4258a9d9fb32a9f7985e54aaf3` | `23c7fbfafbc41a11d13f7bae2464ffdb7997c0331f93a4709a24a71667c3fb1c` | held PDF |
+| `gsma-mobile-economy-europe-2026` | `b1ea86a44f9f8bc869c90141e3d646fa6dc4bdde7e38584ec0f94b6d965e4bfe` | `edee2c1e0ac9311f4a32294789da0367e87baaf880e6120898913cdb0643407f` | held PDF |
 | `gsmai-5g-energy-2020` | `—` | `—` | metadata-only card (no file held) |
 | `gsmai-going-green-2e-2023` | `—` | `—` | no SHA-256 declared |
 | `gsmai-going-green-4e-2025` | `—` | `—` | metadata-only card (no file held) |
@@ -217,7 +221,9 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `mtn-fy25-climate-report` | `7f498f41a3e56af2b6cb2acd79da75c4464bf45eaae5754d17435aa329845e15` | `—` | no PDF held with this SHA-256 |
 | `mtn-fy25-sustainability-report` | `50e988eef76216e9fd31a78a3bac1c118ac6b6ba50a097a89503c4a9074261ef` | `—` | no PDF held with this SHA-256 |
 | `mytton-network-energy-power-model-2024` | `b1364d0f2780ce974420758f34ec7d890aec09b73d278928a9b4403010fa18fb` | `—` | no PDF held with this SHA-256 |
+| `ngmn-energy-management-flexibility-2025` | `30712ab712cbc29ed1520bc32dc4d5858c1969eec80c46d7bfd5fc8c519d94b8` | `7b12a841a4cfd82d9208dee7a26901f38f13f80c7dadcfc3fa85988240d7b28b` | held PDF |
 | `ngmn-esr` | `acccba65fc21e87b6d334400c80abfce227cb89a51c2285137fb8014fa026487` | `f489c4eff7a5ef306108b6ee2abb2e3d21715a46508f8aded72d160825f1e758` | held PDF |
+| `ngmn-metering-ran-transport-2025` | `ffcdf0f56ec9cf75f04a46fd6e3a7d817c23058866aa326374bb8170369c56a9` | `cd5ab176603474b6765ea207c2a2dfe6548a1e5bbf2320f4b50005edbdad2723` | held PDF |
 | `nokia-2025-sustainability-statement` | `52b766ab1576ff6d4a3bb81f2436597ad4e17c3789bc83fc46f269bb258e49e0` | `—` | no PDF held with this SHA-256 |
 | `nokia-epd-no-public-declaration` | `—` | `—` | metadata-only card (no file held) |
 | `nothing-phone-3-sustainability-report-2025` | `f5a70d15a53ed8f24d3e64814a5de0bdff2ffa25eb257f23db5614731bc8cfe5` | `—` | no PDF held with this SHA-256 |
@@ -286,6 +292,7 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `tpt-disclosure-framework-2023` | `8749b172c99037e1b192b1f3f508327f631126831b931a7df4dfd910342981da` | `52d7e922366049b2ab79411f8c484dcf024c5bb259c97c6b37964e479fa823e3` | held PDF |
 | `tpt-explore-disclosure-recommendations-2024` | `fb3df7788a595cd51672aec47d8d8301c1c75de47511ca81dda9465df7b6bb69` | `f3f8fc0b317fb6b132dc67a86628f674e162bad6197ad7c1e505ae098d95a0f3` | held PDF |
 | `tpt-sector-summary-2024` | `604fa946d23d8e81b0a66cabdb6264cf89ddffd5ec4fa25d6a96124f97a24f12` | `c868f31a3fc198b40a04ac7476d640602befc097902f0c940f3886ecd7043927` | held PDF |
+| `tpt-transition-planning-cycle-2024` | `9883ac373a190491dc8be853baa3f893c7be62432061251886ebadf88d614c96` | `0190fa9993a1df6d216ff64f02428ee8cc170746ea61edb586ad5a8dff004342` | held PDF |
 | `tsmc-form-20-f-2025` | `4e7d9761ac1b1a2e061cd81349a18c0123d0e73fcfed64ae29e8091b282ef847` | `—` | no PDF held with this SHA-256 |
 | `tuv-rheinland-cellnex-2025` | `86154a355b8bf111665ec441491fe7d4b0b48a123df0dc4fbee91a833e37f1ef` | `4a68b8ba3c695b4d5939e8594bf838818cf5898756b4174ff93bba114fd5c088` | held PDF |
 | `unctad-der-2024` | `122eba07e8727dc1f973a71a6601a08acd51936f271aeb055bac5f44b42f9fe4` | `—` | no PDF held with this SHA-256 |
@@ -309,4 +316,4 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `zte-sustainability-report-2025` | `92834286642977d465078051b0ea81baf79046fca50d85095d79ea5c12102481` | `—` | no PDF held with this SHA-256 |
 | `zte-tim-hub-zxhn-h2740-epd-2025` | `02189a249e4af7a9abd845269bda0de43e74dc6474ec0d3cb951a9ee40ffb44d` | `—` | no PDF held with this SHA-256 |
 
-Totals: 282 source cards, 149 with a held PDF and a fingerprint, 133 without a held PDF.
+Totals: 289 source cards, 156 with a held PDF and a fingerprint, 133 without a held PDF.
