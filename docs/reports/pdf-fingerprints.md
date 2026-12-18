@@ -55,6 +55,7 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `cdp-conversion-fuel-data-mwh-2026` | `57d5eaa79a154ab322f7776346409aebbd6a824e7cd337b7c9ce7ebbd9b4ab69` | `20f353c7220232e9e42ab622e8dad0359f1a9991dd94e25e426b83bfc34a5363` | held PDF |
 | `cdp-full-corporate-questionnaire-2026` | `134b0032079ef7d0aec7cb114774f1614219783f7d1cf7edf836c8ba2df79265` | `87618c9e9e559b9f5143299cfb03b18936858fee1b9c3de8973481d3ba01b5b9` | held PDF |
 | `cdp-full-corporate-scoring-methodology-2025` | `2be0934195a61dda1519bcd3b669f1c20376ba9f57e95e4d57c076828a8d8dc1` | `d03aa686d54bc841e4df6e0242bd06306a5c540dc9c62ea14996fc6aa1c29fa2` | held PDF |
+| `cdp-renewable-electricity-procurement-insight-2023` | `cdef900fc8b5ba7cb07e927b864f9b32efa1dc25dadf1f18d198a1018e929f0b` | `7d0c7ae8e265d3af503d20783e50cffd7c3dfeaa27339e6333092245a438be62` | held PDF |
 | `cdp-scope3-categories-by-sector-2026` | `7877297ec83f676fab6d1a6809916612bc93787900f41b97ef0323c2c5ef5b87` | `d9a2b983bfdb6643e39f9e3e5298269d9f57a08bc605950f048206c91d06e824` | held PDF |
 | `cdp-transition-plans-2026` | `93e5727d0ea43c5af9ae8e4d0f10991c187e1d1b1b1e718ef7aaea8b7d2658a6` | `61d10a2e11c9588687da11793f5b002f1114185f2fd518ca4f32a97dd2c40720` | held PDF |
 | `cellnex-2024` | `34f0e67e141d562095f368a7373d0948c2a4f731195b5303a7d09701fe2aede8` | `8528d518c8ce3957ba04d2cd80fd96f80049acb63c1ce2bb3ef0187c8ef2aa96` | held PDF |
@@ -114,9 +115,11 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `ecorating-statistics-2025` | `40d54cc0d80dd2708f3e10078e897c0d7af1fe1c962ab5f3f9be7fb522b946a9` | `b3dc39e47da7b9f2efeaeb750cebf253456899c0a4ce8042da1db5f606c5b78c` | held PDF |
 | `edotco-sustainability-report-2025` | `966be91b946aaa7a159f34f3f345762d989986f8f54556db6b839ec54e0b6257` | `4b1510167bd9009761788341685ce42137c4717657c2d54d3660c7480d7dc396` | held PDF |
 | `edquist-mobile-broadband-co2-2024` | `09d6542e4eb8cb556bd0c3743dcffcf94a13444500bab3387b5bcc436edbbccb` | `070087bd1a427430701a3288e3000e21525694e41bd3c5b43aed901c5630e4a4` | held PDF |
+| `epa-direct-emissions-stationary-combustion-2023` | `9e9899f728932125543d85f97f71f11d4928580e7ca17ae9858f4c34d0a9c124` | `98dc8d3bae796710f8d4103f428187e1950957abeb76d9ca373e03d39f1a2a1a` | held PDF |
 | `epa-egrid2023-summary-tables` | `113fe8e8741c3ff6e8c533b4a5d442fecfa1bf919eb41a55bb4e86d9fb656cea` | `d5f1372b000f2ab2a65c40334acaf82ea954059cc3e325c07bc1325bc3ca8f06` | held PDF |
 | `epa-egrid2023-technical-guide` | `12164c665217f1b4d00ac6a8115a3806710dab79993d02959cdf7f7f66abd841` | `28178389e6f67d4ba2e28d4ec63e1cc92c85ba5aa0ac5036f532b2d398b55a29` | held PDF |
 | `epa-ghg-emission-factors-hub-2025` | `5d07c678fae6783623acb1e23faa4a7c46268ee6c5a0654c9e49c50de7caf924` | `5378d3abe398ac93c05604e7d7e0157da99cc247bd5392cc5147aae318a3c732` | held PDF |
+| `epa-indirect-emissions-purchased-electricity-2023` | `14159d202f33dc9953bced7d8acdb53c8affd4b4260e2e0c8482f1b174f28cf3` | `33ada272081e2e7665a247e2a40b294da3cb8793f4e2aee57c3fdd1c3a382681` | held PDF |
 | `equinix-2025` | `671918e33325970f031d4e610446ca245d28b0e4f00d9e417a74155a2e95e049` | `20eca7f4474fc5966ac7abf8b82e72ffb0fca2559cd68d1cca172c20499a10c9` | held PDF |
 | `equinix-cdp-2026` | `5c172bac4b2341ee1e772f533db15fdc0ef9dca52ee38845519adaf8066dc6c9` | `9764a210785fd6eec174dd9a918a3986e2b991d8e542514a819379bcfc14d936` | held PDF |
 | `equinix-climate-risk-2025` | `bad3bee7d0bd16eb718ad32daa80702cf55887112d5f506225796693c98d05a9` | `4a311a08648672df7698a182f582ecab5af45b46eb40736241eaf4960a0d73c3` | held PDF |
@@ -150,14 +153,17 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `ghgp-s3-p1-2026` | `d336006713137d2088ac377a3ce6b562ab03bed8c9a818f347670a47ffc146b9` | `—` | no PDF held with this SHA-256 |
 | `ghgp-s3-twg-2026-10-08` | `544b8e6f26a26435f65514d4f61a9c5fb0c9c78791bea054bed95828200d91c8` | `—` | no PDF held with this SHA-256 |
 | `ghgp-scope2-guidance-2015` | `b4f17030e5d723d5b9b65ed85592c5449dafe4f798eb845ed9db0465893c894a` | `24787d2521a07b2262566dafe49fe8c0fea4f9d97f363d60757283c72016884f` | held PDF |
+| `ghgp-scope2-twg-workshop-summary-2026` | `10930903729ae7cc46dbaafddddef333dd0c71cf0283bb5ee6cc94f9311da939` | `3aa1028dc36171a7cfc51a0ada4b5ff188ee6df1bc885db2e41fe4cf17187eb2` | held PDF |
 | `ghgp-scope2-workshop-outcomes-2026` | `e7f47f4763eb6b6bb3c664d82757defab146b0bcfe54d18ace588fa69e3f55b4` | `b980cb6472fa4f04fc046bce1457adb9ca4509b20909bdfb3cdd8ab7985d010d` | held PDF |
 | `ghgp-scope3-calculation-guidance-2013` | `d231248e0d64a9b500164ca45bba1509020e54de813a9fb97439d5ee02265432` | `a1ccdf381cc0c0908da5948c310b42dc69bfe57dc0d1d7d7b070ca96d747ad31` | held PDF |
 | `ghgp-scope3-standard-2011` | `c748e35216aedd90fff3dc580b233f37cbaf9e6cefd211c88e92965bded54b91` | `779ac98f1fb775adcaf3fbb337fb00699ef3649d62992b99610761efe2de1f45` | held PDF |
 | `google-pixel-11-per-2026` | `cfe5b8de1cd351f86436477e8e435f65723a1ebeccc4d26034b1b6e7482ffa73` | `—` | no PDF held with this SHA-256 |
 | `gri-103-energy-2025` | `0de8c902906e4dc9f282d5600c2fed20e34b53ab4ee2df554cc0841110f34df0` | `8e4954ecdb5317cc5a23d487afea77a0b4e074b26be04c744e7a92b857ab280d` | held PDF |
 | `gri-302-energy-2016` | `0dcb278efdff5323f116fc4e5815b978f64ea3337b40e61f03a96a1cbccafb62` | `c8682dc970e1af3deafeabbffb11cdee04f5a6d58a650cc2296488cdc438f3b1` | held PDF |
+| `gri-303-water-effluents-2018` | `f51de08431cd5abcffb5fd37f70549eb3ba0c6c7a645af2ed8a9b7a3d722493c` | `7f3a8e1b36231bef2836e5fe91db23113ce87b54aadf0ea5df48ae8dd3f0d788` | held PDF |
 | `gri-305-emissions-2016` | `fd6c10b99940e4ab96ba810658cebf182e7c0389af71f7444fa9ecf2038c3a1c` | `dd16a82bb50e5d15b0ae6ca9bb9062256188df1739cc1574131ba86f5c5297d1` | held PDF |
 | `gri-306-waste-2020` | `29912998398a42a5152a47aceaffbf8892a6aec4ad8e766ee9661299559a63de` | `75257be47a45bd645656c38075b583fb0b76dcc41cd8ba4007c9d06b458c0124` | held PDF |
+| `gri-308-supplier-environmental-assessment-2016` | `51cd0d91694b9e91dca986b83d21ba499beaf7711cc20a7109c956e3b5e56ad8` | `9ae1e7c2a32876721a396f9b8e9153f394431c56b7898fd41f976117733b47ed` | held PDF |
 | `gri-climate-change-2025` | `b082ea90a6f240a7d9fad443bdea3358381ba6fe85d4515f5c79c3a8420703ec` | `af05d5dea04d36060f18f99e6584392ecb24fc516503fdf2ce5a62e1490ac40b` | held PDF |
 | `gsma-circ` | `378e1857e25fabd9d5db7651d18cc143d626533b168f23ed2ac28d9d0b8f24eb` | `22780e41bf4460ef66dd440358fa99a90e7732e87c49b3c34a3cd7af299ac567` | held PDF |
 | `gsma-climate-transition-planning-guidance-2025` | `dcfdc2e2fc2807233bb12f42c07516b6d2623363ccfe2a6ac8544c8995404b3b` | `869dec3eb53f00b750eeae2e0559d8bb0ce9041334302b175de8c1dc84427078` | held PDF |
@@ -271,6 +277,7 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `sbti-cnzs-v2-2026` | `3f61766aa5c0411de8b09106aecfd549dcf075bf59bec3e47fdb59db64af0a1d` | `59791a94af6ca74c450866120ce19461be221e04e53710274f0de005d7ea5e6e` | held PDF |
 | `sbti-cnzs-v2-main-changes-2026` | `94d1ea1db62690797c57e6039a62c3aaf8ca336e2e2827343e0c9f65405aabf8` | `17f3f846956ab981863711c0434cba0736bca04d4d89bcdca8eb52e9bd4530c2` | held PDF |
 | `sbti-cnzs-v2-transition-guide-2026` | `ee4b36a3fe332fb1a3e7bcd78657f9c33bd6d396f40495f4f5ad3128b05f7284` | `062ff42373c9fbfca44d7bcfd2712363458a9c579fd7173804f8473e5977c4c7` | held PDF |
+| `sbti-corporate-submission-manual-2025` | `aa7b505cd02a6fdfdd7685637accfe9582be6851590f16113e1ae352861f4b29` | `297edcd86f880855a3ef36f8a5ccdac36dfcd1dbc2887b4e023e2901aea8abad` | held PDF |
 | `sbti-ict-2020` | `ac4b76e94bdae2536183f19b2a3e2ae639286531b714c92de14e79ce5da10a44` | `546c9df6dcb363f1de23da2ad27ec94df00068800269099fcb3f6713d81d380a` | held PDF |
 | `sbti-near-term-criteria-2026` | `5224b460bdd5a179676525f3fc6f8fb2a65dc21e86e03d7f672f1dd6b6624724` | `—` | no PDF held with this SHA-256 |
 | `sbti-sop-target-validation-2026` | `8092657f9e80c84bd6052dfdbc0c52295e5c78c2ab82a5823d50c07b0c357e32` | `a5d3df5dc5bc6ccbc72cbf9b945c20c0e677e4e7ceb1338365e1674eb0f39dd3` | held PDF |
@@ -336,4 +343,4 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `zte-sustainability-report-2025` | `92834286642977d465078051b0ea81baf79046fca50d85095d79ea5c12102481` | `—` | no PDF held with this SHA-256 |
 | `zte-tim-hub-zxhn-h2740-epd-2025` | `02189a249e4af7a9abd845269bda0de43e74dc6474ec0d3cb951a9ee40ffb44d` | `—` | no PDF held with this SHA-256 |
 
-Totals: 309 source cards, 176 with a held PDF and a fingerprint, 133 without a held PDF.
+Totals: 316 source cards, 183 with a held PDF and a fingerprint, 133 without a held PDF.
