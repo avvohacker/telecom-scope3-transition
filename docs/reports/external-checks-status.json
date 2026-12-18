@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "run_id": "50212683551",
+  "run_id": "50218096195",
   "workflow": "external-checks",
   "checks_run": 7,
   "checks": [
@@ -9,7 +9,7 @@
       "command": "python3 tools/check_pdf_fingerprints.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 30.1,
+      "duration_seconds": 23.3,
       "detail": "OK: every source card is in the fingerprint report (257 cards, 124 with held PDF)"
     },
     {
@@ -25,15 +25,15 @@
       "command": "python3 tools/verify_sources.py",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 523.9,
-      "detail": "Block: 257 of 257 cards reached a verdict in 523.8s; 0 cards are in other blocks and were not checked by this run."
+      "duration_seconds": 701.0,
+      "detail": "Block: 257 of 257 cards reached a verdict in 700.9s; 0 cards are in other blocks and were not checked by this run."
     },
     {
       "name": "verify_ledger_values",
       "command": "python3 tools/verify_ledger_values.py --text-dir .verify/text",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.8,
+      "duration_seconds": 0.6,
       "detail": "summary: /home/runner/work/telecom-scope3-transition/telecom-scope3-transition/docs/reports/ledger-values.md"
     },
     {
@@ -49,7 +49,7 @@
       "command": "python3 tools/check_quote_fidelity.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.5,
+      "duration_seconds": 0.4,
       "detail": "Quote fidelity: G1=52 G2=0 G3=0 G4=0 not_available=2 changed_sources=0"
     },
     {
@@ -57,7 +57,7 @@
       "command": "python3 tools/check_locator_plausibility.py --check",
       "status": "fail",
       "exit_code": 1,
-      "duration_seconds": 1.0,
+      "duration_seconds": 0.8,
       "detail": "corpus/04-emission-factors.md:39  DESNZ-2026  p.35 vs 6 pages"
     }
   ],
