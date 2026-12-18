@@ -6,13 +6,13 @@ domain: energy-efficiency
 year: 2023
 version: "Second edition, February 2023"
 url: https://www.gsmaintelligence.com/research/going-green-benchmarking-the-energy-efficiency-of-mobile-networks-second-edition
-file_url: ""
-accessed: 2026-12-06
-status: metadata-only
-source_type: web-page
-link_status: "2026-12-09 the research page answers HTTP 200 and its title is 'Going green: benchmarking the energy efficiency of mobile networks (second edition) | GSMA Intelligence', the report this card names; the report file needs a GSMA Intelligence account, so the page is the source. The earlier wrong-endpoint verdict is withdrawn."
-sha256: ""
-bytes: 0
+file_url: "https://prod-cms.gsmaintelligence.com/research-file-download?assetId=18922&reportId=52377"
+accessed: 2026-12-18
+status: downloaded
+source_type: pdf
+link_status: "2026-12-18 the CMS endpoint served the PDF (HTTP 200, application/pdf, 1,428,525 bytes); the public research page remains metadata-only behind a free account."
+sha256: "bfe243edd495a674d129aa7f6c2ad300533119c8b20401bbdce520f931672c3c"
+bytes: 1428525
 pages: 25
 licence: "No licence visible; the report is locked behind a free GSMA Intelligence account."
 corpus_keys: [GSMAI-EE]
@@ -28,7 +28,7 @@ corpus_keys: [GSMAI-EE]
 
 **Accessed.** 2026-12-06.
 
-**File.** Not downloaded. The report is locked: the public page asks the reader to create a free account or sign in. No hash is recorded, because no file was obtained.
+**File.** `going-green-second-edition.pdf`, 1,428,525 bytes, 25 pages, SHA-256 `bfe243edd495a674d129aa7f6c2ad300533119c8b20401bbdce520f931672c3c`. Downloaded from the GSMA Intelligence CMS endpoint (`assetId=18922`, `reportId=52377`) on 2026-12-18; the public research page still requires a free account. The hash was computed locally.
 
 **Rights.** No licence is visible on the public page. The card records only what the public page shows.
 
