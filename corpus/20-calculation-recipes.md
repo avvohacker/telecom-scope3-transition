@@ -173,7 +173,7 @@ financed emissions = attribution factor x investee Scope 1+2
 ```
 
 
-For project finance, use outstanding project debt or equity divided by total project cost. `[PCAF, Part A, "Attribution of emissions", p. 41]`
+For project finance, use outstanding project debt or equity divided by total project cost. `[PCAF, Part A, "Attribution of emissions", p. 67]`
 
 ## Quality checks before submission
 
