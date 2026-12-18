@@ -39,7 +39,7 @@ Perimeters also differ in ways that no percentage can remove: consolidation appr
 |---|---|---:|---:|---:|---|
 | Deutsche Telekom | 2025 | 8.507 MtCO2e | 0.240 MtCO2e (market) | 97.3% | [DT-AR-2025, p. 133] |
 | Vodafone | FY25 | 6.61 MtCO2e | 0.27 MtCO2e (market) | 96.1% | [VODAFONE-AR-2025, p. 7] |
-| Telefónica | 2025 | 2.800 MtCO2e | 0.129 MtCO2e (market) | 95.6% | [TELEFONICA-AR-2025, p. 103] |
+| Telefónica | 2025 | 2.800 MtCO2e | 0.129 MtCO2e (market) | 95.6% | [TELEFONICA-AR-2025, pp. 102-103] |
 | Orange | 2025 | 4.055 MtCO2e | 0.852 MtCO2e (market) | 82.6% | [ORANGE-URD-2025, pp. 381-382] |
 | BT Group | FY25 | 2.854 MtCO2e | 0.650 MtCO2e (location) | 81.5% | [BT-AR-2025, p. 71] |
 | TIM | 2025 | 2.202 MtCO2e | 0.032 MtCO2e (market) | 98.6% | [TIM-AR-2025, p. 188] |
@@ -57,7 +57,7 @@ The shares are not a ranking of climate performance. A high Scope 3 share can re
 |---|---|---|---|---|---|---|
 | Deutsche Telekom | Net zero by 2040; −55% Scopes 1–3 by 2030 and −90% by 2040 | 2020 | 2030 / 2040 | 12 categories; target covers total reported Scope 3 | 2025 Scope 3 8.507 MtCO2e; −26.6% vs 2020 | [DT-AR-2025, pp. 109, 125, 135] |
 | Vodafone | Halve Scope 3 by 2030; −90% Scopes 1–3 and net zero by 2040 | FY20 | FY30 / FY40 | All 15 categories assessed; no full category table | FY25 Scope 3 6.61 MtCO2e; −8% vs FY20 | [VODAFONE-AR-2025, pp. 40-41] |
-| Telefónica | Net zero by 2040; −90% Scopes 1–3 | 2015 (Scopes 1+2); 2016 (Scope 3) | 2040 | 9 significant categories (1, 2, 3, 4, 6, 7, 11, 13, 15) | 2025 Scope 3 2.800 MtCO2e; −91% Scope 1+2 and −34% significant Scope 3 vs base | [TELEFONICA-AR-2025, pp. 92, 98-99, 103] |
+| Telefónica | Net zero by 2040; −90% Scopes 1–3 | 2015 (Scopes 1+2); 2016 (Scope 3) | 2040 | 9 significant categories (1, 2, 3, 4, 6, 7, 11, 13, 15) | 2025 Scope 3 2.800 MtCO2e; −91% Scope 1+2 and −34% significant Scope 3 vs base | [TELEFONICA-AR-2025, pp. 92, 98-100, 103] |
 | Orange | −45% Scopes 1–3 by 2030; −90% by 2040 | 2020 | 2030 / 2040 | 10 categories (1–7, 9, 11, 13) | 2025 Scope 3 4.055 MtCO2e; total −24.5%; Scope 3 −16.4% vs 2018 | [ORANGE-URD-2025, pp. 339, 381-382] |
 | BT Group | −42% supply-chain Scope 3 by end FY31; net zero value chain by end FY41 | FY17 | FY31 / FY41 | Supply-chain categories 1–8; value-chain target covers 11 reported categories | FY25 Scope 3 2.854 MtCO2e; supply chain −25% and net Scope 3 −30% vs FY17 | [BT-AR-2025, pp. 32, 71] |
 | TIM | Net zero by 2050; −83% Scope 1+2 by 2030; −15% Scope 3 by 2030 and −55% by 2040 | 2024 | 2030 / 2040 / 2050 | 13 categories (8, 10 excluded); target covers total reported Scope 3 | 2025 Scope 3 2.193 MtCO2e (slightly up vs 2024) and total 2.224 MtCO2e; −3.4% total vs 2024 plan base (D) | [TIM-CTP-2026, pp. 5-6, 16] |
@@ -137,7 +137,7 @@ The matrix has to be read with the perimeters in the company sections. `R` for C
 |---|---:|---:|---:|---:|---:|---|
 | 2023 | 1,970,583 | 337,119 | 1,036,537 | 2,307,702 | 85.4% | [TELEFONICA-AR-2023, pp. 112-113] |
 | 2024 | 2,775,774 | 150,500 | 721,983 | 2,926,275 | 94.9% | [TELEFONICA-AR-2025, p. 103] |
-| 2025 | 2,800,109 | 129,432 | 705,207 | 2,929,541 | 95.6% | [TELEFONICA-AR-2025, p. 103] |
+| 2025 | 2,800,109 | 129,432 | 705,207 | 2,929,541 | 95.6% | [TELEFONICA-AR-2025, pp. 102-103] |
 
 **Perimeter.** The 2023 inventory uses operational control and five material categories: 1, 2, 3, 6 and 11. Category 15 is calculated separately and is outside the 2023 headline. The 2024 column was restated in the 2025 report after a new 15-category screening and divestments; it uses the same operational-control approach as 2023 but a wider significant-category set. The 2025 inventory uses financial control and nine significant categories: 1, 2, 3, 4, 6, 7, 11, 13 and 15. Categories 5, 12 and 14 are reported separately but excluded from the 2025 headline. [TELEFONICA-AR-2025, pp. 100-104; TELEFONICA-AR-2023, p. 113] [TELEFONICA-AENOR-2025, p. 2]
 
