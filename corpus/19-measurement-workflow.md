@@ -97,7 +97,7 @@ A Scope 3 inventory measures a company; a life cycle assessment (LCA) measures a
 
 An operator needs it twice: to build a supplier's cradle-to-gate figure from components rather than take an industry average, and to state its own network footprint per unit of service. Part II of the recommendation covers the comparison with a reference product system, which is the framework behind any claim that a service avoids emissions elsewhere. `[ITU-L1410, Introduction, p. viii]`
 
-L.1420 aggregates LCA results at organisational level, so per-network results can be summed under the organisational boundary and period instead of being re-estimated at each site. `[ITU-L1420, §8]`
+L.1420 aggregates LCA results at organisational level, so per-network results can be summed under the organisational boundary and period instead of being re-estimated at each site. `[ITU-L1420, §7.2]`
 
 ## Quality review
 
