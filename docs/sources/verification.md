@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 284 |
+| card state | complete | 291 |
 | card state | incomplete | 6 |
 | card state | metadata-only | 12 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 163 |
+| verdict     | never-verified | 170 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 176 |
-| **Total** | **302** |
+| evidence    | none | 183 |
+| **Total** | **309** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -137,8 +137,10 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | bt-method-2025 | complete | ok-external | hash+bytes | bt/bt-method-2025.md |
 | bt-scope3-2025 | complete | ok-external | hash+bytes | bt/bt-scope3-2025.md |
 | cdp-accounting-scope-2-emissions-2026 | complete | never-verified | none | cdp/cdp-accounting-scope-2-emissions-2026.md |
+| cdp-conversion-fuel-data-mwh-2026 | complete | never-verified | none | cdp/cdp-conversion-fuel-data-mwh-2026.md |
 | cdp-full-corporate-questionnaire-2026 | complete | never-verified | none | cdp/cdp-full-corporate-questionnaire-2026.md |
 | cdp-full-corporate-scoring-methodology-2025 | complete | never-verified | none | cdp/cdp-full-corporate-scoring-methodology-2025.md |
+| cdp-scope3-categories-by-sector-2026 | complete | never-verified | none | cdp/cdp-scope3-categories-by-sector-2026.md |
 | cdp-transition-plans-2026 | complete | never-verified | none | cdp/cdp-transition-plans-2026.md |
 | cellnex-2024 | complete | ok | ocr | cellnex/cellnex-2024.md |
 | cellnex-2025 | complete | ok | value | cellnex/cellnex-2025.md |
@@ -199,6 +201,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | edquist-mobile-broadband-co2-2024 | complete | never-verified | none | edquist/edquist-mobile-broadband-co2-2024.md |
 | epa-egrid2023-summary-tables | complete | never-verified | none | epa/epa-egrid2023-summary-tables.md |
 | epa-egrid2023-technical-guide | complete | never-verified | none | epa/epa-egrid2023-technical-guide.md |
+| epa-ghg-emission-factors-hub-2025 | complete | never-verified | none | epa/epa-ghg-emission-factors-hub-2025.md |
 | equinix-2025 | complete | ok | value | equinix/equinix-2025.md |
 | equinix-cdp-2026 | complete | never-verified | none | equinix/equinix-cdp-2026.md |
 | equinix-climate-risk-2025 | complete | never-verified | none | equinix/equinix-climate-risk-2025.md |
@@ -232,11 +235,14 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | ghgp-s3-p1-2026 | complete | ok | archive only | ghgp/ghgp-s3-p1-2026.md |
 | ghgp-s3-twg-2026-10-08 | complete | never-verified | none | ghgp/ghgp-s3-twg-2026-10-08.md |
 | ghgp-scope2-guidance-2015 | complete | ok | archive only | ghgp/ghgp-scope2-guidance-2015.md |
+| ghgp-scope2-workshop-outcomes-2026 | complete | never-verified | none | ghgp/ghgp-scope2-workshop-outcomes-2026.md |
 | ghgp-scope3-calculation-guidance-2013 | complete | ok | archive only | ghgp/ghgp-scope3-calculation-guidance-2013.md |
 | ghgp-scope3-standard-2011 | complete | ok | archive only | ghgp/ghgp-scope3-standard-2011.md |
 | google-pixel-11-per-2026 | complete | never-verified | none | google/google-pixel-11-per-2026.md |
+| gri-103-energy-2025 | complete | never-verified | none | gri/gri-103-energy-2025.md |
 | gri-302-energy-2016 | complete | never-verified | none | gri/gri-302-energy-2016.md |
 | gri-305-emissions-2016 | complete | never-verified | none | gri/gri-305-emissions-2016.md |
+| gri-306-waste-2020 | complete | never-verified | none | gri/gri-306-waste-2020.md |
 | gri-climate-change-2025 | complete | never-verified | none | gri/gri-climate-change-2025.md |
 | gsma-circ | complete | ok | archive only | gsma/gsma-circ.md |
 | gsma-climate-transition-planning-guidance-2025 | complete | never-verified | none | gsma/gsma-climate-transition-planning-guidance-2025.md |
@@ -353,6 +359,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | sbti-ict-2020 | complete | ok | archive only | sbti/sbti-ict-2020.md |
 | sbti-near-term-criteria-2026 | complete | ok | archive only | sbti/sbti-near-term-criteria-2026.md |
 | sbti-sop-target-validation-2026 | complete | never-verified | none | sbti/sbti-sop-target-validation-2026.md |
+| sbti-supplier-engagement-guidance-2025 | complete | never-verified | none | sbti/sbti-supplier-engagement-guidance-2025.md |
 | schneider-electric-sustainability-report-2025 | complete | never-verified | none | schneider/schneider-electric-sustainability-report-2025.md |
 | seagate-exos-24tb-sustainability-report-2026 | complete | never-verified | none | seagate/seagate-exos-24tb-sustainability-report-2026.md |
 | siemens-sustainability-statement-2026 | complete | never-verified | none | siemens/siemens-sustainability-statement-2026.md |
@@ -418,7 +425,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (196, computed on 2026-12-18)
+## Cards the corpus never names (203, computed on 2026-12-18)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -436,8 +443,10 @@ Removal is the owner's decision; this tool only computes the list.
 - **bergmark/bergmark-ict-effects-methodology-part2-2020.md** — file held
 - **bt/bt-climate-transition-plan-2025.md** — file held
 - **cdp/cdp-accounting-scope-2-emissions-2026.md** — file held
+- **cdp/cdp-conversion-fuel-data-mwh-2026.md** — file held
 - **cdp/cdp-full-corporate-questionnaire-2026.md** — file held
 - **cdp/cdp-full-corporate-scoring-methodology-2025.md** — file held
+- **cdp/cdp-scope3-categories-by-sector-2026.md** — file held
 - **cdp/cdp-transition-plans-2026.md** — file held
 - **cellnex/cellnex-cdp-2025.md** — file held
 - **cellnex/cellnex-climate-transition-plan-2026.md** — file held
@@ -481,6 +490,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **edquist/edquist-mobile-broadband-co2-2024.md** — file held
 - **epa/epa-egrid2023-summary-tables.md** — file held
 - **epa/epa-egrid2023-technical-guide.md** — file held
+- **epa/epa-ghg-emission-factors-hub-2025.md** — file held
 - **equinix/equinix-cdp-2026.md** — file held
 - **equinix/equinix-climate-risk-2025.md** — file held
 - **ercan/ercan-smartphone-lca-2016.md** — file held
@@ -499,9 +509,12 @@ Removal is the owner's decision; this tool only computes the list.
 - **furberg/furberg-ict-guidelines-2026.md** — file held
 - **gesi/gesi-digital-infrastructure-ai-2024.md** — file held
 - **ghgp/ghgp-s3-twg-2026-10-08.md** — file held
+- **ghgp/ghgp-scope2-workshop-outcomes-2026.md** — file held
 - **google/google-pixel-11-per-2026.md** — file held
+- **gri/gri-103-energy-2025.md** — file held
 - **gri/gri-302-energy-2016.md** — file held
 - **gri/gri-305-emissions-2016.md** — file held
+- **gri/gri-306-waste-2020.md** — file held
 - **gri/gri-climate-change-2025.md** — file held
 - **gsma/gsma-climate-transition-planning-guidance-2025.md** — file held
 - **gsma/gsma-esg-metrics-2024.md** — file held
@@ -584,6 +597,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **sbti/sbti-cnzs-v2-transition-guide-2026.md** — file held
 - **sbti/sbti-near-term-criteria-2026.md** — file held
 - **sbti/sbti-sop-target-validation-2026.md** — file held
+- **sbti/sbti-supplier-engagement-guidance-2025.md** — file held
 - **schneider/schneider-electric-sustainability-report-2025.md** — file held
 - **seagate/seagate-exos-24tb-sustainability-report-2026.md** — file held
 - **siemens/siemens-sustainability-statement-2026.md** — file held
