@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 305 |
+| card state | complete | 312 |
 | card state | incomplete | 6 |
 | card state | metadata-only | 12 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 184 |
+| verdict     | never-verified | 191 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 197 |
-| **Total** | **323** |
+| evidence    | none | 204 |
+| **Total** | **330** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -142,8 +142,11 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | cdp-full-corporate-scoring-methodology-2025 | complete | never-verified | none | cdp/cdp-full-corporate-scoring-methodology-2025.md |
 | cdp-instruments-retirement-cancellation-2026 | complete | never-verified | none | cdp/cdp-instruments-retirement-cancellation-2026.md |
 | cdp-renewable-electricity-procurement-insight-2023 | complete | never-verified | none | cdp/cdp-renewable-electricity-procurement-insight-2023.md |
+| cdp-restatements-2026 | complete | never-verified | none | cdp/cdp-restatements-2026.md |
+| cdp-science-based-targets-2026 | complete | never-verified | none | cdp/cdp-science-based-targets-2026.md |
 | cdp-scope3-categories-by-sector-2026 | complete | never-verified | none | cdp/cdp-scope3-categories-by-sector-2026.md |
 | cdp-transition-plans-2026 | complete | never-verified | none | cdp/cdp-transition-plans-2026.md |
+| cdp-verification-faq-2026 | complete | never-verified | none | cdp/cdp-verification-faq-2026.md |
 | cdp-water-accounting-2026 | complete | never-verified | none | cdp/cdp-water-accounting-2026.md |
 | cellnex-2024 | complete | ok | ocr | cellnex/cellnex-2024.md |
 | cellnex-2025 | complete | ok | value | cellnex/cellnex-2025.md |
@@ -359,10 +362,12 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | qts-sustainability-report-2025 | complete | never-verified | none | qts/qts-sustainability-report-2025.md |
 | qualcomm-corporate-responsibility-report-2025 | complete | never-verified | none | qualcomm/qualcomm-corporate-responsibility-report-2025.md |
 | radonjic-tompa-telecom-scope3-2018 | metadata-only | unreachable | none | radonjic/radonjic-tompa-telecom-scope3-2018.md |
+| re100-technical-criteria-2025 | complete | never-verified | none | re100/re100-technical-criteria-2025.md |
 | rittal-vx25-basic-enclosure-pcf-2025 | complete | never-verified | none | rittal/rittal-vx25-basic-enclosure-pcf-2025.md |
 | samsung-electronics-sustainability-report-2026 | complete | never-verified | none | samsung/samsung-electronics-sustainability-report-2026.md |
 | samsung-galaxy-s26-environmental-report-2026 | complete | never-verified | none | samsung/samsung-galaxy-s26-environmental-report-2026.md |
 | sba-sustainability-report-2025 | complete | ok | archive only | sba/sba-sustainability-report-2025.md |
+| sbti-actions-market-instruments-v2-2026 | complete | never-verified | none | sbti/sbti-actions-market-instruments-v2-2026.md |
 | sbti-cnz-v2-clar-2026 | incomplete | ok | archive only | sbti/sbti-cnz-v2-clar-2026.md |
 | sbti-cnzs-2026 | complete | ok | archive only | sbti/sbti-cnzs-2026.md |
 | sbti-cnzs-criteria-2026 | complete | ok | archive only | sbti/sbti-cnzs-criteria-2026.md |
@@ -374,6 +379,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | sbti-near-term-criteria-2026 | complete | ok | archive only | sbti/sbti-near-term-criteria-2026.md |
 | sbti-sop-target-validation-2026 | complete | never-verified | none | sbti/sbti-sop-target-validation-2026.md |
 | sbti-supplier-engagement-guidance-2025 | complete | never-verified | none | sbti/sbti-supplier-engagement-guidance-2025.md |
+| sbti-understanding-scope-2-v2-2026 | complete | never-verified | none | sbti/sbti-understanding-scope-2-v2-2026.md |
 | schneider-electric-sustainability-report-2025 | complete | never-verified | none | schneider/schneider-electric-sustainability-report-2025.md |
 | seagate-exos-24tb-sustainability-report-2026 | complete | never-verified | none | seagate/seagate-exos-24tb-sustainability-report-2026.md |
 | siemens-sustainability-statement-2026 | complete | never-verified | none | siemens/siemens-sustainability-statement-2026.md |
@@ -410,6 +416,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | tmobile-crr-2025 | complete | ok-external | hash+bytes | tmobile/tmobile-crr-2025.md |
 | tpt-disclosure-framework-2023 | complete | ok | archive only | tpt/tpt-disclosure-framework-2023.md |
 | tpt-explore-disclosure-recommendations-2024 | complete | never-verified | none | tpt/tpt-explore-disclosure-recommendations-2024.md |
+| tpt-ifrs-s2-technical-mapping-2023 | complete | never-verified | none | tpt/tpt-ifrs-s2-technical-mapping-2023.md |
 | tpt-sector-summary-2024 | complete | never-verified | none | tpt/tpt-sector-summary-2024.md |
 | tpt-transition-planning-cycle-2024 | complete | never-verified | none | tpt/tpt-transition-planning-cycle-2024.md |
 | tsmc-form-20-f-2025 | incomplete | never-verified | none | tsmc/tsmc-form-20-f-2025.md |
@@ -439,7 +446,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (217, computed on 2026-12-18)
+## Cards the corpus never names (224, computed on 2026-12-18)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -462,8 +469,11 @@ Removal is the owner's decision; this tool only computes the list.
 - **cdp/cdp-full-corporate-scoring-methodology-2025.md** — file held
 - **cdp/cdp-instruments-retirement-cancellation-2026.md** — file held
 - **cdp/cdp-renewable-electricity-procurement-insight-2023.md** — file held
+- **cdp/cdp-restatements-2026.md** — file held
+- **cdp/cdp-science-based-targets-2026.md** — file held
 - **cdp/cdp-scope3-categories-by-sector-2026.md** — file held
 - **cdp/cdp-transition-plans-2026.md** — file held
+- **cdp/cdp-verification-faq-2026.md** — file held
 - **cdp/cdp-water-accounting-2026.md** — file held
 - **cellnex/cellnex-cdp-2025.md** — file held
 - **cellnex/cellnex-climate-transition-plan-2026.md** — file held
@@ -616,16 +626,19 @@ Removal is the owner's decision; this tool only computes the list.
 - **qts/qts-sustainability-report-2025.md** — file held
 - **qualcomm/qualcomm-corporate-responsibility-report-2025.md** — file held
 - **radonjic/radonjic-tompa-telecom-scope3-2018.md** — no file
+- **re100/re100-technical-criteria-2025.md** — file held
 - **rittal/rittal-vx25-basic-enclosure-pcf-2025.md** — file held
 - **samsung/samsung-electronics-sustainability-report-2026.md** — file held
 - **samsung/samsung-galaxy-s26-environmental-report-2026.md** — file held
 - **sba/sba-sustainability-report-2025.md** — file held
+- **sbti/sbti-actions-market-instruments-v2-2026.md** — file held
 - **sbti/sbti-cnzs-criteria-2026.md** — file held
 - **sbti/sbti-cnzs-v2-transition-guide-2026.md** — file held
 - **sbti/sbti-corporate-submission-manual-2025.md** — file held
 - **sbti/sbti-near-term-criteria-2026.md** — file held
 - **sbti/sbti-sop-target-validation-2026.md** — file held
 - **sbti/sbti-supplier-engagement-guidance-2025.md** — file held
+- **sbti/sbti-understanding-scope-2-v2-2026.md** — file held
 - **schneider/schneider-electric-sustainability-report-2025.md** — file held
 - **seagate/seagate-exos-24tb-sustainability-report-2026.md** — file held
 - **siemens/siemens-sustainability-statement-2026.md** — file held
@@ -646,6 +659,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **tim/tim-brasil-cdp-climate-response-2026.md** — file held
 - **tmobile/tmobile-cdp-2025.md** — file held
 - **tpt/tpt-explore-disclosure-recommendations-2024.md** — file held
+- **tpt/tpt-ifrs-s2-technical-mapping-2023.md** — file held
 - **tpt/tpt-sector-summary-2024.md** — file held
 - **tpt/tpt-transition-planning-cycle-2024.md** — file held
 - **tsmc/tsmc-form-20-f-2025.md** — file held

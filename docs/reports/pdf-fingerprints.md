@@ -57,8 +57,11 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `cdp-full-corporate-scoring-methodology-2025` | `2be0934195a61dda1519bcd3b669f1c20376ba9f57e95e4d57c076828a8d8dc1` | `d03aa686d54bc841e4df6e0242bd06306a5c540dc9c62ea14996fc6aa1c29fa2` | held PDF |
 | `cdp-instruments-retirement-cancellation-2026` | `4b2ea671faa4dacbebaa214406104c69cd9c05f5f1a97027a2467685001f1e29` | `e5804549f9fa2683cd57a58e0ab4201c9856f3c00db5b32466a4b1ca4b7eb821` | held PDF |
 | `cdp-renewable-electricity-procurement-insight-2023` | `cdef900fc8b5ba7cb07e927b864f9b32efa1dc25dadf1f18d198a1018e929f0b` | `7d0c7ae8e265d3af503d20783e50cffd7c3dfeaa27339e6333092245a438be62` | held PDF |
+| `cdp-restatements-2026` | `6eb3aef55c4c5234bf8a269b88c45b7944b1d84a44b387a770892b57a39d9f76` | `2993aa239d0fac215c5b05dd51d851fb37e74201b2945b5132da831a2e231fcd` | held PDF |
+| `cdp-science-based-targets-2026` | `1c97231fee0d3a8b713cff6278d5ddeba62887a573cf61f016fe8a37367a9dd0` | `1a4fd232ceb095c5335d62a94c9245e85bed5c33c107f9338a37e847d4e92904` | held PDF |
 | `cdp-scope3-categories-by-sector-2026` | `7877297ec83f676fab6d1a6809916612bc93787900f41b97ef0323c2c5ef5b87` | `d9a2b983bfdb6643e39f9e3e5298269d9f57a08bc605950f048206c91d06e824` | held PDF |
 | `cdp-transition-plans-2026` | `93e5727d0ea43c5af9ae8e4d0f10991c187e1d1b1b1e718ef7aaea8b7d2658a6` | `61d10a2e11c9588687da11793f5b002f1114185f2fd518ca4f32a97dd2c40720` | held PDF |
+| `cdp-verification-faq-2026` | `378a82bbf8289f185b15286f947b1ed52d04091177a206dad0e4453e2db21460` | `7896f2dcfca0ba2c28ba2438b40221e832b186d428e14ad5aa290093f924a9a7` | held PDF |
 | `cdp-water-accounting-2026` | `fe409abb2b3f87fd25e488955977fefeea2b98c4ac9db4af2f2ae6b175104874` | `f4a3b16fb2e9c89571dbed46ae1106c01eefd492f8ef92bddce673e961456c40` | held PDF |
 | `cellnex-2024` | `34f0e67e141d562095f368a7373d0948c2a4f731195b5303a7d09701fe2aede8` | `8528d518c8ce3957ba04d2cd80fd96f80049acb63c1ce2bb3ef0187c8ef2aa96` | held PDF |
 | `cellnex-2025` | `cceb70e0ed013d448a24c04cc45c960fe501b1cf27aa121f73089a01f3cff14d` | `4e871c1ac4854e8e67d5a4664072d39831a023306c2c43c9d2943edb227d2e73` | held PDF |
@@ -274,10 +277,12 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `qts-sustainability-report-2025` | `a168a2f1dfded3c2cde66533a2f4c547ee781f8a1def933484fad70810e75729` | `—` | no PDF held with this SHA-256 |
 | `qualcomm-corporate-responsibility-report-2025` | `ca5e4bc1599b887ba041b7475146f48774eeb0adff3ee6379bd408c1a561cbec` | `—` | no PDF held with this SHA-256 |
 | `radonjic-tompa-telecom-scope3-2018` | `—` | `—` | metadata-only card (no file held) |
+| `re100-technical-criteria-2025` | `f3ee632e66ce10d42c2231bf50d03bb7f6f2fb8394afa02fbc3369059b8f257c` | `27cd0f39edbf9065bdcdc1dc62d912e81af96e0c9921af603a8a45da41f11187` | held PDF |
 | `rittal-vx25-basic-enclosure-pcf-2025` | `6884f9b5ef16603e55c0a5d1527afeb4f61bae5f119dd7a6f6c2e37bd53a4b88` | `—` | no PDF held with this SHA-256 |
 | `samsung-electronics-sustainability-report-2026` | `0ad3601baab2d6f4a0268d7c3f74217759b00052efdb58bcfbc6a332d53f0524` | `—` | no PDF held with this SHA-256 |
 | `samsung-galaxy-s26-environmental-report-2026` | `efd7323a4419d5e1f743ec43d9f9915b79502a24cd92be7bc5417538250330c7` | `—` | no PDF held with this SHA-256 |
 | `sba-sustainability-report-2025` | `aa590894b6a2ab538c084494c96724cfc7c30bda069c3ec09109189de7314380` | `2e50d2af7ec70cf8a6193c7a55214ada777e2a49a89bdd1d02086533842d754c` | held PDF |
+| `sbti-actions-market-instruments-v2-2026` | `dc70a76380a1d6cc3854e9161fd84afdd643c4a3303c2dce5793015773989a6d` | `dbe929db89a77618fbf4e8b7f0fc6915e15dd29b0abd50971f00709e2cb98b01` | held PDF |
 | `sbti-cnz-v2-clar-2026` | `4ff53a29838c0bc8126c60619f60ae0ba43e018d0dca92b9967e64af7fd59002` | `—` | no PDF held with this SHA-256 |
 | `sbti-cnzs-2026` | `883b048989ff8e738d4b40f4595652c9e02a0bfff7df6fd5f6e9343e417533fd` | `a7fdaace21c319e9fe1719b94a6f91093865bbf58cf029a23b73cef17e193071` | held PDF |
 | `sbti-cnzs-criteria-2026` | `a809cbd84ea01e4ab02cad9e4fbf65c1fe1420b9157d072948a2a5ca313c54e9` | `—` | no PDF held with this SHA-256 |
@@ -289,6 +294,7 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `sbti-near-term-criteria-2026` | `5224b460bdd5a179676525f3fc6f8fb2a65dc21e86e03d7f672f1dd6b6624724` | `—` | no PDF held with this SHA-256 |
 | `sbti-sop-target-validation-2026` | `8092657f9e80c84bd6052dfdbc0c52295e5c78c2ab82a5823d50c07b0c357e32` | `a5d3df5dc5bc6ccbc72cbf9b945c20c0e677e4e7ceb1338365e1674eb0f39dd3` | held PDF |
 | `sbti-supplier-engagement-guidance-2025` | `2e67a9172bcfc91a8b00282de61fa9c73674b99bbe6587871a534032c5ea608d` | `7cb71ec782f21dc3dad2cc6198e2ac6e7edfa0fed3a6d35c103ceac5d837119c` | held PDF |
+| `sbti-understanding-scope-2-v2-2026` | `0c501192e1fc3e134034e7e447b394867c4474df4868969cbd66d5f88050b2ba` | `017653ccf75cb7666cca693ace131360df864b1e8b641ec448f24b6d194cf035` | held PDF |
 | `schneider-electric-sustainability-report-2025` | `b44a3c3b4045b564f1be28a99f502fe8347d77af1760996bf9416e7cc2e463a9` | `—` | no PDF held with this SHA-256 |
 | `seagate-exos-24tb-sustainability-report-2026` | `bd9c116fe9ad00830f8f32b968a3751865a18a3b9ed53322a4ae538ddd23f1d7` | `—` | no PDF held with this SHA-256 |
 | `siemens-sustainability-statement-2026` | `96e9b469f6622f7b55e071e6a73259527eb2685c6717ffe6284eec85a7747f87` | `—` | no PDF held with this SHA-256 |
@@ -325,6 +331,7 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `tmobile-crr-2025` | `0e4b2553171449078831c47c2f13a55f34843ea80200ba8a9f4da1904f194fb1` | `—` | no PDF held with this SHA-256 |
 | `tpt-disclosure-framework-2023` | `8749b172c99037e1b192b1f3f508327f631126831b931a7df4dfd910342981da` | `52d7e922366049b2ab79411f8c484dcf024c5bb259c97c6b37964e479fa823e3` | held PDF |
 | `tpt-explore-disclosure-recommendations-2024` | `fb3df7788a595cd51672aec47d8d8301c1c75de47511ca81dda9465df7b6bb69` | `f3f8fc0b317fb6b132dc67a86628f674e162bad6197ad7c1e505ae098d95a0f3` | held PDF |
+| `tpt-ifrs-s2-technical-mapping-2023` | `b3834ed28a8196fb10b6e15600e039c7e9301fb6a62f18e0ac21cdffbc52d34e` | `41092c7e20472cd5b2b14c1044140c936bcbcebfef25a8fe1a6818372aefe9f3` | held PDF |
 | `tpt-sector-summary-2024` | `604fa946d23d8e81b0a66cabdb6264cf89ddffd5ec4fa25d6a96124f97a24f12` | `c868f31a3fc198b40a04ac7476d640602befc097902f0c940f3886ecd7043927` | held PDF |
 | `tpt-transition-planning-cycle-2024` | `9883ac373a190491dc8be853baa3f893c7be62432061251886ebadf88d614c96` | `0190fa9993a1df6d216ff64f02428ee8cc170746ea61edb586ad5a8dff004342` | held PDF |
 | `tsmc-form-20-f-2025` | `4e7d9761ac1b1a2e061cd81349a18c0123d0e73fcfed64ae29e8091b282ef847` | `—` | no PDF held with this SHA-256 |
@@ -350,4 +357,4 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `zte-sustainability-report-2025` | `92834286642977d465078051b0ea81baf79046fca50d85095d79ea5c12102481` | `—` | no PDF held with this SHA-256 |
 | `zte-tim-hub-zxhn-h2740-epd-2025` | `02189a249e4af7a9abd845269bda0de43e74dc6474ec0d3cb951a9ee40ffb44d` | `—` | no PDF held with this SHA-256 |
 
-Totals: 323 source cards, 190 with a held PDF and a fingerprint, 133 without a held PDF.
+Totals: 330 source cards, 197 with a held PDF and a fingerprint, 133 without a held PDF.
