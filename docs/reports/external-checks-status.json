@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "run_id": "50280177021",
+  "run_id": "50283917972",
   "workflow": "external-checks",
   "checks_run": 7,
   "checks": [
@@ -9,8 +9,8 @@
       "command": "python3 tools/check_pdf_fingerprints.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 42.4,
-      "detail": "OK: every source card is in the fingerprint report (289 cards, 156 with held PDF)"
+      "duration_seconds": 36.8,
+      "detail": "OK: every source card is in the fingerprint report (295 cards, 162 with held PDF)"
     },
     {
       "name": "check_web_fingerprints",
@@ -25,15 +25,15 @@
       "command": "python3 tools/verify_sources.py",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 641.5,
-      "detail": "Block: 289 of 289 cards reached a verdict in 641.4s; 0 cards are in other blocks and were not checked by this run."
+      "duration_seconds": 598.2,
+      "detail": "Block: 295 of 295 cards reached a verdict in 598.1s; 0 cards are in other blocks and were not checked by this run."
     },
     {
       "name": "verify_ledger_values",
       "command": "python3 tools/verify_ledger_values.py --text-dir .verify/text",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 1.2,
+      "duration_seconds": 1.1,
       "detail": "summary: /home/runner/work/telecom-scope3-transition/telecom-scope3-transition/docs/reports/ledger-values.md"
     },
     {
@@ -49,7 +49,7 @@
       "command": "python3 tools/check_quote_fidelity.py --check",
       "status": "pass",
       "exit_code": 0,
-      "duration_seconds": 0.5,
+      "duration_seconds": 0.4,
       "detail": "Quote fidelity: G1=52 G2=0 G3=0 G4=0 not_available=2 changed_sources=0"
     },
     {
@@ -57,7 +57,7 @@
       "command": "python3 tools/check_locator_plausibility.py --check",
       "status": "fail",
       "exit_code": 1,
-      "duration_seconds": 1.1,
+      "duration_seconds": 0.9,
       "detail": "corpus/04-emission-factors.md:39  DESNZ-2026  p.35 vs 6 pages"
     }
   ],
