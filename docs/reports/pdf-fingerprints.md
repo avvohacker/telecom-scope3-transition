@@ -106,6 +106,7 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `dt-cr-2025` | `e3abed95e3d717a62ac554834ed949e1b8df175be927dc96cbdcd66250397d30` | `48b3bec69295d0d45dec6a0c5eae945581b8649897b44dade4fe794f1a00037f` | held PDF |
 | `ecoinvent-3-data-quality-guideline-2013` | `ce02b163e6902f43b49d89b14d1020555e1d51129c68aafbabb6a113556f2cf7` | `42760174e1e7c3e449808b09832f0215df6cd78d1c3a94ba835a06b47ce865c1` | held PDF |
 | `ecorating-methodology` | `d7fd6e9aead77207ee50a68d41da0df6ec9c91bcb2bfe7a993115de6878655af` | `—` | no PDF held with this SHA-256 |
+| `ecorating-statistics-2025` | `40d54cc0d80dd2708f3e10078e897c0d7af1fe1c962ab5f3f9be7fb522b946a9` | `b3dc39e47da7b9f2efeaeb750cebf253456899c0a4ce8042da1db5f606c5b78c` | held PDF |
 | `edotco-sustainability-report-2025` | `966be91b946aaa7a159f34f3f345762d989986f8f54556db6b839ec54e0b6257` | `4b1510167bd9009761788341685ce42137c4717657c2d54d3660c7480d7dc396` | held PDF |
 | `edquist-mobile-broadband-co2-2024` | `09d6542e4eb8cb556bd0c3743dcffcf94a13444500bab3387b5bcc436edbbccb` | `070087bd1a427430701a3288e3000e21525694e41bd3c5b43aed901c5630e4a4` | held PDF |
 | `epa-egrid2023-summary-tables` | `113fe8e8741c3ff6e8c533b4a5d442fecfa1bf919eb41a55bb4e86d9fb656cea` | `d5f1372b000f2ab2a65c40334acaf82ea954059cc3e325c07bc1325bc3ca8f06` | held PDF |
@@ -151,7 +152,7 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `gsma-mnz-2025` | `4dc1fa012ed6169c029f1bd8056f1324a970f5a01c1c90a1024c9cb820bd766b` | `d84514da38ab24a7bcc62a597363602399c1ef9accd141aa96db73a4cad0cecf` | held PDF |
 | `gsma-mnz-2026` | `e229a2f82965cf65960abdc8442e4ae560712a847426855e31db26c5d97f4e30` | `5c7d8c9d74c844d78de6debf58a5090bb513028ed7cd8aaa66dfc2fa1f1f58f2` | held PDF |
 | `gsmai-5g-energy-2020` | `—` | `—` | metadata-only card (no file held) |
-| `gsmai-going-green-2e-2023` | `—` | `—` | metadata-only card (no file held) |
+| `gsmai-going-green-2e-2023` | `—` | `—` | no SHA-256 declared |
 | `gsmai-going-green-4e-2025` | `—` | `—` | metadata-only card (no file held) |
 | `gsmai-true-north-2024` | `8d84fe68bc87fbb550df80187e93e819ab12f2ec00e0f987a58b797651911970` | `—` | no PDF held with this SHA-256 |
 | `helios-towers-annual-report-2025` | `636834cbee518e57301aa9ad87619b1a3161e00af268a270f61f2a5308052d7a` | `f5f1277ab2b9e72dfdd7cf424f87b5ed46814f8f5f1f03b24cea00eb5935256d` | held PDF |
@@ -170,7 +171,9 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `ifrs-transition-guidance` | `c90027041817e2e9bbaa7510843c29649e5e454cfce891718512e03bc2a39e8c` | `9a371d949b04cf3752d1a4718cc313b995fa44181bc46cd99ad0c1225ddf9ddd` | held PDF |
 | `ihs-towers-sustainability-report-2025` | `82609c9af573fa658a93f58a58e28f3318d73f5df188707690d560f21dbfca75` | `dff4947a02942b12534a26e45d11ea568a3426268d3acc48c7d761486df806c1` | held PDF |
 | `intel-corporate-responsibility-report-2025-26` | `4ed2bb3935ae6552bd6582e1586c20343c3377b6634a9eeaeda75f2a250607ac` | `—` | no PDF held with this SHA-256 |
+| `ipcc-ar5-wg1-ch8-2013` | `9709d70802b4a78fe372f6a949d4d2af7bf31c38c1f666783d5b188702dc2836` | `b7df1ba1a67f83a71258f831ed5afd314819dfd4f711440edc16437bd3c8b1c4` | held PDF |
 | `ipcc-ar6-synthesis-report-2023` | `f5258cf9434fd8887848e334197b6397ad6e107a6f06ddf21a00b2bce3f5dee6` | `4af472d7caecf276b964fd5a780a2694483006c0e7965df1fb081c94ea9d2797` | held PDF |
+| `ipcc-ar6-wg1-ch7-2021` | `470d2662fdd212421617a32c684e8106a4221a7235bdfff40a278eff02febfa9` | `ab160e389f12934b7456f8d35a44f25622802dba016fb7691296365eb6421b1a` | held PDF |
 | `ipcc-sr15-spm-2018` | `ba24290a6e37dd2b86927e52b4fc449733f2ad16e5eadab157883060cdc06562` | `2b84e0640c61f0afb5c52e243e19b8459523f17137dae4e7255f61e8276cb037` | held PDF |
 | `iron-mountain-sustainability-report-2025` | `fb48471edfa35964ffef571bc43910058713656a5d0abbd20d0f8e3b67509b72` | `—` | no PDF held with this SHA-256 |
 | `iso-30134-2` | `—` | `—` | metadata-only card (no file held) |
@@ -238,6 +241,7 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `sbti-cnzs-2026` | `883b048989ff8e738d4b40f4595652c9e02a0bfff7df6fd5f6e9343e417533fd` | `a7fdaace21c319e9fe1719b94a6f91093865bbf58cf029a23b73cef17e193071` | held PDF |
 | `sbti-cnzs-criteria-2026` | `a809cbd84ea01e4ab02cad9e4fbf65c1fe1420b9157d072948a2a5ca313c54e9` | `—` | no PDF held with this SHA-256 |
 | `sbti-cnzs-v2-2026` | `3f61766aa5c0411de8b09106aecfd549dcf075bf59bec3e47fdb59db64af0a1d` | `59791a94af6ca74c450866120ce19461be221e04e53710274f0de005d7ea5e6e` | held PDF |
+| `sbti-cnzs-v2-main-changes-2026` | `94d1ea1db62690797c57e6039a62c3aaf8ca336e2e2827343e0c9f65405aabf8` | `17f3f846956ab981863711c0434cba0736bca04d4d89bcdca8eb52e9bd4530c2` | held PDF |
 | `sbti-ict-2020` | `ac4b76e94bdae2536183f19b2a3e2ae639286531b714c92de14e79ce5da10a44` | `546c9df6dcb363f1de23da2ad27ec94df00068800269099fcb3f6713d81d380a` | held PDF |
 | `sbti-near-term-criteria-2026` | `5224b460bdd5a179676525f3fc6f8fb2a65dc21e86e03d7f672f1dd6b6624724` | `—` | no PDF held with this SHA-256 |
 | `schneider-electric-sustainability-report-2025` | `b44a3c3b4045b564f1be28a99f502fe8347d77af1760996bf9416e7cc2e463a9` | `—` | no PDF held with this SHA-256 |
@@ -275,9 +279,11 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `tmobile-cdp-2025` | `a6682b97bc586284a17354cb22aeeb5d29a4cfb45b8210deeff0d7f9f9c32491` | `f72bb747138296ba8f084e7fc9daff9f6d77840b2f58c4ba043db7dd90c4a17b` | held PDF |
 | `tmobile-crr-2025` | `0e4b2553171449078831c47c2f13a55f34843ea80200ba8a9f4da1904f194fb1` | `—` | no PDF held with this SHA-256 |
 | `tpt-disclosure-framework-2023` | `8749b172c99037e1b192b1f3f508327f631126831b931a7df4dfd910342981da` | `52d7e922366049b2ab79411f8c484dcf024c5bb259c97c6b37964e479fa823e3` | held PDF |
+| `tpt-sector-summary-2024` | `604fa946d23d8e81b0a66cabdb6264cf89ddffd5ec4fa25d6a96124f97a24f12` | `c868f31a3fc198b40a04ac7476d640602befc097902f0c940f3886ecd7043927` | held PDF |
 | `tsmc-form-20-f-2025` | `4e7d9761ac1b1a2e061cd81349a18c0123d0e73fcfed64ae29e8091b282ef847` | `—` | no PDF held with this SHA-256 |
 | `tuv-rheinland-cellnex-2025` | `86154a355b8bf111665ec441491fe7d4b0b48a123df0dc4fbee91a833e37f1ef` | `4a68b8ba3c695b4d5939e8594bf838818cf5898756b4174ff93bba114fd5c088` | held PDF |
 | `unctad-der-2024` | `122eba07e8727dc1f973a71a6601a08acd51936f271aeb055bac5f44b42f9fe4` | `—` | no PDF held with this SHA-256 |
+| `unfccc-kyoto-protocol-1998` | `9672ded8c305e8a1e747a56a83556a1e142f9113d99013fdf8b45bb47ecb6f1f` | `00f58a4f16fdc384fe04b1b7cd93dc9012cc05c44f1f48ec61054bc8fb651490` | held PDF |
 | `unfccc-paris-agreement-2015` | `4f3644bfc7058cf88d17b9de4a32f9e73111ac0275dfafdcf52d2f449ec2400f` | `a8bc15f2ba06e7da0fd3f985bf3ebc41dbcf90ef704a252d94d0a140fc35f224` | held PDF |
 | `vantage-data-centers-sustainability-report-2024-2025` | `188d1b0035fb4c6923b0ffd78ef109f2c3aa7b1673118a7ce06655b5388bc034` | `—` | no PDF held with this SHA-256 |
 | `vantage-towers-sustainability-report-fy25` | `d9ae281f2c0ff7b2e43973ed3b5c4d936746501694ded8e561da6f6607379adb` | `0614a2b77a1d7b5382be768d33ff6a249a577631c010d1a896de5b74411fc06a` | held PDF |
@@ -297,4 +303,4 @@ Command to reproduce: `python3 tools/pdf_text_fingerprint.py --pdf <file.pdf>`
 | `zte-sustainability-report-2025` | `92834286642977d465078051b0ea81baf79046fca50d85095d79ea5c12102481` | `—` | no PDF held with this SHA-256 |
 | `zte-tim-hub-zxhn-h2740-epd-2025` | `02189a249e4af7a9abd845269bda0de43e74dc6474ec0d3cb951a9ee40ffb44d` | `—` | no PDF held with this SHA-256 |
 
-Totals: 270 source cards, 137 with a held PDF and a fingerprint, 133 without a held PDF.
+Totals: 276 source cards, 143 with a held PDF and a fingerprint, 133 without a held PDF.

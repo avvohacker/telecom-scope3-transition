@@ -3,7 +3,7 @@
  "counts": {
   "pages": 36,
   "numbers": 1787,
-  "excluded": 4592,
+  "excluded": 4608,
   "register": 768,
   "text": 852,
   "declared_structural": 0,
@@ -5649,8 +5649,8 @@
    "page": "sources.html",
    "number": "2",
    "unit": "",
-   "sentence": "2) also have no verdict yet.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 270 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "sentence": "2) also have no verdict yet; six further standards and estimates cards added on 2026-12-18 (Eco Rating statistics V2 2025, SBTi Main Changes Document, TPT Sector Summary, Kyoto Protocol, IPCC AR6 Chapter 7 and IPCC AR5 Chapter 8) also have no verdict yet.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 276 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "key": "cr-59"
   },
   {
@@ -5658,7 +5658,7 @@
    "number": "2,",
    "unit": "",
    "sentence": "The three no-file cards, nokia-epd-no-public-declaration, orange-cdp-climate-response-2026 and iso-30134-2, declare that no public document exists and are not listed here.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 270 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 276 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "key": "cr-59"
   },
   {
@@ -11371,16 +11371,16 @@
    "page": "sources.html",
    "number": "142",
    "unit": "",
-   "sentence": "Domain Any domain 5g (2) energy-efficiency (2) estimates (31) methodology (20) net-zero (142) products (46) standards (27)",
-   "block": "Domain Any domain 5g (2) energy-efficiency (2) estimates (31) methodology (20) net-zero (142) products (46) standards (27)",
+   "sentence": "Domain Any domain 5g (2) energy-efficiency (2) estimates (32) methodology (20) net-zero (142) products (46) standards (32)",
+   "block": "Domain Any domain 5g (2) energy-efficiency (2) estimates (32) methodology (20) net-zero (142) products (46) standards (32)",
    "reason": "a figure or section that names its source"
   },
   {
    "page": "sources.html",
-   "number": "120",
+   "number": "121",
    "unit": "",
-   "sentence": "Year Any year 2026 (120) 2025 (69) 2024 (25) 2023 (15) 2022 (9) 2021 (3) 2020 (8) 2018 (5) 2017 (1) 2016 (3) 2015 (3) 2013 (3) 2012 (1) 2011 (2) 2010 (1) 2008 (1) 2004 (1)",
-   "block": "Year Any year 2026 (120) 2025 (69) 2024 (25) 2023 (15) 2022 (9) 2021 (3) 2020 (8) 2018 (5) 2017 (1) 2016 (3) 2015 (3) 2013 (3) 2012 (1) 2011 (2) 2010 (1) 2008 (1) 2004 (1)",
+   "sentence": "Year Any year 2026 (121) 2025 (70) 2024 (26) 2023 (15) 2022 (9) 2021 (4) 2020 (8) 2018 (5) 2017 (1) 2016 (3) 2015 (3) 2013 (4) 2012 (1) 2011 (2) 2010 (1) 2008 (1) 2004 (1) 1998 (1)",
+   "block": "Year Any year 2026 (121) 2025 (70) 2024 (26) 2023 (15) 2022 (9) 2021 (4) 2020 (8) 2018 (5) 2017 (1) 2016 (3) 2015 (3) 2013 (4) 2012 (1) 2011 (2) 2010 (1) 2008 (1) 2004 (1) 1998 (1)",
    "reason": "a figure or section that names its source"
   },
   {
@@ -11787,40 +11787,40 @@
    "page": "sources.html",
    "number": "35",
    "unit": "",
-   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 270 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 270 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 276 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 276 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
    "page": "sources.html",
    "number": "15",
    "unit": "",
-   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 270 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 270 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 276 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 276 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
    "page": "sources.html",
    "number": "139",
    "unit": "",
-   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 270 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 270 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 276 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 276 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
    "page": "sources.html",
-   "number": "270",
+   "number": "276",
    "unit": "",
-   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 270 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 270 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 276 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 276 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
    "page": "sources.html",
-   "number": "131",
+   "number": "137",
    "unit": "",
-   "sentence": "The register records 131 never-verified cards.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 270 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "sentence": "The register records 137 never-verified cards.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 276 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11828,7 +11828,7 @@
    "number": "19",
    "unit": "",
    "sentence": "The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT Group files were read in the browser session and matched their cards, so those rows left this list and now read ok-external.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 270 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 276 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11836,7 +11836,7 @@
    "number": "10",
    "unit": "",
    "sentence": "10 cards remain: 9 unreachable and 1 mismatch.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 270 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 276 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11844,7 +11844,7 @@
    "number": "9",
    "unit": "",
    "sentence": "10 cards remain: 9 unreachable and 1 mismatch.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 270 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 276 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11852,7 +11852,7 @@
    "number": "1",
    "unit": "",
    "sentence": "10 cards remain: 9 unreachable and 1 mismatch.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 270 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 276 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11860,7 +11860,7 @@
    "number": "30134",
    "unit": "",
    "sentence": "The three no-file cards, nokia-epd-no-public-declaration, orange-cdp-climate-response-2026 and iso-30134-2, declare that no public document exists and are not listed here.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 270 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 276 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -13572,10 +13572,10 @@
   },
   {
    "page": "method.html",
-   "number": "270",
+   "number": "276",
    "unit": "",
-   "sentence": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 270 source cards with verdicts, hash status, and verification reasons.",
-   "block": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 270 source cards with verdicts, hash status, and verification reasons.",
+   "sentence": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 276 source cards with verdicts, hash status, and verification reasons.",
+   "block": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 276 source cards with verdicts, hash status, and verification reasons.",
    "shape": "build count"
   },
   {

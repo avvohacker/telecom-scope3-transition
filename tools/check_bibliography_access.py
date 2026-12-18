@@ -52,7 +52,7 @@ def load_bibliography(path):
 
 
 def load_cards(root):
-    """Return {bib key: card id} for the keys the cards declare in corpus_keys."""
+    """Return {bib key: [card ids]} for the keys the cards declare in corpus_keys."""
     by_key = {}
     for folder, _, files in os.walk(os.path.join(root, SOURCES)):
         for name in sorted(files):
@@ -68,7 +68,7 @@ def load_cards(root):
             for item in keys.group(1).split(","):
                 key = item.strip().strip("\"'")
                 if key:
-                    by_key[key.upper()] = card.group(1)
+                    by_key.setdefault(key.upper(), []).append(card.group(1))
     return by_key
 
 
@@ -82,30 +82,40 @@ def find_problems(entries, card_by_key, verdicts):
     problems = []
     for key in sorted(entries):
         access = entries[key]
-        card = card_by_key.get(key.upper())
-        if card is None:
+        cards = card_by_key.get(key.upper())
+        if isinstance(cards, str):
+            cards = [cards]
+        if not cards:
             if not access:
                 problems.append(
                     "%s: no card declares this key and the entry names no access condition" % key)
             continue
-        verdict = verdicts.get(card)
-        if verdict is None:
-            if not access:
-                problems.append(
-                    "%s: the register has no verdict for card %s and the entry names no access condition"
-                    % (key, card))
-            continue
-        if verdict in NEGATIVE:
-            if not access:
-                problems.append(
-                    "%s: card %s is %s and the entry names no access condition" % (key, card, verdict))
-        elif verdict in POSITIVE:
+        verdict_list = [(card, verdicts.get(card)) for card in cards]
+        positive = [(card, verdict) for card, verdict in verdict_list if verdict in POSITIVE]
+        if positive:
             if access:
+                card, verdict = positive[0]
                 problems.append(
                     "%s: card %s is %s, so the access condition is stale: %s" % (key, card, verdict, access))
-        else:
+            continue
+        unknown = [(card, verdict) for card, verdict in verdict_list
+                   if verdict is not None and verdict not in NEGATIVE]
+        if unknown:
+            card, verdict = unknown[0]
             problems.append(
                 "%s: card %s has the unknown verdict %r" % (key, card, verdict))
+            continue
+        if access:
+            continue
+        missing = [card for card, verdict in verdict_list if verdict is None]
+        if missing:
+            problems.append(
+                "%s: the register has no verdict for card %s and the entry names no access condition"
+                % (key, missing[0]))
+        else:
+            card, verdict = verdict_list[0]
+            problems.append(
+                "%s: card %s is %s and the entry names no access condition" % (key, card, verdict))
     return problems
 
 
@@ -126,7 +136,13 @@ def main(argv=None):
               % (len(problems), "y" if len(problems) == 1 else "ies"), file=sys.stderr)
         return 1
 
-    positive = sum(1 for k in entries if verdicts.get(card_by_key.get(k.upper())) in POSITIVE)
+    positive = 0
+    for key in entries:
+        cards = card_by_key.get(key.upper()) or []
+        if isinstance(cards, str):
+            cards = [cards]
+        if any(verdicts.get(card) in POSITIVE for card in cards):
+            positive += 1
     declared = len(entries) - positive
     print("OK: %d bibliography entries; %d rest on a card with evidence, %d name their access condition."
           % (len(entries), positive, declared))

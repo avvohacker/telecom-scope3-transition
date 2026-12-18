@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 252 |
+| card state | complete | 258 |
 | card state | incomplete | 6 |
 | card state | metadata-only | 12 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 131 |
+| verdict     | never-verified | 137 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 144 |
-| **Total** | **270** |
+| evidence    | none | 150 |
+| **Total** | **276** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -191,6 +191,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | dt-cr-2025 | complete | ok | archive only | dt/dt-cr-2025.md |
 | ecoinvent-3-data-quality-guideline-2013 | complete | never-verified | none | ecoinvent/ecoinvent-3-data-quality-guideline-2013.md |
 | ecorating-methodology | complete | ok | archive only | ecorating/ecorating-methodology.md |
+| ecorating-statistics-2025 | complete | never-verified | none | ecorating/ecorating-statistics-2025.md |
 | edotco-sustainability-report-2025 | complete | never-verified | none | edotco/edotco-sustainability-report-2025.md |
 | edquist-mobile-broadband-co2-2024 | complete | never-verified | none | edquist/edquist-mobile-broadband-co2-2024.md |
 | epa-egrid2023-summary-tables | complete | never-verified | none | epa/epa-egrid2023-summary-tables.md |
@@ -255,7 +256,9 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | ifrs-transition-guidance | complete | ok | archive only | eu/ifrs-transition-guidance.md |
 | ihs-towers-sustainability-report-2025 | complete | ok-external | hash+bytes | ihs/ihs-towers-sustainability-report-2025.md |
 | intel-corporate-responsibility-report-2025-26 | complete | never-verified | none | intel/intel-corporate-responsibility-report-2025-26.md |
+| ipcc-ar5-wg1-ch8-2013 | complete | never-verified | none | ipcc/ipcc-ar5-wg1-ch8-2013.md |
 | ipcc-ar6-synthesis-report-2023 | complete | never-verified | none | ipcc/ipcc-ar6-synthesis-report-2023.md |
+| ipcc-ar6-wg1-ch7-2021 | complete | never-verified | none | ipcc/ipcc-ar6-wg1-ch7-2021.md |
 | ipcc-sr15-spm-2018 | complete | never-verified | none | ipcc/ipcc-sr15-spm-2018.md |
 | iron-mountain-sustainability-report-2025 | complete | never-verified | none | ironmountain/iron-mountain-sustainability-report-2025.md |
 | iso-30134-2 | metadata-only | no-file | none | iso/iso-30134-2.md |
@@ -323,6 +326,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | sbti-cnzs-2026 | complete | ok | archive only | sbti/sbti-cnzs-2026.md |
 | sbti-cnzs-criteria-2026 | complete | ok | archive only | sbti/sbti-cnzs-criteria-2026.md |
 | sbti-cnzs-v2-2026 | complete | ok | archive only | sbti/sbti-cnzs-v2-2026.md |
+| sbti-cnzs-v2-main-changes-2026 | complete | never-verified | none | sbti/sbti-cnzs-v2-main-changes-2026.md |
 | sbti-ict-2020 | complete | ok | archive only | sbti/sbti-ict-2020.md |
 | sbti-near-term-criteria-2026 | complete | ok | archive only | sbti/sbti-near-term-criteria-2026.md |
 | schneider-electric-sustainability-report-2025 | complete | never-verified | none | schneider/schneider-electric-sustainability-report-2025.md |
@@ -360,9 +364,11 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | tmobile-cdp-2025 | complete | never-verified | none | tmobile/tmobile-cdp-2025.md |
 | tmobile-crr-2025 | complete | ok-external | hash+bytes | tmobile/tmobile-crr-2025.md |
 | tpt-disclosure-framework-2023 | complete | ok | archive only | tpt/tpt-disclosure-framework-2023.md |
+| tpt-sector-summary-2024 | complete | never-verified | none | tpt/tpt-sector-summary-2024.md |
 | tsmc-form-20-f-2025 | incomplete | never-verified | none | tsmc/tsmc-form-20-f-2025.md |
 | tuv-rheinland-cellnex-2025 | complete | never-verified | none | tuvrheinland/tuv-rheinland-cellnex-2025.md |
 | unctad-der-2024 | complete | ok | archive only | unctad/unctad-der-2024.md |
+| unfccc-kyoto-protocol-1998 | complete | never-verified | none | unfccc/unfccc-kyoto-protocol-1998.md |
 | unfccc-paris-agreement-2015 | complete | never-verified | none | unfccc/unfccc-paris-agreement-2015.md |
 | vantage-data-centers-sustainability-report-2024-2025 | complete | never-verified | none | vantage/vantage-data-centers-sustainability-report-2024-2025.md |
 | vantage-towers-sustainability-report-fy25 | complete | ok | archive only | vantage/vantage-towers-sustainability-report-fy25.md |
@@ -386,7 +392,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (166, computed on 2026-12-18)
+## Cards the corpus never names (170, computed on 2026-12-18)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -478,7 +484,9 @@ Removal is the owner's decision; this tool only computes the list.
 - **ibm/ibm-z16-multiframe-pcf-2023.md** — file held
 - **eu/ifrs-transition-guidance.md** — file held
 - **intel/intel-corporate-responsibility-report-2025-26.md** — file held
+- **ipcc/ipcc-ar5-wg1-ch8-2013.md** — file held
 - **ipcc/ipcc-ar6-synthesis-report-2023.md** — file held
+- **ipcc/ipcc-ar6-wg1-ch7-2021.md** — file held
 - **ipcc/ipcc-sr15-spm-2018.md** — file held
 - **ironmountain/iron-mountain-sustainability-report-2025.md** — file held
 - **itu/itu-l1450-2025.md** — file held
@@ -545,8 +553,10 @@ Removal is the owner's decision; this tool only computes the list.
 - **telstra/telstra-cdp-response-2025.md** — file held
 - **tim/tim-brasil-cdp-climate-response-2026.md** — file held
 - **tmobile/tmobile-cdp-2025.md** — file held
+- **tpt/tpt-sector-summary-2024.md** — file held
 - **tsmc/tsmc-form-20-f-2025.md** — file held
 - **tuvrheinland/tuv-rheinland-cellnex-2025.md** — file held
+- **unfccc/unfccc-kyoto-protocol-1998.md** — file held
 - **unfccc/unfccc-paris-agreement-2015.md** — file held
 - **vantage/vantage-data-centers-sustainability-report-2024-2025.md** — file held
 - **vantage/vantage-towers-sustainability-report-fy25.md** — file held
