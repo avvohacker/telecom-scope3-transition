@@ -76,7 +76,7 @@ Tower companies create the hardest boundary questions in telecom.
 
 ## Base year and recalculation
 
-The base year is the reference for targets and progress. Under the SBTi Corporate Net-Zero Standard the base year must not be earlier than 2015, and Scope 1 and 2 targets must share a base year; Scope 3 targets may use a different one if data justify it. `[SBTI-CNZS, C16, p. 21]`
+The base year is the reference for targets and progress. Under the SBTi Corporate Net-Zero Standard the base year must not be earlier than 2015, and Scope 1 and 2 targets must share a base year; Scope 3 targets may use a different one if data justify it. `[SBTI-CNZS, §4.1, p. 21]`
 
 Recalculate the base year when a structural change would materially alter the inventory:
 

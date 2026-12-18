@@ -98,7 +98,7 @@ Use the answers to rank suppliers, not to replace the emissions data.
 
 ## Targets
 
-Under V1.3.1, the SBTi accepts supplier engagement targets as a route to cover Scope 3 emissions, provided the target meets the applicable coverage threshold and timeframe. `[SBTI-CNZS, C17-C20]` V2.0 replaces fixed percentage coverage with a significance-based boundary: every category representing at least 5% of Categories 1-14 must be covered. It also expands supplier engagement into broader supplier or customer alignment pathways, measured as the share of in-transition or net-zero-aligned suppliers or customers. `[SBTI-CNZS-V2, §3.4, p. 37]` A pathway is a target-setting option; it does not waive the requirement to cover material categories.
+Under V1.3.1, the SBTi accepts supplier engagement targets as a route to cover Scope 3 emissions, provided the target meets the applicable coverage threshold and timeframe. `[SBTI-CNZS, C6, p. 36; C17, p. 38]` V2.0 replaces fixed percentage coverage with a significance-based boundary: every category representing at least 5% of Categories 1-14 must be covered. It also expands supplier engagement into broader supplier or customer alignment pathways, measured as the share of in-transition or net-zero-aligned suppliers or customers. `[SBTI-CNZS-V2, §3.4, p. 37]` A pathway is a target-setting option; it does not waive the requirement to cover material categories.
 
 For a telecom operator, the 5% test usually brings in Categories 1, 2, 3 and 11: Categories 1 and 2 alone are 52% of Scope 3, and the four together exceed 70%. `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]` Categories 8 and 15 may also cross the threshold, depending on the business model.
 

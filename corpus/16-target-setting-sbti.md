@@ -45,7 +45,7 @@ A company setting a target in 2026 should state which version it is using and wh
 | Scope 3 ambition | Near-term well-below 2°C, at least 2.5% linear reduction per year; long-term 1.5°C, at least 90% reduction by 2050 |
 | Reporting | Annual progress disclosure; recalculation when structural changes occur |
 
-`[SBTI-CNZS, C4-C20, pp. 18-28]`
+`[SBTI-CNZS, C4-C20, pp. 35-39]`
 
 For almost every telecom operator, Scope 3 is far above 40% of the total, so a Scope 3 target is mandatory. `[GSMA-MNZ-2026, Executive summary, p. 3]`
 

@@ -287,6 +287,8 @@ row count and verdict counts from the file itself.
 
 | [source-freshness.md](source-freshness.md) | 2026-12-17 | Which bibliography sources are older than 18 months, and which have an ambiguous or undeclared fiscal year? | 89 bibliography entries: 29 unambiguously older than 18 months (published 2024 or earlier), 28 published in 2025 with no month (age indeterminate), 29 company reports with undeclared fiscal/calendar year basis; no source changed | corpus/reference/bibliography.md |
 
+| [sbti-cnzs-citation-audit.md](sbti-cnzs-citation-audit.md) | 2026-12-18 | Do the criteria and section references cited for SBTI-CNZS match the held 87-page SBTi Corporate Net-Zero Standard V1.3.2, and does that page print the passage? | 6 bracketed citations to SBTI-CNZS: 2 `ok`, 1 `page wrong` (`corpus/16-target-setting-sbti.md:48`, corrected to `pp. 35-39`), 2 `section wrong` (`corpus/01-scopes-boundaries-consolidation.md:79`, `C16` -> `§4.1, p. 21`; `corpus/15-supplier-engagement.md:101`, `C17-C20` -> `C6, p. 36; C17, p. 38`), 0 `figure not printed`, 1 `passage not found` (`corpus/16-target-setting-sbti.md:28`, V1 transition dates not printed); 3 locators corrected; 1 new open proposal; register rows checked and left unchanged; queue, proposal sheet and signature sheet unchanged | `.verify/sources/sbti-v1.pdf` (87 pages; printed page = PDF page); `.verify/text/sbti-v1.txt`; `corpus/01-scopes-boundaries-consolidation.md`; `corpus/15-supplier-engagement.md`; `corpus/16-target-setting-sbti.md`; `corpus/17-transition-plan-frameworks.md`; `corpus/reference/glossary.md` |
+
 Coverage note: the guard test `tests/test_reports_index.py` fails when
 a file under `docs/reports/` (other than this index) is missing from
 this index, so a new report cannot stay unlisted.
