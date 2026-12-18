@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 277 |
+| card state | complete | 284 |
 | card state | incomplete | 6 |
 | card state | metadata-only | 12 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 156 |
+| verdict     | never-verified | 163 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 169 |
-| **Total** | **295** |
+| evidence    | none | 176 |
+| **Total** | **302** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -139,6 +139,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | cdp-accounting-scope-2-emissions-2026 | complete | never-verified | none | cdp/cdp-accounting-scope-2-emissions-2026.md |
 | cdp-full-corporate-questionnaire-2026 | complete | never-verified | none | cdp/cdp-full-corporate-questionnaire-2026.md |
 | cdp-full-corporate-scoring-methodology-2025 | complete | never-verified | none | cdp/cdp-full-corporate-scoring-methodology-2025.md |
+| cdp-transition-plans-2026 | complete | never-verified | none | cdp/cdp-transition-plans-2026.md |
 | cellnex-2024 | complete | ok | ocr | cellnex/cellnex-2024.md |
 | cellnex-2025 | complete | ok | value | cellnex/cellnex-2025.md |
 | cellnex-cdp-2025 | complete | never-verified | none | cellnex/cellnex-cdp-2025.md |
@@ -212,6 +213,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | eu-taxonomy-regulation-2020-852 | complete | never-verified | none | eu/eu-taxonomy-regulation-2020-852.md |
 | eurostat-nace-rev2-2008 | complete | never-verified | none | eurostat/eurostat-nace-rev2-2008.md |
 | everpure-flashblade-family-pcf-2026 | complete | never-verified | none | everpure/everpure-flashblade-family-pcf-2026.md |
+| exiobase-3-2018 | complete | never-verified | none | exiobase/exiobase-3-2018.md |
 | fairphone-gen6-lca-2026 | complete | never-verified | none | fairphone/fairphone-gen6-lca-2026.md |
 | fibercop-sustainability-statement-2025 | complete | never-verified | none | fibercop/fibercop-sustainability-statement-2025.md |
 | flexential-esg-report-fy2025 | complete | never-verified | none | flexential/flexential-esg-report-fy2025.md |
@@ -235,6 +237,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | google-pixel-11-per-2026 | complete | never-verified | none | google/google-pixel-11-per-2026.md |
 | gri-302-energy-2016 | complete | never-verified | none | gri/gri-302-energy-2016.md |
 | gri-305-emissions-2016 | complete | never-verified | none | gri/gri-305-emissions-2016.md |
+| gri-climate-change-2025 | complete | never-verified | none | gri/gri-climate-change-2025.md |
 | gsma-circ | complete | ok | archive only | gsma/gsma-circ.md |
 | gsma-climate-transition-planning-guidance-2025 | complete | never-verified | none | gsma/gsma-climate-transition-planning-guidance-2025.md |
 | gsma-esg-metrics-2024 | complete | ok | archive only | gsma/gsma-esg-metrics-2024.md |
@@ -258,7 +261,9 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | ibm-z16-multiframe-pcf-2023 | complete | never-verified | none | ibm/ibm-z16-multiframe-pcf-2023.md |
 | iea-2025 | metadata-only | unreachable | none | iea/iea-2025.md |
 | iea-energy-ai | complete | ok | value | iea/iea-energy-ai.md |
+| iea-energy-efficiency-2025 | complete | never-verified | none | iea/iea-energy-efficiency-2025.md |
 | iea-key-ai-2026 | complete | ok-external | hash+bytes | iea/iea-key-ai-2026.md |
+| ifrs-s1-general-requirements-2023 | complete | never-verified | none | eu/ifrs-s1-general-requirements-2023.md |
 | ifrs-s2 | complete | ok | archive only | eu/ifrs-s2.md |
 | ifrs-s2-ibg-telecom-2023 | complete | never-verified | none | eu/ifrs-s2-ibg-telecom-2023.md |
 | ifrs-transition-guidance | complete | ok | archive only | eu/ifrs-transition-guidance.md |
@@ -272,7 +277,9 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | ipcc-sr15-spm-2018 | complete | never-verified | none | ipcc/ipcc-sr15-spm-2018.md |
 | iron-mountain-sustainability-report-2025 | complete | never-verified | none | ironmountain/iron-mountain-sustainability-report-2025.md |
 | iso-30134-2 | metadata-only | no-file | none | iso/iso-30134-2.md |
+| iso-iwa-42-net-zero-guidelines-2022 | complete | never-verified | none | iso/iso-iwa-42-net-zero-guidelines-2022.md |
 | itu-e-2025 | complete | ok | archive only | itu/itu-e-2025.md |
+| itu-facts-and-figures-2025 | complete | never-verified | none | itu/itu-facts-and-figures-2025.md |
 | itu-global-e-waste-monitor-2024 | complete | never-verified | none | itu/itu-global-e-waste-monitor-2024.md |
 | itu-l1024 | complete | ok | archive only | itu/itu-l1024.md |
 | itu-l1037 | complete | ok | archive only | itu/itu-l1037.md |
@@ -411,7 +418,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (189, computed on 2026-12-18)
+## Cards the corpus never names (196, computed on 2026-12-18)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -431,6 +438,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **cdp/cdp-accounting-scope-2-emissions-2026.md** — file held
 - **cdp/cdp-full-corporate-questionnaire-2026.md** — file held
 - **cdp/cdp-full-corporate-scoring-methodology-2025.md** — file held
+- **cdp/cdp-transition-plans-2026.md** — file held
 - **cellnex/cellnex-cdp-2025.md** — file held
 - **cellnex/cellnex-climate-transition-plan-2026.md** — file held
 - **chunghwa/chunghwa-tcfd-2026.md** — file held
@@ -480,6 +488,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **eu/eu-taxonomy-regulation-2020-852.md** — file held
 - **eurostat/eurostat-nace-rev2-2008.md** — file held
 - **everpure/everpure-flashblade-family-pcf-2026.md** — file held
+- **exiobase/exiobase-3-2018.md** — file held
 - **fairphone/fairphone-gen6-lca-2026.md** — file held
 - **fibercop/fibercop-sustainability-statement-2025.md** — file held
 - **flexential/flexential-esg-report-fy2025.md** — file held
@@ -493,6 +502,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **google/google-pixel-11-per-2026.md** — file held
 - **gri/gri-302-energy-2016.md** — file held
 - **gri/gri-305-emissions-2016.md** — file held
+- **gri/gri-climate-change-2025.md** — file held
 - **gsma/gsma-climate-transition-planning-guidance-2025.md** — file held
 - **gsma/gsma-esg-metrics-2024.md** — file held
 - **gsma/gsma-mobile-economy-2026.md** — file held
@@ -508,6 +518,8 @@ Removal is the owner's decision; this tool only computes the list.
 - **huawei/huawei-sustainability-addendum-2025.md** — file held
 - **ibm/ibm-impact-data-summary-2024.md** — file held
 - **ibm/ibm-z16-multiframe-pcf-2023.md** — file held
+- **iea/iea-energy-efficiency-2025.md** — file held
+- **eu/ifrs-s1-general-requirements-2023.md** — file held
 - **eu/ifrs-s2-ibg-telecom-2023.md** — file held
 - **eu/ifrs-transition-guidance.md** — file held
 - **intel/intel-corporate-responsibility-report-2025-26.md** — file held
@@ -518,6 +530,8 @@ Removal is the owner's decision; this tool only computes the list.
 - **ipcc/ipcc-ar6-wg3-technical-summary-2022.md** — file held
 - **ipcc/ipcc-sr15-spm-2018.md** — file held
 - **ironmountain/iron-mountain-sustainability-report-2025.md** — file held
+- **iso/iso-iwa-42-net-zero-guidelines-2022.md** — file held
+- **itu/itu-facts-and-figures-2025.md** — file held
 - **itu/itu-global-e-waste-monitor-2024.md** — file held
 - **itu/itu-l1450-2025.md** — file held
 - **itu/itu-wba-greening-digital-companies-2026.md** — file held

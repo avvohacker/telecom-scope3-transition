@@ -2,10 +2,10 @@
  "schema": 2,
  "counts": {
   "pages": 36,
-  "numbers": 1789,
-  "excluded": 4664,
+  "numbers": 1793,
+  "excluded": 4685,
   "register": 768,
-  "text": 854,
+  "text": 858,
   "declared_structural": 0,
   "shapes": 167,
   "orphans": 0
@@ -5649,8 +5649,8 @@
    "page": "sources.html",
    "number": "2",
    "unit": "",
-   "sentence": "2) also have no verdict yet; six further standards and estimates cards added on 2026-12-18 (Eco Rating statistics V2 2025, SBTi Main Changes Document, TPT Sector Summary, Kyoto Protocol, IPCC AR6 Chapter 7 and IPCC AR5 Chapter 8) also have no verdict yet; six standards and guidance cards added on 2026-12-18 (CDP Full Corporate Scoring Methodology 2025 - Climate change, GSMA The Mobile Economy 2026, SBTi Services SOP for the Validation of SBTi Targets, SBTi Services Guide for Companies in the Transition to Corporate Net-Zero Standard Version 2.0, TPT Explore the Disclosure Recommendations and IPCC AR6 Working Group III Summary for Policymakers) also have no verdict yet; seven standards and guidance cards added on 2026-12-18 (GSMA Climate Transition Planning Guidance for Telecommunication Companies, CDP Accounting of Scope 2 emissions, NGMN Energy Management and Flexibility in Mobile Networks, NGMN Metering in RAN Transport Networks, TPT Transition Planning Cycle, GSMA The Mobile Economy Europe 2026 and Regulation (EU) 2020/852) also have no verdict yet; six standards, assessment and outlook cards added on 2026-12-18 (IFRS S2 Industry-based Guidance Volume 59—Telecommunication Services, IPCC AR6 Working Group III Technical Summary, ITU/UNITAR Global E-waste Monitor 2024, ITU/WBA Greening Digital Companies 2026, GRI 302: Energy 2016 and OECD Digital Economy and Society Outlook 2026) also have no verdict yet.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 295 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "sentence": "2) also have no verdict yet; six further standards and estimates cards added on 2026-12-18 (Eco Rating statistics V2 2025, SBTi Main Changes Document, TPT Sector Summary, Kyoto Protocol, IPCC AR6 Chapter 7 and IPCC AR5 Chapter 8) also have no verdict yet; six standards and guidance cards added on 2026-12-18 (CDP Full Corporate Scoring Methodology 2025 - Climate change, GSMA The Mobile Economy 2026, SBTi Services SOP for the Validation of SBTi Targets, SBTi Services Guide for Companies in the Transition to Corporate Net-Zero Standard Version 2.0, TPT Explore the Disclosure Recommendations and IPCC AR6 Working Group III Summary for Policymakers) also have no verdict yet; seven standards and guidance cards added on 2026-12-18 (GSMA Climate Transition Planning Guidance for Telecommunication Companies, CDP Accounting of Scope 2 emissions, NGMN Energy Management and Flexibility in Mobile Networks, NGMN Metering in RAN Transport Networks, TPT Transition Planning Cycle, GSMA The Mobile Economy Europe 2026 and Regulation (EU) 2020/852) also have no verdict yet; six standards, assessment and outlook cards added on 2026-12-18 (IFRS S2 Industry-based Guidance Volume 59—Telecommunication Services, IPCC AR6 Working Group III Technical Summary, ITU/UNITAR Global E-waste Monitor 2024, ITU/WBA Greening Digital Companies 2026, GRI 302: Energy 2016 and OECD Digital Economy and Society Outlook 2026) also have no verdict yet; seven primary-source standards and reference cards added on 2026-12-18 (GRI 102: Climate Change 2025, IFRS S1 General Requirements for Disclosure of Sustainability-related Financial Information, CDP Reporting on Climate Transition Plans 2026, IEA Energy Efficiency 2025, ITU Measuring digital development: Facts and Figures 2025, EXIOBASE 3 and ISO IWA 42:2022 Net zero guidelines) also have no verdict yet.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 302 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "key": "cr-59"
   },
   {
@@ -5658,7 +5658,7 @@
    "number": "2,",
    "unit": "",
    "sentence": "The three no-file cards, nokia-epd-no-public-declaration, orange-cdp-climate-response-2026 and iso-30134-2, declare that no public document exists and are not listed here.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 295 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 302 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "key": "cr-59"
   },
   {
@@ -11371,16 +11371,16 @@
    "page": "sources.html",
    "number": "146",
    "unit": "",
-   "sentence": "Domain Any domain 5g (2) energy-efficiency (4) estimates (33) methodology (21) net-zero (146) products (46) standards (43)",
-   "block": "Domain Any domain 5g (2) energy-efficiency (4) estimates (33) methodology (21) net-zero (146) products (46) standards (43)",
+   "sentence": "Domain Any domain 5g (2) energy-efficiency (5) estimates (34) methodology (23) net-zero (146) products (46) standards (46)",
+   "block": "Domain Any domain 5g (2) energy-efficiency (5) estimates (34) methodology (23) net-zero (146) products (46) standards (46)",
    "reason": "a figure or section that names its source"
   },
   {
    "page": "sources.html",
-   "number": "128",
+   "number": "129",
    "unit": "",
-   "sentence": "Year Any year 2026 (128) 2025 (74) 2024 (29) 2023 (16) 2022 (11) 2021 (4) 2020 (9) 2018 (5) 2017 (1) 2016 (4) 2015 (3) 2013 (4) 2012 (1) 2011 (2) 2010 (1) 2008 (1) 2004 (1) 1998 (1)",
-   "block": "Year Any year 2026 (128) 2025 (74) 2024 (29) 2023 (16) 2022 (11) 2021 (4) 2020 (9) 2018 (5) 2017 (1) 2016 (4) 2015 (3) 2013 (4) 2012 (1) 2011 (2) 2010 (1) 2008 (1) 2004 (1) 1998 (1)",
+   "sentence": "Year Any year 2026 (129) 2025 (77) 2024 (29) 2023 (17) 2022 (12) 2021 (4) 2020 (9) 2018 (6) 2017 (1) 2016 (4) 2015 (3) 2013 (4) 2012 (1) 2011 (2) 2010 (1) 2008 (1) 2004 (1) 1998 (1)",
+   "block": "Year Any year 2026 (129) 2025 (77) 2024 (29) 2023 (17) 2022 (12) 2021 (4) 2020 (9) 2018 (6) 2017 (1) 2016 (4) 2015 (3) 2013 (4) 2012 (1) 2011 (2) 2010 (1) 2008 (1) 2004 (1) 1998 (1)",
    "reason": "a figure or section that names its source"
   },
   {
@@ -11739,6 +11739,14 @@
    "page": "sources.html",
    "number": "3",
    "unit": "",
+   "sentence": "EXIOBASE 3: Developing a Time Series of Detailed Environmentally Extended Multi-Regional Input-Output Tables Journal of Industrial Ecology (Wiley Periodicals, Inc., on behalf of Yale University) doi.org methodology 2018 Downloaded 50328d171d8a official page",
+   "block": "EXIOBASE 3: Developing a Time Series of Detailed Environmentally Extended Multi-Regional Input-Output Tables Journal of Industrial Ecology (Wiley Periodicals, Inc., on behalf of Yale University) doi.org methodology 2018 Downloaded 50328d171d8a official page",
+   "reason": "a figure or section that names its source"
+  },
+  {
+   "page": "sources.html",
+   "number": "3",
+   "unit": "",
    "sentence": "Overview and methodology: Data quality guideline for the ecoinvent database version 3 (final) The ecoinvent Centre (Swiss Centre for Life Cycle Inventories) support.ecoinvent.org methodology 2013 Downloaded ce02b163e690 official page",
    "block": "Overview and methodology: Data quality guideline for the ecoinvent database version 3 (final) The ecoinvent Centre (Swiss Centre for Life Cycle Inventories) support.ecoinvent.org methodology 2013 Downloaded ce02b163e690 official page",
    "reason": "a figure or section that names its source"
@@ -11785,6 +11793,14 @@
   },
   {
    "page": "sources.html",
+   "number": "42",
+   "unit": "",
+   "sentence": "IWA 42:2022 Net zero guidelines International Organization for Standardization (ISO) iso.org standards 2022 Downloaded 07a44df2d41e official page",
+   "block": "IWA 42:2022 Net zero guidelines International Organization for Standardization (ISO) iso.org standards 2022 Downloaded 07a44df2d41e official page",
+   "reason": "a figure or section that names its source"
+  },
+  {
+   "page": "sources.html",
    "number": "1.5",
    "unit": "",
    "sentence": "Global Warming of 1.5°C: Summary for Policymakers Intergovernmental Panel on Climate Change (IPCC) ipcc.ch standards 2018 Downloaded ba24290a6e37 official page",
@@ -11795,48 +11811,64 @@
    "page": "sources.html",
    "number": "35",
    "unit": "",
-   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 295 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 295 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 302 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 302 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
    "page": "sources.html",
    "number": "15",
    "unit": "",
-   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 295 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 295 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 302 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 302 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
    "page": "sources.html",
    "number": "139",
    "unit": "",
-   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 295 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 295 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 302 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 302 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
    "page": "sources.html",
-   "number": "295",
+   "number": "302",
    "unit": "",
-   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 295 cards reached a verdict.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 295 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "sentence": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 302 cards reached a verdict.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 302 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
    "page": "sources.html",
    "number": "59",
    "unit": "",
-   "sentence": "2) also have no verdict yet; six further standards and estimates cards added on 2026-12-18 (Eco Rating statistics V2 2025, SBTi Main Changes Document, TPT Sector Summary, Kyoto Protocol, IPCC AR6 Chapter 7 and IPCC AR5 Chapter 8) also have no verdict yet; six standards and guidance cards added on 2026-12-18 (CDP Full Corporate Scoring Methodology 2025 - Climate change, GSMA The Mobile Economy 2026, SBTi Services SOP for the Validation of SBTi Targets, SBTi Services Guide for Companies in the Transition to Corporate Net-Zero Standard Version 2.0, TPT Explore the Disclosure Recommendations and IPCC AR6 Working Group III Summary for Policymakers) also have no verdict yet; seven standards and guidance cards added on 2026-12-18 (GSMA Climate Transition Planning Guidance for Telecommunication Companies, CDP Accounting of Scope 2 emissions, NGMN Energy Management and Flexibility in Mobile Networks, NGMN Metering in RAN Transport Networks, TPT Transition Planning Cycle, GSMA The Mobile Economy Europe 2026 and Regulation (EU) 2020/852) also have no verdict yet; six standards, assessment and outlook cards added on 2026-12-18 (IFRS S2 Industry-based Guidance Volume 59—Telecommunication Services, IPCC AR6 Working Group III Technical Summary, ITU/UNITAR Global E-waste Monitor 2024, ITU/WBA Greening Digital Companies 2026, GRI 302: Energy 2016 and OECD Digital Economy and Society Outlook 2026) also have no verdict yet.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 295 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "sentence": "2) also have no verdict yet; six further standards and estimates cards added on 2026-12-18 (Eco Rating statistics V2 2025, SBTi Main Changes Document, TPT Sector Summary, Kyoto Protocol, IPCC AR6 Chapter 7 and IPCC AR5 Chapter 8) also have no verdict yet; six standards and guidance cards added on 2026-12-18 (CDP Full Corporate Scoring Methodology 2025 - Climate change, GSMA The Mobile Economy 2026, SBTi Services SOP for the Validation of SBTi Targets, SBTi Services Guide for Companies in the Transition to Corporate Net-Zero Standard Version 2.0, TPT Explore the Disclosure Recommendations and IPCC AR6 Working Group III Summary for Policymakers) also have no verdict yet; seven standards and guidance cards added on 2026-12-18 (GSMA Climate Transition Planning Guidance for Telecommunication Companies, CDP Accounting of Scope 2 emissions, NGMN Energy Management and Flexibility in Mobile Networks, NGMN Metering in RAN Transport Networks, TPT Transition Planning Cycle, GSMA The Mobile Economy Europe 2026 and Regulation (EU) 2020/852) also have no verdict yet; six standards, assessment and outlook cards added on 2026-12-18 (IFRS S2 Industry-based Guidance Volume 59—Telecommunication Services, IPCC AR6 Working Group III Technical Summary, ITU/UNITAR Global E-waste Monitor 2024, ITU/WBA Greening Digital Companies 2026, GRI 302: Energy 2016 and OECD Digital Economy and Society Outlook 2026) also have no verdict yet; seven primary-source standards and reference cards added on 2026-12-18 (GRI 102: Climate Change 2025, IFRS S1 General Requirements for Disclosure of Sustainability-related Financial Information, CDP Reporting on Climate Transition Plans 2026, IEA Energy Efficiency 2025, ITU Measuring digital development: Facts and Figures 2025, EXIOBASE 3 and ISO IWA 42:2022 Net zero guidelines) also have no verdict yet.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 302 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
    "page": "sources.html",
-   "number": "156",
+   "number": "3",
    "unit": "",
-   "sentence": "The register records 156 never-verified cards.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 295 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "sentence": "2) also have no verdict yet; six further standards and estimates cards added on 2026-12-18 (Eco Rating statistics V2 2025, SBTi Main Changes Document, TPT Sector Summary, Kyoto Protocol, IPCC AR6 Chapter 7 and IPCC AR5 Chapter 8) also have no verdict yet; six standards and guidance cards added on 2026-12-18 (CDP Full Corporate Scoring Methodology 2025 - Climate change, GSMA The Mobile Economy 2026, SBTi Services SOP for the Validation of SBTi Targets, SBTi Services Guide for Companies in the Transition to Corporate Net-Zero Standard Version 2.0, TPT Explore the Disclosure Recommendations and IPCC AR6 Working Group III Summary for Policymakers) also have no verdict yet; seven standards and guidance cards added on 2026-12-18 (GSMA Climate Transition Planning Guidance for Telecommunication Companies, CDP Accounting of Scope 2 emissions, NGMN Energy Management and Flexibility in Mobile Networks, NGMN Metering in RAN Transport Networks, TPT Transition Planning Cycle, GSMA The Mobile Economy Europe 2026 and Regulation (EU) 2020/852) also have no verdict yet; six standards, assessment and outlook cards added on 2026-12-18 (IFRS S2 Industry-based Guidance Volume 59—Telecommunication Services, IPCC AR6 Working Group III Technical Summary, ITU/UNITAR Global E-waste Monitor 2024, ITU/WBA Greening Digital Companies 2026, GRI 302: Energy 2016 and OECD Digital Economy and Society Outlook 2026) also have no verdict yet; seven primary-source standards and reference cards added on 2026-12-18 (GRI 102: Climate Change 2025, IFRS S1 General Requirements for Disclosure of Sustainability-related Financial Information, CDP Reporting on Climate Transition Plans 2026, IEA Energy Efficiency 2025, ITU Measuring digital development: Facts and Figures 2025, EXIOBASE 3 and ISO IWA 42:2022 Net zero guidelines) also have no verdict yet.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 302 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "sources.html",
+   "number": "42",
+   "unit": "",
+   "sentence": "2) also have no verdict yet; six further standards and estimates cards added on 2026-12-18 (Eco Rating statistics V2 2025, SBTi Main Changes Document, TPT Sector Summary, Kyoto Protocol, IPCC AR6 Chapter 7 and IPCC AR5 Chapter 8) also have no verdict yet; six standards and guidance cards added on 2026-12-18 (CDP Full Corporate Scoring Methodology 2025 - Climate change, GSMA The Mobile Economy 2026, SBTi Services SOP for the Validation of SBTi Targets, SBTi Services Guide for Companies in the Transition to Corporate Net-Zero Standard Version 2.0, TPT Explore the Disclosure Recommendations and IPCC AR6 Working Group III Summary for Policymakers) also have no verdict yet; seven standards and guidance cards added on 2026-12-18 (GSMA Climate Transition Planning Guidance for Telecommunication Companies, CDP Accounting of Scope 2 emissions, NGMN Energy Management and Flexibility in Mobile Networks, NGMN Metering in RAN Transport Networks, TPT Transition Planning Cycle, GSMA The Mobile Economy Europe 2026 and Regulation (EU) 2020/852) also have no verdict yet; six standards, assessment and outlook cards added on 2026-12-18 (IFRS S2 Industry-based Guidance Volume 59—Telecommunication Services, IPCC AR6 Working Group III Technical Summary, ITU/UNITAR Global E-waste Monitor 2024, ITU/WBA Greening Digital Companies 2026, GRI 302: Energy 2016 and OECD Digital Economy and Society Outlook 2026) also have no verdict yet; seven primary-source standards and reference cards added on 2026-12-18 (GRI 102: Climate Change 2025, IFRS S1 General Requirements for Disclosure of Sustainability-related Financial Information, CDP Reporting on Climate Transition Plans 2026, IEA Energy Efficiency 2025, ITU Measuring digital development: Facts and Figures 2025, EXIOBASE 3 and ISO IWA 42:2022 Net zero guidelines) also have no verdict yet.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 302 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "reason": "a source-card or workbook key in the block"
+  },
+  {
+   "page": "sources.html",
+   "number": "163",
+   "unit": "",
+   "sentence": "The register records 163 never-verified cards.",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 302 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11844,7 +11876,7 @@
    "number": "19",
    "unit": "",
    "sentence": "The 19 cards that did not answer ok were checked again on the same day alone, once with a scripted client and once with a browser session: seven BT Group files were read in the browser session and matched their cards, so those rows left this list and now read ok-external.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 295 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 302 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11852,7 +11884,7 @@
    "number": "10",
    "unit": "",
    "sentence": "10 cards remain: 9 unreachable and 1 mismatch.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 295 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 302 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11860,7 +11892,7 @@
    "number": "9",
    "unit": "",
    "sentence": "10 cards remain: 9 unreachable and 1 mismatch.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 295 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 302 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11868,7 +11900,7 @@
    "number": "1",
    "unit": "",
    "sentence": "10 cards remain: 9 unreachable and 1 mismatch.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 295 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 302 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -11876,7 +11908,7 @@
    "number": "30134",
    "unit": "",
    "sentence": "The three no-file cards, nokia-epd-no-public-declaration, orange-cdp-climate-response-2026 and iso-30134-2, declare that no public document exists and are not listed here.",
-   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 295 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
+   "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 302 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
   {
@@ -13588,10 +13620,10 @@
   },
   {
    "page": "method.html",
-   "number": "295",
+   "number": "302",
    "unit": "",
-   "sentence": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 295 source cards with verdicts, hash status, and verification reasons.",
-   "block": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 295 source cards with verdicts, hash status, and verification reasons.",
+   "sentence": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 302 source cards with verdicts, hash status, and verification reasons.",
+   "block": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 302 source cards with verdicts, hash status, and verification reasons.",
    "shape": "build count"
   },
   {
