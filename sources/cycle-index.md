@@ -6,20 +6,20 @@ Access date of the URL link check in section 2: **2026-12-07**; the offline regi
 
 ## 1. What the cycle imported
 
-<!-- archive-counts:start -->**257 cards**, of which **244 carry a downloaded and hashed file** and **13 are metadata-only** (the publisher serves the document only through an account, a form or a paywall, and the card records the reason instead of a hash). The register has **7 domains** and one card per source.<!-- archive-counts:end -->
+<!-- archive-counts:start -->**263 cards**, of which **251 carry a downloaded and hashed file** and **12 are metadata-only** (the publisher serves the document only through an account, a form or a paywall, and the card records the reason instead of a hash). The register has **7 domains** and one card per source.<!-- archive-counts:end -->
 
 ### By domain
 
 | Domain | Cards |
 |---|---:|
-| net-zero | 139 |
+| net-zero | 142 |
 | products | 46 |
-| standards | 21 |
+| standards | 24 |
 | estimates | 31 |
 | methodology | 16 |
 | energy-efficiency | 2 |
 | 5g | 2 |
-| **Total** | **257** |
+| **Total** | **263** |
 
 ### By year
 
@@ -35,19 +35,19 @@ The register's `year` field is the **publication year** of the document or its p
 | 2015 | 2 |
 | 2016 | 2 |
 | 2017 | 1 |
-| 2018 | 4 |
+| 2018 | 5 |
 | 2020 | 8 |
 | 2021 | 3 |
 | 2022 | 9 |
-| 2023 | 14 |
-| 2024 | 23 |
+| 2023 | 15 |
+| 2024 | 25 |
 | 2025 | 67 |
-| 2026 | 117 |
-| **Total** | **257** |
+| 2026 | 119 |
+| **Total** | **263** |
 
 ### By type
 
-Type is not a register field; it is read from each card and recorded here for the cards typed so far, so that the next session can recount it without re-reading files. The table classifies **106** of the 257 cards; the other 151 are not typed here.
+Type is not a register field; it is read from each card and recorded here for the cards typed so far, so that the next session can recount it without re-reading files. The table classifies **106** of the 263 cards; the other 157 are not typed here.
 
 | Type | Cards | Sources |
 |---|---:|---|
@@ -143,7 +143,7 @@ Three families dominate the queue: the EU legal acts and the delegated regulatio
 
 ### Done in this cycle
 
-- Import lots through 2026-12-17, 257 cards, the register, the site page that renders it and the README section that explains each group.
+- Import lots through 2026-12-18, 263 cards, the register, the site page that renders it and the README section that explains each group.
 - Technology-company lot: eighteen cards added for Cisco, Nokia, Intel, Qualcomm, Dell, HP, IBM, Oracle, Siemens, Schneider Electric, Vertiv, Digital Realty, Iron Mountain, Lenovo, Xiaomi, LG Electronics, ZTE and TSMC. Ericsson was skipped because its annual-report PDF and landing page returned HTTP 403 and its SEC Form 20-F carries no environmental data; TSMC was added from its SEC Form 20-F 2025 HTML filing because esg.tsmc.com and investor.tsmc.com returned HTTP 403, and the filing has no fixed page numbers (`pages: N/A`).
 - Company and product lot: two company cards added (FiberCop Sustainability Statement 2025; Frontier 2023 Sustainability Report read from a Wayback copy because the official newsroom redirects to Verizon) and three product carbon footprint cards (Huawei P40 Pro+, Samsung Galaxy S26, Lenovo ThinkPad E14 Gen 4). Ericsson was retried from two different official pages and both returned HTTP 403, so it was skipped; Sparkle publishes no standalone report and contributes to TIM Group reporting; Dell product carbon footprint PDFs returned HTTP 403 and were skipped.
 - Device-manufacturer product carbon footprint lot: six cards added for Apple iPhone 17 (55 kg CO2e, 256 GB), HP ProBook 4 G1i 16 inch (202 / 185 / 204 kg CO2e for North America / Europe / Asia Pacific), Xiaomi 15 Series (56.44 / 69.50 / 73.02 kg CO2e for Xiaomi 15 / 15 Pro / 15 Ultra), Fairphone (Gen. 6) (41.8 kg CO2e Footprint (RM); 29.3 kg CO2e Footprint (RM + RE)), Google Pixel 11 (79 kg CO2e) and Microsoft Surface Laptop for Business 15-inch 8th Edition (173 kg CO2eq). The HP host's TLS certificate chain did not validate against the local CA store; the PDF was retrieved with certificate verification disabled and hashed locally. No candidate URL returned HTTP 403 or 404, so no candidate was skipped.
@@ -151,6 +151,7 @@ Three families dominate the queue: the EU legal acts and the delegated regulatio
 - Product carbon footprint lot 21: four cards added for Lenovo ThinkSystem SR665 V3 / ThinkAgile HX665/VX665 V3 (34,202 kg CO2e per server, 95th percentile), ZTE TIM HUB+ ZXHN H2740 (402 kg CO2 eq GWP-total per declared unit), Everpure FlashBlade family FY'26 EMEA (manufacturing 17.9 / 33.3 / 94.9 t CO2e for //S100, //S200 and //E plus annual use energy) and Seagate Exos 24TB HDD (2.02 kg CO2e/TB-year conventional, 0.420 renewable). Candidate failure recorded and skipped: the HPE ProLiant DL380 Gen11 product carbon footprint PDF URL returned HTTP 404 text/html (90,510 bytes), not a PDF; no card was created for that candidate. No public product-level PDF was found in this pass for Nokia or Ericsson.
 - Enterprise data-centre equipment product carbon footprint lot: five cards added for Supermicro BigTwin SuperServer SYS-621BT-DNC8R (15,922 kg CO2e over 5 years), NVIDIA HGX B200 GPU baseboard (2,274 kg CO2e cradle-to-gate), Rittal VX25 Basic enclosure VX 8006.000 (429.22 kg CO2eq per functional unit), Western Digital Ultrastar DC HC555 18 TB HDD (184.7 kgCO2e over 5 years) and Synology RackStation RS3626xs (1,365.39 kgCO2e). Candidate failures recorded and skipped: the NetApp EF600C product carbon footprint PDF URL returned HTTP 403; the Dell PowerEdge R570 product carbon footprint PDF URL returned HTTP 403. Both returned HTML, not a PDF. No card was created for those two candidates. No product-level PCF PDF was found for Arista, Juniper, Ubiquiti, Netgear or Vertiv in this pass.
 - Data-centre and digital-infrastructure lot: seven cards added for NTT Global Data Centers (2026 Global Sustainability Report, FY25 to 31 March 2026; Scope 1 26 ktCO2e, Scope 2 market-based 170, Scope 3 1,379, market-based total 1,575; PUE 1.35), CyrusOne (2026 Sustainability Report, CY2025; net Scope 1 + market-based Scope 2 453,648 MTCO2e, Scope 3 805,638; PUE 1.46), QTS (2025 Sustainability Report, CY2025; Scope 1 26,110 MTCO2e, Scope 2 location-based 20,531, market-based 0, Scope 3 2,017,811; PUE 1.38), Vantage Data Centers (Sustainability Report 2024–2025; Scope 1 35,970 tCO2e, Scope 2 market-based 71,277, Scope 3 4,807,176; total market-based 4,914,423; PUE 1.36), Flexential (ESG Report FY2025; Scope 1 4,119 mtCO2e, Scope 2 location-based 405,588; total energy 1,178 GWh; PUE 1.47), DigitalBridge (2023 ESG Report, published June 2024; first fund-level estimate but no consolidated absolute footprint printed) and CoreSite (2021 Sustainability Report, published 2022; PUE 1.39, total energy 1,101 GWh, total emissions 281 thousand metric tons CO2). Candidate outcomes recorded and skipped: Equinix, Digital Realty, Iron Mountain and Vantage Towers already had cards and were not duplicated; CoreSite's 2025 resource page links to the American Tower 2025 Sustainability Executive Report already in the archive, so only its latest standalone 2021 report was added; Interxion now redirects to Digital Realty and publishes no standalone report, so no card was created. No HTTP 401, 403 or 404 failure was recorded for the seven downloaded PDFs.
+- Standards, assessment and industry lot: six cards added for CDP Full Corporate Questionnaire 2026 (Version 1.0, released 20 April 2026; 13 modules), IPCC AR6 Synthesis Report (2023; 186 pages, Summary for Policymakers and Longer Report), IPCC SR1.5 Summary for Policymakers (2018; 32 pages), TDS/UScellular 2023 ESG Report (TDS family Scope 1 29,175 and Scope 2 263,874 tCO2e, group total 292,853; UScellular 190,253; no Scope 3), TÜV Rheinland Cellnex 2025 verification statement (Global market-based 608,237.69 and location-based 897,135.82 tCO2e; the Switzerland page covers a 2024 inventory, not 2025) and GeSI Digital Infrastructure Modernization for an AI Future (2024). All six public PDFs were downloaded on 2026-12-18 and are held in `.verify/sources/` with SHA-256, byte count and page count in the cards; all six carry `corpus_keys: []` because no corpus key cites them. Candidate failures recorded and skipped: ISO 14064-1:2018 at `https://www.iso.org/standard/66453.html` returned HTTP 403 text/html (5,147 bytes) and ISO 14064-3:2019 at `https://www.iso.org/standard/66455.html` returned HTTP 403 text/html (5,148 bytes); both are paid ISO standards with no public downloadable PDF, so no card was created for either.
 - The tower-company lot, with the two warnings that matter more than its numbers: the span from 0.5 to 102 MWh per site is set by the power source, and the rows cannot be compared or summed because the meter boundaries differ.
 - The Cellnex restatement is in the company data card with both values and both publication dates (297,577.28 tCO2e published in 2025, 803,745 tCO2e published in 2026).
 - Recipe 11 no longer rests on a made-up 12,000 kWh per site: the placeholder is kept and marked superseded, the published per-site values are next to it with their own citations, and the recipe says which of the two to use.

@@ -1,6 +1,6 @@
 # Register of source card verification
 
-*Generated automatically by `tools/build_verification.py` on 2026-12-17*
+*Generated automatically by `tools/build_verification.py` on 2026-12-18*
 
 Column `card` legend (state from the front matter):
 
@@ -48,13 +48,13 @@ Column `evidence` legend (what the verdict rests on):
 
   none             — no evidence of a file or of a value
 
-## Summary (2026-12-17)
+## Summary (2026-12-18)
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 238 |
+| card state | complete | 245 |
 | card state | incomplete | 6 |
-| card state | metadata-only | 13 |
+| card state | metadata-only | 12 |
 | card state | no-url | 0 |
 | verdict     | ok | 96 |
 | verdict     | ok-external | 26 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 118 |
+| verdict     | never-verified | 124 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 131 |
-| **Total** | **257** |
+| evidence    | none | 137 |
+| **Total** | **263** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -135,6 +135,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | bt-esg-2025 | complete | ok-external | hash+bytes | bt/bt-esg-2025.md |
 | bt-method-2025 | complete | ok-external | hash+bytes | bt/bt-method-2025.md |
 | bt-scope3-2025 | complete | ok-external | hash+bytes | bt/bt-scope3-2025.md |
+| cdp-full-corporate-questionnaire-2026 | complete | never-verified | none | cdp/cdp-full-corporate-questionnaire-2026.md |
 | cellnex-2024 | complete | ok | ocr | cellnex/cellnex-2024.md |
 | cellnex-2025 | complete | ok | value | cellnex/cellnex-2025.md |
 | cellnex-cdp-2025 | complete | never-verified | none | cellnex/cellnex-cdp-2025.md |
@@ -210,6 +211,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | freitag-ict-climate-critique-2021 | incomplete | ok | archive only | freitag/freitag-ict-climate-critique-2021.md |
 | frontier-sustainability-report-2023 | complete | never-verified | none | frontier/frontier-sustainability-report-2023.md |
 | furberg-ict-guidelines-2026 | complete | never-verified | none | furberg/furberg-ict-guidelines-2026.md |
+| gesi-digital-infrastructure-ai-2024 | complete | never-verified | none | gesi/gesi-digital-infrastructure-ai-2024.md |
 | ghgp-corp-2004 | complete | ok | archive only | ghgp/ghgp-corp-2004.md |
 | ghgp-cs-p1-2025 | complete | ok | archive only | ghgp/ghgp-cs-p1-2025.md |
 | ghgp-faq | complete | ok | archive only | ghgp/ghgp-faq.md |
@@ -228,7 +230,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | gsma-mnz-2025 | complete | ok | value | gsma/gsma-mnz-2025.md |
 | gsma-mnz-2026 | complete | ok | value | gsma/gsma-mnz-2026.md |
 | gsmai-5g-energy-2020 | metadata-only | ok-page | page | gsma/gsmai-5g-energy-2020.md |
-| gsmai-going-green-2e-2023 | metadata-only | ok-page | page | gsma/gsmai-going-green-2e-2023.md |
+| gsmai-going-green-2e-2023 | complete | ok-page | page | gsma/gsmai-going-green-2e-2023.md |
 | gsmai-going-green-4e-2025 | metadata-only | ok-page | page | gsma/gsmai-going-green-4e-2025.md |
 | gsmai-true-north-2024 | complete | ok | archive only | gsma/gsmai-true-north-2024.md |
 | helios-towers-annual-report-2025 | complete | never-verified | none | helios/helios-towers-annual-report-2025.md |
@@ -247,6 +249,8 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | ifrs-transition-guidance | complete | ok | archive only | eu/ifrs-transition-guidance.md |
 | ihs-towers-sustainability-report-2025 | complete | ok-external | hash+bytes | ihs/ihs-towers-sustainability-report-2025.md |
 | intel-corporate-responsibility-report-2025-26 | complete | never-verified | none | intel/intel-corporate-responsibility-report-2025-26.md |
+| ipcc-ar6-synthesis-report-2023 | complete | never-verified | none | ipcc/ipcc-ar6-synthesis-report-2023.md |
+| ipcc-sr15-spm-2018 | complete | never-verified | none | ipcc/ipcc-sr15-spm-2018.md |
 | iron-mountain-sustainability-report-2025 | complete | never-verified | none | ironmountain/iron-mountain-sustainability-report-2025.md |
 | iso-30134-2 | metadata-only | no-file | none | iso/iso-30134-2.md |
 | itu-e-2025 | complete | ok | archive only | itu/itu-e-2025.md |
@@ -323,6 +327,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | supermicro-bigtwin-sys-621bt-dnc8r-pcf-2026 | complete | never-verified | none | supermicro/supermicro-bigtwin-sys-621bt-dnc8r-pcf-2026.md |
 | swisscom-annual-report-2025 | complete | never-verified | none | swisscom/swisscom-annual-report-2025.md |
 | synology-rackstation-rs3626xs-cfr-2026 | complete | never-verified | none | synology/synology-rackstation-rs3626xs-cfr-2026.md |
+| tds-esg-report-2023 | complete | never-verified | none | tds/tds-esg-report-2023.md |
 | tele2-2025 | complete | ok | value | tele2/tele2-2025.md |
 | tele2-tcfd-2023 | complete | never-verified | none | tele2/tele2-tcfd-2023.md |
 | telefonica-aenor-2025 | complete | ok-external | hash+bytes | telefonica/telefonica-aenor-2025.md |
@@ -350,6 +355,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | tmobile-crr-2025 | complete | ok-external | hash+bytes | tmobile/tmobile-crr-2025.md |
 | tpt-disclosure-framework-2023 | complete | ok | archive only | tpt/tpt-disclosure-framework-2023.md |
 | tsmc-form-20-f-2025 | incomplete | never-verified | none | tsmc/tsmc-form-20-f-2025.md |
+| tuv-rheinland-cellnex-2025 | complete | never-verified | none | tuvrheinland/tuv-rheinland-cellnex-2025.md |
 | unctad-der-2024 | complete | ok | archive only | unctad/unctad-der-2024.md |
 | vantage-data-centers-sustainability-report-2024-2025 | complete | never-verified | none | vantage/vantage-data-centers-sustainability-report-2024-2025.md |
 | vantage-towers-sustainability-report-fy25 | complete | ok | archive only | vantage/vantage-towers-sustainability-report-fy25.md |
@@ -373,7 +379,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (153, computed on 2026-12-17)
+## Cards the corpus never names (159, computed on 2026-12-18)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -389,6 +395,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **belkhir/belkhir-elmeligi-ict-footprint-2018.md** — no file
 - **bergmark/bergmark-ict-effects-methodology-part2-2020.md** — file held
 - **bt/bt-climate-transition-plan-2025.md** — file held
+- **cdp/cdp-full-corporate-questionnaire-2026.md** — file held
 - **cellnex/cellnex-cdp-2025.md** — file held
 - **cellnex/cellnex-climate-transition-plan-2026.md** — file held
 - **chunghwa/chunghwa-tcfd-2026.md** — file held
@@ -441,6 +448,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **freitag/freitag-ict-climate-critique-2021.md** — file held
 - **frontier/frontier-sustainability-report-2023.md** — file held
 - **furberg/furberg-ict-guidelines-2026.md** — file held
+- **gesi/gesi-digital-infrastructure-ai-2024.md** — file held
 - **ghgp/ghgp-s3-twg-2026-10-08.md** — file held
 - **google/google-pixel-11-per-2026.md** — file held
 - **gsma/gsma-esg-metrics-2024.md** — file held
@@ -457,6 +465,8 @@ Removal is the owner's decision; this tool only computes the list.
 - **ibm/ibm-z16-multiframe-pcf-2023.md** — file held
 - **eu/ifrs-transition-guidance.md** — file held
 - **intel/intel-corporate-responsibility-report-2025-26.md** — file held
+- **ipcc/ipcc-ar6-synthesis-report-2023.md** — file held
+- **ipcc/ipcc-sr15-spm-2018.md** — file held
 - **ironmountain/iron-mountain-sustainability-report-2025.md** — file held
 - **itu/itu-l1450-2025.md** — file held
 - **kddi/kddi-tcfd-2026.md** — file held
@@ -511,6 +521,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **supermicro/supermicro-bigtwin-sys-621bt-dnc8r-pcf-2026.md** — file held
 - **swisscom/swisscom-annual-report-2025.md** — file held
 - **synology/synology-rackstation-rs3626xs-cfr-2026.md** — file held
+- **tds/tds-esg-report-2023.md** — file held
 - **tele2/tele2-tcfd-2023.md** — file held
 - **telefonica/telefonica-ar-2024.md** — file held
 - **telefonica/telefonica-climate-action-plan-2026.md** — file held
@@ -522,6 +533,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **tim/tim-brasil-cdp-climate-response-2026.md** — file held
 - **tmobile/tmobile-cdp-2025.md** — file held
 - **tsmc/tsmc-form-20-f-2025.md** — file held
+- **tuvrheinland/tuv-rheinland-cellnex-2025.md** — file held
 - **vantage/vantage-data-centers-sustainability-report-2024-2025.md** — file held
 - **vantage/vantage-towers-sustainability-report-fy25.md** — file held
 - **verizon/verizon-tcfd-2025.md** — file held
