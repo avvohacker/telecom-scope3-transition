@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 271 |
+| card state | complete | 277 |
 | card state | incomplete | 6 |
 | card state | metadata-only | 12 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 150 |
+| verdict     | never-verified | 156 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 163 |
-| **Total** | **289** |
+| evidence    | none | 169 |
+| **Total** | **295** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -233,6 +233,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | ghgp-scope3-calculation-guidance-2013 | complete | ok | archive only | ghgp/ghgp-scope3-calculation-guidance-2013.md |
 | ghgp-scope3-standard-2011 | complete | ok | archive only | ghgp/ghgp-scope3-standard-2011.md |
 | google-pixel-11-per-2026 | complete | never-verified | none | google/google-pixel-11-per-2026.md |
+| gri-302-energy-2016 | complete | never-verified | none | gri/gri-302-energy-2016.md |
 | gri-305-emissions-2016 | complete | never-verified | none | gri/gri-305-emissions-2016.md |
 | gsma-circ | complete | ok | archive only | gsma/gsma-circ.md |
 | gsma-climate-transition-planning-guidance-2025 | complete | never-verified | none | gsma/gsma-climate-transition-planning-guidance-2025.md |
@@ -259,6 +260,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | iea-energy-ai | complete | ok | value | iea/iea-energy-ai.md |
 | iea-key-ai-2026 | complete | ok-external | hash+bytes | iea/iea-key-ai-2026.md |
 | ifrs-s2 | complete | ok | archive only | eu/ifrs-s2.md |
+| ifrs-s2-ibg-telecom-2023 | complete | never-verified | none | eu/ifrs-s2-ibg-telecom-2023.md |
 | ifrs-transition-guidance | complete | ok | archive only | eu/ifrs-transition-guidance.md |
 | ihs-towers-sustainability-report-2025 | complete | ok-external | hash+bytes | ihs/ihs-towers-sustainability-report-2025.md |
 | intel-corporate-responsibility-report-2025-26 | complete | never-verified | none | intel/intel-corporate-responsibility-report-2025-26.md |
@@ -266,10 +268,12 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | ipcc-ar6-synthesis-report-2023 | complete | never-verified | none | ipcc/ipcc-ar6-synthesis-report-2023.md |
 | ipcc-ar6-wg1-ch7-2021 | complete | never-verified | none | ipcc/ipcc-ar6-wg1-ch7-2021.md |
 | ipcc-ar6-wg3-spm-2022 | complete | never-verified | none | ipcc/ipcc-ar6-wg3-spm-2022.md |
+| ipcc-ar6-wg3-technical-summary-2022 | complete | never-verified | none | ipcc/ipcc-ar6-wg3-technical-summary-2022.md |
 | ipcc-sr15-spm-2018 | complete | never-verified | none | ipcc/ipcc-sr15-spm-2018.md |
 | iron-mountain-sustainability-report-2025 | complete | never-verified | none | ironmountain/iron-mountain-sustainability-report-2025.md |
 | iso-30134-2 | metadata-only | no-file | none | iso/iso-30134-2.md |
 | itu-e-2025 | complete | ok | archive only | itu/itu-e-2025.md |
+| itu-global-e-waste-monitor-2024 | complete | never-verified | none | itu/itu-global-e-waste-monitor-2024.md |
 | itu-l1024 | complete | ok | archive only | itu/itu-l1024.md |
 | itu-l1037 | complete | ok | archive only | itu/itu-l1037.md |
 | itu-l1390 | complete | ok | archive only | itu/itu-l1390.md |
@@ -281,6 +285,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | itu-l1480 | complete | ok | archive only | itu/itu-l1480.md |
 | itu-sup57-2023 | complete | ok | archive only | itu/itu-sup57-2023.md |
 | itu-sup64 | complete | ok | archive only | itu/itu-sup64.md |
+| itu-wba-greening-digital-companies-2026 | complete | never-verified | none | itu/itu-wba-greening-digital-companies-2026.md |
 | jrc-2020 | complete | ok | archive only | jrc/jrc-2020.md |
 | kddi-2025 | complete | ok | value | kddi/kddi-2025.md |
 | kddi-tcfd-2026 | incomplete | never-verified | none | kddi/kddi-tcfd-2026.md |
@@ -314,6 +319,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | nothing-phone-3-sustainability-report-2025 | complete | never-verified | none | nothing/nothing-phone-3-sustainability-report-2025.md |
 | ntt-global-data-centers-sustainability-report-2026 | complete | never-verified | none | nttdata/ntt-global-data-centers-sustainability-report-2026.md |
 | nvidia-hgx-b200-pcf-2025 | complete | never-verified | none | nvidia/nvidia-hgx-b200-pcf-2025.md |
+| oecd-digital-economy-society-outlook-2026 | complete | never-verified | none | oecd/oecd-digital-economy-society-outlook-2026.md |
 | oecd-networks | complete | ok | archive only | oecd/oecd-networks.md |
 | oracle-environmental-social-impact-datasheet-fy26 | complete | never-verified | none | oracle/oracle-environmental-social-impact-datasheet-fy26.md |
 | orange-cdp-climate-response-2026 | metadata-only | no-file | none | orange/orange-cdp-climate-response-2026.md |
@@ -405,7 +411,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (183, computed on 2026-12-18)
+## Cards the corpus never names (189, computed on 2026-12-18)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -485,6 +491,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **gesi/gesi-digital-infrastructure-ai-2024.md** — file held
 - **ghgp/ghgp-s3-twg-2026-10-08.md** — file held
 - **google/google-pixel-11-per-2026.md** — file held
+- **gri/gri-302-energy-2016.md** — file held
 - **gri/gri-305-emissions-2016.md** — file held
 - **gsma/gsma-climate-transition-planning-guidance-2025.md** — file held
 - **gsma/gsma-esg-metrics-2024.md** — file held
@@ -501,15 +508,19 @@ Removal is the owner's decision; this tool only computes the list.
 - **huawei/huawei-sustainability-addendum-2025.md** — file held
 - **ibm/ibm-impact-data-summary-2024.md** — file held
 - **ibm/ibm-z16-multiframe-pcf-2023.md** — file held
+- **eu/ifrs-s2-ibg-telecom-2023.md** — file held
 - **eu/ifrs-transition-guidance.md** — file held
 - **intel/intel-corporate-responsibility-report-2025-26.md** — file held
 - **ipcc/ipcc-ar5-wg1-ch8-2013.md** — file held
 - **ipcc/ipcc-ar6-synthesis-report-2023.md** — file held
 - **ipcc/ipcc-ar6-wg1-ch7-2021.md** — file held
 - **ipcc/ipcc-ar6-wg3-spm-2022.md** — file held
+- **ipcc/ipcc-ar6-wg3-technical-summary-2022.md** — file held
 - **ipcc/ipcc-sr15-spm-2018.md** — file held
 - **ironmountain/iron-mountain-sustainability-report-2025.md** — file held
+- **itu/itu-global-e-waste-monitor-2024.md** — file held
 - **itu/itu-l1450-2025.md** — file held
+- **itu/itu-wba-greening-digital-companies-2026.md** — file held
 - **kddi/kddi-tcfd-2026.md** — file held
 - **kpn/kpn-climate-transition-plan-2025.md** — file held
 - **kpn/kpn-integrated-annual-report-2025.md** — file held
@@ -540,6 +551,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **nothing/nothing-phone-3-sustainability-report-2025.md** — file held
 - **nttdata/ntt-global-data-centers-sustainability-report-2026.md** — file held
 - **nvidia/nvidia-hgx-b200-pcf-2025.md** — file held
+- **oecd/oecd-digital-economy-society-outlook-2026.md** — file held
 - **oracle/oracle-environmental-social-impact-datasheet-fy26.md** — file held
 - **orange/orange-cdp-climate-response-2026.md** — no file
 - **orange/orange-climate-transition-plan-2025.md** — file held
