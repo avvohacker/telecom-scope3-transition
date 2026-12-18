@@ -1,8 +1,4 @@
-ITU/GeSI/GSMA/SBTi — Guidance for ICT companies setting science based targets (2020), 25 pages.
-Source card: sources/sbti/sbti-ict-2020.md.
-SHA-256: ac4b76e94bdae2536183f19b2a3e2ae639286531b714c92de14e79ce5da10a44 (2808840 bytes, 25 pages).
-===== CONTENT =====
-===== PAGE 1 =====
+===== PDFPAGE 1 =====
 GUIDANCE FOR ICT 
 COMPANIES SETTING 
 SCIENCE BASED 
@@ -10,8 +6,7 @@ TARGETS
 MOBILE NETWORKS OPERATORS, 
 FIXED NETWORKS OPERATORS AND 
 DATA CENTRES OPERATORS
-
-===== PAGE 2 =====
+===== PDFPAGE 2 =====
 ACKNOWLEDGEMENTS
 This document has been jointly developed by the ITU, GeSI, GSMA and 
 the Science Based Targets Initiative. 
@@ -56,10 +51,8 @@ Sharp (GSMA), Andie Stephens (Carbon Trust), Chris Tuppen (Advancing
 Sustainability/ GeSI), Steven Moore (GSMA) and Philippe Tuzzolino 
 (Orange) for their contributions to this paper.
 © ITU, GESI, GSMA, SBTI
-
-===== PAGE 3 =====
-
-===== PAGE 4 =====
+===== PDFPAGE 3 =====
+===== PDFPAGE 4 =====
 4 I Guidance for ICT companies setting science based targets
 CONTENT
 1	
@@ -99,8 +92,7 @@ How to Calculate an ICT Sub-sector Target
 12
 3.2	 Setting a target for Scope 3 emissions
 13
-
-===== PAGE 5 =====
+===== PDFPAGE 5 =====
 5
  Guidance for ICT companies setting science based targets I
 ANNEX A: The ICT sectoral target-setting Methodology
@@ -135,8 +127,7 @@ ANNEX D: ICT sector Scope 3 categories
 21
 Bibliography
 24
-
-===== PAGE 6 =====
+===== PDFPAGE 6 =====
 6 I Guidance for ICT companies setting science based targets
 1
 ABOUT THIS GUIDANCE
@@ -193,8 +184,7 @@ such as offices, transport fleet etc).
 Since most ICT companies have significant Scope 3 
 emissions it will also give general guidance to help ICT 
 companies establish Scope 3 targets.
-
-===== PAGE 7 =====
+===== PDFPAGE 7 =====
 7
  Guidance for ICT companies setting science based targets I
 If an ICT company has operations covered by more 
@@ -252,8 +242,7 @@ this delivery; and
 the representation, transfer, interpretation,  
 and processing of data among persons, 
 places and machines.
-
-===== PAGE 8 =====
+===== PDFPAGE 8 =====
 8 I Guidance for ICT companies setting science based targets
 2
 TRAJECTORIES
@@ -316,8 +305,7 @@ a 1.5°C trajectory for world electricity usage through doubling the difference 
 approach as IEA has not yet defined a 1.5DS scenario. The budget is then used to define the amount of electricity that could be used by the sector if 
 keeping its share at the current level.As the IEA are planning to include a specific 1.5°C scenario, the trajectories will be reviewed when the new IEA 
 scenarios are published.
-
-===== PAGE 9 =====
+===== PDFPAGE 9 =====
 9
  Guidance for ICT companies setting science based targets I
 Emissions trajectories for ICT operators 2020-2030 
@@ -401,8 +389,7 @@ Data centers, 45% reduction
 Mobile networks, 37% reduction
 Fixed networks, 55% reduction
 Enterprise networks, 67% reduction
-
-===== PAGE 10 =====
+===== PDFPAGE 10 =====
 10 I Guidance for ICT companies setting science based targets
 The ICT sector is a dynamic one and the demands 
 for faster transmission and more capacity are ever 
@@ -436,8 +423,7 @@ ICT sector is based on the use of electricity and energy
 efficiency measures alone would not be sufficient. Thus, 
 all three mechanisms need to be addressed to decar-
 bonise in line with 1.5°C trajectories.
-
-===== PAGE 11 =====
+===== PDFPAGE 11 =====
 11
  Guidance for ICT companies setting science based targets I
 3
@@ -495,8 +481,7 @@ associated with operating the ICT equipment should be
 used in the next step.
 3.	 Ref. Science based Target Setting Manual https://sciencebasedtargets.org/resources/
 4.	 Note that currently the SDA does not include a 1.5°C pathway, however this will be included in a future update to the SDA methodology.
-
-===== PAGE 12 =====
+===== PDFPAGE 12 =====
 12 I Guidance for ICT companies setting science based targets
 SBTs  =  CCb  . ERF
 3.1.4 Calculating the science based target
@@ -545,8 +530,7 @@ ktCO2e. The forecast number of subscribers for 2025 is
 kgCO2e per subscriber. 
 3.1.5.1 Target calculation
 3.1.5.2 Expressing a target as an intensity.
-
-===== PAGE 13 =====
+===== PDFPAGE 13 =====
 13
  Guidance for ICT companies setting science based targets I
 The criteria for setting Scope 3 targets are as described 
@@ -580,8 +564,7 @@ and its sub-sectors.
 A full list of Scope 3 categories described from an ICT 
 sector perspective is available in ANNEX D.
 3.2 SETTING A TARGET FOR SCOPE 3 EMISSIONS
-
-===== PAGE 14 =====
+===== PDFPAGE 14 =====
 14 I Guidance for ICT companies setting science based targets
 SBTi’s standard Sectoral Decarbonisation Approach (SDA) is a method for establishing sectoral decarbonisation 
 pathways using physical intensity metrics that converge to a common emissions intensity. An intensity target is 
@@ -634,8 +617,7 @@ Trajectory with electricity
 emission factor in line 
 with SBTi 1.5°C grid  
 decarbonisation rate
-
-===== PAGE 15 =====
+===== PDFPAGE 15 =====
 15
  Guidance for ICT companies setting science based targets I
 For ICT operators, emissions associated with the generation and subsequent use of electricity dominate their com-
@@ -687,8 +669,7 @@ With the publication of this guideline, SBTi establishes trajectories for the IC
 of the following sub-sectors: Mobile networks, Fixed networks, Data centres, user devices and manufacturers of 
 ICT equipment.5
 5.	 However, the first revision will only give guidance at a company level for operators of networks and data centres
-
-===== PAGE 16 =====
+===== PDFPAGE 16 =====
 16 I Guidance for ICT companies setting science based targets
 B
 ANNEX B:  
@@ -730,8 +711,7 @@ CIb
 CO2 intensity of the company in base year b (tCO2/activity)
 SIs,2050	
 CO2 intensity of the sub-sector s in year 2050 (tCO2/activity)
-
-===== PAGE 17 =====
+===== PDFPAGE 17 =====
 17
  Guidance for ICT companies setting science based targets I
 The company’s expected future activity levels are then combined with the sub-sector’s predicted activity levels to 
@@ -786,8 +766,7 @@ ICT pathway will be strongly influenced by that of the power sector.
 In that case, as the carbon intensity of the power sector essentially reaches zero by 2050 as shown in Table A1, it 
 follows that the electricity component of an ICT sub-sector will do the same.
 B.3 ICT APPLICATION
-
-===== PAGE 18 =====
+===== PDFPAGE 18 =====
 18 I Guidance for ICT companies setting science based targets
 This makes SIs,2050 = 0 thus allowing a dramatic simplification of the equations given above as follows:
 Equation (B2) now becomes:
@@ -833,8 +812,7 @@ CSBT,y =  CCb  . SCs,y  / SCs,b   / ms,y
 But in this case ms,y has already been forced to one which makes equation (B9) the same as equation (B8a).
 In conclusion, equation (B8a) describes the decarbonisation pathway of the electricity component of an ICT 
 sub-sector for both logical outcomes of the conditional statement B4.
-
-===== PAGE 19 =====
+===== PDFPAGE 19 =====
 19
  Guidance for ICT companies setting science based targets I
 C
@@ -904,8 +882,7 @@ Base Year
 Base Year
 2025
 0,683
-
-===== PAGE 20 =====
+===== PDFPAGE 20 =====
 20 I Guidance for ICT companies setting science based targets
 C.2 Fixed Networks
 Target Year
@@ -1031,8 +1008,7 @@ Base Year
 Base Year
 2025
 0,652
-
-===== PAGE 21 =====
+===== PDFPAGE 21 =====
 21
  Guidance for ICT companies setting science based targets I
 D
@@ -1120,8 +1096,7 @@ report their Scope 1 to 3 emissions. It builds on the ISO 14064-2 standard and t
 taken directly from ITU-T L.1420 summarises the different Scope 3 activities from the GHG Protocol which are ma-
 terial from an ICT company perspective.
 Note : “based on LCA” below means that the full life cycle should be considered. 
-
-===== PAGE 22 =====
+===== PDFPAGE 22 =====
 22 I Guidance for ICT companies setting science based targets
 S3D
 Category
@@ -1231,8 +1206,7 @@ intermediate
 products
 •	
 Scope 1 and 2 during processing
-
-===== PAGE 23 =====
+===== PDFPAGE 23 =====
 23
  Guidance for ICT companies setting science based targets I
 Category
@@ -1312,8 +1286,7 @@ NOTE 14 – Use of PCs accounted for as Scope 2 GHG emissions
 NOTE 15 – May in some organisations be part of Capital goods
 NOTE 16 – Not recommended for inclusion because already included in commuting/business travels
 NOTE 17 – It is assumed that other Scope 3 emissions contain their own transports
-
-===== PAGE 24 =====
+===== PDFPAGE 24 =====
 24 I Guidance for ICT companies setting science based targets
 BIBLIOGRAPHY
 ITU-T, 2020, Recommendation ITU-T L.1470 (01/2020) 
@@ -1349,5 +1322,4 @@ September 2011
 The Greenhouse Gas Protocol, 2015, GHG Protocol 
 Scope 2 Guidance, An amendment to the GHG 
 Protocol Corporate Standard
-
-===== PAGE 25 =====
+===== PDFPAGE 25 =====
