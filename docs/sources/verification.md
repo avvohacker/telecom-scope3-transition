@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 258 |
+| card state | complete | 264 |
 | card state | incomplete | 6 |
 | card state | metadata-only | 12 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 137 |
+| verdict     | never-verified | 143 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 150 |
-| **Total** | **276** |
+| evidence    | none | 156 |
+| **Total** | **282** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -137,6 +137,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | bt-method-2025 | complete | ok-external | hash+bytes | bt/bt-method-2025.md |
 | bt-scope3-2025 | complete | ok-external | hash+bytes | bt/bt-scope3-2025.md |
 | cdp-full-corporate-questionnaire-2026 | complete | never-verified | none | cdp/cdp-full-corporate-questionnaire-2026.md |
+| cdp-full-corporate-scoring-methodology-2025 | complete | never-verified | none | cdp/cdp-full-corporate-scoring-methodology-2025.md |
 | cellnex-2024 | complete | ok | ocr | cellnex/cellnex-2024.md |
 | cellnex-2025 | complete | ok | value | cellnex/cellnex-2025.md |
 | cellnex-cdp-2025 | complete | never-verified | none | cellnex/cellnex-cdp-2025.md |
@@ -236,6 +237,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | gsma-mnz-2024 | complete | ok | archive only | gsma/gsma-mnz-2024.md |
 | gsma-mnz-2025 | complete | ok | value | gsma/gsma-mnz-2025.md |
 | gsma-mnz-2026 | complete | ok | value | gsma/gsma-mnz-2026.md |
+| gsma-mobile-economy-2026 | complete | never-verified | none | gsma/gsma-mobile-economy-2026.md |
 | gsmai-5g-energy-2020 | metadata-only | ok-page | page | gsma/gsmai-5g-energy-2020.md |
 | gsmai-going-green-2e-2023 | complete | ok-page | page | gsma/gsmai-going-green-2e-2023.md |
 | gsmai-going-green-4e-2025 | metadata-only | ok-page | page | gsma/gsmai-going-green-4e-2025.md |
@@ -259,6 +261,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | ipcc-ar5-wg1-ch8-2013 | complete | never-verified | none | ipcc/ipcc-ar5-wg1-ch8-2013.md |
 | ipcc-ar6-synthesis-report-2023 | complete | never-verified | none | ipcc/ipcc-ar6-synthesis-report-2023.md |
 | ipcc-ar6-wg1-ch7-2021 | complete | never-verified | none | ipcc/ipcc-ar6-wg1-ch7-2021.md |
+| ipcc-ar6-wg3-spm-2022 | complete | never-verified | none | ipcc/ipcc-ar6-wg3-spm-2022.md |
 | ipcc-sr15-spm-2018 | complete | never-verified | none | ipcc/ipcc-sr15-spm-2018.md |
 | iron-mountain-sustainability-report-2025 | complete | never-verified | none | ironmountain/iron-mountain-sustainability-report-2025.md |
 | iso-30134-2 | metadata-only | no-file | none | iso/iso-30134-2.md |
@@ -327,8 +330,10 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | sbti-cnzs-criteria-2026 | complete | ok | archive only | sbti/sbti-cnzs-criteria-2026.md |
 | sbti-cnzs-v2-2026 | complete | ok | archive only | sbti/sbti-cnzs-v2-2026.md |
 | sbti-cnzs-v2-main-changes-2026 | complete | never-verified | none | sbti/sbti-cnzs-v2-main-changes-2026.md |
+| sbti-cnzs-v2-transition-guide-2026 | complete | never-verified | none | sbti/sbti-cnzs-v2-transition-guide-2026.md |
 | sbti-ict-2020 | complete | ok | archive only | sbti/sbti-ict-2020.md |
 | sbti-near-term-criteria-2026 | complete | ok | archive only | sbti/sbti-near-term-criteria-2026.md |
+| sbti-sop-target-validation-2026 | complete | never-verified | none | sbti/sbti-sop-target-validation-2026.md |
 | schneider-electric-sustainability-report-2025 | complete | never-verified | none | schneider/schneider-electric-sustainability-report-2025.md |
 | seagate-exos-24tb-sustainability-report-2026 | complete | never-verified | none | seagate/seagate-exos-24tb-sustainability-report-2026.md |
 | siemens-sustainability-statement-2026 | complete | never-verified | none | siemens/siemens-sustainability-statement-2026.md |
@@ -364,6 +369,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | tmobile-cdp-2025 | complete | never-verified | none | tmobile/tmobile-cdp-2025.md |
 | tmobile-crr-2025 | complete | ok-external | hash+bytes | tmobile/tmobile-crr-2025.md |
 | tpt-disclosure-framework-2023 | complete | ok | archive only | tpt/tpt-disclosure-framework-2023.md |
+| tpt-explore-disclosure-recommendations-2024 | complete | never-verified | none | tpt/tpt-explore-disclosure-recommendations-2024.md |
 | tpt-sector-summary-2024 | complete | never-verified | none | tpt/tpt-sector-summary-2024.md |
 | tsmc-form-20-f-2025 | incomplete | never-verified | none | tsmc/tsmc-form-20-f-2025.md |
 | tuv-rheinland-cellnex-2025 | complete | never-verified | none | tuvrheinland/tuv-rheinland-cellnex-2025.md |
@@ -392,7 +398,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (170, computed on 2026-12-18)
+## Cards the corpus never names (176, computed on 2026-12-18)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -410,6 +416,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **bergmark/bergmark-ict-effects-methodology-part2-2020.md** — file held
 - **bt/bt-climate-transition-plan-2025.md** — file held
 - **cdp/cdp-full-corporate-questionnaire-2026.md** — file held
+- **cdp/cdp-full-corporate-scoring-methodology-2025.md** — file held
 - **cellnex/cellnex-cdp-2025.md** — file held
 - **cellnex/cellnex-climate-transition-plan-2026.md** — file held
 - **chunghwa/chunghwa-tcfd-2026.md** — file held
@@ -471,6 +478,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **google/google-pixel-11-per-2026.md** — file held
 - **gri/gri-305-emissions-2016.md** — file held
 - **gsma/gsma-esg-metrics-2024.md** — file held
+- **gsma/gsma-mobile-economy-2026.md** — file held
 - **gsma/gsmai-5g-energy-2020.md** — no file
 - **gsma/gsmai-true-north-2024.md** — file held
 - **helios/helios-towers-annual-report-2025.md** — file held
@@ -487,6 +495,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **ipcc/ipcc-ar5-wg1-ch8-2013.md** — file held
 - **ipcc/ipcc-ar6-synthesis-report-2023.md** — file held
 - **ipcc/ipcc-ar6-wg1-ch7-2021.md** — file held
+- **ipcc/ipcc-ar6-wg3-spm-2022.md** — file held
 - **ipcc/ipcc-sr15-spm-2018.md** — file held
 - **ironmountain/iron-mountain-sustainability-report-2025.md** — file held
 - **itu/itu-l1450-2025.md** — file held
@@ -533,7 +542,9 @@ Removal is the owner's decision; this tool only computes the list.
 - **samsung/samsung-galaxy-s26-environmental-report-2026.md** — file held
 - **sba/sba-sustainability-report-2025.md** — file held
 - **sbti/sbti-cnzs-criteria-2026.md** — file held
+- **sbti/sbti-cnzs-v2-transition-guide-2026.md** — file held
 - **sbti/sbti-near-term-criteria-2026.md** — file held
+- **sbti/sbti-sop-target-validation-2026.md** — file held
 - **schneider/schneider-electric-sustainability-report-2025.md** — file held
 - **seagate/seagate-exos-24tb-sustainability-report-2026.md** — file held
 - **siemens/siemens-sustainability-statement-2026.md** — file held
@@ -553,6 +564,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **telstra/telstra-cdp-response-2025.md** — file held
 - **tim/tim-brasil-cdp-climate-response-2026.md** — file held
 - **tmobile/tmobile-cdp-2025.md** — file held
+- **tpt/tpt-explore-disclosure-recommendations-2024.md** — file held
 - **tpt/tpt-sector-summary-2024.md** — file held
 - **tsmc/tsmc-form-20-f-2025.md** — file held
 - **tuvrheinland/tuv-rheinland-cellnex-2025.md** — file held
