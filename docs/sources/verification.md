@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 298 |
+| card state | complete | 305 |
 | card state | incomplete | 6 |
 | card state | metadata-only | 12 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 177 |
+| verdict     | never-verified | 184 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 190 |
-| **Total** | **316** |
+| evidence    | none | 197 |
+| **Total** | **323** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -140,9 +140,11 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | cdp-conversion-fuel-data-mwh-2026 | complete | never-verified | none | cdp/cdp-conversion-fuel-data-mwh-2026.md |
 | cdp-full-corporate-questionnaire-2026 | complete | never-verified | none | cdp/cdp-full-corporate-questionnaire-2026.md |
 | cdp-full-corporate-scoring-methodology-2025 | complete | never-verified | none | cdp/cdp-full-corporate-scoring-methodology-2025.md |
+| cdp-instruments-retirement-cancellation-2026 | complete | never-verified | none | cdp/cdp-instruments-retirement-cancellation-2026.md |
 | cdp-renewable-electricity-procurement-insight-2023 | complete | never-verified | none | cdp/cdp-renewable-electricity-procurement-insight-2023.md |
 | cdp-scope3-categories-by-sector-2026 | complete | never-verified | none | cdp/cdp-scope3-categories-by-sector-2026.md |
 | cdp-transition-plans-2026 | complete | never-verified | none | cdp/cdp-transition-plans-2026.md |
+| cdp-water-accounting-2026 | complete | never-verified | none | cdp/cdp-water-accounting-2026.md |
 | cellnex-2024 | complete | ok | ocr | cellnex/cellnex-2024.md |
 | cellnex-2025 | complete | ok | value | cellnex/cellnex-2025.md |
 | cellnex-cdp-2025 | complete | never-verified | none | cellnex/cellnex-cdp-2025.md |
@@ -200,6 +202,8 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | ecorating-statistics-2025 | complete | never-verified | none | ecorating/ecorating-statistics-2025.md |
 | edotco-sustainability-report-2025 | complete | never-verified | none | edotco/edotco-sustainability-report-2025.md |
 | edquist-mobile-broadband-co2-2024 | complete | never-verified | none | edquist/edquist-mobile-broadband-co2-2024.md |
+| epa-direct-emissions-fugitive-2023 | complete | never-verified | none | epa/epa-direct-emissions-fugitive-2023.md |
+| epa-direct-emissions-mobile-combustion-2023 | complete | never-verified | none | epa/epa-direct-emissions-mobile-combustion-2023.md |
 | epa-direct-emissions-stationary-combustion-2023 | complete | never-verified | none | epa/epa-direct-emissions-stationary-combustion-2023.md |
 | epa-egrid2023-summary-tables | complete | never-verified | none | epa/epa-egrid2023-summary-tables.md |
 | epa-egrid2023-technical-guide | complete | never-verified | none | epa/epa-egrid2023-technical-guide.md |
@@ -243,7 +247,10 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | ghgp-scope3-calculation-guidance-2013 | complete | ok | archive only | ghgp/ghgp-scope3-calculation-guidance-2013.md |
 | ghgp-scope3-standard-2011 | complete | ok | archive only | ghgp/ghgp-scope3-standard-2011.md |
 | google-pixel-11-per-2026 | complete | never-verified | none | google/google-pixel-11-per-2026.md |
+| gri-1-foundation-2021 | complete | never-verified | none | gri/gri-1-foundation-2021.md |
 | gri-103-energy-2025 | complete | never-verified | none | gri/gri-103-energy-2025.md |
+| gri-2-general-disclosures-2021 | complete | never-verified | none | gri/gri-2-general-disclosures-2021.md |
+| gri-3-material-topics-2021 | complete | never-verified | none | gri/gri-3-material-topics-2021.md |
 | gri-302-energy-2016 | complete | never-verified | none | gri/gri-302-energy-2016.md |
 | gri-303-water-effluents-2018 | complete | never-verified | none | gri/gri-303-water-effluents-2018.md |
 | gri-305-emissions-2016 | complete | never-verified | none | gri/gri-305-emissions-2016.md |
@@ -432,7 +439,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (210, computed on 2026-12-18)
+## Cards the corpus never names (217, computed on 2026-12-18)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -453,9 +460,11 @@ Removal is the owner's decision; this tool only computes the list.
 - **cdp/cdp-conversion-fuel-data-mwh-2026.md** — file held
 - **cdp/cdp-full-corporate-questionnaire-2026.md** — file held
 - **cdp/cdp-full-corporate-scoring-methodology-2025.md** — file held
+- **cdp/cdp-instruments-retirement-cancellation-2026.md** — file held
 - **cdp/cdp-renewable-electricity-procurement-insight-2023.md** — file held
 - **cdp/cdp-scope3-categories-by-sector-2026.md** — file held
 - **cdp/cdp-transition-plans-2026.md** — file held
+- **cdp/cdp-water-accounting-2026.md** — file held
 - **cellnex/cellnex-cdp-2025.md** — file held
 - **cellnex/cellnex-climate-transition-plan-2026.md** — file held
 - **chunghwa/chunghwa-tcfd-2026.md** — file held
@@ -496,6 +505,8 @@ Removal is the owner's decision; this tool only computes the list.
 - **ecoinvent/ecoinvent-3-data-quality-guideline-2013.md** — file held
 - **edotco/edotco-sustainability-report-2025.md** — file held
 - **edquist/edquist-mobile-broadband-co2-2024.md** — file held
+- **epa/epa-direct-emissions-fugitive-2023.md** — file held
+- **epa/epa-direct-emissions-mobile-combustion-2023.md** — file held
 - **epa/epa-direct-emissions-stationary-combustion-2023.md** — file held
 - **epa/epa-egrid2023-summary-tables.md** — file held
 - **epa/epa-egrid2023-technical-guide.md** — file held
@@ -522,7 +533,10 @@ Removal is the owner's decision; this tool only computes the list.
 - **ghgp/ghgp-scope2-twg-workshop-summary-2026.md** — file held
 - **ghgp/ghgp-scope2-workshop-outcomes-2026.md** — file held
 - **google/google-pixel-11-per-2026.md** — file held
+- **gri/gri-1-foundation-2021.md** — file held
 - **gri/gri-103-energy-2025.md** — file held
+- **gri/gri-2-general-disclosures-2021.md** — file held
+- **gri/gri-3-material-topics-2021.md** — file held
 - **gri/gri-302-energy-2016.md** — file held
 - **gri/gri-303-water-effluents-2018.md** — file held
 - **gri/gri-305-emissions-2016.md** — file held
