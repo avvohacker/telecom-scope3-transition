@@ -20,7 +20,7 @@ questions: ["Which Scope 3 categories matter most for a telecom?", "How do the 1
 
 The Scope 3 Standard divides value-chain emissions into 15 categories. Categories 1–8 are upstream (before the company's operations); categories 9–15 are downstream (after its goods and services leave its control). The categories are intended to be mutually exclusive for one reporting company, so the same emission is not counted twice within an inventory. `[GHGP-S3, §5.4, Table 5.4]`
 
-The boundary between categories follows the financial transaction: a purchased service is upstream, a sold product is downstream. `[GHGP-FAQ, Q2, p. 7]`
+The boundary between categories follows the financial transaction: a purchased service is upstream, a sold product is downstream. `[GHGP-FAQ, Q4, p. 7]`
 
 ## Upstream categories
 

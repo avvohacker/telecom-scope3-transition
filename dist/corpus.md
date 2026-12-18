@@ -195,7 +195,7 @@ Tower companies create the hardest boundary questions in telecom.
 
 ## Base year and recalculation
 
-The base year is the reference for targets and progress. Under the SBTi Corporate Net-Zero Standard the base year must not be earlier than 2015, and Scope 1 and 2 targets must share a base year; Scope 3 targets may use a different one if data justify it. `[SBTI-CNZS, C16, p. 21]`
+The base year is the reference for targets and progress. Under the SBTi Corporate Net-Zero Standard the base year must not be earlier than 2015, and Scope 1 and 2 targets must share a base year; Scope 3 targets may use a different one if data justify it. `[SBTI-CNZS, §4.1, p. 21]`
 
 Recalculate the base year when a structural change would materially alter the inventory:
 
@@ -269,7 +269,7 @@ questions: ["Which Scope 3 categories matter most for a telecom?", "How do the 1
 
 The Scope 3 Standard divides value-chain emissions into 15 categories. Categories 1–8 are upstream (before the company's operations); categories 9–15 are downstream (after its goods and services leave its control). The categories are intended to be mutually exclusive for one reporting company, so the same emission is not counted twice within an inventory. `[GHGP-S3, §5.4, Table 5.4]`
 
-The boundary between categories follows the financial transaction: a purchased service is upstream, a sold product is downstream. `[GHGP-FAQ, Q2, p. 7]`
+The boundary between categories follows the financial transaction: a purchased service is upstream, a sold product is downstream. `[GHGP-FAQ, Q4, p. 7]`
 
 ## Upstream categories
 
@@ -420,7 +420,7 @@ The rubric below is a working aid, not a replacement for the standard. Score eac
 
 **Secondary data** is not specific: industry averages, spend-based factors from environmentally extended input-output (EEIO) models, literature values.
 
-The GHG Protocol notes that more specific data is not automatically more accurate. A supplier-specific footprint with a truncated boundary can be worse than a well-matched industry average. `[GHGP-S3-GUIDE, "Data quality"]` Judge specificity and accuracy separately.
+The GHG Protocol notes that more specific data is not automatically more accurate. A supplier-specific footprint with a truncated boundary can be worse than a well-matched industry average. `[GHGP-S3-GUIDE, "Box [1.1]"]` Judge specificity and accuracy separately.
 
 A useful hierarchy for telecom procurement:
 
@@ -1938,7 +1938,7 @@ Use the answers to rank suppliers, not to replace the emissions data.
 
 ## Targets
 
-Under V1.3.1, the SBTi accepts supplier engagement targets as a route to cover Scope 3 emissions, provided the target meets the applicable coverage threshold and timeframe. `[SBTI-CNZS, C17-C20]` V2.0 replaces fixed percentage coverage with a significance-based boundary: every category representing at least 5% of Categories 1-14 must be covered. It also expands supplier engagement into broader supplier or customer alignment pathways, measured as the share of in-transition or net-zero-aligned suppliers or customers. `[SBTI-CNZS-V2, §3.4, p. 37]` A pathway is a target-setting option; it does not waive the requirement to cover material categories.
+Under V1.3.1, the SBTi accepts supplier engagement targets as a route to cover Scope 3 emissions, provided the target meets the applicable coverage threshold and timeframe. `[SBTI-CNZS, C6, p. 36; C17, p. 38]` V2.0 replaces fixed percentage coverage with a significance-based boundary: every category representing at least 5% of Categories 1-14 must be covered. It also expands supplier engagement into broader supplier or customer alignment pathways, measured as the share of in-transition or net-zero-aligned suppliers or customers. `[SBTI-CNZS-V2, §3.4, p. 37]` A pathway is a target-setting option; it does not waive the requirement to cover material categories.
 
 For a telecom operator, the 5% test usually brings in Categories 1, 2, 3 and 11: Categories 1 and 2 alone are 52% of Scope 3, and the four together exceed 70%. `[GSMA-MNZ-2026, "Emissions from supply chains and customers", p. 33]` Categories 8 and 15 may also cross the threshold, depending on the business model.
 
@@ -2030,7 +2030,7 @@ A company setting a target in 2026 should state which version it is using and wh
 | Scope 3 ambition | Near-term well-below 2°C, at least 2.5% linear reduction per year; long-term 1.5°C, at least 90% reduction by 2050 |
 | Reporting | Annual progress disclosure; recalculation when structural changes occur |
 
-`[SBTI-CNZS, C4-C20, pp. 18-28]`
+`[SBTI-CNZS, C4-C20, pp. 35-39]`
 
 For almost every telecom operator, Scope 3 is far above 40% of the total, so a Scope 3 target is mandatory. `[GSMA-MNZ-2026, Executive summary, p. 3]`
 
@@ -2756,7 +2756,7 @@ financed emissions = attribution factor x investee Scope 1+2
 ```
 
 
-For project finance, use outstanding project debt or equity divided by total project cost. `[PCAF, Part A, "Attribution of emissions", p. 41]`
+For project finance, use outstanding project debt or equity divided by total project cost. `[PCAF, Part A, "Attribution of emissions", p. 67]`
 
 ## Quality checks before submission
 
@@ -3115,7 +3115,7 @@ questions: ["Does ESRS E1-1 require every reporting company to have a transition
 
 ESRS E1-1 is the climate transition plan datapoint in the European Sustainability Reporting Standards (ESRS) revised by Commission Delegated Regulation (EU) 2026/1563. It sits in the climate change standard, E1, alongside the climate targets in E1-6 and the gross emissions inventory in E1-8. It applies to an undertaking that is within the scope of the Corporate Sustainability Reporting Directive (CSRD), as amended by Directive (EU) 2026/470, and that reports under the 2026 ESRS `[CSRD-2026-470, Art. 19a]` `[ESRS-2026-1563, ESRS E1-1, paras. 11-13]`.
 
-E1-1 does not impose a single transition plan methodology. It requires a disclosure about the plan the undertaking uses or, if it has none with the key features in paragraph 12(a), a statement of that fact and whether and when it expects to adopt one. The distinction matters: the ESRS tells a reporter what to make visible, while frameworks such as the Transition Plan Taskforce (TPT) Disclosure Framework and IFRS S2 describe how a credible plan can be organised and governed `[TPT, pp. 15-16, 21]` `[IFRS-S2, para. 14(a)(iv), p. 11]`.
+E1-1 does not impose a single transition plan methodology. It requires a disclosure about the plan the undertaking uses or, if it has none with the key features in paragraph 12(a), a statement of that fact and whether and when it expects to adopt one. The distinction matters: the ESRS tells a reporter what to make visible, while frameworks such as the Transition Plan Taskforce (TPT) Disclosure Framework and IFRS S2 describe how a credible plan can be organised and governed `[TPT, pp. 15-16, 21]` `[IFRS-S2, para. 14(a)(iv), p. 9]`.
 
 A plan that exists only in a sustainability report is weak evidence. E1-1 asks how the plan is connected to strategy, capital allocation and decision-making. A plan that exists only in a capital allocation model is also incomplete: it still needs the assumptions, dependencies and emissions consequences that a reader can test.
 
@@ -3150,7 +3150,7 @@ For a group, the plan boundary should be explicit. If the plan covers the consol
 
 The TPT framework is organised around three guiding principles and five elements. The principles are ambition, action and accountability. The five elements cover foundations, implementation strategy, engagement, metrics and targets, and governance `[TPT, pp. 15-16, 21]`. E1-1 overlaps with all five, but it is not a verbatim copy of the TPT template. A telecom can use the TPT structure to assemble the evidence and then map the relevant parts into E1-1.
 
-IFRS S2 requires disclosure of any climate-related transition plan the entity has, including key assumptions used and the dependencies on which the plan relies, as part of climate-related strategy `[IFRS-S2, para. 14(a)(iv), p. 11]`. The datapoint is conditional on a plan existing; it does not add the E1-1 absence statement. The adjacent strategy disclosures cover current and anticipated changes to the business model and how the entity plans to achieve its targets `[IFRS-S2, para. 14(a)(i), (v), p. 11]`. The wording is shorter than E1-1, but the logic is similar: the plan is part of the strategy, not a separate sustainability annex.
+IFRS S2 requires disclosure of any climate-related transition plan the entity has, including key assumptions used and the dependencies on which the plan relies, as part of climate-related strategy `[IFRS-S2, para. 14(a)(iv), p. 9]`. The datapoint is conditional on a plan existing; it does not add the E1-1 absence statement. The adjacent strategy disclosures cover current and anticipated changes to the business model and how the entity plans to achieve its targets `[IFRS-S2, para. 14(a)(i), (v), p. 9]`. The wording is shorter than E1-1, but the logic is similar: the plan is part of the strategy, not a separate sustainability annex.
 
 | Framework | Main object | What it adds to an E1-1 answer |
 |---|---|---|
@@ -3821,7 +3821,7 @@ Perimeters also differ in ways that no percentage can remove: consolidation appr
 |---|---|---:|---:|---:|---|
 | Deutsche Telekom | 2025 | 8.507 MtCO2e | 0.240 MtCO2e (market) | 97.3% | [DT-AR-2025, p. 133] |
 | Vodafone | FY25 | 6.61 MtCO2e | 0.27 MtCO2e (market) | 96.1% | [VODAFONE-AR-2025, p. 7] |
-| Telefónica | 2025 | 2.800 MtCO2e | 0.129 MtCO2e (market) | 95.6% | [TELEFONICA-AR-2025, p. 103] |
+| Telefónica | 2025 | 2.800 MtCO2e | 0.129 MtCO2e (market) | 95.6% | [TELEFONICA-AR-2025, pp. 102-103] |
 | Orange | 2025 | 4.055 MtCO2e | 0.852 MtCO2e (market) | 82.6% | [ORANGE-URD-2025, pp. 381-382] |
 | BT Group | FY25 | 2.854 MtCO2e | 0.650 MtCO2e (location) | 81.5% | [BT-AR-2025, p. 71] |
 | TIM | 2025 | 2.202 MtCO2e | 0.032 MtCO2e (market) | 98.6% | [TIM-AR-2025, p. 188] |
@@ -3837,11 +3837,11 @@ The shares are not a ranking of climate performance. A high Scope 3 share can re
 
 | Company | Target | Base year | Target year | Scope 3 coverage | Latest data | Source and page |
 |---|---|---|---|---|---|---|
-| Deutsche Telekom | Net zero by 2040; −55% Scopes 1–3 by 2030 and −90% by 2040 | 2020 | 2030 / 2040 | 12 categories; target covers total reported Scope 3 | 2025 Scope 3 8.507 MtCO2e; −26.6% vs 2020 | [DT-AR-2025, pp. 125, 135] |
+| Deutsche Telekom | Net zero by 2040; −55% Scopes 1–3 by 2030 and −90% by 2040 | 2020 | 2030 / 2040 | 12 categories; target covers total reported Scope 3 | 2025 Scope 3 8.507 MtCO2e; −26.6% vs 2020 | [DT-AR-2025, pp. 109, 125, 135] |
 | Vodafone | Halve Scope 3 by 2030; −90% Scopes 1–3 and net zero by 2040 | FY20 | FY30 / FY40 | All 15 categories assessed; no full category table | FY25 Scope 3 6.61 MtCO2e; −8% vs FY20 | [VODAFONE-AR-2025, pp. 40-41] |
-| Telefónica | Net zero by 2040; −90% Scopes 1–3 | 2015 (Scopes 1+2); 2016 (Scope 3) | 2040 | 9 significant categories (1, 2, 3, 4, 6, 7, 11, 13, 15) | 2025 Scope 3 2.800 MtCO2e; −91% Scope 1+2 and −34% significant Scope 3 vs base | [TELEFONICA-AR-2025, pp. 92, 98-99, 103] |
-| Orange | −45% Scopes 1–3 by 2030; −90% by 2040 | 2020 | 2030 / 2040 | 10 categories (1–7, 9, 11, 13) | 2025 Scope 3 4.055 MtCO2e; total −24.5%; Scope 3 −16.4% vs 2018 | [ORANGE-URD-2025, pp. 381-382] |
-| BT Group | −42% supply-chain Scope 3 by end FY31; net zero value chain by end FY41 | FY17 | FY31 / FY41 | Supply-chain categories 1–8; value-chain target covers 11 reported categories | FY25 Scope 3 2.854 MtCO2e; supply chain −25% and net Scope 3 −30% vs FY17 | [BT-AR-2025, pp. 33-34, 71] |
+| Telefónica | Net zero by 2040; −90% Scopes 1–3 | 2015 (Scopes 1+2); 2016 (Scope 3) | 2040 | 9 significant categories (1, 2, 3, 4, 6, 7, 11, 13, 15) | 2025 Scope 3 2.800 MtCO2e; −91% Scope 1+2 and −34% significant Scope 3 vs base | [TELEFONICA-AR-2025, pp. 92, 98-100, 103] |
+| Orange | −45% Scopes 1–3 by 2030; −90% by 2040 | 2020 | 2030 / 2040 | 10 categories (1–7, 9, 11, 13) | 2025 Scope 3 4.055 MtCO2e; total −24.5%; Scope 3 −16.4% vs 2018 | [ORANGE-URD-2025, pp. 339, 381-382] |
+| BT Group | −42% supply-chain Scope 3 by end FY31; net zero value chain by end FY41 | FY17 | FY31 / FY41 | Supply-chain categories 1–8; value-chain target covers 11 reported categories | FY25 Scope 3 2.854 MtCO2e; supply chain −25% and net Scope 3 −30% vs FY17 | [BT-AR-2025, pp. 32, 71] |
 | TIM | Net zero by 2050; −83% Scope 1+2 by 2030; −15% Scope 3 by 2030 and −55% by 2040 | 2024 | 2030 / 2040 / 2050 | 13 categories (8, 10 excluded); target covers total reported Scope 3 | 2025 Scope 3 2.193 MtCO2e (slightly up vs 2024) and total 2.224 MtCO2e; −3.4% total vs 2024 plan base (D) | [TIM-CTP-2026, pp. 5-6, 16] |
 | AT&T | −63% Scope 1+2 by 2030; carbon neutral Scope 1+2 by 2035 | 2015 | 2030 / 2035 | No Scope 3 target; 11 categories in the inventory (10 reported lines) | 2025 Scope 1+2 −57%; Scope 3 7.832 MtCO2e | [ATT-2025, p. 6; KPI table] |
 | Verizon | −40% Scope 3 by 2035; −53% Scope 1+2 by 2030; net zero operations by 2035 | 2019 | 2030 / 2035 | Categories 1–7, 9, 11, 12; Category 15 not calculated | 2025 Scope 3 11.999 MtCO2e; −34% vs 2019; Scope 1+2 −73% | [VERIZON-2025, p. 3]; [VERIZON-EMISSIONS, "Emissions reduction and sourcing targets and progress"] |
@@ -3917,9 +3917,9 @@ The matrix has to be read with the perimeters in the company sections. `R` for C
 
 | Year | Scope 3 (tCO2e) | Scope 1+2 market (tCO2e) | Scope 2 location (tCO2e) | Total market (tCO2e) | Scope 3 share | Locator |
 |---|---:|---:|---:|---:|---:|---|
-| 2023 | 1,970,583 | 337,119 | 1,036,537 | 2,307,702 | 85.4% | [TELEFONICA-AR-2023, p. 113] |
+| 2023 | 1,970,583 | 337,119 | 1,036,537 | 2,307,702 | 85.4% | [TELEFONICA-AR-2023, pp. 112-113] |
 | 2024 | 2,775,774 | 150,500 | 721,983 | 2,926,275 | 94.9% | [TELEFONICA-AR-2025, p. 103] |
-| 2025 | 2,800,109 | 129,432 | 705,207 | 2,929,541 | 95.6% | [TELEFONICA-AR-2025, p. 103] |
+| 2025 | 2,800,109 | 129,432 | 705,207 | 2,929,541 | 95.6% | [TELEFONICA-AR-2025, pp. 102-103] |
 
 **Perimeter.** The 2023 inventory uses operational control and five material categories: 1, 2, 3, 6 and 11. Category 15 is calculated separately and is outside the 2023 headline. The 2024 column was restated in the 2025 report after a new 15-category screening and divestments; it uses the same operational-control approach as 2023 but a wider significant-category set. The 2025 inventory uses financial control and nine significant categories: 1, 2, 3, 4, 6, 7, 11, 13 and 15. Categories 5, 12 and 14 are reported separately but excluded from the 2025 headline. [TELEFONICA-AR-2025, pp. 100-104; TELEFONICA-AR-2023, p. 113] [TELEFONICA-AENOR-2025, p. 2]
 
@@ -3973,7 +3973,7 @@ TIM S.p.A. (Telecom Italia) reports a consolidated Group inventory; no standalon
 
 | Year | Scope 3 (tCO2e) | Scope 1+2 market (tCO2e) | Scope 2 location (tCO2e) | Total market (tCO2e) | Scope 3 share | Locator |
 |---|---:|---:|---:|---:|---:|---|
-| 2023 | 1,928,756 | 336,687 | 408,431 | 2,265,443 | 85.1% | [TIM-SR-2023, p. 141] |
+| 2023 | 1,928,756 | 336,687 | 408,431 | 2,265,443 | 85.1% | [TIM-SR-2023, pp. 14, 140] |
 | 2024 | 2,170,925 | 152,944 | 350,081 | 2,323,869 | 93.4% | [TIM-AR-2025, p. 188] |
 | 2025 | 2,202,376 | 31,853 | 302,249 | 2,234,229 | 98.6% | [TIM-AR-2025, p. 188] |
 
