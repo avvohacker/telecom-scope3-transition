@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 245 |
+| card state | complete | 252 |
 | card state | incomplete | 6 |
 | card state | metadata-only | 12 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 124 |
+| verdict     | never-verified | 131 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 137 |
-| **Total** | **263** |
+| evidence    | none | 144 |
+| **Total** | **270** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -112,6 +112,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | Key | card | verdict | evidence | file |
 |--------|------|---------|----------|------|
 | adem-arcep | complete | ok | archive only | adem/adem-arcep.md |
+| aib-european-residual-mixes-2025 | complete | never-verified | none | aib/aib-european-residual-mixes-2025.md |
 | airtel-brsr-fy2025-26 | complete | never-verified | none | airtel/airtel-brsr-fy2025-26.md |
 | alphabet-environmental-report-2026 | complete | never-verified | none | alphabet/alphabet-environmental-report-2026.md |
 | amazon-sustainability-report-2025 | complete | never-verified | none | amazon/amazon-sustainability-report-2025.md |
@@ -188,9 +189,12 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | dt-ar-2024 | complete | ok | value | telekom/dt-ar-2024.md |
 | dt-ar-2025 | complete | ok | value | dt/dt-ar-2025.md |
 | dt-cr-2025 | complete | ok | archive only | dt/dt-cr-2025.md |
+| ecoinvent-3-data-quality-guideline-2013 | complete | never-verified | none | ecoinvent/ecoinvent-3-data-quality-guideline-2013.md |
 | ecorating-methodology | complete | ok | archive only | ecorating/ecorating-methodology.md |
 | edotco-sustainability-report-2025 | complete | never-verified | none | edotco/edotco-sustainability-report-2025.md |
 | edquist-mobile-broadband-co2-2024 | complete | never-verified | none | edquist/edquist-mobile-broadband-co2-2024.md |
+| epa-egrid2023-summary-tables | complete | never-verified | none | epa/epa-egrid2023-summary-tables.md |
+| epa-egrid2023-technical-guide | complete | never-verified | none | epa/epa-egrid2023-technical-guide.md |
 | equinix-2025 | complete | ok | value | equinix/equinix-2025.md |
 | equinix-cdp-2026 | complete | never-verified | none | equinix/equinix-cdp-2026.md |
 | equinix-climate-risk-2025 | complete | never-verified | none | equinix/equinix-climate-risk-2025.md |
@@ -202,6 +206,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | esrs-2026-1563 | complete | ok-external | hash+bytes | eu/esrs-2026-1563.md |
 | esrs-vc-2026-1560 | complete | ok-external | hash+bytes | esrs/esrs-vc-2026-1560.md |
 | eu-dc-2024 | complete | ok | archive only | eu/eu-dc-2024.md |
+| eurostat-nace-rev2-2008 | complete | never-verified | none | eurostat/eurostat-nace-rev2-2008.md |
 | everpure-flashblade-family-pcf-2026 | complete | never-verified | none | everpure/everpure-flashblade-family-pcf-2026.md |
 | fairphone-gen6-lca-2026 | complete | never-verified | none | fairphone/fairphone-gen6-lca-2026.md |
 | fibercop-sustainability-statement-2025 | complete | never-verified | none | fibercop/fibercop-sustainability-statement-2025.md |
@@ -224,6 +229,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | ghgp-scope3-calculation-guidance-2013 | complete | ok | archive only | ghgp/ghgp-scope3-calculation-guidance-2013.md |
 | ghgp-scope3-standard-2011 | complete | ok | archive only | ghgp/ghgp-scope3-standard-2011.md |
 | google-pixel-11-per-2026 | complete | never-verified | none | google/google-pixel-11-per-2026.md |
+| gri-305-emissions-2016 | complete | never-verified | none | gri/gri-305-emissions-2016.md |
 | gsma-circ | complete | ok | archive only | gsma/gsma-circ.md |
 | gsma-esg-metrics-2024 | complete | ok | archive only | gsma/gsma-esg-metrics-2024.md |
 | gsma-mnz-2024 | complete | ok | archive only | gsma/gsma-mnz-2024.md |
@@ -357,6 +363,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | tsmc-form-20-f-2025 | incomplete | never-verified | none | tsmc/tsmc-form-20-f-2025.md |
 | tuv-rheinland-cellnex-2025 | complete | never-verified | none | tuvrheinland/tuv-rheinland-cellnex-2025.md |
 | unctad-der-2024 | complete | ok | archive only | unctad/unctad-der-2024.md |
+| unfccc-paris-agreement-2015 | complete | never-verified | none | unfccc/unfccc-paris-agreement-2015.md |
 | vantage-data-centers-sustainability-report-2024-2025 | complete | never-verified | none | vantage/vantage-data-centers-sustainability-report-2024-2025.md |
 | vantage-towers-sustainability-report-fy25 | complete | ok | archive only | vantage/vantage-towers-sustainability-report-fy25.md |
 | verizon-2024 | complete | ok | value | verizon/verizon-2024.md |
@@ -379,12 +386,13 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (159, computed on 2026-12-18)
+## Cards the corpus never names (166, computed on 2026-12-18)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
 Removal is the owner's decision; this tool only computes the list.
 
+- **aib/aib-european-residual-mixes-2025.md** — file held
 - **airtel/airtel-brsr-fy2025-26.md** — file held
 - **alphabet/alphabet-environmental-report-2026.md** — file held
 - **amazon/amazon-sustainability-report-2025.md** — file held
@@ -433,12 +441,16 @@ Removal is the owner's decision; this tool only computes the list.
 - **digitalrealty/digital-realty-impact-report-2025.md** — file held
 - **digitalbridge/digitalbridge-esg-report-2023.md** — file held
 - **docomo/docomo-sustainability-report-2025.md** — file held
+- **ecoinvent/ecoinvent-3-data-quality-guideline-2013.md** — file held
 - **edotco/edotco-sustainability-report-2025.md** — file held
 - **edquist/edquist-mobile-broadband-co2-2024.md** — file held
+- **epa/epa-egrid2023-summary-tables.md** — file held
+- **epa/epa-egrid2023-technical-guide.md** — file held
 - **equinix/equinix-cdp-2026.md** — file held
 - **equinix/equinix-climate-risk-2025.md** — file held
 - **ercan/ercan-smartphone-lca-2016.md** — file held
 - **ericsson/ericsson-no-public-product-pcf.md** — no file
+- **eurostat/eurostat-nace-rev2-2008.md** — file held
 - **everpure/everpure-flashblade-family-pcf-2026.md** — file held
 - **fairphone/fairphone-gen6-lca-2026.md** — file held
 - **fibercop/fibercop-sustainability-statement-2025.md** — file held
@@ -451,6 +463,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **gesi/gesi-digital-infrastructure-ai-2024.md** — file held
 - **ghgp/ghgp-s3-twg-2026-10-08.md** — file held
 - **google/google-pixel-11-per-2026.md** — file held
+- **gri/gri-305-emissions-2016.md** — file held
 - **gsma/gsma-esg-metrics-2024.md** — file held
 - **gsma/gsmai-5g-energy-2020.md** — no file
 - **gsma/gsmai-true-north-2024.md** — file held
@@ -534,6 +547,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **tmobile/tmobile-cdp-2025.md** — file held
 - **tsmc/tsmc-form-20-f-2025.md** — file held
 - **tuvrheinland/tuv-rheinland-cellnex-2025.md** — file held
+- **unfccc/unfccc-paris-agreement-2015.md** — file held
 - **vantage/vantage-data-centers-sustainability-report-2024-2025.md** — file held
 - **vantage/vantage-towers-sustainability-report-fy25.md** — file held
 - **verizon/verizon-tcfd-2025.md** — file held
