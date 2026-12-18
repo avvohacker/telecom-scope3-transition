@@ -74,7 +74,7 @@ Definitions are written for telecom practitioners. Where a standard defines a te
 
 ## P-S
 
-**Product carbon footprint (PCF).** The life-cycle greenhouse gas emissions of a product, usually cradle-to-gate or cradle-to-grave, expressed per functional unit. `[GHGP-PRODUCT, ch. 2]`
+**Product carbon footprint (PCF).** The life-cycle greenhouse gas emissions of a product, usually cradle-to-gate or cradle-to-grave, expressed per functional unit. `[GHGP-PRODUCT, ch. 5, §5.2]`
 
 **Radio access network (RAN).** The part of a mobile network that connects user devices to the core network: radio units, baseband units, antennas and site infrastructure. `[ERICSSON-RAN, "Breaking the energy curve in RAN"]`
 
