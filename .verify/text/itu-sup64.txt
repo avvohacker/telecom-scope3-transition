@@ -1,0 +1,1094 @@
+===== PDFPAGE 1 =====
+ 
+ 
+ITUPublications 
+International Telecommunication Union 
+Recommendations 
+Standardization Sector 
+Supplement 
+ITU-T L Suppl. 64 (06/2026) 
+ 
+SERIES L: Environment and ICTs, climate change, e-waste, 
+energy efficiency; construction, installation and protection of 
+cables and other elements of outside plant 
+Supplements to ITU-T L-series Recommendations 
+ 
+ 
+ITU-T L.1420 – Supplement on carbon emission 
+accounting and allocation methods for shared 
+infrastructure base station sites 
+ 
+
+===== PDFPAGE 2 =====
+ 
+ 
+ITU-T L-SERIES RECOMMENDATIONS 
+Environment and ICTs, climate change, e-waste, energy efficiency; construction, installation and protection of cables and 
+other elements of outside plant 
+ 
+ 
+OPTICAL FIBRE CABLES  
+L.100-L.199 
+     Cable structure and characteristics 
+     L.100-L.124 
+     Cable evaluation 
+     L.125-L.149 
+     Guidance and installation technique 
+     L.150-L.199 
+OPTICAL INFRASTRUCTURES 
+L.200-L.299 
+     Infrastructure including node elements (except cables) 
+     L.200-L.249 
+     General aspects and network design 
+     L.250-L.299 
+MAINTENANCE AND OPERATION  
+L.300-L.399 
+     Optical fibre cable maintenance 
+     L.300-L.329 
+     Infrastructure maintenance 
+     L.330-L.349 
+     Operation support and infrastructure management 
+     L.350-L.379 
+     Disaster management 
+     L.380-L.399 
+PASSIVE OPTICAL DEVICES  
+L.400-L.429 
+MARINIZED TERRESTRIAL CABLES  
+L.430-L.449 
+E-WASTE AND CIRCULAR ECONOMY 
+L.1000-L.1199 
+POWER FEEDING AND ENERGY STORAGE  
+L.1200-L.1299 
+ENERGY EFFICIENCY, SMART ENERGY AND GREEN DATA CENTRES 
+L.1300-L.1399 
+ASSESSMENT METHODOLOGIES OF ICTS AND CO2 TRAJECTORIES 
+L.1400-L.1499 
+ADAPTATION TO CLIMATE CHANGE 
+L.1500-L.1599 
+CIRCULAR AND SUSTAINABLE CITIES AND COMMUNITIES 
+L.1600-L.1699 
+LOW COST SUSTAINABLE INFRASTRUCTURE 
+L.1700-L.1799 
+ENVIRONMENTAL SUSTAINABILITY OF ARTIFICIAL INTELLIGENCE AND 
+EMERGING ICT SYSTEMS 
+L.1800-L.1899 
+ENERGY MANAGEMENT AND COMPUTING EFFICIENCY 
+L.1900-L.1929 
+ 
+ 
+For further details, please refer to the list of ITU-T Recommendations. 
+ 
+
+===== PDFPAGE 3 =====
+ 
+ 
+ 
+L series – Supplement 64 (06/2026) 
+i 
+Supplement 64 to ITU-T L-series Recommendations 
+ITU-T L.1420 – Supplement on carbon emission accounting and allocation 
+methods for shared infrastructure base station sites 
+ 
+ 
+ 
+Summary 
+In recent years, with the rapid development of 5G networks, more and more telecom operators have 
+adopted shared infrastructure base station sites to reduce the construction and operation costs and the 
+difficulty of 5G network site acquisition. 
+It is necessary to establish a greenhouse gas (GHG) emission accounting and allocation method for 
+the shared base stations so as to help relevant telecom operators define and undertake their 
+responsibilities for GHG emission accounting and carbon reduction, and promote the low-carbon and 
+high-quality development of the information and communication technology (ICT) industry. 
+Supplement 64 to ITU-T L-series Recommendations focuses on shared infrastructure base station 
+sites, including an introduction to sharing modes, GHG emission accounting methods and, in 
+particular, GHG emission allocation methods. 
+ 
+ 
+History* 
+Edition 
+Recommendation 
+Approval 
+Study Group 
+Unique ID 
+1.0 
+ITU-T L Suppl. 64 
+2026-06-18 
+5 
+11.1002/1000/16909 
+ 
+ 
+ 
+Keywords 
+Accounting and allocation methods, GHG emission, shared base station site. 
+ 
+ 
+* To access the Recommendation, type the URL https://handle.itu.int/ in the address field of your web 
+browser, followed by the Recommendation's unique ID. 
+
+===== PDFPAGE 4 =====
+ 
+ii 
+L series - Supplement 64 (06/2026) 
+FOREWORD 
+The International Telecommunication Union (ITU) is the United Nations specialized agency in the field of 
+telecommunications, and information and communication technologies (ICTs). The ITU Telecommunication 
+Standardization Sector (ITU-T) is a permanent organ of ITU. ITU-T is responsible for studying technical, 
+operating and tariff questions and issuing Recommendations on them with a view to standardizing 
+telecommunications on a worldwide basis. 
+The World Telecommunication Standardization Assembly (WTSA), which meets every four years, establishes 
+the topics for study by the ITU-T study groups which, in turn, produce Recommendations on these topics. 
+The approval of ITU-T Recommendations is covered by the procedure laid down in WTSA Resolution 1. 
+In some areas of information technology which fall within ITU-T's purview, the necessary standards are 
+prepared on a collaborative basis with ISO and IEC. 
+ 
+ 
+ 
+NOTE 
+This is an informative ITU-T publication. Mandatory provisions, such as those found in ITU-T 
+Recommendations, are outside the scope of this publication. This publication should only be referenced 
+bibliographically in ITU-T Recommendations. 
+ 
+ 
+ 
+ 
+INTELLECTUAL PROPERTY RIGHTS 
+ITU draws attention to the possibility that the practice or implementation of this publication may involve the 
+use of a claimed Intellectual Property Right. ITU takes no position concerning the evidence, validity or 
+applicability of claimed Intellectual Property Rights, whether asserted by ITU members or others outside of 
+the standards development process. 
+As of the date of approval of this publication, ITU had not received notice of intellectual property, protected 
+by patents/software copyrights, which may be required to implement this publication. However, implementers 
+are cautioned that this may not represent the latest information and are therefore strongly urged to consult the 
+appropriate ITU-T databases available via the ITU-T website at https://www.itu.int/ITU-T/ipr/. 
+ 
+ 
+ 
+© ITU 2026 
+All rights reserved. No part of this publication may be reproduced, by any means whatsoever, without the prior 
+written permission of ITU. 
+
+===== PDFPAGE 5 =====
+ 
+ 
+ 
+L series – Supplement 64 (06/2026) 
+iii 
+Table of Contents 
+ 
+Page 
+1 
+Scope ............................................................................................................................. 
+1 
+2 
+References ..................................................................................................................... 
+1 
+3 
+Definitions .................................................................................................................... 
+1 
+3.1 
+Terms defined elsewhere ................................................................................ 
+1 
+3.2 
+Terms defined in this Supplement .................................................................. 
+2 
+4 
+Abbreviations and acronyms ........................................................................................ 
+3 
+5 
+Conventions .................................................................................................................. 
+3 
+6 
+Sharing modes .............................................................................................................. 
+3 
+6.1 
+General ........................................................................................................... 
+3 
+6.2 
+Sharing modes ................................................................................................ 
+4 
+7 
+Setting organizational boundaries in base station sites ................................................. 
+7 
+8 
+Setting operational boundaries ..................................................................................... 
+7 
+8.1 
+Operational boundaries in base station site without sharing .......................... 
+7 
+8.2 
+Operational boundaries in passive sharing mode ........................................... 
+8 
+8.3 
+Operational boundaries in active sharing mode ............................................. 
+12 
+8.4 
+Operational boundaries in mixed sharing mode ............................................. 
+12 
+9 
+GHG emissions accounting method for shared base station site .................................. 
+12 
+10 
+GHG emission allocation method for shared base station sites .................................... 
+13 
+Bibliography............................................................................................................................. 
+15 
+ 
+ 
+ 
+
+===== PDFPAGE 6 =====
+
+===== PDFPAGE 7 =====
+ 
+ 
+ 
+L series – Supplement 64 (06/2026) 
+1 
+Supplement 64 to ITU-T L-series Recommendations 
+ITU-T L.1420 – Supplement on carbon emission accounting and allocation 
+methods for shared infrastructure base station sites 
+1 
+Scope 
+This Supplement focuses on shared infrastructure base station sites and specifies the method for 
+accounting and allocation base stations sites related GHG emissions based on organizational level 
+reporting by site operators (such as telecom operator, tower company). 
+It does not constitute a Recommendation for such accounting based on product LCA, as it commonly 
+expected. 
+The purpose is to be able to specifically allocation emissions associated with shared infrastructure 
+base stations sites and clarify the respective GHG emission reduction responsibilities. 
+Specifically, the Supplement will focus on how to handle shared situations with respect to scopes 1, 
+2 and 3 for the operators of shared infrastructure base station sites. 
+In addition, the implementation of shared infrastructure base stations might result in a change in GHG 
+emissions (generally GHG emission savings). This Supplement does not provide guidance on how to 
+account for the net GHG emissions brought by different sharing modes. 
+2 
+References 
+[ITU-T L.1410] 
+Recommendation ITU-T L.1410 (2024), Methodology for environmental life 
+cycle assessments of information and communication technology goods, 
+networks and services. 
+[ITU-T L.1420] 
+Recommendation ITU-T L.1420 (2012), Methodology for energy 
+consumption and greenhouse gas emissions impact assessment of information 
+and communication technologies in organizations. 
+[ITU-T L.1421] 
+Recommendation ITU-T L.1421 (2026), Methodologies for greenhouse gas 
+emissions accounting for base station sites. 
+[ITU-T L.1430] 
+Recommendation ITU-T L.1430 (2013), Methodology for assessment of the 
+environmental impact of information and communication technology 
+greenhouse gas and energy projects. 
+[ITU-T L Suppl.57] ITU-T L-series Recommendations – Supplement57 (2023), ITU-T L.1420 – 
+Scope 3 guidance for telecommunication operators. 
+3 
+Definitions 
+3.1 
+Terms defined elsewhere 
+This Supplement uses the following terms defined elsewhere: 
+3.1.1 
+equity share [b-WBCSD-1]: Under the equity share approach, a company accounts for GHG 
+emissions from operations according to its share of equity in the operation. 
+3.1.2 
+financial control [b-WBCSD-1]: Under the financial control approach, a company accounts 
+for 100 percent of the GHG emissions over which it has financial control. 
+3.1.3 
+indirect network sharing [b-ETSI TS 132 130]: A 5G NR network sharing scenario in 
+which the RAN is shared. The communication between the shared RAN and the core network of the 
+POPs is routed through the core network of the MOP that connects to the shared RAN. 
+
+===== PDFPAGE 8 =====
+ 
+2 
+L series - Supplement 64 (06/2026) 
+3.1.4 
+main operator (MOP) [b-ETSI TS 132 130]: In Radio Access Network (RAN) and/or Core 
+Network (CN) sharing scenarios, development and daily operation of shared network elements are 
+entrusted to a single Actor, called the Main Operator. The Main Operator provides network and 
+OAM&P services to other Operators, called Participating Operators (POPs). The Main Operator is 
+the only one to have a direct OAM&P connection from its Domain Manager (DM) to the shared 
+network elements. 
+3.1.5 
+operational control [b-WBCSD-1]: Under the operational control approach, a company 
+accounts for 100 percent of the GHG emissions over which it has operational control. 
+3.1.6 
+participating operator (POP) [b-ETSI TS 132 130]: Participating Operators are service 
+providers who share, alongside other Participating Operators, the network (RAN and/or CN) facilities 
+provided by the Master Operator. 
+3.1.7 
+passive sharing [b-ETSI TS 132 130]: Where non-electronic infrastructure at a base station 
+site are shared, such as base station tower, room, power supply, air conditioner, etc. Also known as 
+infrastructure sharing (including site sharing). 
+3.1.8 
+RAN sharing [b-ITU-T Q.1741.7]: Two or more CN operators share the same RAN, i.e., a 
+RAN node (RNC or BSC) is connected to multiple CN nodes (SGSNs and MSC/VLRs) belonging to 
+different CN operators. 
+3.1.9 
+scope 1 emission [b-ITU-T L.1450]: Greenhouse gas (GHG) emission from sources are 
+owned or controlled by an organization. 
+3.1.10 scope 2 emission [b-ITU-T L.1450]: On site greenhouse gas (GHG) emission from the 
+generation of electricity, heat or steam that has been purchased by the reporting organization. 
+3.1.11 scope 3 emission [b-ITU-T L.1450]: Any other indirect greenhouse gas (GHG) emissions 
+from sources that are located along the reporting organization's value chain. 
+3.1.12 support goods [b-ITU-T L.1410]: A device, system or object needed to realize the function 
+of supporting the use of information and communication technology (ICT) goods. 
+NOTE 1 – Goods for power supply and temperature regulation, such as switched mode power supply (SMPS), 
+air conditioner, tower and base station room. 
+NOTE 2 – In this Supplement, "support goods" are referred to as "supporting equipment". 
+3.2 
+Terms defined in this Supplement 
+This Supplement defines the following terms: 
+3.2.1 
+active sharing: An approach where active network elements of the radio access network are 
+shared, including multiple operator core network, gateway core network and indirect network sharing. 
+NOTE – Based on [b-ETSI TS 132 130]. 
+3.2.2 
+gateway core network: A network in which both the radio access network elements and part 
+or all of the core network elements are shared. 
+NOTE – Based on [b-ETSI TS 132 130]. 
+3.2.3 
+multi-operator core network: A network-sharing configuration in which the radio access 
+network infrastructure and carriers are shared. 
+NOTE – Based on [b-ETSI TR 104 037]. 
+3.2.4 
+multi-operator radio access network: A network-sharing configuration in which the radio 
+access network (RAN) infrastructure is shared, but the carriers are separated. 
+NOTE – Based on [b-ETSI TR 104 037]. 
+3.2.5 
+tower company: A company that owns infrastructure (mainly towers) and leases them to 
+mobile operators for use. 
+
+===== PDFPAGE 9 =====
+ 
+ 
+ 
+L series – Supplement 64 (06/2026) 
+3 
+NOTE – A tower company may provide end-to-end solutions in the tower services sector from tower leasing, 
+co-locations, build-to-suit, energy, transmission and operations and maintenance (O&M) other than provide 
+infrastructure. 
+4 
+Abbreviations and acronyms 
+This Supplement uses the following abbreviations and acronyms: 
+AAU 
+Active Antenna Unit 
+BBU 
+Baseband Unit 
+CN 
+Core Network 
+EoLT 
+End-of-Life Treatment 
+GHG 
+Greenhouse Gas 
+GWCN 
+Gateway Core Network 
+GWP 
+Global Warming Potential 
+ICT 
+Information and Communication Technology 
+LCA 
+Life Cycle Assessment 
+MOCN 
+Multi-Operator Core Network 
+MOP 
+Master Operator 
+MORAN 
+Multi-Operator Radio Access Network 
+POP 
+Participating Operator 
+RAN 
+Radio Access Network 
+RRU 
+Radio Remote Unit 
+SMPS 
+Switched Mode Power Supply 
+5 
+Conventions 
+None. 
+6 
+Sharing modes 
+6.1 
+General 
+Typically, a base station site is composed of a base station room, tower, external power supply 
+(includes grid mains, new energy and generator), supporting equipment (such as power supply, 
+batteries, air conditioners) and telecommunication equipment (such as a baseband unit (BBU), radio 
+remote unit (RRU), active antenna unit (AAU), antenna, etc.). A typical structure of an indoor-type 
+base station site is shown in Figure 6-1. 
+
+===== PDFPAGE 10 =====
+ 
+4 
+L series - Supplement 64 (06/2026) 
+ 
+Figure 6-1 – Equipment constitution of indoor-type base station site (without sharing) 
+As 5G networks develop rapidly, a growing number of telecom operators adopt co-construction and 
+sharing modes to reduce 5G network construction and operation costs. Driven by different 
+construction and operation requirement, various sharing modes have emerged, including passive 
+sharing, active sharing and mixed sharing of base station sites. Figure 6-2 provides an overview of 
+base station site sharing modes. 
+ 
+Figure 6-2 – Sharing modes in base station sites 
+NOTE – Roaming is excluded. 
+6.2 
+Sharing modes 
+6.2.1 
+Passive sharing mode 
+In passive sharing, non-electronic infrastructure at a base station site is shared, such as the base station 
+room, tower and supporting equipment (e.g., switched mode power supply (SMPS), air-conditioning 
+system, batteries, lighting and other equipment), while telecommunication equipment (e.g., antenna, 
+BBU, RRU, AAU) is dedicated. 
+In passive sharing mode, the master operator (MOP) generally provides its passive infrastructure for 
+sharing by participating operators (POPs). In other scenarios the tower companies construct the 
+passive infrastructure and lease it to telecom operators who install their telecommunication equipment 
+independently. See Figures 6-3 and 6-4. 
+
+===== PDFPAGE 11 =====
+ 
+ 
+ 
+L series – Supplement 64 (06/2026) 
+5 
+ 
+Figure 6-3 – Passive sharing (MOP&POP) 
+ 
+Figure 6-4 – Passive sharing (tower company mode) 
+6.2.2 
+Active sharing mode 
+In active sharing, the RAN electronic equipment such as BBU, RRU, AAU and the antenna is shared. 
+This mode can be further classified into multi-operator radio access network (MORAN), multi-
+operator core network (MOCN), gateway core network (GWCN) and indirect network sharing (INS). 
+In active sharing mode, both passive infrastructure and RAN telecommunication equipment are built 
+and deployed by the MOP, and POPs share these resources with the MOP. See Figure 6-5. 
+
+===== PDFPAGE 12 =====
+ 
+6 
+L series - Supplement 64 (06/2026) 
+ 
+Figure 6-5 – Active sharing 
+6.2.3 
+Mixed sharing mode 
+In the mixed sharing mode, all operators at a base station sharing the passive infrastructure, part of 
+the operators sharing telecommunication equipment, while other operators deploy their own 
+telecommunication equipment independently. See Figures 6-6 and 6-7. 
+ 
+Figure 6-6 – Mixed sharing (MOP&POP) 
+
+===== PDFPAGE 13 =====
+ 
+ 
+ 
+L series – Supplement 64 (06/2026) 
+7 
+ 
+Figure 6-7 – Mixed sharing (tower company mode) 
+7 
+Setting organizational boundaries in base station sites 
+This Supplement focuses on GHG emissions associated with base stations sites based on 
+organizational level reporting by site operators (such as telecom operator, tower company) and 
+clarifies that it does not apply to product LCA. Its purpose is to specifically examine and allocate 
+emissions associated with shared base stations sites. 
+Three consolidation approaches can be used: the equity share, the financial control and operational 
+control in the GHGP [b-WBCSD-1]. 
+At the shared base station sites, the classification of passive infrastructure varies under different 
+consolidation approaches, which will be elaborated separately in the following clauses. 
+8 
+Setting operational boundaries 
+Setting operational boundaries in base station sites involves identifying emissions attributable to each 
+participant's operations. For an infrastructure-sharing base station site, tower companies and operators 
+lie at different levels of the value chain, making the delineation of operational boundaries relatively 
+complex. In comparison, emissions from a base station independently operated by a single operator 
+are easier to account for. 
+8.1 
+Operational boundaries in base station site without sharing 
+Based on the organization activities for ICT companies outlined in [ITU-T L.1420], 
+[ITU-T L Suppl.57] and [ITU-T L.1421], the major Scope 1-3 emission categories stemming from 
+site operators' base station sites related activities are summarized as follows and as in Table 8-1: 
+ 
+Activity 1: Fuel combustion: from the emergency generators (gasoline or diesel), fuel 
+vehicles used for the construction, operation, maintenance and other work relating to base 
+station sites. 
+ 
+Activity 2: Refrigerant leakage: from the air conditioner. 
+ 
+Activity 3: Electricity: from the consumption of purchased electricity for telecom equipment 
+(AAU, BBU, RRU, etc.), supporting equipment (SMPS, batteries, air conditioners, lighting, 
+etc.) and electric vehicle charging must be directly related to base station site construction, 
+operation, maintenance and other associated activities. 
+
+===== PDFPAGE 14 =====
+ 
+8 
+L series - Supplement 64 (06/2026) 
+ 
+Activity 4: Purchased goods and services: Development and upgrade services, maintenance, 
+repairs, decommissioning, etc. 
+ 
+Activity 5: Capital goods: Include passive goods, such as tower, room, supporting equipment 
+and active goods, such as telecom equipment. 
+ 
+Activity 6: Fuel and energy-related activities: Include all upstream emissions from the 
+extraction, production and transportation of fuels such as diesel or gasoline for generators, as 
+well as energy consumed by equipment. 
+ 
+Activity 7: Transportation and distribution: Telecom equipment and supporting equipment. 
+ 
+Activity 8: Waste generated in operations: from the third-party disposal and treatment of 
+waste that is generated in the operations including end-of-life treatment (EoLT) of tower, 
+room and equipment. 
+ 
+Activity 9: Business travel: includes emissions from employees' business-related travel, such 
+as base station fault repairment, equipment/software upgrading, inspection for operation 
+acceptance, base station site survey, etc. 
+ 
+Activity 10: Employee commuting: includes the daily inspections conducted by operation 
+and maintenance personnel associated with base-station-site-related activities. 
+ 
+Activity 11: Upstream leased assets: from site operators renting third-party assets such as 
+include the tower, room, etc. 
+Table 8-1 – Operational boundaries in base station site without sharing 
+Order 
+Activity 
+Scope 
+1 
+Fuel combustion 
+Scope 1 
+2 
+Refrigerant leakage 
+Scope 1 
+3 
+Electricity 
+Scope 2 
+4 
+Purchased goods and services 
+Scope 3 Category 1 
+5 
+Capital goods 
+Scope 3 Category 2 
+6 
+Fuel and energy-related activities 
+Scope 3 Category 3 
+7 
+Transportation and distribution 
+Scope 3 Category 4 
+8 
+Waste generated in operations 
+Scope 3 Category 5 
+9 
+Business travel 
+Scope 3 Category 6 
+10 
+Employee commuting 
+Scope 3 Category 7 
+11 
+Upstream leased assets 
+Scope 3 Category 8 
+8.2 
+Operational boundaries in passive sharing mode 
+In passive sharing mode, there are two types: MOP-POP and tower company-operators. In the MOP-
+POP type, MOP shares its passive infrastructure with POPs. And in the tower company-operators 
+type, tower companies provide the passive infrastructure for shard use among multiple operators. The 
+MOP and POP or the tower company and operators are at different levels of the value chain; the 
+
+===== PDFPAGE 15 =====
+ 
+ 
+ 
+L series – Supplement 64 (06/2026) 
+9 
+operational boundaries are different compared with sites without sharing. The detailed boundaries are 
+shown in Tables 8-2 and 8-3. 
+Under equity share or financial control approach, MOP or tower company has ownership and 
+financial control of passive infrastructure, therefore emissions from passive infrastructure shall be 
+borne by MOP or tower company. Under operational control approach, MOP and POPs or operators 
+share operational control of passive infrastructure, such emissions shall be proportionally shared 
+between MOP and POP, or among telecom operators. In case where the POPs or operators do not 
+have actual operational control or relevant provisions are stipulated in the lease contract, the above 
+rules may not apply. 
+Table 8-2 – Operational boundaries in passive shared base station site 
+(Under equity share or financial control approach) 
+Order 
+Activities 
+Scope 
+MOP/tower company 
+POPs/operators 
+1.1 
+Fuel combustion 
+(generator) 
+Scope 1 
+Scope 2/Scope 3 
+Category 1 (Note 1) 
+1.2 
+Fuel combustion 
+(fuel vehicle) 
+Scope 1 
+Scope 1 
+2 
+Refrigerant leakage 
+Scope 1 
+– 
+3.1 
+Electricity 
+(supporting equipment) 
+Scope 2 
+– 
+3.2 
+Electricity (Note 2) 
+(telecom equipment) 
+MOP: Scope 2 
+Scope 2 
+4 
+Purchased goods and services 
+Scope 3 Category 1 
+Scope 3 Category 1 
+5.1 
+Capital goods 
+(passive infrastructure) 
+Scope 3 Category 2 
+– 
+5.2 
+Capital goods 
+(active infrastructure) 
+MOP: Scope 3 Category 2 
+Scope 3 Category 2 
+6 
+Fuel and energy-related activities 
+(Note 3) 
+Scope 3 Category 3 
+Scope 3 Category 3 
+7.1 
+Transportation and distribution 
+(supporting equipment) 
+Scope 3 Category 4 
+– 
+7.2 
+Transportation and distribution 
+(telecom equipment) 
+MOP: Scope 3 Category 4 
+Scope 3 Category 4 
+
+===== PDFPAGE 16 =====
+ 
+10 
+L series - Supplement 64 (06/2026) 
+Table 8-2 – Operational boundaries in passive shared base station site 
+(Under equity share or financial control approach) 
+Order 
+Activities 
+Scope 
+MOP/tower company 
+POPs/operators 
+8.1 
+Waste generated in operations 
+(passive infrastructure) 
+Scope 3 Category 5 
+– 
+8.2 
+Waste generated in operations 
+(active infrastructure) 
+MOP: Scope 3 Category 5 
+Scope 3 Category 5 
+9 
+Business travel 
+Scope 3 Category 6 
+Scope 3 Category 6 
+10 
+Employee commuting 
+Scope 3 category 7 
+Scope 3 Category 7 
+11 
+Upstream leased assets 
+(passive infrastructure) 
+Scope 3 Category 8 
+(Note 4) 
+Scope 3 Category 8 
+(Note 5) 
+Downstream leased assets 
+(passive infrastructure) 
+– 
+– 
+NOTE 1 – Sometimes the POPs/operators purchase electricity generation service, the emission may be 
+categorized as Scope 3, Category 1. 
+NOTE 2 – Emissions from electricity consumption of telecom equipment shall be allocated by meter 
+measurement or estimation methods. 
+NOTE 3 – Fuel and energy-related activities emissions (Activity 6) could be allocated proportionally 
+based on the electricity consumption in Activity 3. 
+NOTE 4 – This refers only to non-self-built base station sites, where the MOP or tower company leases 
+buildings and towers for base station deployment. 
+NOTE 5 – This refers to emissions generated during the operation of leased supporting equipment, 
+including emissions from air conditioner refrigerant leakage (Activity 2) and electricity consumption of 
+supporting equipment such as SMPS and air conditioners (Activity 3.1). 
+The POPs or operators shall allocate such emissions in proportion to the electricity consumption of their 
+active equipment. These emissions shall be categorized as Scope 3, Category 8. 
+ 
+Table 8-3 – Operational boundaries in passive shared base station site 
+(Under operational control approach) 
+Order 
+Activities 
+Scope 
+MOP/tower company 
+POPs/operators 
+1.1 
+Fuel combustion (Note 1) 
+(generator) 
+MOP: Scope 1 
+Scope 1 (Note 2) 
+1.2 
+Fuel combustion 
+(fuel vehicle) 
+Scope 1 
+Scope 1 
+2 
+Refrigerant leakage (Note 1) 
+MOP: Scope 1 
+Scope 1 (Note 2) 
+
+===== PDFPAGE 17 =====
+ 
+ 
+ 
+L series – Supplement 64 (06/2026) 
+11 
+Table 8-3 – Operational boundaries in passive shared base station site 
+(Under operational control approach) 
+Order 
+Activities 
+Scope 
+MOP/tower company 
+POPs/operators 
+3.1 
+Electricity (Note 1) 
+(supporting equipment) 
+MOP: Scope 2 
+Scope 2 (Note 2) 
+3.2 
+Electricity 
+(telecom equipment) 
+MOP: Scope 2 
+Scope 2 
+4 
+Purchased goods and services 
+Scope 3 Category 1 
+Scope 3 Category 1 
+5.1 
+Capital goods 
+(passive infrastructure) 
+Scope 3 Category 2 
+– 
+5.2 
+Capital goods 
+(active infrastructure) 
+MOP: Scope 3 Category 2 
+Scope 3 Category 2 
+6 
+Fuel and energy-related activities 
+(Note 3) 
+Scope 3 Category 3 
+Scope 3 Category 3 
+7.1 
+Transportation and distribution 
+(supporting equipment) 
+Scope 3 Category 4 
+Scope 3 Category 4 
+7.2 
+Transportation and distribution 
+(telecom equipment) 
+MOP: Scope 3 Category 4 
+Scope 3 Category 4 
+8.1 
+Waste generated in operations 
+(passive infrastructure) 
+Scope 3 Category 5 
+– 
+8.2 
+Waste generated in operations 
+(active infrastructure) 
+MOP: Scope 3 Category 5 
+Scope 3 Category 5 
+9 
+Business travel 
+Scope 3 Category 6 
+Scope 3 Category 6 
+10 
+Employee commuting 
+Scope 3 Category 7 
+Scope 3 Category 7 
+11 
+ 
+Upstream leased assets 
+(passive infrastructure) 
+Scope 3 Category 8 
+(Note 4) 
+– 
+Downstream leased assets 
+(passive infrastructure) 
+Scope 3 Category 13 
+(Note 5) 
+– 
+NOTE 1 – Emissions from Activity 1.1, 2, 3.1 shall be allocated in proportion to the electricity 
+consumption of telecom equipment, using either meter measurement or estimation methods. 
+NOTE 2 – Sometimes POPs/operators may be able to demonstrate that they do not have operational 
+control over a leased asset held under an operating lease. In this case, the company may report emissions 
+from the leased asset as Scope 3 but must state clearly in its GHG inventory report the reason(s) that 
+operational control is not perceived. 
+
+===== PDFPAGE 18 =====
+ 
+12 
+L series - Supplement 64 (06/2026) 
+Table 8-3 – Operational boundaries in passive shared base station site 
+(Under operational control approach) 
+Order 
+Activities 
+Scope 
+MOP/tower company 
+POPs/operators 
+NOTE 3 – Fuel and energy-related activities emissions (Activity 6) could be allocated proportionally 
+based on the electricity consumption in Activity 3. 
+NOTE 4 – This refers only to non-self-built base station sites, where the MOP or tower company leases 
+buildings and towers for base station deployment. 
+NOTE 5 – For tower companies, this refers to emissions generated during the operation of leased passive 
+infrastructure, including Activity 1.1, Activity 2 and Activity 3.1. For MOPs, this refers to the portion of 
+emissions from the operation of leased passive infrastructure allocated to POPs. And this emission shall be 
+classified as Scope 3, Category 13. 
+8.3 
+Operational boundaries in active sharing mode 
+Operational boundaries in an active shared base station site are listed in Table 8-4. 
+Table 8-4 – Operational boundaries in active shared base station site 
+Order 
+Activities 
+Scope 
+MOP 
+POPs 
+1 
+Fuel combustion 
+Scope 1 
+ 
+2 
+Refrigerant leakage 
+Scope 1 
+ 
+3 
+Electricity 
+Scope 2 
+ 
+4 
+Purchased goods and services 
+Scope 3 Category 1 
+ 
+5 
+Capital goods 
+Scope 3 Category 2 
+ 
+6 
+Fuel and energy-related activities 
+Scope 3 Category 3 
+ 
+7 
+Transportation and distribution 
+Scope 3 Category 4 
+ 
+8 
+Waste generated in operations 
+Scope 3 Category 5 
+– 
+9 
+Business travel 
+Scope 3 Category 6 
+– 
+10 
+Employee commuting 
+Scope 3 Category 7 
+– 
+11 
+Upstream leased assets 
+– 
+Scope 3 Category 8 
+(Note 1) 
+NOTE – The POPs adopt active sharing mode and lease the RAN from MOP. So, they shall bear a proportional 
+share of emissions generated during base station operation which are classified as Scope 3, Category 8. This 
+includes emissions from Activity 1, Activity 2 and Activity 3. Allocation factors such as traffic or carrier could 
+be used; please check clause 10 for details. 
+8.4 
+Operational boundaries in mixed sharing mode 
+The organizational boundary of the mixed sharing mode can be set with reference to those of passive 
+sharing and active sharing mode. 
+9 
+GHG emissions accounting method for shared base station site 
+Currently, there are three main methods for accounting carbon emissions: the emission factor method, 
+the mass balance method and the actual measurement method. The actual measurement method is 
+
+===== PDFPAGE 19 =====
+ 
+ 
+ 
+L series – Supplement 64 (06/2026) 
+13 
+accurate but costly, while the mass balance method is more suitable for industrial production 
+monitoring. The emission factor method is more applicable for base station sites. 
+GHG emissions can be calculated based on the activity level data of different greenhouse gas emission 
+sources of telecom base stations and their corresponding emission factors: 
+GHG emissions = Activity level data × Emission factor × 
+Global warming potential (GWP) 
+(9-1) 
+GHG emissions are influenced by activity level data, emission factors, and global warming potential 
+(GWP) values. Activity level data represents the consumption levels of greenhouse gas emission 
+sources. By multiplying activity level data with emission factors, GHG emissions can be calculated. 
+These emissions are then multiplied by the GWP to convert them into carbon dioxide equivalents 
+(CO2e) for carbon emissions accounting. For a more detailed introduction to the methodology, it is 
+recommended to refer to published ITU Recommendations, including [ITU-T L.1410], 
+[ITU-T L.1420] and [ITU-T L.1430], with particular reference to [ITU-T L.1421] and 
+[ITU-T L Suppl.57]. 
+10 
+GHG emission allocation method for shared base station sites 
+At shared base station sites, companies should first determine activity emissions, then determine the 
+most appropriate method and factor for allocating emissions. The detailed allocation methods is 
+shown in Figure 10-1. 
+ 
+Figure 10-1 – Flow chart for selecting an allocation approach 
+In passive sharing mode, the factor of power consumption, current, power or number of systems is 
+recommended. The actual power consumption, current, power can be acquired by setting metering 
+points but it is costly. The number of systems is easily to acquire but it is not accurate. 
+In active sharing mode mobile traffic or carriers are recommended as physical allocation factors 
+(Table 10-1). 
+
+===== PDFPAGE 20 =====
+ 
+14 
+L series - Supplement 64 (06/2026) 
+Table 10-1 – Recommended allocation factors 
+Sharing 
+modes 
+Allocation factors 
+Formulas 
+Passive 
+sharing 
+Power consumption 
+(or current or 
+power) 
+Allocated emissions 
+= Equipment power consumption
+Total power consumption
+× Total emissions 
+Number of systems 
+(optional if other 
+factors are not 
+available) 
+Allocated emissions = 
+Number of systems
+Total number of systems × Total emissions 
+Active 
+sharing 
+Mobile traffic 
+Allocated emissions = 
+Mobile traffic usage
+Total mobile traffic usage × Total emissions 
+Number of carriers 
+(available if the 
+sharing mode is 
+MOCN (dedicated 
+carrier)) 
+Allocated emissions = 
+Number of carriers
+Total number of carriers × Total emissions 
+NOTE – "system" refers to the communication system, such as GSM, 4G, 5G, etc. 
+In order to obtain a precise activity level data, the required metering points are shown in Figure 10-2. 
+The DC metering devices or switched mode power supply with metering function may be added to 
+accurately measure the power consumption of each operator's telecom equipment. The allocation 
+ratio, obtained based on the power consumption, is then used to allocate the GHG emissions from the 
+telecom equipment and those generated during energy production and transmission. 
+ 
+Figure 10-2 – Required metering point of method 1 (Passive sharing mode) 
+In some scenarios where the load fluctuation of the telecom equipment is relatively small, measuring 
+the current or power at each measurement point during an on-site visit and using the current or power 
+ratio as the allocation factor is a low-cost solution. 
+ 
+ 
+
+===== PDFPAGE 21 =====
+ 
+ 
+ 
+L series – Supplement 64 (06/2026) 
+15 
+Bibliography 
+ 
+[b-ITU-T L.1450] 
+Recommendation ITU-T L.1450 (2025), Methodologies for the assessment of 
+the environmental impact of the information and communication technology 
+sector. 
+[b-ITU-T Q.1741.7] 
+Recommendation ITU-T Q.1741.7 (2011), IMT-2000 references to Release 9 
+of GSM-evolved UMTS core network. 
+[b-ETSI TR 104 037]  ETSI TR 104 037 (2025), O-RAN Use Cases Analysis Report. 
+[b-ETSI TS 132 130] ETSI TS 132 130 (2023), Universal Mobile Telecommunications System 
+(UMTS); LTE; Telecommunication management; Network sharing; Concepts 
+and requirements. 
+[b-WBCSD-1] 
+World Business Council for Sustainable Development, World Resources 
+Institute (2004), The Greenhouse Gas Protocol, A Corporate Accounting and 
+Reporting Standard.  
+<https://ghgprotocol.org/sites/default/files/standards/ghg-protocol-revised.pdf>
+
+===== PDFPAGE 22 =====
+
+===== PDFPAGE 23 =====
+ 
+ 
+ 
+ 
+
+===== PDFPAGE 24 =====
+ 
+Published in Switzerland 
+Geneva, 2026 
+SERIES OF ITU-T RECOMMENDATIONS 
+ 
+Series A 
+Organization of the work of ITU-T 
+Series D 
+Tariff and accounting principles and international telecommunication/ICT economic and policy issues 
+Series E 
+Overall network operation, telephone service, service operation and human factors 
+Series F 
+Non-telephone telecommunication services 
+Series G 
+Transmission systems and media, digital systems and networks 
+Series H 
+Audiovisual and multimedia systems 
+Series I 
+Integrated services digital network 
+Series J 
+Cable networks and transmission of television, sound programme and other multimedia signals 
+Series K 
+Protection against interference 
+Series L 
+Environment and ICTs, climate change, e-waste, energy efficiency; construction, installation and 
+protection of cables and other elements of outside plant 
+Series M 
+Telecommunication management, including TMN and network maintenance 
+Series N 
+Maintenance: international sound programme and television transmission circuits 
+Series O 
+Specifications of measuring equipment 
+Series P 
+Telephone transmission quality, telephone installations, local line networks 
+Series Q 
+Switching and signalling, and associated measurements and tests 
+Series R 
+Telegraph transmission 
+Series S 
+Telegraph services terminal equipment 
+Series T 
+Terminals for telematic services 
+Series U 
+Telegraph switching 
+Series V 
+Data communication over the telephone network 
+Series X 
+Data networks, open system communications and security 
+Series Y 
+Global information infrastructure, Internet protocol aspects, next-generation networks, Internet of 
+Things and smart cities 
+Series Z 
+Languages and general software aspects for telecommunication systems 
+ 
