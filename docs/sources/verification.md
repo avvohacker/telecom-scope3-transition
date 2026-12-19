@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 319 |
+| card state | complete | 326 |
 | card state | incomplete | 6 |
 | card state | metadata-only | 12 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 198 |
+| verdict     | never-verified | 205 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 211 |
-| **Total** | **337** |
+| evidence    | none | 218 |
+| **Total** | **344** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -287,10 +287,13 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | ibm-impact-data-summary-2024 | complete | never-verified | none | ibm/ibm-impact-data-summary-2024.md |
 | ibm-z16-multiframe-pcf-2023 | complete | never-verified | none | ibm/ibm-z16-multiframe-pcf-2023.md |
 | iea-2025 | metadata-only | unreachable | none | iea/iea-2025.md |
+| iea-electricity-2026 | complete | never-verified | none | iea/iea-electricity-2026.md |
 | iea-energy-ai | complete | ok | value | iea/iea-energy-ai.md |
 | iea-energy-efficiency-2025 | complete | never-verified | none | iea/iea-energy-efficiency-2025.md |
 | iea-key-ai-2026 | complete | ok-external | hash+bytes | iea/iea-key-ai-2026.md |
 | iea-weo-2025 | complete | never-verified | none | iea/iea-weo-2025.md |
+| iea-weo-2026 | complete | never-verified | none | iea/iea-weo-2026.md |
+| iea-world-energy-investment-2026 | complete | never-verified | none | iea/iea-world-energy-investment-2026.md |
 | ifrs-s1-general-requirements-2023 | complete | never-verified | none | eu/ifrs-s1-general-requirements-2023.md |
 | ifrs-s2 | complete | ok | archive only | eu/ifrs-s2.md |
 | ifrs-s2-ibg-telecom-2023 | complete | never-verified | none | eu/ifrs-s2-ibg-telecom-2023.md |
@@ -308,6 +311,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | iso-iwa-42-net-zero-guidelines-2022 | complete | never-verified | none | iso/iso-iwa-42-net-zero-guidelines-2022.md |
 | itu-e-2025 | complete | ok | archive only | itu/itu-e-2025.md |
 | itu-facts-and-figures-2025 | complete | never-verified | none | itu/itu-facts-and-figures-2025.md |
+| itu-facts-and-figures-2026 | complete | never-verified | none | itu/itu-facts-and-figures-2026.md |
 | itu-global-e-waste-monitor-2024 | complete | never-verified | none | itu/itu-global-e-waste-monitor-2024.md |
 | itu-l1024 | complete | ok | archive only | itu/itu-l1024.md |
 | itu-l1037 | complete | ok | archive only | itu/itu-l1037.md |
@@ -381,6 +385,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | sbti-cnzs-v2-main-changes-2026 | complete | never-verified | none | sbti/sbti-cnzs-v2-main-changes-2026.md |
 | sbti-cnzs-v2-transition-guide-2026 | complete | never-verified | none | sbti/sbti-cnzs-v2-transition-guide-2026.md |
 | sbti-corporate-submission-manual-2025 | complete | never-verified | none | sbti/sbti-corporate-submission-manual-2025.md |
+| sbti-financial-institutions-net-zero-standard-2025 | complete | never-verified | none | sbti/sbti-financial-institutions-net-zero-standard-2025.md |
 | sbti-ict-2020 | complete | ok | archive only | sbti/sbti-ict-2020.md |
 | sbti-near-term-criteria-2026 | complete | ok | archive only | sbti/sbti-near-term-criteria-2026.md |
 | sbti-sop-target-validation-2026 | complete | never-verified | none | sbti/sbti-sop-target-validation-2026.md |
@@ -420,6 +425,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | tmobile-2025 | complete | ok-external | hash+bytes | tmobile/tmobile-2025.md |
 | tmobile-cdp-2025 | complete | never-verified | none | tmobile/tmobile-cdp-2025.md |
 | tmobile-crr-2025 | complete | ok-external | hash+bytes | tmobile/tmobile-crr-2025.md |
+| tpt-asset-owners-2024 | complete | never-verified | none | tpt/tpt-asset-owners-2024.md |
 | tpt-disclosure-framework-2023 | complete | ok | archive only | tpt/tpt-disclosure-framework-2023.md |
 | tpt-esrs-comparison-2023 | complete | never-verified | none | tpt/tpt-esrs-comparison-2023.md |
 | tpt-explore-disclosure-recommendations-2024 | complete | never-verified | none | tpt/tpt-explore-disclosure-recommendations-2024.md |
@@ -443,6 +449,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | vodafone-climate-transition-plan-2025-2027 | complete | ok | archive only | vodafone/vodafone-climate-transition-plan-2025-2027.md |
 | vodafone-esg-2025 | complete | ok | archive only | vodafone/vodafone-esg-2025.md |
 | western-digital-ultrastar-dc-hc555-pcf-2026 | complete | never-verified | none | westerndigital/western-digital-ultrastar-dc-hc555-pcf-2026.md |
+| world-bank-carbon-pricing-2026 | complete | never-verified | none | worldbank/world-bank-carbon-pricing-2026.md |
 | world-bank-greentel | complete | ok | archive only | worldbank/world-bank-greentel.md |
 | xiaomi-15-series-per-2025 | complete | never-verified | none | xiaomi/xiaomi-15-series-per-2025.md |
 | xiaomi-annual-report-2025 | complete | never-verified | none | xiaomi/xiaomi-annual-report-2025.md |
@@ -453,7 +460,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (230, computed on 2026-12-19)
+## Cards the corpus never names (237, computed on 2026-12-19)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -579,8 +586,11 @@ Removal is the owner's decision; this tool only computes the list.
 - **huawei/huawei-sustainability-addendum-2025.md** — file held
 - **ibm/ibm-impact-data-summary-2024.md** — file held
 - **ibm/ibm-z16-multiframe-pcf-2023.md** — file held
+- **iea/iea-electricity-2026.md** — file held
 - **iea/iea-energy-efficiency-2025.md** — file held
 - **iea/iea-weo-2025.md** — file held
+- **iea/iea-weo-2026.md** — file held
+- **iea/iea-world-energy-investment-2026.md** — file held
 - **eu/ifrs-s1-general-requirements-2023.md** — file held
 - **eu/ifrs-s2-ibg-telecom-2023.md** — file held
 - **eu/ifrs-transition-guidance.md** — file held
@@ -594,6 +604,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **ironmountain/iron-mountain-sustainability-report-2025.md** — file held
 - **iso/iso-iwa-42-net-zero-guidelines-2022.md** — file held
 - **itu/itu-facts-and-figures-2025.md** — file held
+- **itu/itu-facts-and-figures-2026.md** — file held
 - **itu/itu-global-e-waste-monitor-2024.md** — file held
 - **itu/itu-l1450-2025.md** — file held
 - **itu/itu-wba-greening-digital-companies-2026.md** — file held
@@ -647,6 +658,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **sbti/sbti-cnzs-criteria-2026.md** — file held
 - **sbti/sbti-cnzs-v2-transition-guide-2026.md** — file held
 - **sbti/sbti-corporate-submission-manual-2025.md** — file held
+- **sbti/sbti-financial-institutions-net-zero-standard-2025.md** — file held
 - **sbti/sbti-near-term-criteria-2026.md** — file held
 - **sbti/sbti-sop-target-validation-2026.md** — file held
 - **sbti/sbti-supplier-engagement-guidance-2025.md** — file held
@@ -670,6 +682,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **telstra/telstra-cdp-response-2025.md** — file held
 - **tim/tim-brasil-cdp-climate-response-2026.md** — file held
 - **tmobile/tmobile-cdp-2025.md** — file held
+- **tpt/tpt-asset-owners-2024.md** — file held
 - **tpt/tpt-esrs-comparison-2023.md** — file held
 - **tpt/tpt-explore-disclosure-recommendations-2024.md** — file held
 - **tpt/tpt-ifrs-s2-technical-mapping-2023.md** — file held
@@ -685,6 +698,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **vertiv/vertiv-responsible-business-report-2025.md** — file held
 - **vodafone/vodafone-climate-transition-plan-2025-2027.md** — file held
 - **westerndigital/western-digital-ultrastar-dc-hc555-pcf-2026.md** — file held
+- **worldbank/world-bank-carbon-pricing-2026.md** — file held
 - **xiaomi/xiaomi-15-series-per-2025.md** — file held
 - **xiaomi/xiaomi-annual-report-2025.md** — file held
 - **zte/zte-sustainability-report-2025.md** — file held
