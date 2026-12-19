@@ -49,7 +49,7 @@ EXPECTED = {
     "documents_partial": 4,
     "documents_no_figures": 19,
     "method_documents": 19,
-    "source_cards": 330,
+    "source_cards": 337,
     "source_ok": 96,
     "source_ok_external": 26,
     "source_ok_page": 4,
@@ -203,7 +203,7 @@ def prose_problems(fragments, reader=read):
 
 
 README_FRAGMENTS = [
-    ("README.md", "source cards", "330 source cards with card state, verdict and file"),
+    ("README.md", "source cards", "337 source cards with card state, verdict and file"),
     ("README.md", "table count", "The table exporter covers the 11 quantitative tables"),
     ("README.md", "company data cards", "the eleven company data cards"),
     ("README.md", "company card rows", "one 33-row table"),
@@ -227,7 +227,7 @@ README_FRAGMENTS = [
     ("README.md", "substitution unregistered", "0 are published but not registered"),
     ("README.md", "workflow jobs", "The workflow has six jobs."),
     ("README.md", "source status date", "The verification state of 2026-12-12 records 96 ok"),
-    ("README.md", "source status counts", "1 mismatch, 9 unreachable, 3 no-file and 191 never-verified"),
+    ("README.md", "source status counts", "1 mismatch, 9 unreachable, 3 no-file and 198 never-verified"),
     ("docs/index.html", "retrieval chunks", '<span class="stat-value">339</span><span class="stat-label">Retrieval chunks</span>'),
     ("docs/data.html", "retrieval chunks", "339 retrieval chunks"),
     ("docs/data.html", "table rows", "149 quantitative rows across 12 tables"),

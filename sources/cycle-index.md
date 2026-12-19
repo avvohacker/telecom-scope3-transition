@@ -6,7 +6,7 @@ Access date of the URL link check in section 2: **2026-12-07**; the offline regi
 
 ## 1. What the cycle imported
 
-<!-- archive-counts:start -->**330 cards**, of which **318 carry a downloaded and hashed file** and **12 are metadata-only** (the publisher serves the document only through an account, a form or a paywall, and the card records the reason instead of a hash). The register has **7 domains** and one card per source.<!-- archive-counts:end -->
+<!-- archive-counts:start -->**337 cards**, of which **325 carry a downloaded and hashed file** and **12 are metadata-only** (the publisher serves the document only through an account, a form or a paywall, and the card records the reason instead of a hash). The register has **7 domains** and one card per source.<!-- archive-counts:end -->
 
 ### By domain
 
@@ -14,12 +14,12 @@ Access date of the URL link check in section 2: **2026-12-07**; the offline regi
 |---|---:|
 | net-zero | 146 |
 | products | 46 |
-| standards | 59 |
-| estimates | 34 |
-| methodology | 38 |
+| standards | 60 |
+| estimates | 36 |
+| methodology | 42 |
 | energy-efficiency | 5 |
 | 5g | 2 |
-| **Total** | **330** |
+| **Total** | **337** |
 
 ### By year
 
@@ -29,11 +29,13 @@ The register's `year` field is the **publication year** of the document or its p
 |---|---:|
 | 1998 | 1 |
 | 2004 | 1 |
+| 2005 | 1 |
 | 2008 | 1 |
 | 2010 | 1 |
 | 2011 | 2 |
 | 2012 | 1 |
 | 2013 | 4 |
+| 2014 | 2 |
 | 2015 | 3 |
 | 2016 | 5 |
 | 2017 | 1 |
@@ -41,15 +43,15 @@ The register's `year` field is the **publication year** of the document or its p
 | 2020 | 10 |
 | 2021 | 7 |
 | 2022 | 12 |
-| 2023 | 23 |
+| 2023 | 24 |
 | 2024 | 29 |
-| 2025 | 82 |
-| 2026 | 140 |
-| **Total** | **330** |
+| 2025 | 84 |
+| 2026 | 141 |
+| **Total** | **337** |
 
 ### By type
 
-Type is not a register field; it is read from each card and recorded here for the cards typed so far, so that the next session can recount it without re-reading files. The table classifies **134** of the 330 cards; the other 196 are not typed here.
+Type is not a register field; it is read from each card and recorded here for the cards typed so far, so that the next session can recount it without re-reading files. The table classifies **141** of the 337 cards; the other 196 are not typed here.
 
 | Type | Cards | Sources |
 |---|---:|---|
@@ -59,10 +61,12 @@ Type is not a register field; it is read from each card and recorded here for th
 | Tower-company disclosure | 18 | American Tower (2), Cellnex (6), Crown Castle (3), EDOTCO (1), Helios Towers (2), IHS Towers (1), Phoenix Tower International (1), SBA Communications (1), Vantage Towers (1) |
 | Data-centre and digital-infrastructure disclosure | 13 | Equinix (4), Digital Realty (1), Iron Mountain (1), NTT Global Data Centers (1), CyrusOne (1), QTS (1), Vantage Data Centers (1), Flexential (1), DigitalBridge (1), CoreSite (1) |
 | Academic article | 8 | Belkhir and Elmeligi, Freitag et al., Lunden et al., Lovehagen et al., Malmodin and Lunden, Malmodin et al., Mytton and Aslan, Radonjic and Tompa |
-| Standard or methodology guidance | 42 | GHG Protocol (6), SBTi (9), ITU-T (4), GSMA ESG metrics, GRI (7), CDP (8), EPA (5), RE100 (1), TPT (1) |
+| Standard or methodology guidance | 47 | GHG Protocol (9), SBTi (9), ITU-T (4), GSMA ESG metrics, GRI (7), CDP (9), EPA (5), RE100 (1), TPT (2) |
 | Industry report | 3 | GSMA Mobile Net Zero 2024, 2025, 2026 |
 | Industry analysis | 4 | GSMA Intelligence: Going green 2nd and 4th editions, True north, 5G energy efficiencies |
-| **Total** | **134** |
+| Digital footprint estimate | 1 | ADEME (2025 update of the ADEME-Arcep study) |
+| Energy outlook | 1 | IEA World Energy Outlook 2025 |
+| **Total** | **141** |
 
 ## 2. Link check on every URL in the register
 
@@ -164,6 +168,7 @@ Three families dominate the queue: the EU legal acts and the delegated regulatio
 - Primary-source standards and guidance lot 2: seven cards added for GHG Protocol Scope 2 Technical Working Group Workshop Summary (full technical summary dated 30 October 2026; 14 pages; header `Draft outcomes; subject to change`; 39 of 46 TWG members at the 20-22 October 2026 workshop; four elements: location-based hierarchy, hourly deliverability-based market-based method with incrementality disclosure, consequential impact metric and key indicators; 2015 Guidance transition-relief dates still bracketed), EPA Greenhouse Gas Inventory Guidance: Indirect Emissions from Purchased Electricity (December 2023; 19 PDF pages; both location-based and market-based scope 2 totals; factor hierarchies from energy attribute certificates to national averages; quality criteria), EPA Greenhouse Gas Inventory Guidance: Direct Emissions from Stationary Combustion Sources (December 2023; 19 PDF pages; scope 1 CO2, CH4 and N2O from boilers, furnaces and similar equipment; CEMS or fuel analysis; biogenic CO2 tracked separately), GRI 303: Water and Effluents 2018 (Topic Standard 303, effective 1 January 2021; 29 pages; disclosures 303-1 to 303-5 on shared water, discharge impacts, withdrawal, discharge and consumption in megaliters, including areas with water stress), GRI 308: Supplier Environmental Assessment 2016 (Topic Standard 308, effective 1 July 2018; 14 pages; disclosures 308-1 new suppliers screened and 308-2 negative impacts and actions), CDP Insight Note: Renewable electricity procurement (PDF metadata dated 22 September 2023; 3 pages; RE100 technical criteria, procurement requirements, leadership actions and CDP climate questions) and SBTi Services Validation Portal: Corporate Submission Manual (Version 1.1, September 2025; 98 pages; four submission steps, Validation Portal replacing the Excel form, Query Hub and target-language templates; version history gives effective dates September 2025 to September 2026). All seven public PDFs were downloaded on 2026-12-18 and are held in `.verify/sources/` with SHA-256, byte count and page count in the cards; all seven carry `corpus_keys: []` because no bibliography key cites them. Each card uses the archive's `All rights reserved` marker; GRI 303 p. 2 prints `© 2025 GRI. All rights reserved.`, GRI 308 p. 2 prints a copyright notice without a `©` year or all-rights line, and the other five PDFs carry no copyright or reuse notice in their text. No candidate URL returned HTTP 401, 403 or 404 and no non-PDF response was found in this lot, so no candidate was skipped.
 - Primary-source standards, combustion and water lot: seven cards added for GRI 1: Foundation 2021 (Universal Standard 1, effective 1 January 2023; 38 pages; nine requirements for reporting in accordance, eight reporting principles and four permitted reasons for omission), GRI 2: General Disclosures 2021 (Universal Standard 2; 58 pages; 30 disclosures across reporting practices, activities and workers, governance, strategy, policies and practices, and stakeholder engagement), GRI 3: Material Topics 2021 (Universal Standard 3; 30 pages; four-step guidance to determine material topics and disclosures 3-1 to 3-3; the official endpoint id=12453 returns the full 30-page Standard although its embedded PDF title names a figure), EPA Greenhouse Gas Inventory Guidance: Direct Emissions from Mobile Combustion Sources (December 2023; 16 PDF pages; scope 1 CO2, CH4 and N2O from on-road and non-road fleets; biomass CO2 tracked separately; CH4 and N2O factors by vehicle type and model year), EPA Greenhouse Gas Inventory Guidance: Direct Fugitive Emissions from Refrigeration, Air Conditioning, Fire Suppression, and Industrial Gases (December 2023; 20 PDF pages; four calculation methods, material balance equation, IPCC default factors including chillers at 15% annual operating loss and 95% recovery), CDP “Retirement” and “Cancellation” of instruments (Version 8.0, 20 April 2026; 5 pages; ICVCM 2024 versus EU ETS 2023 definitions of retirement, cancellation and surrender) and CDP Technical Note on Water Accounting (Version 3.0, April 2026; 13 pages; mandatory definitions of withdrawal, discharge and consumption; C = W - D; water-stress thresholds). All seven public PDFs were downloaded on 2026-12-18 and are held in `.verify/sources/` with SHA-256, byte count and page count in the cards; all seven carry `corpus_keys: []` because no bibliography key cites them. GRI 1, GRI 2 and GRI 3 print `© 2025 GRI. All rights reserved.` and ISBNs; both CDP notes print `Copyright © 2026 CDP Worldwide All rights reserved.`; both EPA guidance PDFs carry no copyright or reuse notice, so their cards use the archive marker. No candidate URL returned HTTP 401, 403 or 404 and no non-PDF response was found in this lot, so no candidate was skipped. Candidate documents passed over because they carry CC BY 4.0 rather than an all-rights-reserved notice: WRI Aqueduct 4.0 technical note (August 2023; 52 pages; `https://files.wri.org/d8/s3fs-public/2023-08/aqueduct-40-technical-note.pdf`) and JRC 2025 Best Practice Guidelines for the EU Code of Conduct on Data Centre Energy Efficiency (EUR 40267; 67 pages; served through `https://op.europa.eu/o/opportal-service/download-handler?identifier=1b3b61f0-0869-11f0-b1a3-01aa75ed71a1&format=pdf&language=en&productionSystem=cellar` after the e3p.jrc.ec.europa.eu URL reset the connection and the JRC repository URL returned a 244-byte HTML stub).
 - Verification, target-setting and renewable-claims lot: seven cards added for CDP Frequently Asked Questions – Verification (Version 1.0, released 30 April 2026; 10 pages; 100% of Scope 1 and 2 and 70% of Scope 3 verification thresholds for Leadership points; ESRS reporting accepted under the standard criteria), CDP Science-Based Targets (Version 10.0, 20 April 2026; 19 pages; SBTi and CDP scoring routes; only SBTi-validated targets count as science-based), CDP Restatements (Version 6.0, 20 April 2026; 6 pages; restatement mechanics in questions 1.4, 7.6, 7.7, 7.8.1 and 13.1.1; two merger cases), RE100 Technical Criteria (Version 5.0, 24 March 2025; 45 pages; EAC cancellation rule for 2027 CDP reporting, coal co-firing ban, 15-year commissioning limit and 15% allocation), SBTi Understanding Scope 2 in the Updated Corporate Net-Zero Standard V2.0 (June 2026; 6 pages; location-based basis for all Scope 2 emissions reduction targets, two target options for fast-growing demand and near/new/now integrity criteria), SBTi From Ambition to Action: Actions and Market Instruments in the Corporate Net-Zero Standard Version 2.0 (June 2026; 7 pages; implementation hierarchy, targets-progress rules and three claims categories) and TPT Technical Annex: IFRS S2 Climate-related Disclosures – TPT Disclosure Framework Technical Mapping (October 2023; 10 pages; IFRS S2 paragraph 14(a)(iv) transition plan disclosure mapped to TPT recommendations 1.1.a, 1.1.b, 1.1.c.i and 1.3). All seven public PDFs were downloaded on 2026-12-18 and are held in `.verify/sources/` with SHA-256, byte count and page count in the cards; all seven carry `corpus_keys: []` because no bibliography key cites them. The two CDP notes with copyright notices and both SBTi explainers print all-rights-reserved terms and the cards use `All rights reserved`; the CDP FAQ, the RE100 criteria and the TPT annex carry no copyright or reuse notice in their text, so their cards use the archive marker.
+- Primary-source standards and outlook lot: seven cards added for the ADEME-Arcep 2025 update of the French digital environmental footprint study (final report January 2025; 35 pages; 29.5 Mt CO2eq, 4.4% of the national carbon footprint; terminals 50%, data centres 46%, networks 4%; 51.5 TWh or 65 TWh including foreign data centres; 117 Mt resources a year), GHG Protocol for Project Accounting (November 2005; 148 pages; project and baseline procedures, assessment boundary, additionality treated implicitly through baseline procedures), GHG Protocol Policy and Action Standard (2014; 192 pages; ex-ante and ex-post assessment of policy effects, five accounting principles, monitoring), GHG Protocol Mitigation Goal Standard (2014; 160 pages; four goal types, baseline scenarios, allowable emissions and progress assessment), CDP Supplier Engagement Assessment Methodology 2026 (Version 1.0, 12 June 2026; 81 PDF pages with footers numbered to 87; 35% weight on supplier engagement, 20% on Scope 3 emissions including verification, 15% each on risk management, governance and strategy, and targets), TPT Disclosure Framework – ESRS Comparison (October 2023; 44 pages; maps TPT recommendations to ESRS 2 General Disclosures and ESRS E1 Climate Change, including E1-1 transition plans, E1-4 targets and E1-7 removals) and IEA World Energy Outlook 2025 (November 2025; 519 pages; data-centre investment USD 580 billion in 2025, data-centre electricity tripling by 2035 representing less than 10% of global electricity demand growth, over 85% of capacity additions in the United States, China and the European Union, and grid connection constraints). All seven public PDFs were downloaded on 2026-12-19 and are held in `.verify/sources/` with SHA-256, byte count and page count in the cards; six carry `corpus_keys: []` and the ADEME card carries `ADEME-ARCEP`, already cited by the existing 2023 study card `adem-arcep`, which is left unchanged. The ADEME report prints a French intellectual-property notice, the 2005 Project Protocol prints an all-rights-reserved WRI/WBCSD copyright notice, the two 2014 GHG Protocol standards print CC BY-NC-ND 3.0, the 2025 IEA Outlook prints CC BY 4.0 for the report and CC BY-NC-SA 4.0 for Annex A, and the CDP and TPT documents carry no copyright or reuse notice in the pages checked; all seven cards use the archive's `All rights reserved` marker and record the actual terms. Candidate failures recorded and skipped: ISO 14064-1:2018 at `https://www.iso.org/standard/66453.html` returned HTTP 403 text/html and remains a paid standard with no public PDF; UNCTAD Technology and Innovation Report 2025 at `https://unctad.org/system/files/official-document/tir2025_en.pdf` returned HTTP 403 text/html (5,159 bytes), not a PDF; the direct `/files/` PDF address for the World Energy Outlook 2026 on iea.org returned HTTP 403 text/html (5,369 bytes), not a PDF, so the World Energy Outlook 2025 blob asset was imported instead.
 - The tower-company lot, with the two warnings that matter more than its numbers: the span from 0.5 to 102 MWh per site is set by the power source, and the rows cannot be compared or summed because the meter boundaries differ.
 - The Cellnex restatement is in the company data card with both values and both publication dates (297,577.28 tCO2e published in 2025, 803,745 tCO2e published in 2026).
 - Recipe 11 no longer rests on a made-up 12,000 kWh per site: the placeholder is kept and marked superseded, the published per-site values are next to it with their own citations, and the recipe says which of the two to use.

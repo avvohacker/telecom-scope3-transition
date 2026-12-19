@@ -1,6 +1,6 @@
 # Register of source card verification
 
-*Generated automatically by `tools/build_verification.py` on 2026-12-18*
+*Generated automatically by `tools/build_verification.py` on 2026-12-19*
 
 Column `card` legend (state from the front matter):
 
@@ -48,11 +48,11 @@ Column `evidence` legend (what the verdict rests on):
 
   none             — no evidence of a file or of a value
 
-## Summary (2026-12-18)
+## Summary (2026-12-19)
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 312 |
+| card state | complete | 319 |
 | card state | incomplete | 6 |
 | card state | metadata-only | 12 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 191 |
+| verdict     | never-verified | 198 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 204 |
-| **Total** | **330** |
+| evidence    | none | 211 |
+| **Total** | **337** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -112,6 +112,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | Key | card | verdict | evidence | file |
 |--------|------|---------|----------|------|
 | adem-arcep | complete | ok | archive only | adem/adem-arcep.md |
+| adem-arcep-2025-update | complete | never-verified | none | adem/adem-arcep-2025-update.md |
 | aib-european-residual-mixes-2025 | complete | never-verified | none | aib/aib-european-residual-mixes-2025.md |
 | airtel-brsr-fy2025-26 | complete | never-verified | none | airtel/airtel-brsr-fy2025-26.md |
 | alphabet-environmental-report-2026 | complete | never-verified | none | alphabet/alphabet-environmental-report-2026.md |
@@ -145,6 +146,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | cdp-restatements-2026 | complete | never-verified | none | cdp/cdp-restatements-2026.md |
 | cdp-science-based-targets-2026 | complete | never-verified | none | cdp/cdp-science-based-targets-2026.md |
 | cdp-scope3-categories-by-sector-2026 | complete | never-verified | none | cdp/cdp-scope3-categories-by-sector-2026.md |
+| cdp-supplier-engagement-assessment-methodology-2026 | complete | never-verified | none | cdp/cdp-supplier-engagement-assessment-methodology-2026.md |
 | cdp-transition-plans-2026 | complete | never-verified | none | cdp/cdp-transition-plans-2026.md |
 | cdp-verification-faq-2026 | complete | never-verified | none | cdp/cdp-verification-faq-2026.md |
 | cdp-water-accounting-2026 | complete | never-verified | none | cdp/cdp-water-accounting-2026.md |
@@ -241,7 +243,10 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | ghgp-faq | complete | ok | archive only | ghgp/ghgp-faq.md |
 | ghgp-ict-sector-guidance-2017 | complete | ok | archive only | ghgp/ghgp-ict-sector-guidance-2017.md |
 | ghgp-iso-2026 | complete | ok | archive only | ghgp/ghgp-iso-2026.md |
+| ghgp-mitigation-goal-2014 | complete | never-verified | none | ghgp/ghgp-mitigation-goal-2014.md |
+| ghgp-policy-action-2014 | complete | never-verified | none | ghgp/ghgp-policy-action-2014.md |
 | ghgp-product-standard-2011 | complete | ok | archive only | ghgp/ghgp-product-standard-2011.md |
+| ghgp-project-accounting-2005 | complete | never-verified | none | ghgp/ghgp-project-accounting-2005.md |
 | ghgp-s3-p1-2026 | complete | ok | archive only | ghgp/ghgp-s3-p1-2026.md |
 | ghgp-s3-twg-2026-10-08 | complete | never-verified | none | ghgp/ghgp-s3-twg-2026-10-08.md |
 | ghgp-scope2-guidance-2015 | complete | ok | archive only | ghgp/ghgp-scope2-guidance-2015.md |
@@ -285,6 +290,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | iea-energy-ai | complete | ok | value | iea/iea-energy-ai.md |
 | iea-energy-efficiency-2025 | complete | never-verified | none | iea/iea-energy-efficiency-2025.md |
 | iea-key-ai-2026 | complete | ok-external | hash+bytes | iea/iea-key-ai-2026.md |
+| iea-weo-2025 | complete | never-verified | none | iea/iea-weo-2025.md |
 | ifrs-s1-general-requirements-2023 | complete | never-verified | none | eu/ifrs-s1-general-requirements-2023.md |
 | ifrs-s2 | complete | ok | archive only | eu/ifrs-s2.md |
 | ifrs-s2-ibg-telecom-2023 | complete | never-verified | none | eu/ifrs-s2-ibg-telecom-2023.md |
@@ -415,6 +421,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | tmobile-cdp-2025 | complete | never-verified | none | tmobile/tmobile-cdp-2025.md |
 | tmobile-crr-2025 | complete | ok-external | hash+bytes | tmobile/tmobile-crr-2025.md |
 | tpt-disclosure-framework-2023 | complete | ok | archive only | tpt/tpt-disclosure-framework-2023.md |
+| tpt-esrs-comparison-2023 | complete | never-verified | none | tpt/tpt-esrs-comparison-2023.md |
 | tpt-explore-disclosure-recommendations-2024 | complete | never-verified | none | tpt/tpt-explore-disclosure-recommendations-2024.md |
 | tpt-ifrs-s2-technical-mapping-2023 | complete | never-verified | none | tpt/tpt-ifrs-s2-technical-mapping-2023.md |
 | tpt-sector-summary-2024 | complete | never-verified | none | tpt/tpt-sector-summary-2024.md |
@@ -446,7 +453,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (224, computed on 2026-12-18)
+## Cards the corpus never names (230, computed on 2026-12-19)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -472,6 +479,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **cdp/cdp-restatements-2026.md** — file held
 - **cdp/cdp-science-based-targets-2026.md** — file held
 - **cdp/cdp-scope3-categories-by-sector-2026.md** — file held
+- **cdp/cdp-supplier-engagement-assessment-methodology-2026.md** — file held
 - **cdp/cdp-transition-plans-2026.md** — file held
 - **cdp/cdp-verification-faq-2026.md** — file held
 - **cdp/cdp-water-accounting-2026.md** — file held
@@ -539,6 +547,9 @@ Removal is the owner's decision; this tool only computes the list.
 - **frontier/frontier-sustainability-report-2023.md** — file held
 - **furberg/furberg-ict-guidelines-2026.md** — file held
 - **gesi/gesi-digital-infrastructure-ai-2024.md** — file held
+- **ghgp/ghgp-mitigation-goal-2014.md** — file held
+- **ghgp/ghgp-policy-action-2014.md** — file held
+- **ghgp/ghgp-project-accounting-2005.md** — file held
 - **ghgp/ghgp-s3-twg-2026-10-08.md** — file held
 - **ghgp/ghgp-scope2-twg-workshop-summary-2026.md** — file held
 - **ghgp/ghgp-scope2-workshop-outcomes-2026.md** — file held
@@ -569,6 +580,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **ibm/ibm-impact-data-summary-2024.md** — file held
 - **ibm/ibm-z16-multiframe-pcf-2023.md** — file held
 - **iea/iea-energy-efficiency-2025.md** — file held
+- **iea/iea-weo-2025.md** — file held
 - **eu/ifrs-s1-general-requirements-2023.md** — file held
 - **eu/ifrs-s2-ibg-telecom-2023.md** — file held
 - **eu/ifrs-transition-guidance.md** — file held
@@ -658,6 +670,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **telstra/telstra-cdp-response-2025.md** — file held
 - **tim/tim-brasil-cdp-climate-response-2026.md** — file held
 - **tmobile/tmobile-cdp-2025.md** — file held
+- **tpt/tpt-esrs-comparison-2023.md** — file held
 - **tpt/tpt-explore-disclosure-recommendations-2024.md** — file held
 - **tpt/tpt-ifrs-s2-technical-mapping-2023.md** — file held
 - **tpt/tpt-sector-summary-2024.md** — file held

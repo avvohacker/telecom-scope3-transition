@@ -19,7 +19,7 @@ Structural numbers are excluded from every list: years, page and section locator
 | declared structural | 0 |
 | excluded by shape | 167 |
 | orphans | 0 |
-| structural, excluded | 4764 |
+| structural, excluded | 4783 |
 | number tokens read | 1793 |
 
 Pages read: 36.
@@ -130,7 +130,7 @@ Every rule lives in `tools/check_site_numbers.py` (`shape_of`, `BUILD_SUMMARY`, 
 | `index.html` | 28 |   | build count | The corpus contains 28 indexed documents and 339 retrieval chunks; all 89 bibliography entries are cited in the text. |
 | `index.html` | 339 |   | build count | The corpus contains 28 indexed documents and 339 retrieval chunks; all 89 bibliography entries are cited in the text. |
 | `index.html` | 89 |   | build count | The corpus contains 28 indexed documents and 339 retrieval chunks; all 89 bibliography entries are cited in the text. |
-| `method.html` | 330 |   | build count | The sources verification register is documented at docs/sources/verification.md, which contains a table of 330 source cards with verdicts, hash status, and verification reasons. |
+| `method.html` | 337 |   | build count | The sources verification register is documented at docs/sources/verification.md, which contains a table of 337 source cards with verdicts, hash status, and verification reasons. |
 | `numbers-bib.html` | 0 |   | build summary | 2 rows: 0 match the source, 0 differ, 2 cannot be verified. |
 | `numbers-bib.html` | 0 |   | build summary | 2 rows: 0 match the source, 0 differ, 2 cannot be verified. |
 | `numbers-cat11.html` | 1 |   | build summary | 1 rows: 1 match the source, 0 differ, 0 cannot be verified. |
