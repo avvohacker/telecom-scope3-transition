@@ -320,17 +320,17 @@ node --test &quot;tests/**/*.js&quot;</code></pre>
 <p>the fingerprint with the declared procedure and compare it with the report.</p>
 <h3>Observed runs of the second family</h3>
 <p>The date and the per-check result below are generated from <code>docs/reports/external-checks-status.json</code> by <code>tools/build_verify_page.py</code>. They are not written by hand: the file is committed by the <code>external-checks</code> workflow (run on every push to <code>main</code> and once a day) or by a local run of <code>bash check_all_external.sh</code>. A reader can check the machine-readable record in <code>docs/reports/external-checks-status.json</code> (date, run id, one row per check). <code>tools/check_external_status.py --check</code> fails when the date shown on this page differs from the date in that file.</p>
-<p>Run on 2026-12-18 (run id 50301067617). Checks actually run: 7.</p>
+<p>Run on 2026-12-19 (run id 50467407847). Checks actually run: 7.</p>
 <table>
 <thead><tr><th>Control (command)</th><th>Status</th><th>Duration (s)</th><th>Detail</th></tr></thead>
 <tbody>
-<tr><td><code>python3 tools/check_pdf_fingerprints.py --check</code></td><td>pass</td><td>44.3</td><td>OK: every source card is in the fingerprint report (330 cards, 197 with held PDF)</td></tr>
+<tr><td><code>python3 tools/check_pdf_fingerprints.py --check</code></td><td>pass</td><td>46.9</td><td>OK: every source card is in the fingerprint report (330 cards, 197 with held PDF)</td></tr>
 <tr><td><code>python3 tools/check_web_fingerprints.py --check</code></td><td>pass</td><td>0.1</td><td>OK: every web source is in the fingerprint report (13 sources)</td></tr>
-<tr><td><code>python3 tools/verify_sources.py</code></td><td>pass</td><td>790.5</td><td>Block: 330 of 330 cards reached a verdict in 790.4s; 0 cards are in other blocks and were not checked by this run.</td></tr>
-<tr><td><code>python3 tools/verify_ledger_values.py --text-dir .verify/text</code></td><td>pass</td><td>0.9</td><td>summary: /home/runner/work/telecom-scope3-transition/telecom-scope3-transition/docs/reports/ledger-values.md</td></tr>
+<tr><td><code>python3 tools/verify_sources.py</code></td><td>pass</td><td>928.7</td><td>Block: 330 of 330 cards reached a verdict in 928.6s; 0 cards are in other blocks and were not checked by this run.</td></tr>
+<tr><td><code>python3 tools/verify_ledger_values.py --text-dir .verify/text</code></td><td>pass</td><td>1.3</td><td>summary: /home/runner/work/telecom-scope3-transition/telecom-scope3-transition/docs/reports/ledger-values.md</td></tr>
 <tr><td><code>python3 tools/verify_values.py --text-dir .verify/text</code></td><td>pass</td><td>0.2</td><td>declared arithmetic applied: 0</td></tr>
 <tr><td><code>python3 tools/check_quote_fidelity.py --check</code></td><td>pass</td><td>0.5</td><td>Quote fidelity: G1=52 G2=0 G3=0 G4=0 not_available=2 changed_sources=0</td></tr>
-<tr><td><code>python3 tools/check_locator_plausibility.py --check</code></td><td>fail</td><td>1.0</td><td>corpus/04-emission-factors.md:39  DESNZ-2026  p.35 vs 6 pages</td></tr>
+<tr><td><code>python3 tools/check_locator_plausibility.py --check</code></td><td>fail</td><td>1.1</td><td>corpus/04-emission-factors.md:39  DESNZ-2026  p.35 vs 6 pages</td></tr>
 </tbody></table>
 <h4>Not executable in CI</h4>
 <ul>
@@ -340,8 +340,8 @@ node --test &quot;tests/**/*.js&quot;</code></pre>
 <li><code>web_source_archive</code> — needs a reader-chosen URL and a writable .web-archive/ (single-document command); not a batch control.</li>
 <li><code>verify_sources (chunked)</code> — the --chunk-size/--chunk-index split is only used to spread a run across machines; it is not a separate check.</li>
 </ul>
-<!-- external-checks-date: 2026-12-18 -->
-<!-- external-checks-run-id: 50301067617 -->
+<!-- external-checks-date: 2026-12-19 -->
+<!-- external-checks-run-id: 50467407847 -->
 <p>Controls that have never been run in this environment:</p>
 <ul><li><code>python3 tools/pdf_text_fingerprint.py --pdf &lt;file.pdf&gt;</code>: needs one specific</li></ul>
 <p>  held PDF chosen by the reader.</p>
