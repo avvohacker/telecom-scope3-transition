@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 326 |
+| card state | complete | 333 |
 | card state | incomplete | 6 |
 | card state | metadata-only | 12 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 205 |
+| verdict     | never-verified | 212 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 218 |
-| **Total** | **344** |
+| evidence    | none | 225 |
+| **Total** | **351** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -146,6 +146,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | cdp-restatements-2026 | complete | never-verified | none | cdp/cdp-restatements-2026.md |
 | cdp-science-based-targets-2026 | complete | never-verified | none | cdp/cdp-science-based-targets-2026.md |
 | cdp-scope3-categories-by-sector-2026 | complete | never-verified | none | cdp/cdp-scope3-categories-by-sector-2026.md |
+| cdp-special-conditions-scope-1-emissions-2026 | complete | never-verified | none | cdp/cdp-special-conditions-scope-1-emissions-2026.md |
 | cdp-supplier-engagement-assessment-methodology-2026 | complete | never-verified | none | cdp/cdp-supplier-engagement-assessment-methodology-2026.md |
 | cdp-transition-plans-2026 | complete | never-verified | none | cdp/cdp-transition-plans-2026.md |
 | cdp-verification-faq-2026 | complete | never-verified | none | cdp/cdp-verification-faq-2026.md |
@@ -224,8 +225,12 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | esrs-2023-2772 | complete | ok | archive only | eu/esrs-2023-2772.md |
 | esrs-2026-1563 | complete | ok-external | hash+bytes | eu/esrs-2026-1563.md |
 | esrs-vc-2026-1560 | complete | ok-external | hash+bytes | esrs/esrs-vc-2026-1560.md |
+| eu-accounting-directive-2013-34 | complete | never-verified | none | eu/eu-accounting-directive-2013-34.md |
+| eu-audit-directive-2006-43 | complete | never-verified | none | eu/eu-audit-directive-2006-43.md |
 | eu-dc-2024 | complete | ok | archive only | eu/eu-dc-2024.md |
+| eu-ets-directive-2003-87-consolidated-2024 | complete | never-verified | none | eu/eu-ets-directive-2003-87-consolidated-2024.md |
 | eu-taxonomy-regulation-2020-852 | complete | never-verified | none | eu/eu-taxonomy-regulation-2020-852.md |
+| eu-transparency-directive-2004-109 | complete | never-verified | none | eu/eu-transparency-directive-2004-109.md |
 | eurostat-nace-rev2-2008 | complete | never-verified | none | eurostat/eurostat-nace-rev2-2008.md |
 | everpure-flashblade-family-pcf-2026 | complete | never-verified | none | everpure/everpure-flashblade-family-pcf-2026.md |
 | exiobase-3-2018 | complete | never-verified | none | exiobase/exiobase-3-2018.md |
@@ -425,7 +430,9 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | tmobile-2025 | complete | ok-external | hash+bytes | tmobile/tmobile-2025.md |
 | tmobile-cdp-2025 | complete | never-verified | none | tmobile/tmobile-cdp-2025.md |
 | tmobile-crr-2025 | complete | ok-external | hash+bytes | tmobile/tmobile-crr-2025.md |
+| tpt-asset-managers-2024 | complete | never-verified | none | tpt/tpt-asset-managers-2024.md |
 | tpt-asset-owners-2024 | complete | never-verified | none | tpt/tpt-asset-owners-2024.md |
+| tpt-banks-2024 | complete | never-verified | none | tpt/tpt-banks-2024.md |
 | tpt-disclosure-framework-2023 | complete | ok | archive only | tpt/tpt-disclosure-framework-2023.md |
 | tpt-esrs-comparison-2023 | complete | never-verified | none | tpt/tpt-esrs-comparison-2023.md |
 | tpt-explore-disclosure-recommendations-2024 | complete | never-verified | none | tpt/tpt-explore-disclosure-recommendations-2024.md |
@@ -460,7 +467,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (237, computed on 2026-12-19)
+## Cards the corpus never names (244, computed on 2026-12-19)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -486,6 +493,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **cdp/cdp-restatements-2026.md** — file held
 - **cdp/cdp-science-based-targets-2026.md** — file held
 - **cdp/cdp-scope3-categories-by-sector-2026.md** — file held
+- **cdp/cdp-special-conditions-scope-1-emissions-2026.md** — file held
 - **cdp/cdp-supplier-engagement-assessment-methodology-2026.md** — file held
 - **cdp/cdp-transition-plans-2026.md** — file held
 - **cdp/cdp-verification-faq-2026.md** — file held
@@ -541,7 +549,11 @@ Removal is the owner's decision; this tool only computes the list.
 - **equinix/equinix-climate-risk-2025.md** — file held
 - **ercan/ercan-smartphone-lca-2016.md** — file held
 - **ericsson/ericsson-no-public-product-pcf.md** — no file
+- **eu/eu-accounting-directive-2013-34.md** — file held
+- **eu/eu-audit-directive-2006-43.md** — file held
+- **eu/eu-ets-directive-2003-87-consolidated-2024.md** — file held
 - **eu/eu-taxonomy-regulation-2020-852.md** — file held
+- **eu/eu-transparency-directive-2004-109.md** — file held
 - **eurostat/eurostat-nace-rev2-2008.md** — file held
 - **everpure/everpure-flashblade-family-pcf-2026.md** — file held
 - **exiobase/exiobase-3-2018.md** — file held
@@ -682,7 +694,9 @@ Removal is the owner's decision; this tool only computes the list.
 - **telstra/telstra-cdp-response-2025.md** — file held
 - **tim/tim-brasil-cdp-climate-response-2026.md** — file held
 - **tmobile/tmobile-cdp-2025.md** — file held
+- **tpt/tpt-asset-managers-2024.md** — file held
 - **tpt/tpt-asset-owners-2024.md** — file held
+- **tpt/tpt-banks-2024.md** — file held
 - **tpt/tpt-esrs-comparison-2023.md** — file held
 - **tpt/tpt-explore-disclosure-recommendations-2024.md** — file held
 - **tpt/tpt-ifrs-s2-technical-mapping-2023.md** — file held
