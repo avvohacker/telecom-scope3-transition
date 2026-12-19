@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 333 |
+| card state | complete | 340 |
 | card state | incomplete | 6 |
 | card state | metadata-only | 12 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 212 |
+| verdict     | never-verified | 219 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 225 |
-| **Total** | **351** |
+| evidence    | none | 232 |
+| **Total** | **358** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -148,6 +148,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | cdp-scope3-categories-by-sector-2026 | complete | never-verified | none | cdp/cdp-scope3-categories-by-sector-2026.md |
 | cdp-special-conditions-scope-1-emissions-2026 | complete | never-verified | none | cdp/cdp-special-conditions-scope-1-emissions-2026.md |
 | cdp-supplier-engagement-assessment-methodology-2026 | complete | never-verified | none | cdp/cdp-supplier-engagement-assessment-methodology-2026.md |
+| cdp-supply-chain-scope3-guidance-2023 | complete | never-verified | none | cdp/cdp-supply-chain-scope3-guidance-2023.md |
 | cdp-transition-plans-2026 | complete | never-verified | none | cdp/cdp-transition-plans-2026.md |
 | cdp-verification-faq-2026 | complete | never-verified | none | cdp/cdp-verification-faq-2026.md |
 | cdp-water-accounting-2026 | complete | never-verified | none | cdp/cdp-water-accounting-2026.md |
@@ -278,6 +279,8 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | gsma-mnz-2026 | complete | ok | value | gsma/gsma-mnz-2026.md |
 | gsma-mobile-economy-2026 | complete | never-verified | none | gsma/gsma-mobile-economy-2026.md |
 | gsma-mobile-economy-europe-2026 | complete | never-verified | none | gsma/gsma-mobile-economy-europe-2026.md |
+| gsma-scope3-guidance-2023 | complete | never-verified | none | gsma/gsma-scope3-guidance-2023.md |
+| gsma-water-impacts-telecom-2026 | complete | never-verified | none | gsma/gsma-water-impacts-telecom-2026.md |
 | gsmai-5g-energy-2020 | metadata-only | ok-page | page | gsma/gsmai-5g-energy-2020.md |
 | gsmai-going-green-2e-2023 | complete | ok-page | page | gsma/gsmai-going-green-2e-2023.md |
 | gsmai-going-green-4e-2025 | metadata-only | ok-page | page | gsma/gsmai-going-green-4e-2025.md |
@@ -295,6 +298,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | iea-electricity-2026 | complete | never-verified | none | iea/iea-electricity-2026.md |
 | iea-energy-ai | complete | ok | value | iea/iea-energy-ai.md |
 | iea-energy-efficiency-2025 | complete | never-verified | none | iea/iea-energy-efficiency-2025.md |
+| iea-energy-efficiency-2026 | complete | never-verified | none | iea/iea-energy-efficiency-2026.md |
 | iea-key-ai-2026 | complete | ok-external | hash+bytes | iea/iea-key-ai-2026.md |
 | iea-weo-2025 | complete | never-verified | none | iea/iea-weo-2025.md |
 | iea-weo-2026 | complete | never-verified | none | iea/iea-weo-2026.md |
@@ -371,6 +375,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | orange-urd-2025 | complete | ok | ocr | orange/orange-urd-2025.md |
 | pasek-world-wide-web-carbon-2023 | complete | never-verified | none | pasek/pasek-world-wide-web-carbon-2023.md |
 | pcaf-2025 | complete | ok | archive only | pcaf/pcaf-2025.md |
+| pcaf-part-b-facilitated-emissions-2023 | complete | never-verified | none | pcaf/pcaf-part-b-facilitated-emissions-2023.md |
 | phoenix-tower-sustainability-report-2025 | complete | never-verified | none | phoenix/phoenix-tower-sustainability-report-2025.md |
 | proximus-integrated-annual-report-2025 | complete | never-verified | none | proximus/proximus-integrated-annual-report-2025.md |
 | proximus-societal-impact-report-2025 | complete | never-verified | none | proximus/proximus-societal-impact-report-2025.md |
@@ -435,8 +440,10 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | tpt-banks-2024 | complete | never-verified | none | tpt/tpt-banks-2024.md |
 | tpt-disclosure-framework-2023 | complete | ok | archive only | tpt/tpt-disclosure-framework-2023.md |
 | tpt-esrs-comparison-2023 | complete | never-verified | none | tpt/tpt-esrs-comparison-2023.md |
+| tpt-eupg-2024 | complete | never-verified | none | tpt/tpt-eupg-2024.md |
 | tpt-explore-disclosure-recommendations-2024 | complete | never-verified | none | tpt/tpt-explore-disclosure-recommendations-2024.md |
 | tpt-ifrs-s2-technical-mapping-2023 | complete | never-verified | none | tpt/tpt-ifrs-s2-technical-mapping-2023.md |
+| tpt-oil-gas-2024 | complete | never-verified | none | tpt/tpt-oil-gas-2024.md |
 | tpt-sector-summary-2024 | complete | never-verified | none | tpt/tpt-sector-summary-2024.md |
 | tpt-transition-planning-cycle-2024 | complete | never-verified | none | tpt/tpt-transition-planning-cycle-2024.md |
 | tsmc-form-20-f-2025 | incomplete | never-verified | none | tsmc/tsmc-form-20-f-2025.md |
@@ -467,7 +474,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (244, computed on 2026-12-19)
+## Cards the corpus never names (251, computed on 2026-12-19)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -495,6 +502,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **cdp/cdp-scope3-categories-by-sector-2026.md** — file held
 - **cdp/cdp-special-conditions-scope-1-emissions-2026.md** — file held
 - **cdp/cdp-supplier-engagement-assessment-methodology-2026.md** — file held
+- **cdp/cdp-supply-chain-scope3-guidance-2023.md** — file held
 - **cdp/cdp-transition-plans-2026.md** — file held
 - **cdp/cdp-verification-faq-2026.md** — file held
 - **cdp/cdp-water-accounting-2026.md** — file held
@@ -587,6 +595,8 @@ Removal is the owner's decision; this tool only computes the list.
 - **gsma/gsma-esg-metrics-2024.md** — file held
 - **gsma/gsma-mobile-economy-2026.md** — file held
 - **gsma/gsma-mobile-economy-europe-2026.md** — file held
+- **gsma/gsma-scope3-guidance-2023.md** — file held
+- **gsma/gsma-water-impacts-telecom-2026.md** — file held
 - **gsma/gsmai-5g-energy-2020.md** — no file
 - **gsma/gsmai-true-north-2024.md** — file held
 - **helios/helios-towers-annual-report-2025.md** — file held
@@ -600,6 +610,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **ibm/ibm-z16-multiframe-pcf-2023.md** — file held
 - **iea/iea-electricity-2026.md** — file held
 - **iea/iea-energy-efficiency-2025.md** — file held
+- **iea/iea-energy-efficiency-2026.md** — file held
 - **iea/iea-weo-2025.md** — file held
 - **iea/iea-weo-2026.md** — file held
 - **iea/iea-world-energy-investment-2026.md** — file held
@@ -655,6 +666,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **orange/orange-cdp-climate-response-2026.md** — no file
 - **orange/orange-climate-transition-plan-2025.md** — file held
 - **pasek/pasek-world-wide-web-carbon-2023.md** — file held
+- **pcaf/pcaf-part-b-facilitated-emissions-2023.md** — file held
 - **phoenix/phoenix-tower-sustainability-report-2025.md** — file held
 - **proximus/proximus-integrated-annual-report-2025.md** — file held
 - **proximus/proximus-societal-impact-report-2025.md** — file held
@@ -698,8 +710,10 @@ Removal is the owner's decision; this tool only computes the list.
 - **tpt/tpt-asset-owners-2024.md** — file held
 - **tpt/tpt-banks-2024.md** — file held
 - **tpt/tpt-esrs-comparison-2023.md** — file held
+- **tpt/tpt-eupg-2024.md** — file held
 - **tpt/tpt-explore-disclosure-recommendations-2024.md** — file held
 - **tpt/tpt-ifrs-s2-technical-mapping-2023.md** — file held
+- **tpt/tpt-oil-gas-2024.md** — file held
 - **tpt/tpt-sector-summary-2024.md** — file held
 - **tpt/tpt-transition-planning-cycle-2024.md** — file held
 - **tsmc/tsmc-form-20-f-2025.md** — file held

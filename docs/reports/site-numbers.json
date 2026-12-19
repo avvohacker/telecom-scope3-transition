@@ -3,7 +3,7 @@
  "counts": {
   "pages": 36,
   "numbers": 1793,
-  "excluded": 4839,
+  "excluded": 4855,
   "register": 768,
   "text": 858,
   "declared_structural": 0,
@@ -11371,16 +11371,16 @@
    "page": "sources.html",
    "number": "147",
    "unit": "",
-   "sentence": "Domain Any domain 5g (2) energy-efficiency (5) estimates (40) methodology (43) net-zero (147) products (46) standards (68)",
-   "block": "Domain Any domain 5g (2) energy-efficiency (5) estimates (40) methodology (43) net-zero (147) products (46) standards (68)",
+   "sentence": "Domain Any domain 5g (2) energy-efficiency (6) estimates (40) methodology (47) net-zero (147) products (46) standards (70)",
+   "block": "Domain Any domain 5g (2) energy-efficiency (6) estimates (40) methodology (47) net-zero (147) products (46) standards (70)",
    "reason": "a figure or section that names its source"
   },
   {
    "page": "sources.html",
-   "number": "147",
+   "number": "149",
    "unit": "",
-   "sentence": "Year Any year 2026 (147) 2025 (85) 2024 (33) 2023 (24) 2022 (12) 2021 (7) 2020 (10) 2018 (7) 2017 (1) 2016 (5) 2015 (3) 2014 (2) 2013 (5) 2012 (1) 2011 (2) 2010 (1) 2008 (1) 2006 (1) 2005 (1) 2004 (2) 1998 (1)",
-   "block": "Year Any year 2026 (147) 2025 (85) 2024 (33) 2023 (24) 2022 (12) 2021 (7) 2020 (10) 2018 (7) 2017 (1) 2016 (5) 2015 (3) 2014 (2) 2013 (5) 2012 (1) 2011 (2) 2010 (1) 2008 (1) 2006 (1) 2005 (1) 2004 (2) 1998 (1)",
+   "sentence": "Year Any year 2026 (149) 2025 (85) 2024 (35) 2023 (27) 2022 (12) 2021 (7) 2020 (10) 2018 (7) 2017 (1) 2016 (5) 2015 (3) 2014 (2) 2013 (5) 2012 (1) 2011 (2) 2010 (1) 2008 (1) 2006 (1) 2005 (1) 2004 (2) 1998 (1)",
+   "block": "Year Any year 2026 (149) 2025 (85) 2024 (35) 2023 (27) 2022 (12) 2021 (7) 2020 (10) 2018 (7) 2017 (1) 2016 (5) 2015 (3) 2014 (2) 2013 (5) 2012 (1) 2011 (2) 2010 (1) 2008 (1) 2006 (1) 2005 (1) 2004 (2) 1998 (1)",
    "reason": "a figure or section that names its source"
   },
   {
@@ -11865,9 +11865,9 @@
   },
   {
    "page": "sources.html",
-   "number": "212",
+   "number": "219",
    "unit": "",
-   "sentence": "The register records 212 never-verified cards.",
+   "sentence": "The register records 219 never-verified cards.",
    "block": "Last automated check: 2026-12-15; four blocks of 35 cards with 15 seconds of wait per request ran on 2026-12-12, and 139 of 351 cards reached a verdict. The card ghgp-s3-twg-2026-10-08 was added on 2026-12-14, after that check, and has no verdict yet; one hundred seventeen cards imported on 2026-12-17 also have no verdict yet; six cards added on 2026-12-18 (CDP, IPCC, TDS/UScellular, TÜV Rheinland",
    "reason": "a source-card or workbook key in the block"
   },
@@ -13620,10 +13620,10 @@
   },
   {
    "page": "method.html",
-   "number": "351",
+   "number": "358",
    "unit": "",
-   "sentence": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 351 source cards with verdicts, hash status, and verification reasons.",
-   "block": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 351 source cards with verdicts, hash status, and verification reasons.",
+   "sentence": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 358 source cards with verdicts, hash status, and verification reasons.",
+   "block": "The sources verification register is documented at docs/sources/verification.md, which contains a table of 358 source cards with verdicts, hash status, and verification reasons.",
    "shape": "build count"
   },
   {
