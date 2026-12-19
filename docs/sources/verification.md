@@ -52,7 +52,7 @@ Column `evidence` legend (what the verdict rests on):
 
 | Colonna | Valore | Conto |
 |-----------|--------|---|
-| card state | complete | 340 |
+| card state | complete | 347 |
 | card state | incomplete | 6 |
 | card state | metadata-only | 12 |
 | card state | no-url | 0 |
@@ -65,14 +65,14 @@ Column `evidence` legend (what the verdict rests on):
 | verdict     | blocked-by-cdn | 0 |
 | verdict     | no-file | 3 |
 | verdict     | no-url | 0 |
-| verdict     | never-verified | 219 |
+| verdict     | never-verified | 226 |
 | evidence    | hash+bytes | 26 |
 | evidence    | value | 28 |
 | evidence    | ocr | 2 |
 | evidence    | archive only | 66 |
 | evidence    | page | 4 |
-| evidence    | none | 232 |
-| **Total** | **358** |
+| evidence    | none | 239 |
+| **Total** | **365** |
 
 ## Downloads recorded outside the automated fetcher (26)
 
@@ -152,6 +152,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | cdp-transition-plans-2026 | complete | never-verified | none | cdp/cdp-transition-plans-2026.md |
 | cdp-verification-faq-2026 | complete | never-verified | none | cdp/cdp-verification-faq-2026.md |
 | cdp-water-accounting-2026 | complete | never-verified | none | cdp/cdp-water-accounting-2026.md |
+| cdp-water-security-essential-criteria-2026 | complete | never-verified | none | cdp/cdp-water-security-essential-criteria-2026.md |
 | cellnex-2024 | complete | ok | ocr | cellnex/cellnex-2024.md |
 | cellnex-2025 | complete | ok | value | cellnex/cellnex-2025.md |
 | cellnex-cdp-2025 | complete | never-verified | none | cellnex/cellnex-cdp-2025.md |
@@ -271,6 +272,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | gri-306-waste-2020 | complete | never-verified | none | gri/gri-306-waste-2020.md |
 | gri-308-supplier-environmental-assessment-2016 | complete | never-verified | none | gri/gri-308-supplier-environmental-assessment-2016.md |
 | gri-climate-change-2025 | complete | never-verified | none | gri/gri-climate-change-2025.md |
+| gsma-achieving-climate-targets-2023 | complete | never-verified | none | gsma/gsma-achieving-climate-targets-2023.md |
 | gsma-circ | complete | ok | archive only | gsma/gsma-circ.md |
 | gsma-climate-transition-planning-guidance-2025 | complete | never-verified | none | gsma/gsma-climate-transition-planning-guidance-2025.md |
 | gsma-esg-metrics-2024 | complete | ok | archive only | gsma/gsma-esg-metrics-2024.md |
@@ -280,6 +282,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | gsma-mobile-economy-2026 | complete | never-verified | none | gsma/gsma-mobile-economy-2026.md |
 | gsma-mobile-economy-europe-2026 | complete | never-verified | none | gsma/gsma-mobile-economy-europe-2026.md |
 | gsma-scope3-guidance-2023 | complete | never-verified | none | gsma/gsma-scope3-guidance-2023.md |
+| gsma-setting-climate-targets-2023 | complete | never-verified | none | gsma/gsma-setting-climate-targets-2023.md |
 | gsma-water-impacts-telecom-2026 | complete | never-verified | none | gsma/gsma-water-impacts-telecom-2026.md |
 | gsmai-5g-energy-2020 | metadata-only | ok-page | page | gsma/gsmai-5g-energy-2020.md |
 | gsmai-going-green-2e-2023 | complete | ok-page | page | gsma/gsmai-going-green-2e-2023.md |
@@ -295,6 +298,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | ibm-impact-data-summary-2024 | complete | never-verified | none | ibm/ibm-impact-data-summary-2024.md |
 | ibm-z16-multiframe-pcf-2023 | complete | never-verified | none | ibm/ibm-z16-multiframe-pcf-2023.md |
 | iea-2025 | metadata-only | unreachable | none | iea/iea-2025.md |
+| iea-critical-minerals-outlook-2026 | complete | never-verified | none | iea/iea-critical-minerals-outlook-2026.md |
 | iea-electricity-2026 | complete | never-verified | none | iea/iea-electricity-2026.md |
 | iea-energy-ai | complete | ok | value | iea/iea-energy-ai.md |
 | iea-energy-efficiency-2025 | complete | never-verified | none | iea/iea-energy-efficiency-2025.md |
@@ -325,11 +329,13 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | itu-l1024 | complete | ok | archive only | itu/itu-l1024.md |
 | itu-l1037 | complete | ok | archive only | itu/itu-l1037.md |
 | itu-l1390 | complete | ok | archive only | itu/itu-l1390.md |
+| itu-l1400-2023 | complete | never-verified | none | itu/itu-l1400-2023.md |
 | itu-l1410 | complete | ok | archive only | itu/itu-l1410.md |
 | itu-l1420-2012 | complete | ok | archive only | itu/itu-l1420-2012.md |
 | itu-l1450 | complete | ok | archive only | itu/itu-l1450.md |
 | itu-l1450-2025 | complete | ok | archive only | itu/itu-l1450-2025.md |
 | itu-l1470-2020 | complete | ok | archive only | itu/itu-l1470-2020.md |
+| itu-l1471-2023 | complete | never-verified | none | itu/itu-l1471-2023.md |
 | itu-l1480 | complete | ok | archive only | itu/itu-l1480.md |
 | itu-sup57-2023 | complete | ok | archive only | itu/itu-sup57-2023.md |
 | itu-sup64 | complete | ok | archive only | itu/itu-sup64.md |
@@ -443,6 +449,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 | tpt-eupg-2024 | complete | never-verified | none | tpt/tpt-eupg-2024.md |
 | tpt-explore-disclosure-recommendations-2024 | complete | never-verified | none | tpt/tpt-explore-disclosure-recommendations-2024.md |
 | tpt-ifrs-s2-technical-mapping-2023 | complete | never-verified | none | tpt/tpt-ifrs-s2-technical-mapping-2023.md |
+| tpt-metals-mining-2024 | complete | never-verified | none | tpt/tpt-metals-mining-2024.md |
 | tpt-oil-gas-2024 | complete | never-verified | none | tpt/tpt-oil-gas-2024.md |
 | tpt-sector-summary-2024 | complete | never-verified | none | tpt/tpt-sector-summary-2024.md |
 | tpt-transition-planning-cycle-2024 | complete | never-verified | none | tpt/tpt-transition-planning-cycle-2024.md |
@@ -474,7 +481,7 @@ The publishers below answer a scripted client with HTTP 403 and serve the file t
 
 *Verdicts from the report `docs/reports/verify-sources.md` of 2026-12-12, where the key appears; otherwise from `verification-state.json` (2026-12-12). The `evidence` column says what each verdict rests on: `hash+bytes` is a file comparison, `value` is the reading of the number near the anchor (`tools/verify_values.py`), `ocr` is an OCR reading, `archive only` marks 66 of the 96 `ok` cards that hold an intact file but feed no published number, `page` is a web page that answered, `none` is no evidence at all.*
 
-## Cards the corpus never names (251, computed on 2026-12-19)
+## Cards the corpus never names (258, computed on 2026-12-19)
 
 A card is a retirement candidate when nothing in the corpus rests on it: no `key_sources` list names its key, no citation quotes it, the bibliography has no entry for it, and no numbers ledger row uses it as its card.
 
@@ -506,6 +513,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **cdp/cdp-transition-plans-2026.md** — file held
 - **cdp/cdp-verification-faq-2026.md** — file held
 - **cdp/cdp-water-accounting-2026.md** — file held
+- **cdp/cdp-water-security-essential-criteria-2026.md** — file held
 - **cellnex/cellnex-cdp-2025.md** — file held
 - **cellnex/cellnex-climate-transition-plan-2026.md** — file held
 - **chunghwa/chunghwa-tcfd-2026.md** — file held
@@ -591,11 +599,13 @@ Removal is the owner's decision; this tool only computes the list.
 - **gri/gri-306-waste-2020.md** — file held
 - **gri/gri-308-supplier-environmental-assessment-2016.md** — file held
 - **gri/gri-climate-change-2025.md** — file held
+- **gsma/gsma-achieving-climate-targets-2023.md** — file held
 - **gsma/gsma-climate-transition-planning-guidance-2025.md** — file held
 - **gsma/gsma-esg-metrics-2024.md** — file held
 - **gsma/gsma-mobile-economy-2026.md** — file held
 - **gsma/gsma-mobile-economy-europe-2026.md** — file held
 - **gsma/gsma-scope3-guidance-2023.md** — file held
+- **gsma/gsma-setting-climate-targets-2023.md** — file held
 - **gsma/gsma-water-impacts-telecom-2026.md** — file held
 - **gsma/gsmai-5g-energy-2020.md** — no file
 - **gsma/gsmai-true-north-2024.md** — file held
@@ -608,6 +618,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **huawei/huawei-sustainability-addendum-2025.md** — file held
 - **ibm/ibm-impact-data-summary-2024.md** — file held
 - **ibm/ibm-z16-multiframe-pcf-2023.md** — file held
+- **iea/iea-critical-minerals-outlook-2026.md** — file held
 - **iea/iea-electricity-2026.md** — file held
 - **iea/iea-energy-efficiency-2025.md** — file held
 - **iea/iea-energy-efficiency-2026.md** — file held
@@ -629,7 +640,9 @@ Removal is the owner's decision; this tool only computes the list.
 - **itu/itu-facts-and-figures-2025.md** — file held
 - **itu/itu-facts-and-figures-2026.md** — file held
 - **itu/itu-global-e-waste-monitor-2024.md** — file held
+- **itu/itu-l1400-2023.md** — file held
 - **itu/itu-l1450-2025.md** — file held
+- **itu/itu-l1471-2023.md** — file held
 - **itu/itu-wba-greening-digital-companies-2026.md** — file held
 - **kddi/kddi-tcfd-2026.md** — file held
 - **kpn/kpn-climate-transition-plan-2025.md** — file held
@@ -713,6 +726,7 @@ Removal is the owner's decision; this tool only computes the list.
 - **tpt/tpt-eupg-2024.md** — file held
 - **tpt/tpt-explore-disclosure-recommendations-2024.md** — file held
 - **tpt/tpt-ifrs-s2-technical-mapping-2023.md** — file held
+- **tpt/tpt-metals-mining-2024.md** — file held
 - **tpt/tpt-oil-gas-2024.md** — file held
 - **tpt/tpt-sector-summary-2024.md** — file held
 - **tpt/tpt-transition-planning-cycle-2024.md** — file held
